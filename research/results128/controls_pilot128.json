@@ -1,0 +1,215 @@
+{
+  "pilot_started": "2026-11-24 02:55:46",
+  "voynich_fit_ref": {
+    "h2": 2.6173,
+    "h1": 3.9919,
+    "wl": 4.2611,
+    "ttr": 0.2567,
+    "F1": 0.8603,
+    "edge": 0.5297,
+    "n_sym99": 23.0,
+    "n_sym": 85.0,
+    "close": 0.0021,
+    "cpl": 1.1794
+  },
+  "arm_diagnostics": {
+    "IT": {
+      "wl_fit": 4.276,
+      "wl_eval": 4.274,
+      "ttr_fit": 0.2014,
+      "ttr_eval": 0.2074,
+      "ttr_diff": 0.0059,
+      "cpl_fit": 1.0876,
+      "cpl_eval": 1.0972,
+      "h1_fit": 4.165,
+      "h2_fit": 3.471
+    },
+    "LA": {
+      "wl_fit": 4.363,
+      "wl_eval": 4.37,
+      "ttr_fit": 0.3294,
+      "ttr_eval": 0.337,
+      "ttr_diff": 0.0076,
+      "cpl_fit": 1.0562,
+      "cpl_eval": 1.155,
+      "h1_fit": 4.593,
+      "h2_fit": 4.04
+    },
+    "ACC": {
+      "wl_fit": 4.492,
+      "wl_eval": 4.454,
+      "ttr_fit": 0.1127,
+      "ttr_eval": 0.1135,
+      "ttr_diff": 0.0008,
+      "cpl_fit": 1.4875,
+      "cpl_eval": 1.3684,
+      "h1_fit": 4.062,
+      "h2_fit": 3.422
+    }
+  },
+  "positive_controls": {
+    "PC-PLANT-ACC-key_key": {
+      "true_params": {
+        "K": 9,
+        "q": 0.5,
+        "p": 0.75
+      },
+      "recovered_params": {
+        "K": 10,
+        "q": 0.5,
+        "p": 0.75
+      },
+      "ttr_true_fit": 0.1886,
+      "ttr_true_eval": 0.1885,
+      "eval_rms": 0.095,
+      "eval_max_z": 0.245,
+      "all_core7_ok": true,
+      "z_by_metric": {
+        "h2": 0.245,
+        "h1": 0.02,
+        "wl": 0.0,
+        "ttr": -0.048,
+        "F1": 0.0,
+        "edge": -0.017,
+        "n_sym99": 0.0
+      },
+      "cpl_true": 1.5382,
+      "cpl_hat": 1.5871,
+      "pass": true
+    },
+    "PC-PLANT-IT-key_key": {
+      "true_params": {
+        "K": 9,
+        "q": 0.5,
+        "p": 0.75
+      },
+      "recovered_params": {
+        "K": 10,
+        "q": 0.5,
+        "p": 0.75
+      },
+      "ttr_true_fit": 0.2662,
+      "ttr_true_eval": 0.2725,
+      "eval_rms": 0.042,
+      "eval_max_z": 0.086,
+      "all_core7_ok": true,
+      "z_by_metric": {
+        "h2": 0.027,
+        "h1": -0.086,
+        "wl": 0.0,
+        "ttr": 0.038,
+        "F1": -0.001,
+        "edge": 0.053,
+        "n_sym99": 0.0
+      },
+      "cpl_true": 1.0695,
+      "cpl_hat": 1.0625,
+      "pass": true
+    },
+    "PC-PLANT-ACC-let_let": {
+      "true_params": {
+        "K": 9,
+        "q": 0.5,
+        "p": 0.75
+      },
+      "recovered_params": {
+        "K": 9,
+        "q": 0.5,
+        "p": 0.75
+      },
+      "ttr_true_fit": 0.1905,
+      "ttr_true_eval": 0.1892,
+      "eval_rms": 0.01,
+      "eval_max_z": 0.026,
+      "all_core7_ok": true,
+      "z_by_metric": {
+        "h2": -0.005,
+        "h1": 0.002,
+        "wl": 0.0,
+        "ttr": 0.026,
+        "F1": 0.0,
+        "edge": -0.002,
+        "n_sym99": 0.0
+      },
+      "cpl_true": 1.5955,
+      "cpl_hat": 1.5918,
+      "pass": true
+    }
+  },
+  "nc_final_only": {
+    "IT": {
+      "best_q0": {
+        "variant": "key_let",
+        "K": 15,
+        "p": 0.75
+      },
+      "fit_edge": 0.4372,
+      "voy_fit_edge": 0.5297,
+      "fit_F1": 0.8573,
+      "fit_h1": 3.733,
+      "fit_h2": 3.21,
+      "all_core6_ok": false,
+      "z_by_metric": {
+        "h2": 3.954,
+        "h1": -1.728,
+        "wl": 0.058,
+        "F1": -0.099,
+        "edge": -2.311,
+        "n_sym99": -0.5
+      },
+      "pass_not_viable": true
+    },
+    "LA": {
+      "best_q0": {
+        "variant": "key_key",
+        "K": 12,
+        "p": 0.85
+      },
+      "fit_edge": 0.4343,
+      "voy_fit_edge": 0.5297,
+      "fit_F1": 0.9194,
+      "fit_h1": 3.609,
+      "fit_h2": 3.274,
+      "all_core6_ok": false,
+      "z_by_metric": {
+        "h2": 4.379,
+        "h1": -2.556,
+        "wl": 0.408,
+        "F1": 1.972,
+        "edge": -2.385,
+        "n_sym99": -0.75
+      },
+      "pass_not_viable": true
+    },
+    "ACC": {
+      "best_q0": {
+        "variant": "key_key",
+        "K": 15,
+        "p": 0.85
+      },
+      "fit_edge": 0.4631,
+      "voy_fit_edge": 0.5297,
+      "fit_F1": 0.9157,
+      "fit_h1": 3.761,
+      "fit_h2": 3.143,
+      "all_core6_ok": false,
+      "z_by_metric": {
+        "h2": 3.503,
+        "h1": -1.539,
+        "wl": 0.924,
+        "F1": 1.845,
+        "edge": -1.664,
+        "n_sym99": -1.0
+      },
+      "pass_not_viable": true
+    }
+  },
+  "nc_shuf_voy": {
+    "cpl": 1.0082,
+    "voy_fit_cpl": 1.1794,
+    "close": -0.00754,
+    "pass": true
+  },
+  "all_controls_pass": true,
+  "elapsed_sec": 95.74
+}

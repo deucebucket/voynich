@@ -1,0 +1,187 @@
+# date: 2026-11-29, partial run
+round	verdict	note
+1	MATCH	
+2	MATCH	
+3	MATCH	
+4	MATCH	
+5	MATCH	
+6	MATCH	
+7	MATCH	
+8	MATCH	
+9	MATCH	
+10	MATCH	Rebuilds the round-10 corpora from the fetched raw texts (make data), then validates.
+11	NEEDS-INPUT	missing input not in the kit: data11/corpora/it_isdt.json.gz (listed in kit_tools/inputs.tsv: build:python3 scripts11/01_build_ud.py)
+12	NEEDS-INPUT	commands from scripts12/run_all.sh; missing input not in the kit: scripts12/segment_rs/target/release/segment_rs
+13	SKIPPED	no runnable numbered scripts
+14	TIMEOUT	partial outputs at the time limit differ from the complete committed files; order from REPORT14 (Reproduce); 148 applies only to results produced before the ...
+15	TIMEOUT	partial outputs at the time limit differ from the complete committed files; fetches the world corpora from the web (some sources rate-limit or have moved ...
+15b	NEEDS-INPUT	missing input not in the kit: data15/corpora/; world corpora built by scripts15/150_fetch.py + 151_build.py
+15c	NEEDS-INPUT	missing input not in the kit: data15/corpora/; world corpora built by scripts15/150_fetch.py + 151_build.py
+15d	NEEDS-INPUT	missing input not in the kit: data15/corpora/; world corpora built by scripts15/150_fetch.py + 151_build.py
+16	NEEDS-INPUT	missing input not in the kit: library/manuscripts/voynich/source/; full-resolution Beinecke page images, not shipped
+17	NEEDS-INPUT	missing input not in the kit: library/manuscripts/voynich/source/; full-resolution Beinecke page images, not shipped
+18	DIFF	Monte Carlo draw order depends on the Python string hash seed (a set of strings feeds one random generator in 180_label_tests.py); observed counts are ...
+19	MATCH	
+20	NEEDS-INPUT	missing input not in the kit: data20/raw/lit_sanctorum.txt (listed in kit_tools/inputs.tsv: mirror)
+21	NEEDS-INPUT	missing input not in the kit: results21/page_sets.json
+22	NEEDS-INPUT	missing input not in the kit: data15/raw/americas_scans/ollanta_1875/qc/prep0114_0.png
+23	SKIPPED	needs the Latin PROIEL treebank corpus (data11/corpora/la_proiel.json.gz, mirror-only input) and the external VADUGWI reference implementation (vendor/, not ...
+24	NEEDS-INPUT	missing input not in the kit: results22/work/voynich_manifest.json
+25	NEEDS-INPUT	missing input not in the kit: data15/corpora/latin_bede.json (listed in kit_tools/inputs.tsv: build:python3 scripts15/150_fetch.py && python3 ...
+26	SKIPPED	needs inputs the kit cannot ship: 260 reads the private workshop database, 261 reads full-resolution page images from a local image library (fetchable from the ...
+27	MATCH	
+28	NEEDS-INPUT	missing input not in the kit: results17/cache/dark/f10r.npz (listed in kit_tools/inputs.tsv: build:python3 scripts17/171_measure.py)
+29	MATCH	
+32	DIFF	downloads scans from archive.org and fonts at run time (needs network); compares data32 index JSON only; exit != 0: python3 scripts32/322_masons_build.py (see ...
+33	NEEDS-INPUT	missing input not in the kit: results17/cache/dark/f44v.npz (listed in kit_tools/inputs.tsv: build:python3 scripts17/171_measure.py)
+34	MATCH	
+35	NEEDS-INPUT	missing input not in the kit: library/manuscripts/voynich/source/; 350 and 352 to 355 need the full-resolution page images
+36	NEEDS-INPUT	missing input not in the kit: data20/genres20.json (listed in kit_tools/inputs.tsv: build:python3 scripts20/10_build_genres.py)
+37	MATCH	
+38	MATCH	
+39	NEEDS-INPUT	missing input not in the kit: results39/f57v_quadrants_marks.json
+40	TIMEOUT	401_labels.py runs 620k single-threaded permutation statistics (about 2-3 h idle); did not finish within 5400 s
+41	MATCH	410 and 411 build the eye-labelling sheets; the labels are committed
+42	NEEDS-INPUT	Known non-reproducible in part: 421_seriation.py permutes sections in the order of a Python set of strings ('for s in set(secs.tolist())') with one shared ...
+43	MATCH	
+44	NEEDS-INPUT	missing input not in the kit: data15/corpora/hebrew_biblical.json (listed in kit_tools/inputs.tsv: build:python3 scripts15/150_fetch.py && python3 ...
+44b	NEEDS-INPUT	missing input not in the kit: data15/corpora/nahuatl_guerrero_nt.json (listed in kit_tools/inputs.tsv: build:python3 scripts15/150_fetch.py && python3 ...
+45	NEEDS-INPUT	missing input not in the kit: python module pytesseract
+46	NEEDS-INPUT	missing input not in the kit: results17/cache/dark/f2v.npz (listed in kit_tools/inputs.tsv: build:python3 scripts17/171_measure.py)
+47	NEEDS-INPUT	missing input not in the kit: results22/work/voynich_manifest.json
+48	NEEDS-INPUT	missing input not in the kit: library/manuscripts/voynich/source/0162-88v-and-89r.jpg
+49	NEEDS-INPUT	missing input not in the kit: data15/corpora/latin_bede.json (listed in kit_tools/inputs.tsv: build:python3 scripts15/150_fetch.py && python3 ...
+50	NEEDS-INPUT	missing input not in the kit: data20/genres20.json (listed in kit_tools/inputs.tsv: build:python3 scripts20/10_build_genres.py)
+51	NEEDS-INPUT	missing input not in the kit: ledger/sources/naibbe_2025_github/greshko-naibbe-cipher-5145f52/figure_utils/gaskell_bowern_2022/data/meaningful/texts/Historical ...
+52	NEEDS-INPUT	missing input not in the kit: data20/raw/psalms_index.txt (listed in kit_tools/inputs.tsv: mirror)
+53	MATCH	
+54	MATCH	
+55	NEEDS-INPUT	missing input not in the kit: library/manuscripts/voynich/source/; full-resolution Beinecke page images, not shipped
+56	SKIPPED	by-eye object catalogue: 561 needs the full-resolution page images and the private workshop database, 560 is an interactive viewer, 562 pushes to a local ...
+57	NEEDS-INPUT	missing input not in the kit: data31/merchant_marks/index.json
+58	TIMEOUT	partial outputs at the time limit differ from the complete committed files; timeout after 5400 s in: python3 scripts58/582_run.py
+59	NEEDS-INPUT	missing input not in the kit: results59/counts_raterA.json
+60	NEEDS-INPUT	missing input not in the kit: results60/labels_pass1.txt
+61	NEEDS-INPUT	missing input not in the kit: results17/cache/dark/f10r.npz (listed in kit_tools/inputs.tsv: build:python3 scripts17/171_measure.py)
+61b	NEEDS-INPUT	missing input not in the kit: results61/remainders.npz
+61c	NEEDS-INPUT	missing input not in the kit: results30/work/aligned.json
+61d	NEEDS-INPUT	missing input not in the kit: results17/cache/dark/f21r.npz (listed in kit_tools/inputs.tsv: build:python3 scripts17/171_measure.py)
+62	MATCH	
+63	NEEDS-INPUT	missing input not in the kit: data63/raw/tcp/A21347.xml (listed in kit_tools/inputs.tsv: mirror)
+64	NEEDS-INPUT	missing input not in the kit: library/manuscripts/voynich/source/0127-70v-part.jpg
+65	NEEDS-INPUT	missing input not in the kit: library/manuscripts/voynich/source/0158-85v-and-86r-foldout.jpg
+66	NEEDS-INPUT	missing input not in the kit: library/manuscripts/voynich/source/; full-resolution page images and the private workshop database (663), not shipped
+67	NEEDS-INPUT	missing input not in the kit: library/manuscripts/voynich/source/0135-f75r.jpg
+68	NEEDS-INPUT	missing input not in the kit: data26/prior_research_by_page.json
+69	TIMEOUT	partial outputs at the time limit differ from the complete committed files; 690, 691, 692 and 694 need the full-resolution page images (not shipped); 693 and ...
+70	NEEDS-INPUT	missing input not in the kit: ledger/sources/naibbe_2025_github/greshko-naibbe-cipher-5145f52/figure_utils/gaskell_bowern_2022/data/meaningful/texts/Historical ...
+71	MATCH	
+72	NEEDS-INPUT	missing input not in the kit: ledger/sources/naibbe_2025_github/greshko-naibbe-cipher-5145f52/figure_utils/gaskell_bowern_2022/data/meaningful/texts/Historical ...
+73	SKIPPED	needs results22/work/voynich_manifest.json, an intermediate built from full page images that the kit does not ship
+74	NEEDS-INPUT	missing input not in the kit: data15/corpora/hebrew_biblical.json (listed in kit_tools/inputs.tsv: build:python3 scripts15/150_fetch.py && python3 ...
+75	MATCH	
+76	DIFF	small differences (about 3e-4 relative) in the Italian d_first line-grammar setting (linegrammar.json, verdict.json); cause not confirmed (float or ...
+77	TIMEOUT	timeout after 10800 s in: python3 scripts77/772_controls.py
+78	NEEDS-INPUT	missing input not in the kit: library/manuscripts/voynich/source/0114-f57v.jpg
+79	NEEDS-INPUT	missing input not in the kit: data15/raw/round79/Unihan.zip
+80	NEEDS-INPUT	missing input not in the kit: data79/lines/tang_pinyin.json (listed in kit_tools/inputs.tsv: mirror)
+81	MATCH	
+82	NEEDS-INPUT	missing input not in the kit: data79/lines/tang_pinyin.json (listed in kit_tools/inputs.tsv: mirror)
+83	TIMEOUT	partial outputs at the time limit differ from the complete committed files; timeout after 5400 s in: python3 scripts83/832_search.py
+84	MATCH	
+85	MATCH	
+86	NEEDS-INPUT	missing input not in the kit: ledger/sources/naibbe_2025_github/greshko-naibbe-cipher-5145f52/figure_utils/gaskell_bowern_2022/data/meaningful/texts/Historical ...
+87	NEEDS-INPUT	missing input not in the kit: results22/work/voynich_manifest.json
+88	NEEDS-INPUT	missing input not in the kit: ledger/sources/naibbe_2025_github/greshko-naibbe-cipher-5145f52/figure_utils/gaskell_bowern_2022/data/meaningful/texts/Historical ...
+89	SKIPPED	no runnable numbered scripts
+90	TIMEOUT	902 and 903 need page images (not shipped); 900 is run with the frozen parameters; timeout after 10800 s in: python3 scripts90/901_validate.py
+91	TIMEOUT	timeout after 10800 s in: python3 scripts91/911_run.py voynich
+92	NEEDS-INPUT	missing input not in the kit: results30/work/aligned.json
+93	NEEDS-INPUT	missing input not in the kit: data63/units63.json; 930, 931, 933 and 939 need the page images (their outputs are seeded); 938 needs data63/units63.json, built ...
+94	MATCH	the natural-text closer step (941_run.py natural) needs data63/units63.json (mirror-only); the committed natural_closers.json is used as given
+95	NEEDS-INPUT	missing input not in the kit: results30/work/protos.npz
+96	NEEDS-INPUT	missing input not in the kit: library/manuscripts/voynich/source/; full-resolution page images, stroke traces built from them and cached deskew data, not ...
+97	NEEDS-INPUT	missing input not in the kit: results17/cache/dark/f2v.npz (listed in kit_tools/inputs.tsv: build:python3 scripts17/171_measure.py)
+98	NEEDS-INPUT	missing input not in the kit: ledger/sources/naibbe_2025_github/greshko-naibbe-cipher-5145f52/figure_utils/gaskell_bowern_2022/data/meaningful/texts/Historical ...
+99	NEEDS-INPUT	missing input not in the kit: data32/symbollab_sets.json
+100	NEEDS-INPUT	missing input not in the kit: data31/merchant_marks/index.json
+101	NEEDS-INPUT	the source project never committed results for this round; missing input not in the kit: data32/symbollab_sets.json
+102	MATCH	1021_inventories.py only (2 files compared, 1 exact, 1 within tolerance); 1022 to 1028 need glyph crops cut from the page images (not shipped)
+103	NEEDS-INPUT	missing input not in the kit: library/manuscripts/voynich/source/; full-resolution page images and the round-17 darkness cache built from them, not shipped
+104	TIMEOUT	timeout after 5400 s in: python3 scripts104/1041_grid.py dante
+105	NEEDS-INPUT	missing input not in the kit: results96/stroketrace/pages, library/manuscripts/voynich/source/; stroke traces of the page images and the CATMuS control fetch ...
+106	NEEDS-INPUT	missing input not in the kit: data63/units63.json (listed in kit_tools/inputs.tsv: mirror)
+107	TIMEOUT	partial outputs at the time limit differ from the complete committed files; timeout after 5400 s in: python3 scripts107/1070_voynich_ref.py
+108	NEEDS-INPUT	missing input not in the kit: data108/line_zl_map.v1.json
+109	TIMEOUT	the full round takes about 14 h (pairs and mix); a reduced rerun was stopped when the run was wound down
+110	NEEDS-INPUT	missing input not in the kit: ledger/sources/naibbe_2025_github/greshko-naibbe-cipher-5145f52/figure_utils/gaskell_bowern_2022/data/meaningful/texts/Historical ...
+111	TIMEOUT	1110 to 1112, 1114 to 1118 and 1119 need the page images and stroke traces (not shipped), or push to a local workshop; timeout after 5400 s in: python3 ...
+112	NEEDS-INPUT	missing input not in the kit: python module torch
+113	NEEDS-INPUT	missing input not in the kit: python module torch
+114	NEEDS-INPUT	needs the brotli package (in requirements.txt) for WOFF2 output; missing input not in the kit: ...
+115	MATCH	1150 to 1152 need the page images and ink traces (not shipped); 1150 also fails on an entry of results95/font_v3/mapping.json without a 'glyph' key, which ...
+116	SKIPPED	needs full-resolution page images (a local image library built from the Beinecke IIIF service; no fetch script in the kit)
+117	MATCH	
+118	NEEDS-INPUT	declared in rounds.json (not rerun after the declaration): library/manuscripts/voynich/source/; full-resolution page images and stroke traces built from them ...
+119	TIMEOUT	timeout after 5400 s in: python3 scripts119/1191_r107v2_wave3_ac.py
+120	NEEDS-INPUT	missing input not in the kit: library/manuscripts/voynich/source/0121-f67r.jpg; full-resolution f67r page image, not shipped
+121	MATCH	
+122	MATCH	
+123	MATCH	
+124	MATCH	
+125	DIFF	calibrated entropies and control z-scores differ by a few percent from the published run; cause not determined (draw-order or hash-seed dependence is the ...
+126	MATCH	
+127	NO-REFERENCE	the source project never committed results for this round
+128	NEEDS-INPUT	missing input not in the kit: data63/units63.json (listed in kit_tools/inputs.tsv: mirror)
+129	NEEDS-INPUT	missing input not in the kit: ledger/sources/naibbe_2025_github/greshko-naibbe-cipher-5145f52/figure_utils/gaskell_bowern_2022/data/meaningful/texts/Historical ...
+130	NEEDS-INPUT	missing input not in the kit: library/manuscripts/voynich/source/; glyph crops cut from the full-resolution page images, not shipped
+131	DIFF	null pools are built by iterating a Python set of strings (1311_controls_pilot.py) before random draws, so null means and z-scores depend on the unrecorded ...
+132	MATCH	
+133	NEEDS-INPUT	missing input not in the kit: var/r130/crops_r130.pkl
+134	MATCH	writes its results to results77b/
+135	MATCH	
+136	NEEDS-INPUT	missing input not in the kit: python module fitz
+137	NEEDS-INPUT	missing input not in the kit: library/manuscripts/voynich/source/0003-f1r.jpg
+138	MATCH	
+139	MATCH	
+140	MATCH	
+141	MATCH	1412 arm 3 needs the full-resolution sheet images (not shipped); the controls are re-run
+142	NEEDS-INPUT	missing input not in the kit: data11/raw/UD_English-EWT/en_ewt-ud-train.conllu (listed in kit_tools/inputs.tsv: mirror)
+143	MATCH	
+144	NEEDS-INPUT	missing input not in the kit: data15/corpora/korean_bible__syllable.json (listed in kit_tools/inputs.tsv: build:python3 scripts15/150_fetch.py && python3 ...
+145	NEEDS-INPUT	missing input not in the kit: data11/raw/UD_Latin-PROIEL/la_proiel-ud-train.conllu (listed in kit_tools/inputs.tsv: mirror)
+146	NEEDS-INPUT	missing input not in the kit: library/manuscripts/voynich/source/0206-f116v.jpg; full-resolution f116v page image, not shipped
+147	NEEDS-INPUT	missing input not in the kit: library/manuscripts/voynich/source/0114-f57v.jpg
+148	NEEDS-INPUT	missing input not in the kit: data11/raw/UD_Latin-PROIEL/la_proiel-ud-train.conllu (listed in kit_tools/inputs.tsv: mirror)
+149	MATCH	
+150	MATCH	
+151	NEEDS-INPUT	missing input not in the kit: data11/raw/UD_Latin-PROIEL/la_proiel-ud-train.conllu (listed in kit_tools/inputs.tsv: mirror)
+152	NEEDS-INPUT	missing input not in the kit: var/r152/catmus_diplomatic_14_15c.jsonl
+153	NEEDS-INPUT	missing input not in the kit: var/r153/Zurich_Rh15_1375.jpg, var/r152/catmus_diplomatic_14_15c.jsonl; dated-hand page images and caches, not shipped
+154	DIFF	Known non-reproducible: the script uses Python's salted built-in hash(), so simulator values change from run to run (see ...
+155	NEEDS-INPUT	missing input not in the kit: library/manuscripts/voynich/source/0161-f88r.jpg
+156	NEEDS-INPUT	declared in rounds.json (not rerun after the declaration): data63/units63.json; genre-control units built from mirror-only inputs (see ...
+157	DIFF	Known non-reproducible: the script uses Python's salted built-in hash(), so simulator values change from run to run (see ...
+158	MATCH	
+159	NEEDS-INPUT	declared in rounds.json (not rerun after the declaration): data63/units63.json; genre-control units built from mirror-only inputs (see ...
+160a	NEEDS-INPUT	missing input not in the kit: library/manuscripts/voynich/source/; full-resolution page images, not shipped
+160b	TIMEOUT	timeout after 5400 s in: python3 scripts160b/1601_r102_calibration.py
+160c	SKIPPED	needs the private workshop image library (library/manuscripts/voynich/r28/manifest.json and crops); the labels themselves are published in ...
+161	NEEDS-INPUT	declared in rounds.json (not rerun after the declaration): data63/units63.json; imports round 156, which needs data63/units63.json
+162	MATCH	
+163	TIMEOUT	timeout after 10800 s in: python3 scripts163/1631_proposal_v.py controls
+164	ERROR	fetches public texts (Gutenberg, archive.org, it.wikisource) at run time; needs network, and the fetched pages may have changed; exit != 0: python3 ...
+165	NEEDS-INPUT	missing input not in the kit: data15/corpora/arabic_quran.json (listed in kit_tools/inputs.tsv: build:python3 scripts15/150_fetch.py && python3 ...
+166	NEEDS-INPUT	missing input not in the kit: python module fitz
+167	DIFF	not yet investigated
+168	TIMEOUT	about 30 to 35 min on an idle machine; did not finish within 5400 s on the loaded machine; the rerun was stopped when the run was wound down
+171	MATCH	
+172	NEEDS-INPUT	declared in rounds.json (not rerun after the declaration): data63/units63.json; imports round 159, which needs data63/units63.json
+aa	SKIPPED	no runnable numbered scripts
+ae	SKIPPED	no runnable numbered scripts
+ae2	SKIPPED	no runnable numbered scripts
+ae3	SKIPPED	no runnable numbered scripts
+ae4	SKIPPED	no runnable numbered scripts
+ae5	SKIPPED	no runnable numbered scripts
+ae6	SKIPPED	no runnable numbered scripts
+z	SKIPPED	no runnable numbered scripts

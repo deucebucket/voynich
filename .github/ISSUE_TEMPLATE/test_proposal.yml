@@ -1,0 +1,41 @@
+name: Test proposal
+description: Propose a new statistical test (becomes a contributed round c<NNN> if accepted)
+title: "[Test proposal] "
+labels: ["test-proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read docs/METHOD_RULES.md and check rounds/INDEX.md and research/hypotheses/convergence.md first.
+        Proposals of translations, readings or meanings are not accepted as findings; propose a test that would fail if the idea were wrong.
+  - type: textarea
+    id: question
+    attributes: {label: Question, description: "The hypothesis in your own words, exactly as it should be tested."}
+    validations: {required: true}
+  - type: textarea
+    id: prior
+    attributes: {label: Prior rounds, description: "Which existing rounds touch this, and why this is not a rerun."}
+  - type: textarea
+    id: statistic
+    attributes: {label: Statistic and data, description: "What is measured, on which corpus/pages/units."}
+    validations: {required: true}
+  - type: textarea
+    id: controls
+    attributes: {label: Controls and positive control, description: "Standard controls; what is planted to show the test can detect the effect, and at what strength."}
+    validations: {required: true}
+  - type: textarea
+    id: outcomes
+    attributes: {label: Expected outcomes, description: "What result would support, what would reject, what would be uninterpretable."}
+    validations: {required: true}
+  - type: textarea
+    id: size
+    attributes: {label: Sample size and null, description: "Rough power reasoning; shuffle scheme; seeds (>= 200 for the main statistic)."}
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Method rules
+      options:
+        - label: I will write and merge a preregistration before running the Voynich evaluation.
+          required: true
+        - label: The proposal makes no decipherment, translation or meaning claim.
+          required: true

@@ -1,0 +1,474 @@
+{
+  "generated_at": "2026-11-24 06:19:44",
+  "verdict": "NOT_SINGLE_ADDITIVE_STROKE_FALSIFIED",
+  "nc_baseline_iou_mean": 0.2175,
+  "nc_baseline_iou_p95": 0.3229,
+  "track_a_real_crops": {
+    "pooled_all_hands": {
+      "label": "crops_pooled",
+      "skel_lengths": {
+        "k": 243,
+        "t": 287,
+        "f": 207,
+        "p": 394
+      },
+      "ink_areas": {
+        "k": 2401,
+        "t": 2733,
+        "f": 1809,
+        "p": 2345
+      },
+      "order_k_lt_t_skel": true,
+      "order_f_lt_p_skel": true,
+      "order_k_lt_t_area": true,
+      "order_f_lt_p_area": true,
+      "primary_pf_vs_tk": {
+        "contain_k_in_t": 0.9342,
+        "contain_f_in_p": 0.8696,
+        "diff_len_tk": 50,
+        "diff_len_pf": 153,
+        "iou_diff": 0.233,
+        "soft_f1_diff": 0.4441,
+        "ori_cos_diff": 0.4797,
+        "p_vs_nc": 0.31683
+      },
+      "transposed_pt_vs_fk": {
+        "contain_k_in_f": 0.6132,
+        "contain_t_in_p": 0.7247,
+        "diff_len_fk": 63,
+        "diff_len_pt": 129,
+        "iou_diff": 0.1608,
+        "soft_f1_diff": 0.3274,
+        "ori_cos_diff": 0.2223,
+        "p_vs_nc": 0.90099
+      },
+      "n_crops": {
+        "k": 75,
+        "t": 75,
+        "f": 31,
+        "p": 75
+      }
+    },
+    "hand1": {
+      "label": "crops_hand1",
+      "skel_lengths": {
+        "k": 369,
+        "t": 439,
+        "f": 392,
+        "p": 560
+      },
+      "ink_areas": {
+        "k": 3052,
+        "t": 3643,
+        "f": 3052,
+        "p": 2823
+      },
+      "order_k_lt_t_skel": true,
+      "order_f_lt_p_skel": true,
+      "order_k_lt_t_area": true,
+      "order_f_lt_p_area": false,
+      "primary_pf_vs_tk": {
+        "contain_k_in_t": 0.9133,
+        "contain_f_in_p": 0.6556,
+        "diff_len_tk": 105,
+        "diff_len_pf": 302,
+        "iou_diff": 0.1667,
+        "soft_f1_diff": 0.3345,
+        "ori_cos_diff": 0.2974,
+        "p_vs_nc": 0.85149
+      },
+      "transposed_pt_vs_fk": {
+        "contain_k_in_f": 0.5122,
+        "contain_t_in_p": 0.6743,
+        "diff_len_fk": 231,
+        "diff_len_pt": 175,
+        "iou_diff": 0.0982,
+        "soft_f1_diff": 0.1734,
+        "ori_cos_diff": 0.1118,
+        "p_vs_nc": 1.0
+      },
+      "n_crops": {
+        "k": 20,
+        "t": 20,
+        "f": 8,
+        "p": 33
+      },
+      "adequate_n": true
+    },
+    "hand2": {
+      "label": "crops_hand2",
+      "skel_lengths": {
+        "k": 225,
+        "t": 359,
+        "f": 330,
+        "p": 406
+      },
+      "ink_areas": {
+        "k": 1697,
+        "t": 3083,
+        "f": 2016,
+        "p": 3433
+      },
+      "order_k_lt_t_skel": true,
+      "order_f_lt_p_skel": true,
+      "order_k_lt_t_area": true,
+      "order_f_lt_p_area": true,
+      "primary_pf_vs_tk": {
+        "contain_k_in_t": 0.8267,
+        "contain_f_in_p": 0.5576,
+        "diff_len_tk": 147,
+        "diff_len_pf": 214,
+        "iou_diff": 0.2254,
+        "soft_f1_diff": 0.4344,
+        "ori_cos_diff": 0.3851,
+        "p_vs_nc": 0.39604
+      },
+      "transposed_pt_vs_fk": {
+        "contain_k_in_f": 0.5378,
+        "contain_t_in_p": 0.7827,
+        "diff_len_fk": 210,
+        "diff_len_pt": 128,
+        "iou_diff": 0.2062,
+        "soft_f1_diff": 0.4078,
+        "ori_cos_diff": 0.3217,
+        "p_vs_nc": 0.51485
+      },
+      "n_crops": {
+        "k": 19,
+        "t": 17,
+        "f": 19,
+        "p": 31
+      },
+      "adequate_n": true
+    },
+    "hand3": {
+      "label": "crops_hand3",
+      "skel_lengths": {
+        "k": 391,
+        "t": 407,
+        "f": 323,
+        "p": 346
+      },
+      "ink_areas": {
+        "k": 1993,
+        "t": 2786,
+        "f": 2104,
+        "p": 2253
+      },
+      "order_k_lt_t_skel": true,
+      "order_f_lt_p_skel": true,
+      "order_k_lt_t_area": true,
+      "order_f_lt_p_area": true,
+      "primary_pf_vs_tk": {
+        "contain_k_in_t": 0.4041,
+        "contain_f_in_p": 0.6099,
+        "diff_len_tk": 220,
+        "diff_len_pf": 121,
+        "iou_diff": 0.1835,
+        "soft_f1_diff": 0.3894,
+        "ori_cos_diff": 0.3052,
+        "p_vs_nc": 0.71287
+      },
+      "transposed_pt_vs_fk": {
+        "contain_k_in_f": 0.3811,
+        "contain_t_in_p": 0.6388,
+        "diff_len_fk": 181,
+        "diff_len_pt": 117,
+        "iou_diff": 0.1285,
+        "soft_f1_diff": 0.2407,
+        "ori_cos_diff": 0.2343,
+        "p_vs_nc": 0.9703
+      },
+      "n_crops": {
+        "k": 19,
+        "t": 20,
+        "f": 3,
+        "p": 9
+      },
+      "adequate_n": false
+    },
+    "hand5": {
+      "label": "crops_hand5",
+      "skel_lengths": {
+        "k": 278,
+        "t": 224,
+        "f": 340,
+        "p": 1064
+      },
+      "ink_areas": {
+        "k": 1836,
+        "t": 1372,
+        "f": 3066,
+        "p": 9667
+      },
+      "order_k_lt_t_skel": false,
+      "order_f_lt_p_skel": true,
+      "order_k_lt_t_area": false,
+      "order_f_lt_p_area": true,
+      "primary_pf_vs_tk": {
+        "contain_k_in_t": 0.5144,
+        "contain_f_in_p": 0.5941,
+        "diff_len_tk": 94,
+        "diff_len_pf": 810,
+        "iou_diff": 0.0836,
+        "soft_f1_diff": 0.2063,
+        "ori_cos_diff": 0.2094,
+        "p_vs_nc": 1.0
+      },
+      "transposed_pt_vs_fk": {
+        "contain_k_in_f": 0.5755,
+        "contain_t_in_p": 0.7366,
+        "diff_len_fk": 203,
+        "diff_len_pt": 874,
+        "iou_diff": 0.1257,
+        "soft_f1_diff": 0.2522,
+        "ori_cos_diff": 0.2207,
+        "p_vs_nc": 0.9802
+      },
+      "n_crops": {
+        "k": 17,
+        "t": 18,
+        "f": 1,
+        "p": 2
+      },
+      "adequate_n": false
+    }
+  },
+  "track_b_v3_masters": {
+    "VoynichWorkshop": {
+      "label": "VoynichWorkshop",
+      "skel_lengths": {
+        "k": 255,
+        "t": 268,
+        "f": 231,
+        "p": 353
+      },
+      "ink_areas": {
+        "k": 2565,
+        "t": 2596,
+        "f": 1718,
+        "p": 2872
+      },
+      "order_k_lt_t_skel": true,
+      "order_f_lt_p_skel": true,
+      "order_k_lt_t_area": true,
+      "order_f_lt_p_area": true,
+      "primary_pf_vs_tk": {
+        "contain_k_in_t": 0.8902,
+        "contain_f_in_p": 0.697,
+        "diff_len_tk": 46,
+        "diff_len_pf": 187,
+        "iou_diff": 0.1891,
+        "soft_f1_diff": 0.3167,
+        "ori_cos_diff": 0.4242,
+        "p_vs_nc": 0.64356
+      },
+      "transposed_pt_vs_fk": {
+        "contain_k_in_f": 0.6588,
+        "contain_t_in_p": 0.6903,
+        "diff_len_fk": 67,
+        "diff_len_pt": 158,
+        "iou_diff": 0.1433,
+        "soft_f1_diff": 0.2756,
+        "ori_cos_diff": 0.2382,
+        "p_vs_nc": 0.9505
+      }
+    },
+    "VoynichWorkshop-Hand1": {
+      "label": "VoynichWorkshop-Hand1",
+      "skel_lengths": {
+        "k": 255,
+        "t": 313,
+        "f": 231,
+        "p": 353
+      },
+      "ink_areas": {
+        "k": 2565,
+        "t": 3575,
+        "f": 1718,
+        "p": 2872
+      },
+      "order_k_lt_t_skel": true,
+      "order_f_lt_p_skel": true,
+      "order_k_lt_t_area": true,
+      "order_f_lt_p_area": true,
+      "primary_pf_vs_tk": {
+        "contain_k_in_t": 0.8824,
+        "contain_f_in_p": 0.697,
+        "diff_len_tk": 65,
+        "diff_len_pf": 187,
+        "iou_diff": 0.1229,
+        "soft_f1_diff": 0.2609,
+        "ori_cos_diff": 0.1505,
+        "p_vs_nc": 0.9802
+      },
+      "transposed_pt_vs_fk": {
+        "contain_k_in_f": 0.6588,
+        "contain_t_in_p": 0.6454,
+        "diff_len_fk": 67,
+        "diff_len_pt": 134,
+        "iou_diff": 0.1636,
+        "soft_f1_diff": 0.3582,
+        "ori_cos_diff": 0.3476,
+        "p_vs_nc": 0.88119
+      }
+    },
+    "VoynichWorkshop-Hand2": {
+      "label": "VoynichWorkshop-Hand2",
+      "skel_lengths": {
+        "k": 176,
+        "t": 233,
+        "f": 231,
+        "p": 353
+      },
+      "ink_areas": {
+        "k": 2273,
+        "t": 2628,
+        "f": 1718,
+        "p": 2872
+      },
+      "order_k_lt_t_skel": true,
+      "order_f_lt_p_skel": true,
+      "order_k_lt_t_area": true,
+      "order_f_lt_p_area": true,
+      "primary_pf_vs_tk": {
+        "contain_k_in_t": 0.8466,
+        "contain_f_in_p": 0.697,
+        "diff_len_tk": 81,
+        "diff_len_pf": 187,
+        "iou_diff": 0.1968,
+        "soft_f1_diff": 0.3919,
+        "ori_cos_diff": 0.2126,
+        "p_vs_nc": 0.61386
+      },
+      "transposed_pt_vs_fk": {
+        "contain_k_in_f": 0.6989,
+        "contain_t_in_p": 0.6738,
+        "diff_len_fk": 107,
+        "diff_len_pt": 186,
+        "iou_diff": 0.1934,
+        "soft_f1_diff": 0.3686,
+        "ori_cos_diff": 0.3902,
+        "p_vs_nc": 0.63366
+      }
+    },
+    "VoynichWorkshop-Hand3": {
+      "label": "VoynichWorkshop-Hand3",
+      "skel_lengths": {
+        "k": 200,
+        "t": 283,
+        "f": 231,
+        "p": 353
+      },
+      "ink_areas": {
+        "k": 2282,
+        "t": 2614,
+        "f": 1718,
+        "p": 2872
+      },
+      "order_k_lt_t_skel": true,
+      "order_f_lt_p_skel": true,
+      "order_k_lt_t_area": true,
+      "order_f_lt_p_area": true,
+      "primary_pf_vs_tk": {
+        "contain_k_in_t": 0.84,
+        "contain_f_in_p": 0.697,
+        "diff_len_tk": 112,
+        "diff_len_pf": 187,
+        "iou_diff": 0.2084,
+        "soft_f1_diff": 0.3966,
+        "ori_cos_diff": 0.3571,
+        "p_vs_nc": 0.49505
+      },
+      "transposed_pt_vs_fk": {
+        "contain_k_in_f": 0.64,
+        "contain_t_in_p": 0.6502,
+        "diff_len_fk": 99,
+        "diff_len_pt": 165,
+        "iou_diff": 0.1929,
+        "soft_f1_diff": 0.3908,
+        "ori_cos_diff": 0.4279,
+        "p_vs_nc": 0.63366
+      }
+    },
+    "VoynichWorkshop-Hand4": {
+      "label": "VoynichWorkshop-Hand4",
+      "skel_lengths": {
+        "k": 218,
+        "t": 268,
+        "f": 231,
+        "p": 353
+      },
+      "ink_areas": {
+        "k": 2260,
+        "t": 2596,
+        "f": 1718,
+        "p": 2872
+      },
+      "order_k_lt_t_skel": true,
+      "order_f_lt_p_skel": true,
+      "order_k_lt_t_area": true,
+      "order_f_lt_p_area": true,
+      "primary_pf_vs_tk": {
+        "contain_k_in_t": 0.945,
+        "contain_f_in_p": 0.697,
+        "diff_len_tk": 56,
+        "diff_len_pf": 187,
+        "iou_diff": 0.2362,
+        "soft_f1_diff": 0.4476,
+        "ori_cos_diff": 0.4246,
+        "p_vs_nc": 0.30693
+      },
+      "transposed_pt_vs_fk": {
+        "contain_k_in_f": 0.6697,
+        "contain_t_in_p": 0.6903,
+        "diff_len_fk": 85,
+        "diff_len_pt": 158,
+        "iou_diff": 0.1807,
+        "soft_f1_diff": 0.3539,
+        "ori_cos_diff": 0.3671,
+        "p_vs_nc": 0.72277
+      }
+    },
+    "VoynichWorkshop-Hand5": {
+      "label": "VoynichWorkshop-Hand5",
+      "skel_lengths": {
+        "k": 218,
+        "t": 268,
+        "f": 231,
+        "p": 353
+      },
+      "ink_areas": {
+        "k": 2260,
+        "t": 2596,
+        "f": 1718,
+        "p": 2872
+      },
+      "order_k_lt_t_skel": true,
+      "order_f_lt_p_skel": true,
+      "order_k_lt_t_area": true,
+      "order_f_lt_p_area": true,
+      "primary_pf_vs_tk": {
+        "contain_k_in_t": 0.945,
+        "contain_f_in_p": 0.697,
+        "diff_len_tk": 56,
+        "diff_len_pf": 187,
+        "iou_diff": 0.2362,
+        "soft_f1_diff": 0.4476,
+        "ori_cos_diff": 0.4246,
+        "p_vs_nc": 0.30693
+      },
+      "transposed_pt_vs_fk": {
+        "contain_k_in_f": 0.6697,
+        "contain_t_in_p": 0.6903,
+        "diff_len_fk": 85,
+        "diff_len_pt": 158,
+        "iou_diff": 0.1807,
+        "soft_f1_diff": 0.3539,
+        "ori_cos_diff": 0.3671,
+        "p_vs_nc": 0.72277
+      }
+    }
+  },
+  "elapsed_sec": 3.24
+}

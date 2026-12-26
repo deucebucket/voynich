@@ -1,0 +1,35 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "tone-tag-markup-layer"
+title: "A private markup layer of tone tags (joke, irony, aside, deadpan, instruction) like the /s chat tell, invented by a small group and forgotten"
+family: "layout-markup"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+  - "[project hypothesis, see Research Questions in the ledger]"
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "docs/ideas/2026-11-18-tone-tags-markup-layer.md"
+issues: [81]
+predictions:
+  - "Candidate tag glyphs are independent of the core, agree within a line, depend on section, and act as operators on a whole unit's fitted state"
+simulator: null
+positive_controls:
+  - "Planned: synthetic tone tags in Latin assigned by sentence type"
+nulls:
+  - "Planned: 30+ own-shuffle seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "docs/ideas/2026-11-18-tone-tags-markup-layer.md 'The test (#81)' lists the behavioural signatures."
+  G2:
+    status: "blind"
+    evidence: "Round 52 (scripts52/REPORT52_PUNCTUATION.md; review #298 grade sound): positive control failed and Voynich was not run."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #81."
+  G4:
+    status: "untested"
+    evidence: "No test run. Planned in issue #81."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #81."
+verdict: "Not tested (#81 open). The marker-as-null/split reading is rejected separately; tags acting at line scale are untested. Round 52: blind, not rejected; Voynich was never scored."

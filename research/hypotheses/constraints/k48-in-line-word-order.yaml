@@ -1,0 +1,18 @@
+id: "k48-in-line-word-order"
+code: "K48"
+title: "The transcribed word order carries word-to-word structure inside the line; no tested reordering improves it"
+strength: "consistent"
+kind: "finding"
+statement: "Next-word conditional entropy ratio 0.971 against a within-page word shuffle (z -30, round 21 / round 10 lift tables, round 49); the best every-nth, column-wise and columnar-key orders erase it (0.994 to 0.996). The review's key-recovery check finds a columnar key from Voynich itself in 6 of 6 runs, so the search had power. Together with K42 this places the structure inside the line."
+evidence:
+  - "scripts49/REPORT49_READ_ORDER.md"
+  - "results49/"
+  - "REPORT10_FOUNDATION.md"
+  - "review/REVIEW_69_79.md"
+caveats:
+  - "Round 49's z of -10 to -24 against shuffled and Timm nulls is a regime mismatch (unstructured null), not evidence; the position-preserving null explains 0%. Cite the ratio, not that z."
+  - "Reading direction is not tested (pair statistics cannot tell an order from its reverse)."
+  - "Review 2 constraint C10; a line-composed generator must model within-line word order (it fails C10 otherwise)."
+cells:
+  - {"c": "keyed-read-order-transposition", "r": "contradicts", "why": "A keyed transposition would have to leave this structure improved; every tested order erases it."}
+  - {"c": "rugg-table-grille", "r": "unknown", "why": "A faithful line-composed generator has not been checked for within-line word order (review rank 1 fails C10 unless modelled)."}

@@ -1,0 +1,276 @@
+{
+ "_doc": "Exclusion rules for kit_tools/sync_from_private.py. First match wins. glob is matched against the source path (fnmatch; a trailing / means the whole directory). Withheld files are counted by reason, without names, in kit_tools/excluded_summary.tsv. Data licence exclusions are listed in DATA_LICENSES.md. Exclusions whose globs would name private directories are not stored here: they are read at run time from export_rules.private.json in the maintainer's configuration directory (voynich-export/, next to private-terms.txt) and inserted at the marker row.",
+ "exclude": [
+  {
+   "glob": "results107/driver.pid",
+   "reason": "stray process-id file"
+  },
+  {
+   "glob": "pages/f116v-detail.jpg",
+   "reason": "failed download (an HTML rate-limit error page saved as .jpg)"
+  },
+  {
+   "glob": "AGENTS.md",
+   "reason": "private: agent onboarding notes for the source workspace"
+  },
+  {
+   "glob": "CLAUDE.md",
+   "reason": "private: agent onboarding notes for the source workspace"
+  },
+  {
+   "glob": "CHANGELOG.md",
+   "reason": "private: session history with owner messages; the ledger and reports carry the record"
+  },
+  {
+   "glob": "README.md",
+   "reason": "replaced: the source README quotes the owner; the kit README and docs/PROJECT_STATUS.md (redacted status table) replace it"
+  },
+  {
+   "glob": ".gitignore",
+   "reason": "source workspace config; the kit has its own .gitignore"
+  },
+  {
+   "glob": ".github/",
+   "reason": "source workspace CI config; the kit has its own"
+  },
+  {
+   "private_rules": "inserted here"
+  },
+  {
+   "glob": "docs/HANDOFF*",
+   "reason": "private: agent handoff/session notes"
+  },
+  {
+   "glob": "docs/handoff-*",
+   "reason": "private: agent handoff/session notes"
+  },
+  {
+   "glob": "docs/ideas/",
+   "reason": "private: owner notes and hypotheses in his own words"
+  },
+  {
+   "glob": "docs/infra/",
+   "reason": "private: local infrastructure notes"
+  },
+  {
+   "glob": "docs/kb/",
+   "reason": "private: knowledge-base notes from agent sessions"
+  },
+  {
+   "glob": "docs/leads/",
+   "reason": "private: working notes with owner messages"
+  },
+  {
+   "glob": "docs/tracking/",
+   "reason": "private: issue tracking notes"
+  },
+  {
+   "glob": "docs/workshop-ops/",
+   "reason": "private: deployment notes"
+  },
+  {
+   "glob": "docs/history/",
+   "reason": "out of scope: background essays, not needed to reproduce any test"
+  },
+  {
+   "glob": "docs/review/",
+   "reason": "private: review prompts and dossier exchanges"
+  },
+  {
+   "glob": "docs/VERIFY_CHECKLIST.md",
+   "reason": "private: agent checklist"
+  },
+  {
+   "glob": "docs/ledger/VOYNICH_EVIDENCE_LEDGER.md",
+   "reason": "generated: export of the live sheet; rebuild with the kit's ledger tool"
+  },
+  {
+   "glob": "docs/ledger/VOYNICH_EVIDENCE_LEDGER.xlsx",
+   "reason": "generated: export of the live sheet; rebuild with the kit's ledger tool"
+  },
+  {
+   "glob": "docs/wave6/PREREG_WAVE6_TEST_PROPOSALS.docx",
+   "reason": "binary Word file that cannot be text-verified; the wave-6 reports and scripts carry the content"
+  },
+  {
+   "glob": "docs/wave6/ac_select_run.log",
+   "reason": "run log with local paths"
+  },
+  {
+   "glob": "vendor/",
+   "reason": "out of scope: vendored sources of other projects"
+  },
+  {
+   "glob": "wiki/",
+   "reason": "private: separate wiki repository"
+  },
+  {
+   "glob": "workshop/",
+   "reason": "the manuscript workshop is published as its own repository (deucebucket/manuscript-workshop)"
+  },
+  {
+   "glob": "library/",
+   "reason": "private: workshop data"
+  },
+  {
+   "glob": "var/",
+   "reason": "private: local working files"
+  },
+  {
+   "glob": "tools/kb/",
+   "reason": "private: knowledge-base tooling for agent sessions"
+  },
+  {
+   "glob": "tools/ledger/",
+   "reason": "adapted: the kit's ledger generator lives in ledger_tool/ (builds from this repo, no private cache or uploader)"
+  },
+  {
+   "glob": "*__pycache__/*",
+   "reason": "build artefact"
+  },
+  {
+   "glob": "*.pyc",
+   "reason": "build artefact"
+  },
+  {
+   "glob": "data/bede*.html",
+   "reason": "licence: The Latin Library states no licence; fetched by kit_tools/inputs.py and checked against the source sha256"
+  },
+  {
+   "glob": "data/bede_words.json",
+   "reason": "licence unclear (derived from The Latin Library pages); rebuilt by `make data`"
+  },
+  {
+   "glob": "data/corpora2.json",
+   "reason": "licence unclear (contains Latin Library-derived tokens); rebuilt by `make data` (scripts2/10_build_corpora2.py)"
+  },
+  {
+   "glob": "data10/full_texts10.json",
+   "reason": "licence unclear (Latin Library and Wikisource CC BY-SA derived text); rebuilt by `make data` (scripts10/01_build_corpora10.py)"
+  },
+  {
+   "glob": "data10/raw/latinlibrary_caesar/",
+   "reason": "licence: The Latin Library states no licence; fetched by scripts10/fetch_raw10.py"
+  },
+  {
+   "glob": "data10/raw/wikisource_decameron/",
+   "reason": "raw Wikisource pages (CC BY-SA); fetched by scripts10/fetch_raw10.py"
+  },
+  {
+   "glob": "data20/genres20.json",
+   "reason": "licence unclear (Wikisource CC BY-SA and Latin Library derived text); rebuilt by scripts20/10_build_genres.py"
+  },
+  {
+   "glob": "data38/celsus_tokens.json",
+   "reason": "licence unclear (LacusCurtius page status unconfirmed); rebuilt by scripts38/381_build_celsus.py"
+  },
+  {
+   "glob": "data31/merchant_marks/index.json",
+   "reason": "licence unclear: one field copies text from an unlicensed third-party PDF"
+  },
+  {
+   "glob": "data101/notarial_signs_1350_1450/svg/notarial_heidelberg_*",
+   "reason": "licence unconfirmed for the Heidelberg charter images these trace"
+  },
+  {
+   "glob": "results153/*.png",
+   "reason": "licence: cut from e-codices images (per-library terms, often non-commercial)"
+  },
+  {
+   "glob": "results22/rohonc/*",
+   "reason": "licence unknown: image source not recorded"
+  },
+  {
+   "glob": "*.pt",
+   "reason": "binary pickle (model weights): cannot be text-verified and runs code when loaded"
+  },
+  {
+   "glob": "*.pkl",
+   "reason": "binary pickle: cannot be text-verified and runs code when loaded"
+  },
+  {
+   "glob": "pages/yale.json",
+   "reason": "failed download stub"
+  },
+  {
+   "glob": "pages/manifest.json",
+   "reason": "failed download stub"
+  },
+  {
+   "glob": "tools/check_portable.py",
+   "reason": "private: portability checker of the working repository; its patterns name the private workspace (the kit's checks are in kit_tools/)"
+  },
+  {
+   "glob": "tools/test_check_portable.py",
+   "reason": "private: portability checker of the working repository; its patterns name the private workspace (the kit's checks are in kit_tools/)"
+  },
+  {
+   "glob": "tools/workshop_export/*",
+   "reason": "private: export tooling for the separate workshop repository"
+  },
+  {
+   "glob": "docs/ledger/raw_manifest.tsv",
+   "reason": "generated: index of the live sheet's raw files by storage id; rebuild with the kit's ledger tool"
+  },
+  {
+   "glob": "results_fontqa/specimen/specimen_v4.pdf",
+   "reason": "binary PDF whose compressed streams cannot be text-verified; the specimen sheets ship as images"
+  },
+  {
+   "glob": "results_fontqa/v5/specimen/specimen_v5.pdf",
+   "reason": "binary PDF whose compressed streams cannot be text-verified; the specimen sheets ship as images"
+  },
+  {
+   "glob": "results_fontqa/v6/specimen/specimen_v6.pdf",
+   "reason": "binary PDF whose compressed streams cannot be text-verified; the specimen sheets ship as images"
+  },
+  {
+   "glob": "results102/work/log_C.txt",
+   "reason": "run log with local paths"
+  },
+  {
+   "glob": "results107/preaddendum/run_tuneA.txt",
+   "reason": "run log with local paths"
+  },
+  {
+   "glob": "results73/run732_log.txt",
+   "reason": "run log with local paths"
+  },
+  {
+   "glob": "results92/log_923.txt",
+   "reason": "run log with local paths"
+  }
+ ],
+ "manifest_rules": [
+  {
+   "manifest": "data156/exemplars/manifest.csv",
+   "path_template": "data156/exemplars/{lineage}/{exemplar_id}.png",
+   "field": "licence",
+   "allow_regex": "(?i)(public domain mark|cc0|by-nc/4\\.0|cc by-nc 4\\.0|free of known copyright)",
+   "deny_regex": "(?i)(yale digital collections|not stated|commons)",
+   "reason": "licence unverified for this source (see DATA_LICENSES.md); re-fetch from iiif_region_url in data156/exemplars/manifest.csv"
+  }
+ ],
+ "echo_allow": [
+  {
+   "path": "docs/ledger/research_questions.tsv",
+   "reason": "reviewed: neutral ledger research questions; the shared word sequences are paraphrases of the test design, not quotations"
+  },
+  {
+   "path": "data101/cipher_alphabets_1379_1450/symbollab_set.json",
+   "reason": "reviewed: the shared word sequences are a cipher-sign label from Meister 1906 (a key-3 cipher letter), not an owner quotation"
+  },
+  {
+   "path": "data32/planetary_zodiac/index.json",
+   "reason": "reviewed: the shared word sequences are file paths of symbol images (also listed in results99/refs.json, whose local path prefix was removed), not an owner quotation"
+  },
+  {
+   "path": "data99/alchemical_dated/symbollab_set_later.json",
+   "reason": "reviewed: the shared word sequences are file paths of symbol images (also listed in results99/refs.json, whose local path prefix was removed), not an owner quotation"
+  },
+  {
+   "path": "data99/alchemical_dated/symbollab_set_pre1450.json",
+   "reason": "reviewed: the shared word sequences are file paths of symbol images (also listed in results99/refs.json, whose local path prefix was removed), not an owner quotation"
+  }
+ ]
+}

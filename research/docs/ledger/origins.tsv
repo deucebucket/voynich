@@ -1,0 +1,5 @@
+# Evidence Ledger "Origin" overrides (read by tools/ledger/build.py). Default for every row is "project round".
+# origin: project round | external replication | community contribution
+# Community rows normally come from contrib/<id>/ledger_rows.tsv (see tools/ledger/build.py load_contrib) and are
+# labelled automatically; list a row here only to relabel an existing Evidence Ledger row.
+row_id	origin

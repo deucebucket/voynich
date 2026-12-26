@@ -1,0 +1,33 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "latin-scribal-abbreviation"
+title: "Medieval Latin abbreviation (suspension, contraction, tironian marks), possibly under a substitution layer"
+family: "shorthand-abbreviation"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "docs/ideas/2026-11-18-conceptual-feature-language.md (cites #42, #76)"
+issues: [42]
+predictions:
+  - "Abbreviating Bede shifts word length and H2 in the direction and size predicted by the abbreviation rate, and the lift battery moves toward Voynich"
+simulator: "scripts37/sim37.py::f2 (F2 abbreviation of Pliny: abbr_light, abbr_heavy, abbr_gb); scripts47/sim47.py margin-abbreviation rule E; scripts53/sim53.py LG_abbr (line grammar); scripts54/sim54.py W_abbrLat, W_abbrIt (word sources)"
+positive_controls:
+  - "Planned: abbreviation of Bede at known rates detected by the statistics"
+nulls:
+  - "Planned: 30+ own-shuffle seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "Issue #42 'What to do' and positive-control criterion."
+  G2:
+    status: "untested"
+    evidence: "No test run. Planned in issue #42."
+  G3:
+    status: "separable"
+    evidence: "Round 37 (scripts37/REPORT37_SIMULATORS.md): held-out seeds of 22 simulator settings in five families are classified to the right family 95.5% of the time (63/66; leave-one-setting-out 0.85) on the 23-metric fingerprint, with the planted-target positive control passing. Round 47 (scripts47/REPORT47_LINE_HYBRIDS.md): 16 hybrids with line rules plus the four round-37 bases, held-out family accuracy 1.00, line-rule accuracy 1.00. Narrow: F2 heavy Latin abbreviation of Pliny (prefix/ending signs, contraction, suspension) is separable as built. Fit: abbr_heavy reproduces 8 of 23 (vocabulary, h1) and no line metric; margin abbreviation added does not help (abbr_heavy_E 7). Round 47 Part A: the Voynich line-final -m/-g class is not tied to space (image gap within-page z -1.58, text fullness z +1.36, power control 81.5%) and line-final m words are not shortened forms of mid-line words (partner rate 0.84 vs 0.90 mid-line)."
+  G4:
+    status: "rejected"
+    evidence: "Not tested with real abbreviation rules. scripts15b/REPORT15b_WORLD_LANGUAGES.md: the abbreviation, vowel-dropping and verbose transforms applied to the pooled languages hurt on average (mean D by transform: edge markers 1.67, alphagram 1.88, none 2.07, Naibbe-style 2.30, verbose 2.58) and no abbreviation transform puts a language under tau; transforms are single seeded instances. Round 152 (scripts152/REPORT152_PROPOSAL_I_MEDIEVAL_SHORTHAND.md, Wave-4 Proposal I; narrow: as a direct model of the Voynich text): 0 of 4 real abbreviated 14th-15th century corpora (59.0% abbreviated Latin treatises, 48.8% documents of practice, 48.3% medical treatises, 10.8% diplomatic Italian) pass the joint gate. Real Cappelli/MUFI abbreviation shortens words (wl 6.13 to 3.67-4.09) but pushes h2 up (3.47 to 4.00-4.48 vs Voynich 2.614), raises n_sym99 (41-95 vs 23), leaves 3-slot balance at 0.000-0.270 (vs 0.930) and R107_v2 D at 7.42-7.71."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #42."
+verdict: "Falsified as a direct Voynich model by round 152 on real medieval abbreviation corpora (appended at the end); the earlier text follows. Context: Voynich word length 4.29 vs about 6.1 for Latin (REPORT10_FOUNDATION.md), the gap abbreviation would address. Round 15b: the battery's abbreviation transforms do not move pooled languages toward Voynich on average (single seeded instances); real scribal abbreviation rules were untested at that point (round 152 below tests them). Rounds 37 and 47: a simulated heavy abbreviation of Pliny reproduces 8 of 23 fingerprint metrics (vocabulary) and no line metric; the Voynich line-final -m/-g class is not tied to space and line-final m words are not shortened forms of mid-line words (round 47 Part A), so line-end abbreviation at the margin is not supported. Round 53 (scripts53/REPORT53_LINE_GRAMMAR.md): abbreviated Pliny laid one random chunk per line with the line-grammar rules reproduces 8 of 23 on held-out quires (Zipf and M11 yes, h2 3.72 vs 2.62 and within-line junction strength no), below the grille and self-citation sources. Round 54 (scripts54/REPORT54_WORD_SOURCE.md): as word sources inside round 53's line grammar, abbreviated Pliny reproduces 8 of 23 and abbreviated Italian prose 12 of 23 on held-out quires (Italian closest on type/token, 0.221 vs 0.250, and the only source reproducing line-final enriched words and qo/o positional asymmetry), but both keep h2 far too high (3.5-3.7 vs 2.62). Independent review #298 (review/REVIEW_37_68.md): round 53/54/58 counts of 'metrics reproduced' are void as a ranking (self-ceiling 13 of 23). Raw values stand: abbreviation matches the qo/o twin asymmetry (from the source text) but not h2 or the 15b distance. Round 73 (scripts73/REPORT73_ROOM_GRADIENT.md, #290, not certified): line-final m/g shows a weak room gradient in line-box images (OR 1.51 per third, Holm 0.004, 90 pages) and none in text fullness over all pages (OR 1.04, CI 0.92-1.18); a reflowing scribe that abbreviates only when the next word does not fit, calibrated to the m/g rate, gives a far steeper gradient (OR 3.7) and none of the quire-half split (0.004 vs 0.098) or page clustering, so margin abbreviation does not produce the line-end class. Round 74 (scripts74/REPORT74_BOUNDARY_CORES_CARVING.md, #291): none of 12 abbreviation settings reaches Voynich's one-glyph boundary F1 0.855 (median 0.375, best 0.776), and F1 separates them from the grille family (AUC 0.99) and the self-citation family (0.93). Round 152 (scripts152/REPORT152_PROPOSAL_I_MEDIEVAL_SHORTHAND.md): SHORTHAND_FALSIFIED_AS_DIRECT_VOYNICH_MODEL; real abbreviation moves h2 away from Voynich (4.00-4.48 vs 2.614) and leaves 3-slot balance collapsed. Narrow: a line-bounded source with a closed final-sign class is not what was tested."

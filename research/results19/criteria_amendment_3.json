@@ -1,0 +1,9 @@
+{
+ "amendment": 3,
+ "date": "2026-11-18",
+ "made_before_any_voynich_number_for_test_2": true,
+ "what": "PC2c template construction detail: the frame drifts. Before each line, every frame position is replaced by a fresh word with probability 0.15 (cumulative-chant style: frame stable across neighbouring lines, changing slowly over distance). A line takes frame[k] with probability f at index k, otherwise a fresh word. PC2c_static (informational, no pass/fail): page-wide frame without drift, expected S1 detected and S2 not (alignment without locality).",
+ "why": "criteria.json fixed 'a frame per page' but a page-wide constant frame makes the locality statistic S2 equal 1 by construction, so it could not serve as the positive control for the two-part rule. The drift is the cumulative-song property (Twelve Days, The House That Jack Built) in the owner's model. Thresholds unchanged.",
+ "line_end_definition": "line-final token = last token of each line group (structural); the count of tokens where this differs from the lf flag is reported",
+ "paragraph_final_definition": "token before the next pi flag or page end"
+}

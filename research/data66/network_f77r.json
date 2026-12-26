@@ -1,0 +1,471 @@
+{
+ "page": "f77r",
+ "image": "0139-f77r.jpg",
+ "by": "pass1-A",
+ "nodes": [
+  {
+   "id": "N1",
+   "type": "outlet",
+   "point": [
+    0.162,
+    0.098
+   ],
+   "note": "open mouth at left end of long pipe, blue stream falls past figure into tub"
+  },
+  {
+   "id": "N2",
+   "type": "outlet",
+   "point": [
+    0.256,
+    0.101
+   ],
+   "note": "spout; faint streaks below"
+  },
+  {
+   "id": "N3",
+   "type": "outlet",
+   "point": [
+    0.366,
+    0.092
+   ],
+   "note": "spout; blue stream falls to y 0.15 then dots"
+  },
+  {
+   "id": "N4",
+   "type": "outlet",
+   "point": [
+    0.482,
+    0.085
+   ],
+   "note": "spout, nothing issues"
+  },
+  {
+   "id": "N5",
+   "type": "outlet",
+   "point": [
+    0.58,
+    0.098
+   ],
+   "note": "spout over small red/blue object (no figure)"
+  },
+  {
+   "id": "N6",
+   "type": "outlet",
+   "point": [
+    0.685,
+    0.123
+   ],
+   "note": "spout; dotted stream falls to y 0.185"
+  },
+  {
+   "id": "N7",
+   "type": "outlet",
+   "point": [
+    0.782,
+    0.142
+   ],
+   "note": "open mouth at right end, blue stream falls into tub"
+  },
+  {
+   "id": "N8",
+   "type": "vessel",
+   "box": [
+    0.105,
+    0.16,
+    0.155,
+    0.19
+   ],
+   "note": "tub with blue streak running down below"
+  },
+  {
+   "id": "N9",
+   "type": "vessel",
+   "box": [
+    0.775,
+    0.2,
+    0.84,
+    0.236
+   ]
+  },
+  {
+   "id": "N10",
+   "type": "outlet",
+   "point": [
+    0.795,
+    0.255
+   ],
+   "note": "wavy lines issue below tub, end in dots near y 0.35"
+  },
+  {
+   "id": "N11",
+   "type": "vessel",
+   "box": [
+    0.09,
+    0.46,
+    0.22,
+    0.575
+   ],
+   "note": "large tub/goblet; yellow tube loop attached on right"
+  },
+  {
+   "id": "N12",
+   "type": "outlet",
+   "point": [
+    0.31,
+    0.427
+   ],
+   "note": "ring mouth, blue spray"
+  },
+  {
+   "id": "N13",
+   "type": "outlet",
+   "point": [
+    0.318,
+    0.484
+   ],
+   "note": "ring mouth, blue spray"
+  },
+  {
+   "id": "N14",
+   "type": "vessel",
+   "box": [
+    0.1,
+    0.61,
+    0.2,
+    0.67
+   ],
+   "note": "blue-filled cup/tub"
+  },
+  {
+   "id": "N15",
+   "type": "vessel",
+   "box": [
+    0.19,
+    0.66,
+    0.27,
+    0.725
+   ],
+   "note": "scaly shell with blue edge, no figure"
+  },
+  {
+   "id": "N16",
+   "type": "outlet",
+   "point": [
+    0.215,
+    0.733
+   ],
+   "note": "wavy lines/drops issue below shell down to y 0.82"
+  }
+ ],
+ "edges": [
+  {
+   "a": "N1",
+   "b": "N2",
+   "pa": [
+    0.168,
+    0.094
+   ],
+   "pb": [
+    0.256,
+    0.08
+   ],
+   "kind": "pipe",
+   "rule": "none",
+   "from": null,
+   "note": "olive pipe segment; direction by attachment-point heights only"
+  },
+  {
+   "a": "N2",
+   "b": "N3",
+   "pa": [
+    0.256,
+    0.08
+   ],
+   "pb": [
+    0.366,
+    0.079
+   ],
+   "kind": "pipe",
+   "rule": "none",
+   "from": null,
+   "note": "olive pipe segment; direction by attachment-point heights only"
+  },
+  {
+   "a": "N3",
+   "b": "N4",
+   "pa": [
+    0.366,
+    0.079
+   ],
+   "pb": [
+    0.482,
+    0.075
+   ],
+   "kind": "pipe",
+   "rule": "none",
+   "from": null,
+   "note": "olive pipe segment; direction by attachment-point heights only"
+  },
+  {
+   "a": "N4",
+   "b": "N5",
+   "pa": [
+    0.482,
+    0.075
+   ],
+   "pb": [
+    0.58,
+    0.076
+   ],
+   "kind": "pipe",
+   "rule": "none",
+   "from": null,
+   "note": "olive pipe segment; direction by attachment-point heights only"
+  },
+  {
+   "a": "N5",
+   "b": "N6",
+   "pa": [
+    0.58,
+    0.076
+   ],
+   "pb": [
+    0.685,
+    0.11
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N5",
+   "note": "olive pipe segment; direction by attachment-point heights only"
+  },
+  {
+   "a": "N6",
+   "b": "N7",
+   "pa": [
+    0.685,
+    0.11
+   ],
+   "pb": [
+    0.775,
+    0.134
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N6",
+   "note": "olive pipe segment; direction by attachment-point heights only"
+  },
+  {
+   "a": "N1",
+   "b": "N8",
+   "pa": [
+    0.16,
+    0.105
+   ],
+   "pb": [
+    0.13,
+    0.16
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N1"
+  },
+  {
+   "a": "N8",
+   "b": "N11",
+   "pa": [
+    0.135,
+    0.19
+   ],
+   "pb": [
+    0.115,
+    0.46
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N8",
+   "note": "blue streak from tub bottom running down left column; end at C is interpretation"
+  },
+  {
+   "a": "N7",
+   "b": "N9",
+   "pa": [
+    0.78,
+    0.15
+   ],
+   "pb": [
+    0.8,
+    0.205
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N7"
+  },
+  {
+   "a": "N9",
+   "b": "N10",
+   "pa": [
+    0.8,
+    0.236
+   ],
+   "pb": [
+    0.795,
+    0.255
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N9"
+  },
+  {
+   "a": "N11",
+   "b": "N12",
+   "pa": [
+    0.17,
+    0.47
+   ],
+   "pb": [
+    0.31,
+    0.427
+   ],
+   "kind": "pipe",
+   "rule": "cue",
+   "from": "N11",
+   "note": "yellow tube loop; spray issues at ring end so flow is toward it"
+  },
+  {
+   "a": "N11",
+   "b": "N13",
+   "pa": [
+    0.17,
+    0.475
+   ],
+   "pb": [
+    0.318,
+    0.484
+   ],
+   "kind": "pipe",
+   "rule": "cue",
+   "from": "N11"
+  },
+  {
+   "a": "N11",
+   "b": "N14",
+   "pa": [
+    0.095,
+    0.575
+   ],
+   "pb": [
+    0.1,
+    0.62
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N11",
+   "note": "band below tub stem to D tub; interpretation"
+  },
+  {
+   "a": "N14",
+   "b": "N15",
+   "pa": [
+    0.165,
+    0.66
+   ],
+   "pb": [
+    0.195,
+    0.7
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N14"
+  },
+  {
+   "a": "N15",
+   "b": "N16",
+   "pa": [
+    0.215,
+    0.722
+   ],
+   "pb": [
+    0.215,
+    0.733
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N15"
+  }
+ ],
+ "figures": [
+  {
+   "id": "F1",
+   "box": [
+    0.09,
+    0.087,
+    0.15,
+    0.16
+   ],
+   "head": [
+    0.127,
+    0.102
+   ],
+   "body": [
+    0.127,
+    0.128
+   ],
+   "node": "N8"
+  },
+  {
+   "id": "F2",
+   "box": [
+    0.771,
+    0.126,
+    0.847,
+    0.228
+   ],
+   "head": [
+    0.823,
+    0.142
+   ],
+   "body": [
+    0.823,
+    0.178
+   ],
+   "node": "N9"
+  },
+  {
+   "id": "F3",
+   "box": [
+    0.098,
+    0.416,
+    0.194,
+    0.507
+   ],
+   "head": [
+    0.151,
+    0.429
+   ],
+   "body": [
+    0.151,
+    0.461
+   ],
+   "node": "N11"
+  },
+  {
+   "id": "F4",
+   "box": [
+    0.08,
+    0.583,
+    0.155,
+    0.667
+   ],
+   "head": [
+    0.134,
+    0.596
+   ],
+   "body": [
+    0.134,
+    0.625
+   ],
+   "node": "N14"
+  }
+ ],
+ "notes": "Pipe-chain direction between spouts uses attachment heights only (outlet cues ignored when both ends are openings). Not recorded: small red/blue object under spout N5 (no figure), two scalloped open ends at far left near x 0.05 y 0.55 and 0.59 (unclear pipe ends), faint wing streaks beside the blue streak."
+}

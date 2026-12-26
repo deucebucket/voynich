@@ -1,0 +1,1375 @@
+{
+ "issue": 160,
+ "built_by": "scripts24/240_later_writings.py",
+ "fetched": "2026-11-21",
+ "note": "Data only. Entries come from the cited sources, not from re-reading the images. 'in_eva_transcription' = the writing itself is known to be (partly) in data/eva_words.jsonl; False = not transcribed or not separable.",
+ "sources": {
+  "voynich_nu_writing": "https://voynich.nu/writing.html",
+  "wikipedia": "https://en.wikipedia.org/wiki/Voynich_manuscript",
+  "tiltman_1967": "https://apps.dtic.mil/sti/pdfs/ADA070618.pdf",
+  "stolfi_f116v": "https://ic.unicamp.br/~stolfi/voynich/Notes/040/html/f116v.htm",
+  "voynich_ninja_forum_speculation": "https://www.voynich.ninja/printthread.php?tid=5123"
+ },
+ "counts_by_type": {
+  "zodiac_month_name": 12,
+  "marginalia_paragraph": 1,
+  "marginalia_line": 2,
+  "marginal_drawings": 1,
+  "ownership_mark": 1,
+  "margin_letters": 1,
+  "character_table": 1,
+  "margin_marks": 2,
+  "margin_words": 1,
+  "marginalia_words": 1,
+  "scribble": 2,
+  "symbol": 1,
+  "added_line_other_ink": 1,
+  "note": 1,
+  "single_letter": 2,
+  "pencilled_letter": 6,
+  "colour_annotation": 9,
+  "text_under_paint": 1,
+  "foliation_numbers": 1,
+  "quire_marks": 1,
+  "statement": 1
+ },
+ "n_entries": 49,
+ "entries": [
+  {
+   "id": "month_f70v2",
+   "type": "zodiac_month_name",
+   "page": "f70v2",
+   "position": "central drawing of the Pisces diagram",
+   "script": "Latin script (Romance-language month name)",
+   "published_readings": [
+    {
+     "reading": "mars",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "later hand; no date or writer given by the source (language argued Northern French)",
+   "in_eva_transcription": false,
+   "confidence": "high (existence), medium (reading)",
+   "notes": "Not in the EVA transcription of the zodiac pages (their Voynich-script labels are the transcribed ones). voynich.nu's overview table gives 'decembre' for f73v, its section table 'decebre'. f71r and f70v1 both Aries, f72r1 and f71v both Taurus: as listed by the source."
+  },
+  {
+   "id": "month_f70v1",
+   "type": "zodiac_month_name",
+   "page": "f70v1",
+   "position": "central drawing of the Aries diagram",
+   "script": "Latin script (Romance-language month name)",
+   "published_readings": [
+    {
+     "reading": "aberil",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "later hand; no date or writer given by the source (language argued Northern French)",
+   "in_eva_transcription": false,
+   "confidence": "high (existence), medium (reading)",
+   "notes": "Not in the EVA transcription of the zodiac pages (their Voynich-script labels are the transcribed ones). voynich.nu's overview table gives 'decembre' for f73v, its section table 'decebre'. f71r and f70v1 both Aries, f72r1 and f71v both Taurus: as listed by the source."
+  },
+  {
+   "id": "month_f71r",
+   "type": "zodiac_month_name",
+   "page": "f71r",
+   "position": "central drawing of the Aries diagram",
+   "script": "Latin script (Romance-language month name)",
+   "published_readings": [
+    {
+     "reading": "aberil",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "later hand; no date or writer given by the source (language argued Northern French)",
+   "in_eva_transcription": false,
+   "confidence": "high (existence), medium (reading)",
+   "notes": "Not in the EVA transcription of the zodiac pages (their Voynich-script labels are the transcribed ones). voynich.nu's overview table gives 'decembre' for f73v, its section table 'decebre'. f71r and f70v1 both Aries, f72r1 and f71v both Taurus: as listed by the source."
+  },
+  {
+   "id": "month_f71v",
+   "type": "zodiac_month_name",
+   "page": "f71v",
+   "position": "central drawing of the Taurus diagram",
+   "script": "Latin script (Romance-language month name)",
+   "published_readings": [
+    {
+     "reading": "may",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "later hand; no date or writer given by the source (language argued Northern French)",
+   "in_eva_transcription": false,
+   "confidence": "high (existence), medium (reading)",
+   "notes": "Not in the EVA transcription of the zodiac pages (their Voynich-script labels are the transcribed ones). voynich.nu's overview table gives 'decembre' for f73v, its section table 'decebre'. f71r and f70v1 both Aries, f72r1 and f71v both Taurus: as listed by the source."
+  },
+  {
+   "id": "month_f72r1",
+   "type": "zodiac_month_name",
+   "page": "f72r1",
+   "position": "central drawing of the Taurus diagram",
+   "script": "Latin script (Romance-language month name)",
+   "published_readings": [
+    {
+     "reading": "may",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "later hand; no date or writer given by the source (language argued Northern French)",
+   "in_eva_transcription": false,
+   "confidence": "high (existence), medium (reading)",
+   "notes": "Not in the EVA transcription of the zodiac pages (their Voynich-script labels are the transcribed ones). voynich.nu's overview table gives 'decembre' for f73v, its section table 'decebre'. f71r and f70v1 both Aries, f72r1 and f71v both Taurus: as listed by the source."
+  },
+  {
+   "id": "month_f72r2",
+   "type": "zodiac_month_name",
+   "page": "f72r2",
+   "position": "central drawing of the Gemini diagram",
+   "script": "Latin script (Romance-language month name)",
+   "published_readings": [
+    {
+     "reading": "jong",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "later hand; no date or writer given by the source (language argued Northern French)",
+   "in_eva_transcription": false,
+   "confidence": "high (existence), medium (reading)",
+   "notes": "Not in the EVA transcription of the zodiac pages (their Voynich-script labels are the transcribed ones). voynich.nu's overview table gives 'decembre' for f73v, its section table 'decebre'. f71r and f70v1 both Aries, f72r1 and f71v both Taurus: as listed by the source."
+  },
+  {
+   "id": "month_f72r3",
+   "type": "zodiac_month_name",
+   "page": "f72r3",
+   "position": "central drawing of the Cancer diagram",
+   "script": "Latin script (Romance-language month name)",
+   "published_readings": [
+    {
+     "reading": "iollet",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "later hand; no date or writer given by the source (language argued Northern French)",
+   "in_eva_transcription": false,
+   "confidence": "high (existence), medium (reading)",
+   "notes": "Not in the EVA transcription of the zodiac pages (their Voynich-script labels are the transcribed ones). voynich.nu's overview table gives 'decembre' for f73v, its section table 'decebre'. f71r and f70v1 both Aries, f72r1 and f71v both Taurus: as listed by the source."
+  },
+  {
+   "id": "month_f72v3",
+   "type": "zodiac_month_name",
+   "page": "f72v3",
+   "position": "central drawing of the Leo diagram",
+   "script": "Latin script (Romance-language month name)",
+   "published_readings": [
+    {
+     "reading": "augst",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "later hand; no date or writer given by the source (language argued Northern French)",
+   "in_eva_transcription": false,
+   "confidence": "high (existence), medium (reading)",
+   "notes": "Not in the EVA transcription of the zodiac pages (their Voynich-script labels are the transcribed ones). voynich.nu's overview table gives 'decembre' for f73v, its section table 'decebre'. f71r and f70v1 both Aries, f72r1 and f71v both Taurus: as listed by the source."
+  },
+  {
+   "id": "month_f72v2",
+   "type": "zodiac_month_name",
+   "page": "f72v2",
+   "position": "central drawing of the Virgo diagram",
+   "script": "Latin script (Romance-language month name)",
+   "published_readings": [
+    {
+     "reading": "septe(m)b(r)",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "later hand; no date or writer given by the source (language argued Northern French)",
+   "in_eva_transcription": false,
+   "confidence": "high (existence), medium (reading)",
+   "notes": "Not in the EVA transcription of the zodiac pages (their Voynich-script labels are the transcribed ones). voynich.nu's overview table gives 'decembre' for f73v, its section table 'decebre'. f71r and f70v1 both Aries, f72r1 and f71v both Taurus: as listed by the source."
+  },
+  {
+   "id": "month_f72v1",
+   "type": "zodiac_month_name",
+   "page": "f72v1",
+   "position": "central drawing of the Libra diagram",
+   "script": "Latin script (Romance-language month name)",
+   "published_readings": [
+    {
+     "reading": "octe(m)bre",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "later hand; no date or writer given by the source (language argued Northern French)",
+   "in_eva_transcription": false,
+   "confidence": "high (existence), medium (reading)",
+   "notes": "Not in the EVA transcription of the zodiac pages (their Voynich-script labels are the transcribed ones). voynich.nu's overview table gives 'decembre' for f73v, its section table 'decebre'. f71r and f70v1 both Aries, f72r1 and f71v both Taurus: as listed by the source."
+  },
+  {
+   "id": "month_f73r",
+   "type": "zodiac_month_name",
+   "page": "f73r",
+   "position": "central drawing of the Scorpius diagram",
+   "script": "Latin script (Romance-language month name)",
+   "published_readings": [
+    {
+     "reading": "nove(m)bre",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "later hand; no date or writer given by the source (language argued Northern French)",
+   "in_eva_transcription": false,
+   "confidence": "high (existence), medium (reading)",
+   "notes": "Not in the EVA transcription of the zodiac pages (their Voynich-script labels are the transcribed ones). voynich.nu's overview table gives 'decembre' for f73v, its section table 'decebre'. f71r and f70v1 both Aries, f72r1 and f71v both Taurus: as listed by the source."
+  },
+  {
+   "id": "month_f73v",
+   "type": "zodiac_month_name",
+   "page": "f73v",
+   "position": "central drawing of the Sagittarius diagram",
+   "script": "Latin script (Romance-language month name)",
+   "published_readings": [
+    {
+     "reading": "decebre",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "later hand; no date or writer given by the source (language argued Northern French)",
+   "in_eva_transcription": false,
+   "confidence": "high (existence), medium (reading)",
+   "notes": "Not in the EVA transcription of the zodiac pages (their Voynich-script labels are the transcribed ones). voynich.nu's overview table gives 'decembre' for f73v, its section table 'decebre'. f71r and f70v1 both Aries, f72r1 and f71v both Taurus: as listed by the source."
+  },
+  {
+   "id": "f116v_main",
+   "type": "marginalia_paragraph",
+   "page": "f116v",
+   "position": "short paragraph near the bottom of the page",
+   "script": "mixed: pseudo-Latin and German letters, plus two Voynich-script words",
+   "published_readings": [
+    {
+     "reading": "'michiton oladabas' (the opening of line 2 is the traditional tentative reading; uncertain)",
+     "source": [
+      "https://voynich.nu/writing.html",
+      "https://ic.unicamp.br/~stolfi/voynich/Notes/040/html/f116v.htm"
+     ]
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html",
+    "https://ic.unicamp.br/~stolfi/voynich/Notes/040/html/f116v.htm"
+   ],
+   "suggested_date_or_hand": "not dated in the sources used; Stolfi proposes the page was originally Voynichese, mostly erased by a water spill and re-written",
+   "in_eva_transcription": true,
+   "confidence": "low (readings), high (existence)",
+   "notes": "voynich.nu: 'perhaps the most debated text in the entire MS'. Only the two Voynich-script words are in EVA (f116v:1 'oror sheey', hand 3, locus @Lx). The Latin/German letters are not transcribed. Forum note: the three 'michiton oladabas' lines sit inside the normal text frame (speculation)."
+  },
+  {
+   "id": "f116v_top",
+   "type": "marginalia_line",
+   "page": "f116v",
+   "position": "extra line in the top margin, slightly offset above the paragraph",
+   "script": "mixed / unclear",
+   "published_readings": [
+    {
+     "reading": "not given",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "unknown",
+   "in_eva_transcription": false,
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "id": "f116v_drawings",
+   "type": "marginal_drawings",
+   "page": "f116v",
+   "position": "left margin",
+   "script": "drawings (not script)",
+   "published_readings": [],
+   "sources": [
+    "https://voynich.nu/writing.html",
+    "https://www.voynich.ninja/printthread.php?tid=5123"
+   ],
+   "suggested_date_or_hand": "unknown",
+   "in_eva_transcription": false,
+   "confidence": "medium",
+   "notes": "Doodles; included because they sit with the later writing."
+  },
+  {
+   "id": "f1r_ex_libris",
+   "type": "ownership_mark",
+   "page": "f1r",
+   "position": "bottom margin",
+   "script": "Latin script, faded or erased",
+   "published_readings": [
+    {
+     "reading": "ex libris of Jacobus de Tepenec, followed by a number '19 (TBC)'",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "Jacobus (Jakub) Horcicky de Tepenec; period of his ownership (early 17th c.) per standard provenance, date not stated by this source",
+   "in_eva_transcription": false,
+   "confidence": "medium",
+   "notes": "Visible only under enhancement per the source's 'faded or erased'."
+  },
+  {
+   "id": "f1r_margin_columns",
+   "type": "margin_letters",
+   "page": "f1r",
+   "position": "right margin, vertical",
+   "script": "Latin letters (two columns) and Voynich characters (one column)",
+   "published_readings": [
+    {
+     "reading": "three faded or erased vertical character sequences; not read",
+     "source": [
+      "https://voynich.nu/writing.html",
+      "https://en.wikipedia.org/wiki/Voynich_manuscript"
+     ]
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html",
+    "https://en.wikipedia.org/wiki/Voynich_manuscript"
+   ],
+   "suggested_date_or_hand": "tentatively Johannes Marcus Marci (1660s); L. Fagin Davis identified two Roman-letter columns and one Voynich column and suggested a decryption attempt (hypothesis)",
+   "in_eva_transcription": false,
+   "confidence": "medium (existence), low (attribution)",
+   "notes": "EVA f1r has 215 tokens, all hand 1; margin columns are not separated as their own loci in the file."
+  },
+  {
+   "id": "f1r_character_tables",
+   "type": "character_table",
+   "page": "f1r",
+   "position": "right margin",
+   "script": "mixed (cipher-like tables)",
+   "published_readings": [
+    {
+     "reading": "not read",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "'presumably a decryption attempt by a later owner'",
+   "in_eva_transcription": false,
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "id": "f17r_top",
+   "type": "marginalia_line",
+   "page": "f17r",
+   "position": "top margin",
+   "script": "Latin script, largely unreadable; one or two Voynich-script words visible under UV (N. Pelling)",
+   "published_readings": [
+    {
+     "reading": "no reading published in the source; second word unclear",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "unknown",
+   "in_eva_transcription": false,
+   "confidence": "medium (existence), low (content)",
+   "notes": "EVA f17r has 80 tokens (hand 1) incl. 2 label tokens (@Lx); which of them, if any, are the UV words was not checked."
+  },
+  {
+   "id": "f49v_left_marks",
+   "type": "margin_marks",
+   "page": "f49v",
+   "position": "left margin, one per text line",
+   "script": "single Voynich-script characters (vertical sequence); numbers 1 to 5 left of the top five",
+   "published_readings": [
+    {
+     "reading": "characters not read; numerals 1-5",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "'may have been added after the main text'",
+   "in_eva_transcription": false,
+   "confidence": "medium",
+   "notes": "Whether the characters are in the EVA file as label tokens (25 '*L0' label tokens, hand 1) is not established here."
+  },
+  {
+   "id": "f66r_left_margin",
+   "type": "margin_words",
+   "page": "f66r",
+   "position": "left margin",
+   "script": "Voynich-script characters and short words",
+   "published_readings": [
+    {
+     "reading": "not read",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "unknown (author notes later-looking)",
+   "in_eva_transcription": true,
+   "confidence": "medium",
+   "notes": "EVA f66r: 47 '+L0', 5 '@Lx', 2 '@L0' label tokens, all hand 5. The margin column is probably among them but the file does not mark which."
+  },
+  {
+   "id": "f66r_bottom_german",
+   "type": "marginalia_words",
+   "page": "f66r",
+   "position": "near the bottom, beside a reclining figure and small objects",
+   "script": "apparently German, partly amended",
+   "published_readings": [
+    {
+     "reading": "'der Mussdel' (R. Salomon)",
+     "source": "https://voynich.nu/writing.html"
+    },
+    {
+     "reading": "'Musmel' (voynich.nu author's proposal)",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "later hand; undated",
+   "in_eva_transcription": false,
+   "confidence": "low (reading: 'neither reading is generally accepted')",
+   "notes": ""
+  },
+  {
+   "id": "f66v_scratches",
+   "type": "scribble",
+   "page": "f66v",
+   "position": "unspecified",
+   "script": "unintelligible 'chicken scratches'",
+   "published_readings": [],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "unknown",
+   "in_eva_transcription": false,
+   "confidence": "low",
+   "notes": ""
+  },
+  {
+   "id": "f86v3_scratches",
+   "type": "scribble",
+   "page": "f86v3",
+   "position": "unspecified",
+   "script": "unintelligible 'chicken scratches'",
+   "published_readings": [],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "unknown",
+   "in_eva_transcription": false,
+   "confidence": "low",
+   "notes": ""
+  },
+  {
+   "id": "f57v_symbol",
+   "type": "symbol",
+   "page": "f57v",
+   "position": "lower right corner",
+   "script": "symbol / numeral-like",
+   "published_readings": [
+    {
+     "reading": "tentatively '17 (-mus)'",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "unknown",
+   "in_eva_transcription": false,
+   "confidence": "low",
+   "notes": ""
+  },
+  {
+   "id": "f105r_added_line",
+   "type": "added_line_other_ink",
+   "page": "f105r",
+   "position": "partial line above the last paragraph, darker ink (ink change)",
+   "script": "Voynich script",
+   "published_readings": [
+    {
+     "reading": "Voynichese",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "possibly a later or corrected insertion; source reports ink change only",
+   "in_eva_transcription": true,
+   "confidence": "medium",
+   "notes": "Probably inside the EVA text (hand 3 page)."
+  },
+  {
+   "id": "f76r_left_marks",
+   "type": "margin_marks",
+   "page": "f76r",
+   "position": "left margin, vertical",
+   "script": "sequence of Voynich characters",
+   "published_readings": [
+    {
+     "reading": "not read",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "unknown",
+   "in_eva_transcription": false,
+   "confidence": "medium",
+   "notes": "Cf. f49v."
+  },
+  {
+   "id": "f11v_nr88",
+   "type": "note",
+   "page": "f11v",
+   "position": "near the page edge",
+   "script": "Latin script / numerals",
+   "published_readings": [
+    {
+     "reading": "'nr. 88'",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "unknown",
+   "in_eva_transcription": false,
+   "confidence": "low",
+   "notes": ""
+  },
+  {
+   "id": "f39v_letter_B",
+   "type": "single_letter",
+   "page": "f39v",
+   "position": "unspecified",
+   "script": "Latin capital",
+   "published_readings": [
+    {
+     "reading": "'B'",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "unknown",
+   "in_eva_transcription": false,
+   "confidence": "low",
+   "notes": ""
+  },
+  {
+   "id": "f4r_letter_F",
+   "type": "single_letter",
+   "page": "f4r",
+   "position": "unspecified",
+   "script": "Latin capital",
+   "published_readings": [
+    {
+     "reading": "'F'",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "unknown",
+   "in_eva_transcription": false,
+   "confidence": "low",
+   "notes": ""
+  },
+  {
+   "id": "pencil_f67r2",
+   "type": "pencilled_letter",
+   "page": "f67r2",
+   "position": "upper right corner",
+   "script": "Latin letter in pencil",
+   "published_readings": [
+    {
+     "reading": "b",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html",
+    "https://www.voynich.ninja/printthread.php?tid=5123"
+   ],
+   "suggested_date_or_hand": "writer unidentified; source suggests 'as late as the Jesuits of the Collegium Romanum, or even Wilfrid Voynich'",
+   "in_eva_transcription": false,
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "id": "pencil_f68r1",
+   "type": "pencilled_letter",
+   "page": "f68r1",
+   "position": "upper left corner",
+   "script": "Latin letter in pencil",
+   "published_readings": [
+    {
+     "reading": "a",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html",
+    "https://www.voynich.ninja/printthread.php?tid=5123"
+   ],
+   "suggested_date_or_hand": "writer unidentified; source suggests 'as late as the Jesuits of the Collegium Romanum, or even Wilfrid Voynich'",
+   "in_eva_transcription": false,
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "id": "pencil_f68r2",
+   "type": "pencilled_letter",
+   "page": "f68r2",
+   "position": "upper left corner",
+   "script": "Latin letter in pencil",
+   "published_readings": [
+    {
+     "reading": "b",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html",
+    "https://www.voynich.ninja/printthread.php?tid=5123"
+   ],
+   "suggested_date_or_hand": "writer unidentified; source suggests 'as late as the Jesuits of the Collegium Romanum, or even Wilfrid Voynich'",
+   "in_eva_transcription": false,
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "id": "pencil_f68r3",
+   "type": "pencilled_letter",
+   "page": "f68r3",
+   "position": "upper left corner",
+   "script": "Latin letter in pencil",
+   "published_readings": [
+    {
+     "reading": "c",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html",
+    "https://www.voynich.ninja/printthread.php?tid=5123"
+   ],
+   "suggested_date_or_hand": "writer unidentified; source suggests 'as late as the Jesuits of the Collegium Romanum, or even Wilfrid Voynich'",
+   "in_eva_transcription": false,
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "id": "pencil_f70r1",
+   "type": "pencilled_letter",
+   "page": "f70r1",
+   "position": "upper left corner",
+   "script": "Latin letter in pencil",
+   "published_readings": [
+    {
+     "reading": "a",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html",
+    "https://www.voynich.ninja/printthread.php?tid=5123"
+   ],
+   "suggested_date_or_hand": "writer unidentified; source suggests 'as late as the Jesuits of the Collegium Romanum, or even Wilfrid Voynich'",
+   "in_eva_transcription": false,
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "id": "pencil_f70r2",
+   "type": "pencilled_letter",
+   "page": "f70r2",
+   "position": "upper left corner",
+   "script": "Latin letter in pencil",
+   "published_readings": [
+    {
+     "reading": "b",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html",
+    "https://www.voynich.ninja/printthread.php?tid=5123"
+   ],
+   "suggested_date_or_hand": "writer unidentified; source suggests 'as late as the Jesuits of the Collegium Romanum, or even Wilfrid Voynich'",
+   "in_eva_transcription": false,
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "id": "colour_note_f1v",
+   "type": "colour_annotation",
+   "page": "f1v",
+   "position": "on or beside a painted plant part (sometimes partly under the paint)",
+   "script": "Latin script letter(s)",
+   "published_readings": [
+    {
+     "reading": "g",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "later than the drawing; the source says 'sometimes partly hidden under paint'. All known cases are on language A / hand 1 pages except f99v",
+   "in_eva_transcription": false,
+   "confidence": "medium",
+   "notes": "Relevant to the paint question (issue #160 part 2): annotations pre-date or post-date the paint inconsistently."
+  },
+  {
+   "id": "colour_note_f9v",
+   "type": "colour_annotation",
+   "page": "f9v",
+   "position": "on or beside a painted plant part (sometimes partly under the paint)",
+   "script": "Latin script letter(s)",
+   "published_readings": [
+    {
+     "reading": "g; also 'por', 'p', 'r'",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "later than the drawing; the source says 'sometimes partly hidden under paint'. All known cases are on language A / hand 1 pages except f99v",
+   "in_eva_transcription": false,
+   "confidence": "medium",
+   "notes": "Relevant to the paint question (issue #160 part 2): annotations pre-date or post-date the paint inconsistently."
+  },
+  {
+   "id": "colour_note_f4r",
+   "type": "colour_annotation",
+   "page": "f4r",
+   "position": "on or beside a painted plant part (sometimes partly under the paint)",
+   "script": "Latin script letter(s)",
+   "published_readings": [
+    {
+     "reading": "'rot' (German: red); also capital 'F'",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "later than the drawing; the source says 'sometimes partly hidden under paint'. All known cases are on language A / hand 1 pages except f99v",
+   "in_eva_transcription": false,
+   "confidence": "medium",
+   "notes": "Relevant to the paint question (issue #160 part 2): annotations pre-date or post-date the paint inconsistently."
+  },
+  {
+   "id": "colour_note_f7r",
+   "type": "colour_annotation",
+   "page": "f7r",
+   "position": "on or beside a painted plant part (sometimes partly under the paint)",
+   "script": "Latin script letter(s)",
+   "published_readings": [
+    {
+     "reading": "'rot'",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "later than the drawing; the source says 'sometimes partly hidden under paint'. All known cases are on language A / hand 1 pages except f99v",
+   "in_eva_transcription": false,
+   "confidence": "medium",
+   "notes": "Relevant to the paint question (issue #160 part 2): annotations pre-date or post-date the paint inconsistently."
+  },
+  {
+   "id": "colour_note_f20r",
+   "type": "colour_annotation",
+   "page": "f20r",
+   "position": "on or beside a painted plant part (sometimes partly under the paint)",
+   "script": "Latin script letter(s)",
+   "published_readings": [
+    {
+     "reading": "p",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "later than the drawing; the source says 'sometimes partly hidden under paint'. All known cases are on language A / hand 1 pages except f99v",
+   "in_eva_transcription": false,
+   "confidence": "medium",
+   "notes": "Relevant to the paint question (issue #160 part 2): annotations pre-date or post-date the paint inconsistently."
+  },
+  {
+   "id": "colour_note_f32r",
+   "type": "colour_annotation",
+   "page": "f32r",
+   "position": "on or beside a painted plant part (sometimes partly under the paint)",
+   "script": "Latin script letter(s)",
+   "published_readings": [
+    {
+     "reading": "p",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "later than the drawing; the source says 'sometimes partly hidden under paint'. All known cases are on language A / hand 1 pages except f99v",
+   "in_eva_transcription": false,
+   "confidence": "medium",
+   "notes": "Relevant to the paint question (issue #160 part 2): annotations pre-date or post-date the paint inconsistently."
+  },
+  {
+   "id": "colour_note_f29r",
+   "type": "colour_annotation",
+   "page": "f29r",
+   "position": "on or beside a painted plant part (sometimes partly under the paint)",
+   "script": "Latin script letter(s)",
+   "published_readings": [
+    {
+     "reading": "r",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "later than the drawing; the source says 'sometimes partly hidden under paint'. All known cases are on language A / hand 1 pages except f99v",
+   "in_eva_transcription": false,
+   "confidence": "medium",
+   "notes": "Relevant to the paint question (issue #160 part 2): annotations pre-date or post-date the paint inconsistently."
+  },
+  {
+   "id": "colour_note_f2v",
+   "type": "colour_annotation",
+   "page": "f2v",
+   "position": "on or beside a painted plant part (sometimes partly under the paint)",
+   "script": "Latin script letter(s)",
+   "published_readings": [
+    {
+     "reading": "'fo' or 'fa'",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "later than the drawing; the source says 'sometimes partly hidden under paint'. All known cases are on language A / hand 1 pages except f99v",
+   "in_eva_transcription": false,
+   "confidence": "medium",
+   "notes": "Relevant to the paint question (issue #160 part 2): annotations pre-date or post-date the paint inconsistently."
+  },
+  {
+   "id": "colour_note_f99v",
+   "type": "colour_annotation",
+   "page": "f99v",
+   "position": "on or beside a painted plant part (sometimes partly under the paint)",
+   "script": "Latin script letter(s)",
+   "published_readings": [
+    {
+     "reading": "a letter (only one found in the pharmaceutical section)",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "later than the drawing; the source says 'sometimes partly hidden under paint'. All known cases are on language A / hand 1 pages except f99v",
+   "in_eva_transcription": false,
+   "confidence": "medium",
+   "notes": "Relevant to the paint question (issue #160 part 2): annotations pre-date or post-date the paint inconsistently."
+  },
+  {
+   "id": "voynich_under_paint_f2r",
+   "type": "text_under_paint",
+   "page": "f2r",
+   "position": "under green paint",
+   "script": "Voynich script",
+   "published_readings": [
+    {
+     "reading": "not read",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "original or early layer",
+   "in_eva_transcription": false,
+   "confidence": "medium",
+   "notes": "Paint over text, as stated by the source."
+  },
+  {
+   "id": "foliation",
+   "type": "foliation_numbers",
+   "page": "recto of each leaf",
+   "position": "upper right corner",
+   "script": "numerals 1-116",
+   "published_readings": [
+    {
+     "reading": "sequential leaf numbers (e.g. '88' on f88r)",
+     "source": [
+      "https://voynich.nu/writing.html",
+      "https://en.wikipedia.org/wiki/Voynich_manuscript"
+     ]
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html",
+    "https://en.wikipedia.org/wiki/Voynich_manuscript"
+   ],
+   "suggested_date_or_hand": "added when the pages were folded in / after the MS was completed; numeral style from a later date",
+   "in_eva_transcription": false,
+   "confidence": "high",
+   "notes": "Not in EVA. One entry for the whole series; not enumerated per page."
+  },
+  {
+   "id": "quire_marks",
+   "type": "quire_marks",
+   "page": "verso of the last folio of each quire",
+   "position": "lower right corner",
+   "script": "Latin-script numerals",
+   "published_readings": [
+    {
+     "reading": "not given by the source",
+     "source": "https://voynich.nu/writing.html"
+    }
+   ],
+   "sources": [
+    "https://voynich.nu/writing.html"
+   ],
+   "suggested_date_or_hand": "after the MS was completed",
+   "in_eva_transcription": false,
+   "confidence": "medium",
+   "notes": "Per-folio list not published in the sources used; not enumerated."
+  },
+  {
+   "id": "tiltman_general",
+   "type": "statement",
+   "page": "whole MS",
+   "position": "n/a",
+   "script": "n/a",
+   "published_readings": [
+    {
+     "reading": "'with the exception of a small number of later additions (not in the unknown script)'",
+     "source": "https://apps.dtic.mil/sti/pdfs/ADA070618.pdf"
+    }
+   ],
+   "sources": [
+    "https://apps.dtic.mil/sti/pdfs/ADA070618.pdf"
+   ],
+   "suggested_date_or_hand": "1967",
+   "in_eva_transcription": null,
+   "confidence": "context",
+   "notes": "Context only."
+  }
+ ],
+ "eva_tokens_with_hand_none": {
+  "n_tokens": 461,
+  "pages": {
+   "f115r": {
+    "n_tokens": 461,
+    "line_ids": [
+     "f115r:1",
+     "f115r:2",
+     "f115r:3",
+     "f115r:4",
+     "f115r:5",
+     "f115r:6",
+     "f115r:7",
+     "f115r:8",
+     "f115r:9",
+     "f115r:10",
+     "f115r:11",
+     "f115r:12",
+     "f115r:13",
+     "f115r:14",
+     "f115r:15",
+     "f115r:16",
+     "f115r:17",
+     "f115r:18",
+     "f115r:19",
+     "f115r:20",
+     "f115r:21",
+     "f115r:22",
+     "f115r:23",
+     "f115r:24",
+     "f115r:25",
+     "f115r:26",
+     "f115r:27",
+     "f115r:28",
+     "f115r:29",
+     "f115r:30",
+     "f115r:31",
+     "f115r:32",
+     "f115r:33",
+     "f115r:34",
+     "f115r:35",
+     "f115r:36",
+     "f115r:37",
+     "f115r:38",
+     "f115r:39",
+     "f115r:40",
+     "f115r:41",
+     "f115r:42",
+     "f115r:43",
+     "f115r:44",
+     "f115r:45"
+    ],
+    "line_type_locus_counts": {
+     "paragraph/@P0": 11,
+     "paragraph/+P0": 450
+    }
+   }
+  },
+  "interpretation": "All hand=None tokens are on one page (f115r), every one of its lines, as ordinary paragraph text in the main Voynichese. This is an unassigned scribal hand in the source metadata, NOT a later writing; treat f115r as a metadata gap and do not group it with the later additions."
+ },
+ "eva_page_summary_for_pages_in_inventory": {
+  "f105r": {
+   "n_tokens": 379,
+   "hands": {
+    "3": 379
+   },
+   "label_tokens": 0
+  },
+  "f116v": {
+   "n_tokens": 2,
+   "hands": {
+    "3": 2
+   },
+   "label_tokens": 2
+  },
+  "f11v": {
+   "n_tokens": 50,
+   "hands": {
+    "1": 50
+   },
+   "label_tokens": 1
+  },
+  "f17r": {
+   "n_tokens": 80,
+   "hands": {
+    "1": 80
+   },
+   "label_tokens": 2
+  },
+  "f1r": {
+   "n_tokens": 215,
+   "hands": {
+    "1": 215
+   },
+   "label_tokens": 0
+  },
+  "f1v": {
+   "n_tokens": 92,
+   "hands": {
+    "1": 92
+   },
+   "label_tokens": 0
+  },
+  "f20r": {
+   "n_tokens": 89,
+   "hands": {
+    "1": 89
+   },
+   "label_tokens": 0
+  },
+  "f29r": {
+   "n_tokens": 65,
+   "hands": {
+    "1": 65
+   },
+   "label_tokens": 0
+  },
+  "f2r": {
+   "n_tokens": 105,
+   "hands": {
+    "1": 105
+   },
+   "label_tokens": 4
+  },
+  "f2v": {
+   "n_tokens": 61,
+   "hands": {
+    "1": 61
+   },
+   "label_tokens": 0
+  },
+  "f32r": {
+   "n_tokens": 76,
+   "hands": {
+    "1": 76
+   },
+   "label_tokens": 0
+  },
+  "f39v": {
+   "n_tokens": 146,
+   "hands": {
+    "2": 146
+   },
+   "label_tokens": 0
+  },
+  "f49v": {
+   "n_tokens": 169,
+   "hands": {
+    "1": 169
+   },
+   "label_tokens": 26
+  },
+  "f4r": {
+   "n_tokens": 64,
+   "hands": {
+    "1": 64
+   },
+   "label_tokens": 0
+  },
+  "f57v": {
+   "n_tokens": 198,
+   "hands": {
+    "1": 198
+   },
+   "label_tokens": 5
+  },
+  "f66r": {
+   "n_tokens": 348,
+   "hands": {
+    "5": 348
+   },
+   "label_tokens": 54
+  },
+  "f66v": {
+   "n_tokens": 114,
+   "hands": {
+    "5": 114
+   },
+   "label_tokens": 0
+  },
+  "f67r2": {
+   "n_tokens": 190,
+   "hands": {
+    "4": 190
+   },
+   "label_tokens": 64
+  },
+  "f68r1": {
+   "n_tokens": 65,
+   "hands": {
+    "4": 65
+   },
+   "label_tokens": 29
+  },
+  "f68r2": {
+   "n_tokens": 82,
+   "hands": {
+    "4": 82
+   },
+   "label_tokens": 25
+  },
+  "f68r3": {
+   "n_tokens": 106,
+   "hands": {
+    "4": 106
+   },
+   "label_tokens": 16
+  },
+  "f70r1": {
+   "n_tokens": 112,
+   "hands": {
+    "4": 112
+   },
+   "label_tokens": 0
+  },
+  "f70r2": {
+   "n_tokens": 246,
+   "hands": {
+    "4": 246
+   },
+   "label_tokens": 0
+  },
+  "f70v1": {
+   "n_tokens": 86,
+   "hands": {
+    "4": 86
+   },
+   "label_tokens": 25
+  },
+  "f70v2": {
+   "n_tokens": 131,
+   "hands": {
+    "4": 131
+   },
+   "label_tokens": 35
+  },
+  "f71r": {
+   "n_tokens": 90,
+   "hands": {
+    "4": 90
+   },
+   "label_tokens": 17
+  },
+  "f71v": {
+   "n_tokens": 100,
+   "hands": {
+    "4": 100
+   },
+   "label_tokens": 22
+  },
+  "f72r1": {
+   "n_tokens": 105,
+   "hands": {
+    "4": 105
+   },
+   "label_tokens": 23
+  },
+  "f72r2": {
+   "n_tokens": 113,
+   "hands": {
+    "4": 113
+   },
+   "label_tokens": 31
+  },
+  "f72r3": {
+   "n_tokens": 164,
+   "hands": {
+    "4": 164
+   },
+   "label_tokens": 41
+  },
+  "f72v1": {
+   "n_tokens": 104,
+   "hands": {
+    "4": 104
+   },
+   "label_tokens": 30
+  },
+  "f72v2": {
+   "n_tokens": 108,
+   "hands": {
+    "4": 108
+   },
+   "label_tokens": 31
+  },
+  "f72v3": {
+   "n_tokens": 118,
+   "hands": {
+    "4": 118
+   },
+   "label_tokens": 34
+  },
+  "f73r": {
+   "n_tokens": 96,
+   "hands": {
+    "4": 96
+   },
+   "label_tokens": 30
+  },
+  "f73v": {
+   "n_tokens": 99,
+   "hands": {
+    "4": 99
+   },
+   "label_tokens": 31
+  },
+  "f76r": {
+   "n_tokens": 570,
+   "hands": {
+    "2": 570
+   },
+   "label_tokens": 9
+  },
+  "f7r": {
+   "n_tokens": 66,
+   "hands": {
+    "1": 66
+   },
+   "label_tokens": 0
+  },
+  "f86v3": {
+   "n_tokens": 281,
+   "hands": {
+    "2": 281
+   },
+   "label_tokens": 0
+  },
+  "f99v": {
+   "n_tokens": 176,
+   "hands": {
+    "1": 176
+   },
+   "label_tokens": 28
+  },
+  "f9v": {
+   "n_tokens": 86,
+   "hands": {
+    "1": 86
+   },
+   "label_tokens": 0
+  }
+ },
+ "gaps": [
+  "Lisa Fagin Davis's own scribe publications were not fetched: hand assignments come from the EVA file's 'hand' field and voynich.nu mentions only",
+  "quire marks and per-leaf foliation are not enumerated per page",
+  "ownership marks beyond the f1r ex libris (e.g. Marci letter, Voynich/Kraus stamps, other flyleaf notes) are not listed by the source used; flyleaf and cover images (orders 1-2, 207-213) not examined",
+  "UV/multispectral findings (Pelling, Yale 2024 imaging) only as reported by voynich.nu / press"
+ ]
+}

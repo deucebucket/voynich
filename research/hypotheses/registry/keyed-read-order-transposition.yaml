@@ -1,0 +1,35 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "keyed-read-order-transposition"
+title: "There is a read order (a transposition key, [project hypothesis, see Research Questions in the ledger]): some keyed reading order makes the text more language-like than the written order"
+family: "cipher"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #144"
+  - "scripts21/REPORT21_PLANT_KEY_READ_ORDER.md"
+issues: [144]
+predictions:
+  - "Some order among 6 fixed ones (reverse words in line, reverse lines, reverse page, column-wise, boustrophedon odd and even), 66 step-k orders (k = 2 to 12, line, paragraph or page scope, read and write) and 100 glyph-count-keyed orders lowers next-word conditional entropy below the written order at z >= 3.5 (Bonferroni for about 200 orders) and raises top-50 mutual information; 'transposition supported' also needs lift >= 1.5 times the original"
+simulator: null
+positive_controls:
+  - "Latin scrambled by step 5 per page, step 7 per paragraph and step 3 per line recovered with lift 0.007 to 0.219 / 0.220 (z 23.0 to 24.4); Voynich itself scrambled by step 5 per page recovered (0.009 to 0.132, z 17.1); a glyph-count-keyed scramble recovered (z 120; literal p limited to 0.024 by the 40-permutation null of amendment 4)"
+  - "Negative controls: unscrambled Bede, Caesar, Dante, Italian prose and token-shuffled Voynich keep the original at rank 1 to 2 (shuffled rank 38) with no winners"
+nulls:
+  - "Within-page shuffle (100 shuffles) for lift; max-statistic null over 172 random orderings (30 repetitions); permuted glyph keys (40 permutations); page bootstrap (300 resamples)"
+gates:
+  G1:
+    status: "stated"
+    evidence: "results21/criteria.json written before any Voynich number; amendment 4 cut the max-statistic null to 30 repetitions and the glyph-key null to 40 permutations without changing any statistic or rule (scripts21/REPORT21_PLANT_KEY_READ_ORDER.md)."
+  G2:
+    status: "detectable"
+    evidence: "scripts21/REPORT21_PLANT_KEY_READ_ORDER.md Test B controls: all step-k scrambles of Latin and of Voynich are recovered, negative controls pass (see positive_controls)."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "rejected"
+    evidence: "scripts21/REPORT21_PLANT_KEY_READ_ORDER.md Test B, 172 orders on 35,070 tokens (results21/testB_voynich.json): no order wins; the best alternative (reverse the words inside each line) has lift 0.1325 against 0.1322 for the written order (z 0.13, ratio 1.002 against the 1.5 needed); best glyph key (count of f) 0.1313, permuted-key p 0.29; column-wise 0.028; step 2 per line 0.027 and 0.019; boustrophedon 0.099 and 0.097. Best of 172 random orderings 0.011 +- 0.002, so the structure scored is already in the transcription order (lift 0.132, z -33 against the shuffle)."
+  G5:
+    status: "partial"
+    evidence: "scripts21/REPORT21_PLANT_KEY_READ_ORDER.md: Currier A (original 0.062, best alternative 0.064, z 1.8) and B (0.148 against 0.149, z 0.5) show no winner; the A/B split was not pre-registered and is exploratory. Not run on a second transliteration."
+verdict: "No keyed reading order among the 172 tested beats the written order; the next-word structure the orders are scored on is already present in the transcription order. Narrow: orders outside the families tested (step 2 to 12, 20 glyph-count classes, fixed reversals, plant counts) are not excluded, and reversing the words inside each line is indistinguishable from the written order on this metric. Round 49 (#144; review 2 sound with caveats): no tested reading order helps, and the search recovers a columnar key from Voynich itself in 6 of 6 runs (in-regime control). z -10 to -24 is against unstructured nulls and not evidence."

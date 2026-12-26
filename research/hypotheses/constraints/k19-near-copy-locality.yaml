@@ -1,0 +1,44 @@
+id: "k19-near-copy-locality"
+code: "K19"
+title: "Adjacent and vertical neighbours are more alike than shuffles give (near-copy clustering)"
+strength: "robust"
+kind: "finding"
+statement: "One-edit adjacent pairs 4.34% vs 3.43% within-page shuffle (z +9.9; +8.2, +8.3 and +8.4 on three transcription variants); vertical neighbours enriched about 5 sd beyond the vocabulary effect; tokens inside same-line doubles have a one-edit neighbour within 3 words at 0.302 vs 0.211 (z +3.8), much weaker than a copy-and-modify generator (ratio 1.43 vs 5.7)."
+evidence:
+  - "ledger/retests/README.md"
+  - "audit/AUDIT_ROUNDS_1-3.md"
+  - "scripts19/REPORT19_TEXT_STRUCTURE.md"
+caveats:
+  - "With a 20-word window four fifths is shared page vocabulary and one fifth locality."
+  - "Not stratified by Currier A/B, hand or section."
+  - "Indicates locality, not which mechanism produced it."
+cells:
+  - {"c": "altered-state-imagery", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "astral-herbal-behenian", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "closed-group-secret-text", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "copying-drift-composite-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "diplomatic-or-war-item", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "fifteenth-century-hoax", "r": "silent", "why": "No signatures stated; the statistical side is judged through the generator contenders."}
+  - {"c": "first-person-diary", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "ghost-text-contamination", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "gift-dowry-heirloom-circulation", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "instruction-book", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "local-copy-near-repeats", "r": "predicts", "why": "Its stated signature is one-edit adjacent and vertical near-copies."}
+  - {"c": "lost-settlement-relic", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "magnified-views-drawn-as-plants", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "medical-astro-balneological-manual", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "mirror-master-press-copy", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "modern-forgery-voynich-1912", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "nomina-sacra-opening-marks", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "paradise-sacred-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "persecution-driven-secrecy", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "pigment-degradation-alien-plants", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "plants-drawn-from-memory", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "private-household-book", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "rugg-table-grille", "r": "predicts", "why": "Its stated signature includes one-edit adjacency."}
+  - {"c": "sixteenth-century-fake", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "souvenir-travel-piece", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "timm-schinner-generator", "r": "predicts", "why": "Its stated signature includes near-copy clustering."}
+  - {"c": "traced-press-copy-rtl-original", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "trade-prestige-good", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "verbose-cipher-naibbe", "r": "predicts", "why": "Its stated signature includes near-copy clustering."}

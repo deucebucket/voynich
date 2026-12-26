@@ -1,0 +1,111 @@
+{
+  "@context" : "http://iiif.io/api/presentation/2/context.json",
+  "@type" : "sc:Manifest",
+  "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~994417~238327/manifest",
+  "label" : "Binding of manuscript",
+  "attribution" : "Medieval Collection",
+  "service" : {
+    "@context" : "http://iiif.io/api/search/1/context.json",
+    "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/services/Man4MedievalVC~4~4~994417~238327/search",
+    "profile" : "http://iiif.io/api/search/1/search"
+  },
+  "sequences" : [ {
+    "@type" : "sc:Sequence",
+    "canvases" : [ {
+      "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~994417~238327/canvas/c1",
+      "@type" : "sc:Canvas",
+      "label" : "Binding of manuscript",
+      "description" : "",
+      "metadata" : [ {
+        "label" : "Image Number",
+        "value" : "JRL20093234"
+      }, {
+        "label" : "Reference Number",
+        "value" : "German MS 11"
+      }, {
+        "label" : "Image Title",
+        "value" : "Binding of manuscript"
+      }, {
+        "label" : "Parent Work Title",
+        "value" : "Büchlein von der Liebe Gottes"
+      }, {
+        "label" : "Date Created",
+        "value" : "15th century"
+      }, {
+        "label" : "Page",
+        "value" : "Spine"
+      }, {
+        "label" : "Subject",
+        "value" : "Bookbinding"
+      }, {
+        "label" : "Category of Material",
+        "value" : "Manuscripts"
+      }, {
+        "label" : "Sub-Category",
+        "value" : "Bindings"
+      }, {
+        "label" : "Current Repository",
+        "value" : "The University of Manchester Library, U.K."
+      }, {
+        "label" : "Provenance",
+        "value" : "Lindsay family Earls of Crawford and Balcarres, former owner"
+      }, {
+        "label" : "Rights Holder - Image",
+        "value" : "The University of Manchester Library"
+      }, {
+        "label" : "Rights holder - Work",
+        "value" : "The University of Manchester Library"
+      }, {
+        "label" : "Access Rights",
+        "value" : "<a rel=\"license\" href=\"http://creativecommons.org/licenses/by-nc-sa/4.0/\"><img alt=\"Creative Commons License\" style=\"border-width:0\" src=\"https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png\"></a>"
+      }, {
+        "label" : "References",
+        "value" : "F. Taylor, Supplementary Handlist of Western Manuscripts in the John Rylands Library (Manchester, 1937), pp. 37–43"
+      }, {
+        "label" : "Date Captured (yyyy-mm-dd)",
+        "value" : "2020-09-11"
+      }, {
+        "label" : "Image Creation Technique",
+        "value" : "Digital capture by The University of Manchester Library"
+      }, {
+        "label" : "Date Image Added (yyyy-mm)",
+        "value" : "2020-10"
+      }, {
+        "label" : "Metadata Language",
+        "value" : "eng-GB"
+      }, {
+        "label" : "Collection Code",
+        "value" : "Medieval"
+      } ],
+      "thumbnail" : {
+        "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~994417~238327/full/!96,96/0/default.jpg",
+        "format" : "image/jpeg"
+      },
+      "images" : [ {
+        "@type" : "oa:Annotation",
+        "motivation" : "sc:painting",
+        "resource" : {
+          "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~994417~238327/full/!1024,1024/0/default.jpg",
+          "@type" : "dctypes:Image",
+          "service" : {
+            "@context" : "http://iiif.io/api/image/2/context.json",
+            "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~994417~238327",
+            "profile" : "http://iiif.io/api/image/2/level1.json",
+            "protocol" : "http://iiif.io/api/image"
+          },
+          "format" : "image/jpeg",
+          "width" : 2777,
+          "height" : 6500
+        },
+        "on" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~994417~238327/canvas/c1"
+      } ],
+      "width" : 2777,
+      "height" : 6500
+    } ]
+  } ],
+  "logo" : {
+    "@id" : "https://luna.manchester.ac.uk/luna/images/LUNAIIIF80.png",
+    "format" : "image/png"
+  },
+  "related" : "https://luna.manchester.ac.uk/luna/servlet/detail/Man4MedievalVC~4~4~994417~238327"
+}

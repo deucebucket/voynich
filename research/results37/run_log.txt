@@ -1,0 +1,48 @@
+fingerprints.jsonl 257 to do, 0 done
+ERROR ['control', 'encrypted_bede', 0, None] TypeError: list indices must be integers or slices, not str varscripts37/common37.py", line 85, in fingerprint
+    out["h1"], out["h2"] = L.H1(tokens), L.H2(tokens)
+                           ~~~~^^^^^^^^
+  File "scripts10/lib10.py", line 313, in H1
+    return unigram_entropy(unit_stream(tokens, boundary))
+                           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "scripts10/lib10.py", line 258, in unit_stream
+    s.extend(t["u"])
+             ~^^^^^
+TypeError: list indices must be integers or slices, not str
+
+20 ['sim', 'verbose_bede', 7, None] 32.6
+40 ['sim', 't9_bede', 3, None] 31.9
+60 ['sim', 'squeeze_bede', 1, None] 31.5
+80 ['sim', 'squeeze_ital', 10, None] 30.9
+100 ['sim', 'abbr_light', 7, None] 29.6
+120 ['sim', 'abbr_gb', 6, None] 29.8
+140 ['sim', 'sc_k1', 5, None] 30.5
+160 ['sim', 'sc_k3_fresh30', 2, None] 33.0
+180 ['sim', 'grille_R40_step', 1, None] 24.3
+200 ['sim', 'grille_R40_rand', 9, None] 27.2
+220 ['sim', 'grille_R15_step', 7, None] 25.0
+240 ['sim', 'log_nomoon', 6, None] 37.3
+splits.jsonl 460 to do, 0 done
+0 ['voynich', 'voynich', 0, 0] 2.8
+20 ['sim', 'verbose_bede', 10, 2] 3.5
+40 ['sim', 'verbose_ital', 10, 6] 3.2
+60 ['sim', 'verbose_ital', 10, 18] 5.5
+80 ['sim', 't9_ital', 10, 2] 2.0
+100 ['sim', 'squeeze_bede', 10, 0] 2.3
+120 ['sim', 'squeeze_ital', 10, 3] 4.3
+140 ['sim', 'flat_bede', 10, 1] 4.5
+160 ['sim', 'abbr_light', 10, 5] 2.9
+180 ['sim', 'abbr_light', 10, 18] 5.2
+200 ['sim', 'abbr_gb', 10, 1] 4.5
+220 ['sim', 'timm_r23', 10, 4] 4.0
+240 ['sim', 'sc_k1', 10, 2] 4.4
+260 ['sim', 'sc_k1', 10, 18] 6.9
+280 ['sim', 'sc_k3_fresh30', 10, 0] 4.8
+300 ['sim', 'sc_k3_fresh30', 10, 18] 5.7
+320 ['sim', 'sc_k3_opener', 10, 15] 5.5
+340 ['sim', 'grille_R40_rand', 10, 3] 2.0
+360 ['sim', 'grille_R40_cell', 10, 4] 2.0
+380 ['sim', 'grille_R40_cell', 10, 15] 4.2
+400 ['sim', 'log', 10, 1] 4.5
+420 ['sim', 'log_nomoon', 10, 3] 3.4
+440 ['sim', 'log_nomoon', 10, 17] 3.8

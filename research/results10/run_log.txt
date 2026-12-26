@@ -1,0 +1,147 @@
+caesar gall1: cached
+caesar gall2: cached
+caesar gall3: cached
+caesar gall4: cached
+caesar gall5: cached
+caesar gall6: cached
+caesar gall7: cached
+caesar gall8: cached
+decameron Decameron/Proemio: cached
+decameron Decameron/Giornata prima/Introduzione: cached
+decameron Decameron/Giornata prima/Novella prima: cached
+decameron Decameron/Giornata prima/Novella seconda: cached
+decameron Decameron/Giornata prima/Novella terza: cached
+decameron Decameron/Giornata prima/Novella quarta: cached
+decameron Decameron/Giornata prima/Novella quinta: cached
+decameron Decameron/Giornata prima/Novella sesta: cached
+decameron Decameron/Giornata prima/Novella settima: cached
+decameron Decameron/Giornata prima/Novella ottava: cached
+decameron Decameron/Giornata prima/Novella nona: cached
+decameron Decameron/Giornata prima/Novella decima: cached
+decameron Decameron/Giornata prima/Conclusione: cached
+decameron Decameron/Giornata seconda/Introduzione: cached
+decameron Decameron/Giornata seconda/Novella prima: cached
+decameron Decameron/Giornata seconda/Novella seconda: cached
+decameron Decameron/Giornata seconda/Novella terza: cached
+decameron Decameron/Giornata seconda/Novella quarta: cached
+decameron Decameron/Giornata seconda/Novella quinta: cached
+decameron Decameron/Giornata seconda/Novella sesta: cached
+decameron Decameron/Giornata seconda/Novella settima: cached
+decameron Decameron/Giornata seconda/Novella ottava: cached
+decameron Decameron/Giornata seconda/Novella nona: cached
+decameron Decameron/Giornata seconda/Novella decima: cached
+decameron Decameron/Giornata seconda/Conclusione: cached
+PASS english stopword share < 0.2% in latin_bede (matched)  0.0
+PASS english stopword share < 0.2% in latin_bede (full)  0.0
+PASS english stopword share < 0.2% in latin_caesar (matched)  0.0
+PASS english stopword share < 0.2% in latin_caesar (full)  0.0
+PASS no boilerplate token (gutenberg/ebook/project/license/licence/copyright/wikisource/library/transcriber/http/www) in latin_bede (full text)  {}
+PASS latin_bede tokens are pure lowercase a-z  "abcdefghiklmnopqrstuvxyz"
+PASS no boilerplate token (gutenberg/ebook/project/license/licence/copyright/wikisource/library/transcriber/http/www) in latin_caesar (full text)  {}
+PASS latin_caesar tokens are pure lowercase a-z  "abcdefghilmnopqrstuvxy"
+PASS no boilerplate token (gutenberg/ebook/project/license/licence/copyright/wikisource/library/transcriber/http/www) in italian_dante (full text)  {}
+PASS italian_dante tokens are pure lowercase a-z  "abcdefghijlmnopqrstuvxyz"
+PASS no boilerplate token (gutenberg/ebook/project/license/licence/copyright/wikisource/library/transcriber/http/www) in italian_prose (full text)  {}
+PASS italian_prose tokens are pure lowercase a-z  "abcdefghilmnopqrstuvxz"
+PASS no canto heading line in latin_bede  0
+FAIL LITERAL 'no token contains canto' in latin_bede (documented: the hits are ordinary words, not headings)  {"cantores": 1}
+PASS no canto heading line in latin_caesar  0
+PASS no token containing 'canto' in latin_caesar  0
+PASS no canto heading line in italian_dante  0
+FAIL LITERAL 'no token contains canto' in italian_dante (documented: the hits are ordinary words, not headings)  {"canto": 33, "cantor": 6}
+PASS no canto heading line in italian_prose  0
+PASS no token containing 'canto' in italian_prose  0
+PASS dante contains z tokens  1520
+PASS dante: mezzo and piu present (folded, not deleted)  {"mezzo": 53, "piu": 661, "meo": 0, "pi": 0, "sanza": 135, "perche": 207, "cosi": 310}
+PASS dante first line is 'nel mezzo del cammin di nostra vita'
+PASS italian_prose contains z tokens
+PASS voynich_all token count == 38765  38765
+PASS voynich_all words identical to round 1 data/corpus.json
+PASS voynich_all glyphs identical to round 1 tokenization
+PASS voynich_all H2 reproduces round 1 (2.62; 2.622 to 3 dp)  2.62243
+PASS voynich_all H1/H3 reproduce round 1  [3.97467, 2.42033]
+PASS voynich_all glyph count == 166388
+PASS lib10 entropies equal scripts/vstats.py on the same stream  1.9539925233402755e-14
+PASS lib10.one_edit equals the vstats near-duplicate definition (rate over voynich_all)  0.04543
+PASS voynich_raw has 39018 records, 253 not pure a-z
+PASS voynich_running has paragraph text only  34873
+PASS voynich_all: removed label/circle/radius tokens == 3892
+PASS voynich_all brk flags mark every dropped-token gap  221
+PASS voynich_running brk flags mark every removed-record gap  243
+PASS pair_mask never bridges a brk or a page change (d=1, d=5)  [34423, 32700]
+PASS latin_bede: token count, words-per-line and tokens-per-page multisets equal voynich_running  {"tokens": 34873, "pseudo_lines": 4129, "pseudo_pages": 207, "natural_lines": 1202, "natural_pages": 76, "natural_mean_words_per_line": 29.01, "types": 10627}
+PASS latin_bede: no brk flags, all words non-empty
+PASS latin_caesar: token count, words-per-line and tokens-per-page multisets equal voynich_running  {"tokens": 34873, "pseudo_lines": 4129, "pseudo_pages": 207, "natural_lines": 1367, "natural_pages": 273, "natural_mean_words_per_line": 25.51, "types": 8305}
+PASS latin_caesar: no brk flags, all words non-empty
+PASS italian_dante: token count, words-per-line and tokens-per-page multisets equal voynich_running  {"tokens": 34873, "pseudo_lines": 4129, "pseudo_pages": 207, "natural_lines": 4820, "natural_pages": 35, "natural_mean_words_per_line": 7.24, "types": 6494}
+PASS italian_dante: no brk flags, all words non-empty
+PASS italian_prose: token count, words-per-line and tokens-per-page multisets equal voynich_running  {"tokens": 34873, "pseudo_lines": 4129, "pseudo_pages": 207, "natural_lines": 696, "natural_pages": 19, "natural_mean_words_per_line": 50.1, "types": 5322}
+PASS italian_prose: no brk flags, all words non-empty
+PASS fold_latin_uv removes v and j
+PASS within_line shuffle keeps every line's word bag and changes order
+PASS within_page shuffle keeps every page's word bag, not every line's
+PASS global shuffle keeps the corpus word bag, not every page's
+PASS glyph shuffle keeps each word's unit multiset and the word order
+PASS shuffles keep all metadata in place
+PASS shuffles are deterministic per seed
+PASS substitution encryption is a bijection and leaves every metric unchanged  0.0
+PASS boustrophedon changes the text and is its own inverse
+PASS boustrophedon reverses line 2 of page 1 (words and letters), leaves line 1
+PASS interleave(alternating) preserves each source stream in order  [5000, 5000]
+PASS interleave(running) preserves each source stream in order  [5000, 5000]
+PASS interleave(keyed) preserves each source stream in order  [5000, 3333]
+PASS interleave(random) preserves each source stream in order  [5000, 4897]
+PASS ludling hook: reverse twice is identity; pig-latin changes every word
+PASS merge_uncertain_spaces keeps the glyph stream and reduces the token count  [34873, 32440]
+null done: voynich_all within_line
+null done: voynich_all within_page
+null done: voynich_all global
+null done: voynich_all glyph_within_word
+null done: voynich_running within_line
+null done: voynich_running within_page
+null done: voynich_running global
+null done: voynich_running glyph_within_word
+null done: latin_bede within_line
+null done: latin_bede within_page
+null done: latin_bede global
+null done: latin_bede glyph_within_word
+null done: latin_caesar within_line
+null done: latin_caesar within_page
+null done: latin_caesar global
+null done: latin_caesar glyph_within_word
+null done: italian_dante within_line
+null done: italian_dante within_page
+null done: italian_dante global
+null done: italian_dante glyph_within_word
+null done: italian_prose within_line
+null done: italian_prose within_page
+null done: italian_prose global
+null done: italian_prose glyph_within_word
+PASS lift tables: 6 corpora x 4 nulls x 49 metrics, n_seeds >= 30  49
+bootstrap done: voynich_all
+bootstrap done: voynich_running
+bootstrap done: latin_bede
+bootstrap done: latin_caesar
+bootstrap done: italian_dante
+bootstrap done: italian_prose
+PASS calibration: within_page-shuffled voynich_running is inside its own within_page null (|z| < 4)  {"H2": -0.54, "one_edit_adjacent_rate": -0.11, "repeated_bigram_share": 0.64, "next_word_cond_entropy": 0.7, "mi_d01": -0.59, "mi50_d01": -0.41, "mi50_d05": -1.09}
+PASS calibration: within_line-shuffled voynich_running is inside its own within_line null (|z| < 4)  {"H2": 0.76, "one_edit_adjacent_rate": -0.69, "repeated_bigram_share": -0.93, "next_word_cond_entropy": 0.43, "mi_d01": -0.7, "mi50_d01": 0.11, "mi50_d05": 0.25}
+PASS calibration: within_page-shuffled latin_caesar is inside its own within_page null (|z| < 4)  {"H2": 0.53, "one_edit_adjacent_rate": -0.2, "repeated_bigram_share": 0.7, "next_word_cond_entropy": -0.68, "mi_d01": 1.3, "mi50_d01": -2.03, "mi50_d05": -1.09}
+PASS calibration: within_line-shuffled latin_caesar is inside its own within_line null (|z| < 4)  {"H2": -0.27, "one_edit_adjacent_rate": -2.75, "repeated_bigram_share": -0.55, "next_word_cond_entropy": 0.76, "mi_d01": -0.48, "mi50_d01": 0.31, "mi50_d05": 1.26}
+PASS sensitivity: latin_bede next-word conditional entropy far below within-page and within-line null (z < -10)  [-70.9, -56.9]
+PASS sensitivity: latin_caesar next-word conditional entropy far below within-page and within-line null (z < -10)  [-106.5, -89.5]
+PASS sensitivity: italian_dante next-word conditional entropy far below within-page and within-line null (z < -10)  [-75.6, -103.0]
+PASS sensitivity: italian_prose next-word conditional entropy far below within-page and within-line null (z < -10)  [-92.0, -118.5]
+PASS legacy neighbor diversity saturates: Voynich within-page shuffles sit at the 1.0 ceiling  [1.0, 0.0]
+PASS legacy neighbor diversity saturates: joining uncertain spaces puts real Voynich at 1.0  1.0
+PASS replacement does not saturate: null varies, sits below the word-entropy ceiling, real is separated from it for every corpus, also with uncertain spaces joined  {"voynich_all": -39.5, "voynich_running": -37.1, "latin_bede": -70.9, "latin_caesar": -106.5, "italian_dante": -75.6, "italian_prose": -92.0}
+{
+ "checks": 74,
+ "passed": 72,
+ "failed": [],
+ "documented_unsatisfiable": [
+  "LITERAL 'no token contains canto' in latin_bede (documented: the hits are ordinary words, not headings)",
+  "LITERAL 'no token contains canto' in italian_dante (documented: the hits are ordinary words, not headings)"
+ ]
+}
+exit=0

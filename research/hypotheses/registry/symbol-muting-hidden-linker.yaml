@@ -1,0 +1,34 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "symbol-muting-hidden-linker"
+title: "Some symbol is a hidden linker or punctuation mark mistaken for a letter (found by muting one glyph at a time)"
+family: "cipher"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #161"
+  - "scripts25/REPORT25_SYMBOL_MUTING.md"
+issues: [161]
+predictions:
+  - "Muting the linker glyph (delete, mid-word delete, split, edge delete) moves the text toward a language more than muting any real letter, in the round 15b battery and core statistics"
+simulator: null
+positive_controls:
+  - "Planted pseudo-glyph linker in Bede, Dante and UD English-EWT (mid, edge, join; three frequencies; 30 seeds; 1,795 battery runs)"
+nulls:
+  - "Planned: random deletion, shuffled and Timm-style texts (not run)"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts25/PREREG25_SYMBOL_MUTING.md (#161), before the runs."
+  G2:
+    status: "detectable"
+    evidence: "scripts25/REPORT25_SYMBOL_MUTING.md: the planted glyph is found by distance to the clean original (45/45 cells) but not by the test statistic, distance to the nearest pool language (24/45 cells: Latin 14/15, Italian 7/15, English 3/15). Deleting real English letters moves the text nearer a pool language. Round 142 (scripts142/REPORT142_SYMBOL_MUTING_25B.md, #161; repairs Round 25): all 12 of 12 blind control cells pass in English, Italian and Latin (planted word-joiner ranks #1, planted filler ranks #1, planted edge marker 5.78x-6.92x random PPMI; NC-CLEAN 0 of 3 false positives)."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "rejected"
+    evidence: "Voynich was not run (stop rule). Round 142 (scripts142/REPORT142_SYMBOL_MUTING_25B.md; narrow: single hidden word-joiner, mid-word filler or edge marker): NO_SINGLE_HIDDEN_LINKER_OR_PUNCTUATION. No Voynich glyph passes the joiner gate (max 0.1826 atomic / 0.3322 raw vs 0.43-0.59 planted); no high-frequency silent filler (s 0.371, apostrophe 0.375 near the 0.35 floor); edge ratios (initial s 2.11x, final l 2.22x) far below planted 5.78x-6.92x. The single-unit splits are explained by the slot-grammar hinge."
+  G5:
+    status: "untested"
+    evidence: "Not run."
+verdict: "Superseded by round 142 (appended below). Earlier text: blind: the language-distance statistic cannot tell a planted linker from a letter in known languages, so no Voynich muting number was computed and no glyph is ruled in or out. A rerun needs a statistic the planted control passes in all three languages, for example restoration of word-level structure. The named marker classes (qo, n, y, gallows) are rejected separately in round 12. Round 142 (scripts142/REPORT142_SYMBOL_MUTING_25B.md): with a statistic the planted control passes in all three languages (12 of 12 cells), no single hidden linker, silent filler or edge marker is found (NO_SINGLE_HIDDEN_LINKER_OR_PUNCTUATION). Narrow: several signs acting jointly, or markers with positional rules, are not covered."

@@ -1,0 +1,175 @@
+{
+  "generated_at": "2026-11-24 09:33:53",
+  "PC_LATIN_LIG": {
+    "pairs": {
+      "st": {
+        "jsd_L_to_A": 0.1443,
+        "jsd_L_med_unrel": 0.2298,
+        "jsd_R_to_B": 0.0496,
+        "jsd_R_med_unrel": 0.2413,
+        "pass": true
+      },
+      "nt": {
+        "jsd_L_to_A": 0.1658,
+        "jsd_L_med_unrel": 0.3848,
+        "jsd_R_to_B": 0.0413,
+        "jsd_R_med_unrel": 0.2388,
+        "pass": true
+      },
+      "qu": {
+        "jsd_L_to_A": 0.0,
+        "jsd_L_med_unrel": 0.3762,
+        "jsd_R_to_B": 0.4081,
+        "jsd_R_med_unrel": 0.2878,
+        "pass": false
+      },
+      "pr": {
+        "jsd_L_to_A": 0.2011,
+        "jsd_L_med_unrel": 0.5317,
+        "jsd_R_to_B": 0.3176,
+        "jsd_R_med_unrel": 0.4432,
+        "pass": true
+      },
+      "tr": {
+        "jsd_L_to_A": 0.1906,
+        "jsd_L_med_unrel": 0.3875,
+        "jsd_R_to_B": 0.2117,
+        "jsd_R_med_unrel": 0.3928,
+        "pass": true
+      },
+      "ch": {
+        "jsd_L_to_A": 0.2077,
+        "jsd_L_med_unrel": 0.3739,
+        "jsd_R_to_B": 0.2364,
+        "jsd_R_med_unrel": 0.4597,
+        "pass": true
+      }
+    },
+    "n_pass": 5,
+    "pass": true
+  },
+  "NC_IND_LETTER": {
+    "triples": {
+      "d|(s,t)": {
+        "margin_L": 0.093,
+        "margin_R": 0.1498,
+        "fp": false
+      },
+      "m|(p,r)": {
+        "margin_L": 0.019,
+        "margin_R": 0.1241,
+        "fp": false
+      },
+      "l|(q,u)": {
+        "margin_L": -0.2376,
+        "margin_R": -0.0789,
+        "fp": false
+      },
+      "f|(n,t)": {
+        "margin_L": -0.0327,
+        "margin_R": 0.0641,
+        "fp": false
+      },
+      "b|(c,h)": {
+        "margin_L": 0.0358,
+        "margin_R": 0.1206,
+        "fp": false
+      },
+      "g|(t,r)": {
+        "margin_L": 0.028,
+        "margin_R": 0.143,
+        "fp": false
+      }
+    },
+    "n_fp": 0,
+    "pass": true
+  },
+  "PC_LATIN_MINPAIR": {
+    "n_pairs": 10,
+    "per_pair": [
+      {
+        "a": "rex",
+        "b": "regis",
+        "freq_a": 72,
+        "freq_b": 55,
+        "ppmi_cos": 0.2113
+      },
+      {
+        "a": "regis",
+        "b": "regi",
+        "freq_a": 55,
+        "freq_b": 18,
+        "ppmi_cos": 0.1098
+      },
+      {
+        "a": "regi",
+        "b": "regem",
+        "freq_a": 18,
+        "freq_b": 25,
+        "ppmi_cos": 0.1575
+      },
+      {
+        "a": "anno",
+        "b": "annis",
+        "freq_a": 54,
+        "freq_b": 22,
+        "ppmi_cos": 0.016
+      },
+      {
+        "a": "annos",
+        "b": "annis",
+        "freq_a": 25,
+        "freq_b": 22,
+        "ppmi_cos": 0.0085
+      },
+      {
+        "a": "die",
+        "b": "dies",
+        "freq_a": 35,
+        "freq_b": 21,
+        "ppmi_cos": 0.0226
+      },
+      {
+        "a": "loco",
+        "b": "locis",
+        "freq_a": 46,
+        "freq_b": 10,
+        "ppmi_cos": 0.1085
+      },
+      {
+        "a": "tempore",
+        "b": "temporibus",
+        "freq_a": 98,
+        "freq_b": 16,
+        "ppmi_cos": 0.1229
+      },
+      {
+        "a": "gentis",
+        "b": "gentem",
+        "freq_a": 32,
+        "freq_b": 26,
+        "ppmi_cos": 0.1768
+      },
+      {
+        "a": "ecclesiae",
+        "b": "ecclesiam",
+        "freq_a": 54,
+        "freq_b": 41,
+        "ppmi_cos": 0.0814
+      }
+    ],
+    "obs_mean": 0.1015,
+    "null_mean": 0.0292,
+    "null_sd": 0.0105,
+    "z": 6.88,
+    "p_ge": 0.00033,
+    "pass": true
+  },
+  "NC_RAND_MINPAIR": {
+    "n_seeds": 50,
+    "fpr_p05": 0.04,
+    "pass": true
+  },
+  "all_controls_pass": true,
+  "elapsed_sec": 2.13
+}

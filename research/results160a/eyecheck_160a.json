@@ -1,0 +1,173 @@
+{
+ "instrument": "Addendum A (A1 water = mask & C>=5 & hue in [100,300) & not ink & comp>=12px; A2 vessel box minus pool interiors; smallest-node rule)",
+ "rule": "OK iff no reason code; gate >= 80% OK",
+ "scored_by": "analyst (agent) viewing results160a/work/zoom/v1_<page>.png (unit crop + mask overlay); no colour statistic shown. Re-scored from scratch on Addendum-A masks; where an object is unchanged from v0 and the v0 reason still applies, the v0 call was kept.",
+ "scores": {
+  "f75r": {
+   "N1": "OK",
+   "N2": "OK",
+   "N5": "FAIL"
+  },
+  "f75v": {
+   "N3": "OK",
+   "N4": "OK"
+  },
+  "f76v": {
+   "N3": "OK",
+   "N4": "OK"
+  },
+  "f77r": {
+   "N11": "FAIL",
+   "N14": "OK",
+   "N15": "OK",
+   "N8": "FAIL",
+   "N9": "OK"
+  },
+  "f77v": {
+   "N1": "OK",
+   "N14": "OK",
+   "N19": "FAIL",
+   "N2": "OK",
+   "N20": "OK",
+   "N21": "OK",
+   "N3": "OK"
+  },
+  "f78r": {
+   "N10": "OK",
+   "N11": "OK"
+  },
+  "f78v": {
+   "N2": "OK"
+  },
+  "f79r": {
+   "N11": "OK",
+   "N6": "OK",
+   "N9": "OK"
+  },
+  "f79v": {
+   "N13": "OK",
+   "N3": "OK",
+   "N4": "OK",
+   "N6": "OK",
+   "N7": "OK"
+  },
+  "f80r": {
+   "N3": "OK",
+   "N4": "OK",
+   "N5": "OK",
+   "N7": "OK"
+  },
+  "f80v": {
+   "N10": "OK",
+   "N12": "OK",
+   "N3": "OK",
+   "N4": "OK",
+   "N8": "OK"
+  },
+  "f81r": {
+   "N1": "OK",
+   "N2": "OK"
+  },
+  "f81v": {
+   "N1": "OK"
+  },
+  "f82r": {
+   "N1": "OK",
+   "N14": "OK",
+   "N15": "OK",
+   "N16": "OK",
+   "N19": "OK",
+   "N5": "OK",
+   "N8": "OK"
+  },
+  "f82v": {
+   "N1": "OK",
+   "N11": "OK",
+   "N17": "OK",
+   "N19": "OK",
+   "N20": "OK",
+   "N21": "OK",
+   "N5": "OK",
+   "N9": "OK"
+  },
+  "f83r": {
+   "N1": "FAIL",
+   "N6": "FAIL",
+   "N7": "OK"
+  },
+  "f83v": {
+   "N1": "OK",
+   "N13": "FAIL",
+   "N16": "OK",
+   "N6": "FAIL",
+   "N8": "OK",
+   "N9": "OK"
+  },
+  "f84r": {
+   "N2": "OK",
+   "N3": "OK",
+   "N4": "OK"
+  },
+  "f84v": {
+   "N2": "OK",
+   "N3": "OK"
+  }
+ },
+ "reasons": {
+  "f75r:N5": "pipe_or_other",
+  "f77r:N11": "pipe_or_other",
+  "f77r:N8": "misplaced",
+  "f77v:N19": "pipe_or_other",
+  "f83r:N1": "misses",
+  "f83r:N6": "pipe_or_other",
+  "f83v:N13": "pipe_or_other",
+  "f83v:N6": "pipe_or_other"
+ },
+ "notes": {
+  "f75r:N5": "mask ~half green square in vessel, ~half pipe strokes crossing box (conservative)",
+  "f75v:N4": "pale blue now captured (v0 misses fixed); coverage partial but on the water",
+  "f76v:N4": "blue strokes in basin now captured (v0 misses fixed)",
+  "f77r:N11": "few px on yellow pipe stream; tub has no blue/green water",
+  "f77r:N15": "blue strokes on scaled tub, about half (same as v0)",
+  "f77r:N8": "mask on blue streaks on barrel exterior below rim, not water inside",
+  "f77r:N9": "blue inside tub rim plus inflow streak",
+  "f77v:N1": "blue band inside tub now captured (v0 misses fixed)",
+  "f77v:N14": "grey-blue tub water, partial coverage",
+  "f77v:N19": "unchanged object from v0: blue strokes on pouring scaled spout",
+  "f77v:N3": "pale blue now captured, scattered (v0 misses fixed)",
+  "f78r:N10": "small piece of blue inflow pipe at top inside outline (minor)",
+  "f78v:N2": "arched blue windows below excluded",
+  "f79r:N11": "some speckle over the unpainted pipe; mainly pool water",
+  "f79r:N9": "blue strokes now captured (v0 misses fixed)",
+  "f79v:N13": "small part of blue-grey creature at left inside outline (minor)",
+  "f79v:N3": "both blue patches in tub now captured (v0 borderline improved)",
+  "f79v:N4": "blue inside the curved vessel now captured (v0 misses fixed)",
+  "f80r:N5": "pale water at cup mouth now captured; small specks on cup band (v0 misses fixed)",
+  "f80r:N7": "water patches in cup now captured; small green patch at rim top-left (v0 misses fixed)",
+  "f80v:N10": "small bit of adjacent pipe at right edge",
+  "f80v:N12": "green and blue inside outline now captured (v0 misses fixed)",
+  "f81r:N1": "darkest green strokes in lower band partly unmasked (ink rule)",
+  "f81r:N2": "same as N1",
+  "f82r:N1": "borderline (same as v0): cup water plus specks and a sliver of headscarf at bottom of box",
+  "f82r:N14": "scattered pale specks outside vessel",
+  "f82r:N19": "some specks outside basin",
+  "f82v:N1": "small specks below cup",
+  "f82v:N11": "small specks outside right",
+  "f82v:N17": "small bits at foot of stand",
+  "f82v:N5": "outline holds green tub water and an adjacent blue mass; reader drew one pool (same as v0)",
+  "f83r:N1": "tall outline over figure stack; mask only faint specks on one figure (conservative, as v0)",
+  "f83r:N6": "mask is mainly the blue outflow cascade below the vessel (as v0)",
+  "f83v:N13": "mask on corner of neighbouring green pool and on pipe; almost nothing in tub (as v0)",
+  "f83v:N16": "about 40% of mask is green pipe paint (not mainly) (same as v0)",
+  "f83v:N6": "tiny mask, about half on outflow tube/spray rather than tub water (conservative)",
+  "f83v:N8": "darkest green hatching unmasked",
+  "f83v:N9": "darkest green hatching unmasked",
+  "f84r:N3": "includes a small dark-blue round object (bowl) at lower left; outline clips bottom edge",
+  "f84r:N4": "pale blue now captured (v0 misses fixed)",
+  "f84v:N3": "blue water now captured (v0 misses fixed)"
+ },
+ "n_measured": 71,
+ "n_ok": 63,
+ "frac_ok": 0.8873239436619719,
+ "passed": true
+}

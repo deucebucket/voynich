@@ -1,0 +1,203 @@
+{
+ "meta": {
+  "issue": 183,
+  "built_by": "scripts32/320_build_symbology.py",
+  "em_box": 1000,
+  "note": "Data only. No Voynich matching. pre1450 values: yes / likely / partly / unverified; 'unverified' means NOT shown to be pre-1450, not that it is post-1450."
+ },
+ "systems": [
+  {
+   "id": "alchemical",
+   "name": "Alchemical symbols (Unicode block U+1F700-1F773)",
+   "region": "Greek-Byzantine, Arabic, Latin Europe",
+   "system_date": {
+    "text": "Greek alchemical MSS (e.g. Marcianus gr. 299, 10th-11th c., copying late-antique material) to 18th c.; the Unicode block is a compilation across all periods",
+    "start": 300,
+    "end": 1800
+   },
+   "caveat": "The Unicode block merges signs from many periods and authors; this build does NOT verify per-sign first attestation. Every sign is flagged pre1450='unverified' unless a specific source was checked (none was at sign level).",
+   "n_signs": 116,
+   "pre1450_counts": {
+    "yes": 0,
+    "likely": 0,
+    "partly": 0,
+    "unverified": 116,
+    "no": 0
+   }
+  },
+  {
+   "id": "planetary_zodiac",
+   "name": "Planetary, lunar-node and zodiac signs",
+   "region": "Greek-Byzantine, Arabic, Latin Europe",
+   "system_date": {
+    "text": "planet signs in Byzantine Greek codices c. 10th c. (earlier papyri use letter abbreviations); zodiac glyphs in Greek horoscopes and medieval Latin astronomical MSS",
+    "start": 100,
+    "end": 1500
+   },
+   "caveat": "Shapes rendered are the modern Unicode (Noto) forms. Medieval forms differ for Jupiter (4-like), Saturn and Mars in some hands; only the Jupiter 4-form is added, as a schematic redraw (flagged). Exact first-attestation dates per sign not verified here.",
+   "n_signs": 22,
+   "pre1450_counts": {
+    "yes": 7,
+    "likely": 15,
+    "partly": 0,
+    "unverified": 0,
+    "no": 0
+   }
+  },
+  {
+   "id": "apothecary",
+   "name": "Apothecary weight and recipe signs",
+   "region": "Latin Europe (Greek/Arabic pharmacy roots)",
+   "system_date": {
+    "text": "signs in widespread use 16th-19th c.; medieval Latin pharmacy MSS (Antidotarium Nicolai, 12th c.; Mesue) used weight names and some signs; per-sign earliest dates not verified",
+    "start": 1100,
+    "end": 1850
+   },
+   "caveat": "Pre-1450 status of each sign is 'unverified': the weight system (libra, uncia, drachma, scrupulum, granum) is medieval; the specific printed signs are mostly attested in later print. Do not treat as pre-1450 without a manuscript check.",
+   "n_signs": 5,
+   "pre1450_counts": {
+    "yes": 0,
+    "likely": 0,
+    "partly": 0,
+    "unverified": 5,
+    "no": 0
+   }
+  },
+  {
+   "id": "scribal_abbreviation",
+   "name": "Latin scribal abbreviation marks (precomposed Unicode medieval letters)",
+   "region": "Latin Europe",
+   "system_date": {
+    "text": "Roman notae and Tironian roots; Insular and Carolingian development; mass use 12th-15th c. (Cappelli, Lexicon abbreviaturarum, Milan 1899/1912, public domain)",
+    "start": 700,
+    "end": 1500
+   },
+   "caveat": "Meanings follow Unicode/Wikipedia/MUFI usage notes and general palaeographic knowledge; Cappelli's own plates were NOT vectorised or re-read in this build (the Lexicon's sign list is the intended reference). Rendering is a modern font's reading of the sign, not a facsimile. Combining abbreviation marks (macron, superscripts, hooks) are skipped: they are modifiers, not stand-alone signs. Meanings vary by scribe and context.",
+   "n_signs": 12,
+   "pre1450_counts": {
+    "yes": 12,
+    "likely": 0,
+    "partly": 0,
+    "unverified": 0,
+    "no": 0
+   }
+  },
+  {
+   "id": "tironian",
+   "name": "Tironian notes (Roman shorthand)",
+   "region": "Roman Empire; Carolingian and later monasteries",
+   "system_date": {
+    "text": "traditionally Tiro, 1st c. BCE; Carolingian Tironian psalters and dictionaries 8th-11th c.; the et sign persists to the 15th c.",
+    "start": -63,
+    "end": 1500
+   },
+   "caveat": "Only the one Unicode-encoded sign (et) is included. The ~4,000 notes of the Tironian dictionaries exist only as manuscript images; none vectorised here (see README: skipped).",
+   "n_signs": 1,
+   "pre1450_counts": {
+    "yes": 1,
+    "likely": 0,
+    "partly": 0,
+    "unverified": 0,
+    "no": 0
+   }
+  },
+  {
+   "id": "cistercian",
+   "name": "Cistercian numerals (units, tens, hundreds, thousands primitives)",
+   "region": "Cistercian monasteries (France, England, Germany, Italy, Scandinavia)",
+   "system_date": {
+    "text": "attributed to Cistercian monks, c. 13th c.; in use to c. 15th c.",
+    "start": 1200,
+    "end": 1500
+   },
+   "caveat": "Drawn from the published quadrant geometry (same as data27); stroke proportions are mine. Date range is as given by Wikipedia/data27, secondary.",
+   "n_signs": 36,
+   "pre1450_counts": {
+    "yes": 36,
+    "likely": 0,
+    "partly": 0,
+    "unverified": 0,
+    "no": 0
+   }
+  },
+  {
+   "id": "runes",
+   "name": "Runes: Elder Futhark, Younger Futhark, Anglo-Saxon futhorc, medieval runes",
+   "region": "Germanic Europe (Scandinavia, Britain, Frisia)",
+   "system_date": {
+    "text": "Elder c. 150-800 CE; futhorc c. 5th-11th c.; Younger c. 800-1100 and later; medieval runes c. 1100-1500",
+    "start": 150,
+    "end": 1500
+   },
+   "caveat": "Dates are per-alphabet ranges from Wikipedia (secondary); Page 2006 and Barnes 2012 are the scholarly anchors but were not read here. Glyph = Noto Sans Runic rendering of Unicode runes, i.e. a standardised shape; real inscriptions vary widely. Medieval set = dotted/extra runes and Unicode calendar symbols, attested but per-sign dating not checked; Q and X are Latin-letter equivalents.",
+   "n_signs": 103,
+   "pre1450_counts": {
+    "yes": 88,
+    "likely": 0,
+    "partly": 15,
+    "unverified": 0,
+    "no": 0
+   }
+  },
+  {
+   "id": "masons_marks",
+   "name": "Masons' marks (Steinmetzzeichen), Rziha 1881/1883 plates",
+   "region": "Central Europe",
+   "system_date": {
+    "text": "style periods as headed by Rziha: Romanesque / Byzantine / Roman (pre-1450), Gothic (unverified), Renaissance (post-1450)",
+    "start": null,
+    "end": null
+   },
+   "caveat": "Auto-extracted from public-domain scans; see data32/masons_marks/README.md. Gothic plates are not shown to be pre-1450.",
+   "n_signs": 1136,
+   "pre1450_counts": {
+    "yes": 169,
+    "likely": 0,
+    "partly": 0,
+    "unverified": 917,
+    "no": 50
+   }
+  },
+  {
+   "id": "masons_grids",
+   "name": "Masons' lodge grids (Rziha's 14 General-Schluessel)",
+   "region": "Central Europe",
+   "system_date": {
+    "text": "style periods as headed by Rziha: Romanesque / Byzantine / Roman (pre-1450), Gothic (unverified), Renaissance (post-1450)",
+    "start": null,
+    "end": null
+   },
+   "caveat": "Auto-extracted from public-domain scans; see data32/masons_marks/README.md. Gothic plates are not shown to be pre-1450.",
+   "n_signs": 14,
+   "pre1450_counts": {
+    "yes": 0,
+    "likely": 0,
+    "partly": 0,
+    "unverified": 14,
+    "no": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "id": "charakteres",
+   "reason": "no Unicode encoding; sources are manuscript images (Picatrix Latin 1256 and Arabic; Key of Solomon MSS 14th-17th c.; Agrippa 1533 is later). Mathers 1888 plates (Wikimedia, public domain) are whole pentacles of 16th-17th c. MSS, not a sign inventory. Not vectorised."
+  },
+  {
+   "id": "cipher_alphabets",
+   "reason": "Meister 1902 plates (and Cappelli's plates) are scans needing manual vectorising; no Unicode encoding. Candidate pre-1450 targets: Gabriele de Lavinde nomenclator (1379), Simeone de Crema (Mantua, 1401). Not done."
+  },
+  {
+   "id": "tironian_notes_full",
+   "reason": "only the Unicode-encoded et sign is included; the dictionary notes exist only as MS images"
+  },
+  {
+   "id": "merchants_marks",
+   "reason": "belongs to issue #181 (Hudd); not part of this task"
+  },
+  {
+   "id": "numeral_systems_other",
+   "reason": "the other 57 data27 numeral systems stay in data27/ (PNG only); only Cistercian was re-emitted as SVG here"
+  }
+ ]
+}

@@ -1,0 +1,1225 @@
+{
+ "meta": {
+  "n_seeds": 30,
+  "seed0": 1000,
+  "parts": [
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "null": "global word shuffle",
+  "matched_token_count": 10832,
+  "note": "the statistic is invariant to any reordering inside a part, so within-line and within-page shuffles cannot serve as nulls for it"
+ },
+ "matched_10832_tokens": {
+  "voynich_running_first": {
+   "n_tokens": 10832,
+   "n_types": 3138,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": 0.08698,
+     "raw_mi": 0.7134,
+     "shuffle_mean": 0.6264,
+     "shuffle_sd": 0.00388,
+     "z": 22.4157
+    },
+    "8": {
+     "excess_bits_per_word": 0.12534,
+     "raw_mi": 1.1751,
+     "shuffle_mean": 1.0498,
+     "shuffle_sd": 0.00516,
+     "z": 24.2691
+    },
+    "16": {
+     "excess_bits_per_word": 0.13751,
+     "raw_mi": 1.7003,
+     "shuffle_mean": 1.5628,
+     "shuffle_sd": 0.0047,
+     "z": 29.2499
+    },
+    "32": {
+     "excess_bits_per_word": 0.16239,
+     "raw_mi": 2.332,
+     "shuffle_mean": 2.1696,
+     "shuffle_sd": 0.0051,
+     "z": 31.864
+    },
+    "64": {
+     "excess_bits_per_word": 0.16784,
+     "raw_mi": 3.0415,
+     "shuffle_mean": 2.8737,
+     "shuffle_sd": 0.0049,
+     "z": 34.2765
+    },
+    "128": {
+     "excess_bits_per_word": 0.14067,
+     "raw_mi": 3.8081,
+     "shuffle_mean": 3.6674,
+     "shuffle_sd": 0.0052,
+     "z": 27.0378
+    }
+   },
+   "max_excess_bits_per_word": 0.16784,
+   "parts_at_max": 64
+  },
+  "voynich_currier_A_only": {
+   "n_tokens": 10832,
+   "n_types": 3150,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": 0.13286,
+     "raw_mi": 0.7613,
+     "shuffle_mean": 0.6284,
+     "shuffle_sd": 0.00419,
+     "z": 31.7137
+    },
+    "8": {
+     "excess_bits_per_word": 0.16184,
+     "raw_mi": 1.2136,
+     "shuffle_mean": 1.0517,
+     "shuffle_sd": 0.00556,
+     "z": 29.1217
+    },
+    "16": {
+     "excess_bits_per_word": 0.16349,
+     "raw_mi": 1.7245,
+     "shuffle_mean": 1.561,
+     "shuffle_sd": 0.00479,
+     "z": 34.1473
+    },
+    "32": {
+     "excess_bits_per_word": 0.16945,
+     "raw_mi": 2.3336,
+     "shuffle_mean": 2.1641,
+     "shuffle_sd": 0.00522,
+     "z": 32.4496
+    },
+    "64": {
+     "excess_bits_per_word": 0.15,
+     "raw_mi": 3.0145,
+     "shuffle_mean": 2.8645,
+     "shuffle_sd": 0.00472,
+     "z": 31.7507
+    },
+    "128": {
+     "excess_bits_per_word": 0.1202,
+     "raw_mi": 3.7699,
+     "shuffle_mean": 3.6497,
+     "shuffle_sd": 0.00579,
+     "z": 20.7536
+    }
+   },
+   "max_excess_bits_per_word": 0.16945,
+   "parts_at_max": 32
+  },
+  "voynich_currier_B_only": {
+   "n_tokens": 10832,
+   "n_types": 2509,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": 0.12874,
+     "raw_mi": 0.6292,
+     "shuffle_mean": 0.5004,
+     "shuffle_sd": 0.00291,
+     "z": 44.2764
+    },
+    "8": {
+     "excess_bits_per_word": 0.16853,
+     "raw_mi": 1.0144,
+     "shuffle_mean": 0.8458,
+     "shuffle_sd": 0.0037,
+     "z": 45.5599
+    },
+    "16": {
+     "excess_bits_per_word": 0.19786,
+     "raw_mi": 1.469,
+     "shuffle_mean": 1.2711,
+     "shuffle_sd": 0.00445,
+     "z": 44.4185
+    },
+    "32": {
+     "excess_bits_per_word": 0.20147,
+     "raw_mi": 1.9947,
+     "shuffle_mean": 1.7932,
+     "shuffle_sd": 0.00461,
+     "z": 43.7022
+    },
+    "64": {
+     "excess_bits_per_word": 0.201,
+     "raw_mi": 2.6209,
+     "shuffle_mean": 2.4199,
+     "shuffle_sd": 0.00531,
+     "z": 37.8211
+    },
+    "128": {
+     "excess_bits_per_word": 0.1733,
+     "raw_mi": 3.3259,
+     "shuffle_mean": 3.1526,
+     "shuffle_sd": 0.0041,
+     "z": 42.2649
+    }
+   },
+   "max_excess_bits_per_word": 0.20147,
+   "parts_at_max": 32
+  },
+  "timm_schinner_generated": {
+   "n_tokens": 10832,
+   "n_types": 2228,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": 0.26834,
+     "raw_mi": 0.7305,
+     "shuffle_mean": 0.4622,
+     "shuffle_sd": 0.0042,
+     "z": 63.8735
+    },
+    "8": {
+     "excess_bits_per_word": 0.37521,
+     "raw_mi": 1.1883,
+     "shuffle_mean": 0.8131,
+     "shuffle_sd": 0.00495,
+     "z": 75.7789
+    },
+    "16": {
+     "excess_bits_per_word": 0.44162,
+     "raw_mi": 1.7013,
+     "shuffle_mean": 1.2597,
+     "shuffle_sd": 0.00518,
+     "z": 85.2377
+    },
+    "32": {
+     "excess_bits_per_word": 0.45601,
+     "raw_mi": 2.2622,
+     "shuffle_mean": 1.8062,
+     "shuffle_sd": 0.00469,
+     "z": 97.2252
+    },
+    "64": {
+     "excess_bits_per_word": 0.40647,
+     "raw_mi": 2.8574,
+     "shuffle_mean": 2.451,
+     "shuffle_sd": 0.00531,
+     "z": 76.5365
+    },
+    "128": {
+     "excess_bits_per_word": 0.32089,
+     "raw_mi": 3.5112,
+     "shuffle_mean": 3.1903,
+     "shuffle_sd": 0.00592,
+     "z": 54.2223
+    }
+   },
+   "max_excess_bits_per_word": 0.45601,
+   "parts_at_max": 32
+  },
+  "naibbe_pliny_ciphertext": {
+   "n_tokens": 10832,
+   "n_types": 3122,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": -0.00151,
+     "raw_mi": 0.6437,
+     "shuffle_mean": 0.6453,
+     "shuffle_sd": 0.00384,
+     "z": -0.3938
+    },
+    "8": {
+     "excess_bits_per_word": -0.00444,
+     "raw_mi": 1.0895,
+     "shuffle_mean": 1.0939,
+     "shuffle_sd": 0.00396,
+     "z": -1.1215
+    },
+    "16": {
+     "excess_bits_per_word": 0.00315,
+     "raw_mi": 1.6236,
+     "shuffle_mean": 1.6204,
+     "shuffle_sd": 0.00427,
+     "z": 0.737
+    },
+    "32": {
+     "excess_bits_per_word": 0.0005,
+     "raw_mi": 2.2293,
+     "shuffle_mean": 2.2288,
+     "shuffle_sd": 0.00391,
+     "z": 0.1265
+    },
+    "64": {
+     "excess_bits_per_word": -0.00105,
+     "raw_mi": 2.9299,
+     "shuffle_mean": 2.931,
+     "shuffle_sd": 0.00495,
+     "z": -0.2127
+    },
+    "128": {
+     "excess_bits_per_word": -0.00527,
+     "raw_mi": 3.719,
+     "shuffle_mean": 3.7242,
+     "shuffle_sd": 0.00508,
+     "z": -1.037
+    }
+   },
+   "max_excess_bits_per_word": 0.00315,
+   "parts_at_max": 16
+  },
+  "latin_bede": {
+   "n_tokens": 10832,
+   "n_types": 4879,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": 0.15946,
+     "raw_mi": 1.1297,
+     "shuffle_mean": 0.9702,
+     "shuffle_sd": 0.00584,
+     "z": 27.3148
+    },
+    "8": {
+     "excess_bits_per_word": 0.18349,
+     "raw_mi": 1.7677,
+     "shuffle_mean": 1.5842,
+     "shuffle_sd": 0.00482,
+     "z": 38.0722
+    },
+    "16": {
+     "excess_bits_per_word": 0.17115,
+     "raw_mi": 2.4458,
+     "shuffle_mean": 2.2746,
+     "shuffle_sd": 0.00382,
+     "z": 44.7746
+    },
+    "32": {
+     "excess_bits_per_word": 0.15006,
+     "raw_mi": 3.1887,
+     "shuffle_mean": 3.0387,
+     "shuffle_sd": 0.0039,
+     "z": 38.4313
+    },
+    "64": {
+     "excess_bits_per_word": 0.12018,
+     "raw_mi": 3.9855,
+     "shuffle_mean": 3.8653,
+     "shuffle_sd": 0.004,
+     "z": 30.0718
+    },
+    "128": {
+     "excess_bits_per_word": 0.08236,
+     "raw_mi": 4.829,
+     "shuffle_mean": 4.7466,
+     "shuffle_sd": 0.00336,
+     "z": 24.5331
+    }
+   },
+   "max_excess_bits_per_word": 0.18349,
+   "parts_at_max": 8
+  },
+  "latin_caesar": {
+   "n_tokens": 10832,
+   "n_types": 3585,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": 0.07036,
+     "raw_mi": 0.797,
+     "shuffle_mean": 0.7266,
+     "shuffle_sd": 0.00367,
+     "z": 19.153
+    },
+    "8": {
+     "excess_bits_per_word": 0.10691,
+     "raw_mi": 1.3304,
+     "shuffle_mean": 1.2235,
+     "shuffle_sd": 0.00517,
+     "z": 20.6649
+    },
+    "16": {
+     "excess_bits_per_word": 0.12792,
+     "raw_mi": 1.9427,
+     "shuffle_mean": 1.8147,
+     "shuffle_sd": 0.00535,
+     "z": 23.8939
+    },
+    "32": {
+     "excess_bits_per_word": 0.12071,
+     "raw_mi": 2.6195,
+     "shuffle_mean": 2.4988,
+     "shuffle_sd": 0.00614,
+     "z": 19.6745
+    },
+    "64": {
+     "excess_bits_per_word": 0.09989,
+     "raw_mi": 3.3683,
+     "shuffle_mean": 3.2684,
+     "shuffle_sd": 0.00399,
+     "z": 25.0486
+    },
+    "128": {
+     "excess_bits_per_word": 0.06616,
+     "raw_mi": 4.1778,
+     "shuffle_mean": 4.1117,
+     "shuffle_sd": 0.00451,
+     "z": 14.6704
+    }
+   },
+   "max_excess_bits_per_word": 0.12792,
+   "parts_at_max": 16
+  },
+  "italian_dante": {
+   "n_tokens": 10832,
+   "n_types": 2884,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": 0.02506,
+     "raw_mi": 0.6055,
+     "shuffle_mean": 0.5804,
+     "shuffle_sd": 0.00404,
+     "z": 6.2057
+    },
+    "8": {
+     "excess_bits_per_word": 0.04343,
+     "raw_mi": 1.0164,
+     "shuffle_mean": 0.973,
+     "shuffle_sd": 0.00435,
+     "z": 9.9878
+    },
+    "16": {
+     "excess_bits_per_word": 0.05616,
+     "raw_mi": 1.5003,
+     "shuffle_mean": 1.4442,
+     "shuffle_sd": 0.00477,
+     "z": 11.782
+    },
+    "32": {
+     "excess_bits_per_word": 0.06447,
+     "raw_mi": 2.062,
+     "shuffle_mean": 1.9975,
+     "shuffle_sd": 0.00503,
+     "z": 12.8109
+    },
+    "64": {
+     "excess_bits_per_word": 0.05427,
+     "raw_mi": 2.6934,
+     "shuffle_mean": 2.6391,
+     "shuffle_sd": 0.00501,
+     "z": 10.8226
+    },
+    "128": {
+     "excess_bits_per_word": 0.04755,
+     "raw_mi": 3.4122,
+     "shuffle_mean": 3.3646,
+     "shuffle_sd": 0.0042,
+     "z": 11.3185
+    }
+   },
+   "max_excess_bits_per_word": 0.06447,
+   "parts_at_max": 32
+  },
+  "italian_prose": {
+   "n_tokens": 10832,
+   "n_types": 2647,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": 0.10663,
+     "raw_mi": 0.6434,
+     "shuffle_mean": 0.5367,
+     "shuffle_sd": 0.00356,
+     "z": 29.929
+    },
+    "8": {
+     "excess_bits_per_word": 0.139,
+     "raw_mi": 1.05,
+     "shuffle_mean": 0.911,
+     "shuffle_sd": 0.00445,
+     "z": 31.2561
+    },
+    "16": {
+     "excess_bits_per_word": 0.1216,
+     "raw_mi": 1.4913,
+     "shuffle_mean": 1.3697,
+     "shuffle_sd": 0.00541,
+     "z": 22.485
+    },
+    "32": {
+     "excess_bits_per_word": 0.11362,
+     "raw_mi": 2.0311,
+     "shuffle_mean": 1.9175,
+     "shuffle_sd": 0.0054,
+     "z": 21.0365
+    },
+    "64": {
+     "excess_bits_per_word": 0.10384,
+     "raw_mi": 2.6607,
+     "shuffle_mean": 2.5569,
+     "shuffle_sd": 0.00628,
+     "z": 16.5465
+    },
+    "128": {
+     "excess_bits_per_word": 0.0841,
+     "raw_mi": 3.3725,
+     "shuffle_mean": 3.2884,
+     "shuffle_sd": 0.00535,
+     "z": 15.7258
+    }
+   },
+   "max_excess_bits_per_word": 0.139,
+   "parts_at_max": 8
+  },
+  "NEG_iid_caesar_vocab": {
+   "n_tokens": 10832,
+   "n_types": 3601,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": -0.0089,
+     "raw_mi": 0.7315,
+     "shuffle_mean": 0.7404,
+     "shuffle_sd": 0.00612,
+     "z": -1.4541
+    },
+    "8": {
+     "excess_bits_per_word": -0.0037,
+     "raw_mi": 1.2597,
+     "shuffle_mean": 1.2634,
+     "shuffle_sd": 0.00591,
+     "z": -0.6254
+    },
+    "16": {
+     "excess_bits_per_word": 0.00121,
+     "raw_mi": 1.8843,
+     "shuffle_mean": 1.8831,
+     "shuffle_sd": 0.00545,
+     "z": 0.2229
+    },
+    "32": {
+     "excess_bits_per_word": 0.00154,
+     "raw_mi": 2.5937,
+     "shuffle_mean": 2.5922,
+     "shuffle_sd": 0.0046,
+     "z": 0.3344
+    },
+    "64": {
+     "excess_bits_per_word": 0.00064,
+     "raw_mi": 3.38,
+     "shuffle_mean": 3.3794,
+     "shuffle_sd": 0.00404,
+     "z": 0.1594
+    },
+    "128": {
+     "excess_bits_per_word": 0.00308,
+     "raw_mi": 4.2374,
+     "shuffle_mean": 4.2343,
+     "shuffle_sd": 0.00341,
+     "z": 0.9051
+    }
+   },
+   "max_excess_bits_per_word": 0.00308,
+   "parts_at_max": 128
+  },
+  "POS_recency_copy_c0.1_R300": {
+   "n_tokens": 10832,
+   "n_types": 3374,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": 0.07214,
+     "raw_mi": 0.7743,
+     "shuffle_mean": 0.7021,
+     "shuffle_sd": 0.00444,
+     "z": 16.2493
+    },
+    "8": {
+     "excess_bits_per_word": 0.10119,
+     "raw_mi": 1.3132,
+     "shuffle_mean": 1.212,
+     "shuffle_sd": 0.00577,
+     "z": 17.5519
+    },
+    "16": {
+     "excess_bits_per_word": 0.11092,
+     "raw_mi": 1.9306,
+     "shuffle_mean": 1.8197,
+     "shuffle_sd": 0.00514,
+     "z": 21.5648
+    },
+    "32": {
+     "excess_bits_per_word": 0.09193,
+     "raw_mi": 2.6105,
+     "shuffle_mean": 2.5186,
+     "shuffle_sd": 0.00451,
+     "z": 20.3671
+    },
+    "64": {
+     "excess_bits_per_word": 0.05203,
+     "raw_mi": 3.3495,
+     "shuffle_mean": 3.2974,
+     "shuffle_sd": 0.00406,
+     "z": 12.8018
+    },
+    "128": {
+     "excess_bits_per_word": 0.0269,
+     "raw_mi": 4.1723,
+     "shuffle_mean": 4.1454,
+     "shuffle_sd": 0.00447,
+     "z": 6.0237
+    }
+   },
+   "max_excess_bits_per_word": 0.11092,
+   "parts_at_max": 16
+  },
+  "POS_recency_copy_c0.3_R300": {
+   "n_tokens": 10832,
+   "n_types": 2852,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": 0.24506,
+     "raw_mi": 0.8502,
+     "shuffle_mean": 0.6052,
+     "shuffle_sd": 0.00564,
+     "z": 43.4646
+    },
+    "8": {
+     "excess_bits_per_word": 0.33745,
+     "raw_mi": 1.4132,
+     "shuffle_mean": 1.0758,
+     "shuffle_sd": 0.00525,
+     "z": 64.2329
+    },
+    "16": {
+     "excess_bits_per_word": 0.35896,
+     "raw_mi": 2.0149,
+     "shuffle_mean": 1.6559,
+     "shuffle_sd": 0.00459,
+     "z": 78.2375
+    },
+    "32": {
+     "excess_bits_per_word": 0.28975,
+     "raw_mi": 2.6273,
+     "shuffle_mean": 2.3376,
+     "shuffle_sd": 0.00475,
+     "z": 61.0335
+    },
+    "64": {
+     "excess_bits_per_word": 0.16817,
+     "raw_mi": 3.2751,
+     "shuffle_mean": 3.107,
+     "shuffle_sd": 0.00387,
+     "z": 43.4153
+    },
+    "128": {
+     "excess_bits_per_word": 0.09145,
+     "raw_mi": 4.0394,
+     "shuffle_mean": 3.948,
+     "shuffle_sd": 0.00457,
+     "z": 20.0017
+    }
+   },
+   "max_excess_bits_per_word": 0.35896,
+   "parts_at_max": 16
+  },
+  "POS_recency_copy_c0.5_R300": {
+   "n_tokens": 10832,
+   "n_types": 2240,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": 0.47097,
+     "raw_mi": 0.9514,
+     "shuffle_mean": 0.4804,
+     "shuffle_sd": 0.00387,
+     "z": 121.611
+    },
+    "8": {
+     "excess_bits_per_word": 0.64651,
+     "raw_mi": 1.5332,
+     "shuffle_mean": 0.8867,
+     "shuffle_sd": 0.00568,
+     "z": 113.7527
+    },
+    "16": {
+     "excess_bits_per_word": 0.70004,
+     "raw_mi": 2.1168,
+     "shuffle_mean": 1.4168,
+     "shuffle_sd": 0.00576,
+     "z": 121.5846
+    },
+    "32": {
+     "excess_bits_per_word": 0.57982,
+     "raw_mi": 2.6391,
+     "shuffle_mean": 2.0593,
+     "shuffle_sd": 0.00545,
+     "z": 106.419
+    },
+    "64": {
+     "excess_bits_per_word": 0.37399,
+     "raw_mi": 3.1722,
+     "shuffle_mean": 2.7982,
+     "shuffle_sd": 0.00512,
+     "z": 72.986
+    },
+    "128": {
+     "excess_bits_per_word": 0.21877,
+     "raw_mi": 3.8367,
+     "shuffle_mean": 3.6179,
+     "shuffle_sd": 0.00349,
+     "z": 62.7113
+    }
+   },
+   "max_excess_bits_per_word": 0.70004,
+   "parts_at_max": 16
+  },
+  "POS_recency_copy_c0.7_R300": {
+   "n_tokens": 10832,
+   "n_types": 1597,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": 0.7905,
+     "raw_mi": 1.1359,
+     "shuffle_mean": 0.3454,
+     "shuffle_sd": 0.00425,
+     "z": 185.7895
+    },
+    "8": {
+     "excess_bits_per_word": 1.07327,
+     "raw_mi": 1.7317,
+     "shuffle_mean": 0.6585,
+     "shuffle_sd": 0.0046,
+     "z": 233.4888
+    },
+    "16": {
+     "excess_bits_per_word": 1.13224,
+     "raw_mi": 2.226,
+     "shuffle_mean": 1.0937,
+     "shuffle_sd": 0.00572,
+     "z": 197.8671
+    },
+    "32": {
+     "excess_bits_per_word": 0.98393,
+     "raw_mi": 2.64,
+     "shuffle_mean": 1.6561,
+     "shuffle_sd": 0.00593,
+     "z": 165.9528
+    },
+    "64": {
+     "excess_bits_per_word": 0.69656,
+     "raw_mi": 3.0332,
+     "shuffle_mean": 2.3366,
+     "shuffle_sd": 0.00578,
+     "z": 120.4756
+    },
+    "128": {
+     "excess_bits_per_word": 0.45824,
+     "raw_mi": 3.5745,
+     "shuffle_mean": 3.1162,
+     "shuffle_sd": 0.00559,
+     "z": 81.9985
+    }
+   },
+   "max_excess_bits_per_word": 1.13224,
+   "parts_at_max": 16
+  },
+  "POS_recency_copy_c0.5_R50": {
+   "n_tokens": 10832,
+   "n_types": 2269,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": 0.51599,
+     "raw_mi": 1.003,
+     "shuffle_mean": 0.487,
+     "shuffle_sd": 0.00549,
+     "z": 93.9165
+    },
+    "8": {
+     "excess_bits_per_word": 0.7388,
+     "raw_mi": 1.6355,
+     "shuffle_mean": 0.8967,
+     "shuffle_sd": 0.00527,
+     "z": 140.2318
+    },
+    "16": {
+     "excess_bits_per_word": 0.92322,
+     "raw_mi": 2.3538,
+     "shuffle_mean": 1.4306,
+     "shuffle_sd": 0.00474,
+     "z": 194.7587
+    },
+    "32": {
+     "excess_bits_per_word": 1.02672,
+     "raw_mi": 3.1052,
+     "shuffle_mean": 2.0785,
+     "shuffle_sd": 0.0038,
+     "z": 270.1441
+    },
+    "64": {
+     "excess_bits_per_word": 1.03167,
+     "raw_mi": 3.858,
+     "shuffle_mean": 2.8263,
+     "shuffle_sd": 0.0046,
+     "z": 224.1826
+    },
+    "128": {
+     "excess_bits_per_word": 0.88336,
+     "raw_mi": 4.5398,
+     "shuffle_mean": 3.6564,
+     "shuffle_sd": 0.00447,
+     "z": 197.5747
+    }
+   },
+   "max_excess_bits_per_word": 1.03167,
+   "parts_at_max": 64
+  },
+  "POS_recency_copy_c0.5_R2000": {
+   "n_tokens": 10832,
+   "n_types": 2231,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": 0.26541,
+     "raw_mi": 0.7433,
+     "shuffle_mean": 0.4779,
+     "shuffle_sd": 0.00456,
+     "z": 58.2595
+    },
+    "8": {
+     "excess_bits_per_word": 0.22307,
+     "raw_mi": 1.1034,
+     "shuffle_mean": 0.8803,
+     "shuffle_sd": 0.00495,
+     "z": 45.0509
+    },
+    "16": {
+     "excess_bits_per_word": 0.1608,
+     "raw_mi": 1.566,
+     "shuffle_mean": 1.4052,
+     "shuffle_sd": 0.00505,
+     "z": 31.8647
+    },
+    "32": {
+     "excess_bits_per_word": 0.10939,
+     "raw_mi": 2.1532,
+     "shuffle_mean": 2.0438,
+     "shuffle_sd": 0.00485,
+     "z": 22.5649
+    },
+    "64": {
+     "excess_bits_per_word": 0.07172,
+     "raw_mi": 2.851,
+     "shuffle_mean": 2.7793,
+     "shuffle_sd": 0.00494,
+     "z": 14.519
+    },
+    "128": {
+     "excess_bits_per_word": 0.03969,
+     "raw_mi": 3.6356,
+     "shuffle_mean": 3.5959,
+     "shuffle_sd": 0.00449,
+     "z": 8.837
+    }
+   },
+   "max_excess_bits_per_word": 0.26541,
+   "parts_at_max": 4
+  }
+ },
+ "matched_34764_tokens": {
+  "voynich_running [34764]": {
+   "n_tokens": 34764,
+   "n_types": 7005,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": 0.19219,
+     "raw_mi": 0.6278,
+     "shuffle_mean": 0.4356,
+     "shuffle_sd": 0.00214,
+     "z": 89.9576
+    },
+    "8": {
+     "excess_bits_per_word": 0.23644,
+     "raw_mi": 0.9727,
+     "shuffle_mean": 0.7362,
+     "shuffle_sd": 0.00234,
+     "z": 101.2394
+    },
+    "16": {
+     "excess_bits_per_word": 0.28513,
+     "raw_mi": 1.3923,
+     "shuffle_mean": 1.1072,
+     "shuffle_sd": 0.0029,
+     "z": 98.4774
+    },
+    "32": {
+     "excess_bits_per_word": 0.31117,
+     "raw_mi": 1.8695,
+     "shuffle_mean": 1.5583,
+     "shuffle_sd": 0.00307,
+     "z": 101.3862
+    },
+    "64": {
+     "excess_bits_per_word": 0.30839,
+     "raw_mi": 2.4107,
+     "shuffle_mean": 2.1023,
+     "shuffle_sd": 0.00273,
+     "z": 112.9511
+    },
+    "128": {
+     "excess_bits_per_word": 0.29331,
+     "raw_mi": 3.041,
+     "shuffle_mean": 2.7477,
+     "shuffle_sd": 0.00314,
+     "z": 93.4399
+    }
+   },
+   "max_excess_bits_per_word": 0.31117,
+   "parts_at_max": 32
+  },
+  "naibbe_pliny_ciphertext [34764]": {
+   "n_tokens": 34764,
+   "n_types": 5600,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": -0.0012,
+     "raw_mi": 0.3738,
+     "shuffle_mean": 0.375,
+     "shuffle_sd": 0.00234,
+     "z": -0.5143
+    },
+    "8": {
+     "excess_bits_per_word": -0.00011,
+     "raw_mi": 0.6831,
+     "shuffle_mean": 0.6832,
+     "shuffle_sd": 0.00288,
+     "z": -0.0389
+    },
+    "16": {
+     "excess_bits_per_word": -0.00245,
+     "raw_mi": 1.0721,
+     "shuffle_mean": 1.0746,
+     "shuffle_sd": 0.00269,
+     "z": -0.9121
+    },
+    "32": {
+     "excess_bits_per_word": -0.00144,
+     "raw_mi": 1.5429,
+     "shuffle_mean": 1.5443,
+     "shuffle_sd": 0.00282,
+     "z": -0.5117
+    },
+    "64": {
+     "excess_bits_per_word": 0.00224,
+     "raw_mi": 2.0942,
+     "shuffle_mean": 2.092,
+     "shuffle_sd": 0.00278,
+     "z": 0.8055
+    },
+    "128": {
+     "excess_bits_per_word": -0.00157,
+     "raw_mi": 2.7239,
+     "shuffle_mean": 2.7255,
+     "shuffle_sd": 0.00212,
+     "z": -0.7405
+    }
+   },
+   "max_excess_bits_per_word": 0.00224,
+   "parts_at_max": 64
+  },
+  "latin_bede [34764]": {
+   "n_tokens": 34764,
+   "n_types": 10609,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": 0.1129,
+     "raw_mi": 0.7822,
+     "shuffle_mean": 0.6693,
+     "shuffle_sd": 0.0026,
+     "z": 43.3785
+    },
+    "8": {
+     "excess_bits_per_word": 0.15513,
+     "raw_mi": 1.2774,
+     "shuffle_mean": 1.1223,
+     "shuffle_sd": 0.00256,
+     "z": 60.6232
+    },
+    "16": {
+     "excess_bits_per_word": 0.16241,
+     "raw_mi": 1.8222,
+     "shuffle_mean": 1.6598,
+     "shuffle_sd": 0.00283,
+     "z": 57.3258
+    },
+    "32": {
+     "excess_bits_per_word": 0.16062,
+     "raw_mi": 2.4403,
+     "shuffle_mean": 2.2796,
+     "shuffle_sd": 0.00283,
+     "z": 56.8551
+    },
+    "64": {
+     "excess_bits_per_word": 0.14904,
+     "raw_mi": 3.1264,
+     "shuffle_mean": 2.9774,
+     "shuffle_sd": 0.00275,
+     "z": 54.1912
+    },
+    "128": {
+     "excess_bits_per_word": 0.12134,
+     "raw_mi": 3.8676,
+     "shuffle_mean": 3.7463,
+     "shuffle_sd": 0.00249,
+     "z": 48.6568
+    }
+   },
+   "max_excess_bits_per_word": 0.16241,
+   "parts_at_max": 16
+  },
+  "latin_caesar [34764]": {
+   "n_tokens": 34764,
+   "n_types": 8284,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": 0.09595,
+     "raw_mi": 0.6264,
+     "shuffle_mean": 0.5305,
+     "shuffle_sd": 0.0023,
+     "z": 41.6413
+    },
+    "8": {
+     "excess_bits_per_word": 0.11087,
+     "raw_mi": 1.0263,
+     "shuffle_mean": 0.9154,
+     "shuffle_sd": 0.00304,
+     "z": 36.4477
+    },
+    "16": {
+     "excess_bits_per_word": 0.12183,
+     "raw_mi": 1.5113,
+     "shuffle_mean": 1.3895,
+     "shuffle_sd": 0.00334,
+     "z": 36.4447
+    },
+    "32": {
+     "excess_bits_per_word": 0.13011,
+     "raw_mi": 2.0842,
+     "shuffle_mean": 1.9541,
+     "shuffle_sd": 0.00302,
+     "z": 43.0845
+    },
+    "64": {
+     "excess_bits_per_word": 0.13095,
+     "raw_mi": 2.7409,
+     "shuffle_mean": 2.6099,
+     "shuffle_sd": 0.00324,
+     "z": 40.391
+    },
+    "128": {
+     "excess_bits_per_word": 0.10964,
+     "raw_mi": 3.4579,
+     "shuffle_mean": 3.3483,
+     "shuffle_sd": 0.00259,
+     "z": 42.3716
+    }
+   },
+   "max_excess_bits_per_word": 0.13095,
+   "parts_at_max": 64
+  },
+  "italian_dante [34764]": {
+   "n_tokens": 34764,
+   "n_types": 6482,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": 0.02333,
+     "raw_mi": 0.435,
+     "shuffle_mean": 0.4117,
+     "shuffle_sd": 0.00181,
+     "z": 12.9104
+    },
+    "8": {
+     "excess_bits_per_word": 0.03397,
+     "raw_mi": 0.7352,
+     "shuffle_mean": 0.7013,
+     "shuffle_sd": 0.00246,
+     "z": 13.8178
+    },
+    "16": {
+     "excess_bits_per_word": 0.04266,
+     "raw_mi": 1.0981,
+     "shuffle_mean": 1.0554,
+     "shuffle_sd": 0.00258,
+     "z": 16.5097
+    },
+    "32": {
+     "excess_bits_per_word": 0.04796,
+     "raw_mi": 1.5272,
+     "shuffle_mean": 1.4792,
+     "shuffle_sd": 0.00225,
+     "z": 21.3366
+    },
+    "64": {
+     "excess_bits_per_word": 0.05129,
+     "raw_mi": 2.0291,
+     "shuffle_mean": 1.9778,
+     "shuffle_sd": 0.00292,
+     "z": 17.5415
+    },
+    "128": {
+     "excess_bits_per_word": 0.05167,
+     "raw_mi": 2.6076,
+     "shuffle_mean": 2.556,
+     "shuffle_sd": 0.00229,
+     "z": 22.5733
+    }
+   },
+   "max_excess_bits_per_word": 0.05167,
+   "parts_at_max": 128
+  },
+  "italian_prose [34764]": {
+   "n_tokens": 34764,
+   "n_types": 5309,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": 0.1065,
+     "raw_mi": 0.4468,
+     "shuffle_mean": 0.3403,
+     "shuffle_sd": 0.00184,
+     "z": 57.9314
+    },
+    "8": {
+     "excess_bits_per_word": 0.14675,
+     "raw_mi": 0.7419,
+     "shuffle_mean": 0.5951,
+     "shuffle_sd": 0.00159,
+     "z": 92.4313
+    },
+    "16": {
+     "excess_bits_per_word": 0.17151,
+     "raw_mi": 1.0907,
+     "shuffle_mean": 0.9192,
+     "shuffle_sd": 0.00244,
+     "z": 70.242
+    },
+    "32": {
+     "excess_bits_per_word": 0.18249,
+     "raw_mi": 1.5063,
+     "shuffle_mean": 1.3238,
+     "shuffle_sd": 0.00358,
+     "z": 50.9628
+    },
+    "64": {
+     "excess_bits_per_word": 0.17485,
+     "raw_mi": 1.9899,
+     "shuffle_mean": 1.8151,
+     "shuffle_sd": 0.00321,
+     "z": 54.4187
+    },
+    "128": {
+     "excess_bits_per_word": 0.15332,
+     "raw_mi": 2.552,
+     "shuffle_mean": 2.3986,
+     "shuffle_sd": 0.00262,
+     "z": 58.4245
+    }
+   },
+   "max_excess_bits_per_word": 0.18249,
+   "parts_at_max": 32
+  },
+  "NEG_iid_caesar_vocab [34764]": {
+   "n_tokens": 34764,
+   "n_types": 6339,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": -0.00016,
+     "raw_mi": 0.4285,
+     "shuffle_mean": 0.4286,
+     "shuffle_sd": 0.00283,
+     "z": -0.0552
+    },
+    "8": {
+     "excess_bits_per_word": 0.00349,
+     "raw_mi": 0.7863,
+     "shuffle_mean": 0.7828,
+     "shuffle_sd": 0.00292,
+     "z": 1.1955
+    },
+    "16": {
+     "excess_bits_per_word": -0.00302,
+     "raw_mi": 1.2341,
+     "shuffle_mean": 1.2371,
+     "shuffle_sd": 0.00319,
+     "z": -0.9483
+    },
+    "32": {
+     "excess_bits_per_word": -0.00077,
+     "raw_mi": 1.7888,
+     "shuffle_mean": 1.7895,
+     "shuffle_sd": 0.00272,
+     "z": -0.2839
+    },
+    "64": {
+     "excess_bits_per_word": -0.00695,
+     "raw_mi": 2.4295,
+     "shuffle_mean": 2.4364,
+     "shuffle_sd": 0.00229,
+     "z": -3.0385
+    },
+    "128": {
+     "excess_bits_per_word": -0.00182,
+     "raw_mi": 3.1664,
+     "shuffle_mean": 3.1682,
+     "shuffle_sd": 0.00273,
+     "z": -0.6664
+    }
+   },
+   "max_excess_bits_per_word": 0.00349,
+   "parts_at_max": 8
+  },
+  "POS_recency_copy_c0.5_R300 [34764]": {
+   "n_tokens": 34764,
+   "n_types": 4660,
+   "by_parts": {
+    "4": {
+     "excess_bits_per_word": 0.36422,
+     "raw_mi": 0.6827,
+     "shuffle_mean": 0.3185,
+     "shuffle_sd": 0.00271,
+     "z": 134.4898
+    },
+    "8": {
+     "excess_bits_per_word": 0.54021,
+     "raw_mi": 1.1519,
+     "shuffle_mean": 0.6116,
+     "shuffle_sd": 0.00332,
+     "z": 162.7924
+    },
+    "16": {
+     "excess_bits_per_word": 0.68606,
+     "raw_mi": 1.7017,
+     "shuffle_mean": 1.0156,
+     "shuffle_sd": 0.00301,
+     "z": 228.271
+    },
+    "32": {
+     "excess_bits_per_word": 0.76584,
+     "raw_mi": 2.2969,
+     "shuffle_mean": 1.5311,
+     "shuffle_sd": 0.00282,
+     "z": 271.3068
+    },
+    "64": {
+     "excess_bits_per_word": 0.72514,
+     "raw_mi": 2.878,
+     "shuffle_mean": 2.1529,
+     "shuffle_sd": 0.00311,
+     "z": 233.4866
+    },
+    "128": {
+     "excess_bits_per_word": 0.53084,
+     "raw_mi": 3.4011,
+     "shuffle_mean": 2.8702,
+     "shuffle_sd": 0.0029,
+     "z": 183.0205
+    }
+   },
+   "max_excess_bits_per_word": 0.76584,
+   "parts_at_max": 32
+  }
+ },
+ "controls_check": {
+  "passed": true,
+  "criterion": "IID text has |z|<4 at every P; recency-copy excess rises with c; c=0.1 is detected (z>4 at P=16)"
+ }
+}

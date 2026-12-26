@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-11-24 06:01:57",
+  "n_pages_with_both": 40,
+  "PC_QO2O": {
+    "n_seeds": 30,
+    "plant_rate": 0.5,
+    "mean_P_qo": 0.3996,
+    "min_P_qo": 0.3456,
+    "power_both_nulls_holm": 1.0,
+    "pass": true
+  },
+  "PC_CH2O": {
+    "n_seeds": 30,
+    "plant_rate": 0.5,
+    "mean_P_qo_or_ch": 0.4373,
+    "min_P_qo_or_ch": 0.3741,
+    "power_both_nulls_holm": 1.0,
+    "pass": true
+  },
+  "NC_SHUF_PAGES": {
+    "n_seeds": 200,
+    "fpr_cross_page": {
+      "P_qo": 0.04,
+      "P_qo_or_ch": 0.025,
+      "P_rev_qo": 0.04,
+      "any_holm": 0.025
+    },
+    "fpr_freq_len": {},
+    "pass": true
+  },
+  "NC_PARA_SPLIT": {
+    "n_seeds": 200,
+    "P_qo_mean": 0.1831,
+    "P_qo_sd": 0.018,
+    "P_qo_or_ch_mean": 0.1907,
+    "P_qo_or_ch_sd": 0.0185,
+    "P_exact_share_mean": 0.1822,
+    "P_qo_excl_verbatim_mean": 0.1139,
+    "P_qoch_excl_verbatim_mean": 0.1188,
+    "pass": true
+  },
+  "all_controls_pass": true,
+  "elapsed_sec": 13.18
+}

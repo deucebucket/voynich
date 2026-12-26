@@ -1,0 +1,9 @@
+# Round 156 — Addendum A (locked before the Voynich evaluation)
+
+Written 2026-11-26 after a **controls-only smoke test**: small N, ledger controls plus shuffled-Voynich backgrounds. **No real-Voynich statistic for this round had been computed.** The preregistration itself is unchanged. This addendum fixes three instrument problems the controls exposed.
+
+1. **S1 is undefined when the marker never appears off line-start.** Richmond `item` occurs only entry-initially, so P(M | not initial) = 0. S1 is computed with the Haldane correction for every corpus, real and null: A = ((k_init + 0.5)/(n_init + 1)) / ((k_rest + 0.5)/(n_rest + 1)).
+2. **S2 has zero power when a marker occurs at most once per line.** The within-line null cannot move a marker next to another one. This is kept as preregistered and is reported as a known limit. It affects Richmond `item`, so PC-ORDINAL-LEDGER rests on its ≥ 2/3 rule. In the smoke test Durham `et` and the numbered 1691 catalogue fired; Richmond did not, because of S2 and S3.
+3. **I2 (prefix–stem MI) is saturated and cannot be calibrated.** A word-level shuffle keeps prefix and stem bound together in one word, so on within-line-shuffled Voynich I2 gives z ≈ 97–255 and p at the floor in 8/8 smoke runs. Its own label-permutation null only checks that words are not free prefix+stem recombinations, which holds for any lexicon. Following the no-saturated-metrics rule, **I2 is removed from the INTERACTION verdict and reported only as a description.** INTERACTION now uses I1 alone: G_next and G_prev, Holm over 2 within each Currier stratum. NC-PERM for interaction uses I1 only. In the smoke runs I1 was calibrated: p from 0.025 to 0.90, firing in neither stratum jointly. The PC-INTERACTION I2 plant is still run and reported, but no longer gates anything.
+
+All other gates, seeds and verdict rules stay as preregistered.

@@ -1,0 +1,33 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "reading-order-column"
+title: "The text is read in another order: down the columns (first word of each line, then the second, then down)"
+family: "layout-markup"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #29 (from REPORT3.md)"
+issues: [29, 37]
+predictions:
+  - "Column order (by word index) shows more sentence-like word-pair structure than row order on the project's order metrics"
+simulator: null
+positive_controls:
+  - "Dante shows the test has power (auditor)"
+nulls:
+  - "Columns kept, rows permuted: 3.85% +- 0.09 one-edit adjacent pairs; page shuffle 3.39% +- 0.14 (auditor)"
+gates:
+  G1:
+    status: "stated"
+    evidence: "REPORT3.md criterion (row vs column order on every metric); restated in #29."
+  G2:
+    status: "detectable"
+    evidence: "audit/AUDIT_ROUNDS_1-3.md, Round 3: 'Dante shows the test has power'; the column operationalization is judged fair."
+  G3:
+    status: "untested"
+    evidence: "No confusion matrix (no simulators yet)."
+  G4:
+    status: "rejected"
+    evidence: "audit/AUDIT_ROUNDS_1-3.md, Round 3: row order beats column order on every metric (one-edit adjacent pairs row 4.57% vs column 4.29%). Round 21 (scripts21/REPORT21_PLANT_KEY_READ_ORDER.md): column-wise reading gives conditional-entropy lift 0.028 against 0.132 for the written order, with positive controls recovered and negative controls keeping the original. Round 124 (scripts124/REPORT124_SPLIT_LINE_ORDER.md, #372): two separate vertical columns around drawings FALSIFIED (R_n to L_{n+1} coupling 1.350x, z +3.89, p 0.0005; right-column R_n to R_{n+1} 0.900x null); the text was written row-wise."
+  G5:
+    status: "untested"
+    evidence: "Not rerun on pseudo-line corpora (#37), a second transliteration or sections."
+verdict: "Reading by word-index columns does not beat reading along the lines on the project's metrics (auditor: column test solid); rerun on pseudo-line controls still open (#29, #37). Round 124 (scripts124/REPORT124_SPLIT_LINE_ORDER.md): two-column order around drawings is falsified; row-wise line wrap is intact."

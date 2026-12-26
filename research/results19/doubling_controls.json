@@ -1,0 +1,3761 @@
+{
+ "criteria": "results19/criteria.json",
+ "texts": {
+  "latin_bede": {
+   "name": "latin_bede",
+   "n_tokens": 34873,
+   "usable_pairs": 30744,
+   "n_seeds": 100,
+   "seed0": 191000,
+   "stats": {
+    "n_doubles": {
+     "real": 2.0,
+     "null_mean": 114.7,
+     "null_sd": 11.00642603852014,
+     "z": -10.239472795762593,
+     "ratio": 0.017436791630340016,
+     "null_min": 90.0,
+     "null_max": 142.0,
+     "n_seeds": 100
+    },
+    "runs2": {
+     "real": 2.0,
+     "null_mean": 110.4,
+     "null_sd": 10.913803695829934,
+     "z": -9.932375826167615,
+     "ratio": 0.018115942028985508,
+     "null_min": 84.0,
+     "null_max": 142.0,
+     "n_seeds": 100
+    },
+    "runs3": {
+     "real": 0.0,
+     "null_mean": 2.06,
+     "null_sd": 1.462114146630754,
+     "z": -1.4089187254955395,
+     "ratio": 0.0,
+     "null_min": 0.0,
+     "null_max": 6.0,
+     "n_seeds": 100
+    },
+    "runs4p": {
+     "real": 0.0,
+     "null_mean": 0.06,
+     "null_sd": 0.23868325657594203,
+     "z": -0.25137917447891767,
+     "ratio": 0.0,
+     "null_min": 0.0,
+     "null_max": 1.0,
+     "n_seeds": 100
+    },
+    "p3_given_2": {
+     "real": 0.0,
+     "null_mean": 0.018974372849939785,
+     "null_sd": 0.013379275157854567,
+     "z": -1.4181913912429334,
+     "ratio": 0.0,
+     "null_min": 0.0,
+     "null_max": 0.06666666666666667,
+     "n_seeds": 100
+    },
+    "p4_given_3": {
+     "real": NaN,
+     "null_mean": null,
+     "null_sd": null,
+     "z": null,
+     "ratio": null,
+     "n_seeds": 86
+    },
+    "pos_init_only": {
+     "real": 0.0,
+     "null_mean": 15.37,
+     "null_sd": 4.096450791955042,
+     "z": -3.7520284706421743,
+     "ratio": 0.0,
+     "null_min": 6.0,
+     "null_max": 23.0,
+     "n_seeds": 100
+    },
+    "pos_final_only": {
+     "real": 0.0,
+     "null_mean": 14.71,
+     "null_sd": 4.063374226060172,
+     "z": -3.620144043258045,
+     "ratio": 0.0,
+     "null_min": 5.0,
+     "null_max": 25.0,
+     "n_seeds": 100
+    },
+    "pos_mid": {
+     "real": 2.0,
+     "null_mean": 84.49,
+     "null_sd": 8.97864469761782,
+     "z": -9.187355417002516,
+     "ratio": 0.023671440407148775,
+     "null_min": 66.0,
+     "null_max": 109.0,
+     "n_seeds": 100
+    },
+    "pos_both": {
+     "real": 0.0,
+     "null_mean": 0.13,
+     "null_sd": 0.3379976689896311,
+     "z": -0.384618037126132,
+     "ratio": 0.0,
+     "null_min": 0.0,
+     "null_max": 1.0,
+     "n_seeds": 100
+    },
+    "near_adj_rate": {
+     "real": 0.00195160031225605,
+     "null_mean": 0.004304254488680718,
+     "null_sd": 0.0003563134876736126,
+     "z": -6.602764862439693,
+     "ratio": 0.4534119247336205,
+     "null_min": 0.0035779339058027585,
+     "null_max": 0.005529534218058808,
+     "n_seeds": 100
+    },
+    "exact_adj_rate": {
+     "real": 6.505334374186833e-05,
+     "null_mean": 0.0037308092635961482,
+     "null_sd": 0.0003580024082266504,
+     "z": -10.23947279576259,
+     "ratio": 0.01743679163034002,
+     "null_min": 0.002927400468384075,
+     "null_max": 0.004618787405672652,
+     "n_seeds": 100
+    },
+    "near_around_doubles": {
+     "real": 0.0,
+     "null_mean": 0.052133655530884365,
+     "null_sd": 0.0211872814925761,
+     "z": -2.460610888147764,
+     "ratio": 0.0,
+     "null_min": 0.004761904761904762,
+     "null_max": 0.11055276381909548,
+     "n_seeds": 100
+    },
+    "near_flag_base": {
+     "real": 0.013076018696412698,
+     "null_mean": 0.018882229805293492,
+     "null_sd": 0.0009530687941082412,
+     "z": -6.092121728015968,
+     "ratio": 0.6925039484874257,
+     "null_min": 0.01671780460528202,
+     "null_max": 0.021019126544891464,
+     "n_seeds": 100
+    }
+   },
+   "T1a_verdict": "avoidance",
+   "replication_supplementary": {
+    "h1->h2": {
+     "real": NaN,
+     "null_mean": null,
+     "null_sd": null,
+     "z": null,
+     "ratio": null,
+     "n_seeds": 96
+    },
+    "h2->h1": {
+     "real": NaN,
+     "null_mean": null,
+     "null_sd": null,
+     "z": null,
+     "ratio": null,
+     "n_seeds": 94
+    }
+   },
+   "replication_nsel": {
+    "nsel:h1->h2": 0,
+    "nsel:h2->h1": 0
+   },
+   "selectivity": {
+    "n_tested_E_ge_2": 9,
+    "over": [],
+    "under": [
+     {
+      "word": "et",
+      "O": 0,
+      "E_pagelocal": 32.86493697505057,
+      "O_over_E": 0.0,
+      "shuffle_mean": 32.09,
+      "shuffle_sd": 5.091277944790591,
+      "z": -5.5976187444984005
+     },
+     {
+      "word": "in",
+      "O": 0,
+      "E_pagelocal": 20.0191130673926,
+      "O_over_E": 0.0,
+      "shuffle_mean": 20.13,
+      "shuffle_sd": 4.604905158106032,
+      "z": -4.371425536216546
+     }
+    ],
+    "false_flags_per_shuffle_over": {
+     "mean": 0.0,
+     "max": 0
+    },
+    "false_flags_per_shuffle_under": {
+     "mean": 0.0,
+     "max": 0
+    },
+    "named": [],
+    "top_by_O": [
+     {
+      "word": "liber",
+      "O": 1,
+      "E_pagelocal": 0.019401589527816735,
+      "O_over_E": 51.5421686746988,
+      "shuffle_mean": 0.01,
+      "shuffle_sd": 0.09999999999999999,
+      "z": 7.107494602043134
+     },
+     {
+      "word": "mortem",
+      "O": 1,
+      "E_pagelocal": 0.022246824408984817,
+      "O_over_E": 44.950235665820706,
+      "shuffle_mean": 0.06,
+      "shuffle_sd": 0.2777979790634141,
+      "z": 3.383753917754104
+     },
+     {
+      "word": "diaconos",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "presbyteros",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "explens",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "coeptum",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "ordinationis",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "uocatis",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "conperit",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "prosperatum",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "finani",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "conloquium",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "lindisfaronensem",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "congregassent",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "perambulantes",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "altero",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "socio",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "clamauit",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "galliae",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "germaniae",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "est",
+      "O": 0,
+      "E_pagelocal": 4.3014295250623675,
+      "O_over_E": 0.0,
+      "shuffle_mean": 4.26,
+      "shuffle_sd": 2.1349425748670146,
+      "z": -1.9953698287483703
+     },
+     {
+      "word": "locata",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "occidentem",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "et",
+      "O": 0,
+      "E_pagelocal": 32.86493697505057,
+      "O_over_E": 0.0,
+      "shuffle_mean": 32.09,
+      "shuffle_sd": 5.091277944790591,
+      "z": -5.5976187444984005
+     },
+     {
+      "word": "septentrionem",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     }
+    ]
+   }
+  },
+  "latin_caesar": {
+   "name": "latin_caesar",
+   "n_tokens": 34873,
+   "usable_pairs": 30744,
+   "n_seeds": 100,
+   "seed0": 191000,
+   "stats": {
+    "n_doubles": {
+     "real": 0.0,
+     "null_mean": 109.08,
+     "null_sd": 10.358893119762683,
+     "z": -10.530082581110651,
+     "ratio": 0.0,
+     "null_min": 80.0,
+     "null_max": 136.0,
+     "n_seeds": 100
+    },
+    "runs2": {
+     "real": 0.0,
+     "null_mean": 106.0,
+     "null_sd": 9.96559738867326,
+     "z": -10.636592656299554,
+     "ratio": 0.0,
+     "null_min": 76.0,
+     "null_max": 129.0,
+     "n_seeds": 100
+    },
+    "runs3": {
+     "real": 0.0,
+     "null_mean": 1.43,
+     "null_sd": 1.1656272425981082,
+     "z": -1.2268072911650743,
+     "ratio": 0.0,
+     "null_min": 0.0,
+     "null_max": 6.0,
+     "n_seeds": 100
+    },
+    "runs4p": {
+     "real": 0.0,
+     "null_mean": 0.07,
+     "null_sd": 0.2931886695621029,
+     "z": -0.2387541104659663,
+     "ratio": 0.0,
+     "null_min": 0.0,
+     "null_max": 2.0,
+     "n_seeds": 100
+    },
+    "p3_given_2": {
+     "real": NaN,
+     "null_mean": null,
+     "null_sd": null,
+     "z": null,
+     "ratio": null,
+     "n_seeds": 100
+    },
+    "p4_given_3": {
+     "real": NaN,
+     "null_mean": null,
+     "null_sd": null,
+     "z": null,
+     "ratio": null,
+     "n_seeds": 80
+    },
+    "pos_init_only": {
+     "real": 0.0,
+     "null_mean": 14.24,
+     "null_sd": 3.1530648870294726,
+     "z": -4.516240708707906,
+     "ratio": 0.0,
+     "null_min": 4.0,
+     "null_max": 23.0,
+     "n_seeds": 100
+    },
+    "pos_final_only": {
+     "real": 0.0,
+     "null_mean": 13.67,
+     "null_sd": 3.4729982971083024,
+     "z": -3.936080248407249,
+     "ratio": 0.0,
+     "null_min": 5.0,
+     "null_max": 22.0,
+     "n_seeds": 100
+    },
+    "pos_mid": {
+     "real": 0.0,
+     "null_mean": 80.88,
+     "null_sd": 8.726228893804628,
+     "z": -9.268608580439883,
+     "ratio": 0.0,
+     "null_min": 60.0,
+     "null_max": 100.0,
+     "n_seeds": 100
+    },
+    "pos_both": {
+     "real": 0.0,
+     "null_mean": 0.29,
+     "null_sd": 0.5373898759633259,
+     "z": -0.5396454473209894,
+     "ratio": 0.0,
+     "null_min": 0.0,
+     "null_max": 2.0,
+     "n_seeds": 100
+    },
+    "near_adj_rate": {
+     "real": 0.0021142336716107207,
+     "null_mean": 0.004249609679937549,
+     "null_sd": 0.0003713326804540499,
+     "z": -5.750573867389696,
+     "ratio": 0.4975124378109453,
+     "null_min": 0.0032201405152224825,
+     "null_max": 0.005041634139994796,
+     "n_seeds": 100
+    },
+    "exact_adj_rate": {
+     "real": 0.0,
+     "null_mean": 0.003548009367681499,
+     "null_sd": 0.00033694031745259837,
+     "z": -10.53008258111065,
+     "ratio": 0.0,
+     "null_min": 0.0026021337496747333,
+     "null_max": 0.004423627374447047,
+     "n_seeds": 100
+    },
+    "near_around_doubles": {
+     "real": NaN,
+     "null_mean": null,
+     "null_sd": null,
+     "z": null,
+     "ratio": null,
+     "n_seeds": 100
+    },
+    "near_flag_base": {
+     "real": 0.012875290339230924,
+     "null_mean": 0.01870472858658561,
+     "null_sd": 0.0009630544242940221,
+     "z": -6.053072495490607,
+     "ratio": 0.6883441414094958,
+     "null_min": 0.016373698850113267,
+     "null_max": 0.021162503942878445,
+     "n_seeds": 100
+    }
+   },
+   "T1a_verdict": "avoidance",
+   "replication_supplementary": {
+    "h1->h2": {
+     "real": NaN,
+     "null_mean": null,
+     "null_sd": null,
+     "z": null,
+     "ratio": null,
+     "n_seeds": 98
+    },
+    "h2->h1": {
+     "real": NaN,
+     "null_mean": null,
+     "null_sd": null,
+     "z": null,
+     "ratio": null,
+     "n_seeds": 99
+    }
+   },
+   "replication_nsel": {
+    "nsel:h1->h2": 0,
+    "nsel:h2->h1": 0
+   },
+   "selectivity": {
+    "n_tested_E_ge_2": 11,
+    "over": [],
+    "under": [
+     {
+      "word": "in",
+      "O": 0,
+      "E_pagelocal": 20.10277824580095,
+      "O_over_E": 0.0,
+      "shuffle_mean": 19.77,
+      "shuffle_sd": 3.6868726995965426,
+      "z": -4.4093911726238995
+     },
+     {
+      "word": "et",
+      "O": 0,
+      "E_pagelocal": 16.378195101280465,
+      "O_over_E": 0.0,
+      "shuffle_mean": 15.57,
+      "shuffle_sd": 3.8224615264528325,
+      "z": -3.847295924496334
+     },
+     {
+      "word": "ad",
+      "O": 0,
+      "E_pagelocal": 8.25618937825028,
+      "O_over_E": 0.0,
+      "shuffle_mean": 8.66,
+      "shuffle_sd": 2.7385021342686473,
+      "z": -3.013894659537274
+     }
+    ],
+    "false_flags_per_shuffle_over": {
+     "mean": 0.0,
+     "max": 0
+    },
+    "false_flags_per_shuffle_under": {
+     "mean": 0.0,
+     "max": 0
+    },
+    "named": [],
+    "top_by_O": [
+     {
+      "word": "gallia",
+      "O": 0,
+      "E_pagelocal": 0.16084693046559606,
+      "O_over_E": 0.0,
+      "shuffle_mean": 0.24,
+      "shuffle_sd": 0.4948216697442476,
+      "z": -0.4850232208384201
+     },
+     {
+      "word": "est",
+      "O": 0,
+      "E_pagelocal": 1.5519694583686334,
+      "O_over_E": 0.0,
+      "shuffle_mean": 1.63,
+      "shuffle_sd": 1.3154482279451511,
+      "z": -1.2391213621125987
+     },
+     {
+      "word": "omnis",
+      "O": 0,
+      "E_pagelocal": 0.058183082622309104,
+      "O_over_E": 0.0,
+      "shuffle_mean": 0.01,
+      "shuffle_sd": 0.09999999999999995,
+      "z": -0.04145735939438807
+     },
+     {
+      "word": "divisa",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "in",
+      "O": 0,
+      "E_pagelocal": 20.10277824580095,
+      "O_over_E": 0.0,
+      "shuffle_mean": 19.77,
+      "shuffle_sd": 3.6868726995965426,
+      "z": -4.4093911726238995
+     },
+     {
+      "word": "partes",
+      "O": 0,
+      "E_pagelocal": 0.00521068945296138,
+      "O_over_E": 0.0,
+      "shuffle_mean": 0.01,
+      "shuffle_sd": 0.09999999999999998,
+      "z": -0.10000000000000002
+     },
+     {
+      "word": "tres",
+      "O": 0,
+      "E_pagelocal": 0.0031337171345480444,
+      "O_over_E": 0.0,
+      "shuffle_mean": 0.01,
+      "shuffle_sd": 0.09999999999999999,
+      "z": -0.1
+     },
+     {
+      "word": "quarum",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "unam",
+      "O": 0,
+      "E_pagelocal": 0.01580278128950695,
+      "O_over_E": 0.0,
+      "shuffle_mean": 0.01,
+      "shuffle_sd": 0.09999999999999999,
+      "z": -0.07954872720540539
+     },
+     {
+      "word": "incolunt",
+      "O": 0,
+      "E_pagelocal": 0.0031337171345480444,
+      "O_over_E": 0.0,
+      "shuffle_mean": 0.01,
+      "shuffle_sd": 0.09999999999999999,
+      "z": -0.1
+     },
+     {
+      "word": "belgae",
+      "O": 0,
+      "E_pagelocal": 0.009401151403644134,
+      "O_over_E": 0.0,
+      "shuffle_mean": 0.01,
+      "shuffle_sd": 0.09999999999999998,
+      "z": -0.10000000000000002
+     },
+     {
+      "word": "aliam",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "aquitani",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "tertiam",
+      "O": 0,
+      "E_pagelocal": 0.008823026857418021,
+      "O_over_E": 0.0,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "qui",
+      "O": 0,
+      "E_pagelocal": 2.2564976404906103,
+      "O_over_E": 0.0,
+      "shuffle_mean": 2.81,
+      "shuffle_sd": 1.5419717142920522,
+      "z": -1.8223421181821893
+     },
+     {
+      "word": "ipsorum",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "lingua",
+      "O": 0,
+      "E_pagelocal": 0.0031337171345480444,
+      "O_over_E": 0.0,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "celtae",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "nostra",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "galli",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "appellantur",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "hi",
+      "O": 0,
+      "E_pagelocal": 0.04716149691059597,
+      "O_over_E": 0.0,
+      "shuffle_mean": 0.06,
+      "shuffle_sd": 0.23868325657594197,
+      "z": -0.2513791744789177
+     },
+     {
+      "word": "omnes",
+      "O": 0,
+      "E_pagelocal": 0.3264671409146753,
+      "O_over_E": 0.0,
+      "shuffle_mean": 0.38,
+      "shuffle_sd": 0.582228390745332,
+      "z": -0.6526648408772167
+     },
+     {
+      "word": "institutis",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "legibus",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     }
+    ]
+   }
+  },
+  "italian_dante": {
+   "name": "italian_dante",
+   "n_tokens": 34873,
+   "usable_pairs": 30744,
+   "n_seeds": 100,
+   "seed0": 191000,
+   "stats": {
+    "n_doubles": {
+     "real": 15.0,
+     "null_mean": 261.73,
+     "null_sd": 16.888137609552807,
+     "z": -14.609663048957911,
+     "ratio": 0.057310969319527755,
+     "null_min": 218.0,
+     "null_max": 302.0,
+     "n_seeds": 100
+    },
+    "runs2": {
+     "real": 15.0,
+     "null_mean": 249.65,
+     "null_sd": 16.58182953437499,
+     "z": -14.151031978320512,
+     "ratio": 0.06008411776487082,
+     "null_min": 209.0,
+     "null_max": 288.0,
+     "n_seeds": 100
+    },
+    "runs3": {
+     "real": 0.0,
+     "null_mean": 5.72,
+     "null_sd": 2.445692977749689,
+     "z": -2.3388054232641413,
+     "ratio": 0.0,
+     "null_min": 1.0,
+     "null_max": 11.0,
+     "n_seeds": 100
+    },
+    "runs4p": {
+     "real": 0.0,
+     "null_mean": 0.21,
+     "null_sd": 0.4776838056516237,
+     "z": -0.43962135101802813,
+     "ratio": 0.0,
+     "null_min": 0.0,
+     "null_max": 2.0,
+     "n_seeds": 100
+    },
+    "p3_given_2": {
+     "real": 0.0,
+     "null_mean": 0.0232696815490868,
+     "null_sd": 0.00998210451099755,
+     "z": -2.3311398436522053,
+     "ratio": 0.0,
+     "null_min": 0.0034602076124567475,
+     "null_max": 0.048458149779735685,
+     "n_seeds": 100
+    },
+    "p4_given_3": {
+     "real": NaN,
+     "null_mean": null,
+     "null_sd": null,
+     "z": null,
+     "ratio": null,
+     "n_seeds": 100
+    },
+    "pos_init_only": {
+     "real": 1.0,
+     "null_mean": 34.57,
+     "null_sd": 5.333816266014041,
+     "z": -6.293805096718649,
+     "ratio": 0.028926815157651144,
+     "null_min": 24.0,
+     "null_max": 51.0,
+     "n_seeds": 100
+    },
+    "pos_final_only": {
+     "real": 0.0,
+     "null_mean": 34.31,
+     "null_sd": 4.819352821298894,
+     "z": -7.119213154174693,
+     "ratio": 0.0,
+     "null_min": 22.0,
+     "null_max": 49.0,
+     "n_seeds": 100
+    },
+    "pos_mid": {
+     "real": 14.0,
+     "null_mean": 192.41,
+     "null_sd": 14.02385773810423,
+     "z": -12.721891745610204,
+     "ratio": 0.07276129099319162,
+     "null_min": 158.0,
+     "null_max": 228.0,
+     "n_seeds": 100
+    },
+    "pos_both": {
+     "real": 0.0,
+     "null_mean": 0.44,
+     "null_sd": 0.6714976477316141,
+     "z": -0.6552517368993976,
+     "ratio": 0.0,
+     "null_min": 0.0,
+     "null_max": 3.0,
+     "n_seeds": 100
+    },
+    "near_adj_rate": {
+     "real": 0.02019906323185012,
+     "null_mean": 0.035301196981524854,
+     "null_sd": 0.0010601969486344974,
+     "z": -14.244649325887838,
+     "ratio": 0.5721920206394545,
+     "null_min": 0.03262425188654697,
+     "null_max": 0.0378935727296383,
+     "n_seeds": 100
+    },
+    "exact_adj_rate": {
+     "real": 0.0004879000780640125,
+     "null_mean": 0.0085132058287796,
+     "null_sd": 0.0005493149105371066,
+     "z": -14.609663048957911,
+     "ratio": 0.057310969319527755,
+     "null_min": 0.007090814467863648,
+     "null_max": 0.009823054905022117,
+     "n_seeds": 100
+    },
+    "near_around_doubles": {
+     "real": 0.0,
+     "null_mean": 0.25808007508566594,
+     "null_sd": 0.027648433519403635,
+     "z": -9.334347094367775,
+     "ratio": 0.0,
+     "null_min": 0.18722466960352424,
+     "null_max": 0.32765151515151514,
+     "n_seeds": 100
+    },
+    "near_flag_base": {
+     "real": 0.11200642330742981,
+     "null_mean": 0.13193874917557996,
+     "null_sd": 0.001740173261437392,
+     "z": -11.454219134298127,
+     "ratio": 0.848927430397079,
+     "null_min": 0.12797866544317954,
+     "null_max": 0.13617985260803486,
+     "n_seeds": 100
+    }
+   },
+   "T1a_verdict": "avoidance",
+   "replication_supplementary": {
+    "h1->h2": {
+     "real": NaN,
+     "null_mean": null,
+     "null_sd": null,
+     "z": null,
+     "ratio": null,
+     "n_seeds": 100
+    },
+    "h2->h1": {
+     "real": NaN,
+     "null_mean": null,
+     "null_sd": null,
+     "z": null,
+     "ratio": null,
+     "n_seeds": 97
+    }
+   },
+   "replication_nsel": {
+    "nsel:h1->h2": 0,
+    "nsel:h2->h1": 0
+   },
+   "selectivity": {
+    "n_tested_E_ge_2": 17,
+    "over": [],
+    "under": [
+     {
+      "word": "e",
+      "O": 2,
+      "E_pagelocal": 70.8949410903018,
+      "O_over_E": 0.02821075762588642,
+      "shuffle_mean": 72.17,
+      "shuffle_sd": 8.99500983991691,
+      "z": -7.800992022110804
+     },
+     {
+      "word": "che",
+      "O": 0,
+      "E_pagelocal": 39.26785111734195,
+      "O_over_E": 0.0,
+      "shuffle_mean": 40.05,
+      "shuffle_sd": 6.161750702290035,
+      "z": -6.391222728055944
+     },
+     {
+      "word": "l",
+      "O": 0,
+      "E_pagelocal": 25.31343588066363,
+      "O_over_E": 0.0,
+      "shuffle_mean": 24.41,
+      "shuffle_sd": 5.444105328544151,
+      "z": -4.483748665187501
+     },
+     {
+      "word": "la",
+      "O": 0,
+      "E_pagelocal": 21.652512383492464,
+      "O_over_E": 0.0,
+      "shuffle_mean": 21.01,
+      "shuffle_sd": 4.84819033196403,
+      "z": -4.3335757388651714
+     },
+     {
+      "word": "a",
+      "O": 0,
+      "E_pagelocal": 12.15385761650734,
+      "O_over_E": 0.0,
+      "shuffle_mean": 12.53,
+      "shuffle_sd": 3.3858141375062774,
+      "z": -3.5941317987055896
+     }
+    ],
+    "false_flags_per_shuffle_over": {
+     "mean": 0.01,
+     "max": 1
+    },
+    "false_flags_per_shuffle_under": {
+     "mean": 0.0,
+     "max": 0
+    },
+    "named": [
+     {
+      "word": "or",
+      "O": 0,
+      "E_pagelocal": 0.10210898800539196,
+      "O_over_E": 0.0,
+      "shuffle_mean": 0.06,
+      "shuffle_sd": 0.23868325657594186,
+      "z": -0.18776699866382274
+     }
+    ],
+    "top_by_O": [
+     {
+      "word": "e",
+      "O": 2,
+      "E_pagelocal": 70.8949410903018,
+      "O_over_E": 0.02821075762588642,
+      "shuffle_mean": 72.17,
+      "shuffle_sd": 8.99500983991691,
+      "z": -7.800992022110804
+     },
+     {
+      "word": "pistoia",
+      "O": 1,
+      "E_pagelocal": 0.02419718903301532,
+      "O_over_E": 41.32711442786069,
+      "shuffle_mean": 0.03,
+      "shuffle_sd": 0.17144660799776532,
+      "z": 5.657738063926253
+     },
+     {
+      "word": "quatto",
+      "O": 1,
+      "E_pagelocal": 0.0031337171345480444,
+      "O_over_E": 319.1098484848485,
+      "shuffle_mean": 0.01,
+      "shuffle_sd": 0.09999999999999998,
+      "z": 9.900000000000002
+     },
+     {
+      "word": "novella",
+      "O": 1,
+      "E_pagelocal": 0.009088951465713632,
+      "O_over_E": 110.0236923667502,
+      "shuffle_mean": 0.01,
+      "shuffle_sd": 0.09999999999999996,
+      "z": 9.900000000000004
+     },
+     {
+      "word": "lenta",
+      "O": 1,
+      "E_pagelocal": 0.003628194872043506,
+      "O_over_E": 275.61915367483294,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 16.601781641583923
+     },
+     {
+      "word": "accorri",
+      "O": 1,
+      "E_pagelocal": 0.00425688157607885,
+      "O_over_E": 234.91374663072776,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 15.326896183856919
+     },
+     {
+      "word": "flegias",
+      "O": 1,
+      "E_pagelocal": 0.011072928598701794,
+      "O_over_E": 90.3103448275862,
+      "shuffle_mean": 0.01,
+      "shuffle_sd": 0.09999999999999996,
+      "z": 9.408143757698287
+     },
+     {
+      "word": "intorno",
+      "O": 1,
+      "E_pagelocal": 0.030852994555353903,
+      "O_over_E": 32.41176470588235,
+      "shuffle_mean": 0.03,
+      "shuffle_sd": 0.17144660799776523,
+      "z": 5.522339125023445
+     },
+     {
+      "word": "legno",
+      "O": 1,
+      "E_pagelocal": 0.006997361284536742,
+      "O_over_E": 142.9110145005475,
+      "shuffle_mean": 0.01,
+      "shuffle_sd": 0.09999999999999994,
+      "z": 9.900000000000006
+     },
+     {
+      "word": "posa",
+      "O": 1,
+      "E_pagelocal": 0.0031337171345480444,
+      "O_over_E": 319.1098484848485,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 17.86364600200218
+     },
+     {
+      "word": "aiuta",
+      "O": 1,
+      "E_pagelocal": 0.005147630147630148,
+      "O_over_E": 194.2641509433962,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 13.937867517787511
+     },
+     {
+      "word": "guarda",
+      "O": 1,
+      "E_pagelocal": 0.01825601374570447,
+      "O_over_E": 54.77647058823529,
+      "shuffle_mean": 0.03,
+      "shuffle_sd": 0.1714466079977653,
+      "z": 5.657738063926254
+     },
+     {
+      "word": "omo",
+      "O": 1,
+      "E_pagelocal": 0.03860524207413374,
+      "O_over_E": 25.903217964018918,
+      "shuffle_mean": 0.05,
+      "shuffle_sd": 0.21904291355759026,
+      "z": 4.337049688440289
+     },
+     {
+      "word": "passo",
+      "O": 1,
+      "E_pagelocal": 0.01702362267292568,
+      "O_over_E": 58.74190348393924,
+      "shuffle_mean": 0.03,
+      "shuffle_sd": 0.17144660799776515,
+      "z": 5.657738063926258
+     },
+     {
+      "word": "regni",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "lasciane",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "tegni",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "casti",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "editti",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "lasciasti",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "utica",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "rifiuta",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "liberta",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "gradir",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "vederti",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     }
+    ]
+   }
+  },
+  "italian_prose": {
+   "name": "italian_prose",
+   "n_tokens": 34873,
+   "usable_pairs": 30744,
+   "n_seeds": 100,
+   "seed0": 191000,
+   "stats": {
+    "n_doubles": {
+     "real": 17.0,
+     "null_mean": 258.36,
+     "null_sd": 15.932001973031728,
+     "z": -15.149383009652691,
+     "ratio": 0.06579965938999845,
+     "null_min": 222.0,
+     "null_max": 298.0,
+     "n_seeds": 100
+    },
+    "runs2": {
+     "real": 17.0,
+     "null_mean": 247.09,
+     "null_sd": 15.52781473044518,
+     "z": -14.81792538063103,
+     "ratio": 0.06880084179853495,
+     "null_min": 210.0,
+     "null_max": 287.0,
+     "n_seeds": 100
+    },
+    "runs3": {
+     "real": 0.0,
+     "null_mean": 5.45,
+     "null_sd": 2.217355782608345,
+     "z": -2.45788251156925,
+     "ratio": 0.0,
+     "null_min": 1.0,
+     "null_max": 10.0,
+     "n_seeds": 100
+    },
+    "runs4p": {
+     "real": 0.0,
+     "null_mean": 0.12,
+     "null_sd": 0.3265986323710904,
+     "z": -0.3674234614174767,
+     "ratio": 0.0,
+     "null_min": 0.0,
+     "null_max": 1.0,
+     "n_seeds": 100
+    },
+    "p3_given_2": {
+     "real": 0.0,
+     "null_mean": 0.02207216016899292,
+     "null_sd": 0.008767326549082743,
+     "z": -2.517547401186073,
+     "ratio": 0.0,
+     "null_min": 0.004524886877828055,
+     "null_max": 0.0410958904109589,
+     "n_seeds": 100
+    },
+    "p4_given_3": {
+     "real": NaN,
+     "null_mean": null,
+     "null_sd": null,
+     "z": null,
+     "ratio": null,
+     "n_seeds": 100
+    },
+    "pos_init_only": {
+     "real": 0.0,
+     "null_mean": 33.7,
+     "null_sd": 6.674994798166929,
+     "z": -5.048693073027505,
+     "ratio": 0.0,
+     "null_min": 18.0,
+     "null_max": 53.0,
+     "n_seeds": 100
+    },
+    "pos_final_only": {
+     "real": 3.0,
+     "null_mean": 33.89,
+     "null_sd": 5.493605097720164,
+     "z": -5.6229014373128665,
+     "ratio": 0.08852168781351431,
+     "null_min": 24.0,
+     "null_max": 47.0,
+     "n_seeds": 100
+    },
+    "pos_mid": {
+     "real": 14.0,
+     "null_mean": 190.27,
+     "null_sd": 11.80040660145217,
+     "z": -14.937620876411838,
+     "ratio": 0.0735796499710937,
+     "null_min": 163.0,
+     "null_max": 217.0,
+     "n_seeds": 100
+    },
+    "pos_both": {
+     "real": 0.0,
+     "null_mean": 0.5,
+     "null_sd": 0.6435381994422819,
+     "z": -0.7769546554242184,
+     "ratio": 0.0,
+     "null_min": 0.0,
+     "null_max": 2.0,
+     "n_seeds": 100
+    },
+    "near_adj_rate": {
+     "real": 0.009237574811345304,
+     "null_mean": 0.020341530054644806,
+     "null_sd": 0.0006487532053747765,
+     "z": -17.11583873698919,
+     "ratio": 0.45412389267325476,
+     "null_min": 0.01873536299765808,
+     "null_max": 0.02202055685662243,
+     "n_seeds": 100
+    },
+    "exact_adj_rate": {
+     "real": 0.0005529534218058808,
+     "null_mean": 0.008403590944574553,
+     "null_sd": 0.0005182150004238787,
+     "z": -15.149383009652695,
+     "ratio": 0.06579965938999843,
+     "null_min": 0.007220921155347385,
+     "null_max": 0.009692948217538381,
+     "n_seeds": 100
+    },
+    "near_around_doubles": {
+     "real": 0.14705882352941177,
+     "null_mean": 0.13909622576968508,
+     "null_sd": 0.022922357515028365,
+     "z": 0.3473725490280066,
+     "ratio": 1.0572452467036102,
+     "null_min": 0.08653846153846154,
+     "null_max": 0.19294605809128632,
+     "n_seeds": 100
+    },
+    "near_flag_base": {
+     "real": 0.06695724485992029,
+     "null_mean": 0.08059042812491038,
+     "null_sd": 0.0014097238599883996,
+     "z": -9.670818272950475,
+     "ratio": 0.8308337158370784,
+     "null_min": 0.07696498723941157,
+     "null_max": 0.0844779628939294,
+     "n_seeds": 100
+    }
+   },
+   "T1a_verdict": "avoidance",
+   "replication_supplementary": {
+    "h1->h2": {
+     "real": NaN,
+     "null_mean": null,
+     "null_sd": null,
+     "z": null,
+     "ratio": null,
+     "n_seeds": 100
+    },
+    "h2->h1": {
+     "real": NaN,
+     "null_mean": null,
+     "null_sd": null,
+     "z": null,
+     "ratio": null,
+     "n_seeds": 100
+    }
+   },
+   "replication_nsel": {
+    "nsel:h1->h2": 0,
+    "nsel:h2->h1": 0
+   },
+   "selectivity": {
+    "n_tested_E_ge_2": 17,
+    "over": [],
+    "under": [
+     {
+      "word": "e",
+      "O": 4,
+      "E_pagelocal": 59.48213206674844,
+      "O_over_E": 0.06724708515006425,
+      "shuffle_mean": 59.42,
+      "shuffle_sd": 7.730537634680536,
+      "z": -7.168970984809161
+     },
+     {
+      "word": "che",
+      "O": 3,
+      "E_pagelocal": 45.256150973344056,
+      "O_over_E": 0.06628933162625794,
+      "shuffle_mean": 45.1,
+      "shuffle_sd": 6.291729379579083,
+      "z": -6.258111383575076
+     },
+     {
+      "word": "la",
+      "O": 0,
+      "E_pagelocal": 12.018009803314383,
+      "O_over_E": 0.0,
+      "shuffle_mean": 12.61,
+      "shuffle_sd": 3.2749277114390662,
+      "z": -3.637464886159319
+     },
+     {
+      "word": "di",
+      "O": 4,
+      "E_pagelocal": 20.471644417234565,
+      "O_over_E": 0.19539221757058756,
+      "shuffle_mean": 20.39,
+      "shuffle_sd": 3.802962694074877,
+      "z": -3.622451577648894
+     },
+     {
+      "word": "il",
+      "O": 0,
+      "E_pagelocal": 12.951572148408673,
+      "O_over_E": 0.0,
+      "shuffle_mean": 13.12,
+      "shuffle_sd": 4.070787777729655,
+      "z": -3.2229633958754875
+     },
+     {
+      "word": "a",
+      "O": 0,
+      "E_pagelocal": 10.953700727262508,
+      "O_over_E": 0.0,
+      "shuffle_mean": 10.82,
+      "shuffle_sd": 3.500014429984684,
+      "z": -3.09141582597628
+     }
+    ],
+    "false_flags_per_shuffle_over": {
+     "mean": 0.01,
+     "max": 1
+    },
+    "false_flags_per_shuffle_under": {
+     "mean": 0.0,
+     "max": 0
+    },
+    "named": [
+     {
+      "word": "or",
+      "O": 0,
+      "E_pagelocal": 0.00455678898269686,
+      "O_over_E": 0.0,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     }
+    ],
+    "top_by_O": [
+     {
+      "word": "di",
+      "O": 4,
+      "E_pagelocal": 20.471644417234565,
+      "O_over_E": 0.19539221757058756,
+      "shuffle_mean": 20.39,
+      "shuffle_sd": 3.802962694074877,
+      "z": -3.622451577648894
+     },
+     {
+      "word": "e",
+      "O": 4,
+      "E_pagelocal": 59.48213206674844,
+      "O_over_E": 0.06724708515006425,
+      "shuffle_mean": 59.42,
+      "shuffle_sd": 7.730537634680536,
+      "z": -7.168970984809161
+     },
+     {
+      "word": "che",
+      "O": 3,
+      "E_pagelocal": 45.256150973344056,
+      "O_over_E": 0.06628933162625794,
+      "shuffle_mean": 45.1,
+      "shuffle_sd": 6.291729379579083,
+      "z": -6.258111383575076
+     },
+     {
+      "word": "allato",
+      "O": 1,
+      "E_pagelocal": 0.02175438596491228,
+      "O_over_E": 45.96774193548387,
+      "shuffle_mean": 0.02,
+      "shuffle_sd": 0.14070529413628963,
+      "z": 6.644352440594847
+     },
+     {
+      "word": "tu",
+      "O": 1,
+      "E_pagelocal": 0.3973127522863772,
+      "O_over_E": 2.516908894178193,
+      "shuffle_mean": 0.35,
+      "shuffle_sd": 0.6092717958449421,
+      "z": 1.0312099726972614
+     },
+     {
+      "word": "ho",
+      "O": 1,
+      "E_pagelocal": 0.18621684791849288,
+      "O_over_E": 5.37008337955382,
+      "shuffle_mean": 0.2,
+      "shuffle_sd": 0.4923659639173306,
+      "z": 1.6248076809271932
+     },
+     {
+      "word": "si",
+      "O": 1,
+      "E_pagelocal": 4.205267404076541,
+      "O_over_E": 0.23779700644734522,
+      "shuffle_mean": 4.13,
+      "shuffle_sd": 1.4815702835338276,
+      "z": -1.52632679740087
+     },
+     {
+      "word": "marina",
+      "O": 1,
+      "E_pagelocal": 0.008156755525176577,
+      "O_over_E": 122.5977653631285,
+      "shuffle_mean": 0.01,
+      "shuffle_sd": 0.09999999999999996,
+      "z": 9.900000000000004
+     },
+     {
+      "word": "ne",
+      "O": 1,
+      "E_pagelocal": 1.5999575078217438,
+      "O_over_E": 0.6250165989479597,
+      "shuffle_mean": 1.51,
+      "shuffle_sd": 1.2267638301439665,
+      "z": -0.4031957556651165
+     },
+     {
+      "word": "rispondendogli",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "chiuder",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "lacciuolo",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "perugin",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "sirocchia",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "mattamente",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "fidandosi",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "cerco",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "giti",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "ritrovandosi",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "cadde",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "confitte",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "travicelli",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "stretto",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "chiassetto",
+      "O": 0,
+      "E_pagelocal": 0.01580278128950695,
+      "O_over_E": 0.0,
+      "shuffle_mean": 0.03,
+      "shuffle_sd": 0.1714466079977652,
+      "z": -0.1749815896059667
+     },
+     {
+      "word": "segue",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     }
+    ]
+   }
+  },
+  "bede_unplanted_negative": {
+   "name": "latin_bede",
+   "n_tokens": 34873,
+   "usable_pairs": 30744,
+   "n_seeds": 100,
+   "seed0": 191000,
+   "stats": {
+    "n_doubles": {
+     "real": 2.0,
+     "null_mean": 114.7,
+     "null_sd": 11.00642603852014,
+     "z": -10.239472795762593,
+     "ratio": 0.017436791630340016,
+     "null_min": 90.0,
+     "null_max": 142.0,
+     "n_seeds": 100
+    },
+    "runs2": {
+     "real": 2.0,
+     "null_mean": 110.4,
+     "null_sd": 10.913803695829934,
+     "z": -9.932375826167615,
+     "ratio": 0.018115942028985508,
+     "null_min": 84.0,
+     "null_max": 142.0,
+     "n_seeds": 100
+    },
+    "runs3": {
+     "real": 0.0,
+     "null_mean": 2.06,
+     "null_sd": 1.462114146630754,
+     "z": -1.4089187254955395,
+     "ratio": 0.0,
+     "null_min": 0.0,
+     "null_max": 6.0,
+     "n_seeds": 100
+    },
+    "runs4p": {
+     "real": 0.0,
+     "null_mean": 0.06,
+     "null_sd": 0.23868325657594203,
+     "z": -0.25137917447891767,
+     "ratio": 0.0,
+     "null_min": 0.0,
+     "null_max": 1.0,
+     "n_seeds": 100
+    },
+    "p3_given_2": {
+     "real": 0.0,
+     "null_mean": 0.018974372849939785,
+     "null_sd": 0.013379275157854567,
+     "z": -1.4181913912429334,
+     "ratio": 0.0,
+     "null_min": 0.0,
+     "null_max": 0.06666666666666667,
+     "n_seeds": 100
+    },
+    "p4_given_3": {
+     "real": NaN,
+     "null_mean": null,
+     "null_sd": null,
+     "z": null,
+     "ratio": null,
+     "n_seeds": 86
+    },
+    "pos_init_only": {
+     "real": 0.0,
+     "null_mean": 15.37,
+     "null_sd": 4.096450791955042,
+     "z": -3.7520284706421743,
+     "ratio": 0.0,
+     "null_min": 6.0,
+     "null_max": 23.0,
+     "n_seeds": 100
+    },
+    "pos_final_only": {
+     "real": 0.0,
+     "null_mean": 14.71,
+     "null_sd": 4.063374226060172,
+     "z": -3.620144043258045,
+     "ratio": 0.0,
+     "null_min": 5.0,
+     "null_max": 25.0,
+     "n_seeds": 100
+    },
+    "pos_mid": {
+     "real": 2.0,
+     "null_mean": 84.49,
+     "null_sd": 8.97864469761782,
+     "z": -9.187355417002516,
+     "ratio": 0.023671440407148775,
+     "null_min": 66.0,
+     "null_max": 109.0,
+     "n_seeds": 100
+    },
+    "pos_both": {
+     "real": 0.0,
+     "null_mean": 0.13,
+     "null_sd": 0.3379976689896311,
+     "z": -0.384618037126132,
+     "ratio": 0.0,
+     "null_min": 0.0,
+     "null_max": 1.0,
+     "n_seeds": 100
+    },
+    "near_adj_rate": {
+     "real": 0.00195160031225605,
+     "null_mean": 0.004304254488680718,
+     "null_sd": 0.0003563134876736126,
+     "z": -6.602764862439693,
+     "ratio": 0.4534119247336205,
+     "null_min": 0.0035779339058027585,
+     "null_max": 0.005529534218058808,
+     "n_seeds": 100
+    },
+    "exact_adj_rate": {
+     "real": 6.505334374186833e-05,
+     "null_mean": 0.0037308092635961482,
+     "null_sd": 0.0003580024082266504,
+     "z": -10.23947279576259,
+     "ratio": 0.01743679163034002,
+     "null_min": 0.002927400468384075,
+     "null_max": 0.004618787405672652,
+     "n_seeds": 100
+    },
+    "near_around_doubles": {
+     "real": 0.0,
+     "null_mean": 0.052133655530884365,
+     "null_sd": 0.0211872814925761,
+     "z": -2.460610888147764,
+     "ratio": 0.0,
+     "null_min": 0.004761904761904762,
+     "null_max": 0.11055276381909548,
+     "n_seeds": 100
+    },
+    "near_flag_base": {
+     "real": 0.013076018696412698,
+     "null_mean": 0.018882229805293492,
+     "null_sd": 0.0009530687941082412,
+     "z": -6.092121728015968,
+     "ratio": 0.6925039484874257,
+     "null_min": 0.01671780460528202,
+     "null_max": 0.021019126544891464,
+     "n_seeds": 100
+    }
+   },
+   "T1a_verdict": "avoidance",
+   "replication_supplementary": {
+    "h1->h2": {
+     "real": NaN,
+     "null_mean": null,
+     "null_sd": null,
+     "z": null,
+     "ratio": null,
+     "n_seeds": 96
+    },
+    "h2->h1": {
+     "real": NaN,
+     "null_mean": null,
+     "null_sd": null,
+     "z": null,
+     "ratio": null,
+     "n_seeds": 94
+    }
+   },
+   "replication_nsel": {
+    "nsel:h1->h2": 0,
+    "nsel:h2->h1": 0
+   },
+   "selectivity": {
+    "n_tested_E_ge_2": 9,
+    "over": [],
+    "under": [
+     {
+      "word": "et",
+      "O": 0,
+      "E_pagelocal": 32.86493697505057,
+      "O_over_E": 0.0,
+      "shuffle_mean": 32.09,
+      "shuffle_sd": 5.091277944790591,
+      "z": -5.5976187444984005
+     },
+     {
+      "word": "in",
+      "O": 0,
+      "E_pagelocal": 20.0191130673926,
+      "O_over_E": 0.0,
+      "shuffle_mean": 20.13,
+      "shuffle_sd": 4.604905158106032,
+      "z": -4.371425536216546
+     }
+    ],
+    "false_flags_per_shuffle_over": {
+     "mean": 0.0,
+     "max": 0
+    },
+    "false_flags_per_shuffle_under": {
+     "mean": 0.0,
+     "max": 0
+    },
+    "named": [],
+    "top_by_O": [
+     {
+      "word": "liber",
+      "O": 1,
+      "E_pagelocal": 0.019401589527816735,
+      "O_over_E": 51.5421686746988,
+      "shuffle_mean": 0.01,
+      "shuffle_sd": 0.09999999999999999,
+      "z": 7.107494602043134
+     },
+     {
+      "word": "mortem",
+      "O": 1,
+      "E_pagelocal": 0.022246824408984817,
+      "O_over_E": 44.950235665820706,
+      "shuffle_mean": 0.06,
+      "shuffle_sd": 0.2777979790634141,
+      "z": 3.383753917754104
+     },
+     {
+      "word": "diaconos",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "presbyteros",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "explens",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "coeptum",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "ordinationis",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "uocatis",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "conperit",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "prosperatum",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "finani",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "conloquium",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "lindisfaronensem",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "congregassent",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "perambulantes",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "altero",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "socio",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "clamauit",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "galliae",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "germaniae",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "est",
+      "O": 0,
+      "E_pagelocal": 4.3014295250623675,
+      "O_over_E": 0.0,
+      "shuffle_mean": 4.26,
+      "shuffle_sd": 2.1349425748670146,
+      "z": -1.9953698287483703
+     },
+     {
+      "word": "locata",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "occidentem",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "et",
+      "O": 0,
+      "E_pagelocal": 32.86493697505057,
+      "O_over_E": 0.0,
+      "shuffle_mean": 32.09,
+      "shuffle_sd": 5.091277944790591,
+      "z": -5.5976187444984005
+     },
+     {
+      "word": "septentrionem",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     }
+    ]
+   }
+  },
+  "PC1a_strong": {
+   "name": "planted_reduplication_strong",
+   "n_tokens": 34873,
+   "usable_pairs": 30744,
+   "n_seeds": 100,
+   "seed0": 191000,
+   "stats": {
+    "n_doubles": {
+     "real": 780.0,
+     "null_mean": 141.98,
+     "null_sd": 11.986507566274824,
+     "z": 53.228181475906275,
+     "ratio": 5.49373151148049,
+     "null_min": 115.0,
+     "null_max": 168.0,
+     "n_seeds": 100
+    },
+    "runs2": {
+     "real": 364.0,
+     "null_mean": 135.66,
+     "null_sd": 11.504254812367414,
+     "z": 19.84830862356489,
+     "ratio": 2.6831785345717236,
+     "null_min": 111.0,
+     "null_max": 163.0,
+     "n_seeds": 100
+    },
+    "runs3": {
+     "real": 111.0,
+     "null_mean": 3.04,
+     "null_sd": 1.6448266004216205,
+     "z": 65.63609803752351,
+     "ratio": 36.51315789473684,
+     "null_min": 0.0,
+     "null_max": 7.0,
+     "n_seeds": 100
+    },
+    "runs4p": {
+     "real": 55.0,
+     "null_mean": 0.08,
+     "null_sd": 0.2726599243442907,
+     "z": 201.42307356710006,
+     "ratio": 687.5,
+     "null_min": 0.0,
+     "null_max": 1.0,
+     "n_seeds": 100
+    },
+    "p3_given_2": {
+     "real": 0.3132075471698113,
+     "null_mean": 0.022501961106944503,
+     "null_sd": 0.011987018001538839,
+     "z": 24.251701801527897,
+     "ratio": 13.919122234779346,
+     "null_min": 0.0,
+     "null_max": 0.04964539007092199,
+     "n_seeds": 100
+    },
+    "p4_given_3": {
+     "real": 0.3313253012048193,
+     "null_mean": 0.022030075187969927,
+     "null_sd": 0.0764243879751039,
+     "z": 4.047074948347715,
+     "ratio": 15.039680907932068,
+     "null_min": 0.0,
+     "null_max": 0.3333333333333333,
+     "n_seeds": 95
+    },
+    "pos_init_only": {
+     "real": 82.0,
+     "null_mean": 19.42,
+     "null_sd": 4.330255317081328,
+     "z": 14.451803743105863,
+     "ratio": 4.222451081359423,
+     "null_min": 11.0,
+     "null_max": 31.0,
+     "n_seeds": 100
+    },
+    "pos_final_only": {
+     "real": 101.0,
+     "null_mean": 18.13,
+     "null_sd": 4.45324759489231,
+     "z": 18.60889120448826,
+     "ratio": 5.570876999448428,
+     "null_min": 6.0,
+     "null_max": 27.0,
+     "n_seeds": 100
+    },
+    "pos_mid": {
+     "real": 596.0,
+     "null_mean": 104.23,
+     "null_sd": 9.95327974979995,
+     "z": 49.407834639620575,
+     "ratio": 5.718123380984362,
+     "null_min": 80.0,
+     "null_max": 125.0,
+     "n_seeds": 100
+    },
+    "pos_both": {
+     "real": 1.0,
+     "null_mean": 0.2,
+     "null_sd": 0.4264014327112209,
+     "z": 1.876166303929372,
+     "ratio": 5.0,
+     "null_min": 0.0,
+     "null_max": 2.0,
+     "n_seeds": 100
+    },
+    "near_adj_rate": {
+     "real": 0.001919073640385116,
+     "null_mean": 0.0050556206088992976,
+     "null_sd": 0.0003496590101358447,
+     "z": -8.970302144639756,
+     "ratio": 0.3795920993373223,
+     "null_min": 0.004260994015092376,
+     "null_max": 0.006180067655477492,
+     "n_seeds": 100
+    },
+    "exact_adj_rate": {
+     "real": 0.02537080405932865,
+     "null_mean": 0.004618136872235234,
+     "null_sd": 0.0003898811984866909,
+     "z": 53.22818147590627,
+     "ratio": 5.493731511480489,
+     "null_min": 0.003740567265157429,
+     "null_max": 0.00546448087431694,
+     "n_seeds": 100
+    },
+    "near_around_doubles": {
+     "real": 0.050381679389312976,
+     "null_mean": 0.0632045762938401,
+     "null_sd": 0.021630324919247164,
+     "z": -0.5928203553297998,
+     "ratio": 0.7971207520652765,
+     "null_min": 0.01444043321299639,
+     "null_max": 0.11764705882352941,
+     "n_seeds": 100
+    },
+    "near_flag_base": {
+     "real": 0.013076018696412698,
+     "null_mean": 0.021959395520890088,
+     "null_sd": 0.000981811231309667,
+     "z": -9.047947855136666,
+     "ratio": 0.5954635082725029,
+     "null_min": 0.019757405442606027,
+     "null_max": 0.02443150861698162,
+     "n_seeds": 100
+    }
+   },
+   "T1a_verdict": "excess_supported",
+   "replication_supplementary": {
+    "h1->h2": {
+     "real": 16.19759372762596,
+     "null_mean": 0.9461158631601785,
+     "null_sd": 0.5906018417911706,
+     "z": 25.82362056002276,
+     "ratio": 17.1200952846551,
+     "null_min": 0.0,
+     "null_max": 2.867203784213864,
+     "n_seeds": 86
+    },
+    "h2->h1": {
+     "real": 16.16009154268009,
+     "null_mean": 0.9455487790516353,
+     "null_sd": 0.6094448169239471,
+     "z": 24.96459456398508,
+     "ratio": 17.09070108354252,
+     "null_min": 0.0,
+     "null_max": 3.0302370089414348,
+     "n_seeds": 80
+    }
+   },
+   "replication_nsel": {
+    "nsel:h1->h2": 5,
+    "nsel:h2->h1": 5
+   },
+   "selectivity": {
+    "n_tested_E_ge_2": 8,
+    "over": [
+     {
+      "word": "ad",
+      "O": 200,
+      "E_pagelocal": 12.772620708094596,
+      "O_over_E": 15.658493630304925,
+      "shuffle_mean": 12.93,
+      "shuffle_sd": 3.3911798846568155,
+      "z": 52.34366627625509
+     },
+     {
+      "word": "est",
+      "O": 189,
+      "E_pagelocal": 13.942937425882054,
+      "O_over_E": 13.555249817672014,
+      "shuffle_mean": 13.49,
+      "shuffle_sd": 3.3013465266295334,
+      "z": 47.00290790729301
+     },
+     {
+      "word": "ut",
+      "O": 131,
+      "E_pagelocal": 7.192973366044388,
+      "O_over_E": 18.212218137551712,
+      "shuffle_mean": 7.52,
+      "shuffle_sd": 2.6985967172632965,
+      "z": 45.757114877551494
+     },
+     {
+      "word": "qui",
+      "O": 138,
+      "E_pagelocal": 7.873102871657184,
+      "O_over_E": 17.528032117653865,
+      "shuffle_mean": 8.3,
+      "shuffle_sd": 2.93188669562103,
+      "z": 44.237725896336876
+     },
+     {
+      "word": "cum",
+      "O": 120,
+      "E_pagelocal": 6.308073421407188,
+      "O_over_E": 19.02324085080651,
+      "shuffle_mean": 6.6,
+      "shuffle_sd": 2.5662927708775904,
+      "z": 44.18825524775212
+     }
+    ],
+    "under": [
+     {
+      "word": "et",
+      "O": 0,
+      "E_pagelocal": 31.481979793608556,
+      "O_over_E": 0.0,
+      "shuffle_mean": 30.77,
+      "shuffle_sd": 4.974388952881092,
+      "z": -5.483987779399058
+     },
+     {
+      "word": "in",
+      "O": 0,
+      "E_pagelocal": 19.520008624238812,
+      "O_over_E": 0.0,
+      "shuffle_mean": 19.61,
+      "shuffle_sd": 4.594452078212362,
+      "z": -4.268191215443035
+     }
+    ],
+    "false_flags_per_shuffle_over": {
+     "mean": 0.0,
+     "max": 0
+    },
+    "false_flags_per_shuffle_under": {
+     "mean": 0.0,
+     "max": 0
+    },
+    "named": [],
+    "top_by_O": [
+     {
+      "word": "ad",
+      "O": 200,
+      "E_pagelocal": 12.772620708094596,
+      "O_over_E": 15.658493630304925,
+      "shuffle_mean": 12.93,
+      "shuffle_sd": 3.3911798846568155,
+      "z": 52.34366627625509
+     },
+     {
+      "word": "est",
+      "O": 189,
+      "E_pagelocal": 13.942937425882054,
+      "O_over_E": 13.555249817672014,
+      "shuffle_mean": 13.49,
+      "shuffle_sd": 3.3013465266295334,
+      "z": 47.00290790729301
+     },
+     {
+      "word": "qui",
+      "O": 138,
+      "E_pagelocal": 7.873102871657184,
+      "O_over_E": 17.528032117653865,
+      "shuffle_mean": 8.3,
+      "shuffle_sd": 2.93188669562103,
+      "z": 44.237725896336876
+     },
+     {
+      "word": "ut",
+      "O": 131,
+      "E_pagelocal": 7.192973366044388,
+      "O_over_E": 18.212218137551712,
+      "shuffle_mean": 7.52,
+      "shuffle_sd": 2.6985967172632965,
+      "z": 45.757114877551494
+     },
+     {
+      "word": "cum",
+      "O": 120,
+      "E_pagelocal": 6.308073421407188,
+      "O_over_E": 19.02324085080651,
+      "shuffle_mean": 6.6,
+      "shuffle_sd": 2.5662927708775904,
+      "z": 44.18825524775212
+     },
+     {
+      "word": "mortem",
+      "O": 1,
+      "E_pagelocal": 0.022246824408984817,
+      "O_over_E": 44.950235665820706,
+      "shuffle_mean": 0.06,
+      "shuffle_sd": 0.2777979790634141,
+      "z": 3.383753917754104
+     },
+     {
+      "word": "liber",
+      "O": 1,
+      "E_pagelocal": 0.019401589527816735,
+      "O_over_E": 51.5421686746988,
+      "shuffle_mean": 0.01,
+      "shuffle_sd": 0.09999999999999999,
+      "z": 7.107494602043134
+     },
+     {
+      "word": "ordinationis",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "uocatis",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "conperit",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "prosperatum",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "finani",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "conloquium",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "lindisfaronensem",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "congregassent",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "perambulantes",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "altero",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "socio",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "clamauit",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "abluerent",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "conuerterent",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "daret",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "repetiit",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "hispaniae",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "galliae",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     }
+    ]
+   },
+   "planted_recovery": {
+    "planted_n": 5,
+    "flagged_planted": 5,
+    "recall": 1.0,
+    "false_over": [],
+    "n_false_over": 0
+   },
+   "planted_class": [
+    "ad",
+    "cum",
+    "est",
+    "qui",
+    "ut"
+   ]
+  },
+  "PC1a_weak": {
+   "name": "planted_reduplication_weak",
+   "n_tokens": 34873,
+   "usable_pairs": 30744,
+   "n_seeds": 100,
+   "seed0": 191000,
+   "stats": {
+    "n_doubles": {
+     "real": 96.0,
+     "null_mean": 116.87,
+     "null_sd": 11.2785261233528,
+     "z": -1.8504190859466592,
+     "ratio": 0.8214255155300761,
+     "null_min": 90.0,
+     "null_max": 143.0,
+     "n_seeds": 100
+    },
+    "runs2": {
+     "real": 92.0,
+     "null_mean": 112.59,
+     "null_sd": 11.137428932761962,
+     "z": -1.8487211118745972,
+     "ratio": 0.8171240785149658,
+     "null_min": 84.0,
+     "null_max": 140.0,
+     "n_seeds": 100
+    },
+    "runs3": {
+     "real": 2.0,
+     "null_mean": 2.05,
+     "null_sd": 1.4590366269521402,
+     "z": -0.034269187679302815,
+     "ratio": 0.9756097560975611,
+     "null_min": 0.0,
+     "null_max": 6.0,
+     "n_seeds": 100
+    },
+    "runs4p": {
+     "real": 0.0,
+     "null_mean": 0.06,
+     "null_sd": 0.23868325657594203,
+     "z": -0.25137917447891767,
+     "ratio": 0.0,
+     "null_min": 0.0,
+     "null_max": 1.0,
+     "n_seeds": 100
+    },
+    "p3_given_2": {
+     "real": 0.02127659574468085,
+     "null_mean": 0.01851418985173127,
+     "null_sd": 0.013105232470997397,
+     "z": 0.2107864854029059,
+     "ratio": 1.1492047945425636,
+     "null_min": 0.0,
+     "null_max": 0.06666666666666667,
+     "n_seeds": 100
+    },
+    "p4_given_3": {
+     "real": 0.0,
+     "null_mean": 0.02751937984496124,
+     "null_sd": 0.1055569555350717,
+     "z": -0.26070645658037966,
+     "ratio": 0.0,
+     "null_min": 0.0,
+     "null_max": 0.5,
+     "n_seeds": 86
+    },
+    "pos_init_only": {
+     "real": 6.0,
+     "null_mean": 15.67,
+     "null_sd": 4.2117080678134435,
+     "z": -2.2959805960673556,
+     "ratio": 0.3828972559029994,
+     "null_min": 6.0,
+     "null_max": 23.0,
+     "n_seeds": 100
+    },
+    "pos_final_only": {
+     "real": 14.0,
+     "null_mean": 14.96,
+     "null_sd": 4.141243652563682,
+     "z": -0.2318144211113254,
+     "ratio": 0.9358288770053476,
+     "null_min": 5.0,
+     "null_max": 25.0,
+     "n_seeds": 100
+    },
+    "pos_mid": {
+     "real": 76.0,
+     "null_mean": 86.09,
+     "null_sd": 9.275900130570792,
+     "z": -1.08776505330692,
+     "ratio": 0.8827970728307585,
+     "null_min": 67.0,
+     "null_max": 111.0,
+     "n_seeds": 100
+    },
+    "pos_both": {
+     "real": 0.0,
+     "null_mean": 0.15,
+     "null_sd": 0.38599209705627263,
+     "z": -0.38860899262953547,
+     "ratio": 0.0,
+     "null_min": 0.0,
+     "null_max": 2.0,
+     "n_seeds": 100
+    },
+    "near_adj_rate": {
+     "real": 0.00195160031225605,
+     "null_mean": 0.004393377569607078,
+     "null_sd": 0.0003602863323696678,
+     "z": -6.777324139084104,
+     "ratio": 0.44421411120159915,
+     "null_min": 0.0035779339058027585,
+     "null_max": 0.005431954202446005,
+     "n_seeds": 100
+    },
+    "exact_adj_rate": {
+     "real": 0.00312256049960968,
+     "null_mean": 0.0038013921415560752,
+     "null_sd": 0.0003668529184020556,
+     "z": -1.8504190859466572,
+     "ratio": 0.8214255155300763,
+     "null_min": 0.002927400468384075,
+     "null_max": 0.004651314077543585,
+     "n_seeds": 100
+    },
+    "near_around_doubles": {
+     "real": 0.06842105263157895,
+     "null_mean": 0.05351064997809221,
+     "null_sd": 0.02150951015987144,
+     "z": 0.6932004747046204,
+     "ratio": 1.2786436468178055,
+     "null_min": 0.013888888888888888,
+     "null_max": 0.11483253588516747,
+     "n_seeds": 100
+    },
+    "near_flag_base": {
+     "real": 0.01313336965560749,
+     "null_mean": 0.019240673300260948,
+     "null_sd": 0.0009424868176593378,
+     "z": -6.4799883990111615,
+     "ratio": 0.6825836835673195,
+     "null_min": 0.017090585840048175,
+     "null_max": 0.02110515298368365,
+     "n_seeds": 100
+    }
+   },
+   "T1a_verdict": "no_effect",
+   "replication_supplementary": {
+    "h1->h2": {
+     "real": 4.907301053751441,
+     "null_mean": 1.0246288035686189,
+     "null_sd": 0.7347865145134105,
+     "z": 5.284082074851362,
+     "ratio": 4.789345211319547,
+     "null_min": 0.0,
+     "null_max": 4.3657831245821,
+     "n_seeds": 94
+    },
+    "h2->h1": {
+     "real": 4.360893577585157,
+     "null_mean": 1.0433659745650683,
+     "null_sd": 0.6024555800766525,
+     "z": 5.5066758657924435,
+     "ratio": 4.179639439941498,
+     "null_min": 0.0,
+     "null_max": 2.686646235666859,
+     "n_seeds": 89
+    }
+   },
+   "replication_nsel": {
+    "nsel:h1->h2": 5,
+    "nsel:h2->h1": 5
+   },
+   "selectivity": {
+    "n_tested_E_ge_2": 8,
+    "over": [
+     {
+      "word": "ut",
+      "O": 23,
+      "E_pagelocal": 3.452771227278312,
+      "O_over_E": 6.661315936106784,
+      "shuffle_mean": 3.58,
+      "shuffle_sd": 1.9445858534439002,
+      "z": 9.986702292216513
+     },
+     {
+      "word": "est",
+      "O": 23,
+      "E_pagelocal": 5.062230614175484,
+      "O_over_E": 4.5434516427589005,
+      "shuffle_mean": 5.09,
+      "shuffle_sd": 2.296659849574261,
+      "z": 7.798281492716491
+     },
+     {
+      "word": "cum",
+      "O": 19,
+      "E_pagelocal": 3.33524516293155,
+      "O_over_E": 5.696732645374634,
+      "shuffle_mean": 3.62,
+      "shuffle_sd": 2.053722906766582,
+      "z": 7.488838902914389
+     },
+     {
+      "word": "ad",
+      "O": 19,
+      "E_pagelocal": 5.073885622412078,
+      "O_over_E": 3.7446646246959694,
+      "shuffle_mean": 4.85,
+      "shuffle_sd": 2.109981090441382,
+      "z": 6.281828902385995
+     }
+    ],
+    "under": [
+     {
+      "word": "et",
+      "O": 0,
+      "E_pagelocal": 32.74519143892037,
+      "O_over_E": 0.0,
+      "shuffle_mean": 31.99,
+      "shuffle_sd": 5.101980205783046,
+      "z": -5.590368976158305
+     },
+     {
+      "word": "in",
+      "O": 0,
+      "E_pagelocal": 19.926394871742726,
+      "O_over_E": 0.0,
+      "shuffle_mean": 20.0,
+      "shuffle_sd": 4.552721463835969,
+      "z": -4.392976851069795
+     }
+    ],
+    "false_flags_per_shuffle_over": {
+     "mean": 0.0,
+     "max": 0
+    },
+    "false_flags_per_shuffle_under": {
+     "mean": 0.0,
+     "max": 0
+    },
+    "named": [],
+    "top_by_O": [
+     {
+      "word": "est",
+      "O": 23,
+      "E_pagelocal": 5.062230614175484,
+      "O_over_E": 4.5434516427589005,
+      "shuffle_mean": 5.09,
+      "shuffle_sd": 2.296659849574261,
+      "z": 7.798281492716491
+     },
+     {
+      "word": "ut",
+      "O": 23,
+      "E_pagelocal": 3.452771227278312,
+      "O_over_E": 6.661315936106784,
+      "shuffle_mean": 3.58,
+      "shuffle_sd": 1.9445858534439002,
+      "z": 9.986702292216513
+     },
+     {
+      "word": "ad",
+      "O": 19,
+      "E_pagelocal": 5.073885622412078,
+      "O_over_E": 3.7446646246959694,
+      "shuffle_mean": 4.85,
+      "shuffle_sd": 2.109981090441382,
+      "z": 6.281828902385995
+     },
+     {
+      "word": "cum",
+      "O": 19,
+      "E_pagelocal": 3.33524516293155,
+      "O_over_E": 5.696732645374634,
+      "shuffle_mean": 3.62,
+      "shuffle_sd": 2.053722906766582,
+      "z": 7.488838902914389
+     },
+     {
+      "word": "qui",
+      "O": 10,
+      "E_pagelocal": 3.4310410833958147,
+      "O_over_E": 2.914567257266028,
+      "shuffle_mean": 3.35,
+      "shuffle_sd": 1.7773831632742865,
+      "z": 3.590117693536619
+     },
+     {
+      "word": "mortem",
+      "O": 1,
+      "E_pagelocal": 0.022246824408984817,
+      "O_over_E": 44.950235665820706,
+      "shuffle_mean": 0.06,
+      "shuffle_sd": 0.2777979790634141,
+      "z": 3.383753917754104
+     },
+     {
+      "word": "liber",
+      "O": 1,
+      "E_pagelocal": 0.019401589527816735,
+      "O_over_E": 51.5421686746988,
+      "shuffle_mean": 0.01,
+      "shuffle_sd": 0.09999999999999999,
+      "z": 7.107494602043134
+     },
+     {
+      "word": "conloquium",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "lindisfaronensem",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "congregassent",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "perambulantes",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "altero",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "socio",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "clamauit",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "abluerent",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "conuerterent",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "daret",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "repetiit",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "effectus",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "ciuis",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "adnuentibus",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "fauentibus",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "credidit",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "hispaniae",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "galliae",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     }
+    ]
+   },
+   "planted_recovery": {
+    "planted_n": 5,
+    "flagged_planted": 4,
+    "recall": 0.8,
+    "false_over": [],
+    "n_false_over": 0
+   },
+   "planted_class": [
+    "ad",
+    "cum",
+    "est",
+    "qui",
+    "ut"
+   ]
+  },
+  "PC1b_copy_modify": {
+   "name": "copy_modify",
+   "n_tokens": 34873,
+   "usable_pairs": 30744,
+   "n_seeds": 100,
+   "seed0": 191000,
+   "stats": {
+    "n_doubles": {
+     "real": 1238.0,
+     "null_mean": 83.76,
+     "null_sd": 7.874161812054934,
+     "z": 146.58576081493757,
+     "ratio": 14.780324737344793,
+     "null_min": 65.0,
+     "null_max": 103.0,
+     "n_seeds": 100
+    },
+    "runs2": {
+     "real": 1089.0,
+     "null_mean": 82.17,
+     "null_sd": 7.768175168889116,
+     "z": 129.60959016890723,
+     "ratio": 13.25301204819277,
+     "null_min": 64.0,
+     "null_max": 100.0,
+     "n_seeds": 100
+    },
+    "runs3": {
+     "real": 70.0,
+     "null_mean": 0.72,
+     "null_sd": 0.7795362516758073,
+     "z": 88.87335239517776,
+     "ratio": 97.22222222222223,
+     "null_min": 0.0,
+     "null_max": 3.0,
+     "n_seeds": 100
+    },
+    "runs4p": {
+     "real": 3.0,
+     "null_mean": 0.05,
+     "null_sd": 0.21904291355759026,
+     "z": 13.467680611472478,
+     "ratio": 60.0,
+     "null_min": 0.0,
+     "null_max": 1.0,
+     "n_seeds": 100
+    },
+    "p3_given_2": {
+     "real": 0.06282271944922548,
+     "null_mean": 0.009321581961116448,
+     "null_sd": 0.009841549108933352,
+     "z": 5.436251640460249,
+     "ratio": 6.739491184144583,
+     "null_min": 0.0,
+     "null_max": 0.039473684210526314,
+     "n_seeds": 100
+    },
+    "p4_given_3": {
+     "real": 0.0410958904109589,
+     "null_mean": 0.0660919540229885,
+     "null_sd": 0.23349963825396128,
+     "z": -0.10704968880869578,
+     "ratio": 0.6217986896962479,
+     "null_min": 0.0,
+     "null_max": 1.0,
+     "n_seeds": 58
+    },
+    "pos_init_only": {
+     "real": 173.0,
+     "null_mean": 11.95,
+     "null_sd": 3.849111139686222,
+     "z": 41.84082874082164,
+     "ratio": 14.476987447698745,
+     "null_min": 2.0,
+     "null_max": 24.0,
+     "n_seeds": 100
+    },
+    "pos_final_only": {
+     "real": 140.0,
+     "null_mean": 11.59,
+     "null_sd": 3.646210153686768,
+     "z": 35.217388627521004,
+     "ratio": 12.079378774805868,
+     "null_min": 5.0,
+     "null_max": 25.0,
+     "n_seeds": 100
+    },
+    "pos_mid": {
+     "real": 924.0,
+     "null_mean": 60.0,
+     "null_sd": 7.1731823798468595,
+     "z": 120.44863133933667,
+     "ratio": 15.4,
+     "null_min": 44.0,
+     "null_max": 76.0,
+     "n_seeds": 100
+    },
+    "pos_both": {
+     "real": 1.0,
+     "null_mean": 0.22,
+     "null_sd": 0.4623173950192376,
+     "z": 1.6871526107460078,
+     "ratio": 4.545454545454546,
+     "null_min": 0.0,
+     "null_max": 2.0,
+     "n_seeds": 100
+    },
+    "near_adj_rate": {
+     "real": 0.16120218579234974,
+     "null_mean": 0.01198640385115795,
+     "null_sd": 0.0006473633157825628,
+     "z": 230.49774107266614,
+     "ratio": 13.44875308675477,
+     "null_min": 0.010603695029924538,
+     "null_max": 0.013238355451470205,
+     "n_seeds": 100
+    },
+    "exact_adj_rate": {
+     "real": 0.040268019776216496,
+     "null_mean": 0.002724434035909446,
+     "null_sd": 0.00025612027751935123,
+     "z": 146.58576081493757,
+     "ratio": 14.780324737344793,
+     "null_min": 0.0021142336716107207,
+     "null_max": 0.003350247202706219,
+     "n_seeds": 100
+    },
+    "near_around_doubles": {
+     "real": 0.5341666666666667,
+     "null_mean": 0.0930790660242489,
+     "null_sd": 0.028966643556918612,
+     "z": 15.22743219371252,
+     "ratio": 5.738848588440992,
+     "null_min": 0.024096385542168676,
+     "null_max": 0.16071428571428573,
+     "n_seeds": 100
+    },
+    "near_flag_base": {
+     "real": 0.4584062168439767,
+     "null_mean": 0.05163048776990795,
+     "null_sd": 0.0015835685553500637,
+     "z": 256.87282542949134,
+     "ratio": 8.878595509050212,
+     "null_min": 0.04659765434576893,
+     "null_max": 0.055487053020961775,
+     "n_seeds": 100
+    }
+   },
+   "T1a_verdict": "excess_supported",
+   "replication_supplementary": {
+    "h1->h2": {
+     "real": 4.805636684061118,
+     "null_mean": 1.4598365306317136,
+     "null_sd": 4.3500579664933285,
+     "z": 0.7691392112934353,
+     "ratio": 3.291900554085723,
+     "null_min": 0.0,
+     "null_max": 39.47041099785563,
+     "n_seeds": 82
+    },
+    "h2->h1": {
+     "real": 4.793945737062213,
+     "null_mean": 1.1928139748254551,
+     "null_sd": 1.0917225358652414,
+     "z": 3.2985778381708424,
+     "ratio": 4.0190221092636955,
+     "null_min": 0.0,
+     "null_max": 5.394843826537816,
+     "n_seeds": 80
+    }
+   },
+   "replication_nsel": {
+    "nsel:h1->h2": 7,
+    "nsel:h2->h1": 8
+   },
+   "selectivity": {
+    "n_tested_E_ge_2": 2,
+    "over": [
+     {
+      "word": "in",
+      "O": 19,
+      "E_pagelocal": 5.993617778699336,
+      "O_over_E": 3.170038648030565,
+      "shuffle_mean": 6.18,
+      "shuffle_sd": 2.438661663099396,
+      "z": 5.236528881940678
+     }
+    ],
+    "under": [],
+    "false_flags_per_shuffle_over": {
+     "mean": 0.0,
+     "max": 0
+    },
+    "false_flags_per_shuffle_under": {
+     "mean": 0.0,
+     "max": 0
+    },
+    "named": [
+     {
+      "word": "dy",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "ol",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "or",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "ar",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     },
+     {
+      "word": "ain",
+      "O": 0,
+      "E_pagelocal": 0.0,
+      "O_over_E": null,
+      "shuffle_mean": 0.0,
+      "shuffle_sd": 0.0,
+      "z": 0.0
+     }
+    ],
+    "top_by_O": [
+     {
+      "word": "et",
+      "O": 19,
+      "E_pagelocal": 7.726754070673551,
+      "O_over_E": 2.458988577378618,
+      "shuffle_mean": 8.13,
+      "shuffle_sd": 2.6992516733271827,
+      "z": 3.910488376004552
+     },
+     {
+      "word": "in",
+      "O": 19,
+      "E_pagelocal": 5.993617778699336,
+      "O_over_E": 3.170038648030565,
+      "shuffle_mean": 6.18,
+      "shuffle_sd": 2.438661663099396,
+      "z": 5.236528881940678
+     },
+     {
+      "word": "a",
+      "O": 16,
+      "E_pagelocal": 1.368057232402497,
+      "O_over_E": 11.695417136826794,
+      "shuffle_mean": 1.36,
+      "shuffle_sd": 1.2187093686570745,
+      "z": 12.0127081784332
+     },
+     {
+      "word": "ad",
+      "O": 14,
+      "E_pagelocal": 1.6718199201052242,
+      "O_over_E": 8.374107660542077,
+      "shuffle_mean": 1.71,
+      "shuffle_sd": 1.4019827229875395,
+      "z": 8.766156528527514
+     },
+     {
+      "word": "d",
+      "O": 14,
+      "E_pagelocal": 1.3466513481474096,
+      "O_over_E": 10.396157861691389,
+      "shuffle_mean": 1.39,
+      "shuffle_sd": 1.1882845627290641,
+      "z": 10.61193622766532
+     },
+     {
+      "word": "est",
+      "O": 10,
+      "E_pagelocal": 1.3366153600048893,
+      "O_over_E": 7.481583931493515,
+      "shuffle_mean": 1.49,
+      "shuffle_sd": 1.321882648866282,
+      "z": 6.437787807638322
+     },
+     {
+      "word": "t",
+      "O": 10,
+      "E_pagelocal": 0.7192451535435463,
+      "O_over_E": 13.903465252052692,
+      "shuffle_mean": 0.58,
+      "shuffle_sd": 0.7808309482192477,
+      "z": 11.107400478925069
+     },
+     {
+      "word": "qui",
+      "O": 9,
+      "E_pagelocal": 1.2470773296782185,
+      "O_over_E": 7.216874034846144,
+      "shuffle_mean": 1.32,
+      "shuffle_sd": 1.0433047725783922,
+      "z": 6.87724550054509
+     },
+     {
+      "word": "non",
+      "O": 6,
+      "E_pagelocal": 0.6073976945920869,
+      "O_over_E": 9.878206739045083,
+      "shuffle_mean": 0.59,
+      "shuffle_sd": 0.7398471040517347,
+      "z": 6.941617758839858
+     },
+     {
+      "word": "o",
+      "O": 6,
+      "E_pagelocal": 0.8636606919856751,
+      "O_over_E": 6.947172721506142,
+      "shuffle_mean": 0.91,
+      "shuffle_sd": 0.829932454352689,
+      "z": 5.477043691415611
+     },
+     {
+      "word": "u",
+      "O": 6,
+      "E_pagelocal": 0.44729954919672077,
+      "O_over_E": 13.413829749605272,
+      "shuffle_mean": 0.38,
+      "shuffle_sd": 0.6783819132332612,
+      "z": 8.284418983422345
+     },
+     {
+      "word": "ac",
+      "O": 6,
+      "E_pagelocal": 0.45126931851844626,
+      "O_over_E": 13.295829682590623,
+      "shuffle_mean": 0.44,
+      "shuffle_sd": 0.5915226030330458,
+      "z": 8.276693789146057
+     },
+     {
+      "word": "de",
+      "O": 6,
+      "E_pagelocal": 0.8466705071041498,
+      "O_over_E": 7.086582028848129,
+      "shuffle_mean": 0.9,
+      "shuffle_sd": 0.9045340337332917,
+      "z": 5.542592632970299
+     },
+     {
+      "word": "e",
+      "O": 5,
+      "E_pagelocal": 0.7654886635602512,
+      "O_over_E": 6.531775371754349,
+      "shuffle_mean": 0.79,
+      "shuffle_sd": 0.890976084885775,
+      "z": 4.725154885094061
+     },
+     {
+      "word": "sancti",
+      "O": 5,
+      "E_pagelocal": 0.09341529433392788,
+      "O_over_E": 53.52442590532019,
+      "shuffle_mean": 0.07,
+      "shuffle_sd": 0.2931886695621029,
+      "z": 16.13013217048277
+     },
+     {
+      "word": "quae",
+      "O": 5,
+      "E_pagelocal": 0.33596445704327704,
+      "O_over_E": 14.88252669345891,
+      "shuffle_mean": 0.28,
+      "shuffle_sd": 0.533333333333333,
+      "z": 8.143204316330948
+     },
+     {
+      "word": "s",
+      "O": 4,
+      "E_pagelocal": 0.14563403766801164,
+      "O_over_E": 27.46610657817802,
+      "shuffle_mean": 0.18,
+      "shuffle_sd": 0.5001009999000299,
+      "z": 7.638457033206527
+     },
+     {
+      "word": "fie",
+      "O": 4,
+      "E_pagelocal": 0.07743883218660666,
+      "O_over_E": 51.6536715114851,
+      "shuffle_mean": 0.07,
+      "shuffle_sd": 0.25643239997624284,
+      "z": 14.122551036619909
+     },
+     {
+      "word": "quam",
+      "O": 4,
+      "E_pagelocal": 0.2707566774541989,
+      "O_over_E": 14.77341219285954,
+      "shuffle_mean": 0.27,
+      "shuffle_sd": 0.5478147589295222,
+      "z": 6.808870953547774
+     },
+     {
+      "word": "cum",
+      "O": 4,
+      "E_pagelocal": 0.7312827402559284,
+      "O_over_E": 5.469840568916084,
+      "shuffle_mean": 0.72,
+      "shuffle_sd": 0.8537498983243799,
+      "z": 3.835581206825988
+     },
+     {
+      "word": "cm",
+      "O": 3,
+      "E_pagelocal": 0.07210527279413659,
+      "O_over_E": 41.60583385580024,
+      "shuffle_mean": 0.07,
+      "shuffle_sd": 0.2564323999762429,
+      "z": 10.911491237355529
+     },
+     {
+      "word": "unde",
+      "O": 3,
+      "E_pagelocal": 0.07914586848874956,
+      "O_over_E": 37.90469492954575,
+      "shuffle_mean": 0.04,
+      "shuffle_sd": 0.19694638556693222,
+      "z": 10.521498231315222
+     },
+     {
+      "word": "manibus",
+      "O": 3,
+      "E_pagelocal": 0.01664321895371826,
+      "O_over_E": 180.25359206908533,
+      "shuffle_mean": 0.01,
+      "shuffle_sd": 0.09999999999999999,
+      "z": 23.176749401478702
+     },
+     {
+      "word": "i",
+      "O": 3,
+      "E_pagelocal": 0.2739577673091756,
+      "O_over_E": 10.950592967179295,
+      "shuffle_mean": 0.3,
+      "shuffle_sd": 0.5025189076296058,
+      "z": 5.158482423178904
+     },
+     {
+      "word": "tempore",
+      "O": 3,
+      "E_pagelocal": 0.30400678894510386,
+      "O_over_E": 9.868200675418883,
+      "shuffle_mean": 0.37,
+      "shuffle_sd": 0.6614187383758845,
+      "z": 3.976301013875071
+     }
+    ]
+   }
+  }
+ },
+ "control_status": {
+  "language_controls_avoid_doubling": {
+   "pass": true,
+   "verdicts": {
+    "latin_bede": "avoidance",
+    "latin_caesar": "avoidance",
+    "italian_dante": "avoidance",
+    "italian_prose": "avoidance"
+   }
+  },
+  "PC1a_strong": {
+   "pass": true,
+   "z": 53.228181475906275,
+   "ratio": 5.49373151148049,
+   "recall": 1.0,
+   "false_over": 0
+  },
+  "PC1a_weak_sensitivity": {
+   "z": -1.8504190859466592,
+   "ratio": 0.8214255155300761,
+   "recall": 0.8,
+   "false_over": 0
+  },
+  "PC1a_negative_unplanted_bede": {
+   "pass": true,
+   "n_over": 0
+  },
+  "PC1b_copy_modify": {
+   "pass": true,
+   "doubles": {
+    "real": 1238.0,
+    "null_mean": 83.76,
+    "null_sd": 7.874161812054934,
+    "z": 146.58576081493757,
+    "ratio": 14.780324737344793,
+    "null_min": 65.0,
+    "null_max": 103.0,
+    "n_seeds": 100
+   },
+   "near_around_doubles": {
+    "real": 0.5341666666666667,
+    "null_mean": 0.0930790660242489,
+    "null_sd": 0.028966643556918612,
+    "z": 15.22743219371252,
+    "ratio": 5.738848588440992,
+    "null_min": 0.024096385542168676,
+    "null_max": 0.16071428571428573,
+    "n_seeds": 100
+   },
+   "near_adj_rate": {
+    "real": 0.16120218579234974,
+    "null_mean": 0.01198640385115795,
+    "null_sd": 0.0006473633157825628,
+    "z": 230.49774107266614,
+    "ratio": 13.44875308675477,
+    "null_min": 0.010603695029924538,
+    "null_max": 0.013238355451470205,
+    "n_seeds": 100
+   }
+  }
+ },
+ "all_pass": true
+}

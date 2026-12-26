@@ -1,0 +1,532 @@
+{
+ "page": "f79r",
+ "image": "0143-f79r.jpg",
+ "by": "pass1-B",
+ "nodes": [
+  {
+   "id": "N1",
+   "type": "source",
+   "box": [
+    0.088,
+    0.033,
+    0.174,
+    0.073
+   ],
+   "note": "beaded canopy at top left; blue falls from it toward the tube below"
+  },
+  {
+   "id": "N2",
+   "type": "junction",
+   "point": [
+    0.078,
+    0.12
+   ],
+   "note": "tube 1 (in-line, blue enters top)"
+  },
+  {
+   "id": "N3",
+   "type": "source",
+   "box": [
+    0.1,
+    0.16,
+    0.16,
+    0.212
+   ],
+   "note": "small scaled dome whose base meets the wide pipe just above tube N4"
+  },
+  {
+   "id": "N4",
+   "type": "junction",
+   "point": [
+    0.072,
+    0.215
+   ],
+   "note": "tube 2; blue stream runs down from it"
+  },
+  {
+   "id": "N5",
+   "type": "junction",
+   "point": [
+    0.078,
+    0.283
+   ],
+   "note": "tube 3 (cup on top of tall pipe)"
+  },
+  {
+   "id": "N6",
+   "type": "pool",
+   "box": [
+    0.04,
+    0.348,
+    0.113,
+    0.386
+   ],
+   "outline": [
+    [
+     0.041,
+     0.354
+    ],
+    [
+     0.043,
+     0.371
+    ],
+    [
+     0.056,
+     0.379
+    ],
+    [
+     0.082,
+     0.381
+    ],
+    [
+     0.101,
+     0.385
+    ],
+    [
+     0.109,
+     0.371
+    ],
+    [
+     0.112,
+     0.357
+    ],
+    [
+     0.103,
+     0.351
+    ],
+    [
+     0.064,
+     0.349
+    ],
+    [
+     0.045,
+     0.351
+    ]
+   ],
+   "note": "small basin with blue water; no figure inside, a figure stands with a foot on its rim"
+  },
+  {
+   "id": "N7",
+   "type": "vessel",
+   "box": [
+    0.035,
+    0.455,
+    0.085,
+    0.502
+   ],
+   "note": "bowl at left holding seated figure"
+  },
+  {
+   "id": "N8",
+   "type": "vessel",
+   "box": [
+    0.1,
+    0.463,
+    0.16,
+    0.495
+   ],
+   "note": "bowl on which a figure stands"
+  },
+  {
+   "id": "N9",
+   "type": "pool",
+   "box": [
+    0.04,
+    0.578,
+    0.162,
+    0.636
+   ],
+   "outline": [
+    [
+     0.041,
+     0.607
+    ],
+    [
+     0.049,
+     0.594
+    ],
+    [
+     0.07,
+     0.588
+    ],
+    [
+     0.094,
+     0.583
+    ],
+    [
+     0.107,
+     0.579
+    ],
+    [
+     0.133,
+     0.581
+    ],
+    [
+     0.154,
+     0.588
+    ],
+    [
+     0.16,
+     0.601
+    ],
+    [
+     0.158,
+     0.615
+    ],
+    [
+     0.128,
+     0.622
+    ],
+    [
+     0.111,
+     0.624
+    ],
+    [
+     0.083,
+     0.631
+    ],
+    [
+     0.06,
+     0.634
+    ],
+    [
+     0.043,
+     0.623
+    ]
+   ],
+   "note": "tub with blue water"
+  },
+  {
+   "id": "N10",
+   "type": "outlet",
+   "point": [
+    0.1,
+    0.686
+   ],
+   "note": "cup at end of pipe leaving tub N9; stream issues downward"
+  },
+  {
+   "id": "N11",
+   "type": "pool",
+   "box": [
+    0.034,
+    0.748,
+    0.304,
+    0.9
+   ],
+   "outline": [
+    [
+     0.034,
+     0.82
+    ],
+    [
+     0.06,
+     0.78
+    ],
+    [
+     0.085,
+     0.75
+    ],
+    [
+     0.13,
+     0.755
+    ],
+    [
+     0.155,
+     0.77
+    ],
+    [
+     0.17,
+     0.8
+    ],
+    [
+     0.22,
+     0.815
+    ],
+    [
+     0.3,
+     0.82
+    ],
+    [
+     0.302,
+     0.84
+    ],
+    [
+     0.28,
+     0.876
+    ],
+    [
+     0.22,
+     0.895
+    ],
+    [
+     0.16,
+     0.9
+    ],
+    [
+     0.1,
+     0.89
+    ],
+    [
+     0.05,
+     0.86
+    ]
+   ],
+   "note": "green pool at bottom left"
+  }
+ ],
+ "edges": [
+  {
+   "a": "N1",
+   "b": "N2",
+   "pa": [
+    0.1,
+    0.055
+   ],
+   "pb": [
+    0.084,
+    0.108
+   ],
+   "kind": "stream",
+   "rule": "source",
+   "from": "N1"
+  },
+  {
+   "a": "N2",
+   "b": "N4",
+   "pa": [
+    0.072,
+    0.135
+   ],
+   "pb": [
+    0.068,
+    0.207
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N2"
+  },
+  {
+   "a": "N3",
+   "b": "N4",
+   "pa": [
+    0.1,
+    0.203
+   ],
+   "pb": [
+    0.08,
+    0.207
+   ],
+   "kind": "pipe",
+   "rule": "source",
+   "from": "N3"
+  },
+  {
+   "a": "N4",
+   "b": "N5",
+   "pa": [
+    0.072,
+    0.225
+   ],
+   "pb": [
+    0.078,
+    0.277
+   ],
+   "kind": "stream",
+   "rule": "gravity",
+   "from": "N4"
+  },
+  {
+   "a": "N5",
+   "b": "N6",
+   "pa": [
+    0.08,
+    0.295
+   ],
+   "pb": [
+    0.075,
+    0.349
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N5"
+  },
+  {
+   "a": "N6",
+   "b": "N9",
+   "pa": [
+    0.09,
+    0.383
+   ],
+   "pb": [
+    0.1,
+    0.581
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N6"
+  },
+  {
+   "a": "N9",
+   "b": "N10",
+   "pa": [
+    0.1,
+    0.628
+   ],
+   "pb": [
+    0.1,
+    0.678
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N9"
+  },
+  {
+   "a": "N10",
+   "b": "N11",
+   "pa": [
+    0.1,
+    0.695
+   ],
+   "pb": [
+    0.106,
+    0.752
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N10"
+  }
+ ],
+ "figures": [
+  {
+   "id": "F1",
+   "box": [
+    0.096,
+    0.067,
+    0.15,
+    0.15
+   ],
+   "head": [
+    0.12,
+    0.076
+   ],
+   "body": [
+    0.12,
+    0.11
+   ],
+   "node": "none",
+   "note": "stands beside tube N2, not in a vessel"
+  },
+  {
+   "id": "F2",
+   "box": [
+    0.08,
+    0.255,
+    0.157,
+    0.35
+   ],
+   "head": [
+    0.125,
+    0.263
+   ],
+   "body": [
+    0.125,
+    0.31
+   ],
+   "node": "N6",
+   "note": "stands with a foot on the rim of basin N6"
+  },
+  {
+   "id": "F3",
+   "box": [
+    0.03,
+    0.385,
+    0.09,
+    0.5
+   ],
+   "head": [
+    0.058,
+    0.4
+   ],
+   "body": [
+    0.06,
+    0.44
+   ],
+   "node": "N7"
+  },
+  {
+   "id": "F4",
+   "box": [
+    0.1,
+    0.375,
+    0.17,
+    0.495
+   ],
+   "head": [
+    0.137,
+    0.392
+   ],
+   "body": [
+    0.135,
+    0.44
+   ],
+   "node": "N8"
+  },
+  {
+   "id": "F5",
+   "box": [
+    0.043,
+    0.516,
+    0.095,
+    0.6
+   ],
+   "head": [
+    0.0705,
+    0.528
+   ],
+   "body": [
+    0.07,
+    0.575
+   ],
+   "node": "N9"
+  },
+  {
+   "id": "F6",
+   "box": [
+    0.124,
+    0.52,
+    0.18,
+    0.597
+   ],
+   "head": [
+    0.137,
+    0.531
+   ],
+   "body": [
+    0.139,
+    0.567
+   ],
+   "node": "N9"
+  },
+  {
+   "id": "F7",
+   "box": [
+    0.045,
+    0.795,
+    0.23,
+    0.89
+   ],
+   "head": [
+    0.133,
+    0.808
+   ],
+   "body": [
+    0.14,
+    0.845
+   ],
+   "node": "N11",
+   "note": "one figure; arms stretched across the pool"
+  }
+ ],
+ "notes": "Vertical cascade down the left margin: canopy N1 -> tube N2 -> wide pipe (with dome N3 joining) -> tube N4 -> tube N5 on tall pipe -> basin N6 -> stream -> tub N9 -> pipe -> cup N10 -> stream -> green pool N11. A wide curved outline right of vessel N8 runs toward the text; not recorded as a pipe. Large blue-green wash at bottom right of page is a stain, not recorded. Gutter strip at far left (x<0.03) is the facing page."
+}

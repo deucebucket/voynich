@@ -1,0 +1,15 @@
+id: "k37-rare-codes-variants"
+code: "K37"
+title: "Rare @-codes are mostly variants of ordinary glyphs, and rare-glyph words mostly have a one-glyph variant elsewhere"
+strength: "exploratory"
+kind: "finding"
+statement: "Of 182 ZL @-code occurrences (89 codes), many name decorated ordinary cph/cfh/ckh or first-line p/f/t/k, and some codes share one shape (@132=@216, @133=@196 are the two halves of a split stretched bench gallows). 76% of rare-glyph word types have a one-glyph variant elsewhere in the book against 57% for matched ordinary words (z 10)."
+evidence:
+  - "results35/README.md"
+  - "results35/same_shape_groups.json"
+  - "scripts36/REPORT36_STRUCTURE_FINDER.md"
+caveats:
+  - "Round 35 is a descriptive audit by eye (one reader per page range; 47 low-confidence boxes)."
+  - "The word-variant measure has no positive control of its own."
+cells:
+  - {"c": "merchant-marks-astrological-composite-signs", "r": "contradicts", "why": "The rare codes as a separate set of special signs: most are decorated ordinary letters. The composite-sign reading of ordinary glyphs is untouched.", "scope": "leg"}

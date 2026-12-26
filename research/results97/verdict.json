@@ -1,0 +1,51 @@
+{
+ "gates": {
+  "G1_DIST_D": 0.9,
+  "G2_UNIT_D": 0.3,
+  "G3_PROSE_D": {
+   "latin_bede": 1.0,
+   "pliny_la": 1.0,
+   "herbarium_de": 0.9666666666666667
+  },
+  "G1_DIST_B": 0.9,
+  "G2_UNIT_B": 1.0,
+  "G3_PROSE_B": {
+   "latin_bede": 0.9666666666666667,
+   "pliny_la": 1.0,
+   "herbarium_de": 0.8333333333333334
+  },
+  "G4_SHUF_decay": 0.1,
+  "G5_DREL_D": 0.03333333333333333
+ },
+ "gates_passed": {
+  "D": false,
+  "B": true
+ },
+ "voynich_primary": {
+  "p": {
+   "decay": 0.09756246025052892,
+   "far": 4.0456448952809534e-14,
+   "D_free": 0.24223995562075146,
+   "B_free": 0.0001329365991461741
+  },
+  "holm": {
+   "far": 1.6182579581123813e-13,
+   "B_free": 0.0003988097974385223,
+   "decay": 0.19512492050105784,
+   "D_free": 0.24223995562075146
+  },
+  "plateau": true,
+  "decay": false,
+  "far": true,
+  "D_m1_below": false,
+  "D": "INCONCLUSIVE",
+  "B_m1_below": true,
+  "B": "BELOW",
+  "closure": "INCONCLUSIVE"
+ },
+ "reading": {
+  "D": "inconclusive (instrument; Voynich reads INCONCLUSIVE)",
+  "B": "BELOW"
+ },
+ "closure": "UNIT at line breaks (partial: D instrument failed)"
+}

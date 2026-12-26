@@ -1,0 +1,31 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "margin-key-sequences"
+title: "Key-like margin sequences (f57v ring 3, f66r, f49v, f76r, f75v) are shared or ordered like a key"
+family: "other"
+owner_words: null
+owner_sources: "issues #170, #165, #106 (the project owner); review #298"
+issues: [170, 165, 106]
+predictions:
+  - "No pair of margin sequences shares an ordered subsequence beyond same-composition shuffles; no sequence is a subsequence of the ring order"
+simulator: null
+positive_controls:
+  - "Planted alphabet reuse: detected at pair level 16%, family level 94.5% (failed the pair-level gate)."
+nulls:
+  - "Same-composition shuffles."
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts40/ preregistration."
+  G2:
+    status: "detectable"
+    evidence: "Round 40 (scripts40/REPORT40_SEQUENCES_LABELS.md; review #298 grade sound with caveats): both power gates failed and are disclosed; pair-level power 16% for a planted alphabet (family-level 94.5%). Round 136 (scripts136/REPORT136_F57V_KEY.md, #182): PC-SUBSEQ reaches 100% power on 50%-noise 34-symbol sequences and 5 of 5 controls pass before any Voynich score (the Round 40 pair-level gate failed)."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "rejected"
+    evidence: "Not judged: arm A (no pair shares an ordered subsequence beyond same-composition shuffles; best LCS 6 vs 4.35, p 0.044, family p 0.107) is a weak null, labelled weak. Round 136 (narrow: f57v Ring 3 and its margin subsequences): NOT_A_KNOWN_ALPHABET_OR_CROSS_FOLIO_SEQUENCE_KEY, null on all four arms (0 of 5 summary flags). Round 138 (scripts138/REPORT138_NUMERALS_AND_SEQUENCES.md) Arm 4: no cross-page sequence carry-over for f49v, f66r, f75v, f76r; hyper-regular line spacing on f76r/f75v is a layout regularity."
+  G5:
+    status: "untested"
+    evidence: "No test run."
+verdict: "Blind, not rejected (review #298): margin sequences were not judged because the pair-level positive control failed. Rounds 136 and 138: with a passing positive control, f57v Ring 3 and the margin sequences show no alphabet-order, cross-ring or cross-page sequence key. Narrow: other keys are not covered."

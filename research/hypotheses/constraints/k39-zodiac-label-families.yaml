@@ -1,0 +1,13 @@
+id: "k39-zodiac-label-families"
+code: "K39"
+title: "On each zodiac month page the labels are near-copies of each other more often than chance"
+strength: "exploratory"
+kind: "finding"
+statement: "131 identical-or-one-edit label pairs within pages against 70 expected."
+evidence:
+  - "scripts36/REPORT36_STRUCTURE_FINDER.md"
+  - "results36/b_names.json"
+caveats:
+  - "Exploratory (amendment A2); label order and page share effects are not separated."
+  - "Does not show the labels are names."
+cells:

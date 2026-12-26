@@ -1,0 +1,31 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "scribe-habits-chronology"
+title: "Scribe habits (with section held fixed) and the relative chronology of the five scribes"
+family: "other"
+owner_words: null
+owner_sources: "issue #202 (the project owner); review #298"
+issues: [202]
+predictions:
+  - "A scribe habit survives a section-held-fixed null; the five scribes order chronologically by a seriation"
+simulator: null
+positive_controls:
+  - "Planted scribe habit (0/20 detected) and planted drift (failed)."
+nulls:
+  - "Bifolium and page permutations within section and language; Timm passes the HB omnibus (p 0.007)."
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts42/ preregistration."
+  G2:
+    status: "blind"
+    evidence: "Round 42 (scripts42/REPORT42_SCRIBES.md; review #298 grade sound with caveats): a planted habit (15% ch to sh, 30% ckh to cth on 6 hand-3 pages) is found in 0/20 seeds; the seriation planted-drift positive control fails (median abs(tau) 0.4 / 0.7 vs 0.8); Voynich order 3-5-2-1-4 unstable (support 0.44), Bede gives almost the same shape."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "untested"
+    evidence: "No test run."
+  G5:
+    status: "untested"
+    evidence: "No test run."
+verdict: "Blind, not rejected (review #298): habits and chronology are underpowered. 'Each bifolium has one scribe' (50/50 vs 38.8 expected) restates Currier language by bifolium (language alone 46/46, null 36.0). Section differences inside one scribe are as large as between scribes (ckh share 0.65 vs 0.29 inside hand 1), so nothing here certifies a scribe habit (C8 in the review)."

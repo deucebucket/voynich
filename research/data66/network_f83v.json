@@ -1,0 +1,584 @@
+{
+ "page": "f83v",
+ "image": "0152-f83v.jpg",
+ "by": "pass1-D",
+ "nodes": [
+  {
+   "id": "N1",
+   "type": "vessel",
+   "box": [
+    0.16,
+    0.135,
+    0.225,
+    0.18
+   ]
+  },
+  {
+   "id": "N2",
+   "type": "outlet",
+   "point": [
+    0.256,
+    0.059
+   ],
+   "note": "open cylinder end, drops to right"
+  },
+  {
+   "id": "N3",
+   "type": "junction",
+   "point": [
+    0.235,
+    0.205
+   ]
+  },
+  {
+   "id": "N4",
+   "type": "outlet",
+   "point": [
+    0.186,
+    0.238
+   ],
+   "note": "drops to left"
+  },
+  {
+   "id": "N5",
+   "type": "outlet",
+   "point": [
+    0.21,
+    0.256
+   ],
+   "note": "drops below"
+  },
+  {
+   "id": "N6",
+   "type": "vessel",
+   "box": [
+    0.17,
+    0.31,
+    0.36,
+    0.37
+   ],
+   "note": "barrel with long tail"
+  },
+  {
+   "id": "N7",
+   "type": "outlet",
+   "point": [
+    0.175,
+    0.347
+   ],
+   "note": "tail end, wavy lines and drops"
+  },
+  {
+   "id": "N8",
+   "type": "pool",
+   "box": [
+    0.42,
+    0.205,
+    0.6,
+    0.345
+   ],
+   "outline": [
+    [
+     0.44,
+     0.227
+    ],
+    [
+     0.5,
+     0.212
+    ],
+    [
+     0.56,
+     0.224
+    ],
+    [
+     0.594,
+     0.265
+    ],
+    [
+     0.58,
+     0.292
+    ],
+    [
+     0.557,
+     0.315
+    ],
+    [
+     0.513,
+     0.331
+    ],
+    [
+     0.48,
+     0.326
+    ],
+    [
+     0.445,
+     0.3
+    ],
+    [
+     0.43,
+     0.275
+    ]
+   ],
+   "note": "left green bulb"
+  },
+  {
+   "id": "N9",
+   "type": "pool",
+   "box": [
+    0.61,
+    0.21,
+    0.77,
+    0.315
+   ],
+   "outline": [
+    [
+     0.645,
+     0.224
+    ],
+    [
+     0.7,
+     0.212
+    ],
+    [
+     0.745,
+     0.231
+    ],
+    [
+     0.767,
+     0.268
+    ],
+    [
+     0.754,
+     0.292
+    ],
+    [
+     0.71,
+     0.312
+    ],
+    [
+     0.68,
+     0.305
+    ],
+    [
+     0.63,
+     0.28
+    ],
+    [
+     0.61,
+     0.265
+    ],
+    [
+     0.63,
+     0.238
+    ]
+   ],
+   "note": "right green bulb, no figure inside"
+  },
+  {
+   "id": "N10",
+   "type": "junction",
+   "point": [
+    0.62,
+    0.315
+   ],
+   "note": "scaly joint below both bulbs"
+  },
+  {
+   "id": "N11",
+   "type": "outlet",
+   "point": [
+    0.56,
+    0.365
+   ],
+   "note": "large drops"
+  },
+  {
+   "id": "N12",
+   "type": "outlet",
+   "point": [
+    0.685,
+    0.352
+   ],
+   "note": "drops below"
+  },
+  {
+   "id": "N13",
+   "type": "vessel",
+   "box": [
+    0.7,
+    0.28,
+    0.87,
+    0.345
+   ],
+   "note": "tub with tail pointing left"
+  },
+  {
+   "id": "N14",
+   "type": "outlet",
+   "point": [
+    0.71,
+    0.335
+   ],
+   "note": "tail end, wavy lines"
+  },
+  {
+   "id": "N15",
+   "type": "outlet",
+   "point": [
+    0.88,
+    0.31
+   ],
+   "note": "green pipe end, drops"
+  },
+  {
+   "id": "N16",
+   "type": "vessel",
+   "box": [
+    0.74,
+    0.63,
+    0.83,
+    0.69
+   ]
+  },
+  {
+   "id": "N17",
+   "type": "outlet",
+   "point": [
+    0.752,
+    0.585
+   ],
+   "note": "cylinder end held by F4, lines issue"
+  },
+  {
+   "id": "N18",
+   "type": "junction",
+   "point": [
+    0.739,
+    0.742
+   ]
+  },
+  {
+   "id": "N19",
+   "type": "outlet",
+   "point": [
+    0.64,
+    0.755
+   ],
+   "note": "lines issue"
+  },
+  {
+   "id": "N20",
+   "type": "outlet",
+   "point": [
+    0.848,
+    0.743
+   ],
+   "note": "lines issue"
+  }
+ ],
+ "edges": [
+  {
+   "a": "N2",
+   "b": "N3",
+   "pa": [
+    0.256,
+    0.062
+   ],
+   "pb": [
+    0.235,
+    0.205
+   ],
+   "kind": "pipe",
+   "rule": "cue",
+   "from": "N3",
+   "note": "drops at N2: water exits at N2; pipe winds behind barrel"
+  },
+  {
+   "a": "N3",
+   "b": "N4",
+   "pa": [
+    0.235,
+    0.21
+   ],
+   "pb": [
+    0.186,
+    0.238
+   ],
+   "kind": "pipe",
+   "rule": "cue",
+   "from": "N3"
+  },
+  {
+   "a": "N3",
+   "b": "N5",
+   "pa": [
+    0.235,
+    0.215
+   ],
+   "pb": [
+    0.21,
+    0.256
+   ],
+   "kind": "pipe",
+   "rule": "cue",
+   "from": "N3"
+  },
+  {
+   "a": "N6",
+   "b": "N7",
+   "pa": [
+    0.3,
+    0.335
+   ],
+   "pb": [
+    0.175,
+    0.347
+   ],
+   "kind": "pipe",
+   "rule": "cue",
+   "from": "N6"
+  },
+  {
+   "a": "N6",
+   "b": "N8",
+   "pa": [
+    0.385,
+    0.245
+   ],
+   "pb": [
+    0.435,
+    0.245
+   ],
+   "kind": "pipe",
+   "rule": "none",
+   "from": null,
+   "note": "cylinder held by F2 into neck of bulb"
+  },
+  {
+   "a": "N8",
+   "b": "N10",
+   "pa": [
+    0.59,
+    0.29
+   ],
+   "pb": [
+    0.62,
+    0.315
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N8"
+  },
+  {
+   "a": "N9",
+   "b": "N10",
+   "pa": [
+    0.64,
+    0.29
+   ],
+   "pb": [
+    0.62,
+    0.315
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N9"
+  },
+  {
+   "a": "N10",
+   "b": "N11",
+   "pa": [
+    0.6,
+    0.325
+   ],
+   "pb": [
+    0.56,
+    0.365
+   ],
+   "kind": "pipe",
+   "rule": "cue",
+   "from": "N10"
+  },
+  {
+   "a": "N10",
+   "b": "N12",
+   "pa": [
+    0.64,
+    0.325
+   ],
+   "pb": [
+    0.685,
+    0.352
+   ],
+   "kind": "pipe",
+   "rule": "cue",
+   "from": "N10"
+  },
+  {
+   "a": "N9",
+   "b": "N15",
+   "pa": [
+    0.73,
+    0.22
+   ],
+   "pb": [
+    0.88,
+    0.31
+   ],
+   "kind": "pipe",
+   "rule": "cue",
+   "from": "N9",
+   "note": "green pipe arcs over from top of bulb"
+  },
+  {
+   "a": "N13",
+   "b": "N14",
+   "pa": [
+    0.78,
+    0.3
+   ],
+   "pb": [
+    0.71,
+    0.335
+   ],
+   "kind": "pipe",
+   "rule": "cue",
+   "from": "N13"
+  },
+  {
+   "a": "N17",
+   "b": "N16",
+   "pa": [
+    0.755,
+    0.585
+   ],
+   "pb": [
+    0.8,
+    0.6
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N17"
+  },
+  {
+   "a": "N16",
+   "b": "N18",
+   "pa": [
+    0.75,
+    0.675
+   ],
+   "pb": [
+    0.739,
+    0.742
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N16"
+  },
+  {
+   "a": "N18",
+   "b": "N19",
+   "pa": [
+    0.739,
+    0.742
+   ],
+   "pb": [
+    0.64,
+    0.755
+   ],
+   "kind": "pipe",
+   "rule": "cue",
+   "from": "N18"
+  },
+  {
+   "a": "N18",
+   "b": "N20",
+   "pa": [
+    0.739,
+    0.742
+   ],
+   "pb": [
+    0.848,
+    0.743
+   ],
+   "kind": "pipe",
+   "rule": "cue",
+   "from": "N18"
+  }
+ ],
+ "figures": [
+  {
+   "id": "F1",
+   "box": [
+    0.165,
+    0.058,
+    0.235,
+    0.145
+   ],
+   "head": [
+    0.203,
+    0.07
+   ],
+   "body": [
+    0.19,
+    0.11
+   ],
+   "node": "N1"
+  },
+  {
+   "id": "F2",
+   "box": [
+    0.3,
+    0.225,
+    0.37,
+    0.335
+   ],
+   "head": [
+    0.347,
+    0.243
+   ],
+   "body": [
+    0.335,
+    0.29
+   ],
+   "node": "N6"
+  },
+  {
+   "id": "F3",
+   "box": [
+    0.79,
+    0.207,
+    0.863,
+    0.31
+   ],
+   "head": [
+    0.824,
+    0.222
+   ],
+   "body": [
+    0.82,
+    0.27
+   ],
+   "node": "N13"
+  },
+  {
+   "id": "F4",
+   "box": [
+    0.745,
+    0.575,
+    0.83,
+    0.67
+   ],
+   "head": [
+    0.8,
+    0.595
+   ],
+   "body": [
+    0.795,
+    0.64
+   ],
+   "node": "N16"
+  }
+ ],
+ "notes": "Two bulb shapes with no figure inside. F1 barrel is adjacent to pipe but no pipe attachment drawn to it. Edges N2-N3 etc use cue because drops are drawn at the pipe ends. Facing-page strip at right/left edges ignored."
+}

@@ -1,0 +1,542 @@
+{
+ "section_map": {
+  "ARI": 0.1678,
+  "purity": 0.6916,
+  "cluster_majority_section": {
+   "0": "herbal",
+   "1": "herbal",
+   "2": "herbal",
+   "3": "herbal",
+   "4": "biological",
+   "5": "zodiac",
+   "6": "herbal",
+   "7": "herbal"
+  },
+  "per_section_cluster_distribution": {
+   "astronomical": {
+    "0": 4,
+    "1": 1,
+    "5": 2,
+    "6": 1
+   },
+   "biological": {
+    "4": 19
+   },
+   "cosmological": {
+    "0": 1,
+    "3": 5,
+    "5": 4,
+    "6": 1
+   },
+   "herbal": {
+    "0": 13,
+    "1": 6,
+    "2": 42,
+    "3": 23,
+    "4": 1,
+    "5": 1,
+    "6": 15,
+    "7": 28
+   },
+   "pharmaceutical": {
+    "0": 12,
+    "2": 1,
+    "6": 3
+   },
+   "stars": {
+    "3": 16,
+    "4": 7,
+    "5": 2
+   },
+   "text_only": {
+    "0": 2,
+    "2": 1,
+    "3": 3,
+    "4": 1
+   },
+   "zodiac": {
+    "0": 1,
+    "5": 11
+   }
+  },
+  "n_pages": 227,
+  "outliers": [
+   {
+    "page": "f1r",
+    "section": "text_only",
+    "cluster": 2,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f31v",
+    "section": "herbal",
+    "cluster": 5,
+    "cluster_majority_section": "zodiac"
+   },
+   {
+    "page": "f41r",
+    "section": "herbal",
+    "cluster": 4,
+    "cluster_majority_section": "biological"
+   },
+   {
+    "page": "f57v",
+    "section": "cosmological",
+    "cluster": 6,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f58r",
+    "section": "stars",
+    "cluster": 5,
+    "cluster_majority_section": "zodiac"
+   },
+   {
+    "page": "f58v",
+    "section": "stars",
+    "cluster": 5,
+    "cluster_majority_section": "zodiac"
+   },
+   {
+    "page": "f66r",
+    "section": "text_only",
+    "cluster": 0,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f67r1",
+    "section": "astronomical",
+    "cluster": 5,
+    "cluster_majority_section": "zodiac"
+   },
+   {
+    "page": "f67r2",
+    "section": "astronomical",
+    "cluster": 5,
+    "cluster_majority_section": "zodiac"
+   },
+   {
+    "page": "f67v1",
+    "section": "astronomical",
+    "cluster": 0,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f67v2",
+    "section": "cosmological",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f68r1",
+    "section": "astronomical",
+    "cluster": 0,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f68r2",
+    "section": "astronomical",
+    "cluster": 1,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f68r3",
+    "section": "astronomical",
+    "cluster": 0,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f68v1",
+    "section": "astronomical",
+    "cluster": 6,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f68v2",
+    "section": "astronomical",
+    "cluster": 0,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f68v3",
+    "section": "cosmological",
+    "cluster": 0,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f69r",
+    "section": "cosmological",
+    "cluster": 5,
+    "cluster_majority_section": "zodiac"
+   },
+   {
+    "page": "f69v",
+    "section": "cosmological",
+    "cluster": 5,
+    "cluster_majority_section": "zodiac"
+   },
+   {
+    "page": "f70r1",
+    "section": "cosmological",
+    "cluster": 5,
+    "cluster_majority_section": "zodiac"
+   },
+   {
+    "page": "f70r2",
+    "section": "cosmological",
+    "cluster": 5,
+    "cluster_majority_section": "zodiac"
+   },
+   {
+    "page": "f70v1",
+    "section": "zodiac",
+    "cluster": 0,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f76r",
+    "section": "text_only",
+    "cluster": 4,
+    "cluster_majority_section": "biological"
+   },
+   {
+    "page": "f85r1",
+    "section": "text_only",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f85r2",
+    "section": "cosmological",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "fRos",
+    "section": "cosmological",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f86v3",
+    "section": "cosmological",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f86v4",
+    "section": "cosmological",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f86v5",
+    "section": "text_only",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f86v6",
+    "section": "text_only",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f88r",
+    "section": "pharmaceutical",
+    "cluster": 6,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f88v",
+    "section": "pharmaceutical",
+    "cluster": 0,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f89r1",
+    "section": "pharmaceutical",
+    "cluster": 0,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f89r2",
+    "section": "pharmaceutical",
+    "cluster": 0,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f89v1",
+    "section": "pharmaceutical",
+    "cluster": 0,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f89v2",
+    "section": "pharmaceutical",
+    "cluster": 0,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f99r",
+    "section": "pharmaceutical",
+    "cluster": 0,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f99v",
+    "section": "pharmaceutical",
+    "cluster": 0,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f100r",
+    "section": "pharmaceutical",
+    "cluster": 2,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f100v",
+    "section": "pharmaceutical",
+    "cluster": 6,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f101r",
+    "section": "pharmaceutical",
+    "cluster": 0,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f101v",
+    "section": "pharmaceutical",
+    "cluster": 0,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f102r1",
+    "section": "pharmaceutical",
+    "cluster": 0,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f102r2",
+    "section": "pharmaceutical",
+    "cluster": 0,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f102v1",
+    "section": "pharmaceutical",
+    "cluster": 0,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f102v2",
+    "section": "pharmaceutical",
+    "cluster": 6,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f103r",
+    "section": "stars",
+    "cluster": 4,
+    "cluster_majority_section": "biological"
+   },
+   {
+    "page": "f103v",
+    "section": "stars",
+    "cluster": 4,
+    "cluster_majority_section": "biological"
+   },
+   {
+    "page": "f104r",
+    "section": "stars",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f104v",
+    "section": "stars",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f105r",
+    "section": "stars",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f105v",
+    "section": "stars",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f106r",
+    "section": "stars",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f106v",
+    "section": "stars",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f107r",
+    "section": "stars",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f107v",
+    "section": "stars",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f108r",
+    "section": "stars",
+    "cluster": 4,
+    "cluster_majority_section": "biological"
+   },
+   {
+    "page": "f108v",
+    "section": "stars",
+    "cluster": 4,
+    "cluster_majority_section": "biological"
+   },
+   {
+    "page": "f111r",
+    "section": "stars",
+    "cluster": 4,
+    "cluster_majority_section": "biological"
+   },
+   {
+    "page": "f111v",
+    "section": "stars",
+    "cluster": 4,
+    "cluster_majority_section": "biological"
+   },
+   {
+    "page": "f112r",
+    "section": "stars",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f112v",
+    "section": "stars",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f113r",
+    "section": "stars",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f113v",
+    "section": "stars",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f114r",
+    "section": "stars",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f114v",
+    "section": "stars",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f115r",
+    "section": "stars",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f115v",
+    "section": "stars",
+    "cluster": 3,
+    "cluster_majority_section": "herbal"
+   },
+   {
+    "page": "f116r",
+    "section": "stars",
+    "cluster": 4,
+    "cluster_majority_section": "biological"
+   },
+   {
+    "page": "f116v",
+    "section": "text_only",
+    "cluster": 0,
+    "cluster_majority_section": "herbal"
+   }
+  ]
+ },
+ "currier": {
+  "A_tokens": 11507,
+  "B_tokens": 23968,
+  "A_types": 3374,
+  "B_types": 5019,
+  "shared_types": 1137,
+  "shared_loyal_frac_lt0.1_or_gt0.9": 75,
+  "shared_mixed_frac_0.4_0.6": 400,
+  "bank_types_A_ge5": 352,
+  "bank_types_B_ge5": 638,
+  "centroid_matched_pairs_A_B_dist": [
+   [
+    0,
+    2,
+    0.131
+   ],
+   [
+    2,
+    5,
+    0.303
+   ],
+   [
+    1,
+    1,
+    0.7
+   ],
+   [
+    4,
+    4,
+    0.964
+   ],
+   [
+    5,
+    0,
+    1.176
+   ],
+   [
+    3,
+    3,
+    5.44
+   ]
+  ],
+  "median_offmatch_centroid_dist": 4.899,
+  "shared_types_ge5_both": 223,
+  "per_feature_profile_corr": {
+   "log_freq": 0.591,
+   "topic_loyalty": 0.357,
+   "line_init": 0.676,
+   "line_final": 0.661,
+   "para_init": 0.706,
+   "left_div": 0.399,
+   "right_div": 0.399,
+   "ed1_family": 0.694
+  },
+  "mean_profile_cosine_shared": 0.9994
+ }
+}

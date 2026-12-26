@@ -1,0 +1,31 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "respacing-units-are-syllables-or-groups"
+title: "The written units are consistent syllables or word groups, not words (unit form of respacing)"
+family: "other"
+owner_words: null
+owner_sources: null
+issues: [65]
+predictions:
+  - "A segmenter distinguishes syllable-sized or clitic-group units from words"
+simulator: null
+positive_controls:
+  - "Syllable-split Latin and Italian scored the same F1 (0.54 to 0.69) as real words"
+nulls:
+  - "30 seeds, random respacings"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts12/REPORT12_SPACING.md verdict table, row 'A, unit form'."
+  G2:
+    status: "blind"
+    evidence: "scripts12/REPORT12_SPACING.md: the segmenter finds consistent units but cannot say what kind; syllable-split text scores like real words."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #65."
+  G4:
+    status: "untested"
+    evidence: "Not judged (blind)."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #65."
+verdict: "Untestable with the current segmenter (blind): it detects consistent units but cannot tell words from syllables or clitic groups. Not refuted."

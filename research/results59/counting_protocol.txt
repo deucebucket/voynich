@@ -1,0 +1,19 @@
+COUNTING PROTOCOL (round 59, fixed in scripts59/PREREG59_PLANT_COUNTS.md)
+You see one page image at a time (longest side 1600 px) and count the DRAWING only.
+Do not count anything in the writing. Do not look up or use any text statistics.
+Per page:
+- leaves: separately drawn leaves, each counted once where it attaches to a stem or the root crown.
+  A compound or lobed leaf (frond, fingered leaf) on one stalk is ONE leaf. Leaves hidden behind
+  others are counted only if a separate outline is visible. If more than 60, write the best
+  estimate and flag "leaves" in approx.
+- flowers: flower heads, buds, bulbs, berry clusters or seed heads at the end of a stem, coloured
+  or not. A cluster of many tiny florets on one head is one flower.
+- petals: on the largest clearly drawn flower, the number of outer petals (or rays). 0 if the page
+  has no flower with countable petals.
+- roots: separate root branches leaving the root crown or tuber. A single taproot without branches
+  is 1. 0 if no root is drawn.
+- stems: separate stems rising above the root crown (main aerial stems; side branches do not count).
+- knots: knots, rings, bands or node constrictions on stems or roots.
+- draw_share: share of the page's written-on area taken by the drawing, in tenths (0.1 to 0.9).
+- approx: list of fields that are rough estimates; note: one line if the unit is ambiguous.
+If a page has several plants, count over all of them.

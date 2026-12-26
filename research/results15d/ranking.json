@@ -1,0 +1,6749 @@
+{
+ "tau": 1.2086641322076943,
+ "tau_15b_scale_line": 1.0902491496869229,
+ "n_mixtures": 466,
+ "controls": {
+  "composition_failures": [
+   [
+    "greek_herodotus+nahuatl_huasteca_central_ot|seg50",
+    "alpha",
+    0.5206320075703266,
+    0.5
+   ],
+   [
+    "greek_herodotus+nahuatl_huasteca_central_ot|seg50",
+    "mark_edge",
+    0.5206320075703266,
+    0.5
+   ],
+   [
+    "greek_herodotus+nahuatl_huasteca_central_ot|seg50",
+    "none",
+    0.5206320075703266,
+    0.5
+   ],
+   [
+    "latin_caesar+nahuatl_huasteca_central_ot|seg50",
+    "alpha",
+    0.5281163077452471,
+    0.5
+   ],
+   [
+    "latin_caesar+nahuatl_huasteca_central_ot|seg50",
+    "mark_edge",
+    0.5281163077452471,
+    0.5
+   ],
+   [
+    "latin_caesar+nahuatl_huasteca_central_ot|seg50",
+    "none",
+    0.5281163077452471,
+    0.5
+   ],
+   [
+    "nahuatl_axolotl+latin_caesar|seg70",
+    "alpha",
+    0.7207008287213603,
+    0.7
+   ],
+   [
+    "nahuatl_axolotl+latin_caesar|seg70",
+    "mark_edge",
+    0.7207008287213603,
+    0.7
+   ],
+   [
+    "nahuatl_axolotl+latin_caesar|seg70",
+    "none",
+    0.7207008287213603,
+    0.7
+   ]
+  ],
+  "same_language": [
+   {
+    "mix": "latin_caesar+latin_bede|fused50",
+    "D_to_caesar": 1.2042724188936251,
+    "D_to_bede": 0.8231841716174114,
+    "nearest3": [
+     [
+      0.8231841716174114,
+      "latin_bede"
+     ],
+     [
+      1.0044001166480305,
+      "old_east_slavic"
+     ],
+     [
+      1.0805252678294617,
+      "greek_herodotus"
+     ]
+    ],
+    "D_to_voynich": 2.172870421977837,
+    "pass": true
+   },
+   {
+    "mix": "latin_caesar+latin_bede|matrix30",
+    "D_to_caesar": 0.15348725296632362,
+    "D_to_bede": 0.36963812122311324,
+    "nearest3": [
+     [
+      0.15348725296632362,
+      "latin_caesar"
+     ],
+     [
+      0.36963812122311324,
+      "latin_bede"
+     ],
+     [
+      0.3951099745126642,
+      "greek_herodotus"
+     ]
+    ],
+    "D_to_voynich": 1.8403504341809724,
+    "pass": true
+   },
+   {
+    "mix": "latin_caesar+latin_bede|seg50",
+    "D_to_caesar": 0.3956950511963476,
+    "D_to_bede": 0.07336574869832616,
+    "nearest3": [
+     [
+      0.07336574869832616,
+      "latin_bede"
+     ],
+     [
+      0.3956950511963476,
+      "latin_caesar"
+     ],
+     [
+      0.3975376396520035,
+      "greek_herodotus"
+     ]
+    ],
+    "D_to_voynich": 1.8120068430196659,
+    "pass": true
+   },
+   {
+    "mix": "latin_caesar+latin_bede|word50",
+    "D_to_caesar": 0.7007963162486752,
+    "D_to_bede": 0.4179624944972838,
+    "nearest3": [
+     [
+      0.4179624944972838,
+      "latin_bede"
+     ],
+     [
+      0.6743423050208401,
+      "greek_herodotus"
+     ],
+     [
+      0.7007963162486752,
+      "latin_caesar"
+     ]
+    ],
+    "D_to_voynich": 1.799582167398181,
+    "pass": true
+   }
+  ],
+  "same_language_pass": true,
+  "identification_by_grain": {
+   "fused": {
+    "n": 54,
+    "parent_top3_rate": 0.12962962962962962,
+    "both_parents_nearer_rate": 0.2037037037037037
+   },
+   "matrix": {
+    "n": 36,
+    "parent_top3_rate": 0.5555555555555556,
+    "both_parents_nearer_rate": 0.7222222222222222
+   },
+   "seg": {
+    "n": 32,
+    "parent_top3_rate": 0.34375,
+    "both_parents_nearer_rate": 0.84375
+   },
+   "word": {
+    "n": 32,
+    "parent_top3_rate": 0.4375,
+    "both_parents_nearer_rate": 0.40625
+   }
+  },
+  "identification_cells": [
+   {
+    "mix": "chinese_classical+greek_herodotus|fused100",
+    "grain": "fused",
+    "variant": "fused100",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "ocs",
+     "old_east_slavic",
+     "old_norse"
+    ],
+    "D_mix_A": 2.2224790706502464,
+    "D_mix_B": 1.3812988463643137,
+    "D_AB": 2.566030102784455
+   },
+   {
+    "mix": "chinese_classical+greek_herodotus|fused30",
+    "grain": "fused",
+    "variant": "fused30",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "chinese_classical",
+     "old_norse",
+     "old_french"
+    ],
+    "D_mix_A": 1.4326529714377998,
+    "D_mix_B": 1.7029525144856699,
+    "D_AB": 2.566030102784455
+   },
+   {
+    "mix": "chinese_classical+greek_herodotus|fused50",
+    "grain": "fused",
+    "variant": "fused50",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "old_norse",
+     "ocs",
+     "old_french"
+    ],
+    "D_mix_A": 1.8376069379593918,
+    "D_mix_B": 1.5715504492003993,
+    "D_AB": 2.566030102784455
+   },
+   {
+    "mix": "chinese_classical+greek_herodotus|matrix30",
+    "grain": "matrix",
+    "variant": "matrix30",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "chinese_classical",
+     "secoya_nt",
+     "kaqchikel_nt"
+    ],
+    "D_mix_A": 1.1081183350861812,
+    "D_mix_B": 2.0331251800793604,
+    "D_AB": 2.566030102784455
+   },
+   {
+    "mix": "chinese_classical+greek_herodotus|matrix50",
+    "grain": "matrix",
+    "variant": "matrix50",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "chinese_classical",
+     "kaqchikel_nt",
+     "secoya_nt"
+    ],
+    "D_mix_A": 1.204424430779464,
+    "D_mix_B": 1.9573360505493236,
+    "D_AB": 2.566030102784455
+   },
+   {
+    "mix": "chinese_classical+greek_herodotus|seg50",
+    "grain": "seg",
+    "variant": "seg50",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "old_norse",
+     "hebrew_biblical",
+     "sanskrit_vedic"
+    ],
+    "D_mix_A": 1.8387823244066763,
+    "D_mix_B": 1.331809635753114,
+    "D_AB": 2.566030102784455
+   },
+   {
+    "mix": "chinese_classical+greek_herodotus|seg70",
+    "grain": "seg",
+    "variant": "seg70",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "secoya_nt",
+     "kaqchikel_nt",
+     "hebrew_biblical"
+    ],
+    "D_mix_A": 1.4006330356502006,
+    "D_mix_B": 1.7225532647727162,
+    "D_AB": 2.566030102784455
+   },
+   {
+    "mix": "chinese_classical+greek_herodotus|word50",
+    "grain": "word",
+    "variant": "word50",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "ocs",
+     "old_norse",
+     "guarani_wikipedia"
+    ],
+    "D_mix_A": 1.9623907111390237,
+    "D_mix_B": 1.3448953989112058,
+    "D_AB": 2.566030102784455
+   },
+   {
+    "mix": "chinese_classical+greek_herodotus|word70",
+    "grain": "word",
+    "variant": "word70",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "old_norse",
+     "ocs",
+     "hebrew_biblical"
+    ],
+    "D_mix_A": 1.5145594132705475,
+    "D_mix_B": 1.622610339240885,
+    "D_AB": 2.566030102784455
+   },
+   {
+    "mix": "chinese_classical+latin_caesar|fused100",
+    "grain": "fused",
+    "variant": "fused100",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "old_french",
+     "latin_bede",
+     "italian_dante"
+    ],
+    "D_mix_A": 2.347492474117071,
+    "D_mix_B": 1.1788594067173974,
+    "D_AB": 2.4842273279082523
+   },
+   {
+    "mix": "chinese_classical+latin_caesar|fused30",
+    "grain": "fused",
+    "variant": "fused30",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "old_norse",
+     "old_french",
+     "italian_dante"
+    ],
+    "D_mix_A": 1.4948915250821635,
+    "D_mix_B": 1.5001981239229378,
+    "D_AB": 2.4842273279082523
+   },
+   {
+    "mix": "chinese_classical+latin_caesar|fused50",
+    "grain": "fused",
+    "variant": "fused50",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "old_norse",
+     "old_french",
+     "italian_dante"
+    ],
+    "D_mix_A": 1.9294382111620123,
+    "D_mix_B": 1.3341281071366065,
+    "D_AB": 2.4842273279082523
+   },
+   {
+    "mix": "chinese_classical+latin_caesar|matrix30",
+    "grain": "matrix",
+    "variant": "matrix30",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "kaqchikel_nt",
+     "guarani_mbya_ot",
+     "kiche_nt"
+    ],
+    "D_mix_A": 1.3110453446533186,
+    "D_mix_B": 1.5205292213414903,
+    "D_AB": 2.4842273279082523
+   },
+   {
+    "mix": "chinese_classical+latin_caesar|matrix50",
+    "grain": "matrix",
+    "variant": "matrix50",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "kaqchikel_nt",
+     "guarani_mbya_ot",
+     "kiche_nt"
+    ],
+    "D_mix_A": 1.3866230567777031,
+    "D_mix_B": 1.470477413628398,
+    "D_AB": 2.4842273279082523
+   },
+   {
+    "mix": "chinese_classical+latin_caesar|seg50",
+    "grain": "seg",
+    "variant": "seg50",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "old_norse",
+     "hungarian_bible",
+     "mongolian_wiki"
+    ],
+    "D_mix_A": 1.948955185208202,
+    "D_mix_B": 0.8996578988916876,
+    "D_AB": 2.4842273279082523
+   },
+   {
+    "mix": "chinese_classical+latin_caesar|seg70",
+    "grain": "seg",
+    "variant": "seg70",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "old_norse",
+     "kaqchikel_nt",
+     "hebrew_biblical"
+    ],
+    "D_mix_A": 1.4942702733209665,
+    "D_mix_B": 1.250811387404575,
+    "D_AB": 2.4842273279082523
+   },
+   {
+    "mix": "chinese_classical+latin_caesar|word50",
+    "grain": "word",
+    "variant": "word50",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "old_norse",
+     "ocs",
+     "old_french"
+    ],
+    "D_mix_A": 2.1519133441914935,
+    "D_mix_B": 0.8811420451647878,
+    "D_AB": 2.4842273279082523
+   },
+   {
+    "mix": "chinese_classical+latin_caesar|word70",
+    "grain": "word",
+    "variant": "word70",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "old_norse",
+     "old_french",
+     "italian_prose"
+    ],
+    "D_mix_A": 1.638508695668357,
+    "D_mix_B": 1.1272564075745066,
+    "D_AB": 2.4842273279082523
+   },
+   {
+    "mix": "chinese_classical+nahuatl_huasteca_central_ot|fused100",
+    "grain": "fused",
+    "variant": "fused100",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "italian_dante",
+     "latin_bede",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 2.3362298694910457,
+    "D_mix_B": 1.7862470909142003,
+    "D_AB": 2.0342194484761897
+   },
+   {
+    "mix": "chinese_classical+nahuatl_huasteca_central_ot|fused30",
+    "grain": "fused",
+    "variant": "fused30",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "old_norse",
+     "old_french",
+     "italian_dante"
+    ],
+    "D_mix_A": 1.459620077121645,
+    "D_mix_B": 1.6526064535020977,
+    "D_AB": 2.0342194484761897
+   },
+   {
+    "mix": "chinese_classical+nahuatl_huasteca_central_ot|fused50",
+    "grain": "fused",
+    "variant": "fused50",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "italian_dante",
+     "old_french",
+     "old_norse"
+    ],
+    "D_mix_A": 1.9247180880292352,
+    "D_mix_B": 1.734559782978408,
+    "D_AB": 2.0342194484761897
+   },
+   {
+    "mix": "chinese_classical+nahuatl_huasteca_central_ot|matrix30",
+    "grain": "matrix",
+    "variant": "matrix30",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "kaqchikel_nt",
+     "secoya_nt",
+     "tzotzil_nt"
+    ],
+    "D_mix_A": 1.3080554154847206,
+    "D_mix_B": 1.2230144003527224,
+    "D_AB": 2.0342194484761897
+   },
+   {
+    "mix": "chinese_classical+nahuatl_huasteca_central_ot|matrix50",
+    "grain": "matrix",
+    "variant": "matrix50",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "kaqchikel_nt",
+     "nahuatl_huasteca_central_ot",
+     "secoya_nt"
+    ],
+    "D_mix_A": 1.4030244274691281,
+    "D_mix_B": 1.1680727298057987,
+    "D_AB": 2.0342194484761897
+   },
+   {
+    "mix": "chinese_classical+nahuatl_huasteca_central_ot|seg50",
+    "grain": "seg",
+    "variant": "seg50",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "kaqchikel_nt",
+     "guarani_mbya_ot",
+     "qeqchi_nt"
+    ],
+    "D_mix_A": 1.6760131583035083,
+    "D_mix_B": 0.8774386833280895,
+    "D_AB": 2.0342194484761897
+   },
+   {
+    "mix": "chinese_classical+nahuatl_huasteca_central_ot|seg70",
+    "grain": "seg",
+    "variant": "seg70",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "kaqchikel_nt",
+     "secoya_nt",
+     "guarani_mbya_ot"
+    ],
+    "D_mix_A": 1.3212928469633172,
+    "D_mix_B": 1.0921036132903004,
+    "D_AB": 2.0342194484761897
+   },
+   {
+    "mix": "chinese_classical+nahuatl_huasteca_central_ot|word50",
+    "grain": "word",
+    "variant": "word50",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "italian_prose",
+     "old_norse",
+     "gothic"
+    ],
+    "D_mix_A": 1.770749105072579,
+    "D_mix_B": 1.2600533339268776,
+    "D_AB": 2.0342194484761897
+   },
+   {
+    "mix": "chinese_classical+nahuatl_huasteca_central_ot|word70",
+    "grain": "word",
+    "variant": "word70",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "old_norse",
+     "italian_prose",
+     "gothic"
+    ],
+    "D_mix_A": 1.355779088491314,
+    "D_mix_B": 1.314540685208163,
+    "D_AB": 2.0342194484761897
+   },
+   {
+    "mix": "chinese_classical+quechua_huallaga_ot|fused100",
+    "grain": "fused",
+    "variant": "fused100",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "greek_herodotus",
+     "latin_caesar",
+     "latin_bede"
+    ],
+    "D_mix_A": 2.1187878919487826,
+    "D_mix_B": 1.6191165303940964,
+    "D_AB": 2.3384981594423455
+   },
+   {
+    "mix": "chinese_classical+quechua_huallaga_ot|fused30",
+    "grain": "fused",
+    "variant": "fused30",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "old_norse",
+     "old_french",
+     "italian_dante"
+    ],
+    "D_mix_A": 1.424582897249848,
+    "D_mix_B": 1.7339069519268817,
+    "D_AB": 2.3384981594423455
+   },
+   {
+    "mix": "chinese_classical+quechua_huallaga_ot|fused50",
+    "grain": "fused",
+    "variant": "fused50",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "old_norse",
+     "italian_dante",
+     "old_french"
+    ],
+    "D_mix_A": 1.822082051388793,
+    "D_mix_B": 1.7045211656186825,
+    "D_AB": 2.3384981594423455
+   },
+   {
+    "mix": "chinese_classical+quechua_huallaga_ot|matrix30",
+    "grain": "matrix",
+    "variant": "matrix30",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "kaqchikel_nt",
+     "secoya_nt",
+     "tzotzil_nt"
+    ],
+    "D_mix_A": 1.3372945969938594,
+    "D_mix_B": 1.590334337107149,
+    "D_AB": 2.3384981594423455
+   },
+   {
+    "mix": "chinese_classical+quechua_huallaga_ot|matrix50",
+    "grain": "matrix",
+    "variant": "matrix50",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "secoya_nt",
+     "kaqchikel_nt",
+     "tzotzil_nt"
+    ],
+    "D_mix_A": 1.4268622182973438,
+    "D_mix_B": 1.5434992428595713,
+    "D_AB": 2.3384981594423455
+   },
+   {
+    "mix": "chinese_classical+quechua_huallaga_ot|seg50",
+    "grain": "seg",
+    "variant": "seg50",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "shipibo_conibo_nt",
+     "yanesha_nt",
+     "hebrew_biblical"
+    ],
+    "D_mix_A": 1.9963679037727988,
+    "D_mix_B": 0.8206379634049341,
+    "D_AB": 2.3384981594423455
+   },
+   {
+    "mix": "chinese_classical+quechua_huallaga_ot|seg70",
+    "grain": "seg",
+    "variant": "seg70",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "secoya_nt",
+     "kaqchikel_nt",
+     "hebrew_biblical"
+    ],
+    "D_mix_A": 1.546879058701023,
+    "D_mix_B": 1.1341465928841012,
+    "D_AB": 2.3384981594423455
+   },
+   {
+    "mix": "chinese_classical+quechua_huallaga_ot|word50",
+    "grain": "word",
+    "variant": "word50",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "latin_caesar",
+     "guarani_wikipedia",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 2.0425720681216837,
+    "D_mix_B": 1.2070849449499197,
+    "D_AB": 2.3384981594423455
+   },
+   {
+    "mix": "chinese_classical+quechua_huallaga_ot|word70",
+    "grain": "word",
+    "variant": "word70",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "old_norse",
+     "italian_prose",
+     "gothic"
+    ],
+    "D_mix_A": 1.6082124366029171,
+    "D_mix_B": 1.2659564829695744,
+    "D_AB": 2.3384981594423455
+   },
+   {
+    "mix": "greek_herodotus+nahuatl_axolotl|fused100",
+    "grain": "fused",
+    "variant": "fused100",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "old_east_slavic",
+     "ocs",
+     "latin_bede"
+    ],
+    "D_mix_A": 1.3968571155451863,
+    "D_mix_B": 1.5804469558221066,
+    "D_AB": 0.676842555390923
+   },
+   {
+    "mix": "greek_herodotus+nahuatl_axolotl|fused30",
+    "grain": "fused",
+    "variant": "fused30",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "old_east_slavic",
+     "ocs",
+     "latin_bede"
+    ],
+    "D_mix_A": 0.8082006137676864,
+    "D_mix_B": 1.1006535659661254,
+    "D_AB": 0.676842555390923
+   },
+   {
+    "mix": "greek_herodotus+nahuatl_axolotl|fused50",
+    "grain": "fused",
+    "variant": "fused50",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "old_east_slavic",
+     "ocs",
+     "latin_bede"
+    ],
+    "D_mix_A": 1.1109444002044664,
+    "D_mix_B": 1.341700436046805,
+    "D_AB": 0.676842555390923
+   },
+   {
+    "mix": "greek_herodotus+nahuatl_axolotl|matrix30",
+    "grain": "matrix",
+    "variant": "matrix30",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "guarani_wikipedia",
+     "ocs",
+     "old_norse"
+    ],
+    "D_mix_A": 0.8495941654138938,
+    "D_mix_B": 0.9032562906386821,
+    "D_AB": 0.676842555390923
+   },
+   {
+    "mix": "greek_herodotus+nahuatl_axolotl|matrix50",
+    "grain": "matrix",
+    "variant": "matrix50",
+    "parent_in_top3": true,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "guarani_wikipedia",
+     "nahuatl_axolotl",
+     "ocs"
+    ],
+    "D_mix_A": 0.856690493862468,
+    "D_mix_B": 0.7523330544474804,
+    "D_AB": 0.676842555390923
+   },
+   {
+    "mix": "greek_herodotus+nahuatl_axolotl|seg50",
+    "grain": "seg",
+    "variant": "seg50",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "guarani_wikipedia",
+     "ocs",
+     "sanskrit_vedic"
+    ],
+    "D_mix_A": 0.8748149592975787,
+    "D_mix_B": 0.841556525043411,
+    "D_AB": 0.676842555390923
+   },
+   {
+    "mix": "greek_herodotus+nahuatl_axolotl|seg70",
+    "grain": "seg",
+    "variant": "seg70",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "guarani_wikipedia",
+     "ocs",
+     "sanskrit_vedic"
+    ],
+    "D_mix_A": 0.7785080978882415,
+    "D_mix_B": 0.8520396065338243,
+    "D_AB": 0.676842555390923
+   },
+   {
+    "mix": "greek_herodotus+nahuatl_axolotl|word50",
+    "grain": "word",
+    "variant": "word50",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "ocs",
+     "old_east_slavic",
+     "guarani_wikipedia"
+    ],
+    "D_mix_A": 1.0205820630911275,
+    "D_mix_B": 1.1067509962473794,
+    "D_AB": 0.676842555390923
+   },
+   {
+    "mix": "greek_herodotus+nahuatl_axolotl|word70",
+    "grain": "word",
+    "variant": "word70",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "ocs",
+     "old_east_slavic",
+     "guarani_wikipedia"
+    ],
+    "D_mix_A": 0.8341298525918819,
+    "D_mix_B": 1.0077009786687727,
+    "D_AB": 0.676842555390923
+   },
+   {
+    "mix": "greek_herodotus+nahuatl_huasteca_central_ot|fused100",
+    "grain": "fused",
+    "variant": "fused100",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "old_east_slavic",
+     "ocs",
+     "latin_bede"
+    ],
+    "D_mix_A": 1.4392084503653273,
+    "D_mix_B": 2.235659907393374,
+    "D_AB": 1.3301662687877085
+   },
+   {
+    "mix": "greek_herodotus+nahuatl_huasteca_central_ot|fused30",
+    "grain": "fused",
+    "variant": "fused30",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "ocs",
+     "old_east_slavic",
+     "latin_bede"
+    ],
+    "D_mix_A": 0.7820845568702628,
+    "D_mix_B": 1.8679413456460265,
+    "D_AB": 1.3301662687877085
+   },
+   {
+    "mix": "greek_herodotus+nahuatl_huasteca_central_ot|fused50",
+    "grain": "fused",
+    "variant": "fused50",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "old_east_slavic",
+     "ocs",
+     "latin_bede"
+    ],
+    "D_mix_A": 1.0807216031489693,
+    "D_mix_B": 2.076213426180776,
+    "D_AB": 1.3301662687877085
+   },
+   {
+    "mix": "greek_herodotus+nahuatl_huasteca_central_ot|matrix30",
+    "grain": "matrix",
+    "variant": "matrix30",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "guarani_wikipedia",
+     "ocs",
+     "nahuatl_axolotl"
+    ],
+    "D_mix_A": 0.9461842200474566,
+    "D_mix_B": 1.2626692267384154,
+    "D_AB": 1.3301662687877085
+   },
+   {
+    "mix": "greek_herodotus+nahuatl_huasteca_central_ot|matrix50",
+    "grain": "matrix",
+    "variant": "matrix50",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "guarani_wikipedia",
+     "nahuatl_se_puebla_nt",
+     "nahuatl_axolotl"
+    ],
+    "D_mix_A": 1.184174614659897,
+    "D_mix_B": 1.0125604161811321,
+    "D_AB": 1.3301662687877085
+   },
+   {
+    "mix": "greek_herodotus+nahuatl_huasteca_central_ot|seg50",
+    "grain": "seg",
+    "variant": "seg50",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "guarani_wikipedia",
+     "hebrew_biblical",
+     "hungarian_bible"
+    ],
+    "D_mix_A": 1.0400953712737728,
+    "D_mix_B": 1.0956411335245737,
+    "D_AB": 1.3301662687877085
+   },
+   {
+    "mix": "greek_herodotus+nahuatl_huasteca_central_ot|seg70",
+    "grain": "seg",
+    "variant": "seg70",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "guarani_wikipedia",
+     "sanskrit_vedic",
+     "hungarian_bible"
+    ],
+    "D_mix_A": 0.867504657471439,
+    "D_mix_B": 1.2200953832160482,
+    "D_AB": 1.3301662687877085
+   },
+   {
+    "mix": "greek_herodotus+nahuatl_huasteca_central_ot|word50",
+    "grain": "word",
+    "variant": "word50",
+    "parent_in_top3": true,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "ocs",
+     "guarani_wikipedia",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 0.9544926215573369,
+    "D_mix_B": 1.4397904915929445,
+    "D_AB": 1.3301662687877085
+   },
+   {
+    "mix": "greek_herodotus+nahuatl_huasteca_central_ot|word70",
+    "grain": "word",
+    "variant": "word70",
+    "parent_in_top3": true,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "ocs",
+     "guarani_wikipedia",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 0.7650043385937118,
+    "D_mix_B": 1.473519070911443,
+    "D_AB": 1.3301662687877085
+   },
+   {
+    "mix": "greek_herodotus+quechua_huallaga_ot|fused100",
+    "grain": "fused",
+    "variant": "fused100",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "ocs",
+     "old_east_slavic",
+     "latin_bede"
+    ],
+    "D_mix_A": 1.5066047206831774,
+    "D_mix_B": 1.8522213233902234,
+    "D_AB": 1.1038036511555358
+   },
+   {
+    "mix": "greek_herodotus+quechua_huallaga_ot|fused30",
+    "grain": "fused",
+    "variant": "fused30",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "ocs",
+     "old_east_slavic",
+     "latin_bede"
+    ],
+    "D_mix_A": 0.7855182161597278,
+    "D_mix_B": 1.5222949577318003,
+    "D_AB": 1.1038036511555358
+   },
+   {
+    "mix": "greek_herodotus+quechua_huallaga_ot|fused50",
+    "grain": "fused",
+    "variant": "fused50",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "old_east_slavic",
+     "ocs",
+     "latin_bede"
+    ],
+    "D_mix_A": 1.066511704222769,
+    "D_mix_B": 1.6904938515055656,
+    "D_AB": 1.1038036511555358
+   },
+   {
+    "mix": "greek_herodotus+quechua_huallaga_ot|matrix30",
+    "grain": "matrix",
+    "variant": "matrix30",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "guarani_wikipedia",
+     "ocs",
+     "nahuatl_axolotl"
+    ],
+    "D_mix_A": 0.9017417636866318,
+    "D_mix_B": 1.1905313998473286,
+    "D_AB": 1.1038036511555358
+   },
+   {
+    "mix": "greek_herodotus+quechua_huallaga_ot|matrix50",
+    "grain": "matrix",
+    "variant": "matrix50",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "guarani_wikipedia",
+     "nahuatl_axolotl",
+     "quechua_huaylla_wanca_nt"
+    ],
+    "D_mix_A": 0.98382138674226,
+    "D_mix_B": 0.9751162674298842,
+    "D_AB": 1.1038036511555358
+   },
+   {
+    "mix": "greek_herodotus+quechua_huallaga_ot|seg50",
+    "grain": "seg",
+    "variant": "seg50",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "guarani_wikipedia",
+     "sanskrit_vedic",
+     "shuar_nt"
+    ],
+    "D_mix_A": 0.9508003356997184,
+    "D_mix_B": 0.9433243067316034,
+    "D_AB": 1.1038036511555358
+   },
+   {
+    "mix": "greek_herodotus+quechua_huallaga_ot|seg70",
+    "grain": "seg",
+    "variant": "seg70",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "guarani_wikipedia",
+     "sanskrit_vedic",
+     "ocs"
+    ],
+    "D_mix_A": 0.8215336021291928,
+    "D_mix_B": 1.0795566965685253,
+    "D_AB": 1.1038036511555358
+   },
+   {
+    "mix": "greek_herodotus+quechua_huallaga_ot|word50",
+    "grain": "word",
+    "variant": "word50",
+    "parent_in_top3": true,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "ocs",
+     "guarani_wikipedia",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 0.963557424250891,
+    "D_mix_B": 1.3305967590162202,
+    "D_AB": 1.1038036511555358
+   },
+   {
+    "mix": "greek_herodotus+quechua_huallaga_ot|word70",
+    "grain": "word",
+    "variant": "word70",
+    "parent_in_top3": true,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "ocs",
+     "guarani_wikipedia",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 0.8167609168410455,
+    "D_mix_B": 1.3044197905306483,
+    "D_AB": 1.1038036511555358
+   },
+   {
+    "mix": "italian_prose+nahuatl_axolotl|fused100",
+    "grain": "fused",
+    "variant": "fused100",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "old_east_slavic",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 1.4764558240790309,
+    "D_mix_B": 1.403478988348844,
+    "D_AB": 0.9387455243286245
+   },
+   {
+    "mix": "italian_prose+nahuatl_axolotl|fused30",
+    "grain": "fused",
+    "variant": "fused30",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "greek_herodotus",
+     "italian_dante"
+    ],
+    "D_mix_A": 0.8583493574404294,
+    "D_mix_B": 1.0138149968167558,
+    "D_AB": 0.9387455243286245
+   },
+   {
+    "mix": "italian_prose+nahuatl_axolotl|fused50",
+    "grain": "fused",
+    "variant": "fused50",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "old_east_slavic",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 1.1553137423204196,
+    "D_mix_B": 1.2074818524143418,
+    "D_AB": 0.9387455243286245
+   },
+   {
+    "mix": "italian_prose+nahuatl_axolotl|matrix30",
+    "grain": "matrix",
+    "variant": "matrix30",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "italian_prose",
+     "gothic",
+     "hungarian_bible__folded"
+    ],
+    "D_mix_A": 0.40505993328118417,
+    "D_mix_B": 0.9021748457486329,
+    "D_AB": 0.9387455243286245
+   },
+   {
+    "mix": "italian_prose+nahuatl_axolotl|matrix50",
+    "grain": "matrix",
+    "variant": "matrix50",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "italian_prose",
+     "gothic",
+     "hungarian_bible__folded"
+    ],
+    "D_mix_A": 0.5222002103538519,
+    "D_mix_B": 0.7794365446811007,
+    "D_AB": 0.9387455243286245
+   },
+   {
+    "mix": "italian_prose+nahuatl_axolotl|seg50",
+    "grain": "seg",
+    "variant": "seg50",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "greek_herodotus",
+     "gothic",
+     "latin_bede"
+    ],
+    "D_mix_A": 0.6683324467909181,
+    "D_mix_B": 0.5945112022452047,
+    "D_AB": 0.9387455243286245
+   },
+   {
+    "mix": "italian_prose+nahuatl_axolotl|seg70",
+    "grain": "seg",
+    "variant": "seg70",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "gothic",
+     "greek_herodotus",
+     "italian_prose"
+    ],
+    "D_mix_A": 0.5168537601362132,
+    "D_mix_B": 0.7054151630336127,
+    "D_AB": 0.9387455243286245
+   },
+   {
+    "mix": "italian_prose+nahuatl_axolotl|word50",
+    "grain": "word",
+    "variant": "word50",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "greek_herodotus",
+     "latin_caesar"
+    ],
+    "D_mix_A": 1.0190335905214414,
+    "D_mix_B": 0.9146335379390876,
+    "D_AB": 0.9387455243286245
+   },
+   {
+    "mix": "italian_prose+nahuatl_axolotl|word70",
+    "grain": "word",
+    "variant": "word70",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "latin_bede",
+     "greek_herodotus",
+     "latin_caesar"
+    ],
+    "D_mix_A": 0.6966302318534453,
+    "D_mix_B": 0.8252871603612295,
+    "D_AB": 0.9387455243286245
+   },
+   {
+    "mix": "latin_caesar+chinese_classical|fused100",
+    "grain": "fused",
+    "variant": "fused100",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "old_east_slavic",
+     "ocs",
+     "latin_bede"
+    ],
+    "D_mix_A": 1.5897248862013558,
+    "D_mix_B": 3.0350636123127743,
+    "D_AB": 2.4842273279082523
+   },
+   {
+    "mix": "latin_caesar+chinese_classical|fused30",
+    "grain": "fused",
+    "variant": "fused30",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "old_east_slavic",
+     "ocs"
+    ],
+    "D_mix_A": 0.9021652182601193,
+    "D_mix_B": 2.915562383997311,
+    "D_AB": 2.4842273279082523
+   },
+   {
+    "mix": "latin_caesar+chinese_classical|fused50",
+    "grain": "fused",
+    "variant": "fused50",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "old_east_slavic",
+     "ocs",
+     "latin_bede"
+    ],
+    "D_mix_A": 1.2589741226461002,
+    "D_mix_B": 3.0705568493636854,
+    "D_AB": 2.4842273279082523
+   },
+   {
+    "mix": "latin_caesar+chinese_classical|matrix30",
+    "grain": "matrix",
+    "variant": "matrix30",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "old_norse",
+     "gothic",
+     "latin_caesar"
+    ],
+    "D_mix_A": 0.5990202978792645,
+    "D_mix_B": 2.317226820987671,
+    "D_AB": 2.4842273279082523
+   },
+   {
+    "mix": "latin_caesar+chinese_classical|matrix50",
+    "grain": "matrix",
+    "variant": "matrix50",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "old_norse",
+     "italian_prose",
+     "gothic"
+    ],
+    "D_mix_A": 1.056694241374262,
+    "D_mix_B": 1.9144053785912083,
+    "D_AB": 2.4842273279082523
+   },
+   {
+    "mix": "latin_caesar+chinese_classical|seg70",
+    "grain": "seg",
+    "variant": "seg70",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "mongolian_wiki",
+     "gothic",
+     "old_norse"
+    ],
+    "D_mix_A": 0.6632294428133215,
+    "D_mix_B": 2.2810344638278166,
+    "D_AB": 2.4842273279082523
+   },
+   {
+    "mix": "latin_caesar+chinese_classical|word70",
+    "grain": "word",
+    "variant": "word70",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "old_norse",
+     "latin_caesar",
+     "gothic"
+    ],
+    "D_mix_A": 0.5654927994873066,
+    "D_mix_B": 2.364777758062945,
+    "D_AB": 2.4842273279082523
+   },
+   {
+    "mix": "latin_caesar+greek_herodotus|fused100",
+    "grain": "fused",
+    "variant": "fused100",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "old_east_slavic",
+     "ocs",
+     "latin_bede"
+    ],
+    "D_mix_A": 1.7274660796278796,
+    "D_mix_B": 1.6054383874984868,
+    "D_AB": 0.38335966175582914
+   },
+   {
+    "mix": "latin_caesar+greek_herodotus|fused30",
+    "grain": "fused",
+    "variant": "fused30",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "old_east_slavic",
+     "ocs"
+    ],
+    "D_mix_A": 0.9242256891218451,
+    "D_mix_B": 0.8106360319341847,
+    "D_AB": 0.38335966175582914
+   },
+   {
+    "mix": "latin_caesar+greek_herodotus|fused50",
+    "grain": "fused",
+    "variant": "fused50",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "old_east_slavic",
+     "ocs",
+     "latin_bede"
+    ],
+    "D_mix_A": 1.3031678281643078,
+    "D_mix_B": 1.1853272090396212,
+    "D_AB": 0.38335966175582914
+   },
+   {
+    "mix": "latin_caesar+greek_herodotus|matrix30",
+    "grain": "matrix",
+    "variant": "matrix30",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "guarani_wikipedia",
+     "ocs",
+     "old_norse"
+    ],
+    "D_mix_A": 0.8015085302498907,
+    "D_mix_B": 0.8584182539495234,
+    "D_AB": 0.38335966175582914
+   },
+   {
+    "mix": "latin_caesar+greek_herodotus|matrix50",
+    "grain": "matrix",
+    "variant": "matrix50",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "guarani_wikipedia",
+     "ocs",
+     "old_norse"
+    ],
+    "D_mix_A": 0.8407836819398202,
+    "D_mix_B": 0.8933727153584275,
+    "D_AB": 0.38335966175582914
+   },
+   {
+    "mix": "latin_caesar+greek_herodotus|seg50",
+    "grain": "seg",
+    "variant": "seg50",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "ocs",
+     "guarani_wikipedia",
+     "sanskrit_vedic"
+    ],
+    "D_mix_A": 0.8477827014603528,
+    "D_mix_B": 0.7989016224657179,
+    "D_AB": 0.38335966175582914
+   },
+   {
+    "mix": "latin_caesar+greek_herodotus|seg70",
+    "grain": "seg",
+    "variant": "seg70",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "guarani_wikipedia",
+     "ocs",
+     "sanskrit_vedic"
+    ],
+    "D_mix_A": 0.687393788153531,
+    "D_mix_B": 0.6925111621512082,
+    "D_AB": 0.38335966175582914
+   },
+   {
+    "mix": "latin_caesar+greek_herodotus|word50",
+    "grain": "word",
+    "variant": "word50",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "ocs",
+     "old_east_slavic",
+     "guarani_wikipedia"
+    ],
+    "D_mix_A": 1.02999867488175,
+    "D_mix_B": 0.9691723434246695,
+    "D_AB": 0.38335966175582914
+   },
+   {
+    "mix": "latin_caesar+greek_herodotus|word70",
+    "grain": "word",
+    "variant": "word70",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "ocs",
+     "guarani_wikipedia",
+     "old_east_slavic"
+    ],
+    "D_mix_A": 0.795220198494022,
+    "D_mix_B": 0.7742340438419525,
+    "D_AB": 0.38335966175582914
+   },
+   {
+    "mix": "latin_caesar+nahuatl_axolotl|fused100",
+    "grain": "fused",
+    "variant": "fused100",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "old_east_slavic",
+     "ocs"
+    ],
+    "D_mix_A": 1.499342046466694,
+    "D_mix_B": 1.5380256572956972,
+    "D_AB": 0.744359891471262
+   },
+   {
+    "mix": "latin_caesar+nahuatl_axolotl|fused30",
+    "grain": "fused",
+    "variant": "fused30",
+    "parent_in_top3": true,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "greek_herodotus",
+     "latin_caesar"
+    ],
+    "D_mix_A": 0.8289120894753768,
+    "D_mix_B": 0.9869226063525633,
+    "D_AB": 0.744359891471262
+   },
+   {
+    "mix": "latin_caesar+nahuatl_axolotl|fused50",
+    "grain": "fused",
+    "variant": "fused50",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "old_east_slavic",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 1.1415225350892715,
+    "D_mix_B": 1.2368005443378927,
+    "D_AB": 0.744359891471262
+   },
+   {
+    "mix": "latin_caesar+nahuatl_axolotl|matrix30",
+    "grain": "matrix",
+    "variant": "matrix30",
+    "parent_in_top3": true,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_caesar",
+     "latin_bede",
+     "gothic"
+    ],
+    "D_mix_A": 0.3908120066710594,
+    "D_mix_B": 0.7960002665563631,
+    "D_AB": 0.744359891471262
+   },
+   {
+    "mix": "latin_caesar+nahuatl_axolotl|matrix50",
+    "grain": "matrix",
+    "variant": "matrix50",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "latin_caesar",
+     "latin_bede",
+     "gothic"
+    ],
+    "D_mix_A": 0.47510028241881,
+    "D_mix_B": 0.7348651263900366,
+    "D_AB": 0.744359891471262
+   },
+   {
+    "mix": "latin_caesar+nahuatl_axolotl|seg50",
+    "grain": "seg",
+    "variant": "seg50",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "latin_bede",
+     "greek_herodotus",
+     "latin_caesar"
+    ],
+    "D_mix_A": 0.5425871767813985,
+    "D_mix_B": 0.6245201709925161,
+    "D_AB": 0.744359891471262
+   },
+   {
+    "mix": "latin_caesar+nahuatl_axolotl|seg70",
+    "grain": "seg",
+    "variant": "seg70",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "latin_bede",
+     "latin_caesar",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 0.4145636959401802,
+    "D_mix_B": 0.6750571400377944,
+    "D_AB": 0.744359891471262
+   },
+   {
+    "mix": "latin_caesar+nahuatl_axolotl|word50",
+    "grain": "word",
+    "variant": "word50",
+    "parent_in_top3": true,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "greek_herodotus",
+     "latin_caesar"
+    ],
+    "D_mix_A": 0.8048127288253452,
+    "D_mix_B": 0.9382934560325372,
+    "D_AB": 0.744359891471262
+   },
+   {
+    "mix": "latin_caesar+nahuatl_axolotl|word70",
+    "grain": "word",
+    "variant": "word70",
+    "parent_in_top3": true,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "greek_herodotus",
+     "latin_caesar"
+    ],
+    "D_mix_A": 0.5711922320362843,
+    "D_mix_B": 0.8380421000227875,
+    "D_AB": 0.744359891471262
+   },
+   {
+    "mix": "latin_caesar+nahuatl_huasteca_central_ot|fused100",
+    "grain": "fused",
+    "variant": "fused100",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "old_east_slavic",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 1.470240990510736,
+    "D_mix_B": 2.28126088719957,
+    "D_AB": 1.266081258015892
+   },
+   {
+    "mix": "latin_caesar+nahuatl_huasteca_central_ot|fused30",
+    "grain": "fused",
+    "variant": "fused30",
+    "parent_in_top3": true,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "greek_herodotus",
+     "latin_caesar"
+    ],
+    "D_mix_A": 0.8183955678964145,
+    "D_mix_B": 1.8048345156613437,
+    "D_AB": 1.266081258015892
+   },
+   {
+    "mix": "latin_caesar+nahuatl_huasteca_central_ot|fused50",
+    "grain": "fused",
+    "variant": "fused50",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "old_east_slavic",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 1.1375510391468024,
+    "D_mix_B": 2.0663833210359352,
+    "D_AB": 1.266081258015892
+   },
+   {
+    "mix": "latin_caesar+nahuatl_huasteca_central_ot|matrix30",
+    "grain": "matrix",
+    "variant": "matrix30",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "latin_caesar",
+     "gothic",
+     "latin_bede"
+    ],
+    "D_mix_A": 0.3294681774482881,
+    "D_mix_B": 1.2057446027692051,
+    "D_AB": 1.266081258015892
+   },
+   {
+    "mix": "latin_caesar+nahuatl_huasteca_central_ot|matrix50",
+    "grain": "matrix",
+    "variant": "matrix50",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "latin_caesar",
+     "shuar_nt",
+     "gothic"
+    ],
+    "D_mix_A": 0.5876681997546526,
+    "D_mix_B": 1.0083792786077137,
+    "D_AB": 1.266081258015892
+   },
+   {
+    "mix": "latin_caesar+nahuatl_huasteca_central_ot|seg50",
+    "grain": "seg",
+    "variant": "seg50",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "hungarian_bible__folded",
+     "shuar_nt",
+     "gothic"
+    ],
+    "D_mix_A": 0.613654332518508,
+    "D_mix_B": 0.9935629150433557,
+    "D_AB": 1.266081258015892
+   },
+   {
+    "mix": "latin_caesar+nahuatl_huasteca_central_ot|seg70",
+    "grain": "seg",
+    "variant": "seg70",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "gothic",
+     "latin_caesar",
+     "italian_prose"
+    ],
+    "D_mix_A": 0.45918597056899557,
+    "D_mix_B": 1.1265083105514548,
+    "D_AB": 1.266081258015892
+   },
+   {
+    "mix": "latin_caesar+nahuatl_huasteca_central_ot|word50",
+    "grain": "word",
+    "variant": "word50",
+    "parent_in_top3": true,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_caesar",
+     "latin_bede",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 0.5514155265753949,
+    "D_mix_B": 1.3457294778068205,
+    "D_AB": 1.266081258015892
+   },
+   {
+    "mix": "latin_caesar+nahuatl_huasteca_central_ot|word70",
+    "grain": "word",
+    "variant": "word70",
+    "parent_in_top3": true,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_caesar",
+     "latin_bede",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 0.3314702908075211,
+    "D_mix_B": 1.34193456051628,
+    "D_AB": 1.266081258015892
+   },
+   {
+    "mix": "latin_caesar+quechua_huallaga_ot|fused100",
+    "grain": "fused",
+    "variant": "fused100",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "greek_herodotus",
+     "old_east_slavic"
+    ],
+    "D_mix_A": 1.5680098210244533,
+    "D_mix_B": 1.9185445730878157,
+    "D_AB": 1.00943054333664
+   },
+   {
+    "mix": "latin_caesar+quechua_huallaga_ot|fused30",
+    "grain": "fused",
+    "variant": "fused30",
+    "parent_in_top3": true,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "greek_herodotus",
+     "latin_caesar"
+    ],
+    "D_mix_A": 0.8473240725199087,
+    "D_mix_B": 1.471302154177138,
+    "D_AB": 1.00943054333664
+   },
+   {
+    "mix": "latin_caesar+quechua_huallaga_ot|fused50",
+    "grain": "fused",
+    "variant": "fused50",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "old_east_slavic",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 1.1653862496051026,
+    "D_mix_B": 1.7035603033856872,
+    "D_AB": 1.00943054333664
+   },
+   {
+    "mix": "latin_caesar+quechua_huallaga_ot|matrix30",
+    "grain": "matrix",
+    "variant": "matrix30",
+    "parent_in_top3": true,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_caesar",
+     "latin_bede",
+     "gothic"
+    ],
+    "D_mix_A": 0.3316104776629817,
+    "D_mix_B": 1.0840480696012824,
+    "D_AB": 1.00943054333664
+   },
+   {
+    "mix": "latin_caesar+quechua_huallaga_ot|matrix50",
+    "grain": "matrix",
+    "variant": "matrix50",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "latin_caesar",
+     "greek_herodotus",
+     "shuar_nt"
+    ],
+    "D_mix_A": 0.4049758987329338,
+    "D_mix_B": 0.9123130066622831,
+    "D_AB": 1.00943054333664
+   },
+   {
+    "mix": "latin_caesar+quechua_huallaga_ot|seg50",
+    "grain": "seg",
+    "variant": "seg50",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "shuar_nt",
+     "latin_caesar",
+     "guarani_wikipedia"
+    ],
+    "D_mix_A": 0.45458888364644473,
+    "D_mix_B": 0.8329649020291235,
+    "D_AB": 1.00943054333664
+   },
+   {
+    "mix": "latin_caesar+quechua_huallaga_ot|seg70",
+    "grain": "seg",
+    "variant": "seg70",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "latin_caesar",
+     "latin_bede",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 0.3578411903533597,
+    "D_mix_B": 0.9676660854170841,
+    "D_AB": 1.00943054333664
+   },
+   {
+    "mix": "latin_caesar+quechua_huallaga_ot|word50",
+    "grain": "word",
+    "variant": "word50",
+    "parent_in_top3": true,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "latin_caesar",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 0.5945249357877807,
+    "D_mix_B": 1.2520245607480647,
+    "D_AB": 1.00943054333664
+   },
+   {
+    "mix": "latin_caesar+quechua_huallaga_ot|word70",
+    "grain": "word",
+    "variant": "word70",
+    "parent_in_top3": true,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "latin_caesar",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 0.4097179839659205,
+    "D_mix_B": 1.205478981055277,
+    "D_AB": 1.00943054333664
+   },
+   {
+    "mix": "latin_caesar+quechua_wikipedia|fused100",
+    "grain": "fused",
+    "variant": "fused100",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "old_east_slavic",
+     "latin_bede",
+     "ocs"
+    ],
+    "D_mix_A": 1.5811667513850565,
+    "D_mix_B": 1.9852164316149394,
+    "D_AB": 1.2138328265426768
+   },
+   {
+    "mix": "latin_caesar+quechua_wikipedia|fused30",
+    "grain": "fused",
+    "variant": "fused30",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "greek_herodotus",
+     "old_east_slavic"
+    ],
+    "D_mix_A": 0.874301594945982,
+    "D_mix_B": 1.472085747438552,
+    "D_AB": 1.2138328265426768
+   },
+   {
+    "mix": "latin_caesar+quechua_wikipedia|fused50",
+    "grain": "fused",
+    "variant": "fused50",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "old_east_slavic",
+     "ocs"
+    ],
+    "D_mix_A": 1.21641125808209,
+    "D_mix_B": 1.6983316934471082,
+    "D_AB": 1.2138328265426768
+   },
+   {
+    "mix": "latin_caesar+quechua_wikipedia|matrix30",
+    "grain": "matrix",
+    "variant": "matrix30",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "latin_caesar",
+     "latin_bede",
+     "gothic"
+    ],
+    "D_mix_A": 0.4700099466433588,
+    "D_mix_B": 1.2102732622544075,
+    "D_AB": 1.2138328265426768
+   },
+   {
+    "mix": "latin_caesar+quechua_wikipedia|matrix50",
+    "grain": "matrix",
+    "variant": "matrix50",
+    "parent_in_top3": true,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "latin_caesar",
+     "gothic"
+    ],
+    "D_mix_A": 0.5907775700788263,
+    "D_mix_B": 1.2200718130130102,
+    "D_AB": 1.2138328265426768
+   },
+   {
+    "mix": "latin_caesar+quechua_wikipedia|seg50",
+    "grain": "seg",
+    "variant": "seg50",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "sanskrit_vedic",
+     "mongolian_wiki",
+     "quechua_wikipedia"
+    ],
+    "D_mix_A": 0.8115538469773521,
+    "D_mix_B": 0.6423696188670693,
+    "D_AB": 1.2138328265426768
+   },
+   {
+    "mix": "latin_caesar+quechua_wikipedia|seg70",
+    "grain": "seg",
+    "variant": "seg70",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "sanskrit_vedic",
+     "latin_bede",
+     "latin_caesar"
+    ],
+    "D_mix_A": 0.5799770603974514,
+    "D_mix_B": 0.8324976374704405,
+    "D_AB": 1.2138328265426768
+   },
+   {
+    "mix": "latin_caesar+quechua_wikipedia|word50",
+    "grain": "word",
+    "variant": "word50",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "old_east_slavic",
+     "ocs"
+    ],
+    "D_mix_A": 0.7995932781711274,
+    "D_mix_B": 1.4322878061609825,
+    "D_AB": 1.2138328265426768
+   },
+   {
+    "mix": "latin_caesar+quechua_wikipedia|word70",
+    "grain": "word",
+    "variant": "word70",
+    "parent_in_top3": true,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "greek_herodotus",
+     "latin_caesar"
+    ],
+    "D_mix_A": 0.5658612827724021,
+    "D_mix_B": 1.2853151701879497,
+    "D_AB": 1.2138328265426768
+   },
+   {
+    "mix": "nahuatl_axolotl+greek_herodotus|fused100",
+    "grain": "fused",
+    "variant": "fused100",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "old_east_slavic",
+     "ocs",
+     "latin_bede"
+    ],
+    "D_mix_A": 1.5647734534889448,
+    "D_mix_B": 1.586798945243983,
+    "D_AB": 0.676842555390923
+   },
+   {
+    "mix": "nahuatl_axolotl+greek_herodotus|fused30",
+    "grain": "fused",
+    "variant": "fused30",
+    "parent_in_top3": true,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "nahuatl_axolotl",
+     "latin_bede",
+     "ocs"
+    ],
+    "D_mix_A": 0.8416512402371359,
+    "D_mix_B": 0.9662067325040763,
+    "D_AB": 0.676842555390923
+   },
+   {
+    "mix": "nahuatl_axolotl+greek_herodotus|fused50",
+    "grain": "fused",
+    "variant": "fused50",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "old_east_slavic",
+     "ocs",
+     "latin_bede"
+    ],
+    "D_mix_A": 1.187846471360406,
+    "D_mix_B": 1.2450559411161692,
+    "D_AB": 0.676842555390923
+   },
+   {
+    "mix": "nahuatl_axolotl+greek_herodotus|matrix30",
+    "grain": "matrix",
+    "variant": "matrix30",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "guarani_wikipedia",
+     "ocs",
+     "sanskrit_vedic"
+    ],
+    "D_mix_A": 0.822975887028959,
+    "D_mix_B": 0.9064085977435681,
+    "D_AB": 0.676842555390923
+   },
+   {
+    "mix": "nahuatl_axolotl+greek_herodotus|matrix50",
+    "grain": "matrix",
+    "variant": "matrix50",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "guarani_wikipedia",
+     "ocs",
+     "sanskrit_vedic"
+    ],
+    "D_mix_A": 0.8639789703559345,
+    "D_mix_B": 0.8460631724670669,
+    "D_AB": 0.676842555390923
+   },
+   {
+    "mix": "nahuatl_axolotl+greek_herodotus|seg70",
+    "grain": "seg",
+    "variant": "seg70",
+    "parent_in_top3": true,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "guarani_wikipedia",
+     "nahuatl_axolotl",
+     "ocs"
+    ],
+    "D_mix_A": 0.7105229326420165,
+    "D_mix_B": 0.851460994139547,
+    "D_AB": 0.676842555390923
+   },
+   {
+    "mix": "nahuatl_axolotl+greek_herodotus|word70",
+    "grain": "word",
+    "variant": "word70",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "ocs",
+     "guarani_wikipedia",
+     "old_east_slavic"
+    ],
+    "D_mix_A": 0.8581427134807732,
+    "D_mix_B": 0.8789251056952333,
+    "D_AB": 0.676842555390923
+   },
+   {
+    "mix": "nahuatl_axolotl+latin_caesar|fused100",
+    "grain": "fused",
+    "variant": "fused100",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "old_east_slavic",
+     "ocs"
+    ],
+    "D_mix_A": 1.4083390039089618,
+    "D_mix_B": 1.514352160274981,
+    "D_AB": 0.744359891471262
+   },
+   {
+    "mix": "nahuatl_axolotl+latin_caesar|fused30",
+    "grain": "fused",
+    "variant": "fused30",
+    "parent_in_top3": true,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "nahuatl_axolotl",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 0.8110871982649993,
+    "D_mix_B": 1.0457611107971645,
+    "D_AB": 0.744359891471262
+   },
+   {
+    "mix": "nahuatl_axolotl+latin_caesar|fused50",
+    "grain": "fused",
+    "variant": "fused50",
+    "parent_in_top3": true,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "old_east_slavic",
+     "nahuatl_axolotl"
+    ],
+    "D_mix_A": 1.1046909794453732,
+    "D_mix_B": 1.265912250255733,
+    "D_AB": 0.744359891471262
+   },
+   {
+    "mix": "nahuatl_axolotl+latin_caesar|matrix30",
+    "grain": "matrix",
+    "variant": "matrix30",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "nahuatl_axolotl",
+     "greek_herodotus",
+     "latin_bede"
+    ],
+    "D_mix_A": 0.5098967937905582,
+    "D_mix_B": 0.5960401851035804,
+    "D_AB": 0.744359891471262
+   },
+   {
+    "mix": "nahuatl_axolotl+latin_caesar|matrix50",
+    "grain": "matrix",
+    "variant": "matrix50",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "gothic",
+     "latin_caesar",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 0.6517190768645119,
+    "D_mix_B": 0.4505347965780645,
+    "D_AB": 0.744359891471262
+   },
+   {
+    "mix": "nahuatl_axolotl+latin_caesar|seg70",
+    "grain": "seg",
+    "variant": "seg70",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "nahuatl_axolotl",
+     "latin_bede",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 0.4633808799082656,
+    "D_mix_B": 0.6162285158888671,
+    "D_AB": 0.744359891471262
+   },
+   {
+    "mix": "nahuatl_axolotl+latin_caesar|word70",
+    "grain": "word",
+    "variant": "word70",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "latin_bede",
+     "greek_herodotus",
+     "nahuatl_axolotl"
+    ],
+    "D_mix_A": 0.6830812702305988,
+    "D_mix_B": 0.6967002971435889,
+    "D_AB": 0.744359891471262
+   },
+   {
+    "mix": "nahuatl_huasteca_central_ot+quechua_huallaga_ot|fused100",
+    "grain": "fused",
+    "variant": "fused100",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "nahuatl_axolotl",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 1.828791323656255,
+    "D_mix_B": 1.4954757011131747,
+    "D_AB": 0.8233457927997879
+   },
+   {
+    "mix": "nahuatl_huasteca_central_ot+quechua_huallaga_ot|fused30",
+    "grain": "fused",
+    "variant": "fused30",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "nahuatl_axolotl",
+     "greek_herodotus",
+     "latin_caesar"
+    ],
+    "D_mix_A": 1.0332633383544587,
+    "D_mix_B": 0.8718349044160831,
+    "D_AB": 0.8233457927997879
+   },
+   {
+    "mix": "nahuatl_huasteca_central_ot+quechua_huallaga_ot|fused50",
+    "grain": "fused",
+    "variant": "fused50",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "nahuatl_axolotl",
+     "latin_bede",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 1.4043766536985303,
+    "D_mix_B": 1.1449731639860017,
+    "D_AB": 0.8233457927997879
+   },
+   {
+    "mix": "nahuatl_huasteca_central_ot+quechua_huallaga_ot|matrix30",
+    "grain": "matrix",
+    "variant": "matrix30",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "nahuatl_se_puebla_nt",
+     "nahuatl_huasteca_central_ot",
+     "mapudungun_nt"
+    ],
+    "D_mix_A": 0.46210795380592706,
+    "D_mix_B": 0.7739729942066719,
+    "D_AB": 0.8233457927997879
+   },
+   {
+    "mix": "nahuatl_huasteca_central_ot+quechua_huallaga_ot|matrix50",
+    "grain": "matrix",
+    "variant": "matrix50",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "nahuatl_se_puebla_nt",
+     "nahuatl_huasteca_central_ot",
+     "mapudungun_nt"
+    ],
+    "D_mix_A": 0.484920774597576,
+    "D_mix_B": 0.7442231715654855,
+    "D_AB": 0.8233457927997879
+   },
+   {
+    "mix": "nahuatl_huasteca_central_ot+quechua_huallaga_ot|seg50",
+    "grain": "seg",
+    "variant": "seg50",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "yanesha_nt",
+     "shipibo_conibo_nt",
+     "nahuatl_se_puebla_nt"
+    ],
+    "D_mix_A": 0.746662104780746,
+    "D_mix_B": 0.5657163892518646,
+    "D_AB": 0.8233457927997879
+   },
+   {
+    "mix": "nahuatl_huasteca_central_ot+quechua_huallaga_ot|seg70",
+    "grain": "seg",
+    "variant": "seg70",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "yanesha_nt",
+     "nahuatl_se_puebla_nt",
+     "shipibo_conibo_nt"
+    ],
+    "D_mix_A": 0.6083124867228785,
+    "D_mix_B": 0.624226609641638,
+    "D_AB": 0.8233457927997879
+   },
+   {
+    "mix": "nahuatl_huasteca_central_ot+quechua_huallaga_ot|word50",
+    "grain": "word",
+    "variant": "word50",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_caesar",
+     "nahuatl_axolotl",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 1.1074933946579122,
+    "D_mix_B": 0.9666510617300693,
+    "D_AB": 0.8233457927997879
+   },
+   {
+    "mix": "nahuatl_huasteca_central_ot+quechua_huallaga_ot|word70",
+    "grain": "word",
+    "variant": "word70",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "latin_caesar",
+     "gothic",
+     "shuar_nt"
+    ],
+    "D_mix_A": 0.7584800565056343,
+    "D_mix_B": 0.728877920133154,
+    "D_AB": 0.8233457927997879
+   },
+   {
+    "mix": "quechua_huallaga_ot+latin_caesar|fused100",
+    "grain": "fused",
+    "variant": "fused100",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "old_east_slavic",
+     "ocs"
+    ],
+    "D_mix_A": 1.899629474510629,
+    "D_mix_B": 1.6115146729450023,
+    "D_AB": 1.00943054333664
+   },
+   {
+    "mix": "quechua_huallaga_ot+latin_caesar|fused30",
+    "grain": "fused",
+    "variant": "fused30",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "nahuatl_axolotl",
+     "latin_bede",
+     "guarani_wikipedia"
+    ],
+    "D_mix_A": 1.01231198963671,
+    "D_mix_B": 0.9756401541620081,
+    "D_AB": 1.00943054333664
+   },
+   {
+    "mix": "quechua_huallaga_ot+latin_caesar|fused50",
+    "grain": "fused",
+    "variant": "fused50",
+    "parent_in_top3": false,
+    "both_parents_nearer": false,
+    "nearest3": [
+     "latin_bede",
+     "nahuatl_axolotl",
+     "guarani_wikipedia"
+    ],
+    "D_mix_A": 1.4452082693230914,
+    "D_mix_B": 1.236359921216189,
+    "D_AB": 1.00943054333664
+   },
+   {
+    "mix": "quechua_huallaga_ot+latin_caesar|matrix30",
+    "grain": "matrix",
+    "variant": "matrix30",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "shuar_nt",
+     "achuar_ot",
+     "quechua_huallaga_ot"
+    ],
+    "D_mix_A": 0.5883846047716961,
+    "D_mix_B": 0.6348071203536247,
+    "D_AB": 1.00943054333664
+   },
+   {
+    "mix": "quechua_huallaga_ot+latin_caesar|matrix50",
+    "grain": "matrix",
+    "variant": "matrix50",
+    "parent_in_top3": false,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "shuar_nt",
+     "mongolian_wiki",
+     "achuar_ot"
+    ],
+    "D_mix_A": 0.8030375190783566,
+    "D_mix_B": 0.5752607321829215,
+    "D_AB": 1.00943054333664
+   },
+   {
+    "mix": "quechua_huallaga_ot+latin_caesar|seg70",
+    "grain": "seg",
+    "variant": "seg70",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "shuar_nt",
+     "latin_caesar",
+     "quechua_huallaga_ot"
+    ],
+    "D_mix_A": 0.5872239076062495,
+    "D_mix_B": 0.5757635678704333,
+    "D_AB": 1.00943054333664
+   },
+   {
+    "mix": "quechua_huallaga_ot+latin_caesar|word70",
+    "grain": "word",
+    "variant": "word70",
+    "parent_in_top3": true,
+    "both_parents_nearer": true,
+    "nearest3": [
+     "latin_caesar",
+     "latin_bede",
+     "greek_herodotus"
+    ],
+    "D_mix_A": 0.8413342120453132,
+    "D_mix_B": 0.48646941669384763,
+    "D_AB": 1.00943054333664
+   }
+  ],
+  "identification_pass": false,
+  "identification_seg_word_rates": [
+   0.390625,
+   0.625
+  ]
+ },
+ "dropped_composition": [
+  "greek_herodotus+nahuatl_huasteca_central_ot|seg50",
+  "latin_caesar+nahuatl_huasteca_central_ot|seg50",
+  "nahuatl_axolotl+latin_caesar|seg70"
+ ],
+ "dropped_would_be_rank": {
+  "greek_herodotus+nahuatl_huasteca_central_ot|seg50|alpha": 1.7138686017538403,
+  "greek_herodotus+nahuatl_huasteca_central_ot|seg50|mark_edge": 1.6844951380340638,
+  "greek_herodotus+nahuatl_huasteca_central_ot|seg50|none": 1.9329473727032311,
+  "latin_caesar+nahuatl_huasteca_central_ot|seg50|alpha": 1.48322265096063,
+  "latin_caesar+nahuatl_huasteca_central_ot|seg50|mark_edge": 1.6464321739309367,
+  "latin_caesar+nahuatl_huasteca_central_ot|seg50|none": 1.9552879556395144,
+  "nahuatl_axolotl+latin_caesar|seg70|alpha": 1.46812486309895,
+  "nahuatl_axolotl+latin_caesar|seg70|mark_edge": 1.9485368799164522,
+  "nahuatl_axolotl+latin_caesar|seg70|none": 1.9617384627548582
+ },
+ "top40": [
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|fused30",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "mark_edge",
+   "D": 0.953992410847752,
+   "D_over_tau": 0.7892948797158647,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.580020807870206,
+   "rank_among_refs": 2,
+   "achieved_share": 0.29911392768044043,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": 0.1325180175790719,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": false,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+nahuatl_huasteca_central_ot|fused30",
+   "A": "chinese_classical",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "mark_edge",
+   "D": 0.9595676799244707,
+   "D_over_tau": 0.7939076326950857,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.1755952817520294,
+   "rank_among_refs": 2,
+   "achieved_share": 0.29455452642445445,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": 0.1269427485023532,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": false,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|fused30",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "none",
+   "D": 0.993015846830364,
+   "D_over_tau": 0.8215812982028048,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.7011250316951971,
+   "rank_among_refs": 2,
+   "achieved_share": 0.29911392768044043,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.6148681059305492,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+nahuatl_huasteca_central_ot|fused30",
+   "A": "chinese_classical",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "none",
+   "D": 1.026795738299971,
+   "D_over_tau": 0.8495294192477357,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.6822261219816448,
+   "rank_among_refs": 2,
+   "achieved_share": 0.29455452642445445,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.5810882144609422,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+latin_caesar|fused30",
+   "A": "chinese_classical",
+   "B": "latin_caesar",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "mark_edge",
+   "D": 1.0319379554560477,
+   "D_over_tau": 0.8537838825175973,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.6906163597381194,
+   "rank_among_refs": 2,
+   "achieved_share": 0.3026123361913228,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": 0.054572472970776165,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "latin_caesar+nahuatl_huasteca_central_ot|fused30",
+   "A": "latin_caesar",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "alpha",
+   "D": 1.0545199929503106,
+   "D_over_tau": 0.8724673503996263,
+   "D_A": 1.046054303571594,
+   "D_B": 1.671439314010566,
+   "rank_among_refs": 3,
+   "achieved_share": 0.2974794253433889,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.008465689378716723,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "latin_caesar+nahuatl_axolotl|fused30",
+   "A": "latin_caesar",
+   "B": "nahuatl_axolotl",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "alpha",
+   "D": 1.0701764556789166,
+   "D_over_tau": 0.8854208767858264,
+   "D_A": 1.046054303571594,
+   "D_B": 1.5803277970507246,
+   "rank_among_refs": 3,
+   "achieved_share": 0.29848306712929773,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.024122152107322714,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+greek_herodotus|fused30",
+   "A": "chinese_classical",
+   "B": "greek_herodotus",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "mark_edge",
+   "D": 1.0735883312603738,
+   "D_over_tau": 0.8882437251607717,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.5702292158093005,
+   "rank_among_refs": 3,
+   "achieved_share": 0.302411607834141,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": 0.012922097166450097,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+latin_caesar|fused30",
+   "A": "chinese_classical",
+   "B": "latin_caesar",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "none",
+   "D": 1.0778554612346953,
+   "D_over_tau": 0.891774176557991,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.7528490317854544,
+   "rank_among_refs": 3,
+   "achieved_share": 0.3026123361913228,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.5300284915262179,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "latin_caesar+nahuatl_huasteca_central_ot|word70",
+   "A": "latin_caesar",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "alpha",
+   "D": 1.0828719560742521,
+   "D_over_tau": 0.8959246222491309,
+   "D_A": 1.046054303571594,
+   "D_B": 1.671439314010566,
+   "rank_among_refs": 3,
+   "achieved_share": 0.7006853439623778,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.03681765250265823,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "latin_caesar+quechua_wikipedia|fused30",
+   "A": "latin_caesar",
+   "B": "quechua_wikipedia",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "alpha",
+   "D": 1.109980141622197,
+   "D_over_tau": 0.918352842650137,
+   "D_A": 1.046054303571594,
+   "D_B": 2.0806983260347516,
+   "rank_among_refs": 5,
+   "achieved_share": 0.2994867089152066,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.06392583805060315,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+nahuatl_huasteca_central_ot|word70",
+   "A": "chinese_classical",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "mark_edge",
+   "D": 1.1197754073723138,
+   "D_over_tau": 0.9264570508326245,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.1755952817520294,
+   "rank_among_refs": 5,
+   "achieved_share": 0.7009434232787544,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": -0.033264978945489965,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+greek_herodotus|fused30",
+   "A": "chinese_classical",
+   "B": "greek_herodotus",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "none",
+   "D": 1.120802733084473,
+   "D_over_tau": 0.927307018730888,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.699164874529101,
+   "rank_among_refs": 5,
+   "achieved_share": 0.302411607834141,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.48708121967644025,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "latin_caesar+nahuatl_huasteca_central_ot|word50",
+   "A": "latin_caesar",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "word50",
+   "grain": "word",
+   "transform": "alpha",
+   "D": 1.124068726851585,
+   "D_over_tau": 0.9300091703709359,
+   "D_A": 1.046054303571594,
+   "D_B": 1.671439314010566,
+   "rank_among_refs": 5,
+   "achieved_share": 0.4985232128007341,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.07801442327999109,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "latin_caesar+nahuatl_axolotl|word70",
+   "A": "latin_caesar",
+   "B": "nahuatl_axolotl",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "alpha",
+   "D": 1.1242033880319704,
+   "D_over_tau": 0.9301205836054293,
+   "D_A": 1.046054303571594,
+   "D_B": 1.5803277970507246,
+   "rank_among_refs": 5,
+   "achieved_share": 0.700627993003183,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.0781490844603765,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|fused100",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "fused100",
+   "grain": "fused",
+   "transform": "none",
+   "D": 1.1283941420764894,
+   "D_over_tau": 0.9335878446358897,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.7011250316951971,
+   "rank_among_refs": 5,
+   "achieved_share": 1.0,
+   "target_share": 1.0,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.47948981068442387,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+nahuatl_huasteca_central_ot|seg70",
+   "A": "chinese_classical",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "seg70",
+   "grain": "seg",
+   "transform": "mark_edge",
+   "D": 1.1329042455735843,
+   "D_over_tau": 0.9373193225352603,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.1755952817520294,
+   "rank_among_refs": 5,
+   "achieved_share": 0.6897886617153672,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": -0.046393817146760385,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "latin_caesar+chinese_classical|word70",
+   "A": "latin_caesar",
+   "B": "chinese_classical",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "alpha",
+   "D": 1.1346078768007783,
+   "D_over_tau": 0.9387288383650072,
+   "D_A": 1.046054303571594,
+   "D_B": 1.6553335538064677,
+   "rank_among_refs": 5,
+   "achieved_share": 0.7001405098500273,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.08855357322918445,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|seg70",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "seg70",
+   "grain": "seg",
+   "transform": "mark_edge",
+   "D": 1.1437284988105774,
+   "D_over_tau": 0.9462748735014513,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.580020807870206,
+   "rank_among_refs": 5,
+   "achieved_share": 0.7124422905973102,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": -0.05721807038375348,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|fused50",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "fused50",
+   "grain": "fused",
+   "transform": "none",
+   "D": 1.158004776185169,
+   "D_over_tau": 0.9580864901401575,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.7011250316951971,
+   "rank_among_refs": 5,
+   "achieved_share": 0.5021936741892008,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.44987917657574417,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|word70",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "mark_edge",
+   "D": 1.158787889466489,
+   "D_over_tau": 0.9587344065136577,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.580020807870206,
+   "rank_among_refs": 6,
+   "achieved_share": 0.7023771972586241,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": -0.07227746103966504,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "latin_caesar+quechua_wikipedia|word70",
+   "A": "latin_caesar",
+   "B": "quechua_wikipedia",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "alpha",
+   "D": 1.1587977840060253,
+   "D_over_tau": 0.9587425928569707,
+   "D_A": 1.046054303571594,
+   "D_B": 2.0806983260347516,
+   "rank_among_refs": 6,
+   "achieved_share": 0.7062197115246752,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.11274348043443139,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+latin_caesar|seg70",
+   "A": "chinese_classical",
+   "B": "latin_caesar",
+   "variant": "seg70",
+   "grain": "seg",
+   "transform": "mark_edge",
+   "D": 1.1591006871000775,
+   "D_over_tau": 0.9589932026715425,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.6906163597381194,
+   "rank_among_refs": 6,
+   "achieved_share": 0.7133312304648295,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": -0.07259025867325364,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|word70",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "none",
+   "D": 1.1598242352833437,
+   "D_over_tau": 0.9595918372830823,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.7011250316951971,
+   "rank_among_refs": 6,
+   "achieved_share": 0.7023771972586241,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.44805971747756956,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "latin_caesar+quechua_huallaga_ot|fused30",
+   "A": "latin_caesar",
+   "B": "quechua_huallaga_ot",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "alpha",
+   "D": 1.167362691996457,
+   "D_over_tau": 0.9658288526062259,
+   "D_A": 1.046054303571594,
+   "D_B": 1.9427969324871148,
+   "rank_among_refs": 7,
+   "achieved_share": 0.2987124709660769,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.12130838842486313,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "latin_caesar+nahuatl_huasteca_central_ot|fused50",
+   "A": "latin_caesar",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "fused50",
+   "grain": "fused",
+   "transform": "alpha",
+   "D": 1.18020426962897,
+   "D_over_tau": 0.9764534564894048,
+   "D_A": 1.046054303571594,
+   "D_B": 1.671439314010566,
+   "rank_among_refs": 8,
+   "achieved_share": 0.5042583087202134,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.13414996605737617,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+greek_herodotus|seg70",
+   "A": "chinese_classical",
+   "B": "greek_herodotus",
+   "variant": "seg70",
+   "grain": "seg",
+   "transform": "mark_edge",
+   "D": 1.1944851991781258,
+   "D_over_tau": 0.9882689221498864,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.5702292158093005,
+   "rank_among_refs": 9,
+   "achieved_share": 0.7096607690763628,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": -0.10797477075130191,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+latin_caesar|word70",
+   "A": "chinese_classical",
+   "B": "latin_caesar",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "mark_edge",
+   "D": 1.2054758889582313,
+   "D_over_tau": 0.9973621760053064,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.6906163597381194,
+   "rank_among_refs": 9,
+   "achieved_share": 0.7030367332893642,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": -0.11896546053140744,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+latin_caesar|word50",
+   "A": "chinese_classical",
+   "B": "latin_caesar",
+   "variant": "word50",
+   "grain": "word",
+   "transform": "alpha",
+   "D": 1.2065559895596907,
+   "D_over_tau": 0.9982558077204186,
+   "D_A": 1.6553335538064677,
+   "D_B": 1.046054303571594,
+   "rank_among_refs": 9,
+   "achieved_share": 0.5008746021277206,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.16050168598809678,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "latin_caesar+nahuatl_axolotl|seg70",
+   "A": "latin_caesar",
+   "B": "nahuatl_axolotl",
+   "variant": "seg70",
+   "grain": "seg",
+   "transform": "alpha",
+   "D": 1.2106203727110094,
+   "D_over_tau": 1.0016185145659464,
+   "D_A": 1.046054303571594,
+   "D_B": 1.5803277970507246,
+   "rank_among_refs": 9,
+   "achieved_share": 0.699767728615261,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.16456606913941552,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "latin_caesar+chinese_classical|fused30",
+   "A": "latin_caesar",
+   "B": "chinese_classical",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "alpha",
+   "D": 1.213217903302776,
+   "D_over_tau": 1.0037676067103636,
+   "D_A": 1.046054303571594,
+   "D_B": 1.6553335538064677,
+   "rank_among_refs": 9,
+   "achieved_share": 0.2996014108335962,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.167163599731182,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "latin_caesar+nahuatl_axolotl|fused50",
+   "A": "latin_caesar",
+   "B": "nahuatl_axolotl",
+   "variant": "fused50",
+   "grain": "fused",
+   "transform": "alpha",
+   "D": 1.2133396689654732,
+   "D_over_tau": 1.0038683507131454,
+   "D_A": 1.046054303571594,
+   "D_B": 1.5803277970507246,
+   "rank_among_refs": 9,
+   "achieved_share": 0.4984945373211367,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.16728536539387928,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|fused50",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "fused50",
+   "grain": "fused",
+   "transform": "mark_edge",
+   "D": 1.2233882192072891,
+   "D_over_tau": 1.012182116277994,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.580020807870206,
+   "rank_among_refs": 10,
+   "achieved_share": 0.5021936741892008,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": -0.13687779078046525,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+nahuatl_huasteca_central_ot|word70",
+   "A": "chinese_classical",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "none",
+   "D": 1.2301488484954815,
+   "D_over_tau": 1.0177755885322286,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.6822261219816448,
+   "rank_among_refs": 10,
+   "achieved_share": 0.7009434232787544,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.3777351042654318,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+greek_herodotus|word70",
+   "A": "chinese_classical",
+   "B": "greek_herodotus",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "none",
+   "D": 1.2303133504206594,
+   "D_over_tau": 1.0179116907965338,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.699164874529101,
+   "rank_among_refs": 10,
+   "achieved_share": 0.6973589883290798,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.37757060234025386,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+greek_herodotus|word70",
+   "A": "chinese_classical",
+   "B": "greek_herodotus",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "mark_edge",
+   "D": 1.23139047916119,
+   "D_over_tau": 1.0188028637136644,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.5702292158093005,
+   "rank_among_refs": 10,
+   "achieved_share": 0.6973589883290798,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": -0.14488005073436616,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "latin_caesar+quechua_huallaga_ot|word70",
+   "A": "latin_caesar",
+   "B": "quechua_huallaga_ot",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "alpha",
+   "D": 1.2327746715562669,
+   "D_over_tau": 1.0199480887254702,
+   "D_A": 1.046054303571594,
+   "D_B": 1.9427969324871148,
+   "rank_among_refs": 10,
+   "achieved_share": 0.7053020961775586,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.18672036798467295,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|fused100",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "fused100",
+   "grain": "fused",
+   "transform": "mark_edge",
+   "D": 1.2383600799892134,
+   "D_over_tau": 1.02456923059947,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.580020807870206,
+   "rank_among_refs": 10,
+   "achieved_share": 1.0,
+   "target_share": 1.0,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": -0.1518496515623895,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "latin_caesar+nahuatl_axolotl|word50",
+   "A": "latin_caesar",
+   "B": "nahuatl_axolotl",
+   "variant": "word50",
+   "grain": "word",
+   "transform": "alpha",
+   "D": 1.2389068791911524,
+   "D_over_tau": 1.0250216302259405,
+   "D_A": 1.046054303571594,
+   "D_B": 1.5803277970507246,
+   "rank_among_refs": 10,
+   "achieved_share": 0.49958420554583777,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.1928525756195585,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "latin_caesar+greek_herodotus|word70",
+   "A": "latin_caesar",
+   "B": "greek_herodotus",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "alpha",
+   "D": 1.2394962747004288,
+   "D_over_tau": 1.0255092723206882,
+   "D_A": 1.046054303571594,
+   "D_B": 1.220749283391622,
+   "rank_among_refs": 10,
+   "achieved_share": 0.6969862070943137,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.19344197112883488,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  }
+ ],
+ "under_tau": [
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|fused30",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "mark_edge",
+   "D": 0.953992410847752,
+   "D_over_tau": 0.7892948797158647,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.580020807870206,
+   "rank_among_refs": 2,
+   "achieved_share": 0.29911392768044043,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": 0.1325180175790719,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": false,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+nahuatl_huasteca_central_ot|fused30",
+   "A": "chinese_classical",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "mark_edge",
+   "D": 0.9595676799244707,
+   "D_over_tau": 0.7939076326950857,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.1755952817520294,
+   "rank_among_refs": 2,
+   "achieved_share": 0.29455452642445445,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": 0.1269427485023532,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": false,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|fused30",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "none",
+   "D": 0.993015846830364,
+   "D_over_tau": 0.8215812982028048,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.7011250316951971,
+   "rank_among_refs": 2,
+   "achieved_share": 0.29911392768044043,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.6148681059305492,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+nahuatl_huasteca_central_ot|fused30",
+   "A": "chinese_classical",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "none",
+   "D": 1.026795738299971,
+   "D_over_tau": 0.8495294192477357,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.6822261219816448,
+   "rank_among_refs": 2,
+   "achieved_share": 0.29455452642445445,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.5810882144609422,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+latin_caesar|fused30",
+   "A": "chinese_classical",
+   "B": "latin_caesar",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "mark_edge",
+   "D": 1.0319379554560477,
+   "D_over_tau": 0.8537838825175973,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.6906163597381194,
+   "rank_among_refs": 2,
+   "achieved_share": 0.3026123361913228,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": 0.054572472970776165,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "latin_caesar+nahuatl_huasteca_central_ot|fused30",
+   "A": "latin_caesar",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "alpha",
+   "D": 1.0545199929503106,
+   "D_over_tau": 0.8724673503996263,
+   "D_A": 1.046054303571594,
+   "D_B": 1.671439314010566,
+   "rank_among_refs": 3,
+   "achieved_share": 0.2974794253433889,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.008465689378716723,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "latin_caesar+nahuatl_axolotl|fused30",
+   "A": "latin_caesar",
+   "B": "nahuatl_axolotl",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "alpha",
+   "D": 1.0701764556789166,
+   "D_over_tau": 0.8854208767858264,
+   "D_A": 1.046054303571594,
+   "D_B": 1.5803277970507246,
+   "rank_among_refs": 3,
+   "achieved_share": 0.29848306712929773,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.024122152107322714,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+greek_herodotus|fused30",
+   "A": "chinese_classical",
+   "B": "greek_herodotus",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "mark_edge",
+   "D": 1.0735883312603738,
+   "D_over_tau": 0.8882437251607717,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.5702292158093005,
+   "rank_among_refs": 3,
+   "achieved_share": 0.302411607834141,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": 0.012922097166450097,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+latin_caesar|fused30",
+   "A": "chinese_classical",
+   "B": "latin_caesar",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "none",
+   "D": 1.0778554612346953,
+   "D_over_tau": 0.891774176557991,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.7528490317854544,
+   "rank_among_refs": 3,
+   "achieved_share": 0.3026123361913228,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.5300284915262179,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "latin_caesar+nahuatl_huasteca_central_ot|word70",
+   "A": "latin_caesar",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "alpha",
+   "D": 1.0828719560742521,
+   "D_over_tau": 0.8959246222491309,
+   "D_A": 1.046054303571594,
+   "D_B": 1.671439314010566,
+   "rank_among_refs": 3,
+   "achieved_share": 0.7006853439623778,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.03681765250265823,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "latin_caesar+quechua_wikipedia|fused30",
+   "A": "latin_caesar",
+   "B": "quechua_wikipedia",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "alpha",
+   "D": 1.109980141622197,
+   "D_over_tau": 0.918352842650137,
+   "D_A": 1.046054303571594,
+   "D_B": 2.0806983260347516,
+   "rank_among_refs": 5,
+   "achieved_share": 0.2994867089152066,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.06392583805060315,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+nahuatl_huasteca_central_ot|word70",
+   "A": "chinese_classical",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "mark_edge",
+   "D": 1.1197754073723138,
+   "D_over_tau": 0.9264570508326245,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.1755952817520294,
+   "rank_among_refs": 5,
+   "achieved_share": 0.7009434232787544,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": -0.033264978945489965,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+greek_herodotus|fused30",
+   "A": "chinese_classical",
+   "B": "greek_herodotus",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "none",
+   "D": 1.120802733084473,
+   "D_over_tau": 0.927307018730888,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.699164874529101,
+   "rank_among_refs": 5,
+   "achieved_share": 0.302411607834141,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.48708121967644025,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "latin_caesar+nahuatl_huasteca_central_ot|word50",
+   "A": "latin_caesar",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "word50",
+   "grain": "word",
+   "transform": "alpha",
+   "D": 1.124068726851585,
+   "D_over_tau": 0.9300091703709359,
+   "D_A": 1.046054303571594,
+   "D_B": 1.671439314010566,
+   "rank_among_refs": 5,
+   "achieved_share": 0.4985232128007341,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.07801442327999109,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "latin_caesar+nahuatl_axolotl|word70",
+   "A": "latin_caesar",
+   "B": "nahuatl_axolotl",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "alpha",
+   "D": 1.1242033880319704,
+   "D_over_tau": 0.9301205836054293,
+   "D_A": 1.046054303571594,
+   "D_B": 1.5803277970507246,
+   "rank_among_refs": 5,
+   "achieved_share": 0.700627993003183,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.0781490844603765,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|fused100",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "fused100",
+   "grain": "fused",
+   "transform": "none",
+   "D": 1.1283941420764894,
+   "D_over_tau": 0.9335878446358897,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.7011250316951971,
+   "rank_among_refs": 5,
+   "achieved_share": 1.0,
+   "target_share": 1.0,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.47948981068442387,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+nahuatl_huasteca_central_ot|seg70",
+   "A": "chinese_classical",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "seg70",
+   "grain": "seg",
+   "transform": "mark_edge",
+   "D": 1.1329042455735843,
+   "D_over_tau": 0.9373193225352603,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.1755952817520294,
+   "rank_among_refs": 5,
+   "achieved_share": 0.6897886617153672,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": -0.046393817146760385,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "latin_caesar+chinese_classical|word70",
+   "A": "latin_caesar",
+   "B": "chinese_classical",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "alpha",
+   "D": 1.1346078768007783,
+   "D_over_tau": 0.9387288383650072,
+   "D_A": 1.046054303571594,
+   "D_B": 1.6553335538064677,
+   "rank_among_refs": 5,
+   "achieved_share": 0.7001405098500273,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.08855357322918445,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|seg70",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "seg70",
+   "grain": "seg",
+   "transform": "mark_edge",
+   "D": 1.1437284988105774,
+   "D_over_tau": 0.9462748735014513,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.580020807870206,
+   "rank_among_refs": 5,
+   "achieved_share": 0.7124422905973102,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": -0.05721807038375348,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|fused50",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "fused50",
+   "grain": "fused",
+   "transform": "none",
+   "D": 1.158004776185169,
+   "D_over_tau": 0.9580864901401575,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.7011250316951971,
+   "rank_among_refs": 5,
+   "achieved_share": 0.5021936741892008,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.44987917657574417,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|word70",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "mark_edge",
+   "D": 1.158787889466489,
+   "D_over_tau": 0.9587344065136577,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.580020807870206,
+   "rank_among_refs": 6,
+   "achieved_share": 0.7023771972586241,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": -0.07227746103966504,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "latin_caesar+quechua_wikipedia|word70",
+   "A": "latin_caesar",
+   "B": "quechua_wikipedia",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "alpha",
+   "D": 1.1587977840060253,
+   "D_over_tau": 0.9587425928569707,
+   "D_A": 1.046054303571594,
+   "D_B": 2.0806983260347516,
+   "rank_among_refs": 6,
+   "achieved_share": 0.7062197115246752,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.11274348043443139,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+latin_caesar|seg70",
+   "A": "chinese_classical",
+   "B": "latin_caesar",
+   "variant": "seg70",
+   "grain": "seg",
+   "transform": "mark_edge",
+   "D": 1.1591006871000775,
+   "D_over_tau": 0.9589932026715425,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.6906163597381194,
+   "rank_among_refs": 6,
+   "achieved_share": 0.7133312304648295,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": -0.07259025867325364,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|word70",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "none",
+   "D": 1.1598242352833437,
+   "D_over_tau": 0.9595918372830823,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.7011250316951971,
+   "rank_among_refs": 6,
+   "achieved_share": 0.7023771972586241,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.44805971747756956,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "latin_caesar+quechua_huallaga_ot|fused30",
+   "A": "latin_caesar",
+   "B": "quechua_huallaga_ot",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "alpha",
+   "D": 1.167362691996457,
+   "D_over_tau": 0.9658288526062259,
+   "D_A": 1.046054303571594,
+   "D_B": 1.9427969324871148,
+   "rank_among_refs": 7,
+   "achieved_share": 0.2987124709660769,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.12130838842486313,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "latin_caesar+nahuatl_huasteca_central_ot|fused50",
+   "A": "latin_caesar",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "fused50",
+   "grain": "fused",
+   "transform": "alpha",
+   "D": 1.18020426962897,
+   "D_over_tau": 0.9764534564894048,
+   "D_A": 1.046054303571594,
+   "D_B": 1.671439314010566,
+   "rank_among_refs": 8,
+   "achieved_share": 0.5042583087202134,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.13414996605737617,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+greek_herodotus|seg70",
+   "A": "chinese_classical",
+   "B": "greek_herodotus",
+   "variant": "seg70",
+   "grain": "seg",
+   "transform": "mark_edge",
+   "D": 1.1944851991781258,
+   "D_over_tau": 0.9882689221498864,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.5702292158093005,
+   "rank_among_refs": 9,
+   "achieved_share": 0.7096607690763628,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": -0.10797477075130191,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+latin_caesar|word70",
+   "A": "chinese_classical",
+   "B": "latin_caesar",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "mark_edge",
+   "D": 1.2054758889582313,
+   "D_over_tau": 0.9973621760053064,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.6906163597381194,
+   "rank_among_refs": 9,
+   "achieved_share": 0.7030367332893642,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": -0.11896546053140744,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  },
+  {
+   "mix": "chinese_classical+latin_caesar|word50",
+   "A": "chinese_classical",
+   "B": "latin_caesar",
+   "variant": "word50",
+   "grain": "word",
+   "transform": "alpha",
+   "D": 1.2065559895596907,
+   "D_over_tau": 0.9982558077204186,
+   "D_A": 1.6553335538064677,
+   "D_B": 1.046054303571594,
+   "rank_among_refs": 9,
+   "achieved_share": 0.5008746021277206,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.046054303571594,
+   "gain_vs_best_parent": -0.16050168598809678,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": false,
+   "improvement": false
+  }
+ ],
+ "under_tau_parents_over": [
+  "chinese_classical+quechua_huallaga_ot|fused30+none",
+  "chinese_classical+nahuatl_huasteca_central_ot|fused30+none",
+  "chinese_classical+latin_caesar|fused30+none",
+  "chinese_classical+greek_herodotus|fused30+none",
+  "chinese_classical+quechua_huallaga_ot|fused100+none",
+  "chinese_classical+quechua_huallaga_ot|fused50+none",
+  "chinese_classical+quechua_huallaga_ot|word70+none"
+ ],
+ "improvements": [
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|fused30",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "mark_edge",
+   "D": 0.953992410847752,
+   "D_over_tau": 0.7892948797158647,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.580020807870206,
+   "rank_among_refs": 2,
+   "achieved_share": 0.29911392768044043,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": 0.1325180175790719,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": false,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+nahuatl_huasteca_central_ot|fused30",
+   "A": "chinese_classical",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "mark_edge",
+   "D": 0.9595676799244707,
+   "D_over_tau": 0.7939076326950857,
+   "D_A": 1.0865104284268239,
+   "D_B": 1.1755952817520294,
+   "rank_among_refs": 2,
+   "achieved_share": 0.29455452642445445,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.0865104284268239,
+   "gain_vs_best_parent": 0.1269427485023532,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": false,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|fused30",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "none",
+   "D": 0.993015846830364,
+   "D_over_tau": 0.8215812982028048,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.7011250316951971,
+   "rank_among_refs": 2,
+   "achieved_share": 0.29911392768044043,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.6148681059305492,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+nahuatl_huasteca_central_ot|fused30",
+   "A": "chinese_classical",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "none",
+   "D": 1.026795738299971,
+   "D_over_tau": 0.8495294192477357,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.6822261219816448,
+   "rank_among_refs": 2,
+   "achieved_share": 0.29455452642445445,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.5810882144609422,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+latin_caesar|fused30",
+   "A": "chinese_classical",
+   "B": "latin_caesar",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "none",
+   "D": 1.0778554612346953,
+   "D_over_tau": 0.891774176557991,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.7528490317854544,
+   "rank_among_refs": 3,
+   "achieved_share": 0.3026123361913228,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.5300284915262179,
+   "under_tau": true,
+   "under_tau_15b_line": true,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+greek_herodotus|fused30",
+   "A": "chinese_classical",
+   "B": "greek_herodotus",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "none",
+   "D": 1.120802733084473,
+   "D_over_tau": 0.927307018730888,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.699164874529101,
+   "rank_among_refs": 5,
+   "achieved_share": 0.302411607834141,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.48708121967644025,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|fused100",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "fused100",
+   "grain": "fused",
+   "transform": "none",
+   "D": 1.1283941420764894,
+   "D_over_tau": 0.9335878446358897,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.7011250316951971,
+   "rank_among_refs": 5,
+   "achieved_share": 1.0,
+   "target_share": 1.0,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.47948981068442387,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|fused50",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "fused50",
+   "grain": "fused",
+   "transform": "none",
+   "D": 1.158004776185169,
+   "D_over_tau": 0.9580864901401575,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.7011250316951971,
+   "rank_among_refs": 5,
+   "achieved_share": 0.5021936741892008,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.44987917657574417,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|word70",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "none",
+   "D": 1.1598242352833437,
+   "D_over_tau": 0.9595918372830823,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.7011250316951971,
+   "rank_among_refs": 6,
+   "achieved_share": 0.7023771972586241,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.44805971747756956,
+   "under_tau": true,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+nahuatl_huasteca_central_ot|word70",
+   "A": "chinese_classical",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "none",
+   "D": 1.2301488484954815,
+   "D_over_tau": 1.0177755885322286,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.6822261219816448,
+   "rank_among_refs": 10,
+   "achieved_share": 0.7009434232787544,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.3777351042654318,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+greek_herodotus|word70",
+   "A": "chinese_classical",
+   "B": "greek_herodotus",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "none",
+   "D": 1.2303133504206594,
+   "D_over_tau": 1.0179116907965338,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.699164874529101,
+   "rank_among_refs": 10,
+   "achieved_share": 0.6973589883290798,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.37757060234025386,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+latin_caesar|word70",
+   "A": "chinese_classical",
+   "B": "latin_caesar",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "none",
+   "D": 1.2458770576987461,
+   "D_over_tau": 1.030788475060545,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.7528490317854544,
+   "rank_among_refs": 10,
+   "achieved_share": 0.7030367332893642,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.3620068950621671,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|word70",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "alpha",
+   "D": 1.2631164116908433,
+   "D_over_tau": 1.0450516218957278,
+   "D_A": 1.6553335538064677,
+   "D_B": 1.9427969324871148,
+   "rank_among_refs": 11,
+   "achieved_share": 0.7023771972586241,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6553335538064677,
+   "gain_vs_best_parent": 0.3922171421156244,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "italian_prose+nahuatl_axolotl|fused30",
+   "A": "italian_prose",
+   "B": "nahuatl_axolotl",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "alpha",
+   "D": 1.2719175892784704,
+   "D_over_tau": 1.052333361589245,
+   "D_A": 1.383795865974692,
+   "D_B": 1.5803277970507246,
+   "rank_among_refs": 11,
+   "achieved_share": 0.2996874372723884,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.383795865974692,
+   "gain_vs_best_parent": 0.11187827669622163,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|fused30",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "alpha",
+   "D": 1.28531672741392,
+   "D_over_tau": 1.0634192685657142,
+   "D_A": 1.6553335538064677,
+   "D_B": 1.9427969324871148,
+   "rank_among_refs": 12,
+   "achieved_share": 0.29911392768044043,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6553335538064677,
+   "gain_vs_best_parent": 0.37001682639254785,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+nahuatl_huasteca_central_ot|word50",
+   "A": "chinese_classical",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "word50",
+   "grain": "word",
+   "transform": "alpha",
+   "D": 1.290092191851545,
+   "D_over_tau": 1.0673702954145894,
+   "D_A": 1.6553335538064677,
+   "D_B": 1.671439314010566,
+   "rank_among_refs": 13,
+   "achieved_share": 0.49812175608637055,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6553335538064677,
+   "gain_vs_best_parent": 0.36524136195492285,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+nahuatl_huasteca_central_ot|fused30",
+   "A": "chinese_classical",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "alpha",
+   "D": 1.3015840840817723,
+   "D_over_tau": 1.0768782239813424,
+   "D_A": 1.6553335538064677,
+   "D_B": 1.671439314010566,
+   "rank_among_refs": 13,
+   "achieved_share": 0.29455452642445445,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6553335538064677,
+   "gain_vs_best_parent": 0.35374946972469545,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|word50",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "word50",
+   "grain": "word",
+   "transform": "alpha",
+   "D": 1.307503407825224,
+   "D_over_tau": 1.0817756339281732,
+   "D_A": 1.6553335538064677,
+   "D_B": 1.9427969324871148,
+   "rank_among_refs": 14,
+   "achieved_share": 0.49820778252516273,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6553335538064677,
+   "gain_vs_best_parent": 0.34783014598124384,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+nahuatl_huasteca_central_ot|fused50",
+   "A": "chinese_classical",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "fused50",
+   "grain": "fused",
+   "transform": "none",
+   "D": 1.3212976100215261,
+   "D_over_tau": 1.0931884009895292,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.6822261219816448,
+   "rank_among_refs": 16,
+   "achieved_share": 0.496200498953345,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.2865863427393871,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|word50",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "word50",
+   "grain": "word",
+   "transform": "none",
+   "D": 1.3351002454193925,
+   "D_over_tau": 1.1046081453420442,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.7011250316951971,
+   "rank_among_refs": 17,
+   "achieved_share": 0.49820778252516273,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.2727837073415207,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+latin_caesar|fused50",
+   "A": "chinese_classical",
+   "B": "latin_caesar",
+   "variant": "fused50",
+   "grain": "fused",
+   "transform": "none",
+   "D": 1.3537093626974406,
+   "D_over_tau": 1.1200045791255615,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.7528490317854544,
+   "rank_among_refs": 22,
+   "achieved_share": 0.49878129211711064,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.25417459006347265,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+nahuatl_huasteca_central_ot|word70",
+   "A": "chinese_classical",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "alpha",
+   "D": 1.3671886410886502,
+   "D_over_tau": 1.1311567909204039,
+   "D_A": 1.6553335538064677,
+   "D_B": 1.671439314010566,
+   "rank_among_refs": 24,
+   "achieved_share": 0.7009434232787544,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6553335538064677,
+   "gain_vs_best_parent": 0.2881449127178175,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+nahuatl_huasteca_central_ot|word50",
+   "A": "chinese_classical",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "word50",
+   "grain": "word",
+   "transform": "none",
+   "D": 1.3731471201411987,
+   "D_over_tau": 1.1360865963922224,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.6822261219816448,
+   "rank_among_refs": 24,
+   "achieved_share": 0.49812175608637055,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.23473683261971456,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+nahuatl_huasteca_central_ot|fused50",
+   "A": "chinese_classical",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "fused50",
+   "grain": "fused",
+   "transform": "alpha",
+   "D": 1.3825366661295488,
+   "D_over_tau": 1.1438551283922576,
+   "D_A": 1.6553335538064677,
+   "D_B": 1.671439314010566,
+   "rank_among_refs": 24,
+   "achieved_share": 0.496200498953345,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6553335538064677,
+   "gain_vs_best_parent": 0.2727968876769189,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+greek_herodotus|word50",
+   "A": "chinese_classical",
+   "B": "greek_herodotus",
+   "variant": "word50",
+   "grain": "word",
+   "transform": "none",
+   "D": 1.3886515387184954,
+   "D_over_tau": 1.1489143275742317,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.699164874529101,
+   "rank_among_refs": 26,
+   "achieved_share": 0.49754824649442264,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.21923241404241778,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+nahuatl_huasteca_central_ot|fused100",
+   "A": "chinese_classical",
+   "B": "nahuatl_huasteca_central_ot",
+   "variant": "fused100",
+   "grain": "fused",
+   "transform": "alpha",
+   "D": 1.399959005748044,
+   "D_over_tau": 1.1582696701613364,
+   "D_A": 1.6553335538064677,
+   "D_B": 1.671439314010566,
+   "rank_among_refs": 27,
+   "achieved_share": 1.0,
+   "target_share": 1.0,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6553335538064677,
+   "gain_vs_best_parent": 0.25537454805842374,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|fused50",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "fused50",
+   "grain": "fused",
+   "transform": "alpha",
+   "D": 1.4029895819570826,
+   "D_over_tau": 1.160777046799959,
+   "D_A": 1.6553335538064677,
+   "D_B": 1.9427969324871148,
+   "rank_among_refs": 27,
+   "achieved_share": 0.5021936741892008,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6553335538064677,
+   "gain_vs_best_parent": 0.2523439718493852,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+greek_herodotus|fused50",
+   "A": "chinese_classical",
+   "B": "greek_herodotus",
+   "variant": "fused50",
+   "grain": "fused",
+   "transform": "none",
+   "D": 1.4099336221095873,
+   "D_over_tau": 1.166522265812805,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.699164874529101,
+   "rank_among_refs": 28,
+   "achieved_share": 0.49955553006624037,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.19795033065132595,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+latin_caesar|seg70",
+   "A": "chinese_classical",
+   "B": "latin_caesar",
+   "variant": "seg70",
+   "grain": "seg",
+   "transform": "none",
+   "D": 1.4117373331456895,
+   "D_over_tau": 1.1680145836437377,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.7528490317854544,
+   "rank_among_refs": 28,
+   "achieved_share": 0.7133312304648295,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.19614661961522373,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+greek_herodotus|seg70",
+   "A": "chinese_classical",
+   "B": "greek_herodotus",
+   "variant": "seg70",
+   "grain": "seg",
+   "transform": "none",
+   "D": 1.429106027853888,
+   "D_over_tau": 1.1823847417756528,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.699164874529101,
+   "rank_among_refs": 28,
+   "achieved_share": 0.7096607690763628,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.17877792490702515,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "nahuatl_huasteca_central_ot+quechua_huallaga_ot|fused30",
+   "A": "nahuatl_huasteca_central_ot",
+   "B": "quechua_huallaga_ot",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "alpha",
+   "D": 1.4628623436338926,
+   "D_over_tau": 1.2103133572449865,
+   "D_A": 1.671439314010566,
+   "D_B": 1.9427969324871148,
+   "rank_among_refs": 34,
+   "achieved_share": 0.3007197545378946,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.671439314010566,
+   "gain_vs_best_parent": 0.20857697037667333,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "nahuatl_huasteca_central_ot+quechua_huallaga_ot|fused30",
+   "A": "nahuatl_huasteca_central_ot",
+   "B": "quechua_huallaga_ot",
+   "variant": "fused30",
+   "grain": "fused",
+   "transform": "none",
+   "D": 1.4640921536795461,
+   "D_over_tau": 1.2113308525216993,
+   "D_A": 1.6822261219816448,
+   "D_B": 1.7011250316951971,
+   "rank_among_refs": 34,
+   "achieved_share": 0.3007197545378946,
+   "target_share": 0.3,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6822261219816448,
+   "gain_vs_best_parent": 0.21813396830209864,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|seg70",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "seg70",
+   "grain": "seg",
+   "transform": "none",
+   "D": 1.46673554687525,
+   "D_over_tau": 1.2135178895365857,
+   "D_A": 1.6078839527609132,
+   "D_B": 1.7011250316951971,
+   "rank_among_refs": 35,
+   "achieved_share": 0.7124422905973102,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6078839527609132,
+   "gain_vs_best_parent": 0.14114840588566313,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "chinese_classical+quechua_huallaga_ot|fused100",
+   "A": "chinese_classical",
+   "B": "quechua_huallaga_ot",
+   "variant": "fused100",
+   "grain": "fused",
+   "transform": "alpha",
+   "D": 1.490667133924612,
+   "D_over_tau": 1.2333179203405524,
+   "D_A": 1.6553335538064677,
+   "D_B": 1.9427969324871148,
+   "rank_among_refs": 36,
+   "achieved_share": 1.0,
+   "target_share": 1.0,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6553335538064677,
+   "gain_vs_best_parent": 0.1646664198818557,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "nahuatl_huasteca_central_ot+quechua_huallaga_ot|word50",
+   "A": "nahuatl_huasteca_central_ot",
+   "B": "quechua_huallaga_ot",
+   "variant": "word50",
+   "grain": "word",
+   "transform": "none",
+   "D": 1.5033599888318798,
+   "D_over_tau": 1.2438194770336295,
+   "D_A": 1.6822261219816448,
+   "D_B": 1.7011250316951971,
+   "rank_among_refs": 36,
+   "achieved_share": 0.5018782439136295,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6822261219816448,
+   "gain_vs_best_parent": 0.17886613314976496,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "nahuatl_huasteca_central_ot+quechua_huallaga_ot|fused50",
+   "A": "nahuatl_huasteca_central_ot",
+   "B": "quechua_huallaga_ot",
+   "variant": "fused50",
+   "grain": "fused",
+   "transform": "none",
+   "D": 1.523684918268785,
+   "D_over_tau": 1.2606355046589222,
+   "D_A": 1.6822261219816448,
+   "D_B": 1.7011250316951971,
+   "rank_among_refs": 38,
+   "achieved_share": 0.5031399650159148,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6822261219816448,
+   "gain_vs_best_parent": 0.15854120371285974,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "nahuatl_huasteca_central_ot+quechua_huallaga_ot|word70",
+   "A": "nahuatl_huasteca_central_ot",
+   "B": "quechua_huallaga_ot",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "alpha",
+   "D": 1.541872784979986,
+   "D_over_tau": 1.2756834126976755,
+   "D_A": 1.671439314010566,
+   "D_B": 1.9427969324871148,
+   "rank_among_refs": 39,
+   "achieved_share": 0.6980758753190147,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.671439314010566,
+   "gain_vs_best_parent": 0.12956652903057986,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "nahuatl_huasteca_central_ot+quechua_huallaga_ot|word50",
+   "A": "nahuatl_huasteca_central_ot",
+   "B": "quechua_huallaga_ot",
+   "variant": "word50",
+   "grain": "word",
+   "transform": "alpha",
+   "D": 1.549243720396738,
+   "D_over_tau": 1.281781827650462,
+   "D_A": 1.671439314010566,
+   "D_B": 1.9427969324871148,
+   "rank_among_refs": 39,
+   "achieved_share": 0.5018782439136295,
+   "target_share": 0.5,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.671439314010566,
+   "gain_vs_best_parent": 0.12219559361382792,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  },
+  {
+   "mix": "nahuatl_huasteca_central_ot+quechua_huallaga_ot|word70",
+   "A": "nahuatl_huasteca_central_ot",
+   "B": "quechua_huallaga_ot",
+   "variant": "word70",
+   "grain": "word",
+   "transform": "none",
+   "D": 1.5649706579851492,
+   "D_over_tau": 1.2947936620958882,
+   "D_A": 1.6822261219816448,
+   "D_B": 1.7011250316951971,
+   "rank_among_refs": 41,
+   "achieved_share": 0.6980758753190147,
+   "target_share": 0.7,
+   "composition_ok": true,
+   "content_token_share": null,
+   "D_best_parent": 1.6822261219816448,
+   "gain_vs_best_parent": 0.11725546399649556,
+   "under_tau": false,
+   "under_tau_15b_line": false,
+   "parents_over_tau": true,
+   "improvement": true
+  }
+ ],
+ "n_improvement": 39,
+ "n_under_tau": 29,
+ "n_under_tau_15b_line": 10,
+ "best_by_transform": {
+  "none": [
+   {
+    "mix": "chinese_classical+quechua_huallaga_ot|fused30",
+    "A": "chinese_classical",
+    "B": "quechua_huallaga_ot",
+    "variant": "fused30",
+    "grain": "fused",
+    "transform": "none",
+    "D": 0.993015846830364,
+    "D_over_tau": 0.8215812982028048,
+    "D_A": 1.6078839527609132,
+    "D_B": 1.7011250316951971,
+    "rank_among_refs": 2,
+    "achieved_share": 0.29911392768044043,
+    "target_share": 0.3,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.6078839527609132,
+    "gain_vs_best_parent": 0.6148681059305492,
+    "under_tau": true,
+    "under_tau_15b_line": true,
+    "parents_over_tau": true,
+    "improvement": true
+   },
+   {
+    "mix": "chinese_classical+nahuatl_huasteca_central_ot|fused30",
+    "A": "chinese_classical",
+    "B": "nahuatl_huasteca_central_ot",
+    "variant": "fused30",
+    "grain": "fused",
+    "transform": "none",
+    "D": 1.026795738299971,
+    "D_over_tau": 0.8495294192477357,
+    "D_A": 1.6078839527609132,
+    "D_B": 1.6822261219816448,
+    "rank_among_refs": 2,
+    "achieved_share": 0.29455452642445445,
+    "target_share": 0.3,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.6078839527609132,
+    "gain_vs_best_parent": 0.5810882144609422,
+    "under_tau": true,
+    "under_tau_15b_line": true,
+    "parents_over_tau": true,
+    "improvement": true
+   },
+   {
+    "mix": "chinese_classical+latin_caesar|fused30",
+    "A": "chinese_classical",
+    "B": "latin_caesar",
+    "variant": "fused30",
+    "grain": "fused",
+    "transform": "none",
+    "D": 1.0778554612346953,
+    "D_over_tau": 0.891774176557991,
+    "D_A": 1.6078839527609132,
+    "D_B": 1.7528490317854544,
+    "rank_among_refs": 3,
+    "achieved_share": 0.3026123361913228,
+    "target_share": 0.3,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.6078839527609132,
+    "gain_vs_best_parent": 0.5300284915262179,
+    "under_tau": true,
+    "under_tau_15b_line": true,
+    "parents_over_tau": true,
+    "improvement": true
+   },
+   {
+    "mix": "chinese_classical+greek_herodotus|fused30",
+    "A": "chinese_classical",
+    "B": "greek_herodotus",
+    "variant": "fused30",
+    "grain": "fused",
+    "transform": "none",
+    "D": 1.120802733084473,
+    "D_over_tau": 0.927307018730888,
+    "D_A": 1.6078839527609132,
+    "D_B": 1.699164874529101,
+    "rank_among_refs": 5,
+    "achieved_share": 0.302411607834141,
+    "target_share": 0.3,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.6078839527609132,
+    "gain_vs_best_parent": 0.48708121967644025,
+    "under_tau": true,
+    "under_tau_15b_line": false,
+    "parents_over_tau": true,
+    "improvement": true
+   },
+   {
+    "mix": "chinese_classical+quechua_huallaga_ot|fused100",
+    "A": "chinese_classical",
+    "B": "quechua_huallaga_ot",
+    "variant": "fused100",
+    "grain": "fused",
+    "transform": "none",
+    "D": 1.1283941420764894,
+    "D_over_tau": 0.9335878446358897,
+    "D_A": 1.6078839527609132,
+    "D_B": 1.7011250316951971,
+    "rank_among_refs": 5,
+    "achieved_share": 1.0,
+    "target_share": 1.0,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.6078839527609132,
+    "gain_vs_best_parent": 0.47948981068442387,
+    "under_tau": true,
+    "under_tau_15b_line": false,
+    "parents_over_tau": true,
+    "improvement": true
+   },
+   {
+    "mix": "chinese_classical+quechua_huallaga_ot|fused50",
+    "A": "chinese_classical",
+    "B": "quechua_huallaga_ot",
+    "variant": "fused50",
+    "grain": "fused",
+    "transform": "none",
+    "D": 1.158004776185169,
+    "D_over_tau": 0.9580864901401575,
+    "D_A": 1.6078839527609132,
+    "D_B": 1.7011250316951971,
+    "rank_among_refs": 5,
+    "achieved_share": 0.5021936741892008,
+    "target_share": 0.5,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.6078839527609132,
+    "gain_vs_best_parent": 0.44987917657574417,
+    "under_tau": true,
+    "under_tau_15b_line": false,
+    "parents_over_tau": true,
+    "improvement": true
+   },
+   {
+    "mix": "chinese_classical+quechua_huallaga_ot|word70",
+    "A": "chinese_classical",
+    "B": "quechua_huallaga_ot",
+    "variant": "word70",
+    "grain": "word",
+    "transform": "none",
+    "D": 1.1598242352833437,
+    "D_over_tau": 0.9595918372830823,
+    "D_A": 1.6078839527609132,
+    "D_B": 1.7011250316951971,
+    "rank_among_refs": 6,
+    "achieved_share": 0.7023771972586241,
+    "target_share": 0.7,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.6078839527609132,
+    "gain_vs_best_parent": 0.44805971747756956,
+    "under_tau": true,
+    "under_tau_15b_line": false,
+    "parents_over_tau": true,
+    "improvement": true
+   },
+   {
+    "mix": "chinese_classical+nahuatl_huasteca_central_ot|word70",
+    "A": "chinese_classical",
+    "B": "nahuatl_huasteca_central_ot",
+    "variant": "word70",
+    "grain": "word",
+    "transform": "none",
+    "D": 1.2301488484954815,
+    "D_over_tau": 1.0177755885322286,
+    "D_A": 1.6078839527609132,
+    "D_B": 1.6822261219816448,
+    "rank_among_refs": 10,
+    "achieved_share": 0.7009434232787544,
+    "target_share": 0.7,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.6078839527609132,
+    "gain_vs_best_parent": 0.3777351042654318,
+    "under_tau": false,
+    "under_tau_15b_line": false,
+    "parents_over_tau": true,
+    "improvement": true
+   }
+  ],
+  "alpha": [
+   {
+    "mix": "latin_caesar+nahuatl_huasteca_central_ot|fused30",
+    "A": "latin_caesar",
+    "B": "nahuatl_huasteca_central_ot",
+    "variant": "fused30",
+    "grain": "fused",
+    "transform": "alpha",
+    "D": 1.0545199929503106,
+    "D_over_tau": 0.8724673503996263,
+    "D_A": 1.046054303571594,
+    "D_B": 1.671439314010566,
+    "rank_among_refs": 3,
+    "achieved_share": 0.2974794253433889,
+    "target_share": 0.3,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.046054303571594,
+    "gain_vs_best_parent": -0.008465689378716723,
+    "under_tau": true,
+    "under_tau_15b_line": true,
+    "parents_over_tau": false,
+    "improvement": false
+   },
+   {
+    "mix": "latin_caesar+nahuatl_axolotl|fused30",
+    "A": "latin_caesar",
+    "B": "nahuatl_axolotl",
+    "variant": "fused30",
+    "grain": "fused",
+    "transform": "alpha",
+    "D": 1.0701764556789166,
+    "D_over_tau": 0.8854208767858264,
+    "D_A": 1.046054303571594,
+    "D_B": 1.5803277970507246,
+    "rank_among_refs": 3,
+    "achieved_share": 0.29848306712929773,
+    "target_share": 0.3,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.046054303571594,
+    "gain_vs_best_parent": -0.024122152107322714,
+    "under_tau": true,
+    "under_tau_15b_line": true,
+    "parents_over_tau": false,
+    "improvement": false
+   },
+   {
+    "mix": "latin_caesar+nahuatl_huasteca_central_ot|word70",
+    "A": "latin_caesar",
+    "B": "nahuatl_huasteca_central_ot",
+    "variant": "word70",
+    "grain": "word",
+    "transform": "alpha",
+    "D": 1.0828719560742521,
+    "D_over_tau": 0.8959246222491309,
+    "D_A": 1.046054303571594,
+    "D_B": 1.671439314010566,
+    "rank_among_refs": 3,
+    "achieved_share": 0.7006853439623778,
+    "target_share": 0.7,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.046054303571594,
+    "gain_vs_best_parent": -0.03681765250265823,
+    "under_tau": true,
+    "under_tau_15b_line": true,
+    "parents_over_tau": false,
+    "improvement": false
+   },
+   {
+    "mix": "latin_caesar+quechua_wikipedia|fused30",
+    "A": "latin_caesar",
+    "B": "quechua_wikipedia",
+    "variant": "fused30",
+    "grain": "fused",
+    "transform": "alpha",
+    "D": 1.109980141622197,
+    "D_over_tau": 0.918352842650137,
+    "D_A": 1.046054303571594,
+    "D_B": 2.0806983260347516,
+    "rank_among_refs": 5,
+    "achieved_share": 0.2994867089152066,
+    "target_share": 0.3,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.046054303571594,
+    "gain_vs_best_parent": -0.06392583805060315,
+    "under_tau": true,
+    "under_tau_15b_line": false,
+    "parents_over_tau": false,
+    "improvement": false
+   },
+   {
+    "mix": "latin_caesar+nahuatl_huasteca_central_ot|word50",
+    "A": "latin_caesar",
+    "B": "nahuatl_huasteca_central_ot",
+    "variant": "word50",
+    "grain": "word",
+    "transform": "alpha",
+    "D": 1.124068726851585,
+    "D_over_tau": 0.9300091703709359,
+    "D_A": 1.046054303571594,
+    "D_B": 1.671439314010566,
+    "rank_among_refs": 5,
+    "achieved_share": 0.4985232128007341,
+    "target_share": 0.5,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.046054303571594,
+    "gain_vs_best_parent": -0.07801442327999109,
+    "under_tau": true,
+    "under_tau_15b_line": false,
+    "parents_over_tau": false,
+    "improvement": false
+   },
+   {
+    "mix": "latin_caesar+nahuatl_axolotl|word70",
+    "A": "latin_caesar",
+    "B": "nahuatl_axolotl",
+    "variant": "word70",
+    "grain": "word",
+    "transform": "alpha",
+    "D": 1.1242033880319704,
+    "D_over_tau": 0.9301205836054293,
+    "D_A": 1.046054303571594,
+    "D_B": 1.5803277970507246,
+    "rank_among_refs": 5,
+    "achieved_share": 0.700627993003183,
+    "target_share": 0.7,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.046054303571594,
+    "gain_vs_best_parent": -0.0781490844603765,
+    "under_tau": true,
+    "under_tau_15b_line": false,
+    "parents_over_tau": false,
+    "improvement": false
+   },
+   {
+    "mix": "latin_caesar+chinese_classical|word70",
+    "A": "latin_caesar",
+    "B": "chinese_classical",
+    "variant": "word70",
+    "grain": "word",
+    "transform": "alpha",
+    "D": 1.1346078768007783,
+    "D_over_tau": 0.9387288383650072,
+    "D_A": 1.046054303571594,
+    "D_B": 1.6553335538064677,
+    "rank_among_refs": 5,
+    "achieved_share": 0.7001405098500273,
+    "target_share": 0.7,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.046054303571594,
+    "gain_vs_best_parent": -0.08855357322918445,
+    "under_tau": true,
+    "under_tau_15b_line": false,
+    "parents_over_tau": false,
+    "improvement": false
+   },
+   {
+    "mix": "latin_caesar+quechua_wikipedia|word70",
+    "A": "latin_caesar",
+    "B": "quechua_wikipedia",
+    "variant": "word70",
+    "grain": "word",
+    "transform": "alpha",
+    "D": 1.1587977840060253,
+    "D_over_tau": 0.9587425928569707,
+    "D_A": 1.046054303571594,
+    "D_B": 2.0806983260347516,
+    "rank_among_refs": 6,
+    "achieved_share": 0.7062197115246752,
+    "target_share": 0.7,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.046054303571594,
+    "gain_vs_best_parent": -0.11274348043443139,
+    "under_tau": true,
+    "under_tau_15b_line": false,
+    "parents_over_tau": false,
+    "improvement": false
+   }
+  ],
+  "mark_edge": [
+   {
+    "mix": "chinese_classical+quechua_huallaga_ot|fused30",
+    "A": "chinese_classical",
+    "B": "quechua_huallaga_ot",
+    "variant": "fused30",
+    "grain": "fused",
+    "transform": "mark_edge",
+    "D": 0.953992410847752,
+    "D_over_tau": 0.7892948797158647,
+    "D_A": 1.0865104284268239,
+    "D_B": 1.580020807870206,
+    "rank_among_refs": 2,
+    "achieved_share": 0.29911392768044043,
+    "target_share": 0.3,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.0865104284268239,
+    "gain_vs_best_parent": 0.1325180175790719,
+    "under_tau": true,
+    "under_tau_15b_line": true,
+    "parents_over_tau": false,
+    "improvement": true
+   },
+   {
+    "mix": "chinese_classical+nahuatl_huasteca_central_ot|fused30",
+    "A": "chinese_classical",
+    "B": "nahuatl_huasteca_central_ot",
+    "variant": "fused30",
+    "grain": "fused",
+    "transform": "mark_edge",
+    "D": 0.9595676799244707,
+    "D_over_tau": 0.7939076326950857,
+    "D_A": 1.0865104284268239,
+    "D_B": 1.1755952817520294,
+    "rank_among_refs": 2,
+    "achieved_share": 0.29455452642445445,
+    "target_share": 0.3,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.0865104284268239,
+    "gain_vs_best_parent": 0.1269427485023532,
+    "under_tau": true,
+    "under_tau_15b_line": true,
+    "parents_over_tau": false,
+    "improvement": true
+   },
+   {
+    "mix": "chinese_classical+latin_caesar|fused30",
+    "A": "chinese_classical",
+    "B": "latin_caesar",
+    "variant": "fused30",
+    "grain": "fused",
+    "transform": "mark_edge",
+    "D": 1.0319379554560477,
+    "D_over_tau": 0.8537838825175973,
+    "D_A": 1.0865104284268239,
+    "D_B": 1.6906163597381194,
+    "rank_among_refs": 2,
+    "achieved_share": 0.3026123361913228,
+    "target_share": 0.3,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.0865104284268239,
+    "gain_vs_best_parent": 0.054572472970776165,
+    "under_tau": true,
+    "under_tau_15b_line": true,
+    "parents_over_tau": false,
+    "improvement": false
+   },
+   {
+    "mix": "chinese_classical+greek_herodotus|fused30",
+    "A": "chinese_classical",
+    "B": "greek_herodotus",
+    "variant": "fused30",
+    "grain": "fused",
+    "transform": "mark_edge",
+    "D": 1.0735883312603738,
+    "D_over_tau": 0.8882437251607717,
+    "D_A": 1.0865104284268239,
+    "D_B": 1.5702292158093005,
+    "rank_among_refs": 3,
+    "achieved_share": 0.302411607834141,
+    "target_share": 0.3,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.0865104284268239,
+    "gain_vs_best_parent": 0.012922097166450097,
+    "under_tau": true,
+    "under_tau_15b_line": true,
+    "parents_over_tau": false,
+    "improvement": false
+   },
+   {
+    "mix": "chinese_classical+nahuatl_huasteca_central_ot|word70",
+    "A": "chinese_classical",
+    "B": "nahuatl_huasteca_central_ot",
+    "variant": "word70",
+    "grain": "word",
+    "transform": "mark_edge",
+    "D": 1.1197754073723138,
+    "D_over_tau": 0.9264570508326245,
+    "D_A": 1.0865104284268239,
+    "D_B": 1.1755952817520294,
+    "rank_among_refs": 5,
+    "achieved_share": 0.7009434232787544,
+    "target_share": 0.7,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.0865104284268239,
+    "gain_vs_best_parent": -0.033264978945489965,
+    "under_tau": true,
+    "under_tau_15b_line": false,
+    "parents_over_tau": false,
+    "improvement": false
+   },
+   {
+    "mix": "chinese_classical+nahuatl_huasteca_central_ot|seg70",
+    "A": "chinese_classical",
+    "B": "nahuatl_huasteca_central_ot",
+    "variant": "seg70",
+    "grain": "seg",
+    "transform": "mark_edge",
+    "D": 1.1329042455735843,
+    "D_over_tau": 0.9373193225352603,
+    "D_A": 1.0865104284268239,
+    "D_B": 1.1755952817520294,
+    "rank_among_refs": 5,
+    "achieved_share": 0.6897886617153672,
+    "target_share": 0.7,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.0865104284268239,
+    "gain_vs_best_parent": -0.046393817146760385,
+    "under_tau": true,
+    "under_tau_15b_line": false,
+    "parents_over_tau": false,
+    "improvement": false
+   },
+   {
+    "mix": "chinese_classical+quechua_huallaga_ot|seg70",
+    "A": "chinese_classical",
+    "B": "quechua_huallaga_ot",
+    "variant": "seg70",
+    "grain": "seg",
+    "transform": "mark_edge",
+    "D": 1.1437284988105774,
+    "D_over_tau": 0.9462748735014513,
+    "D_A": 1.0865104284268239,
+    "D_B": 1.580020807870206,
+    "rank_among_refs": 5,
+    "achieved_share": 0.7124422905973102,
+    "target_share": 0.7,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.0865104284268239,
+    "gain_vs_best_parent": -0.05721807038375348,
+    "under_tau": true,
+    "under_tau_15b_line": false,
+    "parents_over_tau": false,
+    "improvement": false
+   },
+   {
+    "mix": "chinese_classical+quechua_huallaga_ot|word70",
+    "A": "chinese_classical",
+    "B": "quechua_huallaga_ot",
+    "variant": "word70",
+    "grain": "word",
+    "transform": "mark_edge",
+    "D": 1.158787889466489,
+    "D_over_tau": 0.9587344065136577,
+    "D_A": 1.0865104284268239,
+    "D_B": 1.580020807870206,
+    "rank_among_refs": 6,
+    "achieved_share": 0.7023771972586241,
+    "target_share": 0.7,
+    "composition_ok": true,
+    "content_token_share": null,
+    "D_best_parent": 1.0865104284268239,
+    "gain_vs_best_parent": -0.07227746103966504,
+    "under_tau": true,
+    "under_tau_15b_line": false,
+    "parents_over_tau": false,
+    "improvement": false
+   }
+  ]
+ },
+ "parents": {
+  "none": {
+   "chinese_classical": 1.6078839527609132,
+   "greek_herodotus": 1.699164874529101,
+   "italian_prose": 1.7818081515698208,
+   "latin_bede": 1.8498853330970835,
+   "latin_caesar": 1.7528490317854544,
+   "nahuatl_axolotl": 1.7405526511246299,
+   "nahuatl_huasteca_central_ot": 1.6822261219816448,
+   "quechua_huallaga_ot": 1.7011250316951971,
+   "quechua_wikipedia": 2.3848539197937697
+  },
+  "alpha": {
+   "chinese_classical": 1.6553335538064677,
+   "greek_herodotus": 1.220749283391622,
+   "italian_prose": 1.383795865974692,
+   "latin_bede": 0.927986283095817,
+   "latin_caesar": 1.046054303571594,
+   "nahuatl_axolotl": 1.5803277970507246,
+   "nahuatl_huasteca_central_ot": 1.671439314010566,
+   "quechua_huallaga_ot": 1.9427969324871148,
+   "quechua_wikipedia": 2.0806983260347516
+  },
+  "mark_edge": {
+   "chinese_classical": 1.0865104284268239,
+   "greek_herodotus": 1.5702292158093005,
+   "italian_prose": 1.351890448744344,
+   "latin_bede": 1.888647138969077,
+   "latin_caesar": 1.6906163597381194,
+   "nahuatl_axolotl": 1.697567962227244,
+   "nahuatl_huasteca_central_ot": 1.1755952817520294,
+   "quechua_huallaga_ot": 1.580020807870206,
+   "quechua_wikipedia": 2.021492905702476
+  }
+ },
+ "parent_pair_distance": {
+  "latin_caesar+nahuatl_axolotl": 0.744359891471262,
+  "greek_herodotus+nahuatl_axolotl": 0.676842555390923,
+  "italian_prose+nahuatl_axolotl": 0.9387455243286245,
+  "latin_caesar+quechua_wikipedia": 1.2138328265426768,
+  "latin_caesar+greek_herodotus": 0.38335966175582914,
+  "chinese_classical+latin_caesar": 2.4842273279082523,
+  "latin_caesar+nahuatl_huasteca_central_ot": 1.266081258015892,
+  "latin_caesar+quechua_huallaga_ot": 1.00943054333664,
+  "greek_herodotus+nahuatl_huasteca_central_ot": 1.3301662687877085,
+  "greek_herodotus+quechua_huallaga_ot": 1.1038036511555358,
+  "chinese_classical+greek_herodotus": 2.566030102784455,
+  "chinese_classical+nahuatl_huasteca_central_ot": 2.0342194484761897,
+  "chinese_classical+quechua_huallaga_ot": 2.3384981594423455,
+  "nahuatl_huasteca_central_ot+quechua_huallaga_ot": 0.8233457927997879,
+  "nahuatl_axolotl+latin_caesar": 0.744359891471262,
+  "nahuatl_axolotl+greek_herodotus": 0.676842555390923,
+  "quechua_huallaga_ot+latin_caesar": 1.00943054333664,
+  "latin_caesar+chinese_classical": 2.4842273279082523
+ },
+ "reference_best": {
+  "pairs_under_tau": [
+   [
+    "latin_bede+alpha",
+    0.927986283095817
+   ],
+   [
+    "latin_caesar+alpha",
+    1.046054303571594
+   ],
+   [
+    "chinese_classical+mark_edge",
+    1.0865104284268239
+   ],
+   [
+    "ticuna_nt+mark_edge",
+    1.0876677465173175
+   ],
+   [
+    "secoya_nt+mark_edge",
+    1.1583046935676369
+   ],
+   [
+    "tsafiki_nt+mark_edge",
+    1.1656532130406674
+   ],
+   [
+    "nahuatl_huasteca_central_ot+mark_edge",
+    1.1755952817520294
+   ],
+   [
+    "shipibo_conibo_nt+mark_edge",
+    1.1831471717737392
+   ]
+  ],
+  "best_untransformed": [
+   [
+    "chinese_classical",
+    1.6078839527609132
+   ],
+   [
+    "nahuatl_huasteca_central_ot",
+    1.6822261219816448
+   ],
+   [
+    "greek_herodotus",
+    1.699164874529101
+   ],
+   [
+    "quechua_huallaga_ot",
+    1.7011250316951971
+   ],
+   [
+    "nahuatl_axolotl",
+    1.7405526511246299
+   ],
+   [
+    "latin_caesar",
+    1.7528490317854544
+   ],
+   [
+    "quechua_south_bolivian_nt",
+    1.7736141571250266
+   ],
+   [
+    "italian_prose",
+    1.7818081515698208
+   ]
+  ]
+ },
+ "grain": {
+  "none": {
+   "50": {
+    "seg": {
+     "mean": 1.9078735739265702,
+     "median": 1.941740979600744,
+     "n": 14
+    },
+    "word": {
+     "mean": 1.7112693852599998,
+     "median": 1.7279222501273912,
+     "n": 14,
+     "paired_diff_vs_seg_median": -0.16429475072376698,
+     "n_lower_than_seg": 14,
+     "n_pairs": 14,
+     "grain_effect_called": true
+    },
+    "matrix": {
+     "mean": 1.8482820928248072,
+     "median": 1.7968232229749008,
+     "n": 14,
+     "paired_diff_vs_seg_median": -0.05106612349755135,
+     "n_lower_than_seg": 9,
+     "n_pairs": 14,
+     "grain_effect_called": false
+    },
+    "fused": {
+     "mean": 1.8326698310968872,
+     "median": 2.023643124937995,
+     "n": 14,
+     "paired_diff_vs_seg_median": 0.02918209739409794,
+     "n_lower_than_seg": 7,
+     "n_pairs": 14,
+     "grain_effect_called": false
+    }
+   },
+   "70/30": {
+    "seg": {
+     "mean": 1.8190562089723767,
+     "median": 1.9223588382618733,
+     "n": 14
+    },
+    "word": {
+     "mean": 1.6651473291714567,
+     "median": 1.8028498433319582,
+     "n": 14,
+     "paired_diff_vs_seg_median": -0.13480623741502828,
+     "n_lower_than_seg": 14,
+     "n_pairs": 14,
+     "grain_effect_called": true
+    },
+    "matrix": {
+     "mean": 1.8831318301659439,
+     "median": 1.8668573256210452,
+     "n": 14,
+     "paired_diff_vs_seg_median": 0.03516766063311494,
+     "n_lower_than_seg": 5,
+     "n_pairs": 14,
+     "grain_effect_called": false
+    },
+    "fused": {
+     "mean": 1.6706022160356757,
+     "median": 1.9205665736810364,
+     "n": 14,
+     "paired_diff_vs_seg_median": -0.034441693603647794,
+     "n_lower_than_seg": 10,
+     "n_pairs": 14,
+     "grain_effect_called": false
+    }
+   },
+   "fused100_mean": 1.9205665415692688,
+   "mean_parent_D": 1.6793420118789864,
+   "mean_both_parents_D": 1.7273635362088118
+  },
+  "alpha": {
+   "50": {
+    "seg": {
+     "mean": 1.6160034071755285,
+     "median": 1.5901415499666185,
+     "n": 14
+    },
+    "word": {
+     "mean": 1.3594992750773742,
+     "median": 1.360694947541225,
+     "n": 14,
+     "paired_diff_vs_seg_median": -0.2609048595703021,
+     "n_lower_than_seg": 14,
+     "n_pairs": 14,
+     "grain_effect_called": true
+    },
+    "matrix": {
+     "mean": 1.5828824935243844,
+     "median": 1.5543649028064521,
+     "n": 14,
+     "paired_diff_vs_seg_median": -0.03928590786719688,
+     "n_lower_than_seg": 9,
+     "n_pairs": 14,
+     "grain_effect_called": false
+    },
+    "fused": {
+     "mean": 1.4303806245082764,
+     "median": 1.4308879352830695,
+     "n": 14,
+     "paired_diff_vs_seg_median": -0.1885497720512752,
+     "n_lower_than_seg": 13,
+     "n_pairs": 14,
+     "grain_effect_called": true
+    }
+   },
+   "70/30": {
+    "seg": {
+     "mean": 1.5127694012573758,
+     "median": 1.519693743312103,
+     "n": 14
+    },
+    "word": {
+     "mean": 1.3172646739252916,
+     "median": 1.314067515162248,
+     "n": 14,
+     "paired_diff_vs_seg_median": -0.19613870119464583,
+     "n_lower_than_seg": 14,
+     "n_pairs": 14,
+     "grain_effect_called": true
+    },
+    "matrix": {
+     "mean": 1.5287145842028174,
+     "median": 1.5448823841232096,
+     "n": 14,
+     "paired_diff_vs_seg_median": -0.017199267955632758,
+     "n_lower_than_seg": 8,
+     "n_pairs": 14,
+     "grain_effect_called": false
+    },
+    "fused": {
+     "mean": 1.2794477930722243,
+     "median": 1.293450405747846,
+     "n": 14,
+     "paired_diff_vs_seg_median": -0.22255863826320965,
+     "n_lower_than_seg": 14,
+     "n_pairs": 14,
+     "grain_effect_called": true
+    }
+   },
+   "fused100_mean": 1.6023090368246398,
+   "mean_parent_D": 1.251801803042446,
+   "mean_both_parents_D": 1.4879938936702104
+  },
+  "mark_edge": {
+   "50": {
+    "seg": {
+     "mean": 1.7315169747704164,
+     "median": 1.738283736625591,
+     "n": 14
+    },
+    "word": {
+     "mean": 1.746696980196081,
+     "median": 1.7532684086635313,
+     "n": 14,
+     "paired_diff_vs_seg_median": 0.014238605342458466,
+     "n_lower_than_seg": 3,
+     "n_pairs": 14,
+     "grain_effect_called": false
+    },
+    "matrix": {
+     "mean": 1.70086545243519,
+     "median": 1.6947435156037094,
+     "n": 14,
+     "paired_diff_vs_seg_median": -0.044584922638817415,
+     "n_lower_than_seg": 10,
+     "n_pairs": 14,
+     "grain_effect_called": false
+    },
+    "fused": {
+     "mean": 1.9327820483456235,
+     "median": 2.1325228213409066,
+     "n": 14,
+     "paired_diff_vs_seg_median": 0.23521618078142048,
+     "n_lower_than_seg": 3,
+     "n_pairs": 14,
+     "grain_effect_called": true
+    }
+   },
+   "70/30": {
+    "seg": {
+     "mean": 1.6347569581255235,
+     "median": 1.7196095296468965,
+     "n": 14
+    },
+    "word": {
+     "mean": 1.6469349871141385,
+     "median": 1.7288047494250076,
+     "n": 14,
+     "paired_diff_vs_seg_median": 0.011939319878953691,
+     "n_lower_than_seg": 2,
+     "n_pairs": 14,
+     "grain_effect_called": false
+    },
+    "matrix": {
+     "mean": 1.6994977435034688,
+     "median": 1.7692487464666202,
+     "n": 14,
+     "paired_diff_vs_seg_median": 0.007086268603080592,
+     "n_lower_than_seg": 6,
+     "n_pairs": 14,
+     "grain_effect_called": false
+    },
+    "fused": {
+     "mean": 1.704407551941527,
+     "median": 1.9976928847910829,
+     "n": 14,
+     "paired_diff_vs_seg_median": 0.11469802295551634,
+     "n_lower_than_seg": 4,
+     "n_pairs": 14,
+     "grain_effect_called": false
+    }
+   },
+   "fused100_mean": 2.0832755823832705,
+   "mean_parent_D": 1.349761370177291,
+   "mean_both_parents_D": 1.4939084839571433
+  }
+ },
+ "share_effect": {
+  "none": {
+   "seg": 0.08881736495419275,
+   "word": 0.04612205608854355,
+   "matrix": -0.03484973734113677,
+   "fused": 0.16206761506121123
+  },
+  "alpha": {
+   "seg": 0.10323400591815275,
+   "word": 0.042234601152082885,
+   "matrix": 0.054167909321566975,
+   "fused": 0.15093283143605232
+  },
+  "mark_edge": {
+   "seg": 0.09676001664489295,
+   "word": 0.09976199308194235,
+   "matrix": 0.0013677089317216198,
+   "fused": 0.2283744964040963
+  }
+ },
+ "role_reversal": {
+  "nahuatl_axolotl+latin_caesar|seg70|none": {
+   "as_listed": 1.9617384627548582,
+   "reversed": 1.95874579449323
+  },
+  "nahuatl_axolotl+latin_caesar|seg70|alpha": {
+   "as_listed": 1.46812486309895,
+   "reversed": 1.2106203727110094
+  },
+  "nahuatl_axolotl+latin_caesar|seg70|mark_edge": {
+   "as_listed": 1.9485368799164522,
+   "reversed": 1.9601254932683754
+  },
+  "nahuatl_axolotl+latin_caesar|word70|none": {
+   "as_listed": 1.9223442576122078,
+   "reversed": 1.9248921791207034
+  },
+  "nahuatl_axolotl+latin_caesar|word70|alpha": {
+   "as_listed": 1.3616766230871609,
+   "reversed": 1.1242033880319704
+  },
+  "nahuatl_axolotl+latin_caesar|word70|mark_edge": {
+   "as_listed": 1.9693554451395394,
+   "reversed": 1.9740526370562645
+  },
+  "nahuatl_axolotl+latin_caesar|matrix30|none": {
+   "as_listed": 1.9827526466579264,
+   "reversed": 2.01982772306096
+  },
+  "nahuatl_axolotl+latin_caesar|matrix30|alpha": {
+   "as_listed": 1.4266626310061847,
+   "reversed": 1.2875781488483202
+  },
+  "nahuatl_axolotl+latin_caesar|matrix30|mark_edge": {
+   "as_listed": 1.8592469024787777,
+   "reversed": 1.9360363868378776
+  },
+  "nahuatl_axolotl+latin_caesar|matrix50|none": {
+   "as_listed": 1.9463016592670819,
+   "reversed": 2.010356952816201
+  },
+  "nahuatl_axolotl+latin_caesar|matrix50|alpha": {
+   "as_listed": 1.2772994314324406,
+   "reversed": 1.4301142534929316
+  },
+  "nahuatl_axolotl+latin_caesar|matrix50|mark_edge": {
+   "as_listed": 1.77364248277237,
+   "reversed": 1.9505466264741607
+  },
+  "nahuatl_axolotl+latin_caesar|fused30|none": {
+   "as_listed": 2.0081820818036387,
+   "reversed": 2.011907460061703
+  },
+  "nahuatl_axolotl+latin_caesar|fused30|alpha": {
+   "as_listed": 1.5197030147858572,
+   "reversed": 1.0701764556789166
+  },
+  "nahuatl_axolotl+latin_caesar|fused30|mark_edge": {
+   "as_listed": 2.115206835510801,
+   "reversed": 2.114313169866265
+  },
+  "nahuatl_axolotl+latin_caesar|fused50|none": {
+   "as_listed": 2.144111526804426,
+   "reversed": 2.184609629997761
+  },
+  "nahuatl_axolotl+latin_caesar|fused50|alpha": {
+   "as_listed": 1.5722225427836924,
+   "reversed": 1.2133396689654732
+  },
+  "nahuatl_axolotl+latin_caesar|fused50|mark_edge": {
+   "as_listed": 2.292760159139006,
+   "reversed": 2.3212562988003547
+  },
+  "nahuatl_axolotl+latin_caesar|fused100|none": {
+   "as_listed": 2.2731556927102536,
+   "reversed": 2.3697569003419803
+  },
+  "nahuatl_axolotl+latin_caesar|fused100|alpha": {
+   "as_listed": 1.6633578987695279,
+   "reversed": 1.4658986142351622
+  },
+  "nahuatl_axolotl+latin_caesar|fused100|mark_edge": {
+   "as_listed": 2.4454462612329584,
+   "reversed": 2.5072068797964797
+  },
+  "nahuatl_axolotl+greek_herodotus|seg70|none": {
+   "as_listed": 1.9630450588520976,
+   "reversed": 1.9601647176498058
+  },
+  "nahuatl_axolotl+greek_herodotus|seg70|alpha": {
+   "as_listed": 1.6206192145349454,
+   "reversed": 1.5504503797329854
+  },
+  "nahuatl_axolotl+greek_herodotus|seg70|mark_edge": {
+   "as_listed": 1.9817015179674726,
+   "reversed": 1.9504944164651472
+  },
+  "nahuatl_axolotl+greek_herodotus|word70|none": {
+   "as_listed": 1.9146460891389654,
+   "reversed": 1.9317381573837693
+  },
+  "nahuatl_axolotl+greek_herodotus|word70|alpha": {
+   "as_listed": 1.5266600880221075,
+   "reversed": 1.4648372489804047
+  },
+  "nahuatl_axolotl+greek_herodotus|word70|mark_edge": {
+   "as_listed": 1.9921677982215154,
+   "reversed": 1.9635161790006423
+  },
+  "nahuatl_axolotl+greek_herodotus|matrix30|none": {
+   "as_listed": 2.0117488368438172,
+   "reversed": 1.972890677763823
+  },
+  "nahuatl_axolotl+greek_herodotus|matrix30|alpha": {
+   "as_listed": 1.657296542280931,
+   "reversed": 1.5329497154836547
+  },
+  "nahuatl_axolotl+greek_herodotus|matrix30|mark_edge": {
+   "as_listed": 1.923809616023774,
+   "reversed": 1.8882380884801977
+  },
+  "nahuatl_axolotl+greek_herodotus|matrix50|none": {
+   "as_listed": 1.9486296011030213,
+   "reversed": 1.852855336287039
+  },
+  "nahuatl_axolotl+greek_herodotus|matrix50|alpha": {
+   "as_listed": 1.5554756940472234,
+   "reversed": 1.5156185565776428
+  },
+  "nahuatl_axolotl+greek_herodotus|matrix50|mark_edge": {
+   "as_listed": 1.8732845381270393,
+   "reversed": 1.8565007669350502
+  },
+  "nahuatl_axolotl+greek_herodotus|fused30|none": {
+   "as_listed": 1.983779751860744,
+   "reversed": 2.0185367254523627
+  },
+  "nahuatl_axolotl+greek_herodotus|fused30|alpha": {
+   "as_listed": 1.6640329343318432,
+   "reversed": 1.4196516001014463
+  },
+  "nahuatl_axolotl+greek_herodotus|fused30|mark_edge": {
+   "as_listed": 2.116473322836232,
+   "reversed": 2.0654560046333366
+  },
+  "nahuatl_axolotl+greek_herodotus|fused50|none": {
+   "as_listed": 2.1555729360275566,
+   "reversed": 2.161331247608499
+  },
+  "nahuatl_axolotl+greek_herodotus|fused50|alpha": {
+   "as_listed": 1.8065676377248796,
+   "reversed": 1.5953560647419085
+  },
+  "nahuatl_axolotl+greek_herodotus|fused50|mark_edge": {
+   "as_listed": 2.310417560995692,
+   "reversed": 2.272611889898705
+  },
+  "nahuatl_axolotl+greek_herodotus|fused100|none": {
+   "as_listed": 2.291406521947036,
+   "reversed": 2.1670478071968073
+  },
+  "nahuatl_axolotl+greek_herodotus|fused100|alpha": {
+   "as_listed": 1.930847639478727,
+   "reversed": 1.713146248337287
+  },
+  "nahuatl_axolotl+greek_herodotus|fused100|mark_edge": {
+   "as_listed": 2.4965370068402835,
+   "reversed": 2.4007807681971385
+  },
+  "quechua_huallaga_ot+latin_caesar|seg70|none": {
+   "as_listed": 1.8093037013765183,
+   "reversed": 1.928702818104192
+  },
+  "quechua_huallaga_ot+latin_caesar|seg70|alpha": {
+   "as_listed": 1.7126052912077714,
+   "reversed": 1.392921907232953
+  },
+  "quechua_huallaga_ot+latin_caesar|seg70|mark_edge": {
+   "as_listed": 1.8241322581484303,
+   "reversed": 1.882742834346703
+  },
+  "quechua_huallaga_ot+latin_caesar|word70|none": {
+   "as_listed": 1.6717367520945714,
+   "reversed": 1.833514672567675
+  },
+  "quechua_huallaga_ot+latin_caesar|word70|alpha": {
+   "as_listed": 1.5544991147311953,
+   "reversed": 1.2327746715562669
+  },
+  "quechua_huallaga_ot+latin_caesar|word70|mark_edge": {
+   "as_listed": 1.825488145005108,
+   "reversed": 1.8937260159603988
+  },
+  "quechua_huallaga_ot+latin_caesar|matrix30|none": {
+   "as_listed": 1.881435817549491,
+   "reversed": 1.9418146180996465
+  },
+  "quechua_huallaga_ot+latin_caesar|matrix30|alpha": {
+   "as_listed": 1.733212676128661,
+   "reversed": 1.3652224894404899
+  },
+  "quechua_huallaga_ot+latin_caesar|matrix30|mark_edge": {
+   "as_listed": 1.7535203977968483,
+   "reversed": 1.8858230283200015
+  },
+  "quechua_huallaga_ot+latin_caesar|matrix50|none": {
+   "as_listed": 1.9700096715074085,
+   "reversed": 1.8469732240954235
+  },
+  "quechua_huallaga_ot+latin_caesar|matrix50|alpha": {
+   "as_listed": 1.6104543062341738,
+   "reversed": 1.5391545498531212
+  },
+  "quechua_huallaga_ot+latin_caesar|matrix50|mark_edge": {
+   "as_listed": 1.7776366087925366,
+   "reversed": 1.8583300999649668
+  },
+  "quechua_huallaga_ot+latin_caesar|fused30|none": {
+   "as_listed": 1.801919176171766,
+   "reversed": 1.9504303549294546
+  },
+  "quechua_huallaga_ot+latin_caesar|fused30|alpha": {
+   "as_listed": 1.6960490784107944,
+   "reversed": 1.167362691996457
+  },
+  "quechua_huallaga_ot+latin_caesar|fused30|mark_edge": {
+   "as_listed": 2.0357973836124903,
+   "reversed": 2.0902783281652306
+  },
+  "quechua_huallaga_ot+latin_caesar|fused50|none": {
+   "as_listed": 2.0295335245259545,
+   "reversed": 2.055596392316262
+  },
+  "quechua_huallaga_ot+latin_caesar|fused50|alpha": {
+   "as_listed": 1.707767499312726,
+   "reversed": 1.3771404212334395
+  },
+  "quechua_huallaga_ot+latin_caesar|fused50|mark_edge": {
+   "as_listed": 2.2983102617419187,
+   "reversed": 2.2697429566798433
+  },
+  "quechua_huallaga_ot+latin_caesar|fused100|none": {
+   "as_listed": 2.302604511482283,
+   "reversed": 2.12000704795285
+  },
+  "quechua_huallaga_ot+latin_caesar|fused100|alpha": {
+   "as_listed": 1.7734218178923316,
+   "reversed": 1.770510961781298
+  },
+  "quechua_huallaga_ot+latin_caesar|fused100|mark_edge": {
+   "as_listed": 2.5407096334844623,
+   "reversed": 2.4022688896327407
+  },
+  "latin_caesar+chinese_classical|seg70|none": {
+   "as_listed": 1.8966570746983415,
+   "reversed": 1.4117373331456895
+  },
+  "latin_caesar+chinese_classical|seg70|alpha": {
+   "as_listed": 1.404151166246623,
+   "reversed": 1.4889371068912205
+  },
+  "latin_caesar+chinese_classical|seg70|mark_edge": {
+   "as_listed": 1.6988858446815875,
+   "reversed": 1.1591006871000775
+  },
+  "latin_caesar+chinese_classical|word70|none": {
+   "as_listed": 1.750391251753876,
+   "reversed": 1.2458770576987461
+  },
+  "latin_caesar+chinese_classical|word70|alpha": {
+   "as_listed": 1.1346078768007783,
+   "reversed": 1.283953565916999
+  },
+  "latin_caesar+chinese_classical|word70|mark_edge": {
+   "as_listed": 1.728210320602358,
+   "reversed": 1.2054758889582313
+  },
+  "latin_caesar+chinese_classical|matrix30|none": {
+   "as_listed": 1.8831226230700413,
+   "reversed": 1.708413699246865
+  },
+  "latin_caesar+chinese_classical|matrix30|alpha": {
+   "as_listed": 1.373771961289424,
+   "reversed": 1.6384647523008076
+  },
+  "latin_caesar+chinese_classical|matrix30|mark_edge": {
+   "as_listed": 1.757280493718348,
+   "reversed": 1.3931107927234294
+  },
+  "latin_caesar+chinese_classical|matrix50|none": {
+   "as_listed": 1.8327132127505597,
+   "reversed": 1.7417473372006784
+  },
+  "latin_caesar+chinese_classical|matrix50|alpha": {
+   "as_listed": 1.6865570365634,
+   "reversed": 1.6238601036920395
+  },
+  "latin_caesar+chinese_classical|matrix50|mark_edge": {
+   "as_listed": 1.5616649961310027,
+   "reversed": 1.4393816759735338
+  },
+  "latin_caesar+chinese_classical|fused30|none": {
+   "as_listed": 1.9801680231453977,
+   "reversed": 1.0778554612346953
+  },
+  "latin_caesar+chinese_classical|fused30|alpha": {
+   "as_listed": 1.213217903302776,
+   "reversed": 1.3140556127184118
+  },
+  "latin_caesar+chinese_classical|fused30|mark_edge": {
+   "as_listed": 2.150089364445873,
+   "reversed": 1.0319379554560477
+  },
+  "latin_caesar+chinese_classical|fused50|none": {
+   "as_listed": 2.1143129607110613,
+   "reversed": 1.3537093626974406
+  },
+  "latin_caesar+chinese_classical|fused50|alpha": {
+   "as_listed": 1.4463563335692677,
+   "reversed": 1.4587862886090563
+  },
+  "latin_caesar+chinese_classical|fused50|mark_edge": {
+   "as_listed": 2.3103231242486806,
+   "reversed": 1.4034095184307267
+  },
+  "latin_caesar+chinese_classical|fused100|none": {
+   "as_listed": 2.0548582697359445,
+   "reversed": 1.5647974864641554
+  },
+  "latin_caesar+chinese_classical|fused100|alpha": {
+   "as_listed": 1.6320170363659645,
+   "reversed": 1.5294763399161606
+  },
+  "latin_caesar+chinese_classical|fused100|mark_edge": {
+   "as_listed": 2.292709004790474,
+   "reversed": 1.6374440630429206
+  }
+ },
+ "feature_shift_abs_gap_mix_minus_mean_parents_by_grain": {
+  "fused": {
+   "h1": 0.7901557462504668,
+   "h2": 1.1552577424685124,
+   "h3": 1.2350110060456185,
+   "h2_order": 0.5743308855071,
+   "h3_order": 0.521525031555758,
+   "wl_mean": -0.19902287468596208,
+   "wl_sd": -0.40101354400274364,
+   "rigid_lift": -0.8258374576321436,
+   "pre_lift": 0.6474601215051682,
+   "suf_lift": 1.1298057433461601,
+   "nwce_ratio": -1.0379244999666402,
+   "mi1_excess": -0.44054141562778415,
+   "mi2_excess": -0.44860048120423707,
+   "mi35_excess": -0.21470524786990644,
+   "rep2_lift": -1.3931971938623247,
+   "rep3_lift": -0.7762902834108198,
+   "ttr": 1.670284784764669,
+   "hapax": -0.09952538710909245
+  },
+  "word": {
+   "h1": 1.5051134910043755,
+   "h2": 0.9720922743634197,
+   "h3": 0.6066554080822328,
+   "h2_order": 0.32965410384446875,
+   "h3_order": -0.048087864957956666,
+   "wl_mean": -0.1478478851172224,
+   "wl_sd": 0.0013533559579485543,
+   "rigid_lift": -0.6083543838644279,
+   "pre_lift": 0.6102313275955683,
+   "suf_lift": 1.1530407229168278,
+   "nwce_ratio": -1.0051313923581233,
+   "mi1_excess": -0.538001202943788,
+   "mi2_excess": -0.44176042194812914,
+   "mi35_excess": -0.23744230025824764,
+   "rep2_lift": -1.1623932355686826,
+   "rep3_lift": -0.7275764244554803,
+   "ttr": -0.07060482994837061,
+   "hapax": -0.5120809848478364
+  },
+  "seg": {
+   "h1": 1.5177251955277404,
+   "h2": 0.669281245654922,
+   "h3": 0.2641783360077384,
+   "h2_order": 0.27547849816307324,
+   "h3_order": -0.09346827967624648,
+   "wl_mean": -0.16212480944178115,
+   "wl_sd": -0.009424690938876067,
+   "rigid_lift": -0.6806087140025724,
+   "pre_lift": 0.6313693640172527,
+   "suf_lift": 1.1543919364925013,
+   "nwce_ratio": 0.20757422457809202,
+   "mi1_excess": -0.2083200277213175,
+   "mi2_excess": 0.11102346055703292,
+   "mi35_excess": 0.318026726166751,
+   "rep2_lift": 0.412029884351017,
+   "rep3_lift": -0.1416215560741872,
+   "ttr": -0.06564780117109699,
+   "hapax": -0.530978910702134
+  },
+  "matrix": {
+   "h1": 1.4844141163991518,
+   "h2": 0.8324676896234321,
+   "h3": 0.21600313710951236,
+   "h2_order": 0.14067491672590007,
+   "h3_order": -0.1476721248851547,
+   "wl_mean": -0.03020631769061646,
+   "wl_sd": 0.3471125380218692,
+   "rigid_lift": -0.7120676521166778,
+   "pre_lift": 0.40051704086302914,
+   "suf_lift": 1.0692975508336964,
+   "nwce_ratio": -0.20960204767986237,
+   "mi1_excess": -0.08361617044454311,
+   "mi2_excess": -0.09748464560374519,
+   "mi35_excess": -0.06599326640781185,
+   "rep2_lift": -0.15600084525289676,
+   "rep3_lift": -0.02970952795075299,
+   "ttr": -0.03335105485796468,
+   "hapax": 0.5243159053021896
+  }
+ },
+ "feature_families_by_grain": {
+  "fused": {
+   "F1 glyph entropy level (raw)": 1.0601414982548658,
+   "F2 glyph ordering constraint (vs glyph shuffle)": 0.547927958531429,
+   "F3 word length": -0.30001820934435286,
+   "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.3171428024063949,
+   "F5 next-word conditional entropy (ratio to within-page shuffle)": -1.0379244999666402,
+   "F6 top-50 word MI decay (excess over within-page shuffle)": -0.36794904823397595,
+   "F7 repeated n-grams (lift over within-page shuffle)": -1.0847437386365724,
+   "F9 vocabulary at equal size (raw)": 0.7853796988277882
+  },
+  "word": {
+   "F1 glyph entropy level (raw)": 1.0279537244833428,
+   "F2 glyph ordering constraint (vs glyph shuffle)": 0.14078311944325606,
+   "F3 word length": -0.07324726457963693,
+   "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.3849725555493227,
+   "F5 next-word conditional entropy (ratio to within-page shuffle)": -1.0051313923581233,
+   "F6 top-50 word MI decay (excess over within-page shuffle)": -0.4057346417167216,
+   "F7 repeated n-grams (lift over within-page shuffle)": -0.9449848300120814,
+   "F9 vocabulary at equal size (raw)": -0.2913429073981035
+  },
+  "seg": {
+   "F1 glyph entropy level (raw)": 0.8170615923968002,
+   "F2 glyph ordering constraint (vs glyph shuffle)": 0.09100510924341337,
+   "F3 word length": -0.08577475019032861,
+   "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.3683841955023939,
+   "F5 next-word conditional entropy (ratio to within-page shuffle)": 0.20757422457809202,
+   "F6 top-50 word MI decay (excess over within-page shuffle)": 0.0735767196674888,
+   "F7 repeated n-grams (lift over within-page shuffle)": 0.1352041641384149,
+   "F9 vocabulary at equal size (raw)": -0.2983133559366155
+  },
+  "matrix": {
+   "F1 glyph entropy level (raw)": 0.844294981044032,
+   "F2 glyph ordering constraint (vs glyph shuffle)": -0.003498604079627307,
+   "F3 word length": 0.15845311016562638,
+   "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.2525823131933493,
+   "F5 next-word conditional entropy (ratio to within-page shuffle)": -0.20960204767986237,
+   "F6 top-50 word MI decay (excess over within-page shuffle)": -0.08236469415203339,
+   "F7 repeated n-grams (lift over within-page shuffle)": -0.09285518660182487,
+   "F9 vocabulary at equal size (raw)": 0.24548242522211247
+  }
+ },
+ "feature_families_by_grain_transform": {
+  "none": {
+   "fused": {
+    "F1 glyph entropy level (raw)": 1.0601414982548663,
+    "F2 glyph ordering constraint (vs glyph shuffle)": 0.5479279585314288,
+    "F3 word length": -0.3000182093443528,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.31714280240639503,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": -1.03792449996664,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": -0.36794904823397595,
+    "F7 repeated n-grams (lift over within-page shuffle)": -1.0847437386365724,
+    "F9 vocabulary at equal size (raw)": 0.7853796988277877
+   },
+   "word": {
+    "F1 glyph entropy level (raw)": 1.0279537244833425,
+    "F2 glyph ordering constraint (vs glyph shuffle)": 0.14078311944325608,
+    "F3 word length": -0.07324726457963693,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.3849725555493228,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": -1.0051313923581238,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": -0.4057346417167216,
+    "F7 repeated n-grams (lift over within-page shuffle)": -0.9449848300120813,
+    "F9 vocabulary at equal size (raw)": -0.29134290739810353
+   },
+   "seg": {
+    "F1 glyph entropy level (raw)": 0.8170615923968001,
+    "F2 glyph ordering constraint (vs glyph shuffle)": 0.09100510924341335,
+    "F3 word length": -0.08577475019032862,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.3683841955023937,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": 0.20757422457809208,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": 0.07357671966748881,
+    "F7 repeated n-grams (lift over within-page shuffle)": 0.13520416413841493,
+    "F9 vocabulary at equal size (raw)": -0.29831335593661557
+   },
+   "matrix": {
+    "F1 glyph entropy level (raw)": 0.8442949810440321,
+    "F2 glyph ordering constraint (vs glyph shuffle)": -0.0034986040796273024,
+    "F3 word length": 0.15845311016562635,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.2525823131933493,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": -0.20960204767986243,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": -0.0823646941520334,
+    "F7 repeated n-grams (lift over within-page shuffle)": -0.09285518660182485,
+    "F9 vocabulary at equal size (raw)": 0.24548242522211247
+   }
+  },
+  "alpha": {
+   "fused": {
+    "F1 glyph entropy level (raw)": 0.9406390270595841,
+    "F2 glyph ordering constraint (vs glyph shuffle)": 0.3206862445854356,
+    "F3 word length": -0.3000182093443528,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": -0.10732171682977787,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": -1.0196514590420938,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": -0.37086366118687236,
+    "F7 repeated n-grams (lift over within-page shuffle)": -1.0783034766194204,
+    "F9 vocabulary at equal size (raw)": 0.6121795592367802
+   },
+   "word": {
+    "F1 glyph entropy level (raw)": 0.9230667220745457,
+    "F2 glyph ordering constraint (vs glyph shuffle)": -0.08269474740014479,
+    "F3 word length": -0.07324726457963693,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": -0.0766638650475589,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": -0.9905362077366151,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": -0.40502199102457453,
+    "F7 repeated n-grams (lift over within-page shuffle)": -0.941461671156617,
+    "F9 vocabulary at equal size (raw)": -0.2825484147634539
+   },
+   "seg": {
+    "F1 glyph entropy level (raw)": 0.7864284273787208,
+    "F2 glyph ordering constraint (vs glyph shuffle)": -0.03668616605761945,
+    "F3 word length": -0.08577475019032862,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": -0.10638958578679539,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": 0.2103994676082781,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": 0.07320357932059865,
+    "F7 repeated n-grams (lift over within-page shuffle)": 0.13822422599489229,
+    "F9 vocabulary at equal size (raw)": -0.28626258227984214
+   },
+   "matrix": {
+    "F1 glyph entropy level (raw)": 0.6494512902303424,
+    "F2 glyph ordering constraint (vs glyph shuffle)": -0.12090858652794169,
+    "F3 word length": 0.15845311016562638,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": -0.1353142682875109,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": -0.20308418785203575,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": -0.08297146751859284,
+    "F7 repeated n-grams (lift over within-page shuffle)": -0.09155356345944045,
+    "F9 vocabulary at equal size (raw)": 0.2579034233123114
+   }
+  },
+  "mark_edge": {
+   "fused": {
+    "F1 glyph entropy level (raw)": 0.9704317795467012,
+    "F2 glyph ordering constraint (vs glyph shuffle)": 0.3152696931586195,
+    "F3 word length": -0.3104912548886763,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.3759549816416452,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": 0.2288290178378943,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": 0.0383019910631997,
+    "F7 repeated n-grams (lift over within-page shuffle)": 0.15380249468677556,
+    "F9 vocabulary at equal size (raw)": 1.311481225551961
+   },
+   "word": {
+    "F1 glyph entropy level (raw)": 0.9343617679064329,
+    "F2 glyph ordering constraint (vs glyph shuffle)": -0.033444714777154966,
+    "F3 word length": -0.025369582004726332,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.527945977459479,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": 0.12311752214462199,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": 0.022699653462514395,
+    "F7 repeated n-grams (lift over within-page shuffle)": 0.03597442729224044,
+    "F9 vocabulary at equal size (raw)": -0.016340553500919355
+   },
+   "seg": {
+    "F1 glyph entropy level (raw)": 0.8289629101715525,
+    "F2 glyph ordering constraint (vs glyph shuffle)": 0.007772412951717408,
+    "F3 word length": -0.032510969992892096,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.5372419711675929,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": -0.053091593232224774,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": 0.016549312595911737,
+    "F7 repeated n-grams (lift over within-page shuffle)": 0.028495836600434726,
+    "F9 vocabulary at equal size (raw)": -0.056384821794097637
+   },
+   "matrix": {
+    "F1 glyph entropy level (raw)": 0.7516681151626854,
+    "F2 glyph ordering constraint (vs glyph shuffle)": -0.12296542504048934,
+    "F3 word length": 0.20159993147528768,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.45426785957816684,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": -0.06454255815978753,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": -0.006165345270246742,
+    "F7 repeated n-grams (lift over within-page shuffle)": -0.02182517687421276,
+    "F9 vocabulary at equal size (raw)": -0.03129709707337422
+   }
+  }
+ },
+ "top_mix_feature_gaps": {
+  "chinese_classical+quechua_huallaga_ot|fused30|mark_edge": {
+   "h1": 2.058987042584785,
+   "h2": 2.0647042915236606,
+   "h3": 1.3035306273845317,
+   "h2_order": 0.8173489647862309,
+   "h3_order": -0.09513966266931205,
+   "wl_mean": 0.44407093421253596,
+   "wl_sd": -0.12135402524389588,
+   "rigid_lift": -0.46391268485630544,
+   "pre_lift": -1.5259495726086265,
+   "suf_lift": -2.3442215087486535,
+   "nwce_ratio": 0.33947350306554874,
+   "mi1_excess": -0.23612621096940944,
+   "mi2_excess": -0.038861920396570694,
+   "mi35_excess": -0.056498026265031726,
+   "rep2_lift": -0.3250133867560837,
+   "rep3_lift": -0.0685810234628389,
+   "ttr": 0.938890738005988,
+   "hapax": -0.49945463250149
+  },
+  "chinese_classical+nahuatl_huasteca_central_ot|fused30|mark_edge": {
+   "h1": 1.9023907211023863,
+   "h2": 2.1086376655247636,
+   "h3": 1.4749797596738268,
+   "h2_order": 0.9859425022890312,
+   "h3_order": 0.17738943232580032,
+   "wl_mean": 0.34427064312305,
+   "wl_sd": -0.16694973052704767,
+   "rigid_lift": -0.5989622415068439,
+   "pre_lift": -1.5778232779563388,
+   "suf_lift": -2.2577287005380033,
+   "nwce_ratio": 0.34164583341282195,
+   "mi1_excess": -0.22840124512833557,
+   "mi2_excess": -0.03495215037756965,
+   "mi35_excess": -0.06408231441367768,
+   "rep2_lift": -0.3003802053205822,
+   "rep3_lift": -0.06636123218166189,
+   "ttr": 0.7124963746779691,
+   "hapax": -0.7641342827003598
+  },
+  "chinese_classical+quechua_huallaga_ot|fused30|none": {
+   "h1": 1.4853210444154865,
+   "h2": 2.021970208465759,
+   "h3": 1.1554827374711252,
+   "h2_order": 1.3965474163420282,
+   "h3_order": 0.29537533481095146,
+   "wl_mean": -0.04591325287446838,
+   "wl_sd": -0.3035466322236952,
+   "rigid_lift": 0.7588699502647386,
+   "pre_lift": -0.9167294419691993,
+   "suf_lift": -2.7112566882769573,
+   "nwce_ratio": -0.2014608922557522,
+   "mi1_excess": 0.09601771547271158,
+   "mi2_excess": 0.14626711320190183,
+   "mi35_excess": 0.0839314784566081,
+   "rep2_lift": 0.45807210169661206,
+   "rep3_lift": 0.22937640712264784,
+   "ttr": -0.6152759724079788,
+   "hapax": -1.4024669109630188
+  },
+  "chinese_classical+nahuatl_huasteca_central_ot|fused30|none": {
+   "h1": 1.3095564134874411,
+   "h2": 2.0729978885778966,
+   "h3": 1.333786467904924,
+   "h2_order": 1.601166468058455,
+   "h3_order": 0.6094095624003579,
+   "wl_mean": -0.1457135439639537,
+   "wl_sd": -0.3550460458164487,
+   "rigid_lift": 0.7195388476428777,
+   "pre_lift": -0.8655370356213906,
+   "suf_lift": -2.61165922134307,
+   "nwce_ratio": -0.21643847053468032,
+   "mi1_excess": 0.08426027092093416,
+   "mi2_excess": 0.17249180186659155,
+   "mi35_excess": 0.08301900356151337,
+   "rep2_lift": 0.5466632529779374,
+   "rep3_lift": 0.27427763165395597,
+   "ttr": -0.7879611624539753,
+   "hapax": -1.4431938256917958
+  },
+  "chinese_classical+latin_caesar|fused30|mark_edge": {
+   "h1": 2.1358763849556577,
+   "h2": 2.22156643752926,
+   "h3": 1.5970194091675411,
+   "h2_order": 0.9374582272361963,
+   "h3_order": 0.17854667323157716,
+   "wl_mean": 0.3002277843408093,
+   "wl_sd": -0.2080666308105416,
+   "rigid_lift": -0.4111619461719059,
+   "pre_lift": -1.9482375904959157,
+   "suf_lift": -2.4385877642174623,
+   "nwce_ratio": 0.33360282304298366,
+   "mi1_excess": -0.2353309352147984,
+   "mi2_excess": -0.050180999932660085,
+   "mi35_excess": -0.05696502383181421,
+   "rep2_lift": -0.28865736866709873,
+   "rep3_lift": -0.06424053872553742,
+   "ttr": 0.9018382070709217,
+   "hapax": -0.43661560758232726
+  },
+  "latin_caesar+nahuatl_huasteca_central_ot|fused30|alpha": {
+   "h1": 0.07944351086401903,
+   "h2": 0.9266379697213019,
+   "h3": 1.24635863685231,
+   "h2_order": 0.6898415648430883,
+   "h3_order": 0.56195548593675,
+   "wl_mean": 1.3178206123068876,
+   "wl_sd": 1.7735855361967316,
+   "rigid_lift": -2.33115219501351,
+   "pre_lift": 1.1350862365133672,
+   "suf_lift": -1.627194103729816,
+   "nwce_ratio": -0.21857039864392128,
+   "mi1_excess": -0.1164538923498671,
+   "mi2_excess": -0.014573820803619896,
+   "mi35_excess": -0.042560787827070276,
+   "rep2_lift": 0.3131808855521939,
+   "rep3_lift": -0.003592669793379955,
+   "ttr": 2.0045759167347246,
+   "hapax": 0.19154570773457122
+  }
+ },
+ "voynich_vs_parents_gap_mean": {
+  "none": {
+   "h1": 0.21648714254246426,
+   "h2": 1.973968828725213,
+   "h3": 1.2695917072514402,
+   "h2_order": 2.282256318790527,
+   "h3_order": 0.8138345333755514,
+   "wl_mean": 1.1476519390364883,
+   "wl_sd": 1.795895240559667,
+   "rigid_lift": -3.1861681722802864,
+   "pre_lift": -1.5989792235526294,
+   "suf_lift": -2.448914801125,
+   "nwce_ratio": -1.5099922578869922,
+   "mi1_excess": 0.6635292207420901,
+   "mi2_excess": 0.5913079616811248,
+   "mi35_excess": 0.3617448049215743,
+   "rep2_lift": 1.8281621424040415,
+   "rep3_lift": 0.8938537501866421,
+   "ttr": 0.2856179805616413,
+   "hapax": -0.8535815880561288
+  },
+  "alpha": {
+   "h1": 0.2164871425424636,
+   "h2": 0.8229044004329489,
+   "h3": 0.6237677187946711,
+   "h2_order": 0.5807598976761876,
+   "h3_order": 0.026044986439691345,
+   "wl_mean": 1.1476519390364883,
+   "wl_sd": 1.795895240559667,
+   "rigid_lift": -2.003309909886098,
+   "pre_lift": 1.9658398201860794,
+   "suf_lift": -3.0187998854808478,
+   "nwce_ratio": -1.471590750218692,
+   "mi1_excess": 0.6668458049877314,
+   "mi2_excess": 0.5960105053831349,
+   "mi35_excess": 0.3585718120555842,
+   "rep2_lift": 1.8021756753519762,
+   "rep3_lift": 0.8943261164860592,
+   "ttr": 0.2039966560451501,
+   "hapax": -0.9434049893985228
+  },
+  "mark_edge": {
+   "h1": 0.9426379267493409,
+   "h2": 2.3651465012775343,
+   "h3": 1.5530448498232703,
+   "h2_order": 2.0327665507960173,
+   "h3_order": 0.5179757814611565,
+   "wl_mean": 1.6376361261234922,
+   "wl_sd": 1.89094260229017,
+   "rigid_lift": -2.155147215487751,
+   "pre_lift": -1.9858072719920505,
+   "suf_lift": -2.303972702564715,
+   "nwce_ratio": -0.10776378197963499,
+   "mi1_excess": -0.07143106160890934,
+   "mi2_excess": 0.0658925728561285,
+   "mi35_excess": 0.0010464086959705576,
+   "rep2_lift": 0.2713829676776019,
+   "rep3_lift": -0.008897706694526192,
+   "ttr": 1.883862472424356,
+   "hapax": 0.015124856864779958
+  }
+ },
+ "bootstrap_selected": [
+  [
+   "chinese_classical+quechua_huallaga_ot|fused30",
+   "mark_edge",
+   0.953992410847752
+  ],
+  [
+   "chinese_classical+nahuatl_huasteca_central_ot|fused30",
+   "mark_edge",
+   0.9595676799244707
+  ],
+  [
+   "chinese_classical+quechua_huallaga_ot|fused30",
+   "none",
+   0.993015846830364
+  ],
+  [
+   "chinese_classical+nahuatl_huasteca_central_ot|fused30",
+   "none",
+   1.026795738299971
+  ],
+  [
+   "chinese_classical+latin_caesar|fused30",
+   "mark_edge",
+   1.0319379554560477
+  ],
+  [
+   "latin_caesar+nahuatl_huasteca_central_ot|fused30",
+   "alpha",
+   1.0545199929503106
+  ],
+  [
+   "latin_caesar+nahuatl_axolotl|fused30",
+   "alpha",
+   1.0701764556789166
+  ],
+  [
+   "chinese_classical+greek_herodotus|fused30",
+   "mark_edge",
+   1.0735883312603738
+  ]
+ ]
+}

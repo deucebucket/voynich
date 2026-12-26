@@ -1,0 +1,24 @@
+name: Replication report
+description: Report the outcome of re-running a round (reproduce.py) or an independent re-implementation
+title: "[Replication] R"
+labels: ["replication"]
+body:
+  - type: input
+    id: round
+    attributes: {label: Round, description: "Round key as in rounds/INDEX.md, e.g. 171 or 160c"}
+    validations: {required: true}
+  - type: dropdown
+    id: kind
+    attributes: {label: Kind, options: ["reproduce.py re-run", "independent re-implementation"]}
+    validations: {required: true}
+  - type: textarea
+    id: verdict
+    attributes: {label: Verdict table, description: "Paste the table printed by reproduce.py (or your own comparison).", render: markdown}
+    validations: {required: true}
+  - type: textarea
+    id: env
+    attributes: {label: Environment, description: "OS, CPU, Python version, numpy version, commit of this repository."}
+    validations: {required: true}
+  - type: textarea
+    id: diffs
+    attributes: {label: Differences, description: "Any DIFF/ERROR lines and what you think causes them."}

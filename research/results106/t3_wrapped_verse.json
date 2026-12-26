@@ -1,0 +1,1235 @@
+{
+ "prereg": "scripts106/PREREG106_COUPLING_STRUCTURE.md T3",
+ "info": {
+  "voynich_mean_line_len": 43.605327,
+  "voynich_mean_word_len": 4.252923,
+  "widths": {
+   "tang": {
+    "text_mean_word_len": 4.133979,
+    "W": 42.385798
+   },
+   "kieu": {
+    "text_mean_word_len": 4.089648,
+    "W": 41.931266
+   },
+   "dante": {
+    "text_mean_word_len": 3.932049,
+    "W": 40.315403
+   },
+   "hymns": {
+    "text_mean_word_len": 5.636683,
+    "W": 57.793057
+   },
+   "bede": {
+    "text_mean_word_len": 6.085367,
+    "W": 62.393424
+   },
+   "pliny": {
+    "text_mean_word_len": 5.802793,
+    "W": 59.496188
+   }
+  },
+  "words_per_line": {
+   "tang:U": 5.562243,
+   "tang:W1": 7.826871,
+   "tang:W2": 7.49544,
+   "kieu:U": 7.0,
+   "kieu:W1": 7.817714,
+   "kieu:W2": 7.04329,
+   "dante:U": 7.215738,
+   "dante:W1": 8.254641,
+   "dante:W2": 7.240282,
+   "hymns:U": 4.761472,
+   "hymns:W1": 7.22045,
+   "hymns:W2": 7.569149,
+   "bede:U": 8.445871,
+   "bede:W1": 8.480905,
+   "bede:W2": 7.7985,
+   "pliny:U": 5.877482,
+   "pliny:W1": 7.94792,
+   "pliny:W2": 7.66951
+  }
+ },
+ "results": {
+  "tang:U": {
+   "n_lines": 4137,
+   "class": {
+    "class": "LAG-STRUCTURED",
+    "periodic_pass": [
+     "RHY:NM",
+     "RHY:PER_2",
+     "RHY:PER_4"
+    ],
+    "adjacent_pass": [
+     "LEX:L1",
+     "LEN:L1"
+    ],
+    "n_periodic_tests": 24,
+    "n_adjacent_tests": 6
+   },
+   "max_per_z": 22.375249,
+   "max_per_stat": "RHY:PER_2",
+   "label": "DETECTED",
+   "LEN_used": true,
+   "stats": {
+    "LEX": {
+     "L1": 4.43,
+     "L2": -0.82,
+     "NM": -3.4,
+     "PER_2": -0.75,
+     "PER_3": 0.56,
+     "PER_4": -1.28
+    },
+    "ED1": {
+     "L1": -0.26,
+     "L2": 0.56,
+     "NM": 0.57,
+     "PER_2": -0.06,
+     "PER_3": 0.97,
+     "PER_4": -0.92
+    },
+    "GLY": {
+     "L1": 2.79,
+     "L2": 0.55,
+     "NM": -1.56,
+     "PER_2": -0.88,
+     "PER_3": -0.27,
+     "PER_4": -0.71
+    },
+    "RHY": {
+     "L1": -0.32,
+     "L2": 28.1,
+     "NM": 19.73,
+     "PER_2": 22.38,
+     "PER_3": -5.55,
+     "PER_4": 10.7
+    },
+    "FST": {
+     "L1": 1.67,
+     "L2": 1.07,
+     "NM": -0.25,
+     "PER_2": 0.48,
+     "PER_3": -0.75,
+     "PER_4": -0.02
+    },
+    "LEN": {
+     "L1": 43.37,
+     "L2": 29.73,
+     "NM": -5.8,
+     "PER_2": -3.05,
+     "PER_3": -2.39,
+     "PER_4": -3.15
+    }
+   }
+  },
+  "tang:W1": {
+   "n_lines": 2940,
+   "class": {
+    "class": "ADJACENT",
+    "periodic_pass": [],
+    "adjacent_pass": [
+     "ED1:L1"
+    ],
+    "n_periodic_tests": 20,
+    "n_adjacent_tests": 5
+   },
+   "max_per_z": 2.287745,
+   "max_per_stat": "LEX:PER_4",
+   "label": "WEAK",
+   "LEN_used": false,
+   "stats": {
+    "LEX": {
+     "L1": 0.74,
+     "L2": -0.1,
+     "NM": -0.53,
+     "PER_2": 1.42,
+     "PER_3": 0.67,
+     "PER_4": 2.29
+    },
+    "ED1": {
+     "L1": 3.15,
+     "L2": 0.74,
+     "NM": -1.45,
+     "PER_2": -1.55,
+     "PER_3": -0.14,
+     "PER_4": -2.51
+    },
+    "GLY": {
+     "L1": 2.07,
+     "L2": 2.49,
+     "NM": 0.47,
+     "PER_2": 2.08,
+     "PER_3": -1.6,
+     "PER_4": -0.89
+    },
+    "RHY": {
+     "L1": 2.46,
+     "L2": -0.01,
+     "NM": -1.54,
+     "PER_2": -1.35,
+     "PER_3": 0.11,
+     "PER_4": -1.23
+    },
+    "FST": {
+     "L1": 0.22,
+     "L2": -0.02,
+     "NM": -0.15,
+     "PER_2": 1.08,
+     "PER_3": 0.5,
+     "PER_4": 0.93
+    },
+    "LEN": {
+     "L1": 27.27,
+     "L2": 16.18,
+     "NM": -4.11,
+     "PER_2": -2.13,
+     "PER_3": -2.43,
+     "PER_4": -0.8
+    }
+   }
+  },
+  "tang:W2": {
+   "n_lines": 3070,
+   "class": {
+    "class": "FLAT",
+    "periodic_pass": [],
+    "adjacent_pass": [],
+    "n_periodic_tests": 24,
+    "n_adjacent_tests": 6
+   },
+   "max_per_z": 2.278848,
+   "max_per_stat": "LEN:PER_2",
+   "label": "WEAK",
+   "LEN_used": true,
+   "stats": {
+    "LEX": {
+     "L1": -0.15,
+     "L2": -2.38,
+     "NM": -1.58,
+     "PER_2": -0.36,
+     "PER_3": 0.64,
+     "PER_4": -1.69
+    },
+    "ED1": {
+     "L1": 1.36,
+     "L2": 0.59,
+     "NM": -0.4,
+     "PER_2": -1.46,
+     "PER_3": -0.24,
+     "PER_4": 0.01
+    },
+    "GLY": {
+     "L1": 0.04,
+     "L2": 0.11,
+     "NM": 0.06,
+     "PER_2": 1.79,
+     "PER_3": 1.55,
+     "PER_4": 1.23
+    },
+    "RHY": {
+     "L1": -0.22,
+     "L2": 0.74,
+     "NM": 0.71,
+     "PER_2": -1.41,
+     "PER_3": 1.23,
+     "PER_4": -0.34
+    },
+    "FST": {
+     "L1": -1.82,
+     "L2": -0.22,
+     "NM": 1.07,
+     "PER_2": 0.8,
+     "PER_3": -0.52,
+     "PER_4": -0.86
+    },
+    "LEN": {
+     "L1": 1.5,
+     "L2": -0.87,
+     "NM": -1.61,
+     "PER_2": 2.28,
+     "PER_3": 1.34,
+     "PER_4": 1.26
+    }
+   }
+  },
+  "kieu:U": {
+   "n_lines": 3254,
+   "class": {
+    "class": "LAG-STRUCTURED",
+    "periodic_pass": [
+     "LEN:NM",
+     "LEN:PER_2"
+    ],
+    "adjacent_pass": [
+     "LEX:L1",
+     "RHY:L1",
+     "FST:L1"
+    ],
+    "n_periodic_tests": 12,
+    "n_adjacent_tests": 6
+   },
+   "max_per_z": 64.325398,
+   "max_per_stat": "LEN:NM",
+   "label": "DETECTED",
+   "LEN_used": true,
+   "stats": {
+    "LEX": {
+     "L1": 4.87,
+     "L2": 2.34,
+     "NM": -1.42,
+     "PER_2": -0.49
+    },
+    "ED1": {
+     "L1": -0.79,
+     "L2": 1.07,
+     "NM": 1.23,
+     "PER_2": 1.67
+    },
+    "GLY": {
+     "L1": -0.89,
+     "L2": 0.24,
+     "NM": 0.69,
+     "PER_2": 0.95
+    },
+    "RHY": {
+     "L1": 25.02,
+     "L2": -6.38,
+     "NM": -19.8,
+     "PER_2": -2.33
+    },
+    "FST": {
+     "L1": 3.44,
+     "L2": -0.22,
+     "NM": -2.11,
+     "PER_2": -1.34
+    },
+    "LEN": {
+     "L1": -46.15,
+     "L2": 45.94,
+     "NM": 64.33,
+     "PER_2": 62.12
+    }
+   }
+  },
+  "kieu:W1": {
+   "n_lines": 2913,
+   "class": {
+    "class": "ADJACENT",
+    "periodic_pass": [],
+    "adjacent_pass": [
+     "LEX:L1",
+     "ED1:L1",
+     "GLY:L1"
+    ],
+    "n_periodic_tests": 20,
+    "n_adjacent_tests": 5
+   },
+   "max_per_z": 1.078134,
+   "max_per_stat": "RHY:PER_2",
+   "label": "BLIND",
+   "LEN_used": false,
+   "stats": {
+    "LEX": {
+     "L1": 5.3,
+     "L2": 3.68,
+     "NM": -1.19,
+     "PER_2": -0.09,
+     "PER_3": -2.2,
+     "PER_4": -0.57
+    },
+    "ED1": {
+     "L1": 8.12,
+     "L2": -0.84,
+     "NM": -5.86,
+     "PER_2": -3.89,
+     "PER_3": -0.51,
+     "PER_4": -1.1
+    },
+    "GLY": {
+     "L1": 11.6,
+     "L2": 2.0,
+     "NM": -5.23,
+     "PER_2": -1.65,
+     "PER_3": -1.12,
+     "PER_4": -1.75
+    },
+    "RHY": {
+     "L1": 1.78,
+     "L2": 1.24,
+     "NM": -0.21,
+     "PER_2": 1.08,
+     "PER_3": 0.12,
+     "PER_4": -0.72
+    },
+    "FST": {
+     "L1": 1.42,
+     "L2": 1.47,
+     "NM": 0.13,
+     "PER_2": -0.31,
+     "PER_3": -0.21,
+     "PER_4": -1.84
+    },
+    "LEN": {
+     "L1": 27.34,
+     "L2": 16.27,
+     "NM": -4.15,
+     "PER_2": -2.13,
+     "PER_3": -2.44,
+     "PER_4": -0.77
+    }
+   }
+  },
+  "kieu:W2": {
+   "n_lines": 3234,
+   "class": {
+    "class": "ADJACENT",
+    "periodic_pass": [],
+    "adjacent_pass": [
+     "LEX:L1",
+     "ED1:L1",
+     "GLY:L1"
+    ],
+    "n_periodic_tests": 12,
+    "n_adjacent_tests": 6
+   },
+   "max_per_z": 0.938585,
+   "max_per_stat": "FST:NM",
+   "label": "BLIND",
+   "LEN_used": true,
+   "stats": {
+    "LEX": {
+     "L1": 8.43,
+     "L2": -0.7,
+     "NM": -6.08,
+     "PER_2": -3.8
+    },
+    "ED1": {
+     "L1": 14.08,
+     "L2": 1.59,
+     "NM": -8.39,
+     "PER_2": -3.33
+    },
+    "GLY": {
+     "L1": 11.84,
+     "L2": 1.18,
+     "NM": -6.58,
+     "PER_2": -0.99
+    },
+    "RHY": {
+     "L1": 1.56,
+     "L2": -0.71,
+     "NM": -1.37,
+     "PER_2": 0.94
+    },
+    "FST": {
+     "L1": 0.17,
+     "L2": 1.47,
+     "NM": 0.94,
+     "PER_2": 0.5
+    },
+    "LEN": {
+     "L1": 1.8,
+     "L2": -0.13,
+     "NM": -1.17,
+     "PER_2": 0.35
+    }
+   }
+  },
+  "dante:U": {
+   "n_lines": 4130,
+   "class": {
+    "class": "LAG-STRUCTURED",
+    "periodic_pass": [
+     "RHY:NM",
+     "RHY:PER_2"
+    ],
+    "adjacent_pass": [
+     "LEX:L1"
+    ],
+    "n_periodic_tests": 12,
+    "n_adjacent_tests": 6
+   },
+   "max_per_z": 85.464524,
+   "max_per_stat": "RHY:NM",
+   "label": "DETECTED",
+   "LEN_used": true,
+   "stats": {
+    "LEX": {
+     "L1": 4.23,
+     "L2": 5.13,
+     "NM": 1.06,
+     "PER_2": 0.97
+    },
+    "ED1": {
+     "L1": 2.22,
+     "L2": 0.5,
+     "NM": -0.96,
+     "PER_2": -1.2
+    },
+    "GLY": {
+     "L1": 1.83,
+     "L2": 4.75,
+     "NM": 2.23,
+     "PER_2": 1.58
+    },
+    "RHY": {
+     "L1": -17.84,
+     "L2": 98.03,
+     "NM": 85.46,
+     "PER_2": 83.88
+    },
+    "FST": {
+     "L1": -3.78,
+     "L2": -1.48,
+     "NM": 1.32,
+     "PER_2": -0.25
+    },
+    "LEN": {
+     "L1": 1.66,
+     "L2": 1.81,
+     "NM": 0.4,
+     "PER_2": -0.63
+    }
+   }
+  },
+  "dante:W1": {
+   "n_lines": 3609,
+   "class": {
+    "class": "ADJACENT",
+    "periodic_pass": [],
+    "adjacent_pass": [
+     "LEX:L1",
+     "ED1:L1",
+     "GLY:L1"
+    ],
+    "n_periodic_tests": 20,
+    "n_adjacent_tests": 5
+   },
+   "max_per_z": 1.756918,
+   "max_per_stat": "FST:NM",
+   "label": "BLIND",
+   "LEN_used": false,
+   "stats": {
+    "LEX": {
+     "L1": 5.26,
+     "L2": 1.96,
+     "NM": -1.93,
+     "PER_2": 0.23,
+     "PER_3": -2.04,
+     "PER_4": 0.99
+    },
+    "ED1": {
+     "L1": 6.17,
+     "L2": 1.99,
+     "NM": -2.28,
+     "PER_2": -0.54,
+     "PER_3": 0.18,
+     "PER_4": -2.08
+    },
+    "GLY": {
+     "L1": 6.57,
+     "L2": 5.23,
+     "NM": -0.47,
+     "PER_2": -0.91,
+     "PER_3": -1.17,
+     "PER_4": -2.76
+    },
+    "RHY": {
+     "L1": 0.58,
+     "L2": 0.46,
+     "NM": -0.0,
+     "PER_2": 0.96,
+     "PER_3": -0.33,
+     "PER_4": -0.32
+    },
+    "FST": {
+     "L1": -1.53,
+     "L2": 1.14,
+     "NM": 1.76,
+     "PER_2": 0.1,
+     "PER_3": 0.6,
+     "PER_4": -1.0
+    },
+    "LEN": {
+     "L1": 25.9,
+     "L2": 15.5,
+     "NM": -3.7,
+     "PER_2": -1.7,
+     "PER_3": -2.35,
+     "PER_4": -0.55
+    }
+   }
+  },
+  "dante:W2": {
+   "n_lines": 4116,
+   "class": {
+    "class": "LAG-STRUCTURED",
+    "periodic_pass": [
+     "ED1:NM",
+     "ED1:PER_2",
+     "GLY:NM",
+     "GLY:PER_2",
+     "RHY:NM",
+     "RHY:PER_2"
+    ],
+    "adjacent_pass": [
+     "LEX:L1"
+    ],
+    "n_periodic_tests": 12,
+    "n_adjacent_tests": 6
+   },
+   "max_per_z": 11.440826,
+   "max_per_stat": "RHY:PER_2",
+   "label": "DETECTED",
+   "LEN_used": true,
+   "stats": {
+    "LEX": {
+     "L1": 4.4,
+     "L2": 4.88,
+     "NM": 0.48,
+     "PER_2": 1.87
+    },
+    "ED1": {
+     "L1": -0.32,
+     "L2": 8.91,
+     "NM": 6.65,
+     "PER_2": 5.49
+    },
+    "GLY": {
+     "L1": -0.96,
+     "L2": 11.97,
+     "NM": 9.46,
+     "PER_2": 7.24
+    },
+    "RHY": {
+     "L1": -0.25,
+     "L2": 7.5,
+     "NM": 5.59,
+     "PER_2": 11.44
+    },
+    "FST": {
+     "L1": 0.77,
+     "L2": -0.19,
+     "NM": -0.65,
+     "PER_2": 0.12
+    },
+    "LEN": {
+     "L1": 2.72,
+     "L2": 2.94,
+     "NM": 0.37,
+     "PER_2": -0.33
+    }
+   }
+  },
+  "hymns:U": {
+   "n_lines": 2092,
+   "class": {
+    "class": "ADJACENT",
+    "periodic_pass": [],
+    "adjacent_pass": [
+     "LEX:L1",
+     "RHY:L1",
+     "FST:L1",
+     "LEN:L1"
+    ],
+    "n_periodic_tests": 24,
+    "n_adjacent_tests": 6
+   },
+   "max_per_z": 3.033138,
+   "max_per_stat": "GLY:NM",
+   "label": "WEAK",
+   "LEN_used": true,
+   "stats": {
+    "LEX": {
+     "L1": 9.86,
+     "L2": 9.33,
+     "NM": -0.1,
+     "PER_2": -0.21,
+     "PER_3": -2.47,
+     "PER_4": -0.73
+    },
+    "ED1": {
+     "L1": 1.44,
+     "L2": 1.21,
+     "NM": -0.01,
+     "PER_2": -0.31,
+     "PER_3": 1.2,
+     "PER_4": -1.47
+    },
+    "GLY": {
+     "L1": 2.4,
+     "L2": 6.24,
+     "NM": 3.03,
+     "PER_2": 1.97,
+     "PER_3": -0.12,
+     "PER_4": -0.9
+    },
+    "RHY": {
+     "L1": 21.95,
+     "L2": 9.94,
+     "NM": -6.8,
+     "PER_2": -2.98,
+     "PER_3": -2.61,
+     "PER_4": -5.76
+    },
+    "FST": {
+     "L1": 3.57,
+     "L2": 5.96,
+     "NM": 1.75,
+     "PER_2": 1.93,
+     "PER_3": -0.81,
+     "PER_4": 0.58
+    },
+    "LEN": {
+     "L1": 6.26,
+     "L2": 7.47,
+     "NM": 1.7,
+     "PER_2": 2.3,
+     "PER_3": -2.39,
+     "PER_4": 0.25
+    }
+   }
+  },
+  "hymns:W1": {
+   "n_lines": 1379,
+   "class": {
+    "class": "ADJACENT",
+    "periodic_pass": [],
+    "adjacent_pass": [
+     "GLY:L1"
+    ],
+    "n_periodic_tests": 20,
+    "n_adjacent_tests": 5
+   },
+   "max_per_z": 0.566615,
+   "max_per_stat": "RHY:PER_3",
+   "label": "BLIND",
+   "LEN_used": false,
+   "stats": {
+    "LEX": {
+     "L1": 2.8,
+     "L2": 2.36,
+     "NM": -0.18,
+     "PER_2": -0.65,
+     "PER_3": 0.55,
+     "PER_4": -1.34
+    },
+    "ED1": {
+     "L1": 1.87,
+     "L2": 0.33,
+     "NM": -0.97,
+     "PER_2": -1.15,
+     "PER_3": -0.71,
+     "PER_4": -1.21
+    },
+    "GLY": {
+     "L1": 4.12,
+     "L2": 1.7,
+     "NM": -1.18,
+     "PER_2": -0.37,
+     "PER_3": -3.4,
+     "PER_4": -1.49
+    },
+    "RHY": {
+     "L1": 0.26,
+     "L2": 0.13,
+     "NM": -0.08,
+     "PER_2": -1.01,
+     "PER_3": 0.57,
+     "PER_4": -0.8
+    },
+    "FST": {
+     "L1": 1.55,
+     "L2": 1.0,
+     "NM": -0.3,
+     "PER_2": -0.25,
+     "PER_3": -0.35,
+     "PER_4": -1.51
+    },
+    "LEN": {
+     "L1": 17.85,
+     "L2": 8.44,
+     "NM": -4.79,
+     "PER_2": -1.97,
+     "PER_3": -1.71,
+     "PER_4": -1.07
+    }
+   }
+  },
+  "hymns:W2": {
+   "n_lines": 1316,
+   "class": {
+    "class": "ADJACENT",
+    "periodic_pass": [],
+    "adjacent_pass": [
+     "LEX:L1",
+     "RHY:L1"
+    ],
+    "n_periodic_tests": 24,
+    "n_adjacent_tests": 6
+   },
+   "max_per_z": 0.594526,
+   "max_per_stat": "GLY:NM",
+   "label": "BLIND",
+   "LEN_used": true,
+   "stats": {
+    "LEX": {
+     "L1": 4.31,
+     "L2": 4.54,
+     "NM": 0.58,
+     "PER_2": -0.17,
+     "PER_3": -0.42,
+     "PER_4": -0.25
+    },
+    "ED1": {
+     "L1": 0.99,
+     "L2": 1.32,
+     "NM": 0.32,
+     "PER_2": -0.02,
+     "PER_3": -1.97,
+     "PER_4": 0.39
+    },
+    "GLY": {
+     "L1": 0.92,
+     "L2": 1.55,
+     "NM": 0.59,
+     "PER_2": 0.46,
+     "PER_3": 0.57,
+     "PER_4": -0.6
+    },
+    "RHY": {
+     "L1": 3.81,
+     "L2": 0.74,
+     "NM": -1.84,
+     "PER_2": -1.19,
+     "PER_3": -0.96,
+     "PER_4": -0.66
+    },
+    "FST": {
+     "L1": 0.84,
+     "L2": 0.39,
+     "NM": -0.3,
+     "PER_2": 0.16,
+     "PER_3": 0.14,
+     "PER_4": 0.04
+    },
+    "LEN": {
+     "L1": 1.67,
+     "L2": 0.95,
+     "NM": -0.19,
+     "PER_2": -1.51,
+     "PER_3": 0.07,
+     "PER_4": -0.26
+    }
+   }
+  },
+  "bede:U": {
+   "n_lines": 4129,
+   "class": {
+    "class": "ADJACENT",
+    "periodic_pass": [],
+    "adjacent_pass": [
+     "LEX:L1",
+     "ED1:L1",
+     "GLY:L1"
+    ],
+    "n_periodic_tests": 20,
+    "n_adjacent_tests": 5
+   },
+   "max_per_z": 0.837088,
+   "max_per_stat": "RHY:NM",
+   "label": "BLIND",
+   "LEN_used": false,
+   "stats": {
+    "LEX": {
+     "L1": 6.56,
+     "L2": 3.74,
+     "NM": -1.5,
+     "PER_2": 0.79,
+     "PER_3": -1.73,
+     "PER_4": 0.07
+    },
+    "ED1": {
+     "L1": 2.87,
+     "L2": 2.02,
+     "NM": -0.37,
+     "PER_2": -0.74,
+     "PER_3": -0.12,
+     "PER_4": -0.36
+    },
+    "GLY": {
+     "L1": 2.99,
+     "L2": 2.22,
+     "NM": -0.27,
+     "PER_2": -0.05,
+     "PER_3": 0.61,
+     "PER_4": -2.02
+    },
+    "RHY": {
+     "L1": 0.63,
+     "L2": 1.74,
+     "NM": 0.84,
+     "PER_2": -1.49,
+     "PER_3": -0.43,
+     "PER_4": -0.34
+    },
+    "FST": {
+     "L1": 1.13,
+     "L2": -0.16,
+     "NM": -0.84,
+     "PER_2": -0.85,
+     "PER_3": -0.8,
+     "PER_4": -1.11
+    },
+    "LEN": {
+     "L1": 24.53,
+     "L2": 13.25,
+     "NM": -4.0,
+     "PER_2": -2.63,
+     "PER_3": -2.25,
+     "PER_4": -0.35
+    }
+   }
+  },
+  "bede:W1": {
+   "n_lines": 4111,
+   "class": {
+    "class": "ADJACENT",
+    "periodic_pass": [],
+    "adjacent_pass": [
+     "LEX:L1",
+     "GLY:L1"
+    ],
+    "n_periodic_tests": 20,
+    "n_adjacent_tests": 5
+   },
+   "max_per_z": 1.688646,
+   "max_per_stat": "RHY:PER_2",
+   "label": "BLIND",
+   "LEN_used": false,
+   "stats": {
+    "LEX": {
+     "L1": 7.58,
+     "L2": 4.43,
+     "NM": -1.13,
+     "PER_2": 1.16,
+     "PER_3": -1.12,
+     "PER_4": -0.38
+    },
+    "ED1": {
+     "L1": 2.27,
+     "L2": 0.77,
+     "NM": -0.87,
+     "PER_2": -0.1,
+     "PER_3": 0.12,
+     "PER_4": 0.32
+    },
+    "GLY": {
+     "L1": 4.62,
+     "L2": 2.33,
+     "NM": -1.0,
+     "PER_2": 1.08,
+     "PER_3": -1.95,
+     "PER_4": 0.78
+    },
+    "RHY": {
+     "L1": 0.8,
+     "L2": 0.96,
+     "NM": 0.16,
+     "PER_2": 1.69,
+     "PER_3": -0.63,
+     "PER_4": -0.45
+    },
+    "FST": {
+     "L1": 1.52,
+     "L2": -0.63,
+     "NM": -1.45,
+     "PER_2": -0.21,
+     "PER_3": 0.08,
+     "PER_4": 0.43
+    },
+    "LEN": {
+     "L1": 25.44,
+     "L2": 15.01,
+     "NM": -3.64,
+     "PER_2": -1.76,
+     "PER_3": -2.39,
+     "PER_4": 0.01
+    }
+   }
+  },
+  "bede:W2": {
+   "n_lines": 4134,
+   "class": {
+    "class": "ADJACENT",
+    "periodic_pass": [],
+    "adjacent_pass": [
+     "LEX:L1",
+     "ED1:L1"
+    ],
+    "n_periodic_tests": 24,
+    "n_adjacent_tests": 6
+   },
+   "max_per_z": 1.158955,
+   "max_per_stat": "RHY:PER_4",
+   "label": "BLIND",
+   "LEN_used": true,
+   "stats": {
+    "LEX": {
+     "L1": 4.93,
+     "L2": 3.44,
+     "NM": -0.51,
+     "PER_2": -0.33,
+     "PER_3": 0.46,
+     "PER_4": -1.4
+    },
+    "ED1": {
+     "L1": 3.07,
+     "L2": 0.66,
+     "NM": -1.49,
+     "PER_2": -1.38,
+     "PER_3": 0.36,
+     "PER_4": -0.94
+    },
+    "GLY": {
+     "L1": 1.43,
+     "L2": 0.23,
+     "NM": -0.77,
+     "PER_2": -0.48,
+     "PER_3": 0.22,
+     "PER_4": -0.5
+    },
+    "RHY": {
+     "L1": 2.77,
+     "L2": -0.71,
+     "NM": -2.29,
+     "PER_2": -0.26,
+     "PER_3": -0.13,
+     "PER_4": 1.16
+    },
+    "FST": {
+     "L1": 0.44,
+     "L2": 0.75,
+     "NM": 0.23,
+     "PER_2": -0.85,
+     "PER_3": 0.59,
+     "PER_4": 0.31
+    },
+    "LEN": {
+     "L1": 2.17,
+     "L2": 1.26,
+     "NM": -0.52,
+     "PER_2": -0.37,
+     "PER_3": -1.87,
+     "PER_4": 0.94
+    }
+   }
+  },
+  "pliny:U": {
+   "n_lines": 4130,
+   "class": {
+    "class": "ADJACENT",
+    "periodic_pass": [],
+    "adjacent_pass": [
+     "LEX:L1",
+     "ED1:L1",
+     "GLY:L1",
+     "RHY:L1",
+     "FST:L1",
+     "LEN:L1"
+    ],
+    "n_periodic_tests": 12,
+    "n_adjacent_tests": 6
+   },
+   "max_per_z": 1.030532,
+   "max_per_stat": "RHY:PER_2",
+   "label": "BLIND",
+   "LEN_used": true,
+   "stats": {
+    "LEX": {
+     "L1": 13.57,
+     "L2": 4.73,
+     "NM": -4.83,
+     "PER_2": -1.18
+    },
+    "ED1": {
+     "L1": 6.39,
+     "L2": 2.8,
+     "NM": -1.93,
+     "PER_2": -0.23
+    },
+    "GLY": {
+     "L1": 12.82,
+     "L2": 5.02,
+     "NM": -3.77,
+     "PER_2": -0.68
+    },
+    "RHY": {
+     "L1": 6.87,
+     "L2": 4.07,
+     "NM": -1.71,
+     "PER_2": 1.03
+    },
+    "FST": {
+     "L1": 5.41,
+     "L2": 3.75,
+     "NM": -0.61,
+     "PER_2": 0.48
+    },
+    "LEN": {
+     "L1": 17.9,
+     "L2": 11.4,
+     "NM": -3.66,
+     "PER_2": -1.28
+    }
+   }
+  },
+  "pliny:W1": {
+   "n_lines": 3053,
+   "class": {
+    "class": "ADJACENT",
+    "periodic_pass": [],
+    "adjacent_pass": [
+     "LEX:L1",
+     "ED1:L1",
+     "GLY:L1",
+     "RHY:L1",
+     "FST:L1"
+    ],
+    "n_periodic_tests": 20,
+    "n_adjacent_tests": 5
+   },
+   "max_per_z": 0.537977,
+   "max_per_stat": "FST:PER_4",
+   "label": "BLIND",
+   "LEN_used": false,
+   "stats": {
+    "LEX": {
+     "L1": 13.08,
+     "L2": 6.16,
+     "NM": -4.65,
+     "PER_2": -2.0,
+     "PER_3": -0.06,
+     "PER_4": -1.81
+    },
+    "ED1": {
+     "L1": 7.84,
+     "L2": 3.24,
+     "NM": -2.98,
+     "PER_2": 0.09,
+     "PER_3": -0.09,
+     "PER_4": -1.68
+    },
+    "GLY": {
+     "L1": 13.77,
+     "L2": 4.43,
+     "NM": -5.03,
+     "PER_2": -1.5,
+     "PER_3": -1.68,
+     "PER_4": -0.93
+    },
+    "RHY": {
+     "L1": 3.13,
+     "L2": 1.19,
+     "NM": -1.1,
+     "PER_2": -1.3,
+     "PER_3": -0.01,
+     "PER_4": -0.8
+    },
+    "FST": {
+     "L1": 3.45,
+     "L2": 0.58,
+     "NM": -1.73,
+     "PER_2": -1.4,
+     "PER_3": -1.06,
+     "PER_4": 0.54
+    },
+    "LEN": {
+     "L1": 26.79,
+     "L2": 16.57,
+     "NM": -3.84,
+     "PER_2": -2.02,
+     "PER_3": -2.44,
+     "PER_4": -0.81
+    }
+   }
+  },
+  "pliny:W2": {
+   "n_lines": 3165,
+   "class": {
+    "class": "LAG-STRUCTURED",
+    "periodic_pass": [
+     "GLY:PER_2",
+     "LEN:PER_2"
+    ],
+    "adjacent_pass": [
+     "LEX:L1",
+     "ED1:L1",
+     "GLY:L1",
+     "RHY:L1",
+     "FST:L1",
+     "LEN:L1"
+    ],
+    "n_periodic_tests": 12,
+    "n_adjacent_tests": 6
+   },
+   "max_per_z": 8.441478,
+   "max_per_stat": "GLY:PER_2",
+   "label": "WEAK",
+   "LEN_used": true,
+   "stats": {
+    "LEX": {
+     "L1": 10.42,
+     "L2": 3.74,
+     "NM": -3.85,
+     "PER_2": -0.54
+    },
+    "ED1": {
+     "L1": 5.65,
+     "L2": 2.92,
+     "NM": -1.35,
+     "PER_2": 1.07
+    },
+    "GLY": {
+     "L1": 13.22,
+     "L2": 1.87,
+     "NM": -5.98,
+     "PER_2": 8.44
+    },
+    "RHY": {
+     "L1": 3.46,
+     "L2": 1.99,
+     "NM": -0.68,
+     "PER_2": 0.42
+    },
+    "FST": {
+     "L1": 3.23,
+     "L2": 0.32,
+     "NM": -1.6,
+     "PER_2": -0.35
+    },
+    "LEN": {
+     "L1": 8.27,
+     "L2": 3.16,
+     "NM": -2.18,
+     "PER_2": 7.68
+    }
+   }
+  }
+ },
+ "gate": {
+  "U_verse_lag_structured": 3,
+  "prose_wrapped_not_lag": false,
+  "pass": false
+ },
+ "detected_under_U": [
+  "tang",
+  "kieu",
+  "dante"
+ ],
+ "blind_under_both": [
+  "kieu"
+ ],
+ "detected_under_both": [],
+ "verdict": "partially blind"
+}

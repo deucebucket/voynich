@@ -1,0 +1,8 @@
+{
+ "amendment": 3,
+ "round": 21,
+ "written_before_any_voynich_number_in_this_round": true,
+ "state_when_written": "counter frozen and run on the 119 herbal images; compared with the 12 hand counts and it clearly fails the reliable_if rule (formal numbers computed in 20_testA.py). No page text feature, correlation or reordered-text score computed.",
+ "change": "Because the automatic counter fails, a hand-count subset is added so Test A is not only blind: 24 further herbal pages (random.Random(22).sample of the pages not in the dev or validation sets) are counted by eye by the agent on 500x700 views (leaves, coloured flower units, knots). Together with the 12 validation pages and f3v (Owner's count) this gives 37 hand-counted pages. The same statistics, permutation null (10,000) and family-wise max-statistic are run on this subset with predictors hand_leaves, hand_flowers, hand_knots, hand_total. Caveats fixed in advance: one rater, low resolution, n = 37, so only a strong link (|rho| of roughly 0.55 or more, or exact matches on most pages) is detectable; the power is measured with the planted-link control at n = 37. Decision rules are those of criteria.json, with 'counter is reliable' replaced by 'hand counts'; a positive result would be labelled 'candidate, needs Owner's own tags'.",
+ "testB": "plant keys use the automatic counts on all 119 pages (reported as blind keys) and the hand counts on the 37 pages"
+}

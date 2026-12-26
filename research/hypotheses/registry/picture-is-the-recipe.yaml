@@ -1,0 +1,36 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "picture-is-the-recipe"
+title: "The drawing encodes the recipe: composite plants show the ingredients (parts from different plants), part counts give quantities, and colour gives the state (e.g. browned = dried)"
+family: "content-structure"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "conversation with the project owner"
+issues: [119, 88, 105, 106]
+predictions:
+  - "Ingredients: the parts of composite herbal plants match parts drawn elsewhere (other herbal plants, or pharmaceutical-section parts beside jars) more than chance; parts come from a reusable inventory (parts-kit, #88)."
+  - "Quantities: part counts (leaves, bulbs, heads; cf. The project owner's f3v count of 15) are not what botanical habit predicts, cluster on small integers, and correlate with something on the page (e.g. counts of particular tokens) beyond a page-shuffle null (#105)."
+  - "State: off-colour parts (brown or yellow) are disproportionately the parts used dried in period medicine (roots, seeds, bark, flowers), consistently across plants; this competes with the autumn and pigment-ageing readings (#88)."
+  - "Corollary: if quantities live in the pictures, the text needs few or no numerals (cf. embedded-quantities-numerals)."
+simulator: null
+positive_controls:
+  - "Needed: synthetic composite 'recipe plants' built from a known parts inventory with planted counts; the matching and count tests must recover the ingredients and counts"
+nulls:
+  - "Period herbals (single real species per drawing); within-plant colour permutation; page-shuffled text-count pairing"
+gates:
+  G1: {status: "stated", evidence: "Predictions above."}
+  G2:
+    status: "detectable"
+    evidence: "Quantities leg only: scripts21/REPORT21_PLANT_KEY_READ_ORDER.md: a planted count-to-text link is detected 100% (Spearman) with both 119 automatic and 37 hand-counted pages; the automatic counter itself fails validation (blind). Ingredients and state legs: parts rubric and synthetic control not built."
+  G3: {status: "untested", evidence: "Not run."}
+  G4:
+    status: "partial"
+    evidence: "Quantities leg only: scripts21/REPORT21_PLANT_KEY_READ_ORDER.md Test A: with 37 hand-counted pages no link between part counts and 36 text counts survives the max-statistic null (best rho +0.49, family-wise p 0.19; no exact-match rate above chance); automatic counts on 119 pages are blind. Ingredients and state legs not run."
+  G5: {status: "untested", evidence: "Not run."}
+verdict: "Untested. Depends on the #88 parts-kit annotation. Round 21 tested only the quantities leg: no count-to-text link at the power available (hand counts, 37 pages); a link needing the project owner's own part definitions is not excluded."
+harvest_stage:
+  - "the project owner proposed: [project hypothesis, see Research Questions in the ledger]"
+  - "Period basis: herbals routinely gave the gathering time ('dig the root in autumn', 'gather before it flowers'), and astrological herbals tied gathering to signs and moon phases, linking the herbal to the zodiac section."
+  - "Prediction without plant IDs: the drawn growth stage (bud / flower / seed head / leaves only) is chosen to match the USED part. Pages that emphasise the root (large, coloured, detailed) show no flowers more often; pages with flowers or seed heads give them prominence. Tag per herbal page: stage shown, relative size and detail of root vs flower; test the association against a permutation null. Positive control: a period herbal with stated gathering times."
+correction_round18:
+  - "Round 18 (scripts18/REPORT18_LABELS.md): the 19 labels shared between biological women and pharmaceutical items are NOT above chance (a random re-split of the same label pool gives 18.9; z +0.03), so they are not evidence that the women and the jars are linked by name. What IS real is the label word-shape (o-initial z +25.5, qo- z -10.2) across sections."

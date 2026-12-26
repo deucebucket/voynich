@@ -1,0 +1,45 @@
+id: "k15-no-language-within-tau"
+code: "K15"
+title: "No untransformed language in the 95-corpus pool is within tau of Voynich"
+strength: "consistent"
+kind: "rejection"
+statement: "tau 1.209: nothing at or under tau among 95 corpora (35 Old World languages and 60 Americas corpora). Nearest Classical Chinese 1.33 tau, Nahuatl Huasteca Central OT 1.39, Herodotus and Quechua Huallaga OT 1.41, Caesar 1.45, Bede 1.53. Positive control PASS (top-1 0.970, top-3 1.000). Holds in the 15b pool (35 languages) and the 20,000-token tier."
+evidence:
+  - "scripts15b/REPORT15b_WORLD_LANGUAGES.md"
+  - "scripts15c/REPORT15c_AMERICAS.md"
+  - "results15b/ranking.json"
+  - "results15c/ranking.json"
+caveats:
+  - "A distance over eight feature families, not a composition claim."
+  - "The pool is mostly modern Bible and later-text proxies; the control shows identification inside the pool only."
+  - "Language+transform pairs (sorted Bede, Chinese with edge markers) are under tau; unpooled languages are not excluded."
+cells:
+  - {"c": "altered-state-imagery", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "americas-language-mixed-with-latin", "r": "compatible", "why": "A mixture is not an untransformed pooled language, so the constraint does not apply to it."}
+  - {"c": "americas-origin-maker", "r": "contradicts", "why": "Language leg predicts nearness to Nahuatl or Maya corpora; none is under tau (best 1.39 tau). Maker and plant legs untested.", "scope": "leg"}
+  - {"c": "astral-herbal-behenian", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "closed-group-secret-text", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "copying-drift-composite-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "diplomatic-or-war-item", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "fifteenth-century-hoax", "r": "silent", "why": "No signatures stated; the statistical side is judged through the generator contenders."}
+  - {"c": "first-person-diary", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "ghost-text-contamination", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "gift-dowry-heirloom-circulation", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "instruction-book", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "latin-scribal-abbreviation", "r": "compatible", "why": "An abbreviated transform is not an untransformed pooled language."}
+  - {"c": "lost-settlement-relic", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "magnified-views-drawn-as-plants", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "medical-astro-balneological-manual", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "mirror-master-press-copy", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "modern-forgery-voynich-1912", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "nomina-sacra-opening-marks", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "other-underlying-languages", "r": "contradicts", "why": "Untransformed form predicts a language nearest within tau; none is (nearest 1.33 tau). The transform form is not rejected.", "scope": "leg"}
+  - {"c": "paradise-sacred-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "persecution-driven-secrecy", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "pigment-degradation-alien-plants", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "plants-drawn-from-memory", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "private-household-book", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "sixteenth-century-fake", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "souvenir-travel-piece", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "traced-press-copy-rtl-original", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "trade-prestige-good", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}

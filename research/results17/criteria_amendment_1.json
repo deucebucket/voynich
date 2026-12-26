@@ -1,0 +1,7 @@
+{
+ "amends": "criteria.json (population, constants.PREFIX_K, constants.PREFIX_FIT)",
+ "when": "after the first positive-control run, before any real endpoint was scored against any glyph",
+ "why": "the mapping control showed that the word-order check as first written (first 3 blob widths within a factor 1.5 of their glyph-count prediction, five gap widths tried, counts not required to agree) accepted 48% of paragraph-start crops when paired with a RANDOM other line's words. That is not a consistent mapping.",
+ "change": "primary population now requires mapping tier 'count': image word-blob count equal to the transcription word count AND the first 3 blob widths within a factor 1.3. A looser tier 'prefix' (counts differ, first 4 widths fit) is kept for sensitivity analyses only. Strokes whose zone holds more than MAX_NOISE = 0.12 other ink are set aside.",
+ "unchanged": "the hit rule, the 6 px tolerance, both nulls, the extended threshold, the verdict rule"
+}

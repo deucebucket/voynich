@@ -1,0 +1,31 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "bax-2014-partial-sound-values"
+title: "Bax 2014: about 14 signs have sound values found from plant and star names (his proposal)"
+family: "language"
+owner_words: null
+owner_sources: null
+issues: []
+predictions:
+  - "Under his values, the first words of herbal pages yield his target names more often than random value assignments do"
+simulator: null
+positive_controls:
+  - "A planted mapping scores 7 of 7 and ranks above the 99th percentile of 1,000 random mappings"
+nulls:
+  - "1,000 random reassignments of his consonant values"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts114/PREREG114_RESEARCHER_ALPHABETS.md H1; Bax 2014 Appendix 1 (ledger/sources/bax_2014/paper.txt)"
+  G2:
+    status: "detectable"
+    evidence: "Planted mapping score 7 vs null p99 4.0."
+  G3:
+    status: "untested"
+    evidence: "Not run."
+  G4:
+    status: "partial"
+    evidence: "scripts114/REPORT114_RESEARCHER_ALPHABETS.md H1: preregistered chance test passes (6 of 8 targets vs random mean 1.90, p95 4) but only on the words his values were fitted to; with his own pages removed (exploratory) 3 vs random mean 1.73, 25% of random mappings do as well. Only 30% of tokens are fully readable with his signs. 'shaiin' (his Chiron) is on 18 pages, 'shor' (his CHAR) on 67."
+  G5:
+    status: "untested"
+    evidence: "His target language (Near Eastern / Caucasian, unspecified) is untestable here."
+verdict: "His readings are fitted to the words they explain: the values find his names on his pages by construction, not elsewhere beyond chance, and leave 70% of tokens unreadable. Shown as his proposal; no reading is endorsed."

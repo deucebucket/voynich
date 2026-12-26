@@ -1,0 +1,41 @@
+{
+ "method": "bijective simulated annealing, quadgram conditional logprob, optimize chars 0-9000, evaluate held-out chars 30000-39000",
+ "controlA_bede_substitution": {
+  "key_recovery": "24/24",
+  "heldout_score_per_char": -2.07,
+  "decoded_snippet_SOLVER_OUTPUT": "bedebookihistoriamecclesiasticamgentisanglorumliberprimusbrittaniaoceaniinsulacuiquondamalbionnomenfuitinterseptentrionemetoccidentemlocataestgermaniaegalliaehispaniaemaximiseuropaepartibusmultointeru",
+  "true_plaintext_snippet": "bedebookihistoriamecclesiasticamgentisanglorumliberprimusbrittaniaoceaniinsulacuiquondamalbionnomenfuitinterseptentrionemetoccidentemlocataestgermaniaegalliaehispaniaemaximiseuropaepartibusmultointeru"
+ },
+ "voynich_vs_latin": {
+  "glyph_coverage": 0.9943,
+  "heldout_score_per_char": -3.242,
+  "decoded_snippet_SOLVER_OUTPUT": "qfkgkdqhqxqsqnnwmzhmzxklxbgkdzxmzhpkgzxktqxzxkdqnxfsqnnwmqxqgblqxlqxpqwgkqnnxmbdkzxkdqnnwmzplzqxklbgpqxqnnwgkgznnwzsbbkzsbzgxzhzsklnqxpqnnwzdqnnwzxzdqwgqnxkfbqxlqnnwyaoqxyoqnnwkpqxqnmkzpqxmzhyaozkzkpq"
+ },
+ "voynich_vs_italian": {
+  "glyph_coverage": 0.9769,
+  "heldout_score_per_char": -3.199,
+  "decoded_snippet_SOLVER_OUTPUT": "ecimisereneuellatortonipnhmisontordimonienoniselncuellatenemhpenpendeamiellnthsionisellatodpoeniphmdenellamimollaouhhiouhomnorouiplendellaosellaonoseamelnichenpellabenellaideneltiodentorboioidentmoell"
+ },
+ "reference_heldout_scores_per_char": {
+  "real_latin_under_latin_model": -1.766,
+  "real_italian_under_italian_model": -1.908
+ },
+ "controlA_stats": {
+  "H1_unigram_bits": 3.945,
+  "H2_cond_bigram_bits": 3.481,
+  "H3_cond_trigram_bits": 3.068,
+  "mean_word_len": 6.13,
+  "word_types": 9049,
+  "hapax_rate": 0.662,
+  "adjacent_identical_word_rate": 0.0001
+ },
+ "controlB_wordshuffled_stats": {
+  "H1_unigram_bits": 3.975,
+  "H2_cond_bigram_bits": 2.691,
+  "H3_cond_trigram_bits": 2.507,
+  "mean_word_len": 4.29,
+  "word_types": 8065,
+  "hapax_rate": 0.692,
+  "adjacent_identical_word_rate": 0.0029
+ }
+}

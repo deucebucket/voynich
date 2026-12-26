@@ -1,0 +1,16 @@
+id: "k35-qo-not-one-per-line"
+code: "K35"
+title: "qo-words are not one per line: they clump rather than spread evenly"
+strength: "consistent"
+kind: "rejection"
+statement: "Variance-to-mean ratio of qo-words per line is 1.183 against shuffle 1.171 (Currier A, p 0.637) and 1.159 against 1.095 (B, p 0.995); o-initial words likewise. The test is informative (the simulated log passes; Bede, Italian and Timm fail)."
+evidence:
+  - "scripts34/REPORT34_TIME_AND_VALUE.md"
+  - "results34/p1p4.json"
+caveats:
+  - "Rules out one marker per entry line only."
+  - "The P4 cycling test is uninformative."
+  - "Corpus 10b."
+cells:
+  - {"c": "qo-4o-time-marker", "r": "contradicts", "why": "Its own registered one-per-line signature fails."}
+  - {"c": "time-value-log-4o-gallows", "r": "contradicts", "why": "The time-marker leg (P3) fails; other legs are separate.", "scope": "leg"}

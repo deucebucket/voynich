@@ -1,0 +1,33 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "affix-layer-strip"
+title: "A removable affix layer (pig-Latin-like common prefixes/suffixes) sits on top of short cores"
+family: "cipher"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #33 (from REPORT7.md)"
+issues: [33]
+predictions:
+  - "Stripping affixes recovers cores whose ORDER metrics (lift ratios) move toward a language, more than random deletion of the same amount"
+simulator: null
+positive_controls:
+  - "Auditor: Latin plus a synthetic 6-prefix/8-suffix layer, strip recovers the exact word for 68% of tokens and restores H2 to 3.52 (long cores only)"
+nulls:
+  - "Planned: own shuffle on order metrics only, aggressiveness sweep"
+gates:
+  G1:
+    status: "stated"
+    evidence: "#33 'What to do': positive control, aggressiveness sweep, order metrics only."
+  G2:
+    status: "blind"
+    evidence: "audit/AUDIT_ROUNDS_7-9.md, Round 7: the shuffle comparison is vacuous (word forms unchanged by construction); power on 4-glyph words is undemonstrated; Italian also becomes 'stubs' under the same knife."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #33."
+  G4:
+    status: "untested"
+    evidence: "Not judged. Descriptive affix coverage (top-5 suffixes 61.4% of tokens vs Latin 30.9%) is unaffected but is not a test."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #33."
+verdict: "Round 7's strip test is inconclusive (vacuous null, no power on short cores); affix coverage numbers are descriptive only. Rerun with a positive control and sweep is open (#33). A separate marker-glyph strip test (named glyph classes) is in the marker-glyphs contender."

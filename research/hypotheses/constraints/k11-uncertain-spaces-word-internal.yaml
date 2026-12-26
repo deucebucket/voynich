@@ -1,0 +1,42 @@
+id: "k11-uncertain-spaces-word-internal"
+code: "K11"
+title: "The transcription's uncertain spaces behave like word-internal gaps"
+strength: "consistent"
+kind: "finding"
+statement: "Uncertain spaces carry far more cross-space mutual information and join into attested word types far more often than certain spaces do, i.e. they behave like word-internal gaps. Supported for the transcription's uncertain spaces only."
+evidence:
+  - "scripts12/REPORT12_SPACING.md"
+  - "scripts12/spacing/criteria.py"
+  - "scripts13/REPORT13_HYBRID_COMPOUNDS_PHRASES.md"
+caveats:
+  - "No claim about spaces in general or about what the joined units are."
+cells:
+  - {"c": "altered-state-imagery", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "astral-herbal-behenian", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "carving-transcription-robustness", "r": "compatible", "why": "Predicts joining the uncertain spaces does not erase the anomaly."}
+  - {"c": "closed-group-secret-text", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "copying-drift-composite-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "diplomatic-or-war-item", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "fifteenth-century-hoax", "r": "silent", "why": "No signatures stated; the statistical side is judged through the generator contenders."}
+  - {"c": "first-person-diary", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "ghost-text-contamination", "r": "unknown", "why": "Lists uncertain readings and spaces as a ghost signature; the test was blind (G2)."}
+  - {"c": "gift-dowry-heirloom-circulation", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "instruction-book", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "lost-settlement-relic", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "magnified-views-drawn-as-plants", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "medical-astro-balneological-manual", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "mirror-master-press-copy", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "modern-forgery-voynich-1912", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "nomina-sacra-opening-marks", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "paradise-sacred-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "persecution-driven-secrecy", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "pigment-degradation-alien-plants", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "plants-drawn-from-memory", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "private-household-book", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "respacing-uncertain-spaces", "r": "predicts", "why": "Its stated signature is uncertain spaces behaving as word-internal gaps."}
+  - {"c": "respacing-units-are-syllables-or-groups", "r": "compatible", "why": "Units of consistent size are what joined uncertain spaces would form."}
+  - {"c": "respacing-written-spaces-unrelated", "r": "contradicts", "why": "Predicts spaces carry no unit structure; uncertain and certain spaces differ systematically."}
+  - {"c": "sixteenth-century-fake", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "souvenir-travel-piece", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "traced-press-copy-rtl-original", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "trade-prestige-good", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}

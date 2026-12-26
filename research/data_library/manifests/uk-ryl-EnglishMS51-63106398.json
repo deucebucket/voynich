@@ -1,0 +1,138 @@
+{
+  "@context" : "http://iiif.io/api/presentation/2/context.json",
+  "@type" : "sc:Manifest",
+  "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~198663~106398/manifest",
+  "label" : "Flyleaf",
+  "attribution" : "Medieval Collection",
+  "service" : {
+    "@context" : "http://iiif.io/api/search/1/context.json",
+    "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/services/Man4MedievalVC~4~4~198663~106398/search",
+    "profile" : "http://iiif.io/api/search/1/search"
+  },
+  "sequences" : [ {
+    "@type" : "sc:Sequence",
+    "canvases" : [ {
+      "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~198663~106398/canvas/c1",
+      "@type" : "sc:Canvas",
+      "label" : "Flyleaf",
+      "description" : "",
+      "metadata" : [ {
+        "label" : "Image Number",
+        "value" : "JRL0923194dc"
+      }, {
+        "label" : "Reference Number",
+        "value" : "English MS 51"
+      }, {
+        "label" : "Link to Catalogue",
+        "value" : "<A href=https://www.librarysearch.manchester.ac.uk/primo-explore/fulldisplay?docid=44MAN_ELGAR_DSgb133pcm&context=L&vid=MU_NUI&search_scope=BLENDED&tab=local&lang=en_US>UoM online catalogue.</a>"
+      }, {
+        "label" : "Image Title",
+        "value" : "Flyleaf"
+      }, {
+        "label" : "Parent Work Title",
+        "value" : "Pricke of Conscience with Richard of Maidstone commentary"
+      }, {
+        "label" : "Alternative Parent Work Title",
+        "value" : "Prick of Conscience"
+      }, {
+        "label" : "Alternative Parent Work Title",
+        "value" : "Prycke of Conscience"
+      }, {
+        "label" : "Date Created",
+        "value" : "15th century"
+      }, {
+        "label" : "Page",
+        "value" : "136r"
+      }, {
+        "label" : "Image Sequence Number",
+        "value" : "136r"
+      }, {
+        "label" : "Description",
+        "value" : "Blank flyleaf."
+      }, {
+        "label" : "Category of Material",
+        "value" : "Manuscripts"
+      }, {
+        "label" : "Sub-Category",
+        "value" : "Codex"
+      }, {
+        "label" : "Support",
+        "value" : "Paper"
+      }, {
+        "label" : "Item Height",
+        "value" : "180 mm"
+      }, {
+        "label" : "Item Width",
+        "value" : "115 mm"
+      }, {
+        "label" : "Current Repository",
+        "value" : "The University of Manchester Library, U.K."
+      }, {
+        "label" : "Provenance",
+        "value" : "Hardy, John"
+      }, {
+        "label" : "Provenance",
+        "value" : "Day, Thomas, of Grys'"
+      }, {
+        "label" : "Provenance",
+        "value" : "Johnson, Maurice, Esq., Ayscough-Fee Hall, Co. Lincoln"
+      }, {
+        "label" : "Rights Holder - Image",
+        "value" : "The University of Manchester Library"
+      }, {
+        "label" : "Rights holder - Work",
+        "value" : "The University of Manchester Library"
+      }, {
+        "label" : "Access Rights",
+        "value" : "<a rel=\"license\" href=\"http://creativecommons.org/licenses/by-nc-sa/4.0/\"><img alt=\"Creative Commons License\" style=\"border-width:0\" src=\"https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png\" /></a>"
+      }, {
+        "label" : "Date Captured (yyyy-mm-dd)",
+        "value" : "2009-06-10"
+      }, {
+        "label" : "Multi Page Number",
+        "value" : "1405"
+      }, {
+        "label" : "Image Creation Technique",
+        "value" : "Digital capture by The University of Manchester Library"
+      }, {
+        "label" : "Date Image Added (yyyy-mm)",
+        "value" : "2009-08"
+      }, {
+        "label" : "Metadata Language",
+        "value" : "eng-GB"
+      }, {
+        "label" : "Collection Code",
+        "value" : "Medieval"
+      } ],
+      "thumbnail" : {
+        "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~198663~106398/full/!96,96/0/default.jpg",
+        "format" : "image/jpeg"
+      },
+      "images" : [ {
+        "@type" : "oa:Annotation",
+        "motivation" : "sc:painting",
+        "resource" : {
+          "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~198663~106398/full/!1024,1024/0/default.jpg",
+          "@type" : "dctypes:Image",
+          "service" : {
+            "@context" : "http://iiif.io/api/image/2/context.json",
+            "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~198663~106398",
+            "profile" : "http://iiif.io/api/image/2/level1.json",
+            "protocol" : "http://iiif.io/api/image"
+          },
+          "format" : "image/jpeg",
+          "width" : 5588,
+          "height" : 6169
+        },
+        "on" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~198663~106398/canvas/c1"
+      } ],
+      "width" : 5588,
+      "height" : 6169
+    } ]
+  } ],
+  "logo" : {
+    "@id" : "https://luna.manchester.ac.uk/luna/images/LUNAIIIF80.png",
+    "format" : "image/png"
+  },
+  "related" : "https://luna.manchester.ac.uk/luna/servlet/detail/Man4MedievalVC~4~4~198663~106398"
+}

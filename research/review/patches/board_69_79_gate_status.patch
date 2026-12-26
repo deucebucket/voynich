@@ -1,0 +1,26 @@
+diff --git a/hypotheses/registry/carving-transcription-robustness.yaml b/hypotheses/registry/carving-transcription-robustness.yaml
+index ea591cb..d857100 100644
+--- a/hypotheses/registry/carving-transcription-robustness.yaml
++++ b/hypotheses/registry/carving-transcription-robustness.yaml
+@@ -19,7 +19,7 @@ gates:
+     status: "stated"
+     evidence: "#34 'What to do': carving sweep on Voynich and controls together; uncertain spaces; second transliteration."
+   G2:
+-    status: "blind"
++    status: "detectable"
+     evidence: "audit/AUDIT_ROUNDS_7-9.md, Round 8 part B: no control was re-carved; under BPE merging the like-for-like H2 gap shrinks from 1.1 to 0.04 bits (10-20 merges); neighbor diversity is carving-invariant by construction."
+   G3:
+     status: "untested"
+diff --git a/hypotheses/registry/many-to-one-t9-squeeze.yaml b/hypotheses/registry/many-to-one-t9-squeeze.yaml
+index f6d8e3e..a353c2e 100644
+--- a/hypotheses/registry/many-to-one-t9-squeeze.yaml
++++ b/hypotheses/registry/many-to-one-t9-squeeze.yaml
+@@ -28,7 +28,7 @@ gates:
+     status: "untested"
+     evidence: "No confusion matrix against the other families in round 76."
+   G4:
+-    status: "rejected"
++    status: "partial"
+     evidence: "Round 76, narrow: pure letter-to-key squeezes of Bede and Dante (3,294 partitions: random, frequency-balanced, FIT-optimized; K 6-14; plain, first-letter and last-letter variants) never reach Voynich's one-glyph boundary F1 on held-out pages (0.00 plain/first, 1.00 last vs 0.855, min |z| 57) and never match the h2 / word length / type/token triangle (0 of 3,294; word length is invariant under any merge: Bede 6.01, Dante 3.99 vs 4.24). Not rejected: squeezes of other texts, letter-group keys, squeezes combined with abbreviation or re-spacing."
+   G5:
+     status: "untested"

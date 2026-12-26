@@ -1,0 +1,27 @@
+12:50:40 arm1 RV 32 blocks
+12:50:43 arm1 LV 60 blocks
+12:51:27 arm1 PR 60 blocks
+12:51:32 arm1 ABD 60 blocks
+12:51:39 arm1 ref bede_pseudo 55
+12:51:44 arm1 ref bede_encrypted_pseudo 55
+12:51:47 arm1 ref dante_lineated 60
+12:51:51 arm1 ref timm_gsc3 55
+12:51:51 PC-RUNON-VERSE {"tau": 1.331419, "power_RV_eval": 0.8125, "called_LV_eval": 0.0, "called_PR_eval": 0.0, "pass": true}
+12:54:41 shuffles done
+12:54:41 NC-SHUF {'token_shuffled_called': 0.0, 'line_shuffled_called': 0.03333333333333333, 'pass': True}
+12:54:44 PC-CLOSED {'power': 1.0, 'pass': True} NC-SPLIT {'fpr': 0.0, 'pass': True}
+12:54:44 ARM1 gates True
+12:54:45 PAR pool 9 texts 41930 lines
+12:55:17 PAR pages 2500 across 1131 281s
+12:55:32 PAR 1.0 0.1 False
+12:55:34 BRK engine 392968 records 298s
+12:55:37 BRK 1.0 0.06666666666666667 False
+12:55:37 controls written 301s
+13:00:01 addA PAR 1.0 0.01 True 117s
+13:00:23 addA BRK 1.0 0.0 True 139s
+13:02:49 voynich A 21 blocks {'CONT': (0.038, -2.05), 'JOIN': (-0.004, -2.1), 'EDGE': (0.94, 3.45)}
+13:05:04 voynich B 32 blocks {'CONT': (-0.043, -2.41), 'JOIN': (-0.001, -2.06), 'EDGE': (2.042, 9.19)}
+13:05:14 ARM1 verdict RUNON_VERSE_FALSIFIED {'A': np.int64(3), 'B': np.int64(3)}
+13:05:26 PAR voynich 0.22192839721770694 0.22192839721770694 -1.1405480047307335
+13:05:48 BRK voynich -0.08253377731350678 -0.6411012423110111 0.5174129353233831 0.7412935323383084
+13:05:48 eval written INSTRUMENT_BLIND REAL_LAYOUT_CERTIFIED

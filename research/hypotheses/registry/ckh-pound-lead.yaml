@@ -1,0 +1,33 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "ckh-pound-lead"
+title: "The bench gallows ckh is the apothecary pound (libra, lb) sign"
+family: "concept-notation"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #183 comment"
+issues: [183]
+predictions:
+  - "ckh-words in pharmaceutical pages sit next to number-like tokens or before ingredient-like words in a recipe slot, against a shuffle (section, Currier and scribe controlled)"
+simulator: null
+positive_controls:
+  - "Planned: Latin recipe text with 'lb' and 'uncia' marks rendered as a glyph"
+nulls:
+  - "Planned: within-section shuffle"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts38/PREREG38_WEIGHT_SIGN.md (PR #215): T1 enrichment with Currier and hand held fixed, T2 recipe slot, T3 label links, written before any round 38 measurement."
+  G2:
+    status: "detectable"
+    evidence: "scripts38/REPORT38_WEIGHT_SIGN.md: positive control (Celsus with weight words as one marker) passes T1-T3; negative control (ad) fails as it should."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "rejected"
+    evidence: "Narrow: section effect only (scripts38/REPORT38_WEIGHT_SIGN.md). T1 passes (ckh 45.7 vs 23.9-24.1 per 1,000 within Currier A and hand 1, page permutation p 0.004-0.005; reproduced 45.7 vs 23.9, p 0.0037-0.0045), T2 and T3 fail (ckh-words not next to number-like tokens p 0.13; label words not near ckh p 0.17). Review #298 grade sound with caveats: the T1 p-value assumes exchangeable pages while pharma pages are two contiguous runs; a contiguous-block null gives about 0.01-0.04 and 9 of 23 common units pass the same test; round 42 shows Timm passes the page-permutation null. Not a weight sign by the tests that can be run; the ckh excess is real and non-specific (a ckh-for-cth trade)."
+  G5:
+    status: "untested"
+    evidence: "Not run."
+verdict: "Untested; round 38 is preregistered (PR #215) and not yet measured. Context only (one run, no null): ckh per 1000 paragraph words is 45.7 in pharmaceutical text against 26.2 in herbal and 17-28 elsewhere (K40, exploratory), confounded with section, Currier language and scribe. The printed pound sign is mostly later; the medieval abbreviation is to be checked in pre-1450 pharmacy manuscripts. No meaning is assigned to ckh. UPDATED (Independent review #298 (review/REVIEW_37_68.md), round 38, sound with caveats): the prediction was measured; section effect only, T2/T3 fail, positive control passes. K40 now cites the round-38 report. Test #293 replaces the liberal null."

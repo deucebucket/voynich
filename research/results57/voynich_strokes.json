@@ -1,0 +1,322 @@
+{
+ "series_voynich": {
+  "units": {
+   "k": 9221,
+   "t": 4242,
+   "f": 183,
+   "p": 600,
+   "ckh": 864,
+   "cth": 887,
+   "cfh": 66,
+   "cph": 198,
+   "ch": 8015,
+   "sh": 4265
+  },
+  "gallows_one_loop_k_f": 0.6601151200336937,
+  "gallows_two_loops_t_p": 0.33988487996630634,
+  "gallows_with_left_bar_f_p": 0.054962796574477044,
+  "benched_share_of_all_gallows": 0.12391611831990652,
+  "sh_share_of_ch_sh": 0.3473127035830619,
+  "i_run_lengths": {
+   "1": 2423,
+   "2": 4080,
+   "3": 173,
+   "4": 1
+  },
+  "e_run_lengths": {
+   "1": 9182,
+   "2": 3956,
+   "3": 349,
+   "4": 6
+  },
+  "unit_after_i_run": {
+   "n": 5710,
+   "r": 649,
+   "m": 50,
+   "l": 47,
+   "k": 41,
+   "s": 30,
+   "t": 26,
+   "d": 24
+  }
+ },
+ "minimal_pairs": [
+  {
+   "corpus": "voynich_running",
+   "rule_set": [
+    "k-t",
+    "f-p",
+    "k-f",
+    "t-p",
+    "ch-sh",
+    "ckh-cth",
+    "cfh-cph",
+    "ckh-cfh",
+    "cth-cph",
+    "i run +-1",
+    "e run +-1"
+   ],
+   "n_types": 2253,
+   "share_types": 0.6906347092765202,
+   "share_tokens": 0.759064948864391,
+   "positions": {
+    "medial": 1869,
+    "initial": 675,
+    "final": 44
+   },
+   "rules": {
+    "k-t": 594,
+    "ch-sh": 571,
+    "e+1": 385,
+    "e-1": 269,
+    "i+1": 146,
+    "t-p": 146,
+    "i-1": 132,
+    "ckh-cth": 114,
+    "cth-cph": 70,
+    "k-f": 68,
+    "f-p": 36,
+    "ckh-cfh": 35,
+    "cfh-cph": 22
+   },
+   "own_null_mean": 0.42973812694185526,
+   "own_null_sd": 0.10592128288997267,
+   "z": 2.463117658853086,
+   "ratio": 1.607105969840942,
+   "substitutions_only": {
+    "share_types": 0.5481580115401686,
+    "null_mean": 0.3206243527148987,
+    "null_sd": 0.0932559983895757,
+    "z": 2.439882289123656
+   }
+  },
+  {
+   "corpus": "latin_bede",
+   "rule_set": [
+    "n-m",
+    "c-e",
+    "l-t",
+    "i-l"
+   ],
+   "n_types": 3696,
+   "share_types": 0.013798701298701298,
+   "share_tokens": 0.04255243003364111,
+   "positions": {
+    "medial": 24,
+    "initial": 17,
+    "final": 10
+   },
+   "rules": {
+    "c-e": 23,
+    "n-m": 20,
+    "l-t": 5,
+    "i-l": 3
+   },
+   "own_null_mean": 0.011598124098124099,
+   "own_null_sd": 0.01003802059126426,
+   "z": 0.21922421662417044,
+   "ratio": 1.1897356143079314,
+   "substitutions_only": {
+    "share_types": 0.013798701298701298,
+    "null_mean": 0.013870851370851369,
+    "null_sd": 0.018250180338634337,
+    "z": -0.00395338954527118
+   }
+  },
+  {
+   "corpus": "italian_dante",
+   "rule_set": [
+    "n-m",
+    "c-e",
+    "l-t",
+    "i-l"
+   ],
+   "n_types": 2495,
+   "share_types": 0.054509018036072145,
+   "share_tokens": 0.23599144911576084,
+   "positions": {
+    "final": 39,
+    "initial": 48,
+    "medial": 53
+   },
+   "rules": {
+    "n-m": 48,
+    "l-t": 47,
+    "i-l": 39,
+    "c-e": 6
+   },
+   "own_null_mean": 0.04395457581830328,
+   "own_null_sd": 0.030922795385328543,
+   "z": 0.34131591553254154,
+   "ratio": 1.2401215805471122,
+   "substitutions_only": {
+    "share_types": 0.054509018036072145,
+    "null_mean": 0.061616566466265864,
+    "null_sd": 0.05806737248460299,
+    "z": -0.1224017572360165
+   }
+  },
+  {
+   "corpus": "encrypted_bede",
+   "rule_set": [
+    "b-h",
+    "z-x",
+    "a-q",
+    "k-a"
+   ],
+   "n_types": 3696,
+   "share_types": 0.013798701298701298,
+   "share_tokens": 0.04255243003364111,
+   "positions": {
+    "medial": 24,
+    "initial": 17,
+    "final": 10
+   },
+   "rules": {
+    "z-x": 23,
+    "b-h": 20,
+    "a-q": 5,
+    "k-a": 3
+   },
+   "own_null_mean": 0.011598124098124099,
+   "own_null_sd": 0.01003802059126426,
+   "z": 0.21922421662417044,
+   "ratio": 1.1897356143079314,
+   "substitutions_only": {
+    "share_types": 0.013798701298701298,
+    "null_mean": 0.013870851370851369,
+    "null_sd": 0.018250180338634337,
+    "z": -0.00395338954527118
+   }
+  },
+  {
+   "corpus": "timm_fake",
+   "rule_set": [
+    "k-t",
+    "f-p",
+    "k-f",
+    "t-p",
+    "ch-sh",
+    "ckh-cth",
+    "cfh-cph",
+    "ckh-cfh",
+    "cth-cph",
+    "i run +-1",
+    "e run +-1"
+   ],
+   "n_types": 5202,
+   "share_types": 0.13629373317954632,
+   "share_tokens": 0.25753424657534246,
+   "positions": {
+    "initial": 279,
+    "final": 233,
+    "medial": 282
+   },
+   "rules": {
+    "k-t": 341,
+    "ch-sh": 284,
+    "e+1": 52,
+    "i+1": 47,
+    "e-1": 39,
+    "i-1": 29,
+    "ckh-cth": 1,
+    "cth-cph": 1
+   },
+   "own_null_mean": 0.24002306805074972,
+   "own_null_sd": 0.03331326876263849,
+   "z": -3.1137543304527946,
+   "ratio": 0.5678359762934486,
+   "substitutions_only": {
+    "share_types": 0.10592079969242599,
+    "null_mean": 0.20009611687812381,
+    "null_sd": 0.036662135714371796,
+    "z": -2.5687351636958917
+   }
+  },
+  {
+   "corpus": "voynich_shuffled_within_page",
+   "rule_set": [
+    "k-t",
+    "f-p",
+    "k-f",
+    "t-p",
+    "ch-sh",
+    "ckh-cth",
+    "cfh-cph",
+    "ckh-cfh",
+    "cth-cph",
+    "i run +-1",
+    "e run +-1"
+   ],
+   "n_types": 2253,
+   "share_types": 0.6906347092765202,
+   "share_tokens": 0.759064948864391,
+   "positions": {
+    "initial": 675,
+    "medial": 1869,
+    "final": 44
+   },
+   "rules": {
+    "k-t": 594,
+    "ch-sh": 571,
+    "e+1": 385,
+    "e-1": 269,
+    "t-p": 146,
+    "i+1": 146,
+    "i-1": 132,
+    "ckh-cth": 114,
+    "cth-cph": 70,
+    "k-f": 68,
+    "f-p": 36,
+    "ckh-cfh": 35,
+    "cfh-cph": 22
+   },
+   "own_null_mean": 0.42973812694185526,
+   "own_null_sd": 0.10592128288997267,
+   "z": 2.463117658853086,
+   "ratio": 1.607105969840942,
+   "substitutions_only": {
+    "share_types": 0.5481580115401686,
+    "null_mean": 0.3206243527148987,
+    "null_sd": 0.0932559983895757,
+    "z": 2.439882289123656
+   }
+  }
+ ],
+ "positive_control": {
+  "corpus": "latin_bede_planted_n_to_m",
+  "rule_set": [
+   "n-m",
+   "c-e",
+   "l-t",
+   "i-l"
+  ],
+  "n_types": 3696,
+  "share_types": 0.21293290043290045,
+  "share_tokens": 0.1674420269109648,
+  "positions": {
+   "medial": 711,
+   "final": 17,
+   "initial": 62
+  },
+  "rules": {
+   "n-m": 757,
+   "c-e": 23,
+   "l-t": 7,
+   "i-l": 3
+  },
+  "own_null_mean": 0.01845238095238095,
+  "own_null_sd": 0.03636229426163441,
+  "z": 5.348411683850061,
+  "ratio": 11.539589442815252,
+  "substitutions_only": {
+   "share_types": 0.21293290043290045,
+   "null_mean": 0.0207521645021645,
+   "null_sd": 0.04003562031673217,
+   "z": 4.800243743205284
+  },
+  "n_planted": 739,
+  "pass_z_gt_3": true
+ },
+ "note": "Encrypted Bede uses the Latin one-stroke set mapped through its key: identical to Bede by construction (sanity check). The within-page shuffle keeps the type inventory, so type-level shares equal voynich_running by construction. Voynich and Latin rule sets differ in size and kind, so the cross-corpus comparison is the z against each corpus's own random-pair null."
+}

@@ -1,0 +1,2494 @@
+{
+ "round_id": "r14-demo",
+ "prereg": "rounds_rerun/r14_opener_demo/PREREG_R14_DEMO.md",
+ "pilot": true,
+ "config": {
+  "scale": "ci",
+  "n_seeds": 20,
+  "control_seeds": 20,
+  "plant_seeds": 30,
+  "detect_seeds": 20,
+  "pilot": true,
+  "transcriptions": [
+   "zl",
+   "it",
+   "rf",
+   "gc",
+   "cd",
+   "fg"
+  ],
+  "carvings": [
+   "glyph",
+   "s3",
+   "stolfi",
+   "raw"
+  ],
+  "spaces": [
+   "split",
+   "merge"
+  ],
+  "axes": [
+   "all",
+   "hand",
+   "currier",
+   "section"
+  ],
+  "null_kind": "within_page",
+  "effects": [
+   0.01,
+   0.02,
+   0.05,
+   0.1,
+   0.25,
+   0.5,
+   1.0
+  ],
+  "z_detect": 4.0,
+  "nc_abs_z": 4.0,
+  "direction": {
+   "once_pi": "greater",
+   "len_pi": "two-sided"
+  }
+ },
+ "gates": {
+  "name": "r14-demo",
+  "rule": "every named gate must pass on every run; no k-of-n; no best-run",
+  "all_passed": true,
+  "n_gates": 9,
+  "failed": [],
+  "gates": {
+   "NC latin_bede: once_pi |z| < 4 (within-page null)": {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "n_runs": 30,
+    "passed": true,
+    "status": "pass",
+    "failed_runs": [],
+    "values": [
+     0.3195089468703698,
+     -0.5598542580979213,
+     0.3195089468703698,
+     -0.5598542580979213,
+     0.3195089468703698,
+     -0.5598542580979213,
+     0.3195089468703698,
+     -0.5598542580979213,
+     0.9221785902083139,
+     0.9221785902083139,
+     0.9221785902083139,
+     0.9221785902083139,
+     0.9221785902083139,
+     0.9221785902083139,
+     0.9221785902083139,
+     0.9221785902083139,
+     0.34600732782482935,
+     0.5403072782485407,
+     0.34600732782482935,
+     0.5403072782485407,
+     0.34600732782482935,
+     0.5403072782485407,
+     0.34600732782482935,
+     0.5403072782485407,
+     1.0529465951233679,
+     0.1404501619333948,
+     -0.5924573269886856,
+     -0.5924573269886856,
+     2.000799187658308,
+     0.22872963379186495
+    ],
+    "threshold": "|z| < 4"
+   },
+   "NC latin_caesar: once_pi |z| < 4 (within-page null)": {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "n_runs": 30,
+    "passed": true,
+    "status": "pass",
+    "failed_runs": [],
+    "values": [
+     0.09666923646669547,
+     1.3736755407562546,
+     0.09666923646669547,
+     1.3736755407562546,
+     0.09666923646669547,
+     1.3736755407562546,
+     0.09666923646669547,
+     1.3736755407562546,
+     1.114534241338248,
+     1.114534241338248,
+     1.114534241338248,
+     1.114534241338248,
+     1.114534241338248,
+     1.114534241338248,
+     1.114534241338248,
+     1.114534241338248,
+     -1.6992052360481955,
+     -1.2323630382869823,
+     -1.6992052360481955,
+     -1.2323630382869823,
+     -1.6992052360481955,
+     -1.2323630382869823,
+     -1.6992052360481955,
+     -1.2323630382869823,
+     -0.22593401048654535,
+     1.1161996413474928,
+     0.6989064391864444,
+     0.6989064391864444,
+     1.092043595039322,
+     0.5983754951839604
+    ],
+    "threshold": "|z| < 4"
+   },
+   "NC italian_dante: once_pi |z| < 4 (within-page null)": {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "n_runs": 30,
+    "passed": true,
+    "status": "pass",
+    "failed_runs": [],
+    "values": [
+     -1.3682228978880187,
+     0.5804911802441648,
+     -1.3682228978880187,
+     0.5804911802441648,
+     -1.3682228978880187,
+     0.5804911802441648,
+     -1.3682228978880187,
+     0.5804911802441648,
+     -0.22760187562934636,
+     -0.22760187562934636,
+     -0.22760187562934636,
+     -0.22760187562934636,
+     -0.22760187562934636,
+     -0.22760187562934636,
+     -0.22760187562934636,
+     -0.22760187562934636,
+     -0.20680226776407207,
+     0.8278262455807555,
+     -0.20680226776407207,
+     0.8278262455807555,
+     -0.20680226776407207,
+     0.8278262455807555,
+     -0.20680226776407207,
+     0.8278262455807555,
+     1.8831000306745533,
+     -1.451010071919153,
+     1.8535326805120054,
+     1.8535326805120054,
+     0.5664187040479568,
+     1.3472655844933248
+    ],
+    "threshold": "|z| < 4"
+   },
+   "NC italian_prose: once_pi |z| < 4 (within-page null)": {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "n_runs": 30,
+    "passed": true,
+    "status": "pass",
+    "failed_runs": [],
+    "values": [
+     -0.1697771276469843,
+     0.07085103995928929,
+     -0.1697771276469843,
+     0.07085103995928929,
+     -0.1697771276469843,
+     0.07085103995928929,
+     -0.1697771276469843,
+     0.07085103995928929,
+     -0.028541400787440687,
+     -0.028541400787440687,
+     -0.028541400787440687,
+     -0.028541400787440687,
+     -0.028541400787440687,
+     -0.028541400787440687,
+     -0.028541400787440687,
+     -0.028541400787440687,
+     0.33028337406122077,
+     0.2854843962155777,
+     0.33028337406122077,
+     0.2854843962155777,
+     0.33028337406122077,
+     0.2854843962155777,
+     0.33028337406122077,
+     0.2854843962155777,
+     -0.27935482973356035,
+     -0.1369126257421451,
+     0.5154824154693706,
+     0.5154824154693706,
+     1.7371759926945427,
+     1.9713617409595126
+    ],
+    "threshold": "|z| < 4"
+   },
+   "NC latin_encrypted: once_pi |z| < 4 (within-page null)": {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "n_runs": 30,
+    "passed": true,
+    "status": "pass",
+    "failed_runs": [],
+    "values": [
+     0.3195089468703698,
+     -0.5598542580979213,
+     0.3195089468703698,
+     -0.5598542580979213,
+     0.3195089468703698,
+     -0.5598542580979213,
+     0.3195089468703698,
+     -0.5598542580979213,
+     0.9221785902083139,
+     0.9221785902083139,
+     0.9221785902083139,
+     0.9221785902083139,
+     0.9221785902083139,
+     0.9221785902083139,
+     0.9221785902083139,
+     0.9221785902083139,
+     0.34600732782482935,
+     0.5403072782485407,
+     0.34600732782482935,
+     0.5403072782485407,
+     0.34600732782482935,
+     0.5403072782485407,
+     0.34600732782482935,
+     0.5403072782485407,
+     1.0529465951233679,
+     0.1404501619333948,
+     -0.5924573269886856,
+     -0.5924573269886856,
+     2.000799187658308,
+     0.22872963379186495
+    ],
+    "threshold": "|z| < 4"
+   },
+   "NC timm_generated: once_pi |z| < 4 (within-page null)": {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "n_runs": 30,
+    "passed": true,
+    "status": "pass",
+    "failed_runs": [],
+    "values": [
+     -0.5025989083753011,
+     -1.0873546420682716,
+     0.11624932612109423,
+     -0.17907527843740506,
+     1.2185990400522841,
+     1.2025739105355766,
+     -0.38276086145712107,
+     0.6933635611347262,
+     -0.19001000078954478,
+     -0.19001000078954478,
+     -1.7402897436458393,
+     -1.7402897436458393,
+     -0.3059300639771017,
+     -0.3059300639771017,
+     -1.4713859928060564,
+     -1.4713859928060564,
+     0.368681788051662,
+     -0.5914324614640503,
+     -0.5187283150038385,
+     0.12668294295145707,
+     -1.8811337565747595,
+     -2.1064733079581157,
+     -0.8593033326278299,
+     0.7164385327210038,
+     0.6590077513604684,
+     -0.40404321488333544,
+     0.27116785425331547,
+     0.27116785425331547,
+     3.368969780885744,
+     -0.05673625679591425
+    ],
+    "threshold": "|z| < 4"
+   },
+   "NC voynich_shuffled: once_pi |z| < 4 (within-page null)": {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "n_runs": 30,
+    "passed": true,
+    "status": "pass",
+    "failed_runs": [],
+    "values": [
+     -1.3248594250035877,
+     -0.787726361443376,
+     -1.3248594250035877,
+     -0.787726361443376,
+     -1.3248594250035877,
+     -0.787726361443376,
+     -1.3248594250035877,
+     -0.787726361443376,
+     -0.5527899270645489,
+     -0.5527899270645489,
+     -0.5527899270645489,
+     -0.5527899270645489,
+     -0.5527899270645489,
+     -0.5527899270645489,
+     -0.5527899270645489,
+     -0.5527899270645489,
+     -0.6850051713891129,
+     -0.03546634510659708,
+     -0.6850051713891129,
+     -0.03546634510659708,
+     -0.6850051713891129,
+     -0.03546634510659708,
+     -0.6850051713891129,
+     -0.03546634510659708,
+     1.159208925993514,
+     0.4221079375488126,
+     -0.7510215483227776,
+     -0.7510215483227776,
+     -0.2897236433362607,
+     0.06504290062202278
+    ],
+    "threshold": "|z| < 4"
+   },
+   "PC titles at 25% of paragraph starts: detection rate >= 0.90": {
+    "gate": "PC titles at 25% of paragraph starts: detection rate >= 0.90",
+    "n_runs": 1,
+    "passed": true,
+    "status": "pass",
+    "failed_runs": [],
+    "values": [
+     1.0
+    ],
+    "threshold": ">= 0.90 of 30 seeds"
+   },
+   "PC false-positive rate (effect 0 and every negative) <= 0.10": {
+    "gate": "PC false-positive rate (effect 0 and every negative) <= 0.10",
+    "n_runs": 1,
+    "passed": true,
+    "status": "pass",
+    "failed_runs": [],
+    "values": [
+     0.0
+    ],
+    "threshold": "<= 0.10"
+   }
+  },
+  "runs": [
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.3195089468703698,
+    "threshold": "|z| < 4",
+    "run": "zl/glyph/split",
+    "detail": null,
+    "order": 0
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.09666923646669547,
+    "threshold": "|z| < 4",
+    "run": "zl/glyph/split",
+    "detail": null,
+    "order": 1
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -1.3682228978880187,
+    "threshold": "|z| < 4",
+    "run": "zl/glyph/split",
+    "detail": null,
+    "order": 2
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.1697771276469843,
+    "threshold": "|z| < 4",
+    "run": "zl/glyph/split",
+    "detail": null,
+    "order": 3
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.3195089468703698,
+    "threshold": "|z| < 4",
+    "run": "zl/glyph/split",
+    "detail": null,
+    "order": 4
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.5025989083753011,
+    "threshold": "|z| < 4",
+    "run": "zl/glyph/split",
+    "detail": null,
+    "order": 5
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -1.3248594250035877,
+    "threshold": "|z| < 4",
+    "run": "zl/glyph/split",
+    "detail": null,
+    "order": 6
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.5598542580979213,
+    "threshold": "|z| < 4",
+    "run": "zl/glyph/merge",
+    "detail": null,
+    "order": 7
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.3736755407562546,
+    "threshold": "|z| < 4",
+    "run": "zl/glyph/merge",
+    "detail": null,
+    "order": 8
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.5804911802441648,
+    "threshold": "|z| < 4",
+    "run": "zl/glyph/merge",
+    "detail": null,
+    "order": 9
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.07085103995928929,
+    "threshold": "|z| < 4",
+    "run": "zl/glyph/merge",
+    "detail": null,
+    "order": 10
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.5598542580979213,
+    "threshold": "|z| < 4",
+    "run": "zl/glyph/merge",
+    "detail": null,
+    "order": 11
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -1.0873546420682716,
+    "threshold": "|z| < 4",
+    "run": "zl/glyph/merge",
+    "detail": null,
+    "order": 12
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.787726361443376,
+    "threshold": "|z| < 4",
+    "run": "zl/glyph/merge",
+    "detail": null,
+    "order": 13
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.3195089468703698,
+    "threshold": "|z| < 4",
+    "run": "zl/s3/split",
+    "detail": null,
+    "order": 14
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.09666923646669547,
+    "threshold": "|z| < 4",
+    "run": "zl/s3/split",
+    "detail": null,
+    "order": 15
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -1.3682228978880187,
+    "threshold": "|z| < 4",
+    "run": "zl/s3/split",
+    "detail": null,
+    "order": 16
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.1697771276469843,
+    "threshold": "|z| < 4",
+    "run": "zl/s3/split",
+    "detail": null,
+    "order": 17
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.3195089468703698,
+    "threshold": "|z| < 4",
+    "run": "zl/s3/split",
+    "detail": null,
+    "order": 18
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.11624932612109423,
+    "threshold": "|z| < 4",
+    "run": "zl/s3/split",
+    "detail": null,
+    "order": 19
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -1.3248594250035877,
+    "threshold": "|z| < 4",
+    "run": "zl/s3/split",
+    "detail": null,
+    "order": 20
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.5598542580979213,
+    "threshold": "|z| < 4",
+    "run": "zl/s3/merge",
+    "detail": null,
+    "order": 21
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.3736755407562546,
+    "threshold": "|z| < 4",
+    "run": "zl/s3/merge",
+    "detail": null,
+    "order": 22
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.5804911802441648,
+    "threshold": "|z| < 4",
+    "run": "zl/s3/merge",
+    "detail": null,
+    "order": 23
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.07085103995928929,
+    "threshold": "|z| < 4",
+    "run": "zl/s3/merge",
+    "detail": null,
+    "order": 24
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.5598542580979213,
+    "threshold": "|z| < 4",
+    "run": "zl/s3/merge",
+    "detail": null,
+    "order": 25
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.17907527843740506,
+    "threshold": "|z| < 4",
+    "run": "zl/s3/merge",
+    "detail": null,
+    "order": 26
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.787726361443376,
+    "threshold": "|z| < 4",
+    "run": "zl/s3/merge",
+    "detail": null,
+    "order": 27
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.3195089468703698,
+    "threshold": "|z| < 4",
+    "run": "zl/stolfi/split",
+    "detail": null,
+    "order": 28
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.09666923646669547,
+    "threshold": "|z| < 4",
+    "run": "zl/stolfi/split",
+    "detail": null,
+    "order": 29
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -1.3682228978880187,
+    "threshold": "|z| < 4",
+    "run": "zl/stolfi/split",
+    "detail": null,
+    "order": 30
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.1697771276469843,
+    "threshold": "|z| < 4",
+    "run": "zl/stolfi/split",
+    "detail": null,
+    "order": 31
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.3195089468703698,
+    "threshold": "|z| < 4",
+    "run": "zl/stolfi/split",
+    "detail": null,
+    "order": 32
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.2185990400522841,
+    "threshold": "|z| < 4",
+    "run": "zl/stolfi/split",
+    "detail": null,
+    "order": 33
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -1.3248594250035877,
+    "threshold": "|z| < 4",
+    "run": "zl/stolfi/split",
+    "detail": null,
+    "order": 34
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.5598542580979213,
+    "threshold": "|z| < 4",
+    "run": "zl/stolfi/merge",
+    "detail": null,
+    "order": 35
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.3736755407562546,
+    "threshold": "|z| < 4",
+    "run": "zl/stolfi/merge",
+    "detail": null,
+    "order": 36
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.5804911802441648,
+    "threshold": "|z| < 4",
+    "run": "zl/stolfi/merge",
+    "detail": null,
+    "order": 37
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.07085103995928929,
+    "threshold": "|z| < 4",
+    "run": "zl/stolfi/merge",
+    "detail": null,
+    "order": 38
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.5598542580979213,
+    "threshold": "|z| < 4",
+    "run": "zl/stolfi/merge",
+    "detail": null,
+    "order": 39
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.2025739105355766,
+    "threshold": "|z| < 4",
+    "run": "zl/stolfi/merge",
+    "detail": null,
+    "order": 40
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.787726361443376,
+    "threshold": "|z| < 4",
+    "run": "zl/stolfi/merge",
+    "detail": null,
+    "order": 41
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.3195089468703698,
+    "threshold": "|z| < 4",
+    "run": "zl/raw/split",
+    "detail": null,
+    "order": 42
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.09666923646669547,
+    "threshold": "|z| < 4",
+    "run": "zl/raw/split",
+    "detail": null,
+    "order": 43
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -1.3682228978880187,
+    "threshold": "|z| < 4",
+    "run": "zl/raw/split",
+    "detail": null,
+    "order": 44
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.1697771276469843,
+    "threshold": "|z| < 4",
+    "run": "zl/raw/split",
+    "detail": null,
+    "order": 45
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.3195089468703698,
+    "threshold": "|z| < 4",
+    "run": "zl/raw/split",
+    "detail": null,
+    "order": 46
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.38276086145712107,
+    "threshold": "|z| < 4",
+    "run": "zl/raw/split",
+    "detail": null,
+    "order": 47
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -1.3248594250035877,
+    "threshold": "|z| < 4",
+    "run": "zl/raw/split",
+    "detail": null,
+    "order": 48
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.5598542580979213,
+    "threshold": "|z| < 4",
+    "run": "zl/raw/merge",
+    "detail": null,
+    "order": 49
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.3736755407562546,
+    "threshold": "|z| < 4",
+    "run": "zl/raw/merge",
+    "detail": null,
+    "order": 50
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.5804911802441648,
+    "threshold": "|z| < 4",
+    "run": "zl/raw/merge",
+    "detail": null,
+    "order": 51
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.07085103995928929,
+    "threshold": "|z| < 4",
+    "run": "zl/raw/merge",
+    "detail": null,
+    "order": 52
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.5598542580979213,
+    "threshold": "|z| < 4",
+    "run": "zl/raw/merge",
+    "detail": null,
+    "order": 53
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.6933635611347262,
+    "threshold": "|z| < 4",
+    "run": "zl/raw/merge",
+    "detail": null,
+    "order": 54
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.787726361443376,
+    "threshold": "|z| < 4",
+    "run": "zl/raw/merge",
+    "detail": null,
+    "order": 55
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.9221785902083139,
+    "threshold": "|z| < 4",
+    "run": "it/glyph/split",
+    "detail": null,
+    "order": 56
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.114534241338248,
+    "threshold": "|z| < 4",
+    "run": "it/glyph/split",
+    "detail": null,
+    "order": 57
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.22760187562934636,
+    "threshold": "|z| < 4",
+    "run": "it/glyph/split",
+    "detail": null,
+    "order": 58
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.028541400787440687,
+    "threshold": "|z| < 4",
+    "run": "it/glyph/split",
+    "detail": null,
+    "order": 59
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.9221785902083139,
+    "threshold": "|z| < 4",
+    "run": "it/glyph/split",
+    "detail": null,
+    "order": 60
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.19001000078954478,
+    "threshold": "|z| < 4",
+    "run": "it/glyph/split",
+    "detail": null,
+    "order": 61
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.5527899270645489,
+    "threshold": "|z| < 4",
+    "run": "it/glyph/split",
+    "detail": null,
+    "order": 62
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.9221785902083139,
+    "threshold": "|z| < 4",
+    "run": "it/glyph/merge",
+    "detail": null,
+    "order": 63
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.114534241338248,
+    "threshold": "|z| < 4",
+    "run": "it/glyph/merge",
+    "detail": null,
+    "order": 64
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.22760187562934636,
+    "threshold": "|z| < 4",
+    "run": "it/glyph/merge",
+    "detail": null,
+    "order": 65
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.028541400787440687,
+    "threshold": "|z| < 4",
+    "run": "it/glyph/merge",
+    "detail": null,
+    "order": 66
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.9221785902083139,
+    "threshold": "|z| < 4",
+    "run": "it/glyph/merge",
+    "detail": null,
+    "order": 67
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.19001000078954478,
+    "threshold": "|z| < 4",
+    "run": "it/glyph/merge",
+    "detail": null,
+    "order": 68
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.5527899270645489,
+    "threshold": "|z| < 4",
+    "run": "it/glyph/merge",
+    "detail": null,
+    "order": 69
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.9221785902083139,
+    "threshold": "|z| < 4",
+    "run": "it/s3/split",
+    "detail": null,
+    "order": 70
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.114534241338248,
+    "threshold": "|z| < 4",
+    "run": "it/s3/split",
+    "detail": null,
+    "order": 71
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.22760187562934636,
+    "threshold": "|z| < 4",
+    "run": "it/s3/split",
+    "detail": null,
+    "order": 72
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.028541400787440687,
+    "threshold": "|z| < 4",
+    "run": "it/s3/split",
+    "detail": null,
+    "order": 73
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.9221785902083139,
+    "threshold": "|z| < 4",
+    "run": "it/s3/split",
+    "detail": null,
+    "order": 74
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -1.7402897436458393,
+    "threshold": "|z| < 4",
+    "run": "it/s3/split",
+    "detail": null,
+    "order": 75
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.5527899270645489,
+    "threshold": "|z| < 4",
+    "run": "it/s3/split",
+    "detail": null,
+    "order": 76
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.9221785902083139,
+    "threshold": "|z| < 4",
+    "run": "it/s3/merge",
+    "detail": null,
+    "order": 77
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.114534241338248,
+    "threshold": "|z| < 4",
+    "run": "it/s3/merge",
+    "detail": null,
+    "order": 78
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.22760187562934636,
+    "threshold": "|z| < 4",
+    "run": "it/s3/merge",
+    "detail": null,
+    "order": 79
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.028541400787440687,
+    "threshold": "|z| < 4",
+    "run": "it/s3/merge",
+    "detail": null,
+    "order": 80
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.9221785902083139,
+    "threshold": "|z| < 4",
+    "run": "it/s3/merge",
+    "detail": null,
+    "order": 81
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -1.7402897436458393,
+    "threshold": "|z| < 4",
+    "run": "it/s3/merge",
+    "detail": null,
+    "order": 82
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.5527899270645489,
+    "threshold": "|z| < 4",
+    "run": "it/s3/merge",
+    "detail": null,
+    "order": 83
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.9221785902083139,
+    "threshold": "|z| < 4",
+    "run": "it/stolfi/split",
+    "detail": null,
+    "order": 84
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.114534241338248,
+    "threshold": "|z| < 4",
+    "run": "it/stolfi/split",
+    "detail": null,
+    "order": 85
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.22760187562934636,
+    "threshold": "|z| < 4",
+    "run": "it/stolfi/split",
+    "detail": null,
+    "order": 86
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.028541400787440687,
+    "threshold": "|z| < 4",
+    "run": "it/stolfi/split",
+    "detail": null,
+    "order": 87
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.9221785902083139,
+    "threshold": "|z| < 4",
+    "run": "it/stolfi/split",
+    "detail": null,
+    "order": 88
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.3059300639771017,
+    "threshold": "|z| < 4",
+    "run": "it/stolfi/split",
+    "detail": null,
+    "order": 89
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.5527899270645489,
+    "threshold": "|z| < 4",
+    "run": "it/stolfi/split",
+    "detail": null,
+    "order": 90
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.9221785902083139,
+    "threshold": "|z| < 4",
+    "run": "it/stolfi/merge",
+    "detail": null,
+    "order": 91
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.114534241338248,
+    "threshold": "|z| < 4",
+    "run": "it/stolfi/merge",
+    "detail": null,
+    "order": 92
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.22760187562934636,
+    "threshold": "|z| < 4",
+    "run": "it/stolfi/merge",
+    "detail": null,
+    "order": 93
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.028541400787440687,
+    "threshold": "|z| < 4",
+    "run": "it/stolfi/merge",
+    "detail": null,
+    "order": 94
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.9221785902083139,
+    "threshold": "|z| < 4",
+    "run": "it/stolfi/merge",
+    "detail": null,
+    "order": 95
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.3059300639771017,
+    "threshold": "|z| < 4",
+    "run": "it/stolfi/merge",
+    "detail": null,
+    "order": 96
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.5527899270645489,
+    "threshold": "|z| < 4",
+    "run": "it/stolfi/merge",
+    "detail": null,
+    "order": 97
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.9221785902083139,
+    "threshold": "|z| < 4",
+    "run": "it/raw/split",
+    "detail": null,
+    "order": 98
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.114534241338248,
+    "threshold": "|z| < 4",
+    "run": "it/raw/split",
+    "detail": null,
+    "order": 99
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.22760187562934636,
+    "threshold": "|z| < 4",
+    "run": "it/raw/split",
+    "detail": null,
+    "order": 100
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.028541400787440687,
+    "threshold": "|z| < 4",
+    "run": "it/raw/split",
+    "detail": null,
+    "order": 101
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.9221785902083139,
+    "threshold": "|z| < 4",
+    "run": "it/raw/split",
+    "detail": null,
+    "order": 102
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -1.4713859928060564,
+    "threshold": "|z| < 4",
+    "run": "it/raw/split",
+    "detail": null,
+    "order": 103
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.5527899270645489,
+    "threshold": "|z| < 4",
+    "run": "it/raw/split",
+    "detail": null,
+    "order": 104
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.9221785902083139,
+    "threshold": "|z| < 4",
+    "run": "it/raw/merge",
+    "detail": null,
+    "order": 105
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.114534241338248,
+    "threshold": "|z| < 4",
+    "run": "it/raw/merge",
+    "detail": null,
+    "order": 106
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.22760187562934636,
+    "threshold": "|z| < 4",
+    "run": "it/raw/merge",
+    "detail": null,
+    "order": 107
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.028541400787440687,
+    "threshold": "|z| < 4",
+    "run": "it/raw/merge",
+    "detail": null,
+    "order": 108
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.9221785902083139,
+    "threshold": "|z| < 4",
+    "run": "it/raw/merge",
+    "detail": null,
+    "order": 109
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -1.4713859928060564,
+    "threshold": "|z| < 4",
+    "run": "it/raw/merge",
+    "detail": null,
+    "order": 110
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.5527899270645489,
+    "threshold": "|z| < 4",
+    "run": "it/raw/merge",
+    "detail": null,
+    "order": 111
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.34600732782482935,
+    "threshold": "|z| < 4",
+    "run": "rf/glyph/split",
+    "detail": null,
+    "order": 112
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -1.6992052360481955,
+    "threshold": "|z| < 4",
+    "run": "rf/glyph/split",
+    "detail": null,
+    "order": 113
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.20680226776407207,
+    "threshold": "|z| < 4",
+    "run": "rf/glyph/split",
+    "detail": null,
+    "order": 114
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.33028337406122077,
+    "threshold": "|z| < 4",
+    "run": "rf/glyph/split",
+    "detail": null,
+    "order": 115
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.34600732782482935,
+    "threshold": "|z| < 4",
+    "run": "rf/glyph/split",
+    "detail": null,
+    "order": 116
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.368681788051662,
+    "threshold": "|z| < 4",
+    "run": "rf/glyph/split",
+    "detail": null,
+    "order": 117
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.6850051713891129,
+    "threshold": "|z| < 4",
+    "run": "rf/glyph/split",
+    "detail": null,
+    "order": 118
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.5403072782485407,
+    "threshold": "|z| < 4",
+    "run": "rf/glyph/merge",
+    "detail": null,
+    "order": 119
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -1.2323630382869823,
+    "threshold": "|z| < 4",
+    "run": "rf/glyph/merge",
+    "detail": null,
+    "order": 120
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.8278262455807555,
+    "threshold": "|z| < 4",
+    "run": "rf/glyph/merge",
+    "detail": null,
+    "order": 121
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.2854843962155777,
+    "threshold": "|z| < 4",
+    "run": "rf/glyph/merge",
+    "detail": null,
+    "order": 122
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.5403072782485407,
+    "threshold": "|z| < 4",
+    "run": "rf/glyph/merge",
+    "detail": null,
+    "order": 123
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.5914324614640503,
+    "threshold": "|z| < 4",
+    "run": "rf/glyph/merge",
+    "detail": null,
+    "order": 124
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.03546634510659708,
+    "threshold": "|z| < 4",
+    "run": "rf/glyph/merge",
+    "detail": null,
+    "order": 125
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.34600732782482935,
+    "threshold": "|z| < 4",
+    "run": "rf/s3/split",
+    "detail": null,
+    "order": 126
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -1.6992052360481955,
+    "threshold": "|z| < 4",
+    "run": "rf/s3/split",
+    "detail": null,
+    "order": 127
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.20680226776407207,
+    "threshold": "|z| < 4",
+    "run": "rf/s3/split",
+    "detail": null,
+    "order": 128
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.33028337406122077,
+    "threshold": "|z| < 4",
+    "run": "rf/s3/split",
+    "detail": null,
+    "order": 129
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.34600732782482935,
+    "threshold": "|z| < 4",
+    "run": "rf/s3/split",
+    "detail": null,
+    "order": 130
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.5187283150038385,
+    "threshold": "|z| < 4",
+    "run": "rf/s3/split",
+    "detail": null,
+    "order": 131
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.6850051713891129,
+    "threshold": "|z| < 4",
+    "run": "rf/s3/split",
+    "detail": null,
+    "order": 132
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.5403072782485407,
+    "threshold": "|z| < 4",
+    "run": "rf/s3/merge",
+    "detail": null,
+    "order": 133
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -1.2323630382869823,
+    "threshold": "|z| < 4",
+    "run": "rf/s3/merge",
+    "detail": null,
+    "order": 134
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.8278262455807555,
+    "threshold": "|z| < 4",
+    "run": "rf/s3/merge",
+    "detail": null,
+    "order": 135
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.2854843962155777,
+    "threshold": "|z| < 4",
+    "run": "rf/s3/merge",
+    "detail": null,
+    "order": 136
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.5403072782485407,
+    "threshold": "|z| < 4",
+    "run": "rf/s3/merge",
+    "detail": null,
+    "order": 137
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.12668294295145707,
+    "threshold": "|z| < 4",
+    "run": "rf/s3/merge",
+    "detail": null,
+    "order": 138
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.03546634510659708,
+    "threshold": "|z| < 4",
+    "run": "rf/s3/merge",
+    "detail": null,
+    "order": 139
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.34600732782482935,
+    "threshold": "|z| < 4",
+    "run": "rf/stolfi/split",
+    "detail": null,
+    "order": 140
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -1.6992052360481955,
+    "threshold": "|z| < 4",
+    "run": "rf/stolfi/split",
+    "detail": null,
+    "order": 141
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.20680226776407207,
+    "threshold": "|z| < 4",
+    "run": "rf/stolfi/split",
+    "detail": null,
+    "order": 142
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.33028337406122077,
+    "threshold": "|z| < 4",
+    "run": "rf/stolfi/split",
+    "detail": null,
+    "order": 143
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.34600732782482935,
+    "threshold": "|z| < 4",
+    "run": "rf/stolfi/split",
+    "detail": null,
+    "order": 144
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -1.8811337565747595,
+    "threshold": "|z| < 4",
+    "run": "rf/stolfi/split",
+    "detail": null,
+    "order": 145
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.6850051713891129,
+    "threshold": "|z| < 4",
+    "run": "rf/stolfi/split",
+    "detail": null,
+    "order": 146
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.5403072782485407,
+    "threshold": "|z| < 4",
+    "run": "rf/stolfi/merge",
+    "detail": null,
+    "order": 147
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -1.2323630382869823,
+    "threshold": "|z| < 4",
+    "run": "rf/stolfi/merge",
+    "detail": null,
+    "order": 148
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.8278262455807555,
+    "threshold": "|z| < 4",
+    "run": "rf/stolfi/merge",
+    "detail": null,
+    "order": 149
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.2854843962155777,
+    "threshold": "|z| < 4",
+    "run": "rf/stolfi/merge",
+    "detail": null,
+    "order": 150
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.5403072782485407,
+    "threshold": "|z| < 4",
+    "run": "rf/stolfi/merge",
+    "detail": null,
+    "order": 151
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -2.1064733079581157,
+    "threshold": "|z| < 4",
+    "run": "rf/stolfi/merge",
+    "detail": null,
+    "order": 152
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.03546634510659708,
+    "threshold": "|z| < 4",
+    "run": "rf/stolfi/merge",
+    "detail": null,
+    "order": 153
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.34600732782482935,
+    "threshold": "|z| < 4",
+    "run": "rf/raw/split",
+    "detail": null,
+    "order": 154
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -1.6992052360481955,
+    "threshold": "|z| < 4",
+    "run": "rf/raw/split",
+    "detail": null,
+    "order": 155
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.20680226776407207,
+    "threshold": "|z| < 4",
+    "run": "rf/raw/split",
+    "detail": null,
+    "order": 156
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.33028337406122077,
+    "threshold": "|z| < 4",
+    "run": "rf/raw/split",
+    "detail": null,
+    "order": 157
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.34600732782482935,
+    "threshold": "|z| < 4",
+    "run": "rf/raw/split",
+    "detail": null,
+    "order": 158
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.8593033326278299,
+    "threshold": "|z| < 4",
+    "run": "rf/raw/split",
+    "detail": null,
+    "order": 159
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.6850051713891129,
+    "threshold": "|z| < 4",
+    "run": "rf/raw/split",
+    "detail": null,
+    "order": 160
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.5403072782485407,
+    "threshold": "|z| < 4",
+    "run": "rf/raw/merge",
+    "detail": null,
+    "order": 161
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -1.2323630382869823,
+    "threshold": "|z| < 4",
+    "run": "rf/raw/merge",
+    "detail": null,
+    "order": 162
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.8278262455807555,
+    "threshold": "|z| < 4",
+    "run": "rf/raw/merge",
+    "detail": null,
+    "order": 163
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.2854843962155777,
+    "threshold": "|z| < 4",
+    "run": "rf/raw/merge",
+    "detail": null,
+    "order": 164
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.5403072782485407,
+    "threshold": "|z| < 4",
+    "run": "rf/raw/merge",
+    "detail": null,
+    "order": 165
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.7164385327210038,
+    "threshold": "|z| < 4",
+    "run": "rf/raw/merge",
+    "detail": null,
+    "order": 166
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.03546634510659708,
+    "threshold": "|z| < 4",
+    "run": "rf/raw/merge",
+    "detail": null,
+    "order": 167
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.0529465951233679,
+    "threshold": "|z| < 4",
+    "run": "gc/raw/split",
+    "detail": null,
+    "order": 168
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.22593401048654535,
+    "threshold": "|z| < 4",
+    "run": "gc/raw/split",
+    "detail": null,
+    "order": 169
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.8831000306745533,
+    "threshold": "|z| < 4",
+    "run": "gc/raw/split",
+    "detail": null,
+    "order": 170
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.27935482973356035,
+    "threshold": "|z| < 4",
+    "run": "gc/raw/split",
+    "detail": null,
+    "order": 171
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.0529465951233679,
+    "threshold": "|z| < 4",
+    "run": "gc/raw/split",
+    "detail": null,
+    "order": 172
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.6590077513604684,
+    "threshold": "|z| < 4",
+    "run": "gc/raw/split",
+    "detail": null,
+    "order": 173
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.159208925993514,
+    "threshold": "|z| < 4",
+    "run": "gc/raw/split",
+    "detail": null,
+    "order": 174
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.1404501619333948,
+    "threshold": "|z| < 4",
+    "run": "gc/raw/merge",
+    "detail": null,
+    "order": 175
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.1161996413474928,
+    "threshold": "|z| < 4",
+    "run": "gc/raw/merge",
+    "detail": null,
+    "order": 176
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -1.451010071919153,
+    "threshold": "|z| < 4",
+    "run": "gc/raw/merge",
+    "detail": null,
+    "order": 177
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.1369126257421451,
+    "threshold": "|z| < 4",
+    "run": "gc/raw/merge",
+    "detail": null,
+    "order": 178
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.1404501619333948,
+    "threshold": "|z| < 4",
+    "run": "gc/raw/merge",
+    "detail": null,
+    "order": 179
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.40404321488333544,
+    "threshold": "|z| < 4",
+    "run": "gc/raw/merge",
+    "detail": null,
+    "order": 180
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.4221079375488126,
+    "threshold": "|z| < 4",
+    "run": "gc/raw/merge",
+    "detail": null,
+    "order": 181
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.5924573269886856,
+    "threshold": "|z| < 4",
+    "run": "cd/raw/split",
+    "detail": null,
+    "order": 182
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.6989064391864444,
+    "threshold": "|z| < 4",
+    "run": "cd/raw/split",
+    "detail": null,
+    "order": 183
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.8535326805120054,
+    "threshold": "|z| < 4",
+    "run": "cd/raw/split",
+    "detail": null,
+    "order": 184
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.5154824154693706,
+    "threshold": "|z| < 4",
+    "run": "cd/raw/split",
+    "detail": null,
+    "order": 185
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.5924573269886856,
+    "threshold": "|z| < 4",
+    "run": "cd/raw/split",
+    "detail": null,
+    "order": 186
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.27116785425331547,
+    "threshold": "|z| < 4",
+    "run": "cd/raw/split",
+    "detail": null,
+    "order": 187
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.7510215483227776,
+    "threshold": "|z| < 4",
+    "run": "cd/raw/split",
+    "detail": null,
+    "order": 188
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.5924573269886856,
+    "threshold": "|z| < 4",
+    "run": "cd/raw/merge",
+    "detail": null,
+    "order": 189
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.6989064391864444,
+    "threshold": "|z| < 4",
+    "run": "cd/raw/merge",
+    "detail": null,
+    "order": 190
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.8535326805120054,
+    "threshold": "|z| < 4",
+    "run": "cd/raw/merge",
+    "detail": null,
+    "order": 191
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.5154824154693706,
+    "threshold": "|z| < 4",
+    "run": "cd/raw/merge",
+    "detail": null,
+    "order": 192
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.5924573269886856,
+    "threshold": "|z| < 4",
+    "run": "cd/raw/merge",
+    "detail": null,
+    "order": 193
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.27116785425331547,
+    "threshold": "|z| < 4",
+    "run": "cd/raw/merge",
+    "detail": null,
+    "order": 194
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.7510215483227776,
+    "threshold": "|z| < 4",
+    "run": "cd/raw/merge",
+    "detail": null,
+    "order": 195
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 2.000799187658308,
+    "threshold": "|z| < 4",
+    "run": "fg/raw/split",
+    "detail": null,
+    "order": 196
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.092043595039322,
+    "threshold": "|z| < 4",
+    "run": "fg/raw/split",
+    "detail": null,
+    "order": 197
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.5664187040479568,
+    "threshold": "|z| < 4",
+    "run": "fg/raw/split",
+    "detail": null,
+    "order": 198
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.7371759926945427,
+    "threshold": "|z| < 4",
+    "run": "fg/raw/split",
+    "detail": null,
+    "order": 199
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 2.000799187658308,
+    "threshold": "|z| < 4",
+    "run": "fg/raw/split",
+    "detail": null,
+    "order": 200
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 3.368969780885744,
+    "threshold": "|z| < 4",
+    "run": "fg/raw/split",
+    "detail": null,
+    "order": 201
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.2897236433362607,
+    "threshold": "|z| < 4",
+    "run": "fg/raw/split",
+    "detail": null,
+    "order": 202
+   },
+   {
+    "gate": "NC latin_bede: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.22872963379186495,
+    "threshold": "|z| < 4",
+    "run": "fg/raw/merge",
+    "detail": null,
+    "order": 203
+   },
+   {
+    "gate": "NC latin_caesar: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.5983754951839604,
+    "threshold": "|z| < 4",
+    "run": "fg/raw/merge",
+    "detail": null,
+    "order": 204
+   },
+   {
+    "gate": "NC italian_dante: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.3472655844933248,
+    "threshold": "|z| < 4",
+    "run": "fg/raw/merge",
+    "detail": null,
+    "order": 205
+   },
+   {
+    "gate": "NC italian_prose: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 1.9713617409595126,
+    "threshold": "|z| < 4",
+    "run": "fg/raw/merge",
+    "detail": null,
+    "order": 206
+   },
+   {
+    "gate": "NC latin_encrypted: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.22872963379186495,
+    "threshold": "|z| < 4",
+    "run": "fg/raw/merge",
+    "detail": null,
+    "order": 207
+   },
+   {
+    "gate": "NC timm_generated: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": -0.05673625679591425,
+    "threshold": "|z| < 4",
+    "run": "fg/raw/merge",
+    "detail": null,
+    "order": 208
+   },
+   {
+    "gate": "NC voynich_shuffled: once_pi |z| < 4 (within-page null)",
+    "passed": true,
+    "value": 0.06504290062202278,
+    "threshold": "|z| < 4",
+    "run": "fg/raw/merge",
+    "detail": null,
+    "order": 209
+   },
+   {
+    "gate": "PC titles at 25% of paragraph starts: detection rate >= 0.90",
+    "passed": true,
+    "value": 1.0,
+    "threshold": ">= 0.90 of 30 seeds",
+    "run": "zl/glyph/split",
+    "detail": null,
+    "order": 210
+   },
+   {
+    "gate": "PC false-positive rate (effect 0 and every negative) <= 0.10",
+    "passed": true,
+    "value": 0.0,
+    "threshold": "<= 0.10",
+    "run": "zl/glyph/split",
+    "detail": null,
+    "order": 211
+   }
+  ]
+ },
+ "runtime": {
+  "grid_seconds": 624.8,
+  "power_seconds": 612.9,
+  "gates_power_analysis_seconds": 0.5,
+  "projection": {
+   "basis": "full-count calibration block zl/glyph/split",
+   "blocks": 30,
+   "load_seconds_per_block": 9.54,
+   "seconds_per_token_draw": 5.159757792240625e-07,
+   "ci_grid_seconds": 624.8,
+   "full_grid_seconds_projected": 5135.8,
+   "full_grid_seconds_per_block_projected": 171.2,
+   "power_detection_runs": 420,
+   "full_power_seconds_projected": 1977.3,
+   "full_total_minutes_projected": 118.6,
+   "machine_note": "measured on a shared 16-core machine under load (load average 20-35), one core, nice 10",
+   "calibration": {
+    "block": "zl/glyph/split",
+    "n_seeds": 1000,
+    "control_seeds": 200,
+    "seconds": 181.2,
+    "cells": 30
+   }
+  }
+ },
+ "notes": [
+  "Harness demonstration only: no verdict is claimed and no REPORT is written.",
+  "CI scale: null draw counts are below rule 10; the document is marked pilot.",
+  "once_pi is carving-invariant by construction (word identity does not depend on the glyph carving); identical values across carvings are the expected check, not a replication.  A real rerun should not cross a carving-invariant statistic with carvings: it inflates the Holm family.",
+  "Holm family 792 cells: an empirical p needs >= 15840 draws before any cell can pass (792 cells floor-blocked at this scale); p_holm_z (from z, parametric) is reported beside p_holm."
+ ],
+ "holm": {
+  "family_size": 792,
+  "alpha": 0.05,
+  "draws_needed_for_empirical_holm": 15840,
+  "cells_floor_blocked": 792
+ },
+ "power": {
+  "curve": [
+   {
+    "effect": 0.01,
+    "n_seeds": 30,
+    "detected": 0,
+    "rate": 0.0,
+    "wilson_lo": 0.0,
+    "wilson_hi": 0.11351339476145204,
+    "mean_z": 0.37366538347373124
+   },
+   {
+    "effect": 0.02,
+    "n_seeds": 30,
+    "detected": 0,
+    "rate": 0.0,
+    "wilson_lo": 0.0,
+    "wilson_hi": 0.11351339476145204,
+    "mean_z": 1.0238749628913169
+   },
+   {
+    "effect": 0.05,
+    "n_seeds": 30,
+    "detected": 6,
+    "rate": 0.2,
+    "wilson_lo": 0.09505107121882947,
+    "wilson_hi": 0.3730569656380418,
+    "mean_z": 3.1270657711051033
+   },
+   {
+    "effect": 0.1,
+    "n_seeds": 30,
+    "detected": 30,
+    "rate": 1.0,
+    "wilson_lo": 0.886486605238548,
+    "wilson_hi": 1.0,
+    "mean_z": 6.493468231768059
+   },
+   {
+    "effect": 0.25,
+    "n_seeds": 30,
+    "detected": 30,
+    "rate": 1.0,
+    "wilson_lo": 0.886486605238548,
+    "wilson_hi": 1.0,
+    "mean_z": 16.0084934040592
+   },
+   {
+    "effect": 0.5,
+    "n_seeds": 30,
+    "detected": 30,
+    "rate": 1.0,
+    "wilson_lo": 0.886486605238548,
+    "wilson_hi": 1.0,
+    "mean_z": 32.49471626758861
+   },
+   {
+    "effect": 1.0,
+    "n_seeds": 30,
+    "detected": 30,
+    "rate": 1.0,
+    "wilson_lo": 0.886486605238548,
+    "wilson_hi": 1.0,
+    "mean_z": 63.1974330380957
+   }
+  ],
+  "false_positive_rate": 0.0,
+  "negatives": {
+   "latin_bede": 0.0,
+   "latin_caesar": 0.0,
+   "italian_dante": 0.0,
+   "italian_prose": 0.0,
+   "latin_encrypted": 0.0,
+   "timm_generated": 0.0
+  },
+  "min_detectable_effect": 0.1,
+  "sample_size_90pct": [
+   {
+    "stratum": "all",
+    "n_pi": 739,
+    "z": 30.143455964480204,
+    "n_pi_for_90pct_power": 9,
+    "available_is_enough": true
+   },
+   {
+    "stratum": "hand=1",
+    "n_pi": 227,
+    "z": 15.120386703261673,
+    "n_pi_for_90pct_power": 11,
+    "available_is_enough": true
+   },
+   {
+    "stratum": "hand=2",
+    "n_pi": 161,
+    "z": 21.437155613066366,
+    "n_pi_for_90pct_power": 4,
+    "available_is_enough": true
+   },
+   {
+    "stratum": "hand=3",
+    "n_pi": 293,
+    "z": 17.099035642377746,
+    "n_pi_for_90pct_power": 11,
+    "available_is_enough": true
+   },
+   {
+    "stratum": "hand=4",
+    "n_pi": 29,
+    "z": 3.0987242340339045,
+    "n_pi_for_90pct_power": 32,
+    "available_is_enough": false
+   },
+   {
+    "stratum": "hand=5",
+    "n_pi": 16,
+    "z": 3.2738028705008078,
+    "n_pi_for_90pct_power": 16,
+    "available_is_enough": true
+   },
+   {
+    "stratum": "currier=A",
+    "n_pi": 234,
+    "z": 15.493096318023492,
+    "n_pi_for_90pct_power": 11,
+    "available_is_enough": true
+   },
+   {
+    "stratum": "currier=B",
+    "n_pi": 478,
+    "z": 24.38995479513027,
+    "n_pi_for_90pct_power": 9,
+    "available_is_enough": true
+   },
+   {
+    "stratum": "section=biological",
+    "n_pi": 86,
+    "z": 11.982953085889744,
+    "n_pi_for_90pct_power": 7,
+    "available_is_enough": true
+   },
+   {
+    "stratum": "section=cosmological",
+    "n_pi": 23,
+    "z": 1.1581689814276188,
+    "n_pi_for_90pct_power": 181,
+    "available_is_enough": false
+   },
+   {
+    "stratum": "section=herbal",
+    "n_pi": 247,
+    "z": 17.754322532453532,
+    "n_pi_for_90pct_power": 9,
+    "available_is_enough": true
+   },
+   {
+    "stratum": "section=pharmaceutical",
+    "n_pi": 44,
+    "z": 6.647852122680039,
+    "n_pi_for_90pct_power": 11,
+    "available_is_enough": true
+   },
+   {
+    "stratum": "section=stars",
+    "n_pi": 291,
+    "z": 13.378552937625836,
+    "n_pi_for_90pct_power": 18,
+    "available_is_enough": true
+   },
+   {
+    "stratum": "section=text_only",
+    "n_pi": 31,
+    "z": 5.073148390143797,
+    "n_pi_for_90pct_power": 13,
+    "available_is_enough": true
+   }
+  ]
+ },
+ "cells": {
+  "total": 912,
+  "tested": 792,
+  "not_applicable": 36,
+  "skipped_small": 84
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "note": "Frozen before analysis. A proposed plant ID matches an animal class if its normalized text matches the regex AND the entry carries that class. T1 = name attested in a medieval glossary read here. T2 = post-medieval vernacular or iconographic/folk name (weaker). Classes are only those drawn in tier A: dragon, snake, human.",
+ "entries": [
+  {
+   "key": "asclepias",
+   "regex": "asclepi",
+   "classes": [
+    "dragon",
+    "snake"
+   ],
+   "tier": "T1",
+   "evidence": "Alphita (Mowat 1887, archive.org alphitaamedicob00mowagoog): 'Draguncea, asclepias, uiperina, pentaria, serpentilla, colubrina, basilica, cocodrilla, idem' and 'Asclepias, respice in draguncia'; same in Sinonoma Bartholomei (archive.org sinonomabartholo01mirfuoft); Mowat's note quotes Apuleius de Virt. Herb. c.14 'Dracontea, aliis Asclepias'. Applies to 'asclepias' (ELV f46r) and 'Asclepiades' (Petersen f6r) alike (rule fixed: both count)."
+  },
+  {
+   "key": "bistort",
+   "regex": "bistort",
+   "classes": [
+    "snake",
+    "dragon"
+   ],
+   "tier": "T2",
+   "evidence": "Royal College of Physicians garden page: Pharmacopoeia Londinensis name 'Bistorta sive serpentaria' (17th c.); RHS common names list snakeweed, adderwort, dragonwort. Not found in Alphita or Sinonoma (headword 'Bistorta herba est')."
+  },
+  {
+   "key": "mandrake",
+   "regex": "mandrag|mandrake",
+   "classes": [
+    "human"
+   ],
+   "tier": "T2",
+   "evidence": "man-shaped root: iconographic tradition (Pseudo-Apuleius, Vienna Cod. 93 and Kassel figures, this round's control sheet) and English folk etymology 'man-drake'; no man-word among the Alphita/Sinonoma synonyms of Mandragora. The Greek/Pliny 'anthropomorphos' synonym was NOT verified in hand and is not used."
+  }
+ ]
+}

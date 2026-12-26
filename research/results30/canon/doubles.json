@@ -1,0 +1,266 @@
+{
+ "note": "Suspected doubles among traced v1 glyphs; rules in tools/glyphs/eva_canon.py",
+ "sim_threshold": 0.62,
+ "pairs": [
+  {
+   "a": "at132",
+   "b": "at216",
+   "code_a": "@132",
+   "code_b": "@216",
+   "sim": 1.0,
+   "iou": 1.0,
+   "chamfer": 0.0,
+   "size_ratio": 1.0,
+   "recommend": "merge",
+   "merge_into": "at132",
+   "reason": "round-35 same-shape group G1a (checked by eye)"
+  },
+  {
+   "a": "at133",
+   "b": "at196",
+   "code_a": "@133",
+   "code_b": "@196",
+   "sim": 1.0,
+   "iou": 1.0,
+   "chamfer": 0.0,
+   "size_ratio": 1.0,
+   "recommend": "merge",
+   "merge_into": "at196",
+   "reason": "round-35 same-shape group G1b (checked by eye)"
+  },
+  {
+   "a": "at138",
+   "b": "at187",
+   "code_a": "@138",
+   "code_b": "@187",
+   "sim": 1.0,
+   "iou": 1.0,
+   "chamfer": 0.0,
+   "size_ratio": 1.0,
+   "recommend": "merge",
+   "merge_into": "at138",
+   "reason": "round-35 same-shape group G5 (checked by eye)"
+  },
+  {
+   "a": "at206",
+   "b": "at243",
+   "code_a": "@206",
+   "code_b": "@243",
+   "sim": 1.0,
+   "iou": 1.0,
+   "chamfer": 0.0,
+   "size_ratio": 1.0,
+   "recommend": "merge",
+   "merge_into": "at243",
+   "reason": "round-35 same-shape group G4 (checked by eye)"
+  },
+  {
+   "a": "c",
+   "b": "o",
+   "code_a": null,
+   "code_b": null,
+   "sim": 0.734,
+   "iou": 0.68,
+   "chamfer": 0.87,
+   "size_ratio": 0.917,
+   "recommend": "keep",
+   "merge_into": null,
+   "reason": "different EVA letters/ligatures (the transcription separates them)"
+  },
+  {
+   "a": "p",
+   "b": "p_mixed",
+   "code_a": null,
+   "code_b": null,
+   "sim": 0.671,
+   "iou": 0.628,
+   "chamfer": 0.64,
+   "size_ratio": 0.778,
+   "recommend": "keep",
+   "merge_into": null,
+   "reason": "round-28 gallows variants: whether they are separate signs is round 28's open question"
+  },
+  {
+   "a": "t",
+   "b": "t_hook",
+   "code_a": null,
+   "code_b": null,
+   "sim": 0.599,
+   "iou": 0.42,
+   "chamfer": 0.84,
+   "size_ratio": 0.877,
+   "recommend": "keep",
+   "merge_into": null,
+   "reason": "round-28 gallows variants: whether they are separate signs is round 28's open question"
+  },
+  {
+   "a": "at150",
+   "b": "lig_ch",
+   "code_a": "@150",
+   "code_b": null,
+   "sim": 0.593,
+   "iou": 0.57,
+   "chamfer": 0.9,
+   "size_ratio": 0.699,
+   "recommend": "merge",
+   "merge_into": "lig_ch",
+   "reason": "@150 looks like lig_ch (shape 0.59) and RF1b reads it as ch"
+  },
+  {
+   "a": "lig_ckh",
+   "b": "lig_cth",
+   "code_a": null,
+   "code_b": null,
+   "sim": 0.515,
+   "iou": 0.447,
+   "chamfer": 1.24,
+   "size_ratio": 0.689,
+   "recommend": "keep",
+   "merge_into": null,
+   "reason": "different EVA letters/ligatures (the transcription separates them)"
+  },
+  {
+   "a": "f",
+   "b": "f_hook",
+   "code_a": null,
+   "code_b": null,
+   "sim": 0.413,
+   "iou": 0.313,
+   "chamfer": 2.21,
+   "size_ratio": 0.763,
+   "recommend": "keep",
+   "merge_into": null,
+   "reason": "round-28 gallows variants: whether they are separate signs is round 28's open question"
+  },
+  {
+   "a": "at192",
+   "b": "at206",
+   "code_a": "@192",
+   "code_b": "@206",
+   "sim": 0.408,
+   "iou": 0.305,
+   "chamfer": 2.19,
+   "size_ratio": 0.754,
+   "recommend": "merge",
+   "merge_into": "at243",
+   "reason": "round-35 same-shape group G4 (checked by eye)"
+  },
+  {
+   "a": "at192",
+   "b": "at243",
+   "code_a": "@192",
+   "code_b": "@243",
+   "sim": 0.408,
+   "iou": 0.305,
+   "chamfer": 2.19,
+   "size_ratio": 0.754,
+   "recommend": "merge",
+   "merge_into": "at243",
+   "reason": "round-35 same-shape group G4 (checked by eye)"
+  },
+  {
+   "a": "p",
+   "b": "p_hook",
+   "code_a": null,
+   "code_b": null,
+   "sim": 0.4,
+   "iou": 0.341,
+   "chamfer": 2.36,
+   "size_ratio": 0.712,
+   "recommend": "keep",
+   "merge_into": null,
+   "reason": "round-28 gallows variants: whether they are separate signs is round 28's open question"
+  },
+  {
+   "a": "t",
+   "b": "t_flatbar",
+   "code_a": null,
+   "code_b": null,
+   "sim": 0.389,
+   "iou": 0.304,
+   "chamfer": 2.35,
+   "size_ratio": 0.728,
+   "recommend": "keep",
+   "merge_into": null,
+   "reason": "round-28 gallows variants: whether they are separate signs is round 28's open question"
+  },
+  {
+   "a": "k",
+   "b": "t_hook",
+   "code_a": null,
+   "code_b": null,
+   "sim": 0.373,
+   "iou": 0.328,
+   "chamfer": 2.58,
+   "size_ratio": 0.69,
+   "recommend": "keep",
+   "merge_into": null,
+   "reason": "different EVA letters/ligatures (the transcription separates them)"
+  },
+  {
+   "a": "f",
+   "b": "f_flatbar",
+   "code_a": null,
+   "code_b": null,
+   "sim": 0.301,
+   "iou": 0.172,
+   "chamfer": 2.53,
+   "size_ratio": 0.645,
+   "recommend": "keep",
+   "merge_into": null,
+   "reason": "round-28 gallows variants: whether they are separate signs is round 28's open question"
+  },
+  {
+   "a": "p",
+   "b": "p_flatbar",
+   "code_a": null,
+   "code_b": null,
+   "sim": 0.266,
+   "iou": 0.231,
+   "chamfer": 2.93,
+   "size_ratio": 0.513,
+   "recommend": "keep",
+   "merge_into": null,
+   "reason": "round-28 gallows variants: whether they are separate signs is round 28's open question"
+  },
+  {
+   "a": "at148",
+   "b": "lig_cph",
+   "code_a": "@148",
+   "code_b": null,
+   "sim": 0.229,
+   "iou": 0.177,
+   "chamfer": 2.82,
+   "size_ratio": 0.421,
+   "recommend": "keep",
+   "merge_into": null,
+   "reason": "odd code vs EVA glyph; RF1b reads @148 as @148, cph: not merged"
+  }
+ ],
+ "merges": {
+  "at216": [
+   "at132",
+   "round-35 same-shape group G1a (checked by eye)"
+  ],
+  "at133": [
+   "at196",
+   "round-35 same-shape group G1b (checked by eye)"
+  ],
+  "at187": [
+   "at138",
+   "round-35 same-shape group G5 (checked by eye)"
+  ],
+  "at206": [
+   "at243",
+   "round-35 same-shape group G4 (checked by eye)"
+  ],
+  "at150": [
+   "lig_ch",
+   "@150 looks like lig_ch (shape 0.59) and RF1b reads it as ch"
+  ],
+  "at192": [
+   "at243",
+   "round-35 same-shape group G4 (checked by eye)"
+  ]
+ }
+}

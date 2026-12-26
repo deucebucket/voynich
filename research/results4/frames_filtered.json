@@ -1,0 +1,810 @@
+{
+ "corpora": {
+  "voynich": {
+   "minlen3": {
+    "families": {
+     "n_units": 4214,
+     "n_signatures": 4088,
+     "n_families_ge3": 22,
+     "frac_units_in_families_ge3": 0.019,
+     "frac_positions_constant": 0.0,
+     "mean_distinct_per_variable_position_norm": 0.9742,
+     "largest_families": [
+      {
+       "sig": [
+        3,
+        [
+         5,
+         3,
+         4
+        ]
+       ],
+       "members": 6
+      },
+      {
+       "sig": [
+        3,
+        [
+         4,
+         4,
+         5
+        ]
+       ],
+       "members": 5
+      },
+      {
+       "sig": [
+        3,
+        [
+         6,
+         5,
+         4
+        ]
+       ],
+       "members": 5
+      },
+      {
+       "sig": [
+        3,
+        [
+         4,
+         3,
+         5
+        ]
+       ],
+       "members": 5
+      },
+      {
+       "sig": [
+        3,
+        [
+         4,
+         5,
+         6
+        ]
+       ],
+       "members": 4
+      }
+     ]
+    },
+    "n_minimal_pairs": 0,
+    "n_slot_groups": 0,
+    "n_classes": 0,
+    "class_sizes": [],
+    "largest_classes": [],
+    "vocab_coverage": 0.0,
+    "n_types_in_classes": 0,
+    "consistency_a": {
+     "word_pairs_swapping_in_gt1_frame": 0,
+     "word_pairs_total": 0,
+     "max_frames_for_one_pair": 0,
+     "examples": []
+    }
+   },
+   "minlen4": {
+    "families": {
+     "n_units": 4010,
+     "n_signatures": 3963,
+     "n_families_ge3": 3,
+     "frac_units_in_families_ge3": 0.0025,
+     "frac_positions_constant": 0.0,
+     "mean_distinct_per_variable_position_norm": 0.9444,
+     "largest_families": [
+      {
+       "sig": [
+        4,
+        [
+         6,
+         5,
+         5,
+         4
+        ]
+       ],
+       "members": 4
+      },
+      {
+       "sig": [
+        4,
+        [
+         4,
+         3,
+         5,
+         4
+        ]
+       ],
+       "members": 3
+      },
+      {
+       "sig": [
+        4,
+        [
+         3,
+         4,
+         6,
+         6
+        ]
+       ],
+       "members": 3
+      }
+     ]
+    },
+    "n_minimal_pairs": 0,
+    "n_slot_groups": 0,
+    "n_classes": 0,
+    "class_sizes": [],
+    "largest_classes": [],
+    "vocab_coverage": 0.0,
+    "n_types_in_classes": 0,
+    "consistency_a": {
+     "word_pairs_swapping_in_gt1_frame": 0,
+     "word_pairs_total": 0,
+     "max_frames_for_one_pair": 0,
+     "examples": []
+    }
+   },
+   "consistency_b_len3": {
+    "words_in_classes_under_ge2_signatures": 0,
+    "mean_cross_signature_class_jaccard": null,
+    "null_random_pairing_jaccard": null,
+    "n_jaccard_pairs": 0
+   },
+   "consistency_c_len3": {
+    "n_words_in_both": 0,
+    "within_class_pairs": 0,
+    "frac_same_behavioral_cluster_observed": null,
+    "frac_same_behavioral_cluster_null_mean": null,
+    "null_sd": null
+   }
+  },
+  "italian": {
+   "minlen3": {
+    "families": {
+     "n_units": 5399,
+     "n_signatures": 5353,
+     "n_families_ge3": 4,
+     "frac_units_in_families_ge3": 0.0057,
+     "frac_positions_constant": 0.75,
+     "mean_distinct_per_variable_position_norm": 0.2528,
+     "largest_families": [
+      {
+       "sig": [
+        3,
+        [
+         7,
+         5,
+         2
+        ]
+       ],
+       "members": 11
+      },
+      {
+       "sig": [
+        3,
+        [
+         7,
+         5,
+         1
+        ]
+       ],
+       "members": 10
+      },
+      {
+       "sig": [
+        3,
+        [
+         7,
+         5,
+         3
+        ]
+       ],
+       "members": 7
+      },
+      {
+       "sig": [
+        3,
+        [
+         7,
+         5,
+         4
+        ]
+       ],
+       "members": 3
+      }
+     ]
+    },
+    "n_minimal_pairs": 446,
+    "n_slot_groups": 7,
+    "n_classes": 2,
+    "class_sizes": [
+     8,
+     2
+    ],
+    "largest_classes": [
+     [
+      "i",
+      "ii",
+      "iii",
+      "iu",
+      "u",
+      "ui",
+      "uii",
+      "uiii"
+     ],
+     [
+      "inferno",
+      "purgatorio"
+     ]
+    ],
+    "vocab_coverage": 0.0014,
+    "n_types_in_classes": 10,
+    "consistency_a": {
+     "word_pairs_swapping_in_gt1_frame": 11,
+     "word_pairs_total": 29,
+     "max_frames_for_one_pair": 5,
+     "examples": [
+      [
+       [
+        "inferno",
+        "purgatorio"
+       ],
+       5
+      ],
+      [
+       [
+        "i",
+        "ii"
+       ],
+       2
+      ],
+      [
+       [
+        "i",
+        "iii"
+       ],
+       2
+      ],
+      [
+       [
+        "i",
+        "iu"
+       ],
+       2
+      ],
+      [
+       [
+        "i",
+        "u"
+       ],
+       2
+      ],
+      [
+       [
+        "ii",
+        "iii"
+       ],
+       2
+      ],
+      [
+       [
+        "ii",
+        "iu"
+       ],
+       2
+      ],
+      [
+       [
+        "ii",
+        "u"
+       ],
+       2
+      ],
+      [
+       [
+        "iii",
+        "iu"
+       ],
+       2
+      ],
+      [
+       [
+        "iii",
+        "u"
+       ],
+       2
+      ]
+     ]
+    }
+   },
+   "minlen4": {
+    "families": {
+     "n_units": 5360,
+     "n_signatures": 5343,
+     "n_families_ge3": 0,
+     "frac_units_in_families_ge3": 0.0,
+     "frac_positions_constant": null,
+     "mean_distinct_per_variable_position_norm": null,
+     "largest_families": []
+    },
+    "n_minimal_pairs": 0,
+    "n_slot_groups": 0,
+    "n_classes": 0,
+    "class_sizes": [],
+    "largest_classes": [],
+    "vocab_coverage": 0.0,
+    "n_types_in_classes": 0,
+    "consistency_a": {
+     "word_pairs_swapping_in_gt1_frame": 0,
+     "word_pairs_total": 0,
+     "max_frames_for_one_pair": 0,
+     "examples": []
+    }
+   },
+   "consistency_b_len3": {
+    "words_in_classes_under_ge2_signatures": 4,
+    "mean_cross_signature_class_jaccard": 0.8333,
+    "null_random_pairing_jaccard": 0.3465,
+    "n_jaccard_pairs": 4
+   },
+   "consistency_c_len3": {
+    "n_words_in_both": 9,
+    "within_class_pairs": 22,
+    "frac_same_behavioral_cluster_observed": 0.4545,
+    "frac_same_behavioral_cluster_null_mean": 0.2784,
+    "null_sd": 0.0498
+   }
+  },
+  "latin": {
+   "minlen3": {
+    "families": {
+     "n_units": 1254,
+     "n_signatures": 1247,
+     "n_families_ge3": 1,
+     "frac_units_in_families_ge3": 0.0024,
+     "frac_positions_constant": 1.0,
+     "mean_distinct_per_variable_position_norm": null,
+     "largest_families": [
+      {
+       "sig": [
+        6,
+        [
+         4,
+         2,
+         9,
+         9,
+         14,
+         6
+        ]
+       ],
+       "members": 3
+      }
+     ]
+    },
+    "n_minimal_pairs": 17,
+    "n_slot_groups": 7,
+    "n_classes": 7,
+    "class_sizes": [
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2
+    ],
+    "largest_classes": [
+     [
+      "i",
+      "ii",
+      "iii"
+     ],
+     [
+      "primus",
+      "secundus",
+      "tertius"
+     ],
+     [
+      "augustino",
+      "etherio",
+      "uergilio"
+     ],
+     [
+      "dilectissime",
+      "reuerentissime"
+     ],
+     [
+      "x",
+      "xu"
+     ],
+     [
+      "xix",
+      "xuiiii"
+     ],
+     [
+      "fili",
+      "frater"
+     ]
+    ],
+    "vocab_coverage": 0.0015,
+    "n_types_in_classes": 17,
+    "consistency_a": {
+     "word_pairs_swapping_in_gt1_frame": 0,
+     "word_pairs_total": 13,
+     "max_frames_for_one_pair": 1,
+     "examples": []
+    }
+   },
+   "minlen4": {
+    "families": {
+     "n_units": 1245,
+     "n_signatures": 1240,
+     "n_families_ge3": 1,
+     "frac_units_in_families_ge3": 0.0024,
+     "frac_positions_constant": 1.0,
+     "mean_distinct_per_variable_position_norm": null,
+     "largest_families": [
+      {
+       "sig": [
+        6,
+        [
+         4,
+         2,
+         9,
+         9,
+         14,
+         6
+        ]
+       ],
+       "members": 3
+      }
+     ]
+    },
+    "n_minimal_pairs": 12,
+    "n_slot_groups": 5,
+    "n_classes": 5,
+    "class_sizes": [
+     3,
+     3,
+     2,
+     2,
+     2
+    ],
+    "largest_classes": [
+     [
+      "primus",
+      "secundus",
+      "tertius"
+     ],
+     [
+      "augustino",
+      "etherio",
+      "uergilio"
+     ],
+     [
+      "dilectissime",
+      "reuerentissime"
+     ],
+     [
+      "xix",
+      "xuiiii"
+     ],
+     [
+      "fili",
+      "frater"
+     ]
+    ],
+    "vocab_coverage": 0.0011,
+    "n_types_in_classes": 12,
+    "consistency_a": {
+     "word_pairs_swapping_in_gt1_frame": 0,
+     "word_pairs_total": 9,
+     "max_frames_for_one_pair": 1,
+     "examples": []
+    }
+   },
+   "consistency_b_len3": {
+    "words_in_classes_under_ge2_signatures": 0,
+    "mean_cross_signature_class_jaccard": null,
+    "null_random_pairing_jaccard": null,
+    "n_jaccard_pairs": 0
+   },
+   "consistency_c_len3": {
+    "n_words_in_both": 7,
+    "within_class_pairs": 4,
+    "frac_same_behavioral_cluster_observed": 0.5,
+    "frac_same_behavioral_cluster_null_mean": 0.3038,
+    "null_sd": 0.2192
+   }
+  },
+  "generated": {
+   "minlen3": {
+    "families": {
+     "n_units": 4214,
+     "n_signatures": 4172,
+     "n_families_ge3": 3,
+     "frac_units_in_families_ge3": 0.0024,
+     "frac_positions_constant": 0.0,
+     "mean_distinct_per_variable_position_norm": 1.0,
+     "largest_families": [
+      {
+       "sig": [
+        4,
+        [
+         6,
+         6,
+         5,
+         5
+        ]
+       ],
+       "members": 4
+      },
+      {
+       "sig": [
+        3,
+        [
+         2,
+         2,
+         1
+        ]
+       ],
+       "members": 3
+      },
+      {
+       "sig": [
+        4,
+        [
+         9,
+         9,
+         9,
+         10
+        ]
+       ],
+       "members": 3
+      }
+     ]
+    },
+    "n_minimal_pairs": 0,
+    "n_slot_groups": 0,
+    "n_classes": 0,
+    "class_sizes": [],
+    "largest_classes": [],
+    "vocab_coverage": 0.0,
+    "n_types_in_classes": 0,
+    "consistency_a": {
+     "word_pairs_swapping_in_gt1_frame": 0,
+     "word_pairs_total": 0,
+     "max_frames_for_one_pair": 0,
+     "examples": []
+    }
+   },
+   "minlen4": {
+    "families": {
+     "n_units": 4010,
+     "n_signatures": 3995,
+     "n_families_ge3": 2,
+     "frac_units_in_families_ge3": 0.0017,
+     "frac_positions_constant": 0.0,
+     "mean_distinct_per_variable_position_norm": 1.0,
+     "largest_families": [
+      {
+       "sig": [
+        4,
+        [
+         6,
+         6,
+         5,
+         5
+        ]
+       ],
+       "members": 4
+      },
+      {
+       "sig": [
+        4,
+        [
+         9,
+         9,
+         9,
+         10
+        ]
+       ],
+       "members": 3
+      }
+     ]
+    },
+    "n_minimal_pairs": 0,
+    "n_slot_groups": 0,
+    "n_classes": 0,
+    "class_sizes": [],
+    "largest_classes": [],
+    "vocab_coverage": 0.0,
+    "n_types_in_classes": 0,
+    "consistency_a": {
+     "word_pairs_swapping_in_gt1_frame": 0,
+     "word_pairs_total": 0,
+     "max_frames_for_one_pair": 0,
+     "examples": []
+    }
+   }
+  },
+  "shuffled": {
+   "minlen3": {
+    "families": {
+     "n_units": 4214,
+     "n_signatures": 4098,
+     "n_families_ge3": 16,
+     "frac_units_in_families_ge3": 0.0126,
+     "frac_positions_constant": 0.0185,
+     "mean_distinct_per_variable_position_norm": 0.9659,
+     "largest_families": [
+      {
+       "sig": [
+        3,
+        [
+         5,
+         3,
+         4
+        ]
+       ],
+       "members": 7
+      },
+      {
+       "sig": [
+        3,
+        [
+         3,
+         3,
+         4
+        ]
+       ],
+       "members": 4
+      },
+      {
+       "sig": [
+        3,
+        [
+         3,
+         3,
+         5
+        ]
+       ],
+       "members": 3
+      },
+      {
+       "sig": [
+        4,
+        [
+         3,
+         4,
+         5,
+         6
+        ]
+       ],
+       "members": 3
+      },
+      {
+       "sig": [
+        3,
+        [
+         5,
+         2,
+         4
+        ]
+       ],
+       "members": 3
+      }
+     ]
+    },
+    "n_minimal_pairs": 2,
+    "n_slot_groups": 2,
+    "n_classes": 2,
+    "class_sizes": [
+     2,
+     2
+    ],
+    "largest_classes": [
+     [
+      "chetchaiin",
+      "do"
+     ],
+     [
+      "odal",
+      "rolchedy"
+     ]
+    ],
+    "vocab_coverage": 0.0005,
+    "n_types_in_classes": 4,
+    "consistency_a": {
+     "word_pairs_swapping_in_gt1_frame": 0,
+     "word_pairs_total": 2,
+     "max_frames_for_one_pair": 1,
+     "examples": []
+    }
+   },
+   "minlen4": {
+    "families": {
+     "n_units": 4010,
+     "n_signatures": 3948,
+     "n_families_ge3": 6,
+     "frac_units_in_families_ge3": 0.0045,
+     "frac_positions_constant": 0.0417,
+     "mean_distinct_per_variable_position_norm": 0.9855,
+     "largest_families": [
+      {
+       "sig": [
+        4,
+        [
+         3,
+         4,
+         5,
+         6
+        ]
+       ],
+       "members": 3
+      },
+      {
+       "sig": [
+        4,
+        [
+         3,
+         5,
+         4,
+         3
+        ]
+       ],
+       "members": 3
+      },
+      {
+       "sig": [
+        4,
+        [
+         4,
+         2,
+         5,
+         3
+        ]
+       ],
+       "members": 3
+      },
+      {
+       "sig": [
+        4,
+        [
+         4,
+         4,
+         5,
+         3
+        ]
+       ],
+       "members": 3
+      },
+      {
+       "sig": [
+        4,
+        [
+         5,
+         5,
+         5,
+         4
+        ]
+       ],
+       "members": 3
+      }
+     ]
+    },
+    "n_minimal_pairs": 0,
+    "n_slot_groups": 0,
+    "n_classes": 0,
+    "class_sizes": [],
+    "largest_classes": [],
+    "vocab_coverage": 0.0,
+    "n_types_in_classes": 0,
+    "consistency_a": {
+     "word_pairs_swapping_in_gt1_frame": 0,
+     "word_pairs_total": 0,
+     "max_frames_for_one_pair": 0,
+     "examples": []
+    }
+   }
+  }
+ }
+}

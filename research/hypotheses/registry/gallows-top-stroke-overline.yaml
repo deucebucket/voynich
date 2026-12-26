@@ -1,0 +1,35 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "gallows-top-stroke-overline"
+title: "The long top stroke of a paragraph-initial gallows is an overline that marks the word or words beneath it (a meaningful length, like an abbreviation bar), not scribal flourish"
+family: "layout-markup"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #96"
+  - "scripts17/REPORT17_GALLOWS_STROKES.md"
+issues: [96]
+predictions:
+  - "The stroke's right end lands over the first symbol of the next word more often than an endpoint-uniform null and a null with lengths swapped between paragraphs (pre-registered hit rule, one-sided p < 0.01 against both)"
+  - "Stroke length is predicted by content (words spanned, paragraph length) beyond a style model of gallows type, hand, section, line width and free space"
+simulator: null
+positive_controls:
+  - "Synthetic overlines painted into real line crops (85 host lines, free and busy regimes): the span test passes in both regimes and random lengths are not flagged; the endpoint criterion narrowly fails (79.5% against 80% in free space, 31% under writing)"
+nulls:
+  - "10,000 permutations: uniform endpoint between leg and line end; lengths in line heights swapped between paragraphs and re-applied from each paragraph's own leg"
+gates:
+  G1:
+    status: "stated"
+    evidence: "results17/criteria.json written by scripts17/170_criteria.py before any endpoint was scored; one amendment (results17/criteria_amendment_1.json) made after the first control run and before any real endpoint (scripts17/REPORT17_GALLOWS_STROKES.md section 1)."
+  G2:
+    status: "detectable"
+    evidence: "scripts17/REPORT17_GALLOWS_STROKES.md section 3: the span test PASSES in both regimes (aligned set detected, random lengths not); the endpoint criterion FAILS in both (79.5% within 6 px against the 80% bar in free space; 31% under writing), so results on first lines and free space are trustworthy and results under writing are degraded."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "rejected"
+    evidence: "scripts17/REPORT17_GALLOWS_STROKES.md section 5: 1 hit in 44 usable paragraph starts (2.3%) against null (a) 4.3% (p 0.86) and null (b) 6.3% (p 0.96), pre-registered verdict FAIL; extended strokes 1 of 14; free space 1 of 23. Section 8: content adds +0.8% (CI -0.7 to +2.2) over style in the length model; only the gallows type predicts length (p and f stretch, t and k do not). Section 9: spans end at word gaps or before frequent endings no more often than swapped lengths."
+  G5:
+    status: "partial"
+    evidence: "scripts17/REPORT17_GALLOWS_STROKES.md section 5: sensitivity (tolerance 0 or 12 px, swaps within hand, both mapping tiers, round-16 pages only) leaves the verdict; the rule holds in no hand (1 of 23, 0 of 13, 0 of 8) or section. Not run: a second transliteration; 669 of 713 paragraph starts could not be mapped."
+verdict: "The pre-registered test fails: the stroke does not end over the first symbol of the next word (1 of 44) and length is not predicted by content. It reads as scribal flourish, with one large caveat: only 44 of 713 paragraph starts were usable and 14 of those have a stroke over one line height. On f20v (the project owner's crop) the stroke ends over the third word by the transcription's word split and would be a hit only if the first two words are one group, as the project owner reads it."

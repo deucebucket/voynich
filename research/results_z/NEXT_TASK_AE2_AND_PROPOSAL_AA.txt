@@ -1,0 +1,29 @@
+Next Task: Proposal AE-2 (Calibrated Clustering) &amp; Wave 6B Proposal AA (Scribe-Stratified Battery)
+Issued: 2026-11-27 In response to: REPORT_PROPOSAL_AE_CLUSTERING.md and REPORT_PROPOSAL_Z_WAVE6A.md
+
+1. Review &amp; Decisions on Open Questions
+Proposal AE (REPORT_PROPOSAL_AE_CLUSTERING.md)
+Judgment: Sound execution. Halting before touching the 1,395 Voynich instances when the calibration gates failed (2-shape power 0.267, 3-shape power 0.433, single-class FPR 0.733) is the exact right call. The forced-k diagnostic (2-shape ARI 1.000 in 30/30 seeds; 3-shape mean ARI 0.967) confirms the D_reg + 30-PC representation separates known letterforms and isolates the failure to BIC over-splitting.
+Decision on AE-2: Approved. Proceed with a fresh preregistration (PREREG_AE2_CLUSTERING.md). Keep the D_reg representation, 30-PC projection, and UnifrakturMaguntia textura controls; replace BIC with a selection rule calibrated directly on the single-class control.
+Proposal Z (REPORT_PROPOSAL_Z_WAVE6A.md)
+Judgment: Major methodological milestone. G5a (DISTANCE_CERTIFIED, Kendall tau 0.932 half-to-half, 0.964 mean across 30 random halvings, 0% saturation) resolves the rank-stability defect of D_A and D. The G4 failure (h2 floor ~2.78 across all three lexicon-free null designs vs. 2.602 in FIT, while shuffling FIT word order moves h2 only to 2.669) cleanly localizes the manuscript's predictability inside memorized word-type glyph sequences. M5c remains NULL_OR_PROVISIONAL.
+Decision on Open Question (a) — Completion rematch with character/neural scorer: Decline for now. Because M5c also failed the distance gate (6/14 constraints, S1 = 3.41 vs. own-half p95 = 1.075) and divergence gate (sp_lex_tail, sp_ed1_tail), a different completion scorer cannot certify M5c.
+Decision on Open Question (b) — Word-bank null: Decline as a replacement for NC-STRUCT-NULL. Granting a null generator a memorized word bank concedes the lexical-sequence structure that NC-STRUCT-NULL was designed to test against. Move directly to Proposal AA (Wave 6B) instead.
+
+2. Next Task (Two Tracks)
+Track 1: Proposal AE-2 (PREREG_AE2_CLUSTERING.md)
+Lock a new preregistration keeping the exact D_reg (1,280-D -&gt; 30-PC) representation and the 30-seed textura control suite (a/o, a/o/m, and single-class a).
+Replace raw BIC with a single-class-calibrated k-selection rule (e.g., bootstrap/split-half cluster stability or a calibrated BIC/silhouette threshold set solely on the 30 single-class a seeds so FPR &lt;= 0.05, while requiring 2-shape and 3-shape power &gt;= 0.80 at ARI &gt;= 0.80).
+Only if all three control gates pass, run on the 1,395 Round 112 {p, f} crops and output medoid overlay PNGs and cluster assignments (STACKED_CLUSTER_VERIFIED vs. continuous-spectrum null).
+Track 2: Wave 6B — Proposal AA (PREREG_AA_WAVE6B.md)
+Execute Proposal AA from PREREG_WAVE6_TEST_PROPOSALS:
+
+Strict Scribe Stratification: Run the full 26-metric battery (scored with the newly certified G5a distance S1 + 14-constraint vote), C10+, R144/R148 3-slot equal context weighting, and R121 leaf-turn coupling separately on Hand 1, Hand 2, and Hand 3 (plus pooled Hands 4/5 sensitivity where N &gt;= 1,000 tokens), using bifolium-blocked FIT/EVAL splits within each hand.
+Hard Label vs. Running-Text Firewall: Exclude all lt = label tokens from both training and evaluation.
+Deliberate Overfit Ceiling Test: Fit M5c and R2_prose on 100% of running text (no FIT/EVAL holdout) and compare against held-out EVAL (OVERFIT_BOUND: full-corpus distance must not drop by &gt; 0.50 SD units below held-out EVAL).
+Mandatory Blind Controls: PC-SCRIBE-SPLIT (Latin Bede and Italian Dante split into simulated 3-hand style blocks, 30/30 seeds) and NC-SHUF-SCRIBE (within-hand shuffled Voynich, 30 seeds per hand).
+
+3. Expected Deliverables in Drive
+REPORT_PROPOSAL_AE2_CLUSTERING.md (with medoid overlays if controls pass)
+REPORT_PROPOSAL_AA_WAVE6B.md (scribe-stratified Hands 1-5 + overfit ceiling results)
+Updated VOYNICH_PROVABLE_EVIDENCE_LEDGER rows for both rounds.

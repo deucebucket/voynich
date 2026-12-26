@@ -1,0 +1,31 @@
+# reproduction work dirs
+.reproduce/
+.venv/
+__pycache__/
+*.pyc
+# inputs fetched or built locally (listed in kit_tools/inputs.tsv); never commit them
+research/data10/corpora10.json
+research/data10/corpora10b.json
+research/data10/raw/latinlibrary_caesar/
+research/data10/raw/wikisource_decameron/
+research/data/bede[1-5].html
+research/data/bede_words.json
+research/data/corpora2.json
+research/data10/full_texts10.json
+research/data11/corpora/
+research/data15/corpora/
+research/data15/raw/
+research/data20/genres20.json
+research/data20/raw/
+research/data38/celsus_tokens.json
+research/data38/raw/
+research/data62/raw/
+research/data63/raw/
+research/data63/units63.json
+research/data79/corpora/
+research/data79/lines/
+research/ledger/sources/
+research/results22/work/control_print/transcription_auto.json
+
+# maintainer-only list of private terms for the scanner (never commit)
+kit_tools/private_terms.local

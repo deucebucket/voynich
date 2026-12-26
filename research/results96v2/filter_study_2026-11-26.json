@@ -1,0 +1,369 @@
+{
+ "note": "Which preprocessing finds the ink the tracer misses, without adding false ink? (development data only)",
+ "n_snippets": 13,
+ "n_blank_windows": 144,
+ "summary": {
+  "tracer_inkmask": {
+   "recall_mean": 0.9917,
+   "recall_min": 0.9439,
+   "precision_mean": 0.7782,
+   "blank_ink_share_mean": 0.18193,
+   "blank_windows_with_any_ink": 0.625
+  },
+  "otsu_gray": {
+   "recall_mean": 0.9944,
+   "recall_min": 0.9682,
+   "precision_mean": 0.7575,
+   "blank_ink_share_mean": 0.20338,
+   "blank_windows_with_any_ink": 0.9375
+  },
+  "sauvola": {
+   "recall_mean": 0.9708,
+   "recall_min": 0.9152,
+   "precision_mean": 0.8194,
+   "blank_ink_share_mean": 0.03027,
+   "blank_windows_with_any_ink": 0.9375
+  },
+  "redfree_otsu": {
+   "recall_mean": 0.9948,
+   "recall_min": 0.9751,
+   "precision_mean": 0.7664,
+   "blank_ink_share_mean": 0.19867,
+   "blank_windows_with_any_ink": 0.9514
+  },
+  "inksharp": {
+   "recall_mean": 0.6102,
+   "recall_min": 0.0,
+   "precision_mean": 0.9093,
+   "blank_ink_share_mean": 0.00767,
+   "blank_windows_with_any_ink": 0.0903
+  }
+ },
+ "per_snippet": [
+  {
+   "source": "data96/gt_A.json",
+   "id": "f1r_faded",
+   "page": "f1r",
+   "tracer_inkmask": {
+    "recall": 0.9894,
+    "precision": 0.8801
+   },
+   "otsu_gray": {
+    "recall": 1.0,
+    "precision": 0.7607
+   },
+   "sauvola": {
+    "recall": 0.9152,
+    "precision": 0.8625
+   },
+   "redfree_otsu": {
+    "recall": 1.0,
+    "precision": 0.7806
+   },
+   "inksharp": {
+    "recall": 0.1484,
+    "precision": 0.9702
+   }
+  },
+  {
+   "source": "data96/gt_A.json",
+   "id": "f26r_drawing",
+   "page": "f26r",
+   "tracer_inkmask": {
+    "recall": 0.9876,
+    "precision": 0.8417
+   },
+   "otsu_gray": {
+    "recall": 0.9682,
+    "precision": 0.8605
+   },
+   "sauvola": {
+    "recall": 0.9613,
+    "precision": 0.8879
+   },
+   "redfree_otsu": {
+    "recall": 0.9751,
+    "precision": 0.8545
+   },
+   "inksharp": {
+    "recall": 0.634,
+    "precision": 0.9803
+   }
+  },
+  {
+   "source": "data96/gt_A.json",
+   "id": "f66r_clean",
+   "page": "f66r",
+   "tracer_inkmask": {
+    "recall": 0.9984,
+    "precision": 0.8941
+   },
+   "otsu_gray": {
+    "recall": 0.9826,
+    "precision": 0.9025
+   },
+   "sauvola": {
+    "recall": 0.9494,
+    "precision": 0.9274
+   },
+   "redfree_otsu": {
+    "recall": 0.9826,
+    "precision": 0.8996
+   },
+   "inksharp": {
+    "recall": 0.4297,
+    "precision": 0.9383
+   }
+  },
+  {
+   "source": "data96/gt_A.json",
+   "id": "f17r_paint",
+   "page": "f17r",
+   "tracer_inkmask": {
+    "recall": 0.996,
+    "precision": 0.2364
+   },
+   "otsu_gray": {
+    "recall": 1.0,
+    "precision": 0.2046
+   },
+   "sauvola": {
+    "recall": 0.9762,
+    "precision": 0.3508
+   },
+   "redfree_otsu": {
+    "recall": 1.0,
+    "precision": 0.2183
+   },
+   "inksharp": {
+    "recall": 0.0,
+    "precision": NaN
+   }
+  },
+  {
+   "source": "data96/gt_A.json",
+   "id": "f54r_L10-12",
+   "page": "f54r",
+   "tracer_inkmask": {
+    "recall": 0.9989,
+    "precision": 0.9307
+   },
+   "otsu_gray": {
+    "recall": 0.9989,
+    "precision": 0.9377
+   },
+   "sauvola": {
+    "recall": 0.9894,
+    "precision": 0.9415
+   },
+   "redfree_otsu": {
+    "recall": 0.9979,
+    "precision": 0.9366
+   },
+   "inksharp": {
+    "recall": 0.9989,
+    "precision": 0.9353
+   }
+  },
+  {
+   "source": "data96/gt_A.json",
+   "id": "f4r_L10-11",
+   "page": "f4r",
+   "tracer_inkmask": {
+    "recall": 0.9895,
+    "precision": 0.7676
+   },
+   "otsu_gray": {
+    "recall": 1.0,
+    "precision": 0.6473
+   },
+   "sauvola": {
+    "recall": 0.9626,
+    "precision": 0.9142
+   },
+   "redfree_otsu": {
+    "recall": 0.9988,
+    "precision": 0.7109
+   },
+   "inksharp": {
+    "recall": 0.403,
+    "precision": 0.9767
+   }
+  },
+  {
+   "source": "data96/gt_B.json",
+   "id": "f66r_clean",
+   "page": "f66r",
+   "tracer_inkmask": {
+    "recall": 1.0,
+    "precision": 0.8456
+   },
+   "otsu_gray": {
+    "recall": 1.0,
+    "precision": 0.8741
+   },
+   "sauvola": {
+    "recall": 0.9909,
+    "precision": 0.9061
+   },
+   "redfree_otsu": {
+    "recall": 1.0,
+    "precision": 0.8727
+   },
+   "inksharp": {
+    "recall": 0.4589,
+    "precision": 0.9753
+   }
+  },
+  {
+   "source": "data96/gt_B.json",
+   "id": "f103r_dense",
+   "page": "f103r",
+   "tracer_inkmask": {
+    "recall": 0.9909,
+    "precision": 0.9353
+   },
+   "otsu_gray": {
+    "recall": 0.9864,
+    "precision": 0.9452
+   },
+   "sauvola": {
+    "recall": 0.9849,
+    "precision": 0.9567
+   },
+   "redfree_otsu": {
+    "recall": 0.9879,
+    "precision": 0.9474
+   },
+   "inksharp": {
+    "recall": 0.9018,
+    "precision": 0.9654
+   }
+  },
+  {
+   "source": "data96/gt_B.json",
+   "id": "f57v_ring",
+   "page": "f57v",
+   "tracer_inkmask": {
+    "recall": 0.9439,
+    "precision": 0.9275
+   },
+   "otsu_gray": {
+    "recall": 0.9969,
+    "precision": 0.8658
+   },
+   "sauvola": {
+    "recall": 0.9408,
+    "precision": 0.9002
+   },
+   "redfree_otsu": {
+    "recall": 0.9969,
+    "precision": 0.8718
+   },
+   "inksharp": {
+    "recall": 0.8318,
+    "precision": 0.9342
+   }
+  },
+  {
+   "source": "data96/gt_B.json",
+   "id": "f78r_pool",
+   "page": "f78r",
+   "tracer_inkmask": {
+    "recall": 1.0,
+    "precision": 0.664
+   },
+   "otsu_gray": {
+    "recall": 0.997,
+    "precision": 0.6803
+   },
+   "sauvola": {
+    "recall": 0.997,
+    "precision": 0.7672
+   },
+   "redfree_otsu": {
+    "recall": 0.9985,
+    "precision": 0.6884
+   },
+   "inksharp": {
+    "recall": 0.8722,
+    "precision": 0.9677
+   }
+  },
+  {
+   "source": "data96/gt_B.json",
+   "id": "f88r_jar",
+   "page": "f88r",
+   "tracer_inkmask": {
+    "recall": 0.9977,
+    "precision": 0.7671
+   },
+   "otsu_gray": {
+    "recall": 0.9977,
+    "precision": 0.72
+   },
+   "sauvola": {
+    "recall": 0.9531,
+    "precision": 0.7665
+   },
+   "redfree_otsu": {
+    "recall": 0.9953,
+    "precision": 0.737
+   },
+   "inksharp": {
+    "recall": 0.2535,
+    "precision": 0.8324
+   }
+  },
+  {
+   "source": "data96v2/regression.json",
+   "id": "owner_f54r_leg",
+   "page": "f54r",
+   "tracer_inkmask": {
+    "recall": 1.0,
+    "precision": 0.8075
+   },
+   "otsu_gray": {
+    "recall": 1.0,
+    "precision": 0.8119
+   },
+   "sauvola": {
+    "recall": 1.0,
+    "precision": 0.8289
+   },
+   "redfree_otsu": {
+    "recall": 1.0,
+    "precision": 0.8093
+   },
+   "inksharp": {
+    "recall": 1.0,
+    "precision": 0.806
+   }
+  },
+  {
+   "source": "data96v2/regression.json",
+   "id": "owner_f54r_loop",
+   "page": "f54r",
+   "tracer_inkmask": {
+    "recall": 1.0,
+    "precision": 0.6191
+   },
+   "otsu_gray": {
+    "recall": 1.0,
+    "precision": 0.6364
+   },
+   "sauvola": {
+    "recall": 1.0,
+    "precision": 0.6427
+   },
+   "redfree_otsu": {
+    "recall": 1.0,
+    "precision": 0.6356
+   },
+   "inksharp": {
+    "recall": 1.0,
+    "precision": 0.6302
+   }
+  }
+ ]
+}

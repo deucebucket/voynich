@@ -1,0 +1,170 @@
+{
+ "round": 19,
+ "title": "Text-structure battery: doubling (#45), line-end words / refrain / template (#100), operator decay vs scope (#99)",
+ "written_before_any_voynich_number_in_this_round": true,
+ "note_on_prior_knowledge": "The only Voynich numbers known when this file was written are the single-run probes quoted in issues #45, #99 and #100 (287 exact repeats, ratio 1.30; am 78% line-final; same-position near-copy ratio 1.10; once-only flat over first line). They are not used to set any threshold.",
+ "owner_words_verbatim": {
+  "45_doubling": "[project hypothesis, see Research Questions in the ledger]",
+  "45_amen": "[project hypothesis, see Research Questions in the ledger]",
+  "100_chorus": "[project hypothesis, see Research Questions in the ledger]",
+  "100_template": "[project hypothesis, see Research Questions in the ledger]",
+  "99_operator": "[project hypothesis, see Research Questions in the ledger]"
+ },
+ "global": {
+  "corpus": "lib10.load_corpus(name, version='10b'); Voynich = voynich_running; controls = latin_bede, latin_caesar, italian_dante, italian_prose with the Voynich-matched pseudo page/line skeleton (seg='pseudo')",
+  "extra_control_view": "seg='natural' (sentence or verse lines) for line-end enrichment only; Dante natural lines are real verse",
+  "word_units": "lib10 units (glyphs for Voynich, letters for controls and synthetic texts); near-copy = one substitution/insertion/deletion over units (lib10.one_edit definition)",
+  "nulls": "within-page word shuffle (lib10 kind 'within_page' semantics, array implementation), 100 seeds for tests 1 and 2, 30 seeds for test 3; fixed seeds; report mean, sd, z=(real-mean)/sd, ratio=real/mean",
+  "no_meanings": "no word is assigned a meaning; candidate readings are not certified unless they pass the stated rule",
+  "order": "positive controls and language controls are run and written to results19/*_controls*.json before the Voynich stage; a Voynich number is quoted only for a test whose controls passed",
+  "workers": "at most 4"
+ },
+ "test1_doubling": {
+  "events": "adjacent identical words i,i+1 on the same line with no brk flag between them",
+  "T1a_rate": {
+   "statistic": "count of exact adjacent same-line repeats",
+   "null": "within-page word shuffle, 100 seeds",
+   "excess_supported": "ratio >= 1.10 and z >= 4",
+   "avoidance": "ratio <= 0.50 and z <= -4",
+   "otherwise": "no_effect"
+  },
+  "T1a_language_controls_expected": "all four language controls show avoidance; a control that does not is reported and the test is flagged control_failed",
+  "T1b_selectivity": {
+   "expected_frequency": "page-local: E_w = sum over pages of P_page * c(c-1)/(N(N-1)), P_page = number of usable same-line adjacent pairs on the page, c = count of w on the page, N = tokens on the page (exact expectation under the within-page shuffle)",
+   "tested_words": "E_w >= 2",
+   "over": "O_w/E_w >= 1.5 and z >= 4, where z uses the mean and sd of the 100 shuffles (sd floored at sqrt(E_w))",
+   "under": "E_w >= 6 and O_w/E_w <= 0.5 and z <= -3",
+   "multiple_testing": "z threshold is a fixed criterion; the expected number of false flags is reported from the shuffles themselves (flags per shuffled corpus)"
+  },
+  "T1c_stability": {
+   "statistic": "Spearman rho of log2((O+0.5)/(E+0.5)) between two page subsets, over words with E >= 1 in both; subsets: Currier A vs B, and pairwise among herbal / stars / biological sections (mean rho)",
+   "null": "same statistic on the 100 within-page shuffles (z), and a random-page-halves reliability ceiling (50 splits)",
+   "stable_class": "z >= 3 and rho >= 0.5 * (random-halves rho); a class stable across A/B and across sections requires both A/B and section criteria",
+   "otherwise": "not_stable (the doubled set is heterogeneous or noise)"
+  },
+  "T1d_run_length": {
+   "statistic": "counts of runs of identical words with length 2, 3, 4+, and continuation probability P(3+|2+) and P(4+|3+)",
+   "geometric_intensity_supported": "P(3+|2+) real / null mean >= 1.5 and z >= 3 (runs continue more than chance)",
+   "otherwise": "runs are not longer than chance"
+  },
+  "T1e_position": "share of exact doubles that are line-initial pairs, line-final pairs, mid-line, reported against the shuffle null (z); no pass/fail",
+  "T1f_copy_and_modify": {
+   "statistic_1": "fraction of tokens inside exact doubles that have a one-edit (non-identical) word within +-3 positions on the same line",
+   "statistic_2": "rate of adjacent same-line one-edit non-identical pairs, real vs within-page shuffle",
+   "copy_and_modify_signature": "statistic_1 ratio >= 1.25 and z >= 3 (near-doubles cluster around doubles)",
+   "exact_only": "statistic_1 ratio < 1.10 or z < 2",
+   "note": "doubles with exact-only support would be reduplication-like; clustering with near-copies is the Timm and Schinner copy-and-modify signature"
+  },
+  "positive_controls": {
+   "PC1a_planted_reduplication": {
+    "construction": "latin_bede text on the Voynich-matched skeleton; 12 words with total count 120-600 chosen with a fixed seed form the planted class; each class token followed on the same line by another token is, with probability p, overwritten by a copy of itself (runs form naturally); p = 0.35 (strong) and p = 0.06 (weak, sensitivity at roughly the issue-probe effect size)",
+    "pass_strong": "T1a z >= 10 and ratio >= 2; at least 80% of the planted class flagged 'over' by T1b; at most 1 non-class word flagged over",
+    "weak": "reported (recall, false flags, T1a z); no pass/fail, it measures the detection limit",
+    "negative": "unplanted bede: 0 words flagged over (at most 1 allowed), T1a avoidance"
+   },
+   "PC1b_copy_and_modify_generator": {
+    "construction": "Voynich skeleton; per page, each token is a fresh Bede-unigram word with probability 0.45, otherwise a copy of one of the last 10 same-page tokens (recent preferred, weight 0.7^k), exact with probability 0.2 and one random edit otherwise",
+    "pass": "T1a ratio >= 1.10 and z >= 4; T1f statistic_1 ratio >= 1.25 and z >= 3; T1f statistic_2 ratio >= 1.5 and z >= 4"
+   }
+  }
+ },
+ "test2_line_end_refrain_template": {
+  "T2a_slot_enrichment": {
+   "slots": "line-final tokens (lf); paragraph-final tokens (token before the next pi or page end)",
+   "expected": "page-local hypergeometric under the within-page shuffle: E_w = sum_pages c*S/N, Var_w = sum_pages S*(c/N)*(1-c/N)*(N-S)/(N-1)",
+   "enriched": "n_w >= 20, O/E >= 1.5, z >= 4.5; depleted: n_w >= 20, O/E <= 0.5, z <= -4.5",
+   "calibration": "the number of words flagged in each of the 100 shuffled corpora (expected about 0); analytic E and sd for am, dy, daiin are checked against the empirical shuffle mean and sd",
+   "named_words": ["am", "dy", "daiin", "dain", "chedy", "chol"]
+  },
+  "T2b_refrain": {
+   "statistic": "R = number of consecutive same-page line pairs whose final words are identical; also R3 = number of three-line runs with identical final word",
+   "null": "line-order shuffle within each page (lines kept intact), 100 seeds. This keeps the line-final enrichment, so R excess can only come from clustering on consecutive lines",
+   "refrain_supported": "R ratio >= 1.30 and z >= 4",
+   "no_refrain": "otherwise; enrichment of line-final words without clustering is 'line-end word class', not refrain",
+   "per_word": "R_w for the named words with its own null mean, sd, z",
+   "line_initial_comparison": "the same statistic for line-initial words, for reference"
+  },
+  "T2c_template_slot": {
+   "near_copy": "edit distance <= 1 over units (identical counts)",
+   "S1_alignment": "among consecutive same-page line pairs, near-copy rate at the same word index divided by near-copy rate at other index pairs (j != k); null: within-line word shuffle, 100 seeds",
+   "S2_locality": "same-index near-copy rate of consecutive lines divided by that of page-distant lines (gap >= 3); null: line-order shuffle within page, 100 seeds. This controls word-class-by-position effects, which S1 alone cannot",
+   "template_supported": "S1 ratio-to-null >= 1.30 and z >= 4 AND S2 ratio-to-null >= 1.30 and z >= 4",
+   "alignment_without_locality": "S1 passes, S2 fails: position-class effect, not a frame",
+   "weak_or_none": "otherwise",
+   "also_reported": "end-aligned version of S1; fraction of consecutive pairs with at least 2 aligned near-copy slots"
+  },
+  "positive_controls": {
+   "PC2a_planted_refrain": {
+    "construction": "bede on the Voynich skeleton; each line starts a run with probability 0.10, the run covers U(3,8) consecutive lines on the page and sets every line-final word to one refrain word (3 refrain words, one per run, fixed seed)",
+    "pass": "T2b R z >= 8 and ratio >= 2; T2a enrichment flags the refrain words"
+   },
+   "PC2b_enrichment_without_refrain": {
+    "construction": "bede on the Voynich skeleton; each line independently ends with word X with probability 0.12 (no clustering)",
+    "pass": "T2a flags X (z >= 4.5) AND T2b R ratio < 1.30 or z < 4 (the line-order null must not call it a refrain)"
+   },
+   "PC2c_template": {
+    "construction": "bede vocabulary on the Voynich skeleton; each page gets a frame of fixed words; each line takes its word at index k from the frame with probability f, otherwise a fresh random word (one changing slot per line is the f=1 limit); f = 0.60 (strong) and f = 0.15 (weak)",
+    "pass_strong": "S1 and S2 both ratio-to-null >= 1.30 and z >= 8",
+    "weak": "reported only (detection limit)",
+    "negative": "unplanted bede, and Dante/Italian/Caesar pseudo-lines: template_supported must be false"
+   }
+  },
+  "language_controls": "Bede, Caesar, Dante, Italian prose on the pseudo skeleton: T2a false-flag count within the shuffle-calibrated range, T2b ratio about 1, T2c none; natural-segmentation Dante verse lines reported for T2a as a reference"
+ },
+ "test3_operator_decay_vs_scope": {
+  "anchors": {
+   "primary": "paragraph-initial tokens (pi flag) whose first unit is a gallows unit (p t k f cth ckh cph cfh)",
+   "robustness": "all paragraph-initial tokens",
+   "window": "tokens d = 1..20 after the anchor inside the same paragraph (pi-delimited, page-bounded); x_line = 1 if on the anchor's line",
+   "controls": "bede on its pseudo skeleton, anchors = all pi tokens (same positions)"
+  },
+  "properties": {
+   "ending": "categorical, last unit: top 8 types + other",
+   "prefix": "categorical, first unit: top 8 types + other",
+   "gallows_use": "binary: word contains a gallows unit (Voynich only)",
+   "glyph_class_shares": "continuous: share of units in gallows / bench (ch sh) / vowel (a o e i) classes (Voynich only); vowel share for controls",
+   "length": "continuous, units",
+   "once_only": "binary, type count in the corpus == 1",
+   "pmi_lift": "continuous: log2 of cross-fitted (page-half) bigram probability of the word given its predecessor over its unigram probability, add-2 smoothing (proxy for next-word conditional-entropy lift)"
+  },
+  "models": {
+   "null": "property distribution constant over d",
+   "step_line": "two distributions: tokens on the anchor line vs later tokens (flat over the first line)",
+   "step_k": "two distributions: d <= k vs d > k, k from {1,2,3,4,6,8,10,12,16}, k fitted on training folds",
+   "decay": "mixture weight w_d = exp(-lambda (d-1)) of a near and a far distribution (VADUGWI-style proximity decay), lambda from {0.02,0.05,0.1,0.15,0.2,0.3,0.5,0.8,1.2,2.0} fitted on training folds"
+  },
+  "fit": "5-fold cross-validation by page (fixed assignment); held-out log-likelihood summed; per-paragraph paired differences give a z for each model comparison (mean/SE)",
+  "verdict_per_property": {
+   "no_effect": "best model is null, or best non-null vs null paired z < 3",
+   "decay": "decay beats null (paired z >= 3) and beats step_line and step_k (paired z >= 2)",
+   "step": "step_line or step_k beats null (z >= 3) and beats decay (paired z >= 2)",
+   "ambiguous": "an effect exists vs null (z >= 3) but decay and step are not separated at z >= 2"
+  },
+  "existence_null": "within-page shuffle, 30 seeds: delta held-out LL (best non-null minus null) real vs shuffle (mean, sd, z, ratio); a property effect is credited only if z >= 4",
+  "line_geometry_baseline": "the same pipeline anchored at ordinary line-initial tokens that are not paragraph-initial (same window and x_line geometry), reported for each property",
+  "positive_controls": {
+   "PC3a_decay_operator": {
+    "construction": "bede, anchors = pi tokens; for d = 1.. in the paragraph, the last letter is replaced by 'x' with probability 0.8^(d-1)",
+    "pass": "ending: verdict decay, decay beats step_line with paired z >= 3, fitted lambda within a factor of 2 of -ln(0.8)=0.223; every other property: no_effect or credited only at z < 4"
+   },
+   "PC3b_flat_heading_line": {
+    "construction": "bede, anchors = pi tokens; every token on the anchor line (d >= 1) has its last letter replaced by 'x' with probability 0.7",
+    "pass": "ending: verdict step (step_line best, beating decay with paired z >= 3); other properties no_effect"
+   },
+   "PC3c_midtext_decay": {
+    "construction": "bede, anchors = words starting with p or f that are not line- or paragraph-initial; the next words on the line have the last letter replaced by 'x' with probability 0.7^(d-1), rightward only",
+    "pass": "ending: decay_right beats null (existence z >= 4) and beats decay_left (paired z >= 3)"
+   }
+  },
+  "midtext": {
+   "anchors": "p/f-initial and, separately, t/k-initial tokens that are not paragraph-initial; matched reference anchors: ch/sh/d-initial tokens",
+   "window": "d = -4..-1 and 1..4, same line, no brk between",
+   "models": "null, decay_right, decay_left, decay_sym (lambda grid), step_sym (|d| <= k, k in {1,2,3})",
+   "existence_null": "within-page shuffle with anchors recomputed after the shuffle, 30 seeds",
+   "decay_effect_supported": "best non-null model has existence z >= 4 AND beats null with paired z >= 3; the reference-anchor result is reported next to it so that a generic line-geometry effect is visible"
+  },
+  "overall": {
+   "controls_status": "each test reports pass/fail of each of its controls; a failed control makes that test's Voynich verdict 'not interpretable'",
+   "report": "numbers against nulls; no decipherment; verdicts only as stated above"
+  }
+}

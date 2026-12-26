@@ -1,0 +1,35 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "ghost-text-contamination"
+title: "Show-through or offset ghosts contaminate the transcription (weak form) or were traced by a retoucher"
+family: "physical-production"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #79"
+  - "scripts16/REPORT16_GHOST_TEXT.md"
+issues: [79]
+predictions:
+  - "Transcription uncertain readings (? , alternates, uncertain spaces) sit on lines with more ghost density than a within-page shuffle (z >= 3)"
+  - "Stolfi's retouched folios show more ink overlap with the mirrored verso (tracing) than random page subsets (p < 0.01)"
+simulator: null
+positive_controls:
+  - "Planted mirrored ghosts: 75% detected at 8% contrast (criterion 90%: FAIL), 100% at 16%; line AUC 0.95 at 16%; 0 of 32 false positives"
+nulls:
+  - "Flags shuffled among lines of each page (1000 seeds); 10000 random page subsets; 12 wrong-leaf decoys per page"
+gates:
+  G1:
+    status: "stated"
+    evidence: "results16/criteria.json written by scripts16/160_criteria.py before any real pair was measured (quoted in scripts16/REPORT16_GHOST_TEXT.md section 1)."
+  G2:
+    status: "blind"
+    evidence: "scripts16/REPORT16_GHOST_TEXT.md section 3: the positive control FAILS its criterion at 8% (75% vs 90% needed); the detection limit is 16% contrast while typical stroke show-through is about 2%, so weak text ghosts cannot be ruled out page by page. The pooled statistics do detect the 2% average."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #79."
+  G4:
+    status: "untested"
+    evidence: "A Voynich run was made anyway (H1: all 33 line-level tests |z| < 2; page-level rho -0.25 and -0.26 in the wrong direction; H2: 5 testable folios, p 0.55 to 0.91, n = 5, low power). Not counted as a G4 verdict because G2 failed."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #79."
+verdict: "Blind by its own pre-set criterion (page-wise detector reliable only at 16% ghost contrast). Pooled tests found no sign that uncertain readings follow ghosts or that retouched folios show tracing; weaker text ghosts cannot be excluded. Offset-partner search had no power."

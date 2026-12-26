@@ -1,0 +1,33 @@
+thr95 0.308 raw<.05 9 fw<.05 1
+   roots M7_words_first_line 0.316 0.0006 0.047 0.035
+   leaves M4_words_per_line 0.268 0.0053 0.408 0.2
+   leaves M7_words_first_line 0.249 0.006 0.456 0.344
+   flowers M7_words_first_line 0.258 0.0067 0.502 0.269
+   stems M7_words_first_line 0.249 0.0072 0.533 0.347
+   stems M4_words_per_line 0.192 0.0326 1.0 0.876
+   knots M10_prefix_share 0.19 0.0369 1.0 0.891
+   flowers M9_pf_gallows 0.188 0.0469 1.0 0.905
+raterA-only top
+   roots M7_words_first_line 0.317 0.0006 0.033
+   leaves M4_words_per_line 0.274 0.0041 0.167
+   leaves M7_words_first_line 0.25 0.0059 0.34
+   stems M7_words_first_line 0.249 0.0072 0.347
+   flowers M7_words_first_line 0.243 0.0104 0.399
+A2 exact fw<.05: 0
+   knots M1_paragraphs 0.067 0.041 0.0625 1.0
+   petals M2_lines 0.034 0.014 0.0767 1.0
+   stems M9_pf_gallows 0.109 0.091 0.2488 1.0
+   roots M6_lines_first_par 0.092 0.073 0.2494 1.0
+A2 pm1 fw<.05: 0
+   stems M6_lines_first_par 0.118 0.081 0.0584 1.0
+   leaves M7_words_first_line 0.176 0.141 0.1268 1.0
+   petals M1_paragraphs 0.227 0.194 0.1395 1.0
+   roots M7_words_first_line 0.193 0.16 0.1488 1.0
+PC {"A1": {"sd0": 1.0, "sd1": 1.0, "sd2": 1.0, "sd3": 1.0}, "A2": {"sd0": 1.0, "sd1": 0.82, "sd2": 0.0, "sd3": 0.0}, "A1_with_rater_noise": {"sd1": 1.0, "sd2": 1.0}, "s_AB_log1p_leaves": 0.770678143851416, "gate_A1_sd2_ge_0.80": true, "gate_A2_sd0_ge_0.80": true}
+NEG {'A1_fw_false_positive_rate': 0.07, 'A2_exact_fw_false_positive_rate': 0.065, 'gate_le_0.075': True}
+corpus voynich 0.559 1 / 24
+corpus latin_bede 0.807 0 / 24
+corpus italian_dante 0.76 0 / 24
+corpus encrypted_bede 0.807 0 / 24
+corpus timm 0.627 2 / 24
+corpus shuffled 0.859 0 / 24

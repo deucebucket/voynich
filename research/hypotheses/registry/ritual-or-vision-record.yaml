@@ -1,0 +1,46 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "ritual-or-vision-record"
+title: "The bathing/figure pages depict a ritual the writer went through, or a personal vision of it"
+family: "genre"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "owner proposal, 2026-11-18"
+issues: [120, 95]
+period_analogues:
+  - "Ritual bathing: Jewish mikveh; baptismal and purification rites; medieval public bathhouses."
+  - "Illustrated bath treatise: De balneis Puteolanis (Pietro da Eboli, c. 1220), the healing baths of Pozzuoli, showing bathers in pools (a medical, not ritual, reading)."
+  - "Visionary illustrated books: Hildegard of Bingen's Scivias (12th c.), cosmic diagrams and figures recording personal visions."
+  - "Alchemical allegory: nude figures bathing (e.g. Rosarium philosophorum, 1550, later than the vellum)."
+predictions:
+  - "Staged sequence: within the biological quire (with folding-order caveats) pools, figure counts, postures and held objects change in a consistent progression rather than at random."
+  - "Recurring ritual objects (rings, crowns, stars held, cloaks) on a small fixed set of figure types."
+  - "Text on these pages has step-like paragraph structure (repeated openers) more than the herbal."
+simulator: null
+positive_controls:
+  - "Needed: an illustrated procedural or ritual text vs a non-sequential picture cycle, scored with the same rubric"
+nulls:
+  - "Within-quire page permutations"
+gates:
+  G1: {status: "stated", evidence: "Predictions above."}
+  G2: {status: "untested", evidence: "No figure annotation yet."}
+  G3: {status: "untested", evidence: "Not run."}
+  G4: {status: "untested", evidence: "Not run."}
+  G5: {status: "untested", evidence: "Not run."}
+verdict: "Untested. Competes with medical-astro-balneological-manual (bath therapy) and anatomical readings (#95)."
+observations_f79v:
+  - "the project owner: [project hypothesis, see Research Questions in the ledger]"
+  - "f79v (docs/ideas/img/f79v-cascade-chain.jpg): a vertical chain in the left margin. TOP: a woman under a blue-rimmed canopy (baldachin-like; in medieval art a canopy marks rank or holiness) holding a small cross. Water passes DOWN through pipes from woman to woman (one lying, one holding a blue cup). BOTTOM: a woman in a green pool beside a large finned, whiskered sea creature, with lizard- or salamander-, dog- and bird-like animals along the pool. No ZL labels on this page."
+  - "Readings: a status or holiness hierarchy (canopy + cross at the top, animals at the bottom), a chain of being (heaven -> humans -> waters -> animals), the descent of water (rain to sea), a ritual sequence. Bottom 'eaten by a fish' recalls Jonah imagery (male in tradition); descriptive only."
+  - "Test: across the biological section, does a figure's vertical position (or position along the water flow) predict status attributes (canopy, crown, cross, clothing) and the presence of animals at the end of the flow? Permutation null within pages."
+  - "the project owner: [project hypothesis, see Research Questions in the ledger]. Close-up (docs/ideas/img/f79v-ring-and-drops.jpg): the second woman reclines in a blue-lined tube; dotted DROPS fall from the pipe onto her HEAD; she holds out a hoop with a small knob or loop on top (ring-like; a stone or setting is plausible but not certain at this resolution). Water poured on the head below a cross-holding figure resembles baptism by affusion and anointing. Rings are among the recurring held objects (with stars, cups) to tag in the props test."
+  - "the project owner: [project hypothesis, see Research Questions in the ledger]. Close-up (docs/ideas/img/f79v-fish-woman-animals.jpg): a woman merges into or holds a large scaly, finned, whiskered fish body (mermaid-like). Around the green pool: a spotted lizard (salamander?), two weasel- or mongoose-like animals (one red-marked, one white), and a long-tailed pale quadruped."
+  - "Period analogues (to verify before quoting): (1) Melusine, the woman who turns serpent- or fish-tailed while BATHING (Jean d'Arras, Roman de Melusine, 1393); the Luxembourg dynasty, kings of Bohemia 1310-1437, reportedly claimed descent from her, a Prague link. (2) Fish-tailed sirens in later bestiaries. (3) Bestiary animals: the ichneumon (Egyptian mongoose, enemy of dragon and crocodile), the weasel, the salamander (lives in fire). A bestiary-style animal set at a bathing pool."
+  - "the project owner: [project hypothesis, see Research Questions in the ledger]"
+  - "Test (colour along the flow): across the biological pages, measure the hue of water in each vessel or pool and its order along the pipe network (or vertical position). The project owner's reading predicts water shifting from blue/clear at the source to green/dark downstream, ending where animals appear; permutation null within pages. Caveat: pigment ageing of copper greens (#88)."
+  - "Context to verify: Prague bathhouse imagery of the period, e.g. the bath-maid (lazebnice) figures in the Wenceslas Bible of King Wenceslaus IV (1390s). The popular story that households bathed in descending status order in shared water is largely modern folklore; do not cite it as fact."
+  - "the project owner: [project hypothesis, see Research Questions in the ledger] f77v (docs/ideas/img/f77v-hub-woman.jpg): at the top centre a woman stands in a basin with a dark blue centre, arms extended INTO two horizontal pipes that run to a woman at each end, with three drip-like outlets hanging below her basin. She is the HUB of a branching network. Lower left: a woman with a tall crown in a goblet-shaped vessel holding a horn-like pipe. Labels on the page (ZL): okain y kal, otol shedy, olkeedal, otolor, archedal, saroral, okalo."
+  - "Network test: encode each biological page's pipes as a directed graph (vessels or figures as nodes, pipes as edges, flow direction from drips or pours). Test whether status markers (crown, canopy, cross, clothing) sit at sources or high-degree hubs more than a within-page permutation predicts. Readings: ruler or source distributing water; an anatomical hub (heart or organ with vessels; #95)."
+  - "the project owner: [project hypothesis, see Research Questions in the ledger] Close-up (docs/ideas/img/f77v-rain-bowl-roots.jpg): a blue scalloped cloud-like shape ABOVE sheds dotted drops (rain or shower); the woman sits in GREEN water in a cone-shaped vessel that tapers into fine ROOT-like tendrils; the vessel resembles a plant base or calyx with roots. Sequence on one figure: blue source -> green water -> roots. This fits the project owner's colour-along-the-flow prediction (blue at the source, green downstream) and links the bathing section to plants (water feeding roots; woman-in-plant as personification; cf. women labelled with pharmaceutical plant/jar names, #106)."
+correction_round18:
+  - "Round 18 (scripts18/REPORT18_LABELS.md): the 19 labels shared between biological women and pharmaceutical items are NOT above chance (a random re-split of the same label pool gives 18.9; z +0.03), so they are not evidence that the women and the jars are linked by name. What IS real is the label word-shape (o-initial z +25.5, qo- z -10.2) across sections."

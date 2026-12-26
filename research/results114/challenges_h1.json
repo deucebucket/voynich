@@ -1,0 +1,157 @@
+{
+ "H1a_coverage": {
+  "token_share_fully_readable": 0.29749073282007416,
+  "type_share_fully_readable": 0.15096434022478147,
+  "name_words_share_of_tokens": 0.0032805371879645294
+ },
+ "H1b_specificity": {
+  "words": {
+   "kydainy": {
+    "bax_page": "f2r",
+    "bax_reading": "KNT/ə/IRN, Centaurea",
+    "occurrences": 1,
+    "pages": 1,
+    "share_on_bax_page": 1.0
+   },
+   "koaiin": {
+    "bax_page": "f3v",
+    "bax_reading": "KA/ə/UR, 'kaur' hellebore",
+    "occurrences": 1,
+    "pages": 1,
+    "share_on_bax_page": 1.0
+   },
+   "kooiin": {
+    "bax_page": "f29v",
+    "bax_reading": "KA/ə/UR (Nigella sativa)",
+    "occurrences": 2,
+    "pages": 2,
+    "share_on_bax_page": 0.5
+   },
+   "shor": {
+    "bax_page": "f29v",
+    "bax_reading": "CHAR, second word of f29v",
+    "occurrences": 96,
+    "pages": 67,
+    "share_on_bax_page": 0.010416666666666666
+   },
+   "keedey": {
+    "bax_page": "f31r",
+    "bax_reading": "KOOTON, cotton",
+    "occurrences": 1,
+    "pages": 1,
+    "share_on_bax_page": 1.0
+   },
+   "ksor": {
+    "bax_page": "f27r",
+    "bax_reading": "KSAR, 'kesar' crocus",
+    "occurrences": 1,
+    "pages": 1,
+    "share_on_bax_page": 1.0
+   },
+   "poror": {
+    "bax_page": "f15v",
+    "bax_reading": "contains OROR, 'arar' juniper",
+    "occurrences": 1,
+    "pages": 1,
+    "share_on_bax_page": 1.0
+   },
+   "orom": {
+    "bax_page": "f16r",
+    "bax_reading": "OROM, 'arar' in final form",
+    "occurrences": 3,
+    "pages": 3,
+    "share_on_bax_page": 0.3333333333333333
+   },
+   "doaro": {
+    "bax_page": "f68r3",
+    "bax_reading": "T A ə R N, Taurus (label by the Pleiades; ZL reads the last sign o)",
+    "occurrences": 1,
+    "pages": 1,
+    "share_on_bax_page": 1.0
+   },
+   "shaiin": {
+    "bax_page": "f2r",
+    "bax_reading": "CH/ə/UR, Chiron (second word of the second paragraph)",
+    "occurrences": 20,
+    "pages": 18,
+    "share_on_bax_page": 0.05
+   },
+   "keeredal": {
+    "bax_page": "f41v",
+    "bax_reading": "coriander page, first word (KOO... reading)",
+    "occurrences": 1,
+    "pages": 1,
+    "share_on_bax_page": 1.0
+   }
+  },
+  "herbal_first_words": 128,
+  "baseline_pages_per_first_word_median": 1.0,
+  "baseline_share_on_one_page": 0.6328125
+ },
+ "H1c_chance": {
+  "candidates": 490,
+  "bax_score": 6,
+  "targets": [
+   "KNTRN",
+   "KR",
+   "RR",
+   "TRN",
+   "KTN",
+   "KSR",
+   "XR",
+   "XRR"
+  ],
+  "null_mean": 1.895,
+  "null_p95": 4.0,
+  "share_random_ge_bax": 0.0,
+  "pass_beyond_chance": true,
+  "sign_pool": [
+   "y",
+   "d",
+   "ch",
+   "l",
+   "k",
+   "r",
+   "q",
+   "t",
+   "sh",
+   "iin",
+   "s",
+   "in",
+   "i",
+   "p",
+   "m",
+   "cth",
+   "ckh",
+   "f",
+   "h",
+   "cph",
+   "c",
+   "g",
+   "n"
+  ]
+ },
+ "H1c_positive_control": {
+  "planted_mapping_score": 7,
+  "null_p99": 4.009999999999991,
+  "pass": true
+ },
+ "H1d_held_out_exploratory": {
+  "candidates": 360,
+  "bax_score": 3,
+  "null_mean": 1.734,
+  "null_p95": 4.0,
+  "share_random_ge_bax": 0.246,
+  "matching_words": [
+   "kooiin",
+   "roaiin",
+   "shaiin",
+   "sheaiin",
+   "shor"
+  ]
+ },
+ "H1c_negative_control": {
+  "score_after_page_shuffle": 6,
+  "pass": true
+ }
+}

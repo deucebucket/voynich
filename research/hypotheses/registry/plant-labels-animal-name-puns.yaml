@@ -1,0 +1,31 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "plant-labels-animal-name-puns"
+title: "Plant labels contain animal names or name puns (plant-animal ID matches)"
+family: "other"
+owner_words: null
+owner_sources: "review #298"
+issues: []
+predictions:
+  - "Plant and animal ID lists match more than chance under a pre-fixed lexicon"
+simulator: null
+positive_controls:
+  - "See round 68 report."
+nulls:
+  - "See round 68 report."
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts68/ preregistration."
+  G2:
+    status: "blind"
+    evidence: "Round 68 (scripts68/REPORT68_PLANT_ANIMALS.md; review #298 grade sound with caveats): the lexicon and circularity flags were fixed after seeing which IDs match; 'untestable with these ID lists' is the accurate label."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "untested"
+    evidence: "A2 p 0.0059 reproduced, but the test is untestable with the existing ID lists."
+  G5:
+    status: "untested"
+    evidence: "No test run."
+verdict: "Untestable with the existing ID lists (review #298). No meaning is assigned to any label."

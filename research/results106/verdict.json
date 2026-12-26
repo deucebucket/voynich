@@ -1,0 +1,156 @@
+{
+ "T1": {
+  "gate": {
+   "skeleton_positives_reset": 0,
+   "negatives_no_reset": false,
+   "pass": false
+  },
+  "voynich_r82": {
+   "n_within": 3388,
+   "n_across": 535,
+   "ED1": {
+    "excess_within": 0.190774,
+    "excess_across": 0.238778,
+    "excess_ratio": 1.251628,
+    "dz": 7.888368,
+    "pardrop_z": -0.807444,
+    "within_z": 12.127801,
+    "across_z": 4.239433,
+    "label": "NO RESET"
+   },
+   "LEX": {
+    "excess_ratio": 0.897558,
+    "within_z": 6.434913,
+    "across_z": 1.581442,
+    "pardrop_z": 0.179071
+   }
+  },
+  "verdict": "instrument not certified: R82 no-drop stays descriptive"
+ },
+ "T2": {
+  "gate": {
+   "D74": {
+    "PC-C": true,
+    "PC-E": true,
+    "NC": true,
+    "culpeper": "CORE",
+    "pass": true
+   },
+   "D74x": {
+    "PC-C": true,
+    "PC-E": true,
+    "NC": true,
+    "culpeper": "BOTH",
+    "pass": true
+   }
+  },
+  "cells": {
+   "D74:H1_herbalA_vs_pharmaA": {
+    "R": 0.129414,
+    "core_differs": true,
+    "label": "CORE",
+    "core_holds": true,
+    "falsifier": false
+   },
+   "D74:H3_herbalB_vs_starsB": {
+    "R": 0.078984,
+    "core_differs": true,
+    "label": "CORE",
+    "core_holds": true,
+    "falsifier": false
+   },
+   "D74x:H1_herbalA_vs_pharmaA": {
+    "R": 3.413043,
+    "core_differs": true,
+    "label": "EDGE",
+    "core_holds": false,
+    "falsifier": true
+   },
+   "D74x:H3_herbalB_vs_starsB": {
+    "R": 1.844261,
+    "core_differs": true,
+    "label": "BOTH",
+    "core_holds": false,
+    "falsifier": true
+   }
+  },
+  "verdict": "falsified in: D74x:H1_herbalA_vs_pharmaA, D74x:H3_herbalB_vs_starsB"
+ },
+ "T3": {
+  "gate": {
+   "U_verse_lag_structured": 3,
+   "prose_wrapped_not_lag": false,
+   "pass": false
+  },
+  "blind_under_both": [
+   "kieu"
+  ],
+  "verdict": "partially blind"
+ },
+ "T4": {
+  "gate": {
+   "positives": true,
+   "negatives": true,
+   "pass": true
+  },
+  "voynich": {
+   "image_all_boxed": {
+    "rho_w": -0.056546,
+    "z": -1.132146,
+    "p_one": 0.870065,
+    "ci95": [
+     -0.18144,
+     0.087342
+    ],
+    "n_pairs": 1028
+   },
+   "image_indent_le3": {
+    "rho_w": -0.08438,
+    "z": -1.400916,
+    "p_one": 0.91954,
+    "ci95": [
+     -0.184441,
+     0.047504
+    ],
+    "n_pairs": 798
+   },
+   "text_all_pages": {
+    "rho_w": -0.044876,
+    "z": -1.90842,
+    "p_one": 0.969015,
+    "ci95": [
+     -0.090468,
+     0.001774
+    ],
+    "n_pairs": 3337
+   }
+  },
+  "mapping_check": {
+   "image_all_boxed_excluding": -0.067205,
+   "image_indent_le3_excluding": -0.10565,
+   "image_all_boxed_excluding_named_only": -0.058428
+  },
+  "verdict": "FALSIFIED (rho <= 0)"
+ },
+ "T5": {
+  "gate": {
+   "BIF-B_detects_KB": false,
+   "BIF-S_detects_KS": false,
+   "single_key_not_detected": true,
+   "pass": false
+  },
+  "negative_range": {
+   "BIF-S": 16.455029,
+   "BIF-B": 37.335496,
+   "T3b": 1.225075,
+   "ISO": 0.833996
+  },
+  "voynich": {
+   "BIF-B": false,
+   "BIF-S": true,
+   "T3b": false,
+   "ISO": false
+  },
+  "verdict": "instrument not certified"
+ }
+}

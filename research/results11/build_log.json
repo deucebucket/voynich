@@ -1,0 +1,946 @@
+{
+ "split_seed": 2611,
+ "segment_rules": "Documents, paragraph proxies, splits and the coherence diagnostic.\n\nRules (identical for every treebank; sizes in word tokens, punctuation excluded):\n  run        maximal sequence of sentences of one stream whose order keys are consecutive\n             (gap <= treebanks.MAX_GAP)\n  document   a real document (if the treebank marks one) restricted to one run; otherwise\n             a run cut greedily into pieces of >= DOC_TOKENS (short tail joins the piece\n             before it)\n  paragraph  real '# newpar' paragraphs where the registry says they are usable;\n             otherwise, inside each document, consecutive sentences joined greedily until\n             the paragraph holds >= PAR_TOKENS (short tail joins the paragraph before it)\n",
+ "la_proiel": {
+  "treebank": "UD_Latin-PROIEL",
+  "role": "eval",
+  "textbook_order_class": "free(SOV-leaning)",
+  "gold_order": {
+   "svo_orders": {
+    "SOV": 0.3872,
+    "SVO": 0.3104,
+    "OSV": 0.153,
+    "OVS": 0.0574,
+    "VOS": 0.0494,
+    "VSO": 0.0426
+   },
+   "n_svo_clauses": 4269,
+   "subj_verb": {
+    "SV": 0.7702,
+    "VS": 0.2298
+   },
+   "verb_obj": {
+    "OV": 0.5764,
+    "VO": 0.4236
+   },
+   "root_verb_position": {
+    "middle": 0.6518,
+    "last": 0.195,
+    "first": 0.1532
+   },
+   "dominant_order": "SOV"
+  },
+  "tokens": 205566,
+  "sentences": 18689,
+  "documents": 1673,
+  "paragraphs": 2676,
+  "real_documents": true,
+  "real_paragraphs": false,
+  "median_sentence_tokens": 9,
+  "median_paragraph_tokens": 100,
+  "median_document_tokens": 52,
+  "split_tokens": {
+   "eval": 40007,
+   "dev": 20443,
+   "struct": 145116
+  },
+  "split_docs": {
+   "eval": 143,
+   "dev": 63,
+   "struct": 1467
+  },
+  "slot_share": {
+   "SELF": 0.0172,
+   "OTHER": 0.0432,
+   "ENTITY": 0.2373,
+   "ACTION": 0.2429,
+   "MODIFIER": 0.1709,
+   "FUNCTION": 0.2853
+  },
+  "misc_share": 0.0032,
+  "coherence": {
+   "adjacent_jaccard": 0.015706842606896216,
+   "random_jaccard": 0.000840334987757784,
+   "ratio": 18.691168207580947,
+   "n_pairs": 16013
+  }
+ },
+ "la_ittb": {
+  "treebank": "UD_Latin-ITTB",
+  "role": "eval",
+  "textbook_order_class": "free(SOV-leaning)",
+  "gold_order": {
+   "svo_orders": {
+    "SVO": 0.4282,
+    "SOV": 0.3826,
+    "OSV": 0.1033,
+    "OVS": 0.0496,
+    "VSO": 0.0256,
+    "VOS": 0.0107
+   },
+   "n_svo_clauses": 5624,
+   "subj_verb": {
+    "SV": 0.8265,
+    "VS": 0.1735
+   },
+   "verb_obj": {
+    "OV": 0.5433,
+    "VO": 0.4567
+   },
+   "root_verb_position": {
+    "middle": 0.7557,
+    "first": 0.1326,
+    "last": 0.1116
+   },
+   "dominant_order": "SVO"
+  },
+  "tokens": 388071,
+  "sentences": 26977,
+  "documents": 384,
+  "paragraphs": 3520,
+  "real_documents": false,
+  "real_paragraphs": false,
+  "median_sentence_tokens": 13,
+  "median_paragraph_tokens": 108,
+  "median_document_tokens": 1008,
+  "split_tokens": {
+   "eval": 40485,
+   "dev": 20193,
+   "struct": 327393
+  },
+  "split_docs": {
+   "eval": 40,
+   "dev": 20,
+   "struct": 324
+  },
+  "slot_share": {
+   "SELF": 0.0022,
+   "OTHER": 0.0196,
+   "ENTITY": 0.2445,
+   "ACTION": 0.2148,
+   "MODIFIER": 0.138,
+   "FUNCTION": 0.3808
+  },
+  "misc_share": 0.0001,
+  "coherence": {
+   "adjacent_jaccard": 0.03802485081757844,
+   "random_jaccard": 0.0025848490208606476,
+   "ratio": 14.710666081734145,
+   "n_pairs": 20000
+  }
+ },
+ "la_llct": {
+  "treebank": "UD_Latin-LLCT",
+  "role": "eval",
+  "textbook_order_class": "free(SOV-leaning)",
+  "gold_order": {
+   "svo_orders": {
+    "OSV": 0.3208,
+    "SVO": 0.2979,
+    "SOV": 0.2979,
+    "VSO": 0.0441,
+    "OVS": 0.0306,
+    "VOS": 0.0088
+   },
+   "n_svo_clauses": 1702,
+   "subj_verb": {
+    "SV": 0.854,
+    "VS": 0.146
+   },
+   "verb_obj": {
+    "OV": 0.7048,
+    "VO": 0.2952
+   },
+   "root_verb_position": {
+    "middle": 0.5286,
+    "last": 0.4415,
+    "first": 0.0299
+   },
+   "dominant_order": "OSV"
+  },
+  "tokens": 207126,
+  "sentences": 9023,
+  "documents": 569,
+  "paragraphs": 1782,
+  "real_documents": true,
+  "real_paragraphs": false,
+  "median_sentence_tokens": 10,
+  "median_paragraph_tokens": 116,
+  "median_document_tokens": 334,
+  "split_tokens": {
+   "eval": 40196,
+   "dev": 20311,
+   "struct": 146619
+  },
+  "split_docs": {
+   "eval": 111,
+   "dev": 53,
+   "struct": 405
+  },
+  "slot_share": {
+   "SELF": 0.047,
+   "OTHER": 0.0255,
+   "ENTITY": 0.345,
+   "ACTION": 0.1586,
+   "MODIFIER": 0.1109,
+   "FUNCTION": 0.312
+  },
+  "misc_share": 0.0009,
+  "coherence": {
+   "adjacent_jaccard": 0.07812492965820265,
+   "random_jaccard": 0.005315743071912372,
+   "ratio": 14.696897235497259,
+   "n_pairs": 7241
+  }
+ },
+ "it_isdt": {
+  "treebank": "UD_Italian-ISDT",
+  "role": "eval",
+  "textbook_order_class": "SVO",
+  "gold_order": {
+   "svo_orders": {
+    "SVO": 0.8313,
+    "SOV": 0.062,
+    "OVS": 0.0587,
+    "OSV": 0.0303,
+    "VOS": 0.0153,
+    "VSO": 0.0024
+   },
+   "n_svo_clauses": 4647,
+   "subj_verb": {
+    "SV": 0.7665,
+    "VS": 0.2335
+   },
+   "verb_obj": {
+    "VO": 0.8831,
+    "OV": 0.1169
+   },
+   "root_verb_position": {
+    "middle": 0.9103,
+    "first": 0.0703,
+    "last": 0.0194
+   },
+   "dominant_order": "SVO"
+  },
+  "tokens": 244547,
+  "sentences": 14167,
+  "documents": 242,
+  "paragraphs": 2187,
+  "real_documents": false,
+  "real_paragraphs": false,
+  "median_sentence_tokens": 14,
+  "median_paragraph_tokens": 109,
+  "median_document_tokens": 1011,
+  "split_tokens": {
+   "eval": 40984,
+   "dev": 21008,
+   "struct": 182555
+  },
+  "split_docs": {
+   "eval": 40,
+   "dev": 20,
+   "struct": 182
+  },
+  "slot_share": {
+   "SELF": 0.002,
+   "OTHER": 0.0131,
+   "ENTITY": 0.3036,
+   "ACTION": 0.1511,
+   "MODIFIER": 0.1488,
+   "FUNCTION": 0.3795
+  },
+  "misc_share": 0.0018,
+  "coherence": {
+   "adjacent_jaccard": 0.03268341410598011,
+   "random_jaccard": 0.0012015367858838441,
+   "ratio": 27.201342888506208,
+   "n_pairs": 11980
+  }
+ },
+ "it_old": {
+  "treebank": "UD_Italian-Old",
+  "role": "eval",
+  "textbook_order_class": "SVO",
+  "gold_order": {
+   "svo_orders": {
+    "SVO": 0.3891,
+    "SOV": 0.3581,
+    "OSV": 0.1112,
+    "OVS": 0.0755,
+    "VSO": 0.0375,
+    "VOS": 0.0286
+   },
+   "n_svo_clauses": 3390,
+   "subj_verb": {
+    "SV": 0.8005,
+    "VS": 0.1995
+   },
+   "verb_obj": {
+    "VO": 0.543,
+    "OV": 0.457
+   },
+   "root_verb_position": {
+    "middle": 0.8969,
+    "first": 0.0899,
+    "last": 0.0131
+   },
+   "dominant_order": "SVO"
+  },
+  "tokens": 101670,
+  "sentences": 3419,
+  "documents": 101,
+  "paragraphs": 881,
+  "real_documents": true,
+  "real_paragraphs": false,
+  "median_sentence_tokens": 23,
+  "median_paragraph_tokens": 111,
+  "median_document_tokens": 1021,
+  "split_tokens": {
+   "eval": 40346,
+   "dev": 20754,
+   "struct": 40570
+  },
+  "split_docs": {
+   "eval": 40,
+   "dev": 20,
+   "struct": 41
+  },
+  "slot_share": {
+   "SELF": 0.0321,
+   "OTHER": 0.0454,
+   "ENTITY": 0.1754,
+   "ACTION": 0.201,
+   "MODIFIER": 0.1568,
+   "FUNCTION": 0.3861
+  },
+  "misc_share": 0.0033,
+  "coherence": {
+   "adjacent_jaccard": 0.00814498239121976,
+   "random_jaccard": 0.0037229990613358377,
+   "ratio": 2.1877476349127214,
+   "n_pairs": 2538
+  }
+ },
+ "it_vit": {
+  "treebank": "UD_Italian-VIT",
+  "role": "source",
+  "textbook_order_class": "SVO",
+  "gold_order": {
+   "svo_orders": {
+    "SVO": 0.8397,
+    "SOV": 0.0614,
+    "OSV": 0.0424,
+    "OVS": 0.0381,
+    "VOS": 0.0164,
+    "VSO": 0.002
+   },
+   "n_svo_clauses": 3468,
+   "subj_verb": {
+    "SV": 0.7843,
+    "VS": 0.2157
+   },
+   "verb_obj": {
+    "VO": 0.8899,
+    "OV": 0.1101
+   },
+   "root_verb_position": {
+    "middle": 0.9064,
+    "first": 0.0633,
+    "last": 0.0303
+   },
+   "dominant_order": "SVO"
+  },
+  "tokens": 228040,
+  "sentences": 10087,
+  "documents": 225,
+  "paragraphs": 1981,
+  "real_documents": false,
+  "real_paragraphs": false,
+  "median_sentence_tokens": 19,
+  "median_paragraph_tokens": 112,
+  "median_document_tokens": 1012,
+  "split_tokens": {
+   "eval": 0,
+   "dev": 0,
+   "struct": 228040
+  },
+  "split_docs": {
+   "eval": 0,
+   "dev": 0,
+   "struct": 225
+  },
+  "slot_share": {
+   "SELF": 0.0027,
+   "OTHER": 0.0111,
+   "ENTITY": 0.3059,
+   "ACTION": 0.1351,
+   "MODIFIER": 0.1636,
+   "FUNCTION": 0.3771
+  },
+  "misc_share": 0.0044,
+  "coherence": {
+   "adjacent_jaccard": 0.03480059024035645,
+   "random_jaccard": 0.0016863132651519514,
+   "ratio": 20.637085030117827,
+   "n_pairs": 8106
+  }
+ },
+ "en_ewt": {
+  "treebank": "UD_English-EWT",
+  "role": "eval",
+  "textbook_order_class": "SVO",
+  "gold_order": {
+   "svo_orders": {
+    "SVO": 0.9462,
+    "OSV": 0.0532,
+    "VSO": 0.0001,
+    "OVS": 0.0001,
+    "VOS": 0.0001,
+    "SOV": 0.0001
+   },
+   "n_svo_clauses": 6734,
+   "subj_verb": {
+    "SV": 0.9657,
+    "VS": 0.0343
+   },
+   "verb_obj": {
+    "VO": 0.9645,
+    "OV": 0.0355
+   },
+   "root_verb_position": {
+    "middle": 0.8737,
+    "first": 0.0939,
+    "last": 0.0324
+   },
+   "dominant_order": "SVO"
+  },
+  "tokens": 221724,
+  "sentences": 16537,
+  "documents": 1174,
+  "paragraphs": 4034,
+  "real_documents": true,
+  "real_paragraphs": true,
+  "median_sentence_tokens": 11,
+  "median_paragraph_tokens": 19,
+  "median_document_tokens": 70,
+  "split_tokens": {
+   "eval": 40987,
+   "dev": 20132,
+   "struct": 160605
+  },
+  "split_docs": {
+   "eval": 106,
+   "dev": 41,
+   "struct": 1027
+  },
+  "slot_share": {
+   "SELF": 0.0333,
+   "OTHER": 0.0458,
+   "ENTITY": 0.269,
+   "ACTION": 0.1974,
+   "MODIFIER": 0.1553,
+   "FUNCTION": 0.2885
+  },
+  "misc_share": 0.0107,
+  "coherence": {
+   "adjacent_jaccard": 0.03031049152526596,
+   "random_jaccard": 0.0014160058241424955,
+   "ratio": 21.405626310627206,
+   "n_pairs": 12503
+  }
+ },
+ "es_ancora": {
+  "treebank": "UD_Spanish-AnCora",
+  "role": "eval",
+  "textbook_order_class": "SVO",
+  "gold_order": {
+   "svo_orders": {
+    "SVO": 0.8065,
+    "OVS": 0.0757,
+    "SOV": 0.0685,
+    "OSV": 0.0322,
+    "VOS": 0.0115,
+    "VSO": 0.0055
+   },
+   "n_svo_clauses": 11408,
+   "subj_verb": {
+    "SV": 0.8178,
+    "VS": 0.1822
+   },
+   "verb_obj": {
+    "VO": 0.8573,
+    "OV": 0.1427
+   },
+   "root_verb_position": {
+    "middle": 0.919,
+    "first": 0.0564,
+    "last": 0.0245
+   },
+   "dominant_order": "SVO"
+  },
+  "tokens": 481935,
+  "sentences": 17661,
+  "documents": 1635,
+  "paragraphs": 4352,
+  "real_documents": true,
+  "real_paragraphs": false,
+  "median_sentence_tokens": 26,
+  "median_paragraph_tokens": 112,
+  "median_document_tokens": 261,
+  "split_tokens": {
+   "eval": 40379,
+   "dev": 20394,
+   "struct": 421162
+  },
+  "split_docs": {
+   "eval": 115,
+   "dev": 55,
+   "struct": 1465
+  },
+  "slot_share": {
+   "SELF": 0.0022,
+   "OTHER": 0.02,
+   "ENTITY": 0.2944,
+   "ACTION": 0.1288,
+   "MODIFIER": 0.1345,
+   "FUNCTION": 0.4189
+  },
+  "misc_share": 0.0013,
+  "coherence": {
+   "adjacent_jaccard": 0.025707092079182453,
+   "random_jaccard": 0.0012873607596950673,
+   "ratio": 19.968833045114412,
+   "n_pairs": 13309
+  }
+ },
+ "hi_hdtb": {
+  "treebank": "UD_Hindi-HDTB",
+  "role": "eval",
+  "textbook_order_class": "SOV",
+  "gold_order": {
+   "svo_orders": {
+    "SOV": 0.5648,
+    "SVO": 0.3923,
+    "OSV": 0.0417,
+    "OVS": 0.0011,
+    "VSO": 0.0001
+   },
+   "n_svo_clauses": 8313,
+   "subj_verb": {
+    "SV": 0.9952,
+    "VS": 0.0048
+   },
+   "verb_obj": {
+    "OV": 0.781,
+    "VO": 0.219
+   },
+   "root_verb_position": {
+    "middle": 0.8305,
+    "last": 0.1643,
+    "first": 0.0052
+   },
+   "dominant_order": "SOV"
+  },
+  "tokens": 328249,
+  "sentences": 16649,
+  "documents": 324,
+  "paragraphs": 2940,
+  "real_documents": false,
+  "real_paragraphs": false,
+  "median_sentence_tokens": 18,
+  "median_paragraph_tokens": 109,
+  "median_document_tokens": 1011,
+  "split_tokens": {
+   "eval": 40535,
+   "dev": 20276,
+   "struct": 267438
+  },
+  "split_docs": {
+   "eval": 40,
+   "dev": 20,
+   "struct": 264
+  },
+  "slot_share": {
+   "SELF": 0.002,
+   "OTHER": 0.0306,
+   "ENTITY": 0.3689,
+   "ACTION": 0.1819,
+   "MODIFIER": 0.0966,
+   "FUNCTION": 0.3196
+  },
+  "misc_share": 0.0004,
+  "coherence": {
+   "adjacent_jaccard": 0.04452103997063563,
+   "random_jaccard": 0.002281771897210337,
+   "ratio": 19.511608511379443,
+   "n_pairs": 13709
+  }
+ },
+ "ko_kaist": {
+  "treebank": "UD_Korean-Kaist",
+  "role": "eval",
+  "textbook_order_class": "SOV",
+  "gold_order": {
+   "svo_orders": {
+    "SOV": 0.9613,
+    "OSV": 0.0387
+   },
+   "n_svo_clauses": 1681,
+   "subj_verb": {
+    "SV": 1.0
+   },
+   "verb_obj": {
+    "OV": 1.0
+   },
+   "root_verb_position": {
+    "last": 0.5728,
+    "middle": 0.4263,
+    "first": 0.0009
+   },
+   "dominant_order": "SOV"
+  },
+  "tokens": 311165,
+  "sentences": 27363,
+  "documents": 97,
+  "paragraphs": 2931,
+  "real_documents": true,
+  "real_paragraphs": false,
+  "median_sentence_tokens": 11,
+  "median_paragraph_tokens": 105,
+  "median_document_tokens": 2739,
+  "split_tokens": {
+   "eval": 44249,
+   "dev": 24397,
+   "struct": 242519
+  },
+  "split_docs": {
+   "eval": 14,
+   "dev": 6,
+   "struct": 77
+  },
+  "slot_share": {
+   "SELF": 0.0,
+   "OTHER": 0.0,
+   "ENTITY": 0.3783,
+   "ACTION": 0.2378,
+   "MODIFIER": 0.2182,
+   "FUNCTION": 0.1624
+  },
+  "misc_share": 0.0033,
+  "coherence": {
+   "adjacent_jaccard": 0.014404460094961382,
+   "random_jaccard": 0.00040724267429983574,
+   "ratio": 35.37070401506101,
+   "n_pairs": 20000
+  }
+ },
+ "tr_boun": {
+  "treebank": "UD_Turkish-BOUN",
+  "role": "eval",
+  "textbook_order_class": "SOV",
+  "gold_order": {
+   "svo_orders": {
+    "SOV": 0.8637,
+    "OSV": 0.0731,
+    "OVS": 0.0328,
+    "SVO": 0.0279,
+    "VSO": 0.0019,
+    "VOS": 0.0006
+   },
+   "n_svo_clauses": 1614,
+   "subj_verb": {
+    "SV": 0.9731,
+    "VS": 0.0269
+   },
+   "verb_obj": {
+    "OV": 0.9778,
+    "VO": 0.0222
+   },
+   "root_verb_position": {
+    "last": 0.5745,
+    "middle": 0.4096,
+    "first": 0.0159
+   },
+   "dominant_order": "SOV"
+  },
+  "tokens": 101054,
+  "sentences": 9757,
+  "documents": 101,
+  "paragraphs": 943,
+  "real_documents": false,
+  "real_paragraphs": false,
+  "median_sentence_tokens": 8,
+  "median_paragraph_tokens": 105,
+  "median_document_tokens": 1006,
+  "split_tokens": {
+   "eval": 40337,
+   "dev": 20209,
+   "struct": 40508
+  },
+  "split_docs": {
+   "eval": 40,
+   "dev": 20,
+   "struct": 41
+  },
+  "slot_share": {
+   "SELF": 0.0092,
+   "OTHER": 0.0256,
+   "ENTITY": 0.4575,
+   "ACTION": 0.224,
+   "MODIFIER": 0.1536,
+   "FUNCTION": 0.1275
+  },
+  "misc_share": 0.0026,
+  "coherence": {
+   "adjacent_jaccard": 0.0007461569170848439,
+   "random_jaccard": 0.0003803381569539188,
+   "ratio": 1.9618250323888675,
+   "n_pairs": 8814
+  }
+ },
+ "ja_gsd": {
+  "treebank": "UD_Japanese-GSD",
+  "role": "source",
+  "textbook_order_class": "SOV",
+  "gold_order": {
+   "svo_orders": {
+    "SOV": 0.9629,
+    "OSV": 0.0371
+   },
+   "n_svo_clauses": 1051,
+   "subj_verb": {
+    "SV": 1.0
+   },
+   "verb_obj": {
+    "OV": 1.0
+   },
+   "root_verb_position": {
+    "middle": 0.8485,
+    "last": 0.1515
+   },
+   "dominant_order": "SOV"
+  },
+  "tokens": 174421,
+  "sentences": 8100,
+  "documents": 172,
+  "paragraphs": 1541,
+  "real_documents": false,
+  "real_paragraphs": false,
+  "median_sentence_tokens": 19,
+  "median_paragraph_tokens": 112,
+  "median_document_tokens": 1010,
+  "split_tokens": {
+   "eval": 0,
+   "dev": 0,
+   "struct": 174421
+  },
+  "split_docs": {
+   "eval": 0,
+   "dev": 0,
+   "struct": 172
+  },
+  "slot_share": {
+   "SELF": 0.0,
+   "OTHER": 0.0,
+   "ENTITY": 0.3741,
+   "ACTION": 0.243,
+   "MODIFIER": 0.0652,
+   "FUNCTION": 0.3102
+  },
+  "misc_share": 0.0075,
+  "coherence": {
+   "adjacent_jaccard": 0.001321770411323836,
+   "random_jaccard": 0.001103624423298033,
+   "ratio": 1.19766324794979,
+   "n_pairs": 6559
+  }
+ },
+ "ga_idt": {
+  "treebank": "UD_Irish-IDT",
+  "role": "eval",
+  "textbook_order_class": "VSO",
+  "gold_order": {
+   "svo_orders": {
+    "VSO": 0.715,
+    "SVO": 0.1739,
+    "OVS": 0.1081,
+    "OSV": 0.0015,
+    "VOS": 0.0015
+   },
+   "n_svo_clauses": 1351,
+   "subj_verb": {
+    "VS": 0.8673,
+    "SV": 0.1327
+   },
+   "verb_obj": {
+    "VO": 0.8491,
+    "OV": 0.1509
+   },
+   "root_verb_position": {
+    "first": 0.6238,
+    "middle": 0.3745,
+    "last": 0.0017
+   },
+   "dominant_order": "VSO"
+  },
+  "tokens": 104807,
+  "sentences": 4900,
+  "documents": 103,
+  "paragraphs": 915,
+  "real_documents": false,
+  "real_paragraphs": false,
+  "median_sentence_tokens": 20,
+  "median_paragraph_tokens": 112,
+  "median_document_tokens": 1010,
+  "split_tokens": {
+   "eval": 40960,
+   "dev": 20281,
+   "struct": 43566
+  },
+  "split_docs": {
+   "eval": 40,
+   "dev": 20,
+   "struct": 43
+  },
+  "slot_share": {
+   "SELF": 0.0024,
+   "OTHER": 0.0222,
+   "ENTITY": 0.3733,
+   "ACTION": 0.0986,
+   "MODIFIER": 0.0987,
+   "FUNCTION": 0.4011
+  },
+  "misc_share": 0.0038,
+  "coherence": {
+   "adjacent_jaccard": 0.002624345865281755,
+   "random_jaccard": 0.001564008122733666,
+   "ratio": 1.677961787496837,
+   "n_pairs": 3985
+  }
+ },
+ "ar_padt": {
+  "treebank": "UD_Arabic-PADT",
+  "role": "eval",
+  "textbook_order_class": "VSO",
+  "gold_order": {
+   "svo_orders": {
+    "SVO": 0.5432,
+    "VSO": 0.3579,
+    "VOS": 0.098,
+    "OVS": 0.0009
+   },
+   "n_svo_clauses": 5315,
+   "subj_verb": {
+    "VS": 0.568,
+    "SV": 0.432
+   },
+   "verb_obj": {
+    "VO": 0.9989,
+    "OV": 0.0011
+   },
+   "root_verb_position": {
+    "first": 0.5229,
+    "middle": 0.476,
+    "last": 0.0011
+   },
+   "dominant_order": "SVO"
+  },
+  "tokens": 219612,
+  "sentences": 7659,
+  "documents": 874,
+  "paragraphs": 1885,
+  "real_documents": true,
+  "real_paragraphs": false,
+  "median_sentence_tokens": 25,
+  "median_paragraph_tokens": 114,
+  "median_document_tokens": 205,
+  "split_tokens": {
+   "eval": 40224,
+   "dev": 20066,
+   "struct": 159322
+  },
+  "split_docs": {
+   "eval": 144,
+   "dev": 71,
+   "struct": 659
+  },
+  "slot_share": {
+   "SELF": 0.0001,
+   "OTHER": 0.0022,
+   "ENTITY": 0.4278,
+   "ACTION": 0.1017,
+   "MODIFIER": 0.1739,
+   "FUNCTION": 0.2165
+  },
+  "misc_share": 0.0778,
+  "coherence": {
+   "adjacent_jaccard": 0.04533308018395076,
+   "random_jaccard": 0.001452419136163667,
+   "ratio": 31.212119873117924,
+   "n_pairs": 5774
+  }
+ },
+ "cy_ccg": {
+  "treebank": "UD_Welsh-CCG",
+  "role": "source",
+  "textbook_order_class": "VSO",
+  "gold_order": {
+   "svo_orders": {
+    "VSO": 0.7647,
+    "SVO": 0.1513,
+    "OVS": 0.0588,
+    "SOV": 0.0168,
+    "VOS": 0.0084
+   },
+   "n_svo_clauses": 119,
+   "subj_verb": {
+    "VS": 0.9501,
+    "SV": 0.0499
+   },
+   "verb_obj": {
+    "VO": 0.8055,
+    "OV": 0.1945
+   },
+   "root_verb_position": {
+    "first": 0.5268,
+    "middle": 0.4721,
+    "last": 0.0011
+   },
+   "dominant_order": "VSO"
+  },
+  "tokens": 48773,
+  "sentences": 2717,
+  "documents": 40,
+  "paragraphs": 439,
+  "real_documents": true,
+  "real_paragraphs": false,
+  "median_sentence_tokens": 16,
+  "median_paragraph_tokens": 109,
+  "median_document_tokens": 581,
+  "split_tokens": {
+   "eval": 0,
+   "dev": 0,
+   "struct": 48773
+  },
+  "split_docs": {
+   "eval": 0,
+   "dev": 0,
+   "struct": 40
+  },
+  "slot_share": {
+   "SELF": 0.0156,
+   "OTHER": 0.036,
+   "ENTITY": 0.3867,
+   "ACTION": 0.1282,
+   "MODIFIER": 0.1187,
+   "FUNCTION": 0.314
+  },
+  "misc_share": 0.0009,
+  "coherence": {
+   "adjacent_jaccard": 0.033308908492943205,
+   "random_jaccard": 0.0021093404968313962,
+   "ratio": 15.791148248933302,
+   "n_pairs": 2278
+  }
+ }
+}

@@ -1,0 +1,1793 @@
+{
+ "issue": 160,
+ "note": "Exploratory, descriptive. Photographs only, no spectroscopy. Candidate flag is a visual-triage rule, not a test; no positive control exists for browned-green in this repo.",
+ "params": {
+  "min_area_half_px": 400,
+  "ring_px": 14,
+  "candidate_rule": "area>=1500 & green_ring_share>=0.15 & (green_lean_share>=0.15 | inner_green_share>=0.05 | hue_mean>=82)"
+ },
+ "pages_processed": 158,
+ "n_brown_regions": 1785,
+ "n_candidates": 13,
+ "mccrone_sample_check": {
+  "3": {
+   "folio": "f26r",
+   "item": "green leaf",
+   "mccrone": "copper-organic complex, atacamite (possible)",
+   "est_xy_half": [
+    779,
+    1190
+   ],
+   "px_per_cm": 82.04,
+   "radius_cm": 3.0,
+   "nearest_brown_region": {
+    "dist_cm": 2.33,
+    "area_px": 15058,
+    "shape": "ragged",
+    "hue_mean": 31.1,
+    "hue_std": 5.4,
+    "L_std": 6.99,
+    "yellow_share": 0.0,
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "green_lean_share": 0.0,
+    "inner_green_share": 0.0,
+    "bbox_half": [
+     566,
+     1374,
+     161,
+     355
+    ]
+   },
+   "class_shares_within_1cm": {
+    "xy": [
+     779,
+     1190
+    ],
+    "vellum": 0.478,
+    "ink": 0.052,
+    "green": 0.468,
+    "blue": 0.003,
+    "red_brown": 0.0,
+    "yellow_ochre": 0.0
+   }
+  },
+  "4": {
+   "folio": "f26r",
+   "item": "blue flower",
+   "mccrone": "azurite",
+   "est_xy_half": [
+    1001,
+    214
+   ],
+   "px_per_cm": 82.04,
+   "radius_cm": 3.0,
+   "nearest_brown_region": null,
+   "class_shares_within_1cm": {
+    "xy": [
+     1001,
+     214
+    ],
+    "vellum": 0.895,
+    "ink": 0.069,
+    "green": 0.0,
+    "blue": 0.036,
+    "red_brown": 0.0,
+    "yellow_ochre": 0.0
+   }
+  },
+  "5": {
+   "folio": "f26r",
+   "item": "red-brown root",
+   "mccrone": "red ochre (hematite), lead oxide",
+   "est_xy_half": [
+    582,
+    1559
+   ],
+   "px_per_cm": 82.04,
+   "radius_cm": 3.0,
+   "nearest_brown_region": {
+    "dist_cm": 0.0,
+    "area_px": 15058,
+    "shape": "ragged",
+    "hue_mean": 31.1,
+    "hue_std": 5.4,
+    "L_std": 6.99,
+    "yellow_share": 0.0,
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "green_lean_share": 0.0,
+    "inner_green_share": 0.0,
+    "bbox_half": [
+     566,
+     1374,
+     161,
+     355
+    ]
+   },
+   "class_shares_within_1cm": {
+    "xy": [
+     582,
+     1559
+    ],
+    "vellum": 0.808,
+    "ink": 0.026,
+    "green": 0.0,
+    "blue": 0.0,
+    "red_brown": 0.166,
+    "yellow_ochre": 0.0
+   }
+  },
+  "7": {
+   "folio": "f47r",
+   "item": "green leaf",
+   "mccrone": "copper-organic complex, atacamite (probable)",
+   "est_xy_half": [
+    923,
+    367
+   ],
+   "px_per_cm": 85.43,
+   "radius_cm": 3.0,
+   "nearest_brown_region": null,
+   "class_shares_within_1cm": {
+    "xy": [
+     923,
+     367
+    ],
+    "vellum": 0.106,
+    "ink": 0.033,
+    "green": 0.858,
+    "blue": 0.003,
+    "red_brown": 0.0,
+    "yellow_ochre": 0.0
+   }
+  },
+  "8": {
+   "folio": "f47r",
+   "item": "red-brown root (from bottom)",
+   "mccrone": "red ochre (hematite), iron sulfide, palmierite",
+   "est_xy_half": [
+    632,
+    1789
+   ],
+   "px_per_cm": 85.43,
+   "radius_cm": 3.0,
+   "nearest_brown_region": {
+    "dist_cm": 0.52,
+    "area_px": 6108,
+    "shape": "compact",
+    "hue_mean": 22.6,
+    "hue_std": 8.9,
+    "L_std": 8.13,
+    "yellow_share": 0.0,
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "green_lean_share": 0.007,
+    "inner_green_share": 0.0,
+    "bbox_half": [
+     519,
+     1614,
+     92,
+     136
+    ]
+   },
+   "class_shares_within_1cm": {
+    "xy": [
+     632,
+     1789
+    ],
+    "vellum": 0.893,
+    "ink": 0.004,
+    "green": 0.0,
+    "blue": 0.0,
+    "red_brown": 0.103,
+    "yellow_ochre": 0.0
+   }
+  }
+ },
+ "reference": {
+  "mccrone_ochre_roots": {
+   "green_near_share": [
+    0.0,
+    0.0
+   ],
+   "hue_mean": [
+    31.1,
+    22.6
+   ],
+   "hue_std": [
+    5.4,
+    8.9
+   ],
+   "L_std": [
+    6.99,
+    8.13
+   ],
+   "chroma_mean": [
+    20.4,
+    23.4
+   ],
+   "green_ring_share": [
+    0.0,
+    0.0
+   ],
+   "green_lean_share": [
+    0.0,
+    0.007
+   ],
+   "inner_green_share": [
+    0.0,
+    0.0
+   ],
+   "yellow_share": [
+    0.0,
+    0.0
+   ]
+  },
+  "green_leaves": {
+   "hue_mean": {
+    "n": 895,
+    "mean": 175.887,
+    "p10": 157.9,
+    "median": 178.0,
+    "p90": 191.5
+   },
+   "hue_std": {
+    "n": 895,
+    "mean": 6.494,
+    "p10": 4.4,
+    "median": 5.7,
+    "p90": 8.8
+   },
+   "L_std": {
+    "n": 895,
+    "mean": 4.543,
+    "p10": 3.324,
+    "median": 4.42,
+    "p90": 5.916
+   },
+   "chroma_mean": {
+    "n": 895,
+    "mean": 17.822,
+    "p10": 13.9,
+    "median": 17.9,
+    "p90": 21.5
+   }
+  },
+  "all_brown_regions": {
+   "green_near_share": {
+    "n": 1785,
+    "mean": 0.01,
+    "p10": 0.0,
+    "median": 0.0,
+    "p90": 0.015
+   },
+   "hue_mean": {
+    "n": 1785,
+    "mean": 55.985,
+    "p10": 24.94,
+    "median": 60.9,
+    "p90": 80.66
+   },
+   "hue_std": {
+    "n": 1785,
+    "mean": 6.787,
+    "p10": 4.7,
+    "median": 6.3,
+    "p90": 8.8
+   },
+   "L_std": {
+    "n": 1785,
+    "mean": 5.038,
+    "p10": 3.074,
+    "median": 4.88,
+    "p90": 7.086
+   },
+   "chroma_mean": {
+    "n": 1785,
+    "mean": 15.59,
+    "p10": 10.7,
+    "median": 14.1,
+    "p90": 23.3
+   },
+   "green_ring_share": {
+    "n": 1785,
+    "mean": 0.022,
+    "p10": 0.0,
+    "median": 0.0,
+    "p90": 0.067
+   },
+   "green_lean_share": {
+    "n": 1785,
+    "mean": 0.044,
+    "p10": 0.0,
+    "median": 0.001,
+    "p90": 0.125
+   },
+   "inner_green_share": {
+    "n": 1785,
+    "mean": 0.002,
+    "p10": 0.0,
+    "median": 0.0,
+    "p90": 0.002
+   },
+   "yellow_share": {
+    "n": 1785,
+    "mean": 0.418,
+    "p10": 0.0,
+    "median": 0.354,
+    "p90": 0.945
+   }
+  }
+ },
+ "candidates": [
+  {
+   "area_px": 7701,
+   "solidity": 0.683,
+   "aspect": 1.84,
+   "perim_ratio": 1.37,
+   "shape": "compact",
+   "green_ring_share": 0.5,
+   "green_near_share": 0.173,
+   "paint_ring_share": 0.508,
+   "ink_ring_share": 0.185,
+   "hue_mean": 59.1,
+   "hue_std": 9.9,
+   "L_mean": 53.9,
+   "L_std": 9.05,
+   "chroma_mean": 24.0,
+   "green_lean_share": 0.002,
+   "inner_green_share": 0.06,
+   "yellow_share": 0.323,
+   "label": "f11v",
+   "bbox_half": [
+    808,
+    699,
+    93,
+    175
+   ],
+   "centroid_half": [
+    850.5,
+    774.1
+   ],
+   "browned_green_candidate": true,
+   "crop": "browned_green/cand_f11v_00.jpg"
+  },
+  {
+   "area_px": 6508,
+   "solidity": 0.524,
+   "aspect": 1.51,
+   "perim_ratio": 2.02,
+   "shape": "ragged",
+   "green_ring_share": 0.433,
+   "green_near_share": 0.432,
+   "paint_ring_share": 0.434,
+   "ink_ring_share": 0.137,
+   "hue_mean": 88.6,
+   "hue_std": 5.3,
+   "L_mean": 50.7,
+   "L_std": 5.55,
+   "chroma_mean": 18.9,
+   "green_lean_share": 0.555,
+   "inner_green_share": 0.02,
+   "yellow_share": 0.917,
+   "label": "f23v",
+   "bbox_half": [
+    657,
+    1225,
+    107,
+    153
+   ],
+   "centroid_half": [
+    720.0,
+    1315.8
+   ],
+   "browned_green_candidate": true,
+   "crop": "browned_green/cand_f23v_01.jpg"
+  },
+  {
+   "area_px": 5741,
+   "solidity": 0.488,
+   "aspect": 2.77,
+   "perim_ratio": 1.56,
+   "shape": "elongated",
+   "green_ring_share": 0.305,
+   "green_near_share": 0.191,
+   "paint_ring_share": 0.309,
+   "ink_ring_share": 0.089,
+   "hue_mean": 79.2,
+   "hue_std": 10.2,
+   "L_mean": 63.3,
+   "L_std": 4.93,
+   "chroma_mean": 12.3,
+   "green_lean_share": 0.203,
+   "inner_green_share": 0.009,
+   "yellow_share": 0.892,
+   "label": "f93r",
+   "bbox_half": [
+    475,
+    689,
+    77,
+    207
+   ],
+   "centroid_half": [
+    519.5,
+    792.9
+   ],
+   "browned_green_candidate": true,
+   "crop": "browned_green/cand_f93r_02.jpg"
+  },
+  {
+   "area_px": 1912,
+   "solidity": 0.584,
+   "aspect": 3.43,
+   "perim_ratio": 1.17,
+   "shape": "elongated",
+   "green_ring_share": 0.274,
+   "green_near_share": 0.139,
+   "paint_ring_share": 0.274,
+   "ink_ring_share": 0.02,
+   "hue_mean": 81.2,
+   "hue_std": 6.4,
+   "L_mean": 56.8,
+   "L_std": 5.82,
+   "chroma_mean": 16.9,
+   "green_lean_share": 0.156,
+   "inner_green_share": 0.003,
+   "yellow_share": 0.981,
+   "label": "f13v",
+   "bbox_half": [
+    946,
+    980,
+    73,
+    104
+   ],
+   "centroid_half": [
+    974.9,
+    1023.5
+   ],
+   "browned_green_candidate": true,
+   "crop": "browned_green/cand_f13v_03.jpg"
+  },
+  {
+   "area_px": 1658,
+   "solidity": 0.504,
+   "aspect": 8.43,
+   "perim_ratio": 1.11,
+   "shape": "elongated",
+   "green_ring_share": 0.233,
+   "green_near_share": 0.011,
+   "paint_ring_share": 0.233,
+   "ink_ring_share": 0.024,
+   "hue_mean": 83.0,
+   "hue_std": 5.0,
+   "L_mean": 69.6,
+   "L_std": 3.82,
+   "chroma_mean": 13.9,
+   "green_lean_share": 0.158,
+   "inner_green_share": 0.001,
+   "yellow_share": 0.989,
+   "label": "f22v",
+   "bbox_half": [
+    869,
+    1052,
+    100,
+    177
+   ],
+   "centroid_half": [
+    923.5,
+    1133.0
+   ],
+   "browned_green_candidate": true,
+   "crop": "browned_green/cand_f22v_04.jpg"
+  },
+  {
+   "area_px": 2316,
+   "solidity": 0.551,
+   "aspect": 2.63,
+   "perim_ratio": 1.28,
+   "shape": "elongated",
+   "green_ring_share": 0.223,
+   "green_near_share": 0.209,
+   "paint_ring_share": 0.241,
+   "ink_ring_share": 0.138,
+   "hue_mean": 88.0,
+   "hue_std": 7.2,
+   "L_mean": 65.8,
+   "L_std": 6.05,
+   "chroma_mean": 14.7,
+   "green_lean_share": 0.49,
+   "inner_green_share": 0.053,
+   "yellow_share": 0.885,
+   "label": "f13v",
+   "bbox_half": [
+    1122,
+    992,
+    98,
+    94
+   ],
+   "centroid_half": [
+    1178.7,
+    1029.4
+   ],
+   "browned_green_candidate": true,
+   "crop": "browned_green/cand_f13v_05.jpg"
+  },
+  {
+   "area_px": 2004,
+   "solidity": 0.838,
+   "aspect": 4.75,
+   "perim_ratio": 1.17,
+   "shape": "elongated",
+   "green_ring_share": 0.214,
+   "green_near_share": 0.119,
+   "paint_ring_share": 0.23,
+   "ink_ring_share": 0.055,
+   "hue_mean": 82.0,
+   "hue_std": 5.9,
+   "L_mean": 64.8,
+   "L_std": 4.1,
+   "chroma_mean": 14.9,
+   "green_lean_share": 0.134,
+   "inner_green_share": 0.003,
+   "yellow_share": 0.954,
+   "label": "f38v",
+   "bbox_half": [
+    1131,
+    889,
+    45,
+    113
+   ],
+   "centroid_half": [
+    1151.4,
+    945.3
+   ],
+   "browned_green_candidate": true,
+   "crop": "browned_green/cand_f38v_06.jpg"
+  },
+  {
+   "area_px": 12598,
+   "solidity": 0.526,
+   "aspect": 2.54,
+   "perim_ratio": 1.39,
+   "shape": "elongated",
+   "green_ring_share": 0.207,
+   "green_near_share": 0.136,
+   "paint_ring_share": 0.207,
+   "ink_ring_share": 0.155,
+   "hue_mean": 80.9,
+   "hue_std": 10.3,
+   "L_mean": 48.5,
+   "L_std": 5.19,
+   "chroma_mean": 17.4,
+   "green_lean_share": 0.318,
+   "inner_green_share": 0.019,
+   "yellow_share": 0.849,
+   "label": "f10r",
+   "bbox_half": [
+    421,
+    933,
+    282,
+    151
+   ],
+   "centroid_half": [
+    537.0,
+    992.9
+   ],
+   "browned_green_candidate": true,
+   "crop": "browned_green/cand_f10r_07.jpg"
+  },
+  {
+   "area_px": 12077,
+   "solidity": 0.659,
+   "aspect": 1.44,
+   "perim_ratio": 2.2,
+   "shape": "compact",
+   "green_ring_share": 0.188,
+   "green_near_share": 0.015,
+   "paint_ring_share": 0.194,
+   "ink_ring_share": 0.277,
+   "hue_mean": 83.3,
+   "hue_std": 7.0,
+   "L_mean": 42.8,
+   "L_std": 5.52,
+   "chroma_mean": 15.8,
+   "green_lean_share": 0.265,
+   "inner_green_share": 0.006,
+   "yellow_share": 0.787,
+   "label": "f13r",
+   "bbox_half": [
+    401,
+    879,
+    180,
+    171
+   ],
+   "centroid_half": [
+    485.0,
+    949.6
+   ],
+   "browned_green_candidate": true,
+   "crop": "browned_green/cand_f13r_08.jpg"
+  },
+  {
+   "area_px": 2627,
+   "solidity": 0.688,
+   "aspect": 1.7,
+   "perim_ratio": 1.52,
+   "shape": "compact",
+   "green_ring_share": 0.178,
+   "green_near_share": 0.207,
+   "paint_ring_share": 0.178,
+   "ink_ring_share": 0.037,
+   "hue_mean": 88.6,
+   "hue_std": 6.7,
+   "L_mean": 57.5,
+   "L_std": 4.25,
+   "chroma_mean": 13.4,
+   "green_lean_share": 0.568,
+   "inner_green_share": 0.043,
+   "yellow_share": 0.935,
+   "label": "f38v",
+   "bbox_half": [
+    851,
+    845,
+    83,
+    79
+   ],
+   "centroid_half": [
+    901.3,
+    881.0
+   ],
+   "browned_green_candidate": true,
+   "crop": "browned_green/cand_f38v_09.jpg"
+  },
+  {
+   "area_px": 9662,
+   "solidity": 0.723,
+   "aspect": 1.25,
+   "perim_ratio": 1.81,
+   "shape": "compact",
+   "green_ring_share": 0.163,
+   "green_near_share": 0.129,
+   "paint_ring_share": 0.163,
+   "ink_ring_share": 0.066,
+   "hue_mean": 79.1,
+   "hue_std": 12.9,
+   "L_mean": 51.9,
+   "L_std": 7.43,
+   "chroma_mean": 14.9,
+   "green_lean_share": 0.192,
+   "inner_green_share": 0.031,
+   "yellow_share": 0.862,
+   "label": "f38v",
+   "bbox_half": [
+    878,
+    523,
+    121,
+    149
+   ],
+   "centroid_half": [
+    929.3,
+    606.1
+   ],
+   "browned_green_candidate": true,
+   "crop": "browned_green/cand_f38v_10.jpg"
+  },
+  {
+   "area_px": 2907,
+   "solidity": 0.528,
+   "aspect": 1.26,
+   "perim_ratio": 1.73,
+   "shape": "ragged",
+   "green_ring_share": 0.157,
+   "green_near_share": 0.165,
+   "paint_ring_share": 0.159,
+   "ink_ring_share": 0.443,
+   "hue_mean": 91.5,
+   "hue_std": 5.5,
+   "L_mean": 45.8,
+   "L_std": 4.69,
+   "chroma_mean": 17.3,
+   "green_lean_share": 0.727,
+   "inner_green_share": 0.043,
+   "yellow_share": 0.791,
+   "label": "f23v",
+   "bbox_half": [
+    851,
+    687,
+    90,
+    92
+   ],
+   "centroid_half": [
+    885.1,
+    732.3
+   ],
+   "browned_green_candidate": true,
+   "crop": "browned_green/cand_f23v_11.jpg"
+  },
+  {
+   "area_px": 3981,
+   "solidity": 0.576,
+   "aspect": 1.71,
+   "perim_ratio": 1.6,
+   "shape": "ragged",
+   "green_ring_share": 0.155,
+   "green_near_share": 0.12,
+   "paint_ring_share": 0.166,
+   "ink_ring_share": 0.096,
+   "hue_mean": 79.8,
+   "hue_std": 12.1,
+   "L_mean": 60.3,
+   "L_std": 4.37,
+   "chroma_mean": 13.1,
+   "green_lean_share": 0.291,
+   "inner_green_share": 0.02,
+   "yellow_share": 0.86,
+   "label": "f93r",
+   "bbox_half": [
+    428,
+    1048,
+    136,
+    81
+   ],
+   "centroid_half": [
+    495.9,
+    1081.6
+   ],
+   "browned_green_candidate": true,
+   "crop": "browned_green/cand_f93r_12.jpg"
+  }
+ ],
+ "f102v_regions": {
+  "102v-part": [
+   {
+    "area_px": 2172,
+    "solidity": 0.893,
+    "aspect": 2.88,
+    "perim_ratio": 1.16,
+    "shape": "elongated",
+    "green_ring_share": 0.077,
+    "green_near_share": 0.028,
+    "paint_ring_share": 0.078,
+    "ink_ring_share": 0.017,
+    "hue_mean": 68.0,
+    "hue_std": 6.3,
+    "L_mean": 57.2,
+    "L_std": 4.24,
+    "chroma_mean": 12.1,
+    "green_lean_share": 0.002,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.766,
+    "label": "102v-part",
+    "bbox_half": [
+     498,
+     334,
+     86,
+     58
+    ],
+    "centroid_half": [
+     539.0,
+     359.9
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part_00.jpg"
+   },
+   {
+    "area_px": 985,
+    "solidity": 0.672,
+    "aspect": 1.36,
+    "perim_ratio": 1.6,
+    "shape": "compact",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.001,
+    "ink_ring_share": 0.006,
+    "hue_mean": 75.9,
+    "hue_std": 6.9,
+    "L_mean": 58.5,
+    "L_std": 4.44,
+    "chroma_mean": 10.5,
+    "green_lean_share": 0.047,
+    "inner_green_share": 0.001,
+    "yellow_share": 0.834,
+    "label": "102v-part",
+    "bbox_half": [
+     372,
+     391,
+     46,
+     52
+    ],
+    "centroid_half": [
+     393.9,
+     410.5
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part_01.jpg"
+   },
+   {
+    "area_px": 848,
+    "solidity": 0.682,
+    "aspect": 2.11,
+    "perim_ratio": 1.51,
+    "shape": "compact",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.004,
+    "ink_ring_share": 0.005,
+    "hue_mean": 74.0,
+    "hue_std": 8.0,
+    "L_mean": 57.4,
+    "L_std": 4.14,
+    "chroma_mean": 10.8,
+    "green_lean_share": 0.03,
+    "inner_green_share": 0.001,
+    "yellow_share": 0.82,
+    "label": "102v-part",
+    "bbox_half": [
+     325,
+     440,
+     40,
+     61
+    ],
+    "centroid_half": [
+     345.1,
+     468.8
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part_02.jpg"
+   },
+   {
+    "area_px": 1615,
+    "solidity": 0.793,
+    "aspect": 6.92,
+    "perim_ratio": 1.19,
+    "shape": "elongated",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.0,
+    "ink_ring_share": 0.001,
+    "hue_mean": 73.0,
+    "hue_std": 5.8,
+    "L_mean": 57.9,
+    "L_std": 4.07,
+    "chroma_mean": 12.3,
+    "green_lean_share": 0.005,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.895,
+    "label": "102v-part",
+    "bbox_half": [
+     1109,
+     641,
+     139,
+     22
+    ],
+    "centroid_half": [
+     1184.6,
+     651.3
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part_03.jpg"
+   },
+   {
+    "area_px": 8504,
+    "solidity": 0.4,
+    "aspect": 1.87,
+    "perim_ratio": 2.84,
+    "shape": "ragged",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.011,
+    "ink_ring_share": 0.002,
+    "hue_mean": 73.8,
+    "hue_std": 5.9,
+    "L_mean": 56.7,
+    "L_std": 5.53,
+    "chroma_mean": 13.8,
+    "green_lean_share": 0.007,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.931,
+    "label": "102v-part",
+    "bbox_half": [
+     920,
+     929,
+     226,
+     156
+    ],
+    "centroid_half": [
+     1053.2,
+     998.7
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part_04.jpg"
+   },
+   {
+    "area_px": 10323,
+    "solidity": 0.779,
+    "aspect": 4.77,
+    "perim_ratio": 1.17,
+    "shape": "elongated",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.001,
+    "ink_ring_share": 0.0,
+    "hue_mean": 40.5,
+    "hue_std": 6.6,
+    "L_mean": 61.4,
+    "L_std": 4.14,
+    "chroma_mean": 13.1,
+    "green_lean_share": 0.0,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.0,
+    "label": "102v-part",
+    "bbox_half": [
+     534,
+     1017,
+     295,
+     124
+    ],
+    "centroid_half": [
+     650.1,
+     1082.5
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part_05.jpg"
+   },
+   {
+    "area_px": 13238,
+    "solidity": 0.672,
+    "aspect": 1.82,
+    "perim_ratio": 1.58,
+    "shape": "compact",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.022,
+    "ink_ring_share": 0.009,
+    "hue_mean": 32.8,
+    "hue_std": 7.1,
+    "L_mean": 53.5,
+    "L_std": 5.77,
+    "chroma_mean": 14.6,
+    "green_lean_share": 0.001,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.0,
+    "label": "102v-part",
+    "bbox_half": [
+     380,
+     1035,
+     230,
+     144
+    ],
+    "centroid_half": [
+     470.8,
+     1108.0
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part_06.jpg"
+   },
+   {
+    "area_px": 924,
+    "solidity": 0.807,
+    "aspect": 2.23,
+    "perim_ratio": 1.15,
+    "shape": "compact",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.03,
+    "ink_ring_share": 0.013,
+    "hue_mean": 69.4,
+    "hue_std": 6.6,
+    "L_mean": 52.6,
+    "L_std": 4.51,
+    "chroma_mean": 11.6,
+    "green_lean_share": 0.002,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.789,
+    "label": "102v-part",
+    "bbox_half": [
+     338,
+     1060,
+     36,
+     57
+    ],
+    "centroid_half": [
+     356.7,
+     1086.2
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part_07.jpg"
+   },
+   {
+    "area_px": 6614,
+    "solidity": 0.618,
+    "aspect": 4.35,
+    "perim_ratio": 2.0,
+    "shape": "elongated",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.054,
+    "ink_ring_share": 0.063,
+    "hue_mean": 65.5,
+    "hue_std": 8.3,
+    "L_mean": 54.3,
+    "L_std": 5.41,
+    "chroma_mean": 11.4,
+    "green_lean_share": 0.003,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.541,
+    "label": "102v-part",
+    "bbox_half": [
+     1321,
+     1065,
+     58,
+     236
+    ],
+    "centroid_half": [
+     1353.2,
+     1173.2
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part_08.jpg"
+   },
+   {
+    "area_px": 1844,
+    "solidity": 0.683,
+    "aspect": 6.7,
+    "perim_ratio": 1.29,
+    "shape": "elongated",
+    "green_ring_share": 0.008,
+    "green_near_share": 0.015,
+    "paint_ring_share": 0.079,
+    "ink_ring_share": 0.041,
+    "hue_mean": 69.8,
+    "hue_std": 9.6,
+    "L_mean": 56.5,
+    "L_std": 6.53,
+    "chroma_mean": 10.5,
+    "green_lean_share": 0.03,
+    "inner_green_share": 0.002,
+    "yellow_share": 0.645,
+    "label": "102v-part",
+    "bbox_half": [
+     1344,
+     1304,
+     24,
+     145
+    ],
+    "centroid_half": [
+     1354.2,
+     1373.0
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part_09.jpg"
+   },
+   {
+    "area_px": 1849,
+    "solidity": 0.637,
+    "aspect": 1.1,
+    "perim_ratio": 1.65,
+    "shape": "compact",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.084,
+    "ink_ring_share": 0.036,
+    "hue_mean": 64.2,
+    "hue_std": 8.6,
+    "L_mean": 53.8,
+    "L_std": 5.6,
+    "chroma_mean": 11.5,
+    "green_lean_share": 0.0,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.543,
+    "label": "102v-part",
+    "bbox_half": [
+     1279,
+     1356,
+     60,
+     73
+    ],
+    "centroid_half": [
+     1316.0,
+     1393.6
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part_10.jpg"
+   },
+   {
+    "area_px": 1118,
+    "solidity": 0.757,
+    "aspect": 2.49,
+    "perim_ratio": 1.37,
+    "shape": "compact",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.0,
+    "ink_ring_share": 0.0,
+    "hue_mean": 75.6,
+    "hue_std": 6.3,
+    "L_mean": 63.6,
+    "L_std": 2.86,
+    "chroma_mean": 10.7,
+    "green_lean_share": 0.012,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.896,
+    "label": "102v-part",
+    "bbox_half": [
+     103,
+     1698,
+     48,
+     62
+    ],
+    "centroid_half": [
+     127.7,
+     1731.8
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part_11.jpg"
+   }
+  ],
+  "102v-part-2": [
+   {
+    "area_px": 35453,
+    "solidity": 0.801,
+    "aspect": 1.25,
+    "perim_ratio": 1.42,
+    "shape": "compact",
+    "green_ring_share": 0.04,
+    "green_near_share": 0.008,
+    "paint_ring_share": 0.046,
+    "ink_ring_share": 0.377,
+    "hue_mean": 49.8,
+    "hue_std": 12.6,
+    "L_mean": 51.0,
+    "L_std": 7.1,
+    "chroma_mean": 14.9,
+    "green_lean_share": 0.002,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.192,
+    "label": "102v-part-2",
+    "bbox_half": [
+     300,
+     95,
+     268,
+     215
+    ],
+    "centroid_half": [
+     429.9,
+     186.5
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part-2_00.jpg"
+   },
+   {
+    "area_px": 4494,
+    "solidity": 0.794,
+    "aspect": 1.29,
+    "perim_ratio": 1.5,
+    "shape": "compact",
+    "green_ring_share": 0.046,
+    "green_near_share": 0.016,
+    "paint_ring_share": 0.051,
+    "ink_ring_share": 0.073,
+    "hue_mean": 13.0,
+    "hue_std": 15.5,
+    "L_mean": 39.2,
+    "L_std": 7.26,
+    "chroma_mean": 20.3,
+    "green_lean_share": 0.104,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.019,
+    "label": "102v-part-2",
+    "bbox_half": [
+     218,
+     194,
+     91,
+     78
+    ],
+    "centroid_half": [
+     258.0,
+     235.3
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part-2_01.jpg"
+   },
+   {
+    "area_px": 3668,
+    "solidity": 0.715,
+    "aspect": 1.97,
+    "perim_ratio": 1.65,
+    "shape": "compact",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.013,
+    "ink_ring_share": 0.007,
+    "hue_mean": 48.7,
+    "hue_std": 6.9,
+    "L_mean": 62.5,
+    "L_std": 4.22,
+    "chroma_mean": 12.8,
+    "green_lean_share": 0.0,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.0,
+    "label": "102v-part-2",
+    "bbox_half": [
+     683,
+     246,
+     65,
+     128
+    ],
+    "centroid_half": [
+     712.1,
+     300.9
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part-2_02.jpg"
+   },
+   {
+    "area_px": 5867,
+    "solidity": 0.494,
+    "aspect": 1.94,
+    "perim_ratio": 2.29,
+    "shape": "ragged",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.007,
+    "ink_ring_share": 0.006,
+    "hue_mean": 72.9,
+    "hue_std": 6.3,
+    "L_mean": 60.0,
+    "L_std": 3.45,
+    "chroma_mean": 11.5,
+    "green_lean_share": 0.005,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.879,
+    "label": "102v-part-2",
+    "bbox_half": [
+     1093,
+     248,
+     129,
+     170
+    ],
+    "centroid_half": [
+     1160.5,
+     326.8
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part-2_03.jpg"
+   },
+   {
+    "area_px": 1726,
+    "solidity": 0.861,
+    "aspect": 2.39,
+    "perim_ratio": 1.24,
+    "shape": "compact",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.0,
+    "ink_ring_share": 0.025,
+    "hue_mean": 73.8,
+    "hue_std": 6.8,
+    "L_mean": 61.3,
+    "L_std": 4.91,
+    "chroma_mean": 13.2,
+    "green_lean_share": 0.009,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.917,
+    "label": "102v-part-2",
+    "bbox_half": [
+     542,
+     308,
+     42,
+     83
+    ],
+    "centroid_half": [
+     561.4,
+     353.2
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part-2_04.jpg"
+   },
+   {
+    "area_px": 1048,
+    "solidity": 0.87,
+    "aspect": 2.92,
+    "perim_ratio": 1.17,
+    "shape": "elongated",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.101,
+    "ink_ring_share": 0.013,
+    "hue_mean": 75.0,
+    "hue_std": 7.0,
+    "L_mean": 60.4,
+    "L_std": 3.19,
+    "chroma_mean": 11.0,
+    "green_lean_share": 0.026,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.868,
+    "label": "102v-part-2",
+    "bbox_half": [
+     1181,
+     371,
+     25,
+     71
+    ],
+    "centroid_half": [
+     1193.6,
+     405.5
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part-2_05.jpg"
+   },
+   {
+    "area_px": 2199,
+    "solidity": 0.465,
+    "aspect": 2.26,
+    "perim_ratio": 1.54,
+    "shape": "ragged",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.007,
+    "ink_ring_share": 0.005,
+    "hue_mean": 50.1,
+    "hue_std": 4.9,
+    "L_mean": 54.0,
+    "L_std": 5.55,
+    "chroma_mean": 17.5,
+    "green_lean_share": 0.001,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.0,
+    "label": "102v-part-2",
+    "bbox_half": [
+     388,
+     384,
+     63,
+     122
+    ],
+    "centroid_half": [
+     424.5,
+     429.0
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part-2_06.jpg"
+   },
+   {
+    "area_px": 8691,
+    "solidity": 0.499,
+    "aspect": 2.18,
+    "perim_ratio": 1.72,
+    "shape": "ragged",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.011,
+    "ink_ring_share": 0.006,
+    "hue_mean": 50.8,
+    "hue_std": 6.0,
+    "L_mean": 60.4,
+    "L_std": 5.6,
+    "chroma_mean": 16.0,
+    "green_lean_share": 0.0,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.011,
+    "label": "102v-part-2",
+    "bbox_half": [
+     504,
+     390,
+     243,
+     124
+    ],
+    "centroid_half": [
+     665.9,
+     449.3
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part-2_07.jpg"
+   },
+   {
+    "area_px": 3923,
+    "solidity": 0.931,
+    "aspect": 1.31,
+    "perim_ratio": 1.12,
+    "shape": "compact",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.0,
+    "ink_ring_share": 0.024,
+    "hue_mean": 10.6,
+    "hue_std": 6.5,
+    "L_mean": 35.0,
+    "L_std": 3.39,
+    "chroma_mean": 21.5,
+    "green_lean_share": 0.045,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.0,
+    "label": "102v-part-2",
+    "bbox_half": [
+     237,
+     397,
+     62,
+     81
+    ],
+    "centroid_half": [
+     266.6,
+     437.8
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part-2_08.jpg"
+   },
+   {
+    "area_px": 915,
+    "solidity": 0.49,
+    "aspect": 3.49,
+    "perim_ratio": 1.37,
+    "shape": "elongated",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.015,
+    "ink_ring_share": 0.022,
+    "hue_mean": 39.8,
+    "hue_std": 6.6,
+    "L_mean": 45.1,
+    "L_std": 5.23,
+    "chroma_mean": 18.7,
+    "green_lean_share": 0.0,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.0,
+    "label": "102v-part-2",
+    "bbox_half": [
+     916,
+     400,
+     34,
+     100
+    ],
+    "centroid_half": [
+     938.1,
+     452.7
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part-2_09.jpg"
+   },
+   {
+    "area_px": 2952,
+    "solidity": 0.421,
+    "aspect": 4.17,
+    "perim_ratio": 1.79,
+    "shape": "elongated",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.009,
+    "ink_ring_share": 0.008,
+    "hue_mean": 51.5,
+    "hue_std": 5.7,
+    "L_mean": 58.2,
+    "L_std": 5.14,
+    "chroma_mean": 16.3,
+    "green_lean_share": 0.0,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.0,
+    "label": "102v-part-2",
+    "bbox_half": [
+     444,
+     512,
+     204,
+     53
+    ],
+    "centroid_half": [
+     548.7,
+     532.3
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part-2_10.jpg"
+   },
+   {
+    "area_px": 1102,
+    "solidity": 0.983,
+    "aspect": 1.24,
+    "perim_ratio": 1.09,
+    "shape": "compact",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.001,
+    "ink_ring_share": 0.031,
+    "hue_mean": 16.1,
+    "hue_std": 6.9,
+    "L_mean": 39.1,
+    "L_std": 6.37,
+    "chroma_mean": 21.8,
+    "green_lean_share": 0.003,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.0,
+    "label": "102v-part-2",
+    "bbox_half": [
+     259,
+     592,
+     34,
+     42
+    ],
+    "centroid_half": [
+     275.7,
+     612.7
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part-2_11.jpg"
+   },
+   {
+    "area_px": 2392,
+    "solidity": 0.943,
+    "aspect": 1.49,
+    "perim_ratio": 1.19,
+    "shape": "compact",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.023,
+    "ink_ring_share": 0.053,
+    "hue_mean": 41.2,
+    "hue_std": 5.6,
+    "L_mean": 44.3,
+    "L_std": 6.73,
+    "chroma_mean": 19.5,
+    "green_lean_share": 0.0,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.0,
+    "label": "102v-part-2",
+    "bbox_half": [
+     247,
+     865,
+     70,
+     52
+    ],
+    "centroid_half": [
+     280.6,
+     890.3
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part-2_12.jpg"
+   },
+   {
+    "area_px": 8774,
+    "solidity": 0.848,
+    "aspect": 1.16,
+    "perim_ratio": 1.2,
+    "shape": "compact",
+    "green_ring_share": 0.022,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.022,
+    "ink_ring_share": 0.054,
+    "hue_mean": 20.1,
+    "hue_std": 6.9,
+    "L_mean": 35.8,
+    "L_std": 4.95,
+    "chroma_mean": 23.5,
+    "green_lean_share": 0.005,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.0,
+    "label": "102v-part-2",
+    "bbox_half": [
+     234,
+     982,
+     119,
+     104
+    ],
+    "centroid_half": [
+     294.5,
+     1037.1
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part-2_13.jpg"
+   },
+   {
+    "area_px": 824,
+    "solidity": 0.776,
+    "aspect": 2.75,
+    "perim_ratio": 1.27,
+    "shape": "elongated",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.055,
+    "ink_ring_share": 0.0,
+    "hue_mean": 75.3,
+    "hue_std": 4.1,
+    "L_mean": 62.4,
+    "L_std": 3.54,
+    "chroma_mean": 14.2,
+    "green_lean_share": 0.003,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.968,
+    "label": "102v-part-2",
+    "bbox_half": [
+     692,
+     1000,
+     25,
+     67
+    ],
+    "centroid_half": [
+     704.9,
+     1028.1
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part-2_14.jpg"
+   },
+   {
+    "area_px": 10877,
+    "solidity": 0.472,
+    "aspect": 1.06,
+    "perim_ratio": 2.26,
+    "shape": "ragged",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.012,
+    "ink_ring_share": 0.006,
+    "hue_mean": 74.3,
+    "hue_std": 5.0,
+    "L_mean": 58.5,
+    "L_std": 4.69,
+    "chroma_mean": 15.7,
+    "green_lean_share": 0.004,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.96,
+    "label": "102v-part-2",
+    "bbox_half": [
+     642,
+     1036,
+     188,
+     190
+    ],
+    "centroid_half": [
+     735.5,
+     1130.3
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part-2_15.jpg"
+   },
+   {
+    "area_px": 19344,
+    "solidity": 0.352,
+    "aspect": 1.72,
+    "perim_ratio": 3.42,
+    "shape": "ragged",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.002,
+    "ink_ring_share": 0.026,
+    "hue_mean": 41.6,
+    "hue_std": 8.0,
+    "L_mean": 49.1,
+    "L_std": 7.91,
+    "chroma_mean": 18.1,
+    "green_lean_share": 0.0,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.0,
+    "label": "102v-part-2",
+    "bbox_half": [
+     893,
+     1046,
+     379,
+     225
+    ],
+    "centroid_half": [
+     1096.8,
+     1143.2
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part-2_16.jpg"
+   },
+   {
+    "area_px": 6060,
+    "solidity": 0.507,
+    "aspect": 2.03,
+    "perim_ratio": 2.0,
+    "shape": "ragged",
+    "green_ring_share": 0.062,
+    "green_near_share": 0.012,
+    "paint_ring_share": 0.062,
+    "ink_ring_share": 0.094,
+    "hue_mean": 73.8,
+    "hue_std": 5.8,
+    "L_mean": 48.8,
+    "L_std": 4.12,
+    "chroma_mean": 14.0,
+    "green_lean_share": 0.008,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.895,
+    "label": "102v-part-2",
+    "bbox_half": [
+     404,
+     1048,
+     88,
+     179
+    ],
+    "centroid_half": [
+     446.4,
+     1130.2
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part-2_17.jpg"
+   },
+   {
+    "area_px": 977,
+    "solidity": 0.749,
+    "aspect": 8.43,
+    "perim_ratio": 1.15,
+    "shape": "elongated",
+    "green_ring_share": 0.0,
+    "green_near_share": 0.0,
+    "paint_ring_share": 0.0,
+    "ink_ring_share": 0.024,
+    "hue_mean": 62.1,
+    "hue_std": 6.1,
+    "L_mean": 54.6,
+    "L_std": 4.29,
+    "chroma_mean": 12.9,
+    "green_lean_share": 0.0,
+    "inner_green_share": 0.0,
+    "yellow_share": 0.39,
+    "label": "102v-part-2",
+    "bbox_half": [
+     725,
+     1595,
+     116,
+     25
+    ],
+    "centroid_half": [
+     785.1,
+     1607.3
+    ],
+    "browned_green_candidate": false,
+    "crop": "browned_green/f102v_102v-part-2_18.jpg"
+   }
+  ]
+ },
+ "f102v_dark_leaves": {
+  "dark_leaf_left": {
+   "box_half": [
+    311,
+    257,
+    447,
+    392
+   ],
+   "n_dark_px": 3455,
+   "hue_median": 190.8,
+   "hue_std": 52.2,
+   "L_mean": 45.4,
+   "chroma_mean": 5.5,
+   "class_shares": {
+    "ink": 0.221,
+    "green": 0.028,
+    "red_brown": 0.0,
+    "yellow_ochre": 0.001,
+    "other_pigment": 0.0,
+    "vellum": 0.744
+   }
+  },
+  "dark_leaf_right": {
+   "box_half": [
+    934,
+    772,
+    1165,
+    948
+   ],
+   "n_dark_px": 9104,
+   "hue_median": 199.1,
+   "hue_std": 41.8,
+   "L_mean": 37.9,
+   "chroma_mean": 8.3,
+   "class_shares": {
+    "ink": 0.686,
+    "green": 0.137,
+    "red_brown": 0.0,
+    "yellow_ochre": 0.003,
+    "other_pigment": 0.0,
+    "vellum": 0.169
+   }
+  }
+ },
+ "candidates_by_page": {
+  "f10r": 1,
+  "f11v": 1,
+  "f13r": 1,
+  "f13v": 2,
+  "f22v": 1,
+  "f23v": 2,
+  "f38v": 3,
+  "f93r": 2
+ }
+}

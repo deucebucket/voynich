@@ -1,0 +1,20 @@
+id: "k43-word-end-glyph-class"
+code: "K43"
+title: "Word ends are marked by a small glyph class: the previous glyph alone predicts a word boundary at F1 0.86"
+strength: "robust"
+kind: "finding"
+statement: "Boundary F1 is 0.89 at order 5 (round 44), 0.86 from the previous glyph alone (independent spot rerun, fold 0), against 0.00 for Dante and 0.26 for Bede at the same base rate. A local model trained on FIT quires predicts EVAL breaks at AUC 0.987 (round 58, reproduced)."
+evidence:
+  - "scripts44/REPORT44_LM_TRANSFER.md"
+  - "scripts58/REPORT58_VERBOSE_SPACING.md"
+  - "review/REVIEW_37_68.md"
+  - "scripts74/REPORT74_BOUNDARY_CORES_CARVING.md"
+caveats:
+  - "Round 74 (#291, #34, #36): 10-fold mean F1 0.855 (fold 0 0.856), the same in Currier A/B and both halves, 0.853-0.864 under four independent transcriptions (five files; two share a source) and six carvings (for F1 the carvings are informative only through the edge units), glyph-shuffle null 0.000; reached by every simulator built from Voynich chunks or words (grille 12/12, self-citation 22/23), by 3/29 verbose and 0/12 abbreviation settings, and among 124 languages only by pinyin 0.984 and Vietnamese 0.847; edge units qo q dch sh ch / n m g y r carry part of it (cores 0.585)."
+  - "Round 44's Nahuatl positive control is void (source and target share 20,822 of 21,540 word 5-grams): one clean positive control, not two."
+  - "Consequence for method: nulls that permute whole words are fair; nulls that permute glyphs are not."
+  - "Cross-contender test is preregistered as issue #291."
+  - "Review 2: the signal is inherited by any simulator built from Voynich chunks or words, and a final-sign squeeze with about 75% of words ending in the sign reaches F1 0.855; so K43 does not separate the top contenders."
+  - "Round 81 (scripts81/REPORT81_INK_SPACES.md, #326; preregistered verdict MIXED; wording corrected after the Gemini second look, item 2): spaces after final-class glyphs are ink gaps, not transcriber habit, but the gap is graded (Ashman D 1.12, print 3.04), the 90 pages are 65% herbal A hand 1, and the all-junction AUC is 0.832. Pixel gaps between round-22 glyph pieces (90 pages, 65% herbal A hand 1; alignment trained without spaces) separate transcribed spaces from word-internal junctions at AUC 0.981 on 10,859 anchored junctions (0.832 on all 27,036), 0.971 after final-class glyphs and 0.958 after others. Spaces after final-class glyphs are not narrower (AUC_FS 0.566), against the transcriber-habit prediction, and the method detects planted habit spaces on print (AUC 0.919). The one-glyph rule predicts ink boundaries at F1 0.774 (0.837 against the transcription on the same junctions). Transcriber disagreements and ZL commas sit on intermediate gaps (median 0.35-0.43 piece widths). Preregistered verdict mixed: the label-free gap distribution is not cleanly bimodal (Ashman D 1.12 vs print 3.04), so the ink marks words by a graded gap, not a fixed space."
+cells:
+  - {"c": "rugg-table-grille", "r": "compatible", "why": "Slot or grille output ends words at table-column boundaries, F1 near 1 expected (untested with a faithful implementation)."}

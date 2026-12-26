@@ -1,0 +1,19 @@
+name: Bug / instrument problem
+description: A script error, a wrong metric, a control that does not behave, or a reporting mistake
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: where
+    attributes: {label: Where, description: "Round and file, e.g. research/scripts126/common126.py"}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: What is wrong, description: "Expected vs observed; how it affects the published numbers if at all."}
+    validations: {required: true}
+  - type: textarea
+    id: repro
+    attributes: {label: How to reproduce, description: "Commands and output."}
+  - type: markdown
+    attributes:
+      value: "Published rounds are never edited. A confirmed problem is fixed in a new round or sub-round, and the ledger grade is revised."

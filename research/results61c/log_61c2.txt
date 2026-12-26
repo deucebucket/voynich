@@ -1,0 +1,208 @@
+{
+ "calibration": {
+  "theta": 0.205,
+  "J": 0.1711111111111111,
+  "rates": {
+   "tpr": 0.26,
+   "fpr_o": 0.03,
+   "fpr_two_lobe": 0.03,
+   "fpr_kt": 0.08888888888888889
+  },
+  "n": {
+   "d": 100,
+   "o": 100,
+   "two_lobe": 100,
+   "kt": 405
+  }
+ },
+ "controls": {
+  "PC1_d_called_d": {
+   "n": 100,
+   "k": 28,
+   "rate": 0.28,
+   "ci95": [
+    0.201,
+    0.375
+   ]
+  },
+  "PC2_o_not_called_d": {
+   "n": 100,
+   "k": 95,
+   "rate": 0.95,
+   "ci95": [
+    0.888,
+    0.978
+   ]
+  },
+  "PC3_two_lobe_not_called_d": {
+   "n": 100,
+   "k": 100,
+   "rate": 1.0,
+   "ci95": [
+    0.963,
+    1.0
+   ]
+  },
+  "PC1_by_kind": {
+   "bar": {
+    "n": 50,
+    "k": 13,
+    "rate": 0.26,
+    "ci95": [
+     0.159,
+     0.396
+    ]
+   },
+   "hook": {
+    "n": 50,
+    "k": 15,
+    "rate": 0.3,
+    "ci95": [
+     0.191,
+     0.438
+    ]
+   }
+  },
+  "held_kt_called_d": {
+   "n": 395,
+   "k": 41,
+   "rate": 0.104,
+   "ci95": [
+    0.077,
+    0.138
+   ]
+  },
+  "best_model_held": {
+   "synthetic_d": {
+    "d_real": 57,
+    "two_lobe": 26,
+    "o_real": 12,
+    "loop": 5
+   },
+   "synthetic_o": {
+    "loop": 48,
+    "d_real": 10,
+    "o_real": 38,
+    "two_lobe": 4
+   },
+   "synthetic_two_lobe": {
+    "two_lobe": 73,
+    "o_real": 2,
+    "loop": 14,
+    "d_real": 11
+   }
+  },
+  "pass": false
+ },
+ "P1": {
+  "n_a": 187,
+  "n_b": 395,
+  "mean_a": 0.1925133689839572,
+  "mean_b": 0.10379746835443038,
+  "mh_diff": 0.08975219729044316,
+  "null_mean": -0.0005128661139027866,
+  "null_sd": 0.03049551498619099,
+  "z": 2.9599455343600503,
+  "ratio": 1.8547019694795879,
+  "p": 0.0018998100189981002,
+  "B": 10000
+ },
+ "secondary": {
+  "S1_flat_vs_hook": {
+   "n_a": 11,
+   "n_b": 6,
+   "mean_a": 0.3636,
+   "mean_b": 0.0,
+   "mh_diff": 0.3243,
+   "z": 1.4383,
+   "p": 0.2112,
+   "p_holm": 0.4224
+  },
+  "S2_flat_vs_kt": {
+   "n_a": 11,
+   "n_b": 350,
+   "mean_a": 0.3636,
+   "mean_b": 0.1143,
+   "mh_diff": 0.2779,
+   "z": 2.9469,
+   "p": 0.009,
+   "p_holm": 0.027
+  },
+  "S3_hook_vs_kt": {
+   "n_a": 6,
+   "n_b": 350,
+   "mean_a": 0.0,
+   "mean_b": 0.1143,
+   "mh_diff": -0.0997,
+   "z": -0.8193,
+   "p": 1.0,
+   "p_holm": 1.0
+  },
+  "S4_mean_m_fp_vs_kt": {
+   "n_a": 187,
+   "n_b": 395,
+   "mean_a": 0.0577,
+   "mean_b": -0.0228,
+   "mh_diff": 0.0808,
+   "z": 4.4519,
+   "p": 0.0001,
+   "p_holm": 0.0004
+  }
+ },
+ "verdict": "not interpretable (held-out controls failed)"
+}
+Q2 {"theta": -0.345, "J": 0.7749999999999999, "cal_rates": {"tpr": 0.955, "fpr_o": 0.18}, "PC_d": {"n": 100, "k": 95, "rate": 0.95, "ci95": [0.888, 0.978]}, "PC_two_lobe": {"n": 100, "k": 100, "rate": 1.0, "ci95": [0.963, 1.0]}, "PC_o_not": {"n": 100, "k": 77, "rate": 0.77, "ci95": [0.678, 0.842]}, "held_fp": {"n": 187, "k": 182, "rate": 0.973, "ci95": [0.939, 0.989]}, "held_kt": {"n": 395, "k": 384, "rate": 0.972, "ci95": [0.951, 0.984]}, "pass": false, "verdict": "not interpretable (controls failed)"} {'mean_a': 0.9732620320855615, 'mean_b': 0.9721518987341772, 'mh_diff': 0.0019610729346027627, 'z': 0.1348640791194544, 'p': 0.4076592340765923}
+held f {'n': 46, 'd_call': 0.196, 'ci95': (0.107, 0.332), 'mean_m': 0.045, 'best': {'d_real': 31, 'loop': 6, 'o_real': 6, 'two_lobe': 3}, 'median_cost': {'d_real': 1.543, 'o_real': 1.852, 'loop': 1.895, 'two_lobe': 1.723}}
+held p {'n': 141, 'd_call': 0.191, 'ci95': (0.135, 0.264), 'mean_m': 0.062, 'best': {'o_real': 14, 'd_real': 99, 'loop': 10, 'two_lobe': 18}, 'median_cost': {'d_real': 1.673, 'o_real': 1.905, 'loop': 2.184, 'two_lobe': 1.898}}
+held k {'n': 205, 'd_call': 0.073, 'ci95': (0.045, 0.117), 'mean_m': -0.049, 'best': {'d_real': 86, 'loop': 41, 'o_real': 47, 'two_lobe': 31}, 'median_cost': {'d_real': 1.795, 'o_real': 1.908, 'loop': 1.914, 'two_lobe': 1.933}}
+held t {'n': 190, 'd_call': 0.137, 'ci95': (0.095, 0.193), 'mean_m': 0.006, 'best': {'o_real': 45, 'd_real': 96, 'two_lobe': 29, 'loop': 20}, 'median_cost': {'d_real': 1.909, 'o_real': 2.11, 'loop': 2.294, 'two_lobe': 2.098}}
+held f/p {'n': 187, 'd_call': 0.193, 'ci95': (0.142, 0.255), 'mean_m': 0.058, 'best': {'o_real': 20, 'd_real': 130, 'loop': 16, 'two_lobe': 21}, 'median_cost': {'d_real': 1.66, 'o_real': 1.899, 'loop': 2.039, 'two_lobe': 1.847}}
+held k/t {'n': 395, 'd_call': 0.104, 'ci95': (0.077, 0.138), 'mean_m': -0.023, 'best': {'d_real': 182, 'loop': 61, 'o_real': 92, 'two_lobe': 60}, 'median_cost': {'d_real': 1.836, 'o_real': 2.018, 'loop': 2.146, 'two_lobe': 2.018}}
+held f/p flat {'n': 11, 'd_call': 0.364, 'ci95': (0.152, 0.646), 'mean_m': 0.161, 'best': {'d_real': 10, 'o_real': 1}, 'median_cost': {'d_real': 1.35, 'o_real': 1.766, 'loop': 1.526, 'two_lobe': 1.731}}
+held f/p hook {'n': 6, 'd_call': 0.0, 'ci95': (0.0, 0.39), 'mean_m': 0.008, 'best': {'d_real': 4, 'loop': 1, 'o_real': 1}, 'median_cost': {'d_real': 1.506, 'o_real': 1.56, 'loop': 2.094, 'two_lobe': 1.822}}
+held f/p hand 1 {'n': 78, 'd_call': 0.192, 'ci95': (0.12, 0.293), 'mean_m': 0.051, 'best': {'o_real': 9, 'd_real': 52, 'loop': 3, 'two_lobe': 14}, 'median_cost': {'d_real': 1.647, 'o_real': 1.873, 'loop': 2.024, 'two_lobe': 1.816}}
+held k/t hand 1 {'n': 195, 'd_call': 0.144, 'ci95': (0.101, 0.2), 'mean_m': -0.024, 'best': {'d_real': 94, 'loop': 36, 'o_real': 43, 'two_lobe': 22}, 'median_cost': {'d_real': 1.744, 'o_real': 1.954, 'loop': 2.073, 'two_lobe': 1.989}}
+held f/p hand 2 {'n': 91, 'd_call': 0.187, 'ci95': (0.12, 0.279), 'mean_m': 0.053, 'best': {'d_real': 65, 'two_lobe': 7, 'o_real': 9, 'loop': 10}, 'median_cost': {'d_real': 1.667, 'o_real': 1.984, 'loop': 2.016, 'two_lobe': 1.878}}
+held k/t hand 2 {'n': 155, 'd_call': 0.077, 'ci95': (0.045, 0.13), 'mean_m': -0.026, 'best': {'d_real': 67, 'two_lobe': 29, 'o_real': 42, 'loop': 17}, 'median_cost': {'d_real': 1.905, 'o_real': 2.069, 'loop': 2.276, 'two_lobe': 2.077}}
+held f/p hand 3 {'n': 17, 'd_call': 0.235, 'ci95': (0.096, 0.473), 'mean_m': 0.115, 'best': {'loop': 3, 'd_real': 12, 'o_real': 2}, 'median_cost': {'d_real': 1.673, 'o_real': 2.064, 'loop': 2.275, 'two_lobe': 1.883}}
+held k/t hand 3 {'n': 31, 'd_call': 0.032, 'ci95': (0.006, 0.162), 'mean_m': -0.01, 'best': {'loop': 6, 'two_lobe': 8, 'd_real': 13, 'o_real': 4}, 'median_cost': {'d_real': 2.061, 'o_real': 2.126, 'loop': 2.235, 'two_lobe': 2.018}}
+held f/p hand 5 {'n': 1, 'd_call': 0.0, 'ci95': (0.0, 0.793), 'mean_m': 0.039, 'best': {'d_real': 1}, 'median_cost': {'d_real': 1.162, 'o_real': 1.622, 'loop': 2.234, 'two_lobe': 1.209}}
+held k/t hand 5 {'n': 14, 'd_call': 0.0, 'ci95': (0.0, 0.215), 'mean_m': -0.005, 'best': {'loop': 2, 'd_real': 8, 'o_real': 3, 'two_lobe': 1}, 'median_cost': {'d_real': 2.009, 'o_real': 2.112, 'loop': 2.441, 'two_lobe': 2.096}}
+all f {'n': 94, 'd_call': 0.266, 'ci95': (0.187, 0.363), 'mean_m': 0.067, 'best': {'d_real': 65, 'o_real': 13, 'loop': 8, 'two_lobe': 8}, 'median_cost': {'d_real': 1.45, 'o_real': 1.779, 'loop': 1.759, 'two_lobe': 1.614}}
+all p {'n': 281, 'd_call': 0.196, 'ci95': (0.154, 0.246), 'mean_m': 0.053, 'best': {'o_real': 41, 'd_real': 183, 'loop': 21, 'two_lobe': 36}, 'median_cost': {'d_real': 1.631, 'o_real': 1.877, 'loop': 2.071, 'two_lobe': 1.816}}
+all k {'n': 400, 'd_call': 0.055, 'ci95': (0.037, 0.082), 'mean_m': -0.059, 'best': {'d_real': 160, 'loop': 82, 'o_real': 92, 'two_lobe': 66}, 'median_cost': {'d_real': 1.805, 'o_real': 1.898, 'loop': 1.926, 'two_lobe': 1.91}}
+all t {'n': 400, 'd_call': 0.138, 'ci95': (0.107, 0.175), 'mean_m': 0.001, 'best': {'o_real': 94, 'd_real': 205, 'two_lobe': 63, 'loop': 38}, 'median_cost': {'d_real': 1.902, 'o_real': 2.085, 'loop': 2.272, 'two_lobe': 2.089}}
+all f/p {'n': 375, 'd_call': 0.213, 'ci95': (0.175, 0.258), 'mean_m': 0.056, 'best': {'o_real': 54, 'd_real': 248, 'loop': 29, 'two_lobe': 44}, 'median_cost': {'d_real': 1.578, 'o_real': 1.869, 'loop': 2.011, 'two_lobe': 1.776}}
+all k/t {'n': 800, 'd_call': 0.096, 'ci95': (0.078, 0.119), 'mean_m': -0.029, 'best': {'d_real': 365, 'loop': 120, 'o_real': 186, 'two_lobe': 129}, 'median_cost': {'d_real': 1.847, 'o_real': 2.021, 'loop': 2.138, 'two_lobe': 2.012}}
+all f/p flat {'n': 33, 'd_call': 0.394, 'ci95': (0.247, 0.563), 'mean_m': 0.151, 'best': {'o_real': 5, 'd_real': 27, 'loop': 1}, 'median_cost': {'d_real': 1.275, 'o_real': 1.823, 'loop': 1.66, 'two_lobe': 1.618}}
+all f/p hook {'n': 11, 'd_call': 0.0, 'ci95': (0.0, 0.259), 'mean_m': -0.018, 'best': {'d_real': 7, 'o_real': 3, 'loop': 1}, 'median_cost': {'d_real': 1.484, 'o_real': 1.475, 'loop': 1.984, 'two_lobe': 1.807}}
+all f/p hand 1 {'n': 168, 'd_call': 0.238, 'ci95': (0.18, 0.308), 'mean_m': 0.046, 'best': {'o_real': 23, 'd_real': 108, 'loop': 10, 'two_lobe': 27}, 'median_cost': {'d_real': 1.535, 'o_real': 1.828, 'loop': 2.006, 'two_lobe': 1.728}}
+all k/t hand 1 {'n': 446, 'd_call': 0.117, 'ci95': (0.09, 0.15), 'mean_m': -0.023, 'best': {'d_real': 218, 'loop': 71, 'o_real': 98, 'two_lobe': 59}, 'median_cost': {'d_real': 1.797, 'o_real': 1.987, 'loop': 2.111, 'two_lobe': 2.003}}
+all f/p hand 2 {'n': 153, 'd_call': 0.209, 'ci95': (0.152, 0.28), 'mean_m': 0.066, 'best': {'d_real': 107, 'two_lobe': 12, 'loop': 13, 'o_real': 21}, 'median_cost': {'d_real': 1.569, 'o_real': 1.869, 'loop': 1.981, 'two_lobe': 1.788}}
+all k/t hand 2 {'n': 253, 'd_call': 0.083, 'ci95': (0.055, 0.124), 'mean_m': -0.032, 'best': {'d_real': 104, 'two_lobe': 52, 'o_real': 67, 'loop': 30}, 'median_cost': {'d_real': 1.857, 'o_real': 2.038, 'loop': 2.142, 'two_lobe': 2.041}}
+all f/p hand 3 {'n': 43, 'd_call': 0.163, 'ci95': (0.081, 0.3), 'mean_m': 0.062, 'best': {'loop': 5, 'd_real': 25, 'o_real': 9, 'two_lobe': 4}, 'median_cost': {'d_real': 1.707, 'o_real': 2.014, 'loop': 2.236, 'two_lobe': 1.948}}
+all k/t hand 3 {'n': 66, 'd_call': 0.045, 'ci95': (0.016, 0.125), 'mean_m': -0.043, 'best': {'loop': 14, 'two_lobe': 14, 'd_real': 28, 'o_real': 10}, 'median_cost': {'d_real': 1.967, 'o_real': 2.133, 'loop': 2.206, 'two_lobe': 2.179}}
+all f/p hand 5 {'n': 11, 'd_call': 0.091, 'ci95': (0.016, 0.377), 'mean_m': 0.062, 'best': {'d_real': 8, 'loop': 1, 'o_real': 1, 'two_lobe': 1}, 'median_cost': {'d_real': 1.707, 'o_real': 1.892, 'loop': 2.139, 'two_lobe': 1.889}}
+all k/t hand 5 {'n': 35, 'd_call': 0.029, 'ci95': (0.005, 0.145), 'mean_m': -0.057, 'best': {'loop': 5, 'd_real': 15, 'o_real': 11, 'two_lobe': 4}, 'median_cost': {'d_real': 1.837, 'o_real': 1.907, 'loop': 2.179, 'two_lobe': 1.938}}
+synthetic_d cal {'n': 100, 'd_call': 0.26, 'ci95': (0.184, 0.354), 'mean_m': -0.013, 'best': {'o_real': 9, 'd_real': 46, 'two_lobe': 32, 'loop': 13}, 'median_cost': {'d_real': 0.788, 'o_real': 1.06, 'loop': 1.103, 'two_lobe': 0.824}}
+synthetic_d held {'n': 100, 'd_call': 0.28, 'ci95': (0.201, 0.375), 'mean_m': 0.017, 'best': {'d_real': 57, 'two_lobe': 26, 'o_real': 12, 'loop': 5}, 'median_cost': {'d_real': 0.674, 'o_real': 1.056, 'loop': 1.096, 'two_lobe': 0.741}}
+synthetic_o cal {'n': 100, 'd_call': 0.03, 'ci95': (0.01, 0.085), 'mean_m': -0.662, 'best': {'o_real': 40, 'loop': 46, 'two_lobe': 6, 'd_real': 8}, 'median_cost': {'d_real': 0.969, 'o_real': 0.52, 'loop': 0.507, 'two_lobe': 0.917}}
+synthetic_o held {'n': 100, 'd_call': 0.05, 'ci95': (0.022, 0.112), 'mean_m': -0.639, 'best': {'loop': 48, 'd_real': 10, 'o_real': 38, 'two_lobe': 4}, 'median_cost': {'d_real': 0.918, 'o_real': 0.51, 'loop': 0.486, 'two_lobe': 0.874}}
+synthetic_two_lobe cal {'n': 100, 'd_call': 0.03, 'ci95': (0.01, 0.085), 'mean_m': -0.223, 'best': {'d_real': 12, 'two_lobe': 67, 'o_real': 7, 'loop': 14}, 'median_cost': {'d_real': 0.891, 'o_real': 1.004, 'loop': 0.957, 'two_lobe': 0.74}}
+synthetic_two_lobe held {'n': 100, 'd_call': 0.0, 'ci95': (0.0, 0.037), 'mean_m': -0.262, 'best': {'two_lobe': 73, 'o_real': 2, 'loop': 14, 'd_real': 11}, 'median_cost': {'d_real': 0.868, 'o_real': 0.973, 'loop': 0.886, 'two_lobe': 0.67}}
+{'median_cost_d_real': 1.773, 'median_cost_d_master': 1.756, 'share_d_real_lower': 0.458}
+{'name': 'f57v ring3 r1 pos3 (d)', 'cost': {'d_real': 1.229, 'o_real': 1.844, 'loop': 2.319, 'two_lobe': 1.564, 'd_master': 1.243, 'o_master': 2.606}, 'best': 'd_real', 'm': 0.241, 'd_call': True}
+{'name': 'f57v ring3 r1 pos8 (m)', 'cost': {'d_real': 1.603, 'o_real': 2.424, 'loop': 2.814, 'two_lobe': 1.937, 'd_master': 1.706, 'o_master': 2.432}, 'best': 'd_real', 'm': 0.189, 'd_call': False}
+{'name': 'f57v ring3 r1 pos9 (f)', 'cost': {'d_real': 1.948, 'o_real': 2.785, 'loop': 2.546, 'two_lobe': 2.348, 'd_master': 1.902, 'o_master': 2.936}, 'best': 'd_real', 'm': 0.187, 'd_call': False}
+{'name': 'f57v ring3 r2 pos3 (d)', 'cost': {'d_real': 1.473, 'o_real': 1.518, 'loop': 1.089, 'two_lobe': 1.93, 'd_master': 1.016, 'o_master': 1.417}, 'best': 'loop', 'm': -0.302, 'd_call': False}
+{'name': 'f57v ring3 r2 pos8 (m)', 'cost': {'d_real': 1.074, 'o_real': 1.633, 'loop': 1.431, 'two_lobe': 1.123, 'd_master': 1.089, 'o_master': 1.504}, 'best': 'd_real', 'm': 0.044, 'd_call': False}
+{'name': 'f57v ring3 r2 pos9 (f)', 'cost': {'d_real': 2.26, 'o_real': 3.197, 'loop': 2.076, 'two_lobe': 2.67, 'd_master': 2.507, 'o_master': 4.787}, 'best': 'loop', 'm': -0.085, 'd_call': False}
+{'name': 'f57v ring3 r3 pos3 (d)', 'cost': {'d_real': 1.591, 'o_real': 1.976, 'loop': 1.21, 'two_lobe': 1.504, 'd_master': 1.578, 'o_master': 1.617}, 'best': 'loop', 'm': -0.273, 'd_call': False}
+{'name': 'f57v ring3 r3 pos8 (m)', 'cost': {'d_real': 1.983, 'o_real': 1.463, 'loop': 2.216, 'two_lobe': 2.009, 'd_master': 1.762, 'o_master': 1.584}, 'best': 'o_real', 'm': -0.304, 'd_call': False}
+{'name': 'f57v ring3 r3 pos9 (f)', 'cost': {'d_real': 2.966, 'o_real': 1.808, 'loop': 2.539, 'two_lobe': 2.041, 'd_master': 3.045, 'o_master': 1.661}, 'best': 'o_real', 'm': -0.495, 'd_call': False}
+{'name': 'f57v ring3 r4 pos3 (d)', 'cost': {'d_real': 1.524, 'o_real': 2.344, 'loop': 1.651, 'two_lobe': 2.086, 'd_master': 1.176, 'o_master': 1.876}, 'best': 'd_real', 'm': 0.08, 'd_call': False}
+{'name': 'f57v ring3 r4 pos8 (m)', 'cost': {'d_real': 1.831, 'o_real': 2.36, 'loop': 2.373, 'two_lobe': 2.266, 'd_master': 1.573, 'o_master': 2.334}, 'best': 'd_real', 'm': 0.214, 'd_call': True}
+{'name': 'f57v ring3 r4 pos9 (f)', 'cost': {'d_real': 0.886, 'o_real': 1.735, 'loop': 1.666, 'two_lobe': 1.418, 'd_master': 0.868, 'o_master': 1.715}, 'best': 'd_real', 'm': 0.47, 'd_call': True}
+{'name': 'f66r_m08', 'cost': {'d_real': 0.943, 'o_real': 1.477, 'loop': 1.534, 'two_lobe': 1.479, 'd_master': 0.875, 'o_master': 1.448}, 'best': 'd_real', 'm': 0.448, 'd_call': True}
+{'name': 'f66r_m15', 'cost': {'d_real': 0.844, 'o_real': 1.574, 'loop': 1.639, 'two_lobe': 1.222, 'd_master': 0.844, 'o_master': 1.569}, 'best': 'd_real', 'm': 0.371, 'd_call': True}
+{'name': 'f66r_m16', 'cost': {'d_real': 1.267, 'o_real': 1.749, 'loop': 1.765, 'two_lobe': 1.377, 'd_master': 1.309, 'o_master': 1.852}, 'best': 'd_real', 'm': 0.084, 'd_call': False}

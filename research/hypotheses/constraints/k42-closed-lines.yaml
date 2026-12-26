@@ -1,0 +1,32 @@
+id: "k42-closed-lines"
+code: "K42"
+title: "Lines are closed: no glyph-level dependence across the line break, strong dependence inside the line"
+strength: "robust"
+kind: "finding"
+statement: "Round 51 C1 (dependence across the line break) is at null; an equal-power control in the independent review gives breaks z +0.1 (n 3,283) against interior junctions z +34. With features the line-edge rules do not touch: interior +11.7, break -0.3. Holds on the EVAL half (0.0 vs +18). Round 97: not a distance effect at the line break: on 90 imaged pages in-line dependence keeps a floor out to the widest in-line ink gaps (+0.10 bits, z +7.5, after glyph-pair kerning and page effects) and breaks sit below it (+0.02, z +1.1; 0.085 below, Holm 0.0004)."
+evidence:
+  - "scripts51/REPORT51_LINE_START_TWINS.md"
+  - "results51/"
+  - "scripts70/REPORT70_EDGE_STRIPPED.md"
+  - "results70/"
+  - "review/REVIEW_37_68.md"
+  - "review/parts/PART_A_simulators_line_grammar_37_47_53_54_58.md"
+  - "scripts74/REPORT74_BOUNDARY_CORES_CARVING.md"
+  - "scripts86/REPORT86_GAP_CLOSURE.md"
+  - "results86/"
+  - "scripts97/REPORT97_CLOSURE_DISTANCE.md"
+  - "results97/"
+caveats:
+  - "Round 70r (rule-10 rerun, rounds_rerun/R70r/REPORT70R_EDGE_STRIPPED_RERUN.md): BLIND under its prereg because a second, overwrite-only edge-rule model at twice the calibrated rates is recovered by stripping in only 24% / 47% of seeds on scribal Latin / Italian manuscript prose (100% on printed and skeleton texts). All other gates pass and the Voynich stays null in 0 of 90 primary (zl, hands 1-3, Currier A/B) and 0 of 975 robustness tests (it, rf, gc, cd, fg); closed-line negative 5.0% of 200 seeds; planted continuation found at 5% of breaks. Closure stands; 'running prose with edge rules excluded' holds for decorating rules and printed prose, not shown for abbreviated scribal prose with heavy edge overwriting."
+  - "Round 74 (#34, #36): holds under all five transliterations (ZL3b, RF1b, v101, FSG, Currier partial) and six EVA carvings: break G z -0.55 to +1.57 against matched within-line z +17.9 to +43.7."
+  - "'Closed' means no glyph-level continuation. It does not mean independent lines: round 51 C3 (copy z +2.2), round 3's vertical one-edit enrichment and round 19's cross-line repeat depletion show lines know about their neighbours."
+  - "Round 70 (scripts70/REPORT70_EDGE_STRIPPED.md, #288) tried to falsify it by stripping line-initial s/d/t/o/sh, line-final m/g (endings or words) and the edge words: all 15 stripped tests stay at null (Holm min 0.37 full, 1.00 EVAL, 0.135 over section x Currier cells; within-line z +8 to +36), while prose with Voynich-rate edge rules recovers carry-over in 100% of seeds and closed-line generators stay null, so the closure is not an artefact of the edge rules."
+  - "Pooled over at least two regimes (Currier B hands 2-3 prefix effect; Currier A hand 1 alternation effect)."
+  - "Review 2 (review/REVIEW_69_79.md): also what line-bounded verse gives (round 79: verse is closed at the word-pair level, prose carries over). The null at the break is informative: edge words couple to their in-line neighbours at full strength. Excludes running prose with edge rules, not text composed line by line. Add a verse control to any future closure test. Four independent transcriptions (not five)."
+  - "Round 86 (scripts86/REPORT86_GAP_CLOSURE.md, #325; preregistered verdict inconclusive on the edge-test instrument, closure reading secondary via D3/D4): the unit is the uninterrupted run of writing, not the written line, since across 748 ZL drawing gaps inside lines glyph dependence drops to break level (G z +1.0 vs matched within-line +8.7 and break +0.2; undecorated junctions -0.1 vs +7.6) and the words beside a gap carry partial line-edge forms (after-gap EI 0.66, before-gap m/g EI 0.24), mainly herbal pages."
+  - "Round 97 (scripts97/REPORT97_CLOSURE_DISTANCE.md, #370; preregistered verdict UNIT at line breaks, partial): review 3's falsifier (dependence across in-line spaces falls with ink gap width, so closure could be distance) fails at breaks. The pilot's steep decay (0.31 / 0.11 / 0.03 bits by raw gap tercile) is mostly glyph-pair composition: with text-free widths adjusted for left glyph, right glyph and page, the five in-line bins are +0.13, +0.17, +0.13, +0.12, +0.09 bits (decay not significant), a plateau; breaks are +0.02 at a facing-edge distance of 44 piece widths and also below the curve at the 2.3-width line pitch (z -3.5). Controls: a decay-to-zero generator reads ON 27/30, a closed-line generator BELOW 30/30, prose never BELOW (97/100/83%). Limits: in-line distances reach only about 2 piece widths; a decay starting beyond that is not excluded by data. Drawing gaps (C1b): inconclusive (instrument), only 135 measurable drawing widths, closed-line control BELOW 9/30."
+cells:
+  - {"c": "rugg-table-grille", "r": "compatible", "why": "A line-composed slot or table generator gives zero carry-over across the break by construction (review rank 1); not tested with a faithful implementation."}
+  - {"c": "verbose-cipher-naibbe", "r": "compatible", "scope": "leg", "why": "Compatible only with a line-bounded source (verse, entries, formula lines); the running-prose form is contradicted by closure. Never built with a line-bounded source (review 2 test 1)."}
+  - {"c": "many-to-one-t9-squeeze", "r": "compatible", "scope": "leg", "why": "Compatible only with a line-bounded source under a final-sign squeeze; every round-76 run used prose on the Voynich skeleton (review 2)."}
+  - {"c": "latin-scribal-abbreviation", "r": "contradicts", "scope": "leg", "why": "Abbreviation of running prose with Voynich-rate edge rules recovers carry-over in 100% of seeds (round 70). Scope leg: a line-bounded source is untested."}

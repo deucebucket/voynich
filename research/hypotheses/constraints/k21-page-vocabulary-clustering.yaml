@@ -1,0 +1,42 @@
+id: "k21-page-vocabulary-clustering"
+code: "K21"
+title: "Vocabulary clusters by page and section, within Currier A and B, and this is not diagnostic"
+strength: "consistent"
+kind: "finding"
+statement: "Page-level vocabulary clustering is real and holds within Currier A and B, but meaningless drifting-vocabulary texts score as high as languages, so it cannot be read as linguistic structure."
+evidence:
+  - "ledger/retests/keyword-section-information/retest_mz_information.py"
+  - "ledger/retests/README.md"
+  - "REPORT10_FOUNDATION.md"
+caveats:
+  - "Not diagnostic of language."
+cells:
+  - {"c": "altered-state-imagery", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "astral-herbal-behenian", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "closed-group-secret-text", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "copying-drift-composite-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "diplomatic-or-war-item", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "fifteenth-century-hoax", "r": "silent", "why": "No signatures stated; the statistical side is judged through the generator contenders."}
+  - {"c": "first-person-diary", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "ghost-text-contamination", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "gift-dowry-heirloom-circulation", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "instruction-book", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "lost-settlement-relic", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "magnified-views-drawn-as-plants", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "medical-astro-balneological-manual", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "mirror-master-press-copy", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "modern-forgery-voynich-1912", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "nomina-sacra-opening-marks", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "page-level-vocabulary-clustering", "r": "predicts", "why": "Its stated signature is vocabulary clustering by page and section."}
+  - {"c": "paradise-sacred-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "persecution-driven-secrecy", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "pigment-degradation-alien-plants", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "plants-drawn-from-memory", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "private-household-book", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "sixteenth-century-fake", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "souvenir-travel-piece", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "timm-schinner-generator", "r": "predicts", "why": "Its stated signature includes section information."}
+  - {"c": "traced-press-copy-rtl-original", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "trade-prestige-good", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "travel-narrative-odyssey", "r": "compatible", "why": "Predicts vocabulary drift along page order and clustering of rare words in runs of pages."}
+  - {"c": "verbose-cipher-naibbe", "r": "predicts", "why": "Its stated signature includes page-level information."}

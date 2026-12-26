@@ -1,0 +1,3737 @@
+{
+ "G1": {
+  "clean": {
+   "latin_lower_recall": 0.8095238095238095,
+   "latin_upper_MW_fonts": 4,
+   "n_fonts": 6,
+   "gate_pass": true,
+   "gothic_lower_recall_reported": 0.6190476190476191,
+   "inventories": {
+    "latin_lower_NotoSans-Regular": {
+     "n_pairs": 325,
+     "n_twins": 15,
+     "abs_thr": 0.5437498092651367,
+     "search_inflation_median_ratio": 0.8240032184332311,
+     "twins": [
+      {
+       "a": "a",
+       "b": "w",
+       "transform": "mirror+rot260",
+       "words": "mirrored, then rotated 260 deg ccw",
+       "ratio": 0.584,
+       "D_identity": 0.59,
+       "D_best": 0.345,
+       "nn_a": 0.35,
+       "nn_b": 0.52
+      },
+      {
+       "a": "b",
+       "b": "d",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.571,
+       "D_identity": 0.159,
+       "D_best": 0.091,
+       "nn_a": 0.28,
+       "nn_b": 0.294
+      },
+      {
+       "a": "b",
+       "b": "p",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.329,
+       "D_identity": 0.28,
+       "D_best": 0.092,
+       "nn_a": 0.159,
+       "nn_b": 0.174
+      },
+      {
+       "a": "b",
+       "b": "q",
+       "transform": "mirror+rot195",
+       "words": "mirrored, then rotated 195 deg ccw",
+       "ratio": 0.377,
+       "D_identity": 0.416,
+       "D_best": 0.157,
+       "nn_a": 0.159,
+       "nn_b": 0.174
+      },
+      {
+       "a": "d",
+       "b": "p",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.251,
+       "D_identity": 0.294,
+       "D_best": 0.074,
+       "nn_a": 0.159,
+       "nn_b": 0.174
+      },
+      {
+       "a": "g",
+       "b": "w",
+       "transform": "mirror+rot90",
+       "words": "mirrored, then rotated 90 deg ccw",
+       "ratio": 0.497,
+       "D_identity": 0.67,
+       "D_best": 0.333,
+       "nn_a": 0.35,
+       "nn_b": 0.52
+      },
+      {
+       "a": "h",
+       "b": "y",
+       "transform": "rot165",
+       "words": "rotated 165 deg ccw",
+       "ratio": 0.634,
+       "D_identity": 0.396,
+       "D_best": 0.251,
+       "nn_a": 0.41,
+       "nn_b": 0.464
+      },
+      {
+       "a": "m",
+       "b": "s",
+       "transform": "rot265",
+       "words": "rotated 265 deg ccw",
+       "ratio": 0.487,
+       "D_identity": 0.968,
+       "D_best": 0.471,
+       "nn_a": 0.52,
+       "nn_b": 0.566
+      },
+      {
+       "a": "m",
+       "b": "w",
+       "transform": "rot190",
+       "words": "rotated 190 deg ccw",
+       "ratio": 0.688,
+       "D_identity": 0.52,
+       "D_best": 0.358,
+       "nn_a": 0.602,
+       "nn_b": 0.59
+      },
+      {
+       "a": "m",
+       "b": "z",
+       "transform": "mirror+rot90",
+       "words": "mirrored, then rotated 90 deg ccw",
+       "ratio": 0.493,
+       "D_identity": 0.826,
+       "D_best": 0.407,
+       "nn_a": 0.52,
+       "nn_b": 0.538
+      },
+      {
+       "a": "n",
+       "b": "u",
+       "transform": "rot175",
+       "words": "rotated 175 deg ccw",
+       "ratio": 0.599,
+       "D_identity": 0.307,
+       "D_best": 0.184,
+       "nn_a": 0.503,
+       "nn_b": 0.451
+      },
+      {
+       "a": "p",
+       "b": "q",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.437,
+       "D_identity": 0.174,
+       "D_best": 0.076,
+       "nn_a": 0.28,
+       "nn_b": 0.352
+      },
+      {
+       "a": "s",
+       "b": "w",
+       "transform": "mirror+rot265",
+       "words": "mirrored, then rotated 265 deg ccw",
+       "ratio": 0.471,
+       "D_identity": 1.013,
+       "D_best": 0.478,
+       "nn_a": 0.566,
+       "nn_b": 0.52
+      },
+      {
+       "a": "s",
+       "b": "z",
+       "transform": "mirror+rot175",
+       "words": "mirrored, then rotated 175 deg ccw",
+       "ratio": 0.653,
+       "D_identity": 0.566,
+       "D_best": 0.37,
+       "nn_a": 0.57,
+       "nn_b": 0.538
+      },
+      {
+       "a": "w",
+       "b": "z",
+       "transform": "rot95",
+       "words": "rotated 95 deg ccw",
+       "ratio": 0.392,
+       "D_identity": 0.979,
+       "D_best": 0.384,
+       "nn_a": 0.52,
+       "nn_b": 0.538
+      }
+     ],
+     "expected_found": {
+      "b-d": true,
+      "b-p": true,
+      "b-q": true,
+      "d-p": true,
+      "d-q": false,
+      "p-q": true,
+      "n-u": true
+     }
+    },
+    "latin_upper_NotoSans-Regular": {
+     "n_pairs": 325,
+     "n_twins": 7,
+     "abs_thr": 0.5624203085899353,
+     "search_inflation_median_ratio": 0.8066482399395111,
+     "twins": [
+      {
+       "a": "A",
+       "b": "V",
+       "transform": "rot185",
+       "words": "rotated 185 deg ccw",
+       "ratio": 0.549,
+       "D_identity": 0.628,
+       "D_best": 0.345,
+       "nn_a": 0.578,
+       "nn_b": 0.469
+      },
+      {
+       "a": "D",
+       "b": "O",
+       "transform": "mirror+rot345",
+       "words": "mirrored, then rotated 345 deg ccw",
+       "ratio": 0.52,
+       "D_identity": 0.789,
+       "D_best": 0.41,
+       "nn_a": 0.604,
+       "nn_b": 0.484
+      },
+      {
+       "a": "D",
+       "b": "Q",
+       "transform": "mirror+rot245",
+       "words": "mirrored, then rotated 245 deg ccw",
+       "ratio": 0.638,
+       "D_identity": 0.606,
+       "D_best": 0.386,
+       "nn_a": 0.604,
+       "nn_b": 0.428
+      },
+      {
+       "a": "K",
+       "b": "W",
+       "transform": "mirror+rot270",
+       "words": "mirrored, then rotated 270 deg ccw",
+       "ratio": 0.59,
+       "D_identity": 0.547,
+       "D_best": 0.323,
+       "nn_a": 0.481,
+       "nn_b": 0.497
+      },
+      {
+       "a": "M",
+       "b": "W",
+       "transform": "rot170",
+       "words": "rotated 170 deg ccw",
+       "ratio": 0.62,
+       "D_identity": 0.634,
+       "D_best": 0.393,
+       "nn_a": 0.559,
+       "nn_b": 0.497
+      },
+      {
+       "a": "P",
+       "b": "R",
+       "transform": "mirror+rot10",
+       "words": "mirrored, then rotated 10 deg ccw",
+       "ratio": 0.695,
+       "D_identity": 0.482,
+       "D_best": 0.335,
+       "nn_a": 0.533,
+       "nn_b": 0.567
+      },
+      {
+       "a": "R",
+       "b": "S",
+       "transform": "mirror+rot185",
+       "words": "mirrored, then rotated 185 deg ccw",
+       "ratio": 0.668,
+       "D_identity": 0.567,
+       "D_best": 0.379,
+       "nn_a": 0.482,
+       "nn_b": 0.461
+      }
+     ],
+     "expected_found": {
+      "M-W": true,
+      "N-Z": false
+     }
+    },
+    "latin_lower_NotoSerif-Regular": {
+     "n_pairs": 325,
+     "n_twins": 9,
+     "abs_thr": 0.5271807312965393,
+     "search_inflation_median_ratio": 0.8274710258616327,
+     "twins": [
+      {
+       "a": "a",
+       "b": "e",
+       "transform": "rot165",
+       "words": "rotated 165 deg ccw",
+       "ratio": 0.675,
+       "D_identity": 0.461,
+       "D_best": 0.311,
+       "nn_a": 0.536,
+       "nn_b": 0.445
+      },
+      {
+       "a": "b",
+       "b": "d",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.277,
+       "D_identity": 0.341,
+       "D_best": 0.095,
+       "nn_a": 0.294,
+       "nn_b": 0.296
+      },
+      {
+       "a": "b",
+       "b": "p",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.412,
+       "D_identity": 0.294,
+       "D_best": 0.121,
+       "nn_a": 0.341,
+       "nn_b": 0.26
+      },
+      {
+       "a": "b",
+       "b": "q",
+       "transform": "rot185",
+       "words": "rotated 185 deg ccw",
+       "ratio": 0.459,
+       "D_identity": 0.361,
+       "D_best": 0.166,
+       "nn_a": 0.294,
+       "nn_b": 0.26
+      },
+      {
+       "a": "d",
+       "b": "p",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.265,
+       "D_identity": 0.33,
+       "D_best": 0.087,
+       "nn_a": 0.296,
+       "nn_b": 0.26
+      },
+      {
+       "a": "d",
+       "b": "q",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.465,
+       "D_identity": 0.296,
+       "D_best": 0.138,
+       "nn_a": 0.33,
+       "nn_b": 0.26
+      },
+      {
+       "a": "h",
+       "b": "r",
+       "transform": "mirror+rot185",
+       "words": "mirrored, then rotated 185 deg ccw",
+       "ratio": 0.591,
+       "D_identity": 0.498,
+       "D_best": 0.294,
+       "nn_a": 0.465,
+       "nn_b": 0.459
+      },
+      {
+       "a": "n",
+       "b": "u",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.597,
+       "D_identity": 0.261,
+       "D_best": 0.156,
+       "nn_a": 0.459,
+       "nn_b": 0.599
+      },
+      {
+       "a": "p",
+       "b": "q",
+       "transform": "mirror+rot5",
+       "words": "mirrored, then rotated 5 deg ccw",
+       "ratio": 0.352,
+       "D_identity": 0.26,
+       "D_best": 0.091,
+       "nn_a": 0.294,
+       "nn_b": 0.296
+      }
+     ],
+     "expected_found": {
+      "b-d": true,
+      "b-p": true,
+      "b-q": true,
+      "d-p": true,
+      "d-q": true,
+      "p-q": true,
+      "n-u": true
+     }
+    },
+    "latin_upper_NotoSerif-Regular": {
+     "n_pairs": 325,
+     "n_twins": 3,
+     "abs_thr": 0.5413524508476257,
+     "search_inflation_median_ratio": 0.8443322676336649,
+     "twins": [
+      {
+       "a": "D",
+       "b": "Q",
+       "transform": "mirror+rot350",
+       "words": "mirrored, then rotated 350 deg ccw",
+       "ratio": 0.663,
+       "D_identity": 0.723,
+       "D_best": 0.48,
+       "nn_a": 0.542,
+       "nn_b": 0.523
+      },
+      {
+       "a": "H",
+       "b": "X",
+       "transform": "mirror+rot355",
+       "words": "mirrored, then rotated 355 deg ccw",
+       "ratio": 0.559,
+       "D_identity": 0.825,
+       "D_best": 0.461,
+       "nn_a": 0.509,
+       "nn_b": 0.582
+      },
+      {
+       "a": "M",
+       "b": "X",
+       "transform": "mirror+rot270",
+       "words": "mirrored, then rotated 270 deg ccw",
+       "ratio": 0.681,
+       "D_identity": 0.586,
+       "D_best": 0.399,
+       "nn_a": 0.671,
+       "nn_b": 0.582
+      }
+     ],
+     "expected_found": {
+      "M-W": false,
+      "N-Z": false
+     }
+    },
+    "latin_lower_LiberationSerif-Regular": {
+     "n_pairs": 325,
+     "n_twins": 6,
+     "abs_thr": 0.5419102907180786,
+     "search_inflation_median_ratio": 0.8271494051489141,
+     "twins": [
+      {
+       "a": "b",
+       "b": "d",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.599,
+       "D_identity": 0.311,
+       "D_best": 0.186,
+       "nn_a": 0.282,
+       "nn_b": 0.238
+      },
+      {
+       "a": "b",
+       "b": "p",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.551,
+       "D_identity": 0.38,
+       "D_best": 0.209,
+       "nn_a": 0.282,
+       "nn_b": 0.238
+      },
+      {
+       "a": "b",
+       "b": "q",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.605,
+       "D_identity": 0.282,
+       "D_best": 0.171,
+       "nn_a": 0.311,
+       "nn_b": 0.261
+      },
+      {
+       "a": "d",
+       "b": "p",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.309,
+       "D_identity": 0.238,
+       "D_best": 0.074,
+       "nn_a": 0.261,
+       "nn_b": 0.335
+      },
+      {
+       "a": "d",
+       "b": "q",
+       "transform": "mirror+rot185",
+       "words": "mirrored, then rotated 185 deg ccw",
+       "ratio": 0.464,
+       "D_identity": 0.261,
+       "D_best": 0.121,
+       "nn_a": 0.238,
+       "nn_b": 0.282
+      },
+      {
+       "a": "p",
+       "b": "q",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.527,
+       "D_identity": 0.335,
+       "D_best": 0.177,
+       "nn_a": 0.238,
+       "nn_b": 0.261
+      }
+     ],
+     "expected_found": {
+      "b-d": true,
+      "b-p": true,
+      "b-q": true,
+      "d-p": true,
+      "d-q": true,
+      "p-q": true,
+      "n-u": false
+     }
+    },
+    "latin_upper_LiberationSerif-Regular": {
+     "n_pairs": 325,
+     "n_twins": 6,
+     "abs_thr": 0.5604885816574097,
+     "search_inflation_median_ratio": 0.860950846377938,
+     "twins": [
+      {
+       "a": "A",
+       "b": "V",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.534,
+       "D_identity": 0.625,
+       "D_best": 0.333,
+       "nn_a": 0.524,
+       "nn_b": 0.399
+      },
+      {
+       "a": "C",
+       "b": "G",
+       "transform": "mirror+rot165",
+       "words": "mirrored, then rotated 165 deg ccw",
+       "ratio": 0.652,
+       "D_identity": 0.437,
+       "D_best": 0.285,
+       "nn_a": 0.375,
+       "nn_b": 0.425
+      },
+      {
+       "a": "K",
+       "b": "W",
+       "transform": "mirror+rot295",
+       "words": "mirrored, then rotated 295 deg ccw",
+       "ratio": 0.669,
+       "D_identity": 0.529,
+       "D_best": 0.354,
+       "nn_a": 0.362,
+       "nn_b": 0.485
+      },
+      {
+       "a": "M",
+       "b": "W",
+       "transform": "rot185",
+       "words": "rotated 185 deg ccw",
+       "ratio": 0.633,
+       "D_identity": 0.64,
+       "D_best": 0.406,
+       "nn_a": 0.437,
+       "nn_b": 0.485
+      },
+      {
+       "a": "O",
+       "b": "Q",
+       "transform": "mirror+rot160",
+       "words": "mirrored, then rotated 160 deg ccw",
+       "ratio": 0.522,
+       "D_identity": 0.937,
+       "D_best": 0.489,
+       "nn_a": 0.596,
+       "nn_b": 0.589
+      },
+      {
+       "a": "S",
+       "b": "Z",
+       "transform": "mirror+rot190",
+       "words": "mirrored, then rotated 190 deg ccw",
+       "ratio": 0.488,
+       "D_identity": 0.422,
+       "D_best": 0.206,
+       "nn_a": 0.589,
+       "nn_b": 0.501
+      }
+     ],
+     "expected_found": {
+      "M-W": true,
+      "N-Z": false
+     }
+    },
+    "latin_lower_LiberationSans-Regular": {
+     "n_pairs": 325,
+     "n_twins": 9,
+     "abs_thr": 0.4892025589942932,
+     "search_inflation_median_ratio": 0.8179667134737374,
+     "twins": [
+      {
+       "a": "b",
+       "b": "d",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.467,
+       "D_identity": 0.177,
+       "D_best": 0.083,
+       "nn_a": 0.274,
+       "nn_b": 0.297
+      },
+      {
+       "a": "b",
+       "b": "p",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.163,
+       "D_identity": 0.274,
+       "D_best": 0.045,
+       "nn_a": 0.177,
+       "nn_b": 0.135
+      },
+      {
+       "a": "b",
+       "b": "q",
+       "transform": "rot185",
+       "words": "rotated 185 deg ccw",
+       "ratio": 0.344,
+       "D_identity": 0.342,
+       "D_best": 0.118,
+       "nn_a": 0.177,
+       "nn_b": 0.135
+      },
+      {
+       "a": "d",
+       "b": "p",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.23,
+       "D_identity": 0.306,
+       "D_best": 0.071,
+       "nn_a": 0.177,
+       "nn_b": 0.135
+      },
+      {
+       "a": "i",
+       "b": "j",
+       "transform": "mirror+rot355",
+       "words": "mirrored, then rotated 355 deg ccw",
+       "ratio": 0.593,
+       "D_identity": 0.265,
+       "D_best": 0.157,
+       "nn_a": 0.432,
+       "nn_b": 0.636
+      },
+      {
+       "a": "m",
+       "b": "s",
+       "transform": "rot90",
+       "words": "rotated 90 deg ccw",
+       "ratio": 0.473,
+       "D_identity": 0.687,
+       "D_best": 0.324,
+       "nn_a": 0.348,
+       "nn_b": 0.379
+      },
+      {
+       "a": "n",
+       "b": "u",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.395,
+       "D_identity": 0.217,
+       "D_best": 0.086,
+       "nn_a": 0.449,
+       "nn_b": 0.401
+      },
+      {
+       "a": "p",
+       "b": "q",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.662,
+       "D_identity": 0.135,
+       "D_best": 0.09,
+       "nn_a": 0.274,
+       "nn_b": 0.32
+      },
+      {
+       "a": "s",
+       "b": "w",
+       "transform": "rot100",
+       "words": "rotated 100 deg ccw",
+       "ratio": 0.549,
+       "D_identity": 0.569,
+       "D_best": 0.312,
+       "nn_a": 0.379,
+       "nn_b": 0.348
+      }
+     ],
+     "expected_found": {
+      "b-d": true,
+      "b-p": true,
+      "b-q": true,
+      "d-p": true,
+      "d-q": false,
+      "p-q": true,
+      "n-u": true
+     }
+    },
+    "latin_upper_LiberationSans-Regular": {
+     "n_pairs": 325,
+     "n_twins": 7,
+     "abs_thr": 0.5570271611213684,
+     "search_inflation_median_ratio": 0.8186580994434216,
+     "twins": [
+      {
+       "a": "A",
+       "b": "R",
+       "transform": "mirror+rot15",
+       "words": "mirrored, then rotated 15 deg ccw",
+       "ratio": 0.69,
+       "D_identity": 0.54,
+       "D_best": 0.373,
+       "nn_a": 0.491,
+       "nn_b": 0.406
+      },
+      {
+       "a": "A",
+       "b": "V",
+       "transform": "rot175",
+       "words": "rotated 175 deg ccw",
+       "ratio": 0.549,
+       "D_identity": 0.709,
+       "D_best": 0.39,
+       "nn_a": 0.491,
+       "nn_b": 0.435
+      },
+      {
+       "a": "D",
+       "b": "O",
+       "transform": "mirror+rot5",
+       "words": "mirrored, then rotated 5 deg ccw",
+       "ratio": 0.655,
+       "D_identity": 0.552,
+       "D_best": 0.362,
+       "nn_a": 0.475,
+       "nn_b": 0.727
+      },
+      {
+       "a": "F",
+       "b": "L",
+       "transform": "mirror+rot170",
+       "words": "mirrored, then rotated 170 deg ccw",
+       "ratio": 0.681,
+       "D_identity": 0.669,
+       "D_best": 0.456,
+       "nn_a": 0.477,
+       "nn_b": 0.604
+      },
+      {
+       "a": "J",
+       "b": "L",
+       "transform": "mirror+rot5",
+       "words": "mirrored, then rotated 5 deg ccw",
+       "ratio": 0.414,
+       "D_identity": 0.75,
+       "D_best": 0.311,
+       "nn_a": 0.553,
+       "nn_b": 0.604
+      },
+      {
+       "a": "M",
+       "b": "W",
+       "transform": "rot160",
+       "words": "rotated 160 deg ccw",
+       "ratio": 0.575,
+       "D_identity": 0.619,
+       "D_best": 0.356,
+       "nn_a": 0.509,
+       "nn_b": 0.611
+      },
+      {
+       "a": "P",
+       "b": "Q",
+       "transform": "rot55",
+       "words": "rotated 55 deg ccw",
+       "ratio": 0.638,
+       "D_identity": 0.611,
+       "D_best": 0.39,
+       "nn_a": 0.582,
+       "nn_b": 0.406
+      }
+     ],
+     "expected_found": {
+      "M-W": true,
+      "N-Z": false
+     }
+    },
+    "latin_lower_DroidSans": {
+     "n_pairs": 325,
+     "n_twins": 6,
+     "abs_thr": 0.5209128856658936,
+     "search_inflation_median_ratio": 0.8248555195051228,
+     "twins": [
+      {
+       "a": "a",
+       "b": "w",
+       "transform": "rot280",
+       "words": "rotated 280 deg ccw",
+       "ratio": 0.447,
+       "D_identity": 0.592,
+       "D_best": 0.265,
+       "nn_a": 0.373,
+       "nn_b": 0.572
+      },
+      {
+       "a": "b",
+       "b": "d",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.414,
+       "D_identity": 0.141,
+       "D_best": 0.059,
+       "nn_a": 0.245,
+       "nn_b": 0.306
+      },
+      {
+       "a": "b",
+       "b": "p",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.259,
+       "D_identity": 0.245,
+       "D_best": 0.064,
+       "nn_a": 0.141,
+       "nn_b": 0.091
+      },
+      {
+       "a": "g",
+       "b": "w",
+       "transform": "mirror+rot100",
+       "words": "mirrored, then rotated 100 deg ccw",
+       "ratio": 0.576,
+       "D_identity": 0.785,
+       "D_best": 0.452,
+       "nn_a": 0.492,
+       "nn_b": 0.572
+      },
+      {
+       "a": "n",
+       "b": "u",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.2,
+       "D_identity": 0.159,
+       "D_best": 0.032,
+       "nn_a": 0.488,
+       "nn_b": 0.394
+      },
+      {
+       "a": "p",
+       "b": "q",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.346,
+       "D_identity": 0.091,
+       "D_best": 0.031,
+       "nn_a": 0.245,
+       "nn_b": 0.275
+      }
+     ],
+     "expected_found": {
+      "b-d": true,
+      "b-p": true,
+      "b-q": false,
+      "d-p": false,
+      "d-q": false,
+      "p-q": true,
+      "n-u": true
+     }
+    },
+    "latin_upper_DroidSans": {
+     "n_pairs": 325,
+     "n_twins": 9,
+     "abs_thr": 0.5638312101364136,
+     "search_inflation_median_ratio": 0.8194850893127221,
+     "twins": [
+      {
+       "a": "A",
+       "b": "V",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.622,
+       "D_identity": 0.548,
+       "D_best": 0.341,
+       "nn_a": 0.576,
+       "nn_b": 0.514
+      },
+      {
+       "a": "B",
+       "b": "R",
+       "transform": "mirror+rot175",
+       "words": "mirrored, then rotated 175 deg ccw",
+       "ratio": 0.668,
+       "D_identity": 0.673,
+       "D_best": 0.45,
+       "nn_a": 0.602,
+       "nn_b": 0.469
+      },
+      {
+       "a": "D",
+       "b": "O",
+       "transform": "mirror+rot205",
+       "words": "mirrored, then rotated 205 deg ccw",
+       "ratio": 0.619,
+       "D_identity": 0.49,
+       "D_best": 0.303,
+       "nn_a": 0.408,
+       "nn_b": 0.566
+      },
+      {
+       "a": "J",
+       "b": "L",
+       "transform": "mirror+rot15",
+       "words": "mirrored, then rotated 15 deg ccw",
+       "ratio": 0.401,
+       "D_identity": 0.681,
+       "D_best": 0.273,
+       "nn_a": 0.528,
+       "nn_b": 0.513
+      },
+      {
+       "a": "K",
+       "b": "W",
+       "transform": "mirror+rot90",
+       "words": "mirrored, then rotated 90 deg ccw",
+       "ratio": 0.689,
+       "D_identity": 0.553,
+       "D_best": 0.381,
+       "nn_a": 0.426,
+       "nn_b": 0.53
+      },
+      {
+       "a": "M",
+       "b": "W",
+       "transform": "mirror+rot200",
+       "words": "mirrored, then rotated 200 deg ccw",
+       "ratio": 0.59,
+       "D_identity": 0.53,
+       "D_best": 0.313,
+       "nn_a": 0.668,
+       "nn_b": 0.553
+      },
+      {
+       "a": "S",
+       "b": "Z",
+       "transform": "mirror+rot5",
+       "words": "mirrored, then rotated 5 deg ccw",
+       "ratio": 0.566,
+       "D_identity": 0.525,
+       "D_best": 0.297,
+       "nn_a": 0.362,
+       "nn_b": 0.465
+      },
+      {
+       "a": "U",
+       "b": "V",
+       "transform": "mirror+rot15",
+       "words": "mirrored, then rotated 15 deg ccw",
+       "ratio": 0.611,
+       "D_identity": 0.514,
+       "D_best": 0.314,
+       "nn_a": 0.461,
+       "nn_b": 0.527
+      },
+      {
+       "a": "W",
+       "b": "X",
+       "transform": "rot275",
+       "words": "rotated 275 deg ccw",
+       "ratio": 0.653,
+       "D_identity": 0.798,
+       "D_best": 0.521,
+       "nn_a": 0.53,
+       "nn_b": 0.527
+      }
+     ],
+     "expected_found": {
+      "M-W": true,
+      "N-Z": false
+     }
+    },
+    "latin_lower_STIXTwoText-Regular": {
+     "n_pairs": 325,
+     "n_twins": 7,
+     "abs_thr": 0.5375543236732483,
+     "search_inflation_median_ratio": 0.8235876694893033,
+     "twins": [
+      {
+       "a": "b",
+       "b": "d",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.582,
+       "D_identity": 0.332,
+       "D_best": 0.194,
+       "nn_a": 0.335,
+       "nn_b": 0.295
+      },
+      {
+       "a": "b",
+       "b": "q",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.483,
+       "D_identity": 0.362,
+       "D_best": 0.175,
+       "nn_a": 0.332,
+       "nn_b": 0.245
+      },
+      {
+       "a": "d",
+       "b": "p",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.4,
+       "D_identity": 0.339,
+       "D_best": 0.136,
+       "nn_a": 0.295,
+       "nn_b": 0.245
+      },
+      {
+       "a": "d",
+       "b": "q",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.479,
+       "D_identity": 0.295,
+       "D_best": 0.141,
+       "nn_a": 0.332,
+       "nn_b": 0.245
+      },
+      {
+       "a": "m",
+       "b": "x",
+       "transform": "rot60",
+       "words": "rotated 60 deg ccw",
+       "ratio": 0.516,
+       "D_identity": 1.011,
+       "D_best": 0.522,
+       "nn_a": 0.528,
+       "nn_b": 0.652
+      },
+      {
+       "a": "p",
+       "b": "q",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.481,
+       "D_identity": 0.245,
+       "D_best": 0.118,
+       "nn_a": 0.335,
+       "nn_b": 0.295
+      },
+      {
+       "a": "s",
+       "b": "z",
+       "transform": "rot165",
+       "words": "rotated 165 deg ccw",
+       "ratio": 0.605,
+       "D_identity": 0.525,
+       "D_best": 0.317,
+       "nn_a": 0.431,
+       "nn_b": 0.571
+      }
+     ],
+     "expected_found": {
+      "b-d": true,
+      "b-p": false,
+      "b-q": true,
+      "d-p": true,
+      "d-q": true,
+      "p-q": true,
+      "n-u": false
+     }
+    },
+    "latin_upper_STIXTwoText-Regular": {
+     "n_pairs": 325,
+     "n_twins": 1,
+     "abs_thr": 0.5482820272445679,
+     "search_inflation_median_ratio": 0.8211741230684769,
+     "twins": [
+      {
+       "a": "K",
+       "b": "W",
+       "transform": "mirror+rot70",
+       "words": "mirrored, then rotated 70 deg ccw",
+       "ratio": 0.678,
+       "D_identity": 0.522,
+       "D_best": 0.354,
+       "nn_a": 0.428,
+       "nn_b": 0.573
+      }
+     ],
+     "expected_found": {
+      "M-W": false,
+      "N-Z": false
+     }
+    },
+    "gothic_lower_UnifrakturMaguntia": {
+     "n_pairs": 351,
+     "n_twins": 3,
+     "abs_thr": 0.4555456042289734,
+     "search_inflation_median_ratio": 0.8764516593600675,
+     "twins": [
+      {
+       "a": "a",
+       "b": "o",
+       "transform": "mirror+rot5",
+       "words": "mirrored, then rotated 5 deg ccw",
+       "ratio": 0.649,
+       "D_identity": 0.457,
+       "D_best": 0.296,
+       "nn_a": 0.422,
+       "nn_b": 0.347
+      },
+      {
+       "a": "b",
+       "b": "q",
+       "transform": "rot170",
+       "words": "rotated 170 deg ccw",
+       "ratio": 0.63,
+       "D_identity": 0.314,
+       "D_best": 0.197,
+       "nn_a": 0.291,
+       "nn_b": 0.363
+      },
+      {
+       "a": "n",
+       "b": "u",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.598,
+       "D_identity": 0.065,
+       "D_best": 0.039,
+       "nn_a": 0.439,
+       "nn_b": 0.439
+      }
+     ],
+     "expected_found": {
+      "b-d": false,
+      "b-p": false,
+      "b-q": true,
+      "d-p": false,
+      "d-q": false,
+      "p-q": false,
+      "n-u": true
+     }
+    },
+    "gothic_upper_UnifrakturMaguntia": {
+     "n_pairs": 325,
+     "n_twins": 0,
+     "abs_thr": 0.4128437936306,
+     "search_inflation_median_ratio": 0.8184280269641905,
+     "twins": [],
+     "expected_found": {
+      "M-W": false,
+      "N-Z": false
+     }
+    },
+    "gothic_lower_Texturina": {
+     "n_pairs": 325,
+     "n_twins": 11,
+     "abs_thr": 0.5208538770675659,
+     "search_inflation_median_ratio": 0.8203046836208172,
+     "twins": [
+      {
+       "a": "a",
+       "b": "e",
+       "transform": "rot165",
+       "words": "rotated 165 deg ccw",
+       "ratio": 0.661,
+       "D_identity": 0.394,
+       "D_best": 0.26,
+       "nn_a": 0.523,
+       "nn_b": 0.481
+      },
+      {
+       "a": "b",
+       "b": "d",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.461,
+       "D_identity": 0.271,
+       "D_best": 0.125,
+       "nn_a": 0.439,
+       "nn_b": 0.329
+      },
+      {
+       "a": "c",
+       "b": "w",
+       "transform": "rot105",
+       "words": "rotated 105 deg ccw",
+       "ratio": 0.524,
+       "D_identity": 0.639,
+       "D_best": 0.335,
+       "nn_a": 0.498,
+       "nn_b": 0.492
+      },
+      {
+       "a": "d",
+       "b": "p",
+       "transform": "rot175",
+       "words": "rotated 175 deg ccw",
+       "ratio": 0.597,
+       "D_identity": 0.382,
+       "D_best": 0.228,
+       "nn_a": 0.271,
+       "nn_b": 0.346
+      },
+      {
+       "a": "d",
+       "b": "q",
+       "transform": "mirror+rot185",
+       "words": "mirrored, then rotated 185 deg ccw",
+       "ratio": 0.576,
+       "D_identity": 0.329,
+       "D_best": 0.189,
+       "nn_a": 0.271,
+       "nn_b": 0.346
+      },
+      {
+       "a": "i",
+       "b": "j",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.651,
+       "D_identity": 0.405,
+       "D_best": 0.264,
+       "nn_a": 0.567,
+       "nn_b": 0.737
+      },
+      {
+       "a": "m",
+       "b": "y",
+       "transform": "mirror+rot85",
+       "words": "mirrored, then rotated 85 deg ccw",
+       "ratio": 0.549,
+       "D_identity": 0.756,
+       "D_best": 0.415,
+       "nn_a": 0.492,
+       "nn_b": 0.469
+      },
+      {
+       "a": "n",
+       "b": "u",
+       "transform": "mirror+rot355",
+       "words": "mirrored, then rotated 355 deg ccw",
+       "ratio": 0.687,
+       "D_identity": 0.48,
+       "D_best": 0.33,
+       "nn_a": 0.469,
+       "nn_b": 0.469
+      },
+      {
+       "a": "p",
+       "b": "q",
+       "transform": "mirror+rot5",
+       "words": "mirrored, then rotated 5 deg ccw",
+       "ratio": 0.459,
+       "D_identity": 0.346,
+       "D_best": 0.159,
+       "nn_a": 0.382,
+       "nn_b": 0.329
+      },
+      {
+       "a": "s",
+       "b": "x",
+       "transform": "mirror+rot165",
+       "words": "mirrored, then rotated 165 deg ccw",
+       "ratio": 0.455,
+       "D_identity": 1.099,
+       "D_best": 0.5,
+       "nn_a": 0.579,
+       "nn_b": 0.55
+      },
+      {
+       "a": "w",
+       "b": "y",
+       "transform": "rot110",
+       "words": "rotated 110 deg ccw",
+       "ratio": 0.452,
+       "D_identity": 0.678,
+       "D_best": 0.307,
+       "nn_a": 0.492,
+       "nn_b": 0.469
+      }
+     ],
+     "expected_found": {
+      "b-d": true,
+      "b-p": false,
+      "b-q": false,
+      "d-p": true,
+      "d-q": true,
+      "p-q": true,
+      "n-u": true
+     }
+    },
+    "gothic_upper_Texturina": {
+     "n_pairs": 325,
+     "n_twins": 3,
+     "abs_thr": 0.5116668343544006,
+     "search_inflation_median_ratio": 0.850934771071032,
+     "twins": [
+      {
+       "a": "D",
+       "b": "Q",
+       "transform": "rot150",
+       "words": "rotated 150 deg ccw",
+       "ratio": 0.681,
+       "D_identity": 0.514,
+       "D_best": 0.35,
+       "nn_a": 0.361,
+       "nn_b": 0.504
+      },
+      {
+       "a": "K",
+       "b": "W",
+       "transform": "mirror+rot240",
+       "words": "mirrored, then rotated 240 deg ccw",
+       "ratio": 0.665,
+       "D_identity": 0.512,
+       "D_best": 0.341,
+       "nn_a": 0.351,
+       "nn_b": 0.42
+      },
+      {
+       "a": "O",
+       "b": "Q",
+       "transform": "rot225",
+       "words": "rotated 225 deg ccw",
+       "ratio": 0.578,
+       "D_identity": 0.791,
+       "D_best": 0.457,
+       "nn_a": 0.55,
+       "nn_b": 0.504
+      }
+     ],
+     "expected_found": {
+      "M-W": false,
+      "N-Z": false
+     }
+    },
+    "gothic_lower_Grenze Gotisch": {
+     "n_pairs": 351,
+     "n_twins": 9,
+     "abs_thr": 0.4615761339664459,
+     "search_inflation_median_ratio": 0.8563229373061397,
+     "twins": [
+      {
+       "a": "b",
+       "b": "d",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.635,
+       "D_identity": 0.244,
+       "D_best": 0.155,
+       "nn_a": 0.222,
+       "nn_b": 0.267
+      },
+      {
+       "a": "b",
+       "b": "q",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.294,
+       "D_identity": 0.25,
+       "D_best": 0.074,
+       "nn_a": 0.222,
+       "nn_b": 0.242
+      },
+      {
+       "a": "d",
+       "b": "p",
+       "transform": "rot175",
+       "words": "rotated 175 deg ccw",
+       "ratio": 0.305,
+       "D_identity": 0.267,
+       "D_best": 0.081,
+       "nn_a": 0.244,
+       "nn_b": 0.222
+      },
+      {
+       "a": "d",
+       "b": "q",
+       "transform": "mirror+rot185",
+       "words": "mirrored, then rotated 185 deg ccw",
+       "ratio": 0.684,
+       "D_identity": 0.267,
+       "D_best": 0.183,
+       "nn_a": 0.244,
+       "nn_b": 0.242
+      },
+      {
+       "a": "e",
+       "b": "m",
+       "transform": "rot265",
+       "words": "rotated 265 deg ccw",
+       "ratio": 0.507,
+       "D_identity": 0.743,
+       "D_best": 0.377,
+       "nn_a": 0.382,
+       "nn_b": 0.443
+      },
+      {
+       "a": "m",
+       "b": "w",
+       "transform": "rot190",
+       "words": "rotated 190 deg ccw",
+       "ratio": 0.618,
+       "D_identity": 0.443,
+       "D_best": 0.274,
+       "nn_a": 0.578,
+       "nn_b": 0.704
+      },
+      {
+       "a": "n",
+       "b": "u",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.338,
+       "D_identity": 0.19,
+       "D_best": 0.064,
+       "nn_a": 0.366,
+       "nn_b": 0.384
+      },
+      {
+       "a": "p",
+       "b": "q",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.639,
+       "D_identity": 0.242,
+       "D_best": 0.155,
+       "nn_a": 0.222,
+       "nn_b": 0.25
+      },
+      {
+       "a": "s",
+       "b": "z",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.575,
+       "D_identity": 0.326,
+       "D_best": 0.187,
+       "nn_a": 0.383,
+       "nn_b": 0.502
+      }
+     ],
+     "expected_found": {
+      "b-d": true,
+      "b-p": false,
+      "b-q": true,
+      "d-p": true,
+      "d-q": true,
+      "p-q": true,
+      "n-u": true
+     }
+    },
+    "gothic_upper_Grenze Gotisch": {
+     "n_pairs": 325,
+     "n_twins": 2,
+     "abs_thr": 0.45630964636802673,
+     "search_inflation_median_ratio": 0.8560269283338771,
+     "twins": [
+      {
+       "a": "G",
+       "b": "S",
+       "transform": "rot165",
+       "words": "rotated 165 deg ccw",
+       "ratio": 0.636,
+       "D_identity": 0.459,
+       "D_best": 0.292,
+       "nn_a": 0.34,
+       "nn_b": 0.488
+      },
+      {
+       "a": "M",
+       "b": "S",
+       "transform": "rot295",
+       "words": "rotated 295 deg ccw",
+       "ratio": 0.557,
+       "D_identity": 0.699,
+       "D_best": 0.39,
+       "nn_a": 0.526,
+       "nn_b": 0.459
+      }
+     ],
+     "expected_found": {
+      "M-W": false,
+      "N-Z": false
+     }
+    }
+   }
+  },
+  "fast_hand": {
+   "latin_lower_recall": 0.5714285714285714,
+   "latin_upper_MW_fonts": 2,
+   "n_fonts": 6,
+   "gate_pass": false,
+   "gothic_lower_recall_reported": 0.6190476190476191,
+   "inventories": {
+    "latin_lower_NotoSans-Regular": {
+     "n_pairs": 325,
+     "n_twins": 11,
+     "abs_thr": 0.6068471670150757,
+     "search_inflation_median_ratio": 0.8117497231103145,
+     "twins": [
+      {
+       "a": "a",
+       "b": "g",
+       "transform": "mirror+rot205",
+       "words": "mirrored, then rotated 205 deg ccw",
+       "ratio": 0.691,
+       "D_identity": 0.429,
+       "D_best": 0.296,
+       "nn_a": 0.47,
+       "nn_b": 0.505
+      },
+      {
+       "a": "a",
+       "b": "m",
+       "transform": "mirror+rot270",
+       "words": "mirrored, then rotated 270 deg ccw",
+       "ratio": 0.528,
+       "D_identity": 0.757,
+       "D_best": 0.399,
+       "nn_a": 0.429,
+       "nn_b": 0.486
+      },
+      {
+       "a": "a",
+       "b": "w",
+       "transform": "rot300",
+       "words": "rotated 300 deg ccw",
+       "ratio": 0.6,
+       "D_identity": 0.62,
+       "D_best": 0.372,
+       "nn_a": 0.429,
+       "nn_b": 0.486
+      },
+      {
+       "a": "d",
+       "b": "p",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.276,
+       "D_identity": 0.325,
+       "D_best": 0.09,
+       "nn_a": 0.367,
+       "nn_b": 0.15
+      },
+      {
+       "a": "d",
+       "b": "q",
+       "transform": "mirror+rot175",
+       "words": "mirrored, then rotated 175 deg ccw",
+       "ratio": 0.337,
+       "D_identity": 0.367,
+       "D_best": 0.123,
+       "nn_a": 0.325,
+       "nn_b": 0.15
+      },
+      {
+       "a": "g",
+       "b": "m",
+       "transform": "rot85",
+       "words": "rotated 85 deg ccw",
+       "ratio": 0.489,
+       "D_identity": 0.871,
+       "D_best": 0.426,
+       "nn_a": 0.429,
+       "nn_b": 0.486
+      },
+      {
+       "a": "g",
+       "b": "w",
+       "transform": "mirror+rot95",
+       "words": "mirrored, then rotated 95 deg ccw",
+       "ratio": 0.466,
+       "D_identity": 0.875,
+       "D_best": 0.407,
+       "nn_a": 0.429,
+       "nn_b": 0.486
+      },
+      {
+       "a": "h",
+       "b": "y",
+       "transform": "rot145",
+       "words": "rotated 145 deg ccw",
+       "ratio": 0.615,
+       "D_identity": 0.504,
+       "D_best": 0.31,
+       "nn_a": 0.47,
+       "nn_b": 0.563
+      },
+      {
+       "a": "m",
+       "b": "u",
+       "transform": "mirror+rot250",
+       "words": "mirrored, then rotated 250 deg ccw",
+       "ratio": 0.579,
+       "D_identity": 0.7,
+       "D_best": 0.405,
+       "nn_a": 0.486,
+       "nn_b": 0.552
+      },
+      {
+       "a": "p",
+       "b": "q",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.63,
+       "D_identity": 0.15,
+       "D_best": 0.094,
+       "nn_a": 0.325,
+       "nn_b": 0.367
+      },
+      {
+       "a": "u",
+       "b": "w",
+       "transform": "mirror+rot105",
+       "words": "mirrored, then rotated 105 deg ccw",
+       "ratio": 0.614,
+       "D_identity": 0.743,
+       "D_best": 0.456,
+       "nn_a": 0.552,
+       "nn_b": 0.486
+      }
+     ],
+     "expected_found": {
+      "b-d": false,
+      "b-p": false,
+      "b-q": false,
+      "d-p": true,
+      "d-q": true,
+      "p-q": true,
+      "n-u": false
+     }
+    },
+    "latin_upper_NotoSans-Regular": {
+     "n_pairs": 325,
+     "n_twins": 3,
+     "abs_thr": 0.5393147468566895,
+     "search_inflation_median_ratio": 0.8416385215533818,
+     "twins": [
+      {
+       "a": "A",
+       "b": "V",
+       "transform": "mirror+rot175",
+       "words": "mirrored, then rotated 175 deg ccw",
+       "ratio": 0.527,
+       "D_identity": 0.727,
+       "D_best": 0.383,
+       "nn_a": 0.534,
+       "nn_b": 0.393
+      },
+      {
+       "a": "D",
+       "b": "O",
+       "transform": "rot40",
+       "words": "rotated 40 deg ccw",
+       "ratio": 0.636,
+       "D_identity": 0.636,
+       "D_best": 0.404,
+       "nn_a": 0.49,
+       "nn_b": 0.462
+      },
+      {
+       "a": "D",
+       "b": "Q",
+       "transform": "mirror+rot355",
+       "words": "mirrored, then rotated 355 deg ccw",
+       "ratio": 0.546,
+       "D_identity": 0.506,
+       "D_best": 0.276,
+       "nn_a": 0.49,
+       "nn_b": 0.538
+      }
+     ],
+     "expected_found": {
+      "M-W": false,
+      "N-Z": false
+     }
+    },
+    "latin_lower_NotoSerif-Regular": {
+     "n_pairs": 325,
+     "n_twins": 6,
+     "abs_thr": 0.5424057245254517,
+     "search_inflation_median_ratio": 0.81278661475058,
+     "twins": [
+      {
+       "a": "b",
+       "b": "d",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.567,
+       "D_identity": 0.19,
+       "D_best": 0.108,
+       "nn_a": 0.399,
+       "nn_b": 0.296
+      },
+      {
+       "a": "d",
+       "b": "p",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.383,
+       "D_identity": 0.474,
+       "D_best": 0.181,
+       "nn_a": 0.19,
+       "nn_b": 0.29
+      },
+      {
+       "a": "d",
+       "b": "q",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.456,
+       "D_identity": 0.296,
+       "D_best": 0.135,
+       "nn_a": 0.19,
+       "nn_b": 0.29
+      },
+      {
+       "a": "h",
+       "b": "v",
+       "transform": "mirror+rot185",
+       "words": "mirrored, then rotated 185 deg ccw",
+       "ratio": 0.508,
+       "D_identity": 0.893,
+       "D_best": 0.454,
+       "nn_a": 0.476,
+       "nn_b": 0.482
+      },
+      {
+       "a": "n",
+       "b": "u",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.602,
+       "D_identity": 0.26,
+       "D_best": 0.156,
+       "nn_a": 0.501,
+       "nn_b": 0.482
+      },
+      {
+       "a": "p",
+       "b": "q",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.452,
+       "D_identity": 0.29,
+       "D_best": 0.131,
+       "nn_a": 0.439,
+       "nn_b": 0.296
+      }
+     ],
+     "expected_found": {
+      "b-d": true,
+      "b-p": false,
+      "b-q": false,
+      "d-p": true,
+      "d-q": true,
+      "p-q": true,
+      "n-u": true
+     }
+    },
+    "latin_upper_NotoSerif-Regular": {
+     "n_pairs": 325,
+     "n_twins": 4,
+     "abs_thr": 0.5785393118858337,
+     "search_inflation_median_ratio": 0.8498583654254391,
+     "twins": [
+      {
+       "a": "A",
+       "b": "P",
+       "transform": "rot30",
+       "words": "rotated 30 deg ccw",
+       "ratio": 0.678,
+       "D_identity": 0.714,
+       "D_best": 0.484,
+       "nn_a": 0.588,
+       "nn_b": 0.528
+      },
+      {
+       "a": "A",
+       "b": "R",
+       "transform": "mirror+rot160",
+       "words": "mirrored, then rotated 160 deg ccw",
+       "ratio": 0.567,
+       "D_identity": 0.607,
+       "D_best": 0.344,
+       "nn_a": 0.588,
+       "nn_b": 0.505
+      },
+      {
+       "a": "G",
+       "b": "U",
+       "transform": "mirror+rot355",
+       "words": "mirrored, then rotated 355 deg ccw",
+       "ratio": 0.688,
+       "D_identity": 0.518,
+       "D_best": 0.356,
+       "nn_a": 0.405,
+       "nn_b": 0.485
+      },
+      {
+       "a": "S",
+       "b": "Z",
+       "transform": "mirror+rot25",
+       "words": "mirrored, then rotated 25 deg ccw",
+       "ratio": 0.502,
+       "D_identity": 0.894,
+       "D_best": 0.449,
+       "nn_a": 0.61,
+       "nn_b": 0.569
+      }
+     ],
+     "expected_found": {
+      "M-W": false,
+      "N-Z": false
+     }
+    },
+    "latin_lower_LiberationSerif-Regular": {
+     "n_pairs": 325,
+     "n_twins": 4,
+     "abs_thr": 0.6002233624458313,
+     "search_inflation_median_ratio": 0.8710722142173962,
+     "twins": [
+      {
+       "a": "b",
+       "b": "d",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.69,
+       "D_identity": 0.261,
+       "D_best": 0.18,
+       "nn_a": 0.354,
+       "nn_b": 0.202
+      },
+      {
+       "a": "b",
+       "b": "q",
+       "transform": "rot185",
+       "words": "rotated 185 deg ccw",
+       "ratio": 0.559,
+       "D_identity": 0.354,
+       "D_best": 0.198,
+       "nn_a": 0.261,
+       "nn_b": 0.202
+      },
+      {
+       "a": "d",
+       "b": "q",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.338,
+       "D_identity": 0.202,
+       "D_best": 0.068,
+       "nn_a": 0.261,
+       "nn_b": 0.354
+      },
+      {
+       "a": "n",
+       "b": "v",
+       "transform": "mirror+rot335",
+       "words": "mirrored, then rotated 335 deg ccw",
+       "ratio": 0.679,
+       "D_identity": 0.581,
+       "D_best": 0.395,
+       "nn_a": 0.421,
+       "nn_b": 0.573
+      }
+     ],
+     "expected_found": {
+      "b-d": true,
+      "b-p": false,
+      "b-q": true,
+      "d-p": false,
+      "d-q": true,
+      "p-q": false,
+      "n-u": false
+     }
+    },
+    "latin_upper_LiberationSerif-Regular": {
+     "n_pairs": 325,
+     "n_twins": 4,
+     "abs_thr": 0.5752593874931335,
+     "search_inflation_median_ratio": 0.8855175185681695,
+     "twins": [
+      {
+       "a": "A",
+       "b": "V",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.451,
+       "D_identity": 0.574,
+       "D_best": 0.259,
+       "nn_a": 0.539,
+       "nn_b": 0.286
+      },
+      {
+       "a": "J",
+       "b": "L",
+       "transform": "mirror+rot20",
+       "words": "mirrored, then rotated 20 deg ccw",
+       "ratio": 0.623,
+       "D_identity": 0.629,
+       "D_best": 0.392,
+       "nn_a": 0.446,
+       "nn_b": 0.463
+      },
+      {
+       "a": "K",
+       "b": "W",
+       "transform": "mirror+rot300",
+       "words": "mirrored, then rotated 300 deg ccw",
+       "ratio": 0.59,
+       "D_identity": 0.571,
+       "D_best": 0.337,
+       "nn_a": 0.41,
+       "nn_b": 0.559
+      },
+      {
+       "a": "M",
+       "b": "W",
+       "transform": "rot190",
+       "words": "rotated 190 deg ccw",
+       "ratio": 0.689,
+       "D_identity": 0.559,
+       "D_best": 0.385,
+       "nn_a": 0.41,
+       "nn_b": 0.571
+      }
+     ],
+     "expected_found": {
+      "M-W": true,
+      "N-Z": false
+     }
+    },
+    "latin_lower_LiberationSans-Regular": {
+     "n_pairs": 325,
+     "n_twins": 11,
+     "abs_thr": 0.5607470273971558,
+     "search_inflation_median_ratio": 0.8768425208365727,
+     "twins": [
+      {
+       "a": "b",
+       "b": "d",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.502,
+       "D_identity": 0.188,
+       "D_best": 0.094,
+       "nn_a": 0.229,
+       "nn_b": 0.326
+      },
+      {
+       "a": "b",
+       "b": "p",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.191,
+       "D_identity": 0.229,
+       "D_best": 0.044,
+       "nn_a": 0.188,
+       "nn_b": 0.085
+      },
+      {
+       "a": "b",
+       "b": "q",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.184,
+       "D_identity": 0.254,
+       "D_best": 0.047,
+       "nn_a": 0.188,
+       "nn_b": 0.085
+      },
+      {
+       "a": "c",
+       "b": "m",
+       "transform": "rot250",
+       "words": "rotated 250 deg ccw",
+       "ratio": 0.552,
+       "D_identity": 0.651,
+       "D_best": 0.36,
+       "nn_a": 0.407,
+       "nn_b": 0.716
+      },
+      {
+       "a": "e",
+       "b": "o",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.0,
+       "D_identity": 0.267,
+       "D_best": 0.0,
+       "nn_a": 1.713,
+       "nn_b": 1.736
+      },
+      {
+       "a": "i",
+       "b": "j",
+       "transform": "mirror+rot355",
+       "words": "mirrored, then rotated 355 deg ccw",
+       "ratio": 0.597,
+       "D_identity": 0.264,
+       "D_best": 0.157,
+       "nn_a": 0.432,
+       "nn_b": 0.635
+      },
+      {
+       "a": "m",
+       "b": "s",
+       "transform": "rot260",
+       "words": "rotated 260 deg ccw",
+       "ratio": 0.495,
+       "D_identity": 0.914,
+       "D_best": 0.453,
+       "nn_a": 0.651,
+       "nn_b": 0.499
+      },
+      {
+       "a": "m",
+       "b": "z",
+       "transform": "mirror+rot265",
+       "words": "mirrored, then rotated 265 deg ccw",
+       "ratio": 0.517,
+       "D_identity": 0.827,
+       "D_best": 0.427,
+       "nn_a": 0.651,
+       "nn_b": 0.465
+      },
+      {
+       "a": "n",
+       "b": "u",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.385,
+       "D_identity": 0.214,
+       "D_best": 0.082,
+       "nn_a": 0.407,
+       "nn_b": 0.419
+      },
+      {
+       "a": "p",
+       "b": "q",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.44,
+       "D_identity": 0.085,
+       "D_best": 0.038,
+       "nn_a": 0.229,
+       "nn_b": 0.254
+      },
+      {
+       "a": "s",
+       "b": "z",
+       "transform": "rot155",
+       "words": "rotated 155 deg ccw",
+       "ratio": 0.672,
+       "D_identity": 0.613,
+       "D_best": 0.412,
+       "nn_a": 0.499,
+       "nn_b": 0.465
+      }
+     ],
+     "expected_found": {
+      "b-d": true,
+      "b-p": true,
+      "b-q": true,
+      "d-p": false,
+      "d-q": false,
+      "p-q": true,
+      "n-u": true
+     }
+    },
+    "latin_upper_LiberationSans-Regular": {
+     "n_pairs": 325,
+     "n_twins": 7,
+     "abs_thr": 0.5628052353858948,
+     "search_inflation_median_ratio": 0.854400694066486,
+     "twins": [
+      {
+       "a": "A",
+       "b": "V",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.52,
+       "D_identity": 0.615,
+       "D_best": 0.32,
+       "nn_a": 0.448,
+       "nn_b": 0.413
+      },
+      {
+       "a": "H",
+       "b": "M",
+       "transform": "mirror+rot195",
+       "words": "mirrored, then rotated 195 deg ccw",
+       "ratio": 0.611,
+       "D_identity": 0.82,
+       "D_best": 0.501,
+       "nn_a": 0.552,
+       "nn_b": 0.563
+      },
+      {
+       "a": "H",
+       "b": "N",
+       "transform": "rot190",
+       "words": "rotated 190 deg ccw",
+       "ratio": 0.697,
+       "D_identity": 0.682,
+       "D_best": 0.475,
+       "nn_a": 0.552,
+       "nn_b": 0.609
+      },
+      {
+       "a": "J",
+       "b": "L",
+       "transform": "mirror+rot5",
+       "words": "mirrored, then rotated 5 deg ccw",
+       "ratio": 0.388,
+       "D_identity": 0.83,
+       "D_best": 0.322,
+       "nn_a": 0.568,
+       "nn_b": 0.555
+      },
+      {
+       "a": "K",
+       "b": "W",
+       "transform": "mirror+rot95",
+       "words": "mirrored, then rotated 95 deg ccw",
+       "ratio": 0.601,
+       "D_identity": 0.553,
+       "D_best": 0.332,
+       "nn_a": 0.453,
+       "nn_b": 0.5
+      },
+      {
+       "a": "M",
+       "b": "W",
+       "transform": "mirror+rot340",
+       "words": "mirrored, then rotated 340 deg ccw",
+       "ratio": 0.56,
+       "D_identity": 0.711,
+       "D_best": 0.398,
+       "nn_a": 0.563,
+       "nn_b": 0.5
+      },
+      {
+       "a": "P",
+       "b": "Q",
+       "transform": "rot55",
+       "words": "rotated 55 deg ccw",
+       "ratio": 0.679,
+       "D_identity": 0.593,
+       "D_best": 0.403,
+       "nn_a": 0.564,
+       "nn_b": 0.409
+      }
+     ],
+     "expected_found": {
+      "M-W": true,
+      "N-Z": false
+     }
+    },
+    "latin_lower_DroidSans": {
+     "n_pairs": 325,
+     "n_twins": 6,
+     "abs_thr": 0.5619421601295471,
+     "search_inflation_median_ratio": 0.8383871786010324,
+     "twins": [
+      {
+       "a": "a",
+       "b": "m",
+       "transform": "rot90",
+       "words": "rotated 90 deg ccw",
+       "ratio": 0.482,
+       "D_identity": 0.699,
+       "D_best": 0.337,
+       "nn_a": 0.38,
+       "nn_b": 0.442
+      },
+      {
+       "a": "a",
+       "b": "w",
+       "transform": "mirror+rot85",
+       "words": "mirrored, then rotated 85 deg ccw",
+       "ratio": 0.477,
+       "D_identity": 0.557,
+       "D_best": 0.265,
+       "nn_a": 0.38,
+       "nn_b": 0.442
+      },
+      {
+       "a": "b",
+       "b": "d",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.284,
+       "D_identity": 0.146,
+       "D_best": 0.042,
+       "nn_a": 0.356,
+       "nn_b": 0.385
+      },
+      {
+       "a": "d",
+       "b": "p",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.303,
+       "D_identity": 0.385,
+       "D_best": 0.117,
+       "nn_a": 0.146,
+       "nn_b": 0.356
+      },
+      {
+       "a": "n",
+       "b": "u",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.226,
+       "D_identity": 0.164,
+       "D_best": 0.037,
+       "nn_a": 0.436,
+       "nn_b": 0.394
+      },
+      {
+       "a": "s",
+       "b": "z",
+       "transform": "mirror+rot20",
+       "words": "mirrored, then rotated 20 deg ccw",
+       "ratio": 0.519,
+       "D_identity": 0.683,
+       "D_best": 0.355,
+       "nn_a": 0.518,
+       "nn_b": 0.483
+      }
+     ],
+     "expected_found": {
+      "b-d": true,
+      "b-p": false,
+      "b-q": false,
+      "d-p": true,
+      "d-q": false,
+      "p-q": false,
+      "n-u": true
+     }
+    },
+    "latin_upper_DroidSans": {
+     "n_pairs": 325,
+     "n_twins": 3,
+     "abs_thr": 0.5933371186256409,
+     "search_inflation_median_ratio": 0.8336749467194502,
+     "twins": [
+      {
+       "a": "B",
+       "b": "O",
+       "transform": "rot170",
+       "words": "rotated 170 deg ccw",
+       "ratio": 0.61,
+       "D_identity": 0.956,
+       "D_best": 0.582,
+       "nn_a": 0.593,
+       "nn_b": 0.632
+      },
+      {
+       "a": "J",
+       "b": "L",
+       "transform": "mirror+rot15",
+       "words": "mirrored, then rotated 15 deg ccw",
+       "ratio": 0.409,
+       "D_identity": 0.683,
+       "D_best": 0.279,
+       "nn_a": 0.552,
+       "nn_b": 0.567
+      },
+      {
+       "a": "S",
+       "b": "Z",
+       "transform": "mirror+rot10",
+       "words": "mirrored, then rotated 10 deg ccw",
+       "ratio": 0.426,
+       "D_identity": 0.571,
+       "D_best": 0.243,
+       "nn_a": 0.434,
+       "nn_b": 0.457
+      }
+     ],
+     "expected_found": {
+      "M-W": false,
+      "N-Z": false
+     }
+    },
+    "latin_lower_STIXTwoText-Regular": {
+     "n_pairs": 325,
+     "n_twins": 6,
+     "abs_thr": 0.5790318250656128,
+     "search_inflation_median_ratio": 0.8670017601471236,
+     "twins": [
+      {
+       "a": "b",
+       "b": "d",
+       "transform": "mirror+rot10",
+       "words": "mirrored, then rotated 10 deg ccw",
+       "ratio": 0.62,
+       "D_identity": 0.3,
+       "D_best": 0.186,
+       "nn_a": 0.296,
+       "nn_b": 0.267
+      },
+      {
+       "a": "b",
+       "b": "q",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.436,
+       "D_identity": 0.296,
+       "D_best": 0.129,
+       "nn_a": 0.3,
+       "nn_b": 0.267
+      },
+      {
+       "a": "d",
+       "b": "p",
+       "transform": "rot175",
+       "words": "rotated 175 deg ccw",
+       "ratio": 0.356,
+       "D_identity": 0.386,
+       "D_best": 0.137,
+       "nn_a": 0.267,
+       "nn_b": 0.282
+      },
+      {
+       "a": "d",
+       "b": "q",
+       "transform": "mirror+rot185",
+       "words": "mirrored, then rotated 185 deg ccw",
+       "ratio": 0.477,
+       "D_identity": 0.267,
+       "D_best": 0.127,
+       "nn_a": 0.3,
+       "nn_b": 0.282
+      },
+      {
+       "a": "p",
+       "b": "q",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.646,
+       "D_identity": 0.282,
+       "D_best": 0.182,
+       "nn_a": 0.386,
+       "nn_b": 0.267
+      },
+      {
+       "a": "s",
+       "b": "z",
+       "transform": "mirror+rot355",
+       "words": "mirrored, then rotated 355 deg ccw",
+       "ratio": 0.597,
+       "D_identity": 0.551,
+       "D_best": 0.329,
+       "nn_a": 0.526,
+       "nn_b": 0.488
+      }
+     ],
+     "expected_found": {
+      "b-d": true,
+      "b-p": false,
+      "b-q": true,
+      "d-p": true,
+      "d-q": true,
+      "p-q": true,
+      "n-u": false
+     }
+    },
+    "latin_upper_STIXTwoText-Regular": {
+     "n_pairs": 325,
+     "n_twins": 7,
+     "abs_thr": 0.5939474105834961,
+     "search_inflation_median_ratio": 0.854518434209569,
+     "twins": [
+      {
+       "a": "A",
+       "b": "V",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.516,
+       "D_identity": 0.71,
+       "D_best": 0.367,
+       "nn_a": 0.528,
+       "nn_b": 0.5
+      },
+      {
+       "a": "D",
+       "b": "Q",
+       "transform": "mirror+rot345",
+       "words": "mirrored, then rotated 345 deg ccw",
+       "ratio": 0.521,
+       "D_identity": 0.72,
+       "D_best": 0.375,
+       "nn_a": 0.388,
+       "nn_b": 0.603
+      },
+      {
+       "a": "G",
+       "b": "N",
+       "transform": "mirror+rot175",
+       "words": "mirrored, then rotated 175 deg ccw",
+       "ratio": 0.626,
+       "D_identity": 0.601,
+       "D_best": 0.377,
+       "nn_a": 0.434,
+       "nn_b": 0.456
+      },
+      {
+       "a": "K",
+       "b": "W",
+       "transform": "mirror+rot70",
+       "words": "mirrored, then rotated 70 deg ccw",
+       "ratio": 0.637,
+       "D_identity": 0.534,
+       "D_best": 0.34,
+       "nn_a": 0.462,
+       "nn_b": 0.629
+      },
+      {
+       "a": "O",
+       "b": "Q",
+       "transform": "mirror+rot355",
+       "words": "mirrored, then rotated 355 deg ccw",
+       "ratio": 0.567,
+       "D_identity": 0.806,
+       "D_best": 0.457,
+       "nn_a": 0.492,
+       "nn_b": 0.603
+      },
+      {
+       "a": "Q",
+       "b": "S",
+       "transform": "rot145",
+       "words": "rotated 145 deg ccw",
+       "ratio": 0.556,
+       "D_identity": 0.852,
+       "D_best": 0.474,
+       "nn_a": 0.603,
+       "nn_b": 0.476
+      },
+      {
+       "a": "T",
+       "b": "U",
+       "transform": "mirror+rot235",
+       "words": "mirrored, then rotated 235 deg ccw",
+       "ratio": 0.679,
+       "D_identity": 0.652,
+       "D_best": 0.443,
+       "nn_a": 0.548,
+       "nn_b": 0.456
+      }
+     ],
+     "expected_found": {
+      "M-W": false,
+      "N-Z": false
+     }
+    },
+    "gothic_lower_UnifrakturMaguntia": {
+     "n_pairs": 351,
+     "n_twins": 3,
+     "abs_thr": 0.44856366515159607,
+     "search_inflation_median_ratio": 0.8769575765150313,
+     "twins": [
+      {
+       "a": "a",
+       "b": "o",
+       "transform": "mirror+rot10",
+       "words": "mirrored, then rotated 10 deg ccw",
+       "ratio": 0.594,
+       "D_identity": 0.51,
+       "D_best": 0.303,
+       "nn_a": 0.383,
+       "nn_b": 0.347
+      },
+      {
+       "a": "b",
+       "b": "q",
+       "transform": "rot185",
+       "words": "rotated 185 deg ccw",
+       "ratio": 0.674,
+       "D_identity": 0.215,
+       "D_best": 0.145,
+       "nn_a": 0.249,
+       "nn_b": 0.348
+      },
+      {
+       "a": "n",
+       "b": "u",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.683,
+       "D_identity": 0.063,
+       "D_best": 0.043,
+       "nn_a": 0.503,
+       "nn_b": 0.491
+      }
+     ],
+     "expected_found": {
+      "b-d": false,
+      "b-p": false,
+      "b-q": true,
+      "d-p": false,
+      "d-q": false,
+      "p-q": false,
+      "n-u": true
+     }
+    },
+    "gothic_upper_UnifrakturMaguntia": {
+     "n_pairs": 325,
+     "n_twins": 4,
+     "abs_thr": 0.4131380021572113,
+     "search_inflation_median_ratio": 0.7867595331127417,
+     "twins": [
+      {
+       "a": "C",
+       "b": "O",
+       "transform": "mirror+rot310",
+       "words": "mirrored, then rotated 310 deg ccw",
+       "ratio": 0.648,
+       "D_identity": 0.462,
+       "D_best": 0.3,
+       "nn_a": 0.332,
+       "nn_b": 0.367
+      },
+      {
+       "a": "C",
+       "b": "P",
+       "transform": "mirror+rot25",
+       "words": "mirrored, then rotated 25 deg ccw",
+       "ratio": 0.573,
+       "D_identity": 0.486,
+       "D_best": 0.279,
+       "nn_a": 0.332,
+       "nn_b": 0.347
+      },
+      {
+       "a": "D",
+       "b": "S",
+       "transform": "rot170",
+       "words": "rotated 170 deg ccw",
+       "ratio": 0.564,
+       "D_identity": 0.507,
+       "D_best": 0.286,
+       "nn_a": 0.391,
+       "nn_b": 0.422
+      },
+      {
+       "a": "F",
+       "b": "Y",
+       "transform": "mirror+rot25",
+       "words": "mirrored, then rotated 25 deg ccw",
+       "ratio": 0.634,
+       "D_identity": 0.379,
+       "D_best": 0.24,
+       "nn_a": 0.319,
+       "nn_b": 0.381
+      }
+     ],
+     "expected_found": {
+      "M-W": false,
+      "N-Z": false
+     }
+    },
+    "gothic_lower_Texturina": {
+     "n_pairs": 325,
+     "n_twins": 11,
+     "abs_thr": 0.5355280637741089,
+     "search_inflation_median_ratio": 0.8138972410271209,
+     "twins": [
+      {
+       "a": "a",
+       "b": "e",
+       "transform": "rot330",
+       "words": "rotated 330 deg ccw",
+       "ratio": 0.661,
+       "D_identity": 0.453,
+       "D_best": 0.299,
+       "nn_a": 0.72,
+       "nn_b": 0.362
+      },
+      {
+       "a": "b",
+       "b": "d",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.426,
+       "D_identity": 0.309,
+       "D_best": 0.132,
+       "nn_a": 0.428,
+       "nn_b": 0.318
+      },
+      {
+       "a": "b",
+       "b": "q",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.655,
+       "D_identity": 0.428,
+       "D_best": 0.28,
+       "nn_a": 0.309,
+       "nn_b": 0.318
+      },
+      {
+       "a": "c",
+       "b": "w",
+       "transform": "rot100",
+       "words": "rotated 100 deg ccw",
+       "ratio": 0.452,
+       "D_identity": 0.722,
+       "D_best": 0.326,
+       "nn_a": 0.362,
+       "nn_b": 0.532
+      },
+      {
+       "a": "d",
+       "b": "p",
+       "transform": "rot170",
+       "words": "rotated 170 deg ccw",
+       "ratio": 0.601,
+       "D_identity": 0.486,
+       "D_best": 0.292,
+       "nn_a": 0.309,
+       "nn_b": 0.351
+      },
+      {
+       "a": "o",
+       "b": "s",
+       "transform": "mirror+rot345",
+       "words": "mirrored, then rotated 345 deg ccw",
+       "ratio": 0.527,
+       "D_identity": 0.936,
+       "D_best": 0.493,
+       "nn_a": 0.618,
+       "nn_b": 0.542
+      },
+      {
+       "a": "p",
+       "b": "q",
+       "transform": "mirror+rot355",
+       "words": "mirrored, then rotated 355 deg ccw",
+       "ratio": 0.56,
+       "D_identity": 0.351,
+       "D_best": 0.196,
+       "nn_a": 0.451,
+       "nn_b": 0.318
+      },
+      {
+       "a": "s",
+       "b": "w",
+       "transform": "rot90",
+       "words": "rotated 90 deg ccw",
+       "ratio": 0.625,
+       "D_identity": 0.768,
+       "D_best": 0.48,
+       "nn_a": 0.542,
+       "nn_b": 0.532
+      },
+      {
+       "a": "s",
+       "b": "z",
+       "transform": "mirror+rot15",
+       "words": "mirrored, then rotated 15 deg ccw",
+       "ratio": 0.425,
+       "D_identity": 0.912,
+       "D_best": 0.387,
+       "nn_a": 0.542,
+       "nn_b": 0.479
+      },
+      {
+       "a": "w",
+       "b": "y",
+       "transform": "rot80",
+       "words": "rotated 80 deg ccw",
+       "ratio": 0.394,
+       "D_identity": 0.624,
+       "D_best": 0.246,
+       "nn_a": 0.532,
+       "nn_b": 0.409
+      },
+      {
+       "a": "x",
+       "b": "z",
+       "transform": "rot200",
+       "words": "rotated 200 deg ccw",
+       "ratio": 0.599,
+       "D_identity": 0.606,
+       "D_best": 0.363,
+       "nn_a": 0.448,
+       "nn_b": 0.479
+      }
+     ],
+     "expected_found": {
+      "b-d": true,
+      "b-p": false,
+      "b-q": true,
+      "d-p": true,
+      "d-q": false,
+      "p-q": true,
+      "n-u": false
+     }
+    },
+    "gothic_upper_Texturina": {
+     "n_pairs": 325,
+     "n_twins": 5,
+     "abs_thr": 0.5311724543571472,
+     "search_inflation_median_ratio": 0.8414827995016408,
+     "twins": [
+      {
+       "a": "D",
+       "b": "Q",
+       "transform": "mirror+rot340",
+       "words": "mirrored, then rotated 340 deg ccw",
+       "ratio": 0.572,
+       "D_identity": 0.81,
+       "D_best": 0.463,
+       "nn_a": 0.488,
+       "nn_b": 0.487
+      },
+      {
+       "a": "F",
+       "b": "L",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.6,
+       "D_identity": 0.348,
+       "D_best": 0.209,
+       "nn_a": 0.214,
+       "nn_b": 0.309
+      },
+      {
+       "a": "G",
+       "b": "U",
+       "transform": "rot170",
+       "words": "rotated 170 deg ccw",
+       "ratio": 0.658,
+       "D_identity": 0.489,
+       "D_best": 0.322,
+       "nn_a": 0.367,
+       "nn_b": 0.424
+      },
+      {
+       "a": "K",
+       "b": "W",
+       "transform": "rot290",
+       "words": "rotated 290 deg ccw",
+       "ratio": 0.655,
+       "D_identity": 0.507,
+       "D_best": 0.332,
+       "nn_a": 0.345,
+       "nn_b": 0.447
+      },
+      {
+       "a": "S",
+       "b": "Z",
+       "transform": "mirror+rot185",
+       "words": "mirrored, then rotated 185 deg ccw",
+       "ratio": 0.323,
+       "D_identity": 0.774,
+       "D_best": 0.25,
+       "nn_a": 0.498,
+       "nn_b": 0.478
+      }
+     ],
+     "expected_found": {
+      "M-W": false,
+      "N-Z": false
+     }
+    },
+    "gothic_lower_Grenze Gotisch": {
+     "n_pairs": 351,
+     "n_twins": 10,
+     "abs_thr": 0.44408103823661804,
+     "search_inflation_median_ratio": 0.8455553868128407,
+     "twins": [
+      {
+       "a": "b",
+       "b": "d",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.526,
+       "D_identity": 0.279,
+       "D_best": 0.147,
+       "nn_a": 0.305,
+       "nn_b": 0.251
+      },
+      {
+       "a": "b",
+       "b": "p",
+       "transform": "mirror+rot190",
+       "words": "mirrored, then rotated 190 deg ccw",
+       "ratio": 0.484,
+       "D_identity": 0.363,
+       "D_best": 0.176,
+       "nn_a": 0.279,
+       "nn_b": 0.249
+      },
+      {
+       "a": "b",
+       "b": "q",
+       "transform": "rot185",
+       "words": "rotated 185 deg ccw",
+       "ratio": 0.289,
+       "D_identity": 0.305,
+       "D_best": 0.088,
+       "nn_a": 0.279,
+       "nn_b": 0.249
+      },
+      {
+       "a": "d",
+       "b": "p",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.306,
+       "D_identity": 0.251,
+       "D_best": 0.077,
+       "nn_a": 0.257,
+       "nn_b": 0.249
+      },
+      {
+       "a": "d",
+       "b": "q",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.56,
+       "D_identity": 0.257,
+       "D_best": 0.144,
+       "nn_a": 0.251,
+       "nn_b": 0.249
+      },
+      {
+       "a": "k",
+       "b": "y",
+       "transform": "rot165",
+       "words": "rotated 165 deg ccw",
+       "ratio": 0.627,
+       "D_identity": 0.318,
+       "D_best": 0.199,
+       "nn_a": 0.303,
+       "nn_b": 0.328
+      },
+      {
+       "a": "n",
+       "b": "u",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.271,
+       "D_identity": 0.145,
+       "D_best": 0.039,
+       "nn_a": 0.419,
+       "nn_b": 0.296
+      },
+      {
+       "a": "p",
+       "b": "q",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.609,
+       "D_identity": 0.249,
+       "D_best": 0.152,
+       "nn_a": 0.251,
+       "nn_b": 0.257
+      },
+      {
+       "a": "r",
+       "b": "y",
+       "transform": "mirror+rot350",
+       "words": "mirrored, then rotated 350 deg ccw",
+       "ratio": 0.634,
+       "D_identity": 0.328,
+       "D_best": 0.208,
+       "nn_a": 0.262,
+       "nn_b": 0.318
+      },
+      {
+       "a": "s",
+       "b": "z",
+       "transform": "mirror+rot10",
+       "words": "mirrored, then rotated 10 deg ccw",
+       "ratio": 0.641,
+       "D_identity": 0.236,
+       "D_best": 0.151,
+       "nn_a": 0.362,
+       "nn_b": 0.375
+      }
+     ],
+     "expected_found": {
+      "b-d": true,
+      "b-p": true,
+      "b-q": true,
+      "d-p": true,
+      "d-q": true,
+      "p-q": true,
+      "n-u": true
+     }
+    },
+    "gothic_upper_Grenze Gotisch": {
+     "n_pairs": 325,
+     "n_twins": 4,
+     "abs_thr": 0.4619860351085663,
+     "search_inflation_median_ratio": 0.8235760671718436,
+     "twins": [
+      {
+       "a": "H",
+       "b": "U",
+       "transform": "mirror+rot185",
+       "words": "mirrored, then rotated 185 deg ccw",
+       "ratio": 0.462,
+       "D_identity": 0.577,
+       "D_best": 0.267,
+       "nn_a": 0.443,
+       "nn_b": 0.305
+      },
+      {
+       "a": "H",
+       "b": "W",
+       "transform": "rot105",
+       "words": "rotated 105 deg ccw",
+       "ratio": 0.65,
+       "D_identity": 0.568,
+       "D_best": 0.369,
+       "nn_a": 0.443,
+       "nn_b": 0.82
+      },
+      {
+       "a": "M",
+       "b": "N",
+       "transform": "mirror+rot95",
+       "words": "mirrored, then rotated 95 deg ccw",
+       "ratio": 0.455,
+       "D_identity": 0.546,
+       "D_best": 0.248,
+       "nn_a": 0.508,
+       "nn_b": 0.305
+      },
+      {
+       "a": "V",
+       "b": "W",
+       "transform": "mirror+rot115",
+       "words": "mirrored, then rotated 115 deg ccw",
+       "ratio": 0.495,
+       "D_identity": 0.82,
+       "D_best": 0.406,
+       "nn_a": 0.431,
+       "nn_b": 0.568
+      }
+     ],
+     "expected_found": {
+      "M-W": false,
+      "N-Z": false
+     }
+    }
+   }
+  }
+ },
+ "G2": {
+  "clean": {
+   "recovery": 0.08695652173913043,
+   "n": 23,
+   "gate_pass": false,
+   "per_glyph": {
+    "a": {
+     "applied": {
+      "mirror": 0,
+      "angle": 219
+     },
+     "found": {
+      "mirror": 0,
+      "angle": 220
+     },
+     "twin": false,
+     "ratio": 0.815,
+     "pass_ratio": false,
+     "pass_nn": false,
+     "pass_abs": false,
+     "recovered": false
+    },
+    "d": {
+     "applied": {
+      "mirror": 0,
+      "angle": 258
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 205
+     },
+     "twin": true,
+     "ratio": 0.404,
+     "pass_ratio": true,
+     "pass_nn": true,
+     "pass_abs": true,
+     "recovered": false
+    },
+    "e": {
+     "applied": {
+      "mirror": 1,
+      "angle": 192
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 180
+     },
+     "twin": false,
+     "ratio": 0.845,
+     "pass_ratio": false,
+     "pass_nn": true,
+     "pass_abs": true,
+     "recovered": false
+    },
+    "f": {
+     "applied": {
+      "mirror": 0,
+      "angle": 188
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 110
+     },
+     "twin": false,
+     "ratio": 0.881,
+     "pass_ratio": false,
+     "pass_nn": false,
+     "pass_abs": false,
+     "recovered": false
+    },
+    "g": {
+     "applied": {
+      "mirror": 0,
+      "angle": 118
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 90
+     },
+     "twin": true,
+     "ratio": 0.412,
+     "pass_ratio": true,
+     "pass_nn": true,
+     "pass_abs": true,
+     "recovered": false
+    },
+    "h": {
+     "applied": {
+      "mirror": 1,
+      "angle": 180
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 215
+     },
+     "twin": false,
+     "ratio": 0.783,
+     "pass_ratio": false,
+     "pass_nn": false,
+     "pass_abs": false,
+     "recovered": false
+    },
+    "i": {
+     "applied": {
+      "mirror": 1,
+      "angle": 267
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 255
+     },
+     "twin": true,
+     "ratio": 0.543,
+     "pass_ratio": true,
+     "pass_nn": true,
+     "pass_abs": true,
+     "recovered": false
+    },
+    "k": {
+     "applied": {
+      "mirror": 1,
+      "angle": 82
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 30
+     },
+     "twin": false,
+     "ratio": 0.793,
+     "pass_ratio": false,
+     "pass_nn": false,
+     "pass_abs": false,
+     "recovered": false
+    },
+    "l": {
+     "applied": {
+      "mirror": 1,
+      "angle": 160
+     },
+     "found": {
+      "mirror": 0,
+      "angle": 25
+     },
+     "twin": false,
+     "ratio": 0.794,
+     "pass_ratio": false,
+     "pass_nn": false,
+     "pass_abs": false,
+     "recovered": false
+    },
+    "m": {
+     "applied": {
+      "mirror": 1,
+      "angle": 306
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 315
+     },
+     "twin": false,
+     "ratio": 0.95,
+     "pass_ratio": false,
+     "pass_nn": false,
+     "pass_abs": false,
+     "recovered": false
+    },
+    "n": {
+     "applied": {
+      "mirror": 0,
+      "angle": 146
+     },
+     "found": {
+      "mirror": 0,
+      "angle": 170
+     },
+     "twin": true,
+     "ratio": 0.692,
+     "pass_ratio": true,
+     "pass_nn": true,
+     "pass_abs": true,
+     "recovered": false
+    },
+    "o": {
+     "applied": {
+      "mirror": 0,
+      "angle": 202
+     },
+     "found": {
+      "mirror": 0,
+      "angle": 75
+     },
+     "twin": false,
+     "ratio": 0.792,
+     "pass_ratio": false,
+     "pass_nn": true,
+     "pass_abs": true,
+     "recovered": false
+    },
+    "p": {
+     "applied": {
+      "mirror": 1,
+      "angle": 144
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 5
+     },
+     "twin": false,
+     "ratio": 0.814,
+     "pass_ratio": false,
+     "pass_nn": false,
+     "pass_abs": false,
+     "recovered": false
+    },
+    "q": {
+     "applied": {
+      "mirror": 1,
+      "angle": 225
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 225
+     },
+     "twin": false,
+     "ratio": 0.604,
+     "pass_ratio": true,
+     "pass_nn": false,
+     "pass_abs": true,
+     "recovered": false
+    },
+    "r": {
+     "applied": {
+      "mirror": 0,
+      "angle": 280
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 240
+     },
+     "twin": false,
+     "ratio": 0.521,
+     "pass_ratio": true,
+     "pass_nn": false,
+     "pass_abs": false,
+     "recovered": false
+    },
+    "s": {
+     "applied": {
+      "mirror": 0,
+      "angle": 66
+     },
+     "found": {
+      "mirror": 0,
+      "angle": 60
+     },
+     "twin": false,
+     "ratio": 0.47,
+     "pass_ratio": true,
+     "pass_nn": false,
+     "pass_abs": true,
+     "recovered": false
+    },
+    "t": {
+     "applied": {
+      "mirror": 0,
+      "angle": 142
+     },
+     "found": {
+      "mirror": 0,
+      "angle": 135
+     },
+     "twin": true,
+     "ratio": 0.574,
+     "pass_ratio": true,
+     "pass_nn": true,
+     "pass_abs": true,
+     "recovered": true
+    },
+    "y": {
+     "applied": {
+      "mirror": 1,
+      "angle": 78
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 65
+     },
+     "twin": true,
+     "ratio": 0.334,
+     "pass_ratio": true,
+     "pass_nn": true,
+     "pass_abs": true,
+     "recovered": false
+    },
+    "lig_ch": {
+     "applied": {
+      "mirror": 1,
+      "angle": 239
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 245
+     },
+     "twin": true,
+     "ratio": 0.155,
+     "pass_ratio": true,
+     "pass_nn": true,
+     "pass_abs": true,
+     "recovered": true
+    },
+    "lig_sh": {
+     "applied": {
+      "mirror": 1,
+      "angle": 100
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 90
+     },
+     "twin": false,
+     "ratio": 0.855,
+     "pass_ratio": false,
+     "pass_nn": true,
+     "pass_abs": true,
+     "recovered": false
+    },
+    "lig_cth": {
+     "applied": {
+      "mirror": 1,
+      "angle": 186
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 170
+     },
+     "twin": false,
+     "ratio": 0.853,
+     "pass_ratio": false,
+     "pass_nn": false,
+     "pass_abs": false,
+     "recovered": false
+    },
+    "lig_ckh": {
+     "applied": {
+      "mirror": 0,
+      "angle": 229
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 90
+     },
+     "twin": false,
+     "ratio": 0.874,
+     "pass_ratio": false,
+     "pass_nn": false,
+     "pass_abs": true,
+     "recovered": false
+    },
+    "lig_cph": {
+     "applied": {
+      "mirror": 1,
+      "angle": 137
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 205
+     },
+     "twin": false,
+     "ratio": 0.746,
+     "pass_ratio": false,
+     "pass_nn": true,
+     "pass_abs": true,
+     "recovered": false
+    }
+   }
+  },
+  "fast_hand": {
+   "recovery": 0.08695652173913043,
+   "n": 23,
+   "gate_pass": false,
+   "per_glyph": {
+    "a": {
+     "applied": {
+      "mirror": 0,
+      "angle": 219
+     },
+     "found": {
+      "mirror": 0,
+      "angle": 210
+     },
+     "twin": false,
+     "ratio": 0.888,
+     "pass_ratio": false,
+     "pass_nn": false,
+     "pass_abs": false,
+     "recovered": false
+    },
+    "d": {
+     "applied": {
+      "mirror": 0,
+      "angle": 258
+     },
+     "found": {
+      "mirror": 0,
+      "angle": 265
+     },
+     "twin": true,
+     "ratio": 0.402,
+     "pass_ratio": true,
+     "pass_nn": true,
+     "pass_abs": true,
+     "recovered": true
+    },
+    "e": {
+     "applied": {
+      "mirror": 1,
+      "angle": 192
+     },
+     "found": {
+      "mirror": 0,
+      "angle": 180
+     },
+     "twin": false,
+     "ratio": 1.0,
+     "pass_ratio": false,
+     "pass_nn": false,
+     "pass_abs": true,
+     "recovered": false
+    },
+    "f": {
+     "applied": {
+      "mirror": 0,
+      "angle": 188
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 130
+     },
+     "twin": false,
+     "ratio": 0.975,
+     "pass_ratio": false,
+     "pass_nn": false,
+     "pass_abs": false,
+     "recovered": false
+    },
+    "g": {
+     "applied": {
+      "mirror": 0,
+      "angle": 118
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 95
+     },
+     "twin": false,
+     "ratio": 0.486,
+     "pass_ratio": true,
+     "pass_nn": false,
+     "pass_abs": true,
+     "recovered": false
+    },
+    "h": {
+     "applied": {
+      "mirror": 1,
+      "angle": 180
+     },
+     "found": {
+      "mirror": 0,
+      "angle": 125
+     },
+     "twin": false,
+     "ratio": 0.769,
+     "pass_ratio": false,
+     "pass_nn": false,
+     "pass_abs": false,
+     "recovered": false
+    },
+    "i": {
+     "applied": {
+      "mirror": 1,
+      "angle": 267
+     },
+     "found": {
+      "mirror": 0,
+      "angle": 300
+     },
+     "twin": false,
+     "ratio": 0.915,
+     "pass_ratio": false,
+     "pass_nn": false,
+     "pass_abs": false,
+     "recovered": false
+    },
+    "k": {
+     "applied": {
+      "mirror": 1,
+      "angle": 82
+     },
+     "found": {
+      "mirror": 0,
+      "angle": 200
+     },
+     "twin": false,
+     "ratio": 0.914,
+     "pass_ratio": false,
+     "pass_nn": false,
+     "pass_abs": false,
+     "recovered": false
+    },
+    "l": {
+     "applied": {
+      "mirror": 1,
+      "angle": 160
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 150
+     },
+     "twin": false,
+     "ratio": 0.928,
+     "pass_ratio": false,
+     "pass_nn": false,
+     "pass_abs": false,
+     "recovered": false
+    },
+    "m": {
+     "applied": {
+      "mirror": 1,
+      "angle": 306
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 175
+     },
+     "twin": false,
+     "ratio": 0.949,
+     "pass_ratio": false,
+     "pass_nn": false,
+     "pass_abs": false,
+     "recovered": false
+    },
+    "n": {
+     "applied": {
+      "mirror": 0,
+      "angle": 146
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 180
+     },
+     "twin": false,
+     "ratio": 0.91,
+     "pass_ratio": false,
+     "pass_nn": false,
+     "pass_abs": false,
+     "recovered": false
+    },
+    "o": {
+     "applied": {
+      "mirror": 0,
+      "angle": 202
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 320
+     },
+     "twin": false,
+     "ratio": 0.881,
+     "pass_ratio": false,
+     "pass_nn": false,
+     "pass_abs": false,
+     "recovered": false
+    },
+    "p": {
+     "applied": {
+      "mirror": 1,
+      "angle": 144
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 5
+     },
+     "twin": false,
+     "ratio": 0.823,
+     "pass_ratio": false,
+     "pass_nn": true,
+     "pass_abs": true,
+     "recovered": false
+    },
+    "q": {
+     "applied": {
+      "mirror": 1,
+      "angle": 225
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 225
+     },
+     "twin": false,
+     "ratio": 0.657,
+     "pass_ratio": true,
+     "pass_nn": false,
+     "pass_abs": true,
+     "recovered": false
+    },
+    "r": {
+     "applied": {
+      "mirror": 0,
+      "angle": 280
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 245
+     },
+     "twin": false,
+     "ratio": 0.597,
+     "pass_ratio": true,
+     "pass_nn": false,
+     "pass_abs": false,
+     "recovered": false
+    },
+    "s": {
+     "applied": {
+      "mirror": 0,
+      "angle": 66
+     },
+     "found": {
+      "mirror": 0,
+      "angle": 60
+     },
+     "twin": false,
+     "ratio": 0.393,
+     "pass_ratio": true,
+     "pass_nn": false,
+     "pass_abs": true,
+     "recovered": false
+    },
+    "t": {
+     "applied": {
+      "mirror": 0,
+      "angle": 142
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 250
+     },
+     "twin": false,
+     "ratio": 0.569,
+     "pass_ratio": true,
+     "pass_nn": false,
+     "pass_abs": true,
+     "recovered": false
+    },
+    "y": {
+     "applied": {
+      "mirror": 1,
+      "angle": 78
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 65
+     },
+     "twin": true,
+     "ratio": 0.224,
+     "pass_ratio": true,
+     "pass_nn": true,
+     "pass_abs": true,
+     "recovered": false
+    },
+    "lig_ch": {
+     "applied": {
+      "mirror": 1,
+      "angle": 239
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 245
+     },
+     "twin": true,
+     "ratio": 0.165,
+     "pass_ratio": true,
+     "pass_nn": true,
+     "pass_abs": true,
+     "recovered": true
+    },
+    "lig_sh": {
+     "applied": {
+      "mirror": 1,
+      "angle": 100
+     },
+     "found": {
+      "mirror": 0,
+      "angle": 335
+     },
+     "twin": false,
+     "ratio": 0.81,
+     "pass_ratio": false,
+     "pass_nn": false,
+     "pass_abs": false,
+     "recovered": false
+    },
+    "lig_cth": {
+     "applied": {
+      "mirror": 1,
+      "angle": 186
+     },
+     "found": {
+      "mirror": 0,
+      "angle": 315
+     },
+     "twin": false,
+     "ratio": 0.933,
+     "pass_ratio": false,
+     "pass_nn": false,
+     "pass_abs": false,
+     "recovered": false
+    },
+    "lig_ckh": {
+     "applied": {
+      "mirror": 0,
+      "angle": 229
+     },
+     "found": {
+      "mirror": 0,
+      "angle": 75
+     },
+     "twin": false,
+     "ratio": 0.857,
+     "pass_ratio": false,
+     "pass_nn": false,
+     "pass_abs": false,
+     "recovered": false
+    },
+    "lig_cph": {
+     "applied": {
+      "mirror": 1,
+      "angle": 137
+     },
+     "found": {
+      "mirror": 1,
+      "angle": 280
+     },
+     "twin": false,
+     "ratio": 0.863,
+     "pass_ratio": false,
+     "pass_nn": true,
+     "pass_abs": true,
+     "recovered": false
+    }
+   }
+  }
+ }
+}

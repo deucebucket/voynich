@@ -1,0 +1,41 @@
+id: "k10-no-phrase-formulas"
+code: "K10"
+title: "No formula-like phrase repetition: Voynich sits below all four language controls"
+strength: "consistent"
+kind: "rejection"
+statement: "Exact 4-grams 8 vs 1.2 in the shuffle (z 2.4); no exact repeats of 5 to 6 words; repeat lift 2 to 6 against 8 to 600 in the languages; Voynich is below the language range in every cell for n = 2 to 4 but one. The repeats are runs of near-identical words (qoke qoke qoke ched)."
+evidence:
+  - "scripts13/REPORT13_HYBRID_COMPOUNDS_PHRASES.md"
+  - "results13/phrases68.json"
+  - "results13/summary13.md"
+caveats:
+  - "Not repeated on a second transliteration; spaces-joined variant not run."
+cells:
+  - {"c": "altered-state-imagery", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "astral-herbal-behenian", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "closed-group-secret-text", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "copying-drift-composite-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "diplomatic-or-war-item", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "fifteenth-century-hoax", "r": "silent", "why": "No signatures stated; the statistical side is judged through the generator contenders."}
+  - {"c": "first-person-diary", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "ghost-text-contamination", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "gift-dowry-heirloom-circulation", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "instruction-book", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "lost-settlement-relic", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "magnified-views-drawn-as-plants", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "medical-astro-balneological-manual", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "mirror-master-press-copy", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "modern-forgery-voynich-1912", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "music-notation", "r": "unknown", "why": "Registry notes tension with absent phrase repeats, but through-composed chant repeats less."}
+  - {"c": "nomina-sacra-opening-marks", "r": "unknown", "why": "Predicts enriched repeated multi-token strings at openings only."}
+  - {"c": "paradise-sacred-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "persecution-driven-secrecy", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "pigment-degradation-alien-plants", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "plants-drawn-from-memory", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "private-household-book", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "repeated-phrases-formulas", "r": "contradicts", "why": "Predicts repeats beyond shuffles at z > 4 in the language range; Voynich is below all four controls (G4 rejected)."}
+  - {"c": "sixteenth-century-fake", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "souvenir-travel-piece", "r": "contradicts", "why": "Lists repeated stock phrases or titles as a prediction; its own entry records almost none observed.", "scope": "leg"}
+  - {"c": "traced-press-copy-rtl-original", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "trade-prestige-good", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "verse-chant-refrain", "r": "contradicts", "why": "'Something meant to be repeated' predicts repeated phrases or lines; Voynich is below all four controls."}

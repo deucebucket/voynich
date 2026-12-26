@@ -1,0 +1,216 @@
+{
+ "gate": {
+  "G1": {
+   "pass": true,
+   "plant_slot DPOS_x": -9.10018,
+   "plant_slot EDGE_x": 7.927323,
+   "plant_any DPOS_x": 1.868683
+  },
+  "G2": {
+   "pass": false,
+   "gsc3_cal part": true,
+   "plant_dir part": false,
+   "gsc3_cal DIR": 0.601247,
+   "gsc3_cal DIR z": 9.882925,
+   "gsc3_cal CHAIN": 8.888873,
+   "plant_dir DIR": 0.512508,
+   "plant_dir DIR z": 2.205274
+  },
+  "G3": {
+   "pass": true,
+   "plant_span SPAN_x": 52.380451
+  },
+  "G4": {
+   "pass": false,
+   "entries/verse drop part": false,
+   "gsc3_cal no-drop part": true,
+   "herbal_entries PARDROP_LEX": 1.018985,
+   "herbal_entries PARDROP_ED1": -0.255391,
+   "tang PARDROP_LEX": -0.798743,
+   "tang PARDROP_ED1": 1.299058,
+   "gsc3rp_r20 PARDROP_LEX": -0.274566,
+   "gsc3rp_r20 PARDROP_ED1": 0.006284
+  },
+  "G5": {
+   "pass": false,
+   "drift_cal part": true,
+   "gsc3_cal DT part": false,
+   "drift_cal LEX_L1": 7.609794,
+   "drift_cal ED1_L1": 4.326218,
+   "drift_cal DT_LEX": -0.444759,
+   "drift_cal DT_ED1": 1.578405,
+   "gsc3_cal DT_ED1": 1.357354
+  },
+  "G6": {
+   "pass": true,
+   "max |z|": 1.503626
+  }
+ },
+ "holm_family": [
+  {
+   "test": "DPOS_x",
+   "z_page": -0.145066,
+   "z_bif": -0.225007,
+   "holm_pass": false,
+   "kept": false
+  },
+  {
+   "test": "EDGE_x",
+   "z_page": -1.140569,
+   "z_bif": -1.255609,
+   "holm_pass": false,
+   "kept": false
+  },
+  {
+   "test": "DPOS_e",
+   "z_page": -0.299198,
+   "z_bif": -1.324812,
+   "holm_pass": false,
+   "kept": false
+  },
+  {
+   "test": "ORDER",
+   "z_page": -0.384235,
+   "z_bif": -0.444345,
+   "holm_pass": false,
+   "kept": false
+  },
+  {
+   "test": "DIR",
+   "z_page": -1.204981,
+   "z_bif": -1.103803,
+   "holm_pass": false,
+   "kept": false
+  },
+  {
+   "test": "CHAIN",
+   "z_page": 9.394479,
+   "z_bif": 15.865773,
+   "holm_pass": true,
+   "kept": true
+  },
+  {
+   "test": "SPAN_x",
+   "z_page": 1.971021,
+   "z_bif": 3.589248,
+   "holm_pass": false,
+   "kept": false
+  },
+  {
+   "test": "SPAN_f",
+   "z_page": 6.332579,
+   "z_bif": 10.496451,
+   "holm_pass": true,
+   "kept": true
+  },
+  {
+   "test": "PARDROP_LEX",
+   "z_page": 0.179071,
+   "z_bif": 0.218975,
+   "holm_pass": false,
+   "kept": false
+  },
+  {
+   "test": "PARDROP_ED1",
+   "z_page": -0.807444,
+   "z_bif": -1.476423,
+   "holm_pass": false,
+   "kept": false
+  },
+  {
+   "test": "DT_LEX",
+   "z_page": -0.667163,
+   "z_bif": -0.630681,
+   "holm_pass": false,
+   "kept": false
+  },
+  {
+   "test": "DT_ED1",
+   "z_page": 3.505691,
+   "z_bif": 4.559264,
+   "holm_pass": true,
+   "kept": true
+  },
+  {
+   "test": "DTW_LEX",
+   "z_page": 0.753451,
+   "z_bif": 0.871804,
+   "holm_pass": false,
+   "kept": false
+  },
+  {
+   "test": "DTW_ED1",
+   "z_page": 4.757208,
+   "z_bif": 5.585626,
+   "holm_pass": true,
+   "kept": true
+  }
+ ],
+ "criteria": {
+  "A1_slot": false,
+  "A2_paragraph": false,
+  "B1_direction": false,
+  "B2_chain": true,
+  "B3_span": true,
+  "C_reject_drift": true
+ },
+ "readable": {
+  "A1_slot": true,
+  "A2_paragraph": false,
+  "B1_direction": false,
+  "B2_chain": false,
+  "B3_span": true,
+  "C_reject_drift": false
+ },
+ "verdict_prereg": {
+  "drift": "inconclusive (instrument: G5)",
+  "entries_vs_copying": "unresolved"
+ },
+ "nearest_controls": [
+  [
+   "plant_dir",
+   4.195731
+  ],
+  [
+   "plant_any",
+   6.998001
+  ],
+  [
+   "drift_s40",
+   7.589749
+  ],
+  [
+   "drift_s20",
+   9.799492
+  ],
+  [
+   "herbal_entries",
+   10.022107
+  ]
+ ],
+ "secondary": {
+  "G2_by_gsc3_cal_only": true,
+  "G5_by_drift_cal_only": true,
+  "B1_direction_secondary": false,
+  "B2_chain_secondary": true,
+  "C_reject_secondary": true,
+  "drift_secondary": "a smooth drift does not account for the lag-1 excess of one-edit variants",
+  "direction_power": {
+   "voynich_excess_share_of_ed1_pairs": 0.143247,
+   "plant_dir_excess_share": 0.188739,
+   "plant_dir_dir_of_excess_pairs": 0.566271,
+   "gsc3_cal_excess_share": 0.206087,
+   "gsc3_cal_dir_of_excess_pairs": 0.991283,
+   "expected_voynich_DIR_if_excess_like_plant_dir": 0.509493,
+   "expected_voynich_DIR_if_excess_like_gsc3": 0.570375,
+   "expected_z_plant_dir_like": 1.667513,
+   "expected_z_gsc3_like": 12.361595,
+   "observed_DIR": 0.493084,
+   "observed_z": -1.204981
+  }
+ },
+ "calibrated": {
+  "copy": "gsc3rp_r20",
+  "drift": "drift_s40"
+ }
+}

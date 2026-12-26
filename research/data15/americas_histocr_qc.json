@@ -1,0 +1,1435 @@
+{
+ "note": "CER via scripts15/world_americas_ocr.py scoring on the hard-book QC samples; models run zero-shot on CPU",
+ "results": {
+  "kraken_catmus_print_large[full]": {
+   "doctrina_1584#0": {
+    "cer": 0.2824,
+    "ref_chars": 942,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 372,
+      "edits": 125,
+      "cer": 0.336,
+      "kept_words": 87
+     },
+     {
+      "page": 100,
+      "ref_chars": 390,
+      "edits": 110,
+      "cer": 0.2821,
+      "kept_words": 40
+     },
+     {
+      "page": 70,
+      "ref_chars": 180,
+      "edits": 31,
+      "cer": 0.1722,
+      "kept_words": 45
+     }
+    ]
+   },
+   "doctrina_1584#1": {
+    "cer": 0.6289,
+    "ref_chars": 760,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 355,
+      "edits": 355,
+      "cer": 1.0,
+      "kept_words": 0
+     },
+     {
+      "page": 100,
+      "ref_chars": 229,
+      "edits": 72,
+      "cer": 0.3144,
+      "kept_words": 48
+     },
+     {
+      "page": 70,
+      "ref_chars": 176,
+      "edits": 51,
+      "cer": 0.2898,
+      "kept_words": 52
+     }
+    ]
+   },
+   "tercero_1585#0": {
+    "cer": 0.3072,
+    "ref_chars": 1286,
+    "pages": [
+     {
+      "page": 60,
+      "ref_chars": 625,
+      "edits": 242,
+      "cer": 0.3872,
+      "kept_words": 77
+     },
+     {
+      "page": 130,
+      "ref_chars": 126,
+      "edits": 40,
+      "cer": 0.3175,
+      "kept_words": 46
+     },
+     {
+      "page": 250,
+      "ref_chars": 535,
+      "edits": 113,
+      "cer": 0.2112,
+      "kept_words": 85
+     }
+    ]
+   },
+   "catecismo_mexicano_1758": {
+    "cer": 0.506,
+    "ref_chars": 1081,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 239,
+      "edits": 146,
+      "cer": 0.6109,
+      "kept_words": 61
+     },
+     {
+      "page": 100,
+      "ref_chars": 348,
+      "edits": 109,
+      "cer": 0.3132,
+      "kept_words": 121
+     },
+     {
+      "page": 160,
+      "ref_chars": 494,
+      "edits": 292,
+      "cer": 0.5911,
+      "kept_words": 46
+     }
+    ]
+   }
+  },
+  "kraken_catmus_print_large[scaled]": {
+   "doctrina_1584#0": {
+    "cer": 0.2771,
+    "ref_chars": 942,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 372,
+      "edits": 130,
+      "cer": 0.3495,
+      "kept_words": 86
+     },
+     {
+      "page": 100,
+      "ref_chars": 390,
+      "edits": 97,
+      "cer": 0.2487,
+      "kept_words": 45
+     },
+     {
+      "page": 70,
+      "ref_chars": 180,
+      "edits": 34,
+      "cer": 0.1889,
+      "kept_words": 45
+     }
+    ]
+   },
+   "doctrina_1584#1": {
+    "cer": 0.6487,
+    "ref_chars": 760,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 355,
+      "edits": 355,
+      "cer": 1.0,
+      "kept_words": 0
+     },
+     {
+      "page": 100,
+      "ref_chars": 229,
+      "edits": 75,
+      "cer": 0.3275,
+      "kept_words": 49
+     },
+     {
+      "page": 70,
+      "ref_chars": 176,
+      "edits": 63,
+      "cer": 0.358,
+      "kept_words": 49
+     }
+    ]
+   },
+   "tercero_1585#0": {
+    "cer": 0.2838,
+    "ref_chars": 1286,
+    "pages": [
+     {
+      "page": 60,
+      "ref_chars": 625,
+      "edits": 219,
+      "cer": 0.3504,
+      "kept_words": 80
+     },
+     {
+      "page": 130,
+      "ref_chars": 126,
+      "edits": 38,
+      "cer": 0.3016,
+      "kept_words": 47
+     },
+     {
+      "page": 250,
+      "ref_chars": 535,
+      "edits": 108,
+      "cer": 0.2019,
+      "kept_words": 81
+     }
+    ]
+   },
+   "catecismo_mexicano_1758": {
+    "cer": 0.506,
+    "ref_chars": 1081,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 239,
+      "edits": 146,
+      "cer": 0.6109,
+      "kept_words": 61
+     },
+     {
+      "page": 100,
+      "ref_chars": 348,
+      "edits": 109,
+      "cer": 0.3132,
+      "kept_words": 121
+     },
+     {
+      "page": 160,
+      "ref_chars": 494,
+      "edits": 292,
+      "cer": 0.5911,
+      "kept_words": 46
+     }
+    ]
+   }
+  },
+  "kraken_catmus_print_small[full]": {
+   "doctrina_1584#0": {
+    "cer": 0.2654,
+    "ref_chars": 942,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 372,
+      "edits": 147,
+      "cer": 0.3952,
+      "kept_words": 92
+     },
+     {
+      "page": 100,
+      "ref_chars": 390,
+      "edits": 67,
+      "cer": 0.1718,
+      "kept_words": 54
+     },
+     {
+      "page": 70,
+      "ref_chars": 180,
+      "edits": 36,
+      "cer": 0.2,
+      "kept_words": 43
+     }
+    ]
+   },
+   "doctrina_1584#1": {
+    "cer": 0.6276,
+    "ref_chars": 760,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 355,
+      "edits": 355,
+      "cer": 1.0,
+      "kept_words": 0
+     },
+     {
+      "page": 100,
+      "ref_chars": 229,
+      "edits": 63,
+      "cer": 0.2751,
+      "kept_words": 48
+     },
+     {
+      "page": 70,
+      "ref_chars": 176,
+      "edits": 59,
+      "cer": 0.3352,
+      "kept_words": 47
+     }
+    ]
+   },
+   "tercero_1585#0": {
+    "cer": 0.2807,
+    "ref_chars": 1286,
+    "pages": [
+     {
+      "page": 60,
+      "ref_chars": 625,
+      "edits": 203,
+      "cer": 0.3248,
+      "kept_words": 88
+     },
+     {
+      "page": 130,
+      "ref_chars": 126,
+      "edits": 50,
+      "cer": 0.3968,
+      "kept_words": 42
+     },
+     {
+      "page": 250,
+      "ref_chars": 535,
+      "edits": 108,
+      "cer": 0.2019,
+      "kept_words": 85
+     }
+    ]
+   },
+   "catecismo_mexicano_1758": {
+    "cer": 0.4357,
+    "ref_chars": 1081,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 239,
+      "edits": 148,
+      "cer": 0.6192,
+      "kept_words": 60
+     },
+     {
+      "page": 100,
+      "ref_chars": 348,
+      "edits": 97,
+      "cer": 0.2787,
+      "kept_words": 106
+     },
+     {
+      "page": 160,
+      "ref_chars": 494,
+      "edits": 226,
+      "cer": 0.4575,
+      "kept_words": 71
+     }
+    ]
+   }
+  },
+  "kraken_catmus_print_small[scaled]": {
+   "doctrina_1584#0": {
+    "cer": 0.2792,
+    "ref_chars": 942,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 372,
+      "edits": 138,
+      "cer": 0.371,
+      "kept_words": 96
+     },
+     {
+      "page": 100,
+      "ref_chars": 390,
+      "edits": 94,
+      "cer": 0.241,
+      "kept_words": 48
+     },
+     {
+      "page": 70,
+      "ref_chars": 180,
+      "edits": 31,
+      "cer": 0.1722,
+      "kept_words": 46
+     }
+    ]
+   },
+   "doctrina_1584#1": {
+    "cer": 0.6776,
+    "ref_chars": 760,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 355,
+      "edits": 355,
+      "cer": 1.0,
+      "kept_words": 0
+     },
+     {
+      "page": 100,
+      "ref_chars": 229,
+      "edits": 87,
+      "cer": 0.3799,
+      "kept_words": 47
+     },
+     {
+      "page": 70,
+      "ref_chars": 176,
+      "edits": 73,
+      "cer": 0.4148,
+      "kept_words": 44
+     }
+    ]
+   },
+   "tercero_1585#0": {
+    "cer": 0.2551,
+    "ref_chars": 1286,
+    "pages": [
+     {
+      "page": 60,
+      "ref_chars": 625,
+      "edits": 189,
+      "cer": 0.3024,
+      "kept_words": 90
+     },
+     {
+      "page": 130,
+      "ref_chars": 126,
+      "edits": 33,
+      "cer": 0.2619,
+      "kept_words": 44
+     },
+     {
+      "page": 250,
+      "ref_chars": 535,
+      "edits": 106,
+      "cer": 0.1981,
+      "kept_words": 81
+     }
+    ]
+   },
+   "catecismo_mexicano_1758": {
+    "cer": 0.4357,
+    "ref_chars": 1081,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 239,
+      "edits": 148,
+      "cer": 0.6192,
+      "kept_words": 60
+     },
+     {
+      "page": 100,
+      "ref_chars": 348,
+      "edits": 97,
+      "cer": 0.2787,
+      "kept_words": 106
+     },
+     {
+      "page": 160,
+      "ref_chars": 494,
+      "edits": 226,
+      "cer": 0.4575,
+      "kept_words": 71
+     }
+    ]
+   }
+  },
+  "kraken_reichenau_lat[full]": {
+   "doctrina_1584#0": {
+    "cer": 0.2495,
+    "ref_chars": 942,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 372,
+      "edits": 106,
+      "cer": 0.2849,
+      "kept_words": 107
+     },
+     {
+      "page": 100,
+      "ref_chars": 390,
+      "edits": 97,
+      "cer": 0.2487,
+      "kept_words": 50
+     },
+     {
+      "page": 70,
+      "ref_chars": 180,
+      "edits": 32,
+      "cer": 0.1778,
+      "kept_words": 52
+     }
+    ]
+   },
+   "doctrina_1584#1": {
+    "cer": 0.6079,
+    "ref_chars": 760,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 355,
+      "edits": 355,
+      "cer": 1.0,
+      "kept_words": 0
+     },
+     {
+      "page": 100,
+      "ref_chars": 229,
+      "edits": 58,
+      "cer": 0.2533,
+      "kept_words": 58
+     },
+     {
+      "page": 70,
+      "ref_chars": 176,
+      "edits": 49,
+      "cer": 0.2784,
+      "kept_words": 59
+     }
+    ]
+   },
+   "tercero_1585#0": {
+    "cer": 0.1524,
+    "ref_chars": 1286,
+    "pages": [
+     {
+      "page": 60,
+      "ref_chars": 625,
+      "edits": 81,
+      "cer": 0.1296,
+      "kept_words": 121
+     },
+     {
+      "page": 130,
+      "ref_chars": 126,
+      "edits": 28,
+      "cer": 0.2222,
+      "kept_words": 51
+     },
+     {
+      "page": 250,
+      "ref_chars": 535,
+      "edits": 87,
+      "cer": 0.1626,
+      "kept_words": 89
+     }
+    ]
+   },
+   "catecismo_mexicano_1758": {
+    "cer": 0.4662,
+    "ref_chars": 1081,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 239,
+      "edits": 131,
+      "cer": 0.5481,
+      "kept_words": 69
+     },
+     {
+      "page": 100,
+      "ref_chars": 348,
+      "edits": 118,
+      "cer": 0.3391,
+      "kept_words": 121
+     },
+     {
+      "page": 160,
+      "ref_chars": 494,
+      "edits": 255,
+      "cer": 0.5162,
+      "kept_words": 61
+     }
+    ]
+   }
+  },
+  "kraken_reichenau_lat[scaled]": {
+   "doctrina_1584#0": {
+    "cer": 0.2516,
+    "ref_chars": 942,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 372,
+      "edits": 102,
+      "cer": 0.2742,
+      "kept_words": 112
+     },
+     {
+      "page": 100,
+      "ref_chars": 390,
+      "edits": 95,
+      "cer": 0.2436,
+      "kept_words": 50
+     },
+     {
+      "page": 70,
+      "ref_chars": 180,
+      "edits": 40,
+      "cer": 0.2222,
+      "kept_words": 50
+     }
+    ]
+   },
+   "doctrina_1584#1": {
+    "cer": 0.6,
+    "ref_chars": 760,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 355,
+      "edits": 355,
+      "cer": 1.0,
+      "kept_words": 0
+     },
+     {
+      "page": 100,
+      "ref_chars": 229,
+      "edits": 55,
+      "cer": 0.2402,
+      "kept_words": 58
+     },
+     {
+      "page": 70,
+      "ref_chars": 176,
+      "edits": 46,
+      "cer": 0.2614,
+      "kept_words": 62
+     }
+    ]
+   },
+   "tercero_1585#0": {
+    "cer": 0.1586,
+    "ref_chars": 1286,
+    "pages": [
+     {
+      "page": 60,
+      "ref_chars": 625,
+      "edits": 89,
+      "cer": 0.1424,
+      "kept_words": 106
+     },
+     {
+      "page": 130,
+      "ref_chars": 126,
+      "edits": 18,
+      "cer": 0.1429,
+      "kept_words": 53
+     },
+     {
+      "page": 250,
+      "ref_chars": 535,
+      "edits": 97,
+      "cer": 0.1813,
+      "kept_words": 89
+     }
+    ]
+   },
+   "catecismo_mexicano_1758": {
+    "cer": 0.4662,
+    "ref_chars": 1081,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 239,
+      "edits": 131,
+      "cer": 0.5481,
+      "kept_words": 69
+     },
+     {
+      "page": 100,
+      "ref_chars": 348,
+      "edits": 118,
+      "cer": 0.3391,
+      "kept_words": 121
+     },
+     {
+      "page": 160,
+      "ref_chars": 494,
+      "edits": 255,
+      "cer": 0.5162,
+      "kept_words": 61
+     }
+    ]
+   }
+  },
+  "tess_stock_spa (baseline)": {
+   "doctrina_1584#0": {
+    "cer": 0.3206,
+    "ref_chars": 942,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 372,
+      "edits": 211,
+      "cer": 0.5672,
+      "kept_words": 85
+     },
+     {
+      "page": 100,
+      "ref_chars": 390,
+      "edits": 61,
+      "cer": 0.1564,
+      "kept_words": 60
+     },
+     {
+      "page": 70,
+      "ref_chars": 180,
+      "edits": 30,
+      "cer": 0.1667,
+      "kept_words": 59
+     }
+    ]
+   },
+   "doctrina_1584#1": {
+    "cer": 0.5882,
+    "ref_chars": 760,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 355,
+      "edits": 355,
+      "cer": 1.0,
+      "kept_words": 0
+     },
+     {
+      "page": 100,
+      "ref_chars": 229,
+      "edits": 46,
+      "cer": 0.2009,
+      "kept_words": 60
+     },
+     {
+      "page": 70,
+      "ref_chars": 176,
+      "edits": 46,
+      "cer": 0.2614,
+      "kept_words": 55
+     }
+    ]
+   },
+   "tercero_1585#0": {
+    "cer": 0.2877,
+    "ref_chars": 1286,
+    "pages": [
+     {
+      "page": 60,
+      "ref_chars": 625,
+      "edits": 236,
+      "cer": 0.3776,
+      "kept_words": 96
+     },
+     {
+      "page": 130,
+      "ref_chars": 126,
+      "edits": 40,
+      "cer": 0.3175,
+      "kept_words": 45
+     },
+     {
+      "page": 250,
+      "ref_chars": 535,
+      "edits": 94,
+      "cer": 0.1757,
+      "kept_words": 86
+     }
+    ]
+   },
+   "catecismo_mexicano_1758": {
+    "cer": 0.3201,
+    "ref_chars": 1081,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 239,
+      "edits": 103,
+      "cer": 0.431,
+      "kept_words": 72
+     },
+     {
+      "page": 100,
+      "ref_chars": 348,
+      "edits": 91,
+      "cer": 0.2615,
+      "kept_words": 118
+     },
+     {
+      "page": 160,
+      "ref_chars": 494,
+      "edits": 152,
+      "cer": 0.3077,
+      "kept_words": 86
+     }
+    ]
+   }
+  },
+  "tessbest_lat": {
+   "doctrina_1584#0": {
+    "cer": 0.2983,
+    "ref_chars": 942,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 372,
+      "edits": 207,
+      "cer": 0.5565,
+      "kept_words": 68
+     },
+     {
+      "page": 100,
+      "ref_chars": 390,
+      "edits": 36,
+      "cer": 0.0923,
+      "kept_words": 56
+     },
+     {
+      "page": 70,
+      "ref_chars": 180,
+      "edits": 38,
+      "cer": 0.2111,
+      "kept_words": 52
+     }
+    ]
+   },
+   "doctrina_1584#1": {
+    "cer": 0.5882,
+    "ref_chars": 760,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 355,
+      "edits": 355,
+      "cer": 1.0,
+      "kept_words": 0
+     },
+     {
+      "page": 100,
+      "ref_chars": 229,
+      "edits": 58,
+      "cer": 0.2533,
+      "kept_words": 60
+     },
+     {
+      "page": 70,
+      "ref_chars": 176,
+      "edits": 34,
+      "cer": 0.1932,
+      "kept_words": 52
+     }
+    ]
+   },
+   "tercero_1585#0": {
+    "cer": 0.3927,
+    "ref_chars": 1286,
+    "pages": [
+     {
+      "page": 60,
+      "ref_chars": 625,
+      "edits": 363,
+      "cer": 0.5808,
+      "kept_words": 65
+     },
+     {
+      "page": 130,
+      "ref_chars": 126,
+      "edits": 25,
+      "cer": 0.1984,
+      "kept_words": 65
+     },
+     {
+      "page": 250,
+      "ref_chars": 535,
+      "edits": 117,
+      "cer": 0.2187,
+      "kept_words": 83
+     }
+    ]
+   },
+   "catecismo_mexicano_1758": {
+    "cer": 0.3441,
+    "ref_chars": 1081,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 239,
+      "edits": 69,
+      "cer": 0.2887,
+      "kept_words": 76
+     },
+     {
+      "page": 100,
+      "ref_chars": 348,
+      "edits": 78,
+      "cer": 0.2241,
+      "kept_words": 119
+     },
+     {
+      "page": 160,
+      "ref_chars": 494,
+      "edits": 225,
+      "cer": 0.4555,
+      "kept_words": 70
+     }
+    ]
+   }
+  },
+  "tessbest_script_Latin": {
+   "doctrina_1584#0": {
+    "cer": 0.2983,
+    "ref_chars": 942,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 372,
+      "edits": 220,
+      "cer": 0.5914,
+      "kept_words": 99
+     },
+     {
+      "page": 100,
+      "ref_chars": 390,
+      "edits": 26,
+      "cer": 0.0667,
+      "kept_words": 59
+     },
+     {
+      "page": 70,
+      "ref_chars": 180,
+      "edits": 35,
+      "cer": 0.1944,
+      "kept_words": 59
+     }
+    ]
+   },
+   "doctrina_1584#1": {
+    "cer": 0.5658,
+    "ref_chars": 760,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 355,
+      "edits": 355,
+      "cer": 1.0,
+      "kept_words": 0
+     },
+     {
+      "page": 100,
+      "ref_chars": 229,
+      "edits": 38,
+      "cer": 0.1659,
+      "kept_words": 59
+     },
+     {
+      "page": 70,
+      "ref_chars": 176,
+      "edits": 37,
+      "cer": 0.2102,
+      "kept_words": 56
+     }
+    ]
+   },
+   "tercero_1585#0": {
+    "cer": 0.3087,
+    "ref_chars": 1286,
+    "pages": [
+     {
+      "page": 60,
+      "ref_chars": 625,
+      "edits": 296,
+      "cer": 0.4736,
+      "kept_words": 75
+     },
+     {
+      "page": 130,
+      "ref_chars": 126,
+      "edits": 44,
+      "cer": 0.3492,
+      "kept_words": 58
+     },
+     {
+      "page": 250,
+      "ref_chars": 535,
+      "edits": 57,
+      "cer": 0.1065,
+      "kept_words": 100
+     }
+    ]
+   },
+   "catecismo_mexicano_1758": {
+    "cer": 0.3469,
+    "ref_chars": 1081,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 239,
+      "edits": 96,
+      "cer": 0.4017,
+      "kept_words": 72
+     },
+     {
+      "page": 100,
+      "ref_chars": 348,
+      "edits": 72,
+      "cer": 0.2069,
+      "kept_words": 129
+     },
+     {
+      "page": 160,
+      "ref_chars": 494,
+      "edits": 207,
+      "cer": 0.419,
+      "kept_words": 68
+     }
+    ]
+   }
+  },
+  "tessbest_spa": {
+   "doctrina_1584#0": {
+    "cer": 0.2569,
+    "ref_chars": 942,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 372,
+      "edits": 197,
+      "cer": 0.5296,
+      "kept_words": 85
+     },
+     {
+      "page": 100,
+      "ref_chars": 390,
+      "edits": 25,
+      "cer": 0.0641,
+      "kept_words": 55
+     },
+     {
+      "page": 70,
+      "ref_chars": 180,
+      "edits": 20,
+      "cer": 0.1111,
+      "kept_words": 58
+     }
+    ]
+   },
+   "doctrina_1584#1": {
+    "cer": 0.6026,
+    "ref_chars": 760,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 355,
+      "edits": 355,
+      "cer": 1.0,
+      "kept_words": 0
+     },
+     {
+      "page": 100,
+      "ref_chars": 229,
+      "edits": 53,
+      "cer": 0.2314,
+      "kept_words": 60
+     },
+     {
+      "page": 70,
+      "ref_chars": 176,
+      "edits": 50,
+      "cer": 0.2841,
+      "kept_words": 52
+     }
+    ]
+   },
+   "tercero_1585#0": {
+    "cer": 0.2799,
+    "ref_chars": 1286,
+    "pages": [
+     {
+      "page": 60,
+      "ref_chars": 625,
+      "edits": 255,
+      "cer": 0.408,
+      "kept_words": 92
+     },
+     {
+      "page": 130,
+      "ref_chars": 126,
+      "edits": 27,
+      "cer": 0.2143,
+      "kept_words": 57
+     },
+     {
+      "page": 250,
+      "ref_chars": 535,
+      "edits": 78,
+      "cer": 0.1458,
+      "kept_words": 92
+     }
+    ]
+   },
+   "catecismo_mexicano_1758": {
+    "cer": 0.3414,
+    "ref_chars": 1081,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 239,
+      "edits": 91,
+      "cer": 0.3808,
+      "kept_words": 72
+     },
+     {
+      "page": 100,
+      "ref_chars": 348,
+      "edits": 79,
+      "cer": 0.227,
+      "kept_words": 124
+     },
+     {
+      "page": 160,
+      "ref_chars": 494,
+      "edits": 199,
+      "cer": 0.4028,
+      "kept_words": 75
+     }
+    ]
+   }
+  },
+  "tessbest_spa_old+lat": {
+   "doctrina_1584#0": {
+    "cer": 0.3068,
+    "ref_chars": 942,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 372,
+      "edits": 217,
+      "cer": 0.5833,
+      "kept_words": 80
+     },
+     {
+      "page": 100,
+      "ref_chars": 390,
+      "edits": 34,
+      "cer": 0.0872,
+      "kept_words": 52
+     },
+     {
+      "page": 70,
+      "ref_chars": 180,
+      "edits": 38,
+      "cer": 0.2111,
+      "kept_words": 53
+     }
+    ]
+   },
+   "doctrina_1584#1": {
+    "cer": 0.5882,
+    "ref_chars": 760,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 355,
+      "edits": 355,
+      "cer": 1.0,
+      "kept_words": 0
+     },
+     {
+      "page": 100,
+      "ref_chars": 229,
+      "edits": 58,
+      "cer": 0.2533,
+      "kept_words": 62
+     },
+     {
+      "page": 70,
+      "ref_chars": 176,
+      "edits": 34,
+      "cer": 0.1932,
+      "kept_words": 54
+     }
+    ]
+   },
+   "tercero_1585#0": {
+    "cer": 0.3577,
+    "ref_chars": 1286,
+    "pages": [
+     {
+      "page": 60,
+      "ref_chars": 625,
+      "edits": 323,
+      "cer": 0.5168,
+      "kept_words": 71
+     },
+     {
+      "page": 130,
+      "ref_chars": 126,
+      "edits": 27,
+      "cer": 0.2143,
+      "kept_words": 51
+     },
+     {
+      "page": 250,
+      "ref_chars": 535,
+      "edits": 110,
+      "cer": 0.2056,
+      "kept_words": 84
+     }
+    ]
+   },
+   "catecismo_mexicano_1758": {
+    "cer": 0.3386,
+    "ref_chars": 1081,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 239,
+      "edits": 69,
+      "cer": 0.2887,
+      "kept_words": 77
+     },
+     {
+      "page": 100,
+      "ref_chars": 348,
+      "edits": 79,
+      "cer": 0.227,
+      "kept_words": 121
+     },
+     {
+      "page": 160,
+      "ref_chars": 494,
+      "edits": 218,
+      "cer": 0.4413,
+      "kept_words": 76
+     }
+    ]
+   }
+  },
+  "tessbest_spa_old": {
+   "doctrina_1584#0": {
+    "cer": 0.3238,
+    "ref_chars": 942,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 372,
+      "edits": 204,
+      "cer": 0.5484,
+      "kept_words": 85
+     },
+     {
+      "page": 100,
+      "ref_chars": 390,
+      "edits": 60,
+      "cer": 0.1538,
+      "kept_words": 60
+     },
+     {
+      "page": 70,
+      "ref_chars": 180,
+      "edits": 41,
+      "cer": 0.2278,
+      "kept_words": 46
+     }
+    ]
+   },
+   "doctrina_1584#1": {
+    "cer": 0.6237,
+    "ref_chars": 760,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 355,
+      "edits": 355,
+      "cer": 1.0,
+      "kept_words": 0
+     },
+     {
+      "page": 100,
+      "ref_chars": 229,
+      "edits": 65,
+      "cer": 0.2838,
+      "kept_words": 53
+     },
+     {
+      "page": 70,
+      "ref_chars": 176,
+      "edits": 54,
+      "cer": 0.3068,
+      "kept_words": 57
+     }
+    ]
+   },
+   "tercero_1585#0": {
+    "cer": 0.3258,
+    "ref_chars": 1286,
+    "pages": [
+     {
+      "page": 60,
+      "ref_chars": 625,
+      "edits": 295,
+      "cer": 0.472,
+      "kept_words": 81
+     },
+     {
+      "page": 130,
+      "ref_chars": 126,
+      "edits": 38,
+      "cer": 0.3016,
+      "kept_words": 50
+     },
+     {
+      "page": 250,
+      "ref_chars": 535,
+      "edits": 86,
+      "cer": 0.1607,
+      "kept_words": 89
+     }
+    ]
+   },
+   "catecismo_mexicano_1758": {
+    "cer": 0.3719,
+    "ref_chars": 1081,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 239,
+      "edits": 91,
+      "cer": 0.3808,
+      "kept_words": 75
+     },
+     {
+      "page": 100,
+      "ref_chars": 348,
+      "edits": 85,
+      "cer": 0.2443,
+      "kept_words": 124
+     },
+     {
+      "page": 160,
+      "ref_chars": 494,
+      "edits": 226,
+      "cer": 0.4575,
+      "kept_words": 78
+     }
+    ]
+   }
+  },
+  "ubma_german_print": {
+   "doctrina_1584#0": {
+    "cer": 1.0,
+    "ref_chars": 942,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 372,
+      "edits": 372,
+      "cer": 1.0,
+      "kept_words": 0
+     },
+     {
+      "page": 100,
+      "ref_chars": 390,
+      "edits": 390,
+      "cer": 1.0,
+      "kept_words": 0
+     },
+     {
+      "page": 70,
+      "ref_chars": 180,
+      "edits": 180,
+      "cer": 1.0,
+      "kept_words": 0
+     }
+    ]
+   },
+   "doctrina_1584#1": {
+    "cer": 1.0,
+    "ref_chars": 760,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 355,
+      "edits": 355,
+      "cer": 1.0,
+      "kept_words": 0
+     },
+     {
+      "page": 100,
+      "ref_chars": 229,
+      "edits": 229,
+      "cer": 1.0,
+      "kept_words": 0
+     },
+     {
+      "page": 70,
+      "ref_chars": 176,
+      "edits": 176,
+      "cer": 1.0,
+      "kept_words": 0
+     }
+    ]
+   },
+   "tercero_1585#0": {
+    "cer": 1.0,
+    "ref_chars": 1286,
+    "pages": [
+     {
+      "page": 60,
+      "ref_chars": 625,
+      "edits": 625,
+      "cer": 1.0,
+      "kept_words": 0
+     },
+     {
+      "page": 130,
+      "ref_chars": 126,
+      "edits": 126,
+      "cer": 1.0,
+      "kept_words": 0
+     },
+     {
+      "page": 250,
+      "ref_chars": 535,
+      "edits": 535,
+      "cer": 1.0,
+      "kept_words": 0
+     }
+    ]
+   },
+   "catecismo_mexicano_1758": {
+    "cer": 1.0,
+    "ref_chars": 1081,
+    "pages": [
+     {
+      "page": 40,
+      "ref_chars": 239,
+      "edits": 239,
+      "cer": 1.0,
+      "kept_words": 0
+     },
+     {
+      "page": 100,
+      "ref_chars": 348,
+      "edits": 348,
+      "cer": 1.0,
+      "kept_words": 0
+     },
+     {
+      "page": 160,
+      "ref_chars": 494,
+      "edits": 494,
+      "cer": 1.0,
+      "kept_words": 0
+     }
+    ]
+   }
+  }
+ }
+}

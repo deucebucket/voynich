@@ -1,0 +1,141 @@
+{
+ "instrument": "prereg (classifier GREEN/BLUE, chroma >= 9; vessel = box, smallest-node rule)",
+ "rule": "OK iff no reason code; gate >= 80% OK",
+ "scored_by": "analyst (agent) viewing results160a/overlays/*.png and per-unit zooms; no colour statistic shown",
+ "scores": {
+  "f75r": {
+   "N5": "FAIL",
+   "N2": "OK",
+   "N1": "OK"
+  },
+  "f75v": {
+   "N3": "OK",
+   "N4": "FAIL"
+  },
+  "f76v": {
+   "N3": "OK",
+   "N4": "FAIL"
+  },
+  "f77r": {
+   "N15": "OK",
+   "N14": "OK",
+   "N11": "FAIL"
+  },
+  "f77v": {
+   "N21": "OK",
+   "N19": "FAIL",
+   "N1": "FAIL",
+   "N2": "OK",
+   "N20": "OK",
+   "N3": "FAIL"
+  },
+  "f78r": {
+   "N11": "OK",
+   "N10": "OK"
+  },
+  "f78v": {
+   "N2": "OK"
+  },
+  "f79r": {
+   "N6": "OK",
+   "N9": "FAIL",
+   "N11": "OK"
+  },
+  "f79v": {
+   "N7": "OK",
+   "N6": "OK",
+   "N3": "OK",
+   "N4": "FAIL",
+   "N13": "OK"
+  },
+  "f80r": {
+   "N4": "OK",
+   "N9": "FAIL",
+   "N5": "FAIL",
+   "N7": "FAIL",
+   "N3": "OK"
+  },
+  "f80v": {
+   "N10": "OK",
+   "N4": "OK",
+   "N3": "OK",
+   "N12": "FAIL",
+   "N8": "OK"
+  },
+  "f81r": {
+   "N2": "OK",
+   "N1": "OK"
+  },
+  "f81v": {
+   "N1": "OK"
+  },
+  "f82r": {
+   "N15": "OK",
+   "N5": "OK",
+   "N19": "OK",
+   "N1": "OK",
+   "N8": "OK",
+   "N14": "OK",
+   "N16": "OK"
+  },
+  "f82v": {
+   "N20": "OK",
+   "N11": "OK",
+   "N9": "OK",
+   "N1": "OK",
+   "N17": "OK",
+   "N5": "OK",
+   "N19": "OK"
+  },
+  "f83r": {
+   "N6": "FAIL",
+   "N1": "FAIL"
+  },
+  "f83v": {
+   "N16": "OK",
+   "N9": "OK",
+   "N13": "FAIL",
+   "N8": "OK"
+  },
+  "f84r": {
+   "N2": "OK",
+   "N4": "FAIL",
+   "N3": "OK"
+  },
+  "f84v": {
+   "N2": "OK",
+   "N3": "FAIL"
+  }
+ },
+ "reasons": {
+  "f75r:N5": "merged",
+  "f75v:N4": "misses",
+  "f76v:N4": "misses",
+  "f77r:N11": "pipe_or_other",
+  "f77v:N19": "pipe_or_other",
+  "f77v:N1": "misses",
+  "f77v:N3": "misses",
+  "f79r:N9": "misses",
+  "f79v:N4": "misses",
+  "f80r:N9": "merged",
+  "f80r:N5": "misses",
+  "f80r:N7": "misses",
+  "f80v:N12": "misses",
+  "f83r:N6": "pipe_or_other",
+  "f83r:N1": "misses",
+  "f83v:N13": "pipe_or_other",
+  "f84r:N4": "misses",
+  "f84v:N3": "misses"
+ },
+ "notes": {
+  "f82r:N1": "borderline (about half of cup water; tiny piece of a headscarf in box)",
+  "f82v:N5": "outline holds green tub water and an adjacent blue mass; reader drew one pool",
+  "f83v:N16": "about 40% of mask is green pipe paint (not mainly)",
+  "f79v:N3": "borderline, about half",
+  "f77r:N15": "blue strokes on scaled tub, about half"
+ },
+ "n_measured": 65,
+ "n_ok": 47,
+ "frac_ok": 0.7230769230769231,
+ "passed": false
+}

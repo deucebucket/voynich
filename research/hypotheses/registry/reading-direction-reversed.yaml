@@ -1,0 +1,32 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "reading-direction-reversed"
+title: "Glyphs or words run in a different direction than assumed (backwards, per-line direction)"
+family: "layout-markup"
+owner_words: null
+owner_sources: null
+issues: [29, 31, 37]
+predictions:
+  - "Prefix-versus-suffix branching asymmetry (variety of followers vs predecessors) points the other way, validated on reversed Dante"
+  - "A per-line direction classifier prefers forward on every line"
+simulator: null
+positive_controls:
+  - "Planned: reversed Dante must be detected by the asymmetric statistic"
+nulls:
+  - "Planned: pseudo-line corpora with Voynich's line-length skeleton"
+gates:
+  G1:
+    status: "stated"
+    evidence: "#29 names the asymmetric statistic and its validation on reversed Dante."
+  G2:
+    status: "blind"
+    evidence: "audit/AUDIT_ROUNDS_1-3.md Round 3 item 1: glyph-stream reversal leaves H2 unchanged (2.6225 vs 2.6224), so bigram entropy cannot tell direction; scripts12/REPORT12_SPACING.md: reversal is visible only through edge-swapping statistics and 'without knowing the language's direction there is nothing to compare to'. Round 21 (scripts21/REPORT21_PLANT_KEY_READ_ORDER.md) confirms the symmetry: reversing the words inside each line leaves the lift unchanged (0.1325 vs 0.1322 bits), so word-pair statistics cannot tell reading direction."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #29."
+  G4:
+    status: "untested"
+    evidence: "Not judged: the instrument is blind to direction. Round 5's 'all lines run the same direction' is a separate contender (boustrophedon)."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #29."
+verdict: "Cannot be judged yet: H2 is direction-symmetric and the reversal control is visible only through edge statistics. 'Glyphs run forward' is unsupported; the asymmetric-statistic test (#29) is not yet run."

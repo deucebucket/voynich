@@ -1,0 +1,159 @@
+{
+ "written": "2026-11-21",
+ "source": "an external reference implementation of VADUGWI V8.6 (not published in this kit)",
+ "R1": [
+  "FUNCTION",
+  "ENTITY",
+  "ACTION",
+  "MODIFIER",
+  "SELF",
+  "OTHER",
+  "OPERATOR"
+ ],
+ "collapse_27_to_7": {
+  "SELF_REF": "SELF",
+  "OTHER_REF": "OTHER",
+  "RELATION_REF": "ENTITY",
+  "POSSESSION": "ENTITY",
+  "METHOD": "ENTITY",
+  "TRANSFER": "ACTION",
+  "ACQUIRE": "ACTION",
+  "POWER": "ACTION",
+  "SUBMISSION": "ACTION",
+  "PULL_TOWARD": "ACTION",
+  "PULL_AWAY": "ACTION",
+  "PULL_RESOLVED": "ACTION",
+  "INVERSION": "ACTION",
+  "EMOTIONAL": "MODIFIER",
+  "TEMPORAL": "MODIFIER",
+  "FINALITY": "MODIFIER",
+  "PEACE": "MODIFIER",
+  "SURPRISE": "MODIFIER",
+  "AMPLIFIER": "OPERATOR",
+  "NEGATOR": "OPERATOR",
+  "COMPRESSOR": "OPERATOR",
+  "HEDGE": "OPERATOR",
+  "CONNECTOR": "OPERATOR",
+  "CHOPPER": "OPERATOR",
+  "NEUTRAL": "FUNCTION",
+  "FILLER": "FUNCTION",
+  "REGISTER_CASUAL": "FUNCTION"
+ },
+ "R2": [
+  "INVERSION",
+  "SURPRISE",
+  "SUBMISSION",
+  "POWER",
+  "PULL_TOWARD",
+  "PULL_AWAY",
+  "PULL_RESOLVED",
+  "SELF_REF",
+  "OTHER_REF",
+  "RELATION_REF",
+  "TRANSFER",
+  "ACQUIRE",
+  "AMPLIFIER",
+  "NEGATOR",
+  "COMPRESSOR",
+  "REGISTER_CASUAL",
+  "TEMPORAL",
+  "HEDGE",
+  "CONNECTOR",
+  "CHOPPER",
+  "POSSESSION",
+  "METHOD",
+  "FINALITY",
+  "PEACE",
+  "FILLER",
+  "NEUTRAL"
+ ],
+ "R2_dropped_as_lexicon_bound": [
+  "EMOTIONAL"
+ ],
+ "upos_to_7": {
+  "NOUN": "ENTITY",
+  "PROPN": "ENTITY",
+  "VERB": "ACTION",
+  "AUX": "ACTION",
+  "ADJ": "MODIFIER",
+  "ADV": "MODIFIER",
+  "NUM": "MODIFIER",
+  "CCONJ": "OPERATOR",
+  "SCONJ": "OPERATOR",
+  "DET": "FUNCTION",
+  "ADP": "FUNCTION",
+  "PART": "FUNCTION",
+  "PRON": "SELF if Person=1, OTHER if Person=2/3, else FUNCTION",
+  "INTJ": "FUNCTION",
+  "X": "FUNCTION",
+  "SYM": "FUNCTION"
+ },
+ "core_items": [
+  "ENTITY",
+  "ACTION"
+ ],
+ "structures_in_R1_roles": {
+  "METHOD_ACQUISITION": [
+   "ACTION",
+   "ENTITY"
+  ],
+  "FAREWELL": [
+   "ACTION",
+   "ENTITY",
+   "ENTITY"
+  ],
+  "DIVESTITURE": [
+   "SELF",
+   "ACTION",
+   "ENTITY"
+  ],
+  "EXHAUSTION": [
+   "SELF",
+   "OPERATOR",
+   "ACTION",
+   "MODIFIER"
+  ],
+  "NO_EXIT": [
+   "OPERATOR",
+   "ENTITY"
+  ],
+  "SELF_NULLIFY": [
+   "SELF",
+   "MODIFIER"
+  ],
+  "SELF_REMOVAL": [
+   "MODIFIER",
+   "OPERATOR",
+   "SELF"
+  ],
+  "CHOPPER_SPLIT": "OPERATOR not at a sentence edge, with a content role on both sides"
+ },
+ "R2_to_R1_index": [
+  2,
+  3,
+  2,
+  2,
+  2,
+  2,
+  2,
+  4,
+  5,
+  1,
+  2,
+  2,
+  6,
+  6,
+  6,
+  0,
+  3,
+  6,
+  6,
+  6,
+  1,
+  1,
+  3,
+  3,
+  0,
+  0
+ ]
+}

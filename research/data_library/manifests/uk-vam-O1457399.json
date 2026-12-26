@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://iiif.vam.ac.uk/collections/O1457399/manifest.json",
+  "@type": "sc:Manifest",
+  "label": "Book of Hours, of indeterminate Use, in Latin",
+  "metadata": [
+    {
+      "label": "Title",
+      "value": "Book of Hours, of indeterminate Use, in Latin"
+    },
+    {
+      "label": "Object Type",
+      "value": "Manuscript"
+    },
+    {
+      "label": "Brief Description",
+      "value": "Illuminated manuscript, Book of Hours; North-East France or Southern Low Countries (Diocese of Li\u00e8ge), ca. 1370-1390."
+    },
+    {
+      "label": "Materials and Techniques",
+      "value": "Ink, pigments and gold on parchment. Leather binding over wooden boards with blind tooling."
+    },
+    {
+      "label": "Place",
+      "value": "Li\u00e8ge (province) (made)"
+    },
+    {
+      "label": "Accession Number",
+      "value": "MSL/1902/1666 (Reid 26)"
+    },
+    {
+      "label": "Rights Statement",
+      "value": "Image and metadata usage subject to V&A <a href=\"https://www.vam.ac.uk/info/va-websites-terms-conditions\">Terms and Conditions</a>"
+    },
+    {
+      "label": "Manifest",
+      "value": "https://iiif.vam.ac.uk/collections/O1457399/manifest.json"
+    }
+  ],
+  "description": "Illuminated manuscript, Book of Hours; North-East France or Southern Low Countries (Diocese of Li\u00e8ge), ca. 1370-1390.",
+  "attribution": "\u00a9Victoria and Albert Museum, London",
+  "license": "https://www.vam.ac.uk/info/va-websites-terms-conditions",
+  "logo": "https://framemark.vam.ac.uk/logos/valogo_social_2021/full/200,200/0/default.jpg",
+  "viewingDirection": "left-to-right",
+  "viewingHint": "paged",
+  "sequences": [
+    {
+      "@id": "https://iiif.vam.ac.uk/collections/O1457399/sequence/normal",
+      "@type": "sc:Sequence",
+      "canvases": [
+        {
+          "@id": "https://iiif.vam.ac.uk/collections/O1457399/canvas/c0",
+          "@type": "sc:Canvas",
+          "label": "Image 0",
+          "thumbnail": "https://framemark.vam.ac.uk/collections/2010EA8039/full/!100,100/0/default.jpg",
+          "height": 2500,
+          "width": 1804,
+          "images": [
+            {
+              "@id": "https://iiif.vam.ac.uk/collections/O1457399/canvas/c0/annotation/a0",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2010EA8039/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 2500,
+                "width": 1804,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2010EA8039",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://iiif.vam.ac.uk/collections/O1457399/canvas/c0"
+            }
+          ]
+        },
+        {
+          "@id": "https://iiif.vam.ac.uk/collections/O1457399/canvas/c1",
+          "@type": "sc:Canvas",
+          "label": "Image 1",
+          "thumbnail": "https://framemark.vam.ac.uk/collections/2010EA8047/full/!100,100/0/default.jpg",
+          "height": 1827,
+          "width": 2500,
+          "images": [
+            {
+              "@id": "https://iiif.vam.ac.uk/collections/O1457399/canvas/c1/annotation/a0",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2010EA8047/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1827,
+                "width": 2500,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2010EA8047",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://iiif.vam.ac.uk/collections/O1457399/canvas/c1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "related": {
+    "@id": "http://collections.vam.ac.uk/item/O1457399",
+    "@format": "text/html"
+  }
+}

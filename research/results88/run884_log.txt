@@ -1,0 +1,52 @@
+{
+ "spelling_vs_set": "neither a spelling rule nor a selected set as modelled",
+ "layout_component": "inconclusive (instrument)",
+ "wrap_alone_fits_M2": false,
+ "models_fitting_all": [],
+ "natural_gate": {
+  "g_nat": 0.010674621350504603,
+  "voynich_phi_ex_LM": 0.09003266684408984,
+  "beyond_natural_layout": true
+ },
+ "B18": {
+  "eval": 11,
+  "full": 3
+ },
+ "controls": {
+  "shuffled_nonsig_share": 0.9333333333333333,
+  "shuffled_lambda_share": 0.7666666666666667,
+  "shuffled_pass": false,
+  "timm_eval_pass": true,
+  "timm_full_pass": false
+ }
+}
+per measure {'M1': ['WRAP', 'SET+WRAP'], 'M2': ['SET', 'SET+WRAP'], 'M3': ['SET', 'SET+WRAP'], 'M4': []}
+instrument {
+ "own_fit_share": {
+  "SPELL": 1.0,
+  "SET": 0.9666666666666667,
+  "WRAP": 0.9666666666666667,
+  "SPELL+WRAP": 0.8333333333333334,
+  "SET+WRAP": 0.9
+ },
+ "G_own": {
+  "SPELL": true,
+  "SET": true,
+  "WRAP": true,
+  "SPELL+WRAP": true,
+  "SET+WRAP": true
+ },
+ "ss_shares": {
+  "SPELL->SET": 1.0,
+  "SPELL+WRAP->SET+WRAP": 1.0,
+  "SET->SPELL": 1.0,
+  "SET+WRAP->SPELL+WRAP": 1.0
+ },
+ "G_ss": true,
+ "lay_shares": {
+  "WRAP->SPELL&SET": 1.0,
+  "SPELL->WRAP(M2)": 0.26666666666666666,
+  "SET->WRAP(M2)": 1.0
+ },
+ "G_lay": false
+}

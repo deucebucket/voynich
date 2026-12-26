@@ -1,0 +1,20 @@
+id: "k45-open-line-end-class"
+code: "K45"
+title: "An open class of line-final m/g words: 17.6% of lines end in m/g and 70.8% of m/g tokens are line-final"
+strength: "consistent"
+kind: "finding"
+statement: "Round 63 C1 0.176, C3 0.708 (reproduced); 333 m/g types, so the class is open, not a closed set of repeated end words. Rate varies fourfold by section (round 47, 54, 63)."
+evidence:
+  - "scripts63/REPORT63_CATALOGUE.md"
+  - "scripts47/REPORT47_LINE_HYBRIDS.md"
+  - "scripts54/REPORT54_WORD_SOURCE.md"
+  - "review/REVIEW_37_68.md"
+  - "scripts73/REPORT73_ROOM_GRADIENT.md"
+  - "scripts87/REPORT87_INK_EXTENT.md"
+caveats:
+  - "Room (round 73, #290, not certified: one negative control 26/30): a weak room gradient exists in the line-box images (OR 1.51 per third, Holm 0.004, 90 mostly herbal pages) but not in text fullness over all pages (OR 1.04, CI 0.92-1.18). A reflowing scribe who abbreviates for room reproduces the overall share but not the quire-half split (0.004 vs 0.098) or the page clustering (dispersion 1.05 vs 2.15); a marker with section x Currier rates does. So: not space-driven, with at most a weak local room effect; round 47's 'not tied to space' is too strong."
+  - "Single definition (review 2): K45 is the line-final m/g class of round 63 (words whose last unit is m or g and that stand at line end; C1 0.176, C3 0.708). K05 ('-m, -y, -ly' words, round 19) and round 37 M23 (most enriched final unit, ratio 27.8) are separate, coarser descriptions and are not used as K45."
+  - "Line-first words being longer is an artefact of word wrap (1.087 vs 1.26 for a wrapping scribe)."
+  - "Gemini third pass, S1 audit of S2-5 (correction): the earlier note here called round 87's flat left-edge room measure R_left a biased measure. That is retracted. R_left passed round 87's own positive control (planted room detected 69% at OR 1.5 and 100% at OR 3.4), so its flat result (OR 0.97, z -0.14, Holm 0.59) is evidence against the left-edge room reading, against the gap to the glyph body (OR 1.34) and the class-corrected 1.51; the gradient tracks the right end of the last glyph and is unresolved. Round 105 T3 (preregistered undecided: the planted compression is detected in 3% of seeds at anchoring 0.9; at threshold 0.7, post hoc, finals on tight lines are about 7% narrower for all classes, m 0.80 vs y 0.94 not different, p 0.75, hand 3) does not explain it, and the gradient on those lines is weak (OR per third R_left 1.06, R_right 1.17). Open discrepancy, not a measurement artefact."
+cells:
+  - {"c": "rugg-table-grille", "r": "compatible", "why": "A positional line-end rule inside a generator gives the class; not tested with a faithful implementation."}

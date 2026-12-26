@@ -1,0 +1,43 @@
+id: "k29-low-entropy-short-words"
+code: "K29"
+title: "Glyph-pair entropy is low and words are short compared with Latin and Italian controls"
+strength: "robust"
+kind: "finding"
+statement: "H2 2.590 bits per unit (running text) against Latin 3.44 to 3.48 and Italian 3.33 to 3.38 (z about -115 against own shuffle); mean word length 4.26 units against about 6.1 for Latin (Italian prose 4.59, Dante 3.92). Same on clean corpora and on two independent Latin texts."
+evidence:
+  - "REPORT10_FOUNDATION.md"
+  - "results10/foundation_validation.json"
+caveats:
+  - "Depends on the glyph tokenization; round 8 carvings are not all re-run on controls (see carving-transcription-robustness)."
+cells:
+  - {"c": "altered-state-imagery", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "astral-herbal-behenian", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "carving-transcription-robustness", "r": "predicts", "why": "Predicts the H2-versus-word-length gap survives re-carving."}
+  - {"c": "closed-group-secret-text", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "copying-drift-composite-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "diplomatic-or-war-item", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "fifteenth-century-hoax", "r": "silent", "why": "No signatures stated; the statistical side is judged through the generator contenders."}
+  - {"c": "first-person-diary", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "ghost-text-contamination", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "gift-dowry-heirloom-circulation", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "homophonic-cipher", "r": "compatible", "why": "Some homophone count is predicted to reach H2 about 2.59."}
+  - {"c": "instruction-book", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "latin-scribal-abbreviation", "r": "predicts", "why": "Predicts shifts of word length and H2 in the direction of Voynich."}
+  - {"c": "lost-settlement-relic", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "ludling-per-word-transform", "r": "predicts", "why": "Its stated signature fits word length and H2 jointly."}
+  - {"c": "magnified-views-drawn-as-plants", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "many-to-one-t9-squeeze", "r": "predicts", "why": "About 8 keys reproduce the low letter entropy (2.50 against 2.58 in the probe)."}
+  - {"c": "medical-astro-balneological-manual", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "mirror-master-press-copy", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "modern-forgery-voynich-1912", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "nomina-sacra-opening-marks", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "paradise-sacred-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "persecution-driven-secrecy", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "pigment-degradation-alien-plants", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "plants-drawn-from-memory", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "private-household-book", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "sixteenth-century-fake", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "souvenir-travel-piece", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "traced-press-copy-rtl-original", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "trade-prestige-good", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "verbose-cipher-naibbe", "r": "predicts", "why": "Its stated signature includes H2 and word length; the sample is an existence proof for both."}

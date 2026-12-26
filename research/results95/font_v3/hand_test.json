@@ -1,0 +1,1347 @@
+{
+ "method": "nearest per-hand master (mean of the best 40 train crops of each hand, all crops registered to the unified master) on held-out pages: each hand's pages split in half, 5 seeded splits; balanced accuracy vs chance 1/k; null = hand labels permuted among pages (30 seeds); positive control = hand-1 pages split in two and one half sheared by 0.18 (planted scribe difference); negative control = same split, no shear (expect ~0.5). Scope 'herbal' holds section fixed (hand and section are confounded).",
+ "overall": {
+  "all": {
+   "n_glyphs": 16,
+   "mean_balanced_acc": 0.503,
+   "mean_chance": 0.354,
+   "mean_null": 0.43,
+   "glyphs_z_over_3": [
+    "lig_sh"
+   ],
+   "ranking": [
+    [
+     "lig_sh",
+     0.741,
+     3.27
+    ],
+    [
+     "s",
+     0.756,
+     2.57
+    ],
+    [
+     "lig_ckh",
+     0.659,
+     1.88
+    ],
+    [
+     "i",
+     0.43,
+     1.63
+    ],
+    [
+     "q",
+     0.617,
+     1.11
+    ],
+    [
+     "t",
+     0.62,
+     1.06
+    ],
+    [
+     "n",
+     0.455,
+     1.01
+    ],
+    [
+     "o",
+     0.347,
+     0.6
+    ],
+    [
+     "a",
+     0.346,
+     null
+    ],
+    [
+     "d",
+     0.412,
+     null
+    ],
+    [
+     "e",
+     0.37,
+     null
+    ],
+    [
+     "k",
+     0.634,
+     null
+    ],
+    [
+     "l",
+     0.385,
+     null
+    ],
+    [
+     "lig_ch",
+     0.418,
+     null
+    ],
+    [
+     "r",
+     0.454,
+     null
+    ],
+    [
+     "y",
+     0.406,
+     null
+    ]
+   ]
+  },
+  "herbal": {
+   "n_glyphs": 15,
+   "mean_balanced_acc": 0.615,
+   "mean_chance": 0.433,
+   "mean_null": 0.456,
+   "glyphs_z_over_3": [
+    "s",
+    "y"
+   ],
+   "ranking": [
+    [
+     "y",
+     0.575,
+     8.65
+    ],
+    [
+     "s",
+     0.824,
+     3.3
+    ],
+    [
+     "n",
+     0.685,
+     2.74
+    ],
+    [
+     "k",
+     0.708,
+     2.42
+    ],
+    [
+     "r",
+     0.681,
+     2.29
+    ],
+    [
+     "lig_sh",
+     0.749,
+     2.19
+    ],
+    [
+     "d",
+     0.571,
+     1.94
+    ],
+    [
+     "o",
+     0.517,
+     1.53
+    ],
+    [
+     "lig_ckh",
+     0.665,
+     1.44
+    ],
+    [
+     "e",
+     0.447,
+     1.29
+    ],
+    [
+     "q",
+     0.604,
+     1.2
+    ],
+    [
+     "i",
+     0.544,
+     0.58
+    ],
+    [
+     "a",
+     0.547,
+     0.22
+    ],
+    [
+     "l",
+     0.54,
+     null
+    ],
+    [
+     "lig_ch",
+     0.573,
+     null
+    ]
+   ]
+  }
+ },
+ "controls": {
+  "a": {
+   "planted": 0.888,
+   "same_hand": 0.462
+  },
+  "d": {
+   "planted": 0.899,
+   "same_hand": 0.463
+  },
+  "e": {
+   "planted": 0.813,
+   "same_hand": 0.415
+  },
+  "f": {
+   "planted": null,
+   "same_hand": null
+  },
+  "g": {
+   "planted": null,
+   "same_hand": null
+  },
+  "i": {
+   "planted": 0.828,
+   "same_hand": 0.569
+  },
+  "k": {
+   "planted": 0.993,
+   "same_hand": 0.581
+  },
+  "l": {
+   "planted": 0.913,
+   "same_hand": 0.48
+  },
+  "lig_ch": {
+   "planted": 0.873,
+   "same_hand": 0.507
+  },
+  "lig_ckh": {
+   "planted": null,
+   "same_hand": null
+  },
+  "lig_cph": {
+   "planted": null,
+   "same_hand": null
+  },
+  "lig_cth": {
+   "planted": 1.0,
+   "same_hand": 0.605
+  },
+  "lig_sh": {
+   "planted": 0.952,
+   "same_hand": 0.622
+  },
+  "m": {
+   "planted": 0.732,
+   "same_hand": 0.521
+  },
+  "n": {
+   "planted": 0.802,
+   "same_hand": 0.401
+  },
+  "o": {
+   "planted": 0.98,
+   "same_hand": 0.428
+  },
+  "p": {
+   "planted": null,
+   "same_hand": null
+  },
+  "q": {
+   "planted": null,
+   "same_hand": null
+  },
+  "r": {
+   "planted": 1.0,
+   "same_hand": 0.592
+  },
+  "s": {
+   "planted": 0.887,
+   "same_hand": 0.546
+  },
+  "t": {
+   "planted": 0.976,
+   "same_hand": 0.502
+  },
+  "y": {
+   "planted": 0.882,
+   "same_hand": 0.561
+  }
+ },
+ "per_glyph": {
+  "a": {
+   "all": {
+    "hands": [
+     "1",
+     "2",
+     "3",
+     "5"
+    ],
+    "balanced_acc": 0.346,
+    "chance": 0.25,
+    "per_hand": {
+     "1": {
+      "correct": 33,
+      "n": 51
+     },
+     "2": {
+      "correct": 6,
+      "n": 33
+     },
+     "3": {
+      "correct": 14,
+      "n": 42
+     },
+     "5": {
+      "correct": 5,
+      "n": 12
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 1,
+     "draws_tried": 400,
+     "mean": null,
+     "sd": null,
+     "z": null,
+     "ratio": null
+    }
+   },
+   "herbal": {
+    "hands": [
+     "1",
+     "2"
+    ],
+    "balanced_acc": 0.547,
+    "chance": 0.5,
+    "per_hand": {
+     "1": {
+      "correct": 34,
+      "n": 51
+     },
+     "2": {
+      "correct": 19,
+      "n": 24
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 30,
+     "draws_tried": 34,
+     "mean": 0.522,
+     "sd": 0.1104,
+     "z": 0.22,
+     "ratio": 1.05
+    }
+   },
+   "control_planted_shear": 0.888,
+   "control_same_hand_split": 0.462
+  },
+  "d": {
+   "all": {
+    "hands": [
+     "1",
+     "2",
+     "3",
+     "5"
+    ],
+    "balanced_acc": 0.412,
+    "chance": 0.25,
+    "per_hand": {
+     "1": {
+      "correct": 30,
+      "n": 54
+     },
+     "2": {
+      "correct": 20,
+      "n": 45
+     },
+     "3": {
+      "correct": 8,
+      "n": 34
+     },
+     "5": {
+      "correct": 10,
+      "n": 18
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 0,
+     "draws_tried": 400,
+     "mean": null,
+     "sd": null,
+     "z": null,
+     "ratio": null
+    }
+   },
+   "herbal": {
+    "hands": [
+     "1",
+     "2",
+     "5"
+    ],
+    "balanced_acc": 0.571,
+    "chance": 0.333,
+    "per_hand": {
+     "1": {
+      "correct": 31,
+      "n": 54
+     },
+     "2": {
+      "correct": 21,
+      "n": 42
+     },
+     "5": {
+      "correct": 14,
+      "n": 18
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 4,
+     "draws_tried": 400,
+     "mean": 0.4,
+     "sd": 0.0881,
+     "z": 1.94,
+     "ratio": 1.43
+    }
+   },
+   "control_planted_shear": 0.899,
+   "control_same_hand_split": 0.463
+  },
+  "e": {
+   "all": {
+    "hands": [
+     "1",
+     "2",
+     "3",
+     "5"
+    ],
+    "balanced_acc": 0.37,
+    "chance": 0.25,
+    "per_hand": {
+     "1": {
+      "correct": 17,
+      "n": 30
+     },
+     "2": {
+      "correct": 6,
+      "n": 20
+     },
+     "3": {
+      "correct": 6,
+      "n": 24
+     },
+     "5": {
+      "correct": 14,
+      "n": 28
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 0,
+     "draws_tried": 400,
+     "mean": null,
+     "sd": null,
+     "z": null,
+     "ratio": null
+    }
+   },
+   "herbal": {
+    "hands": [
+     "1",
+     "2",
+     "5"
+    ],
+    "balanced_acc": 0.447,
+    "chance": 0.333,
+    "per_hand": {
+     "1": {
+      "correct": 17,
+      "n": 30
+     },
+     "2": {
+      "correct": 4,
+      "n": 18
+     },
+     "5": {
+      "correct": 19,
+      "n": 28
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 11,
+     "draws_tried": 400,
+     "mean": 0.345,
+     "sd": 0.0793,
+     "z": 1.29,
+     "ratio": 1.3
+    }
+   },
+   "control_planted_shear": 0.813,
+   "control_same_hand_split": 0.415
+  },
+  "f": {
+   "all": null,
+   "herbal": null
+  },
+  "g": {
+   "all": null,
+   "herbal": null
+  },
+  "i": {
+   "all": {
+    "hands": [
+     "1",
+     "2",
+     "3"
+    ],
+    "balanced_acc": 0.43,
+    "chance": 0.333,
+    "per_hand": {
+     "1": {
+      "correct": 16,
+      "n": 33
+     },
+     "2": {
+      "correct": 28,
+      "n": 44
+     },
+     "3": {
+      "correct": 12,
+      "n": 35
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 6,
+     "draws_tried": 400,
+     "mean": 0.306,
+     "sd": 0.0757,
+     "z": 1.63,
+     "ratio": 1.4
+    }
+   },
+   "herbal": {
+    "hands": [
+     "1",
+     "2"
+    ],
+    "balanced_acc": 0.544,
+    "chance": 0.5,
+    "per_hand": {
+     "1": {
+      "correct": 17,
+      "n": 33
+     },
+     "2": {
+      "correct": 22,
+      "n": 31
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 30,
+     "draws_tried": 33,
+     "mean": 0.487,
+     "sd": 0.0984,
+     "z": 0.58,
+     "ratio": 1.12
+    }
+   },
+   "control_planted_shear": 0.828,
+   "control_same_hand_split": 0.569
+  },
+  "k": {
+   "all": {
+    "hands": [
+     "1",
+     "2",
+     "3"
+    ],
+    "balanced_acc": 0.634,
+    "chance": 0.333,
+    "per_hand": {
+     "1": {
+      "correct": 21,
+      "n": 27
+     },
+     "2": {
+      "correct": 2,
+      "n": 8
+     },
+     "3": {
+      "correct": 4,
+      "n": 15
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 0,
+     "draws_tried": 400,
+     "mean": null,
+     "sd": null,
+     "z": null,
+     "ratio": null
+    }
+   },
+   "herbal": {
+    "hands": [
+     "1",
+     "2"
+    ],
+    "balanced_acc": 0.708,
+    "chance": 0.5,
+    "per_hand": {
+     "1": {
+      "correct": 24,
+      "n": 27
+     },
+     "2": {
+      "correct": 3,
+      "n": 6
+     }
+    },
+    "n_splits": 4,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 30,
+     "draws_tried": 157,
+     "mean": 0.513,
+     "sd": 0.0808,
+     "z": 2.42,
+     "ratio": 1.38
+    }
+   },
+   "control_planted_shear": 0.993,
+   "control_same_hand_split": 0.581
+  },
+  "l": {
+   "all": {
+    "hands": [
+     "1",
+     "2",
+     "3",
+     "5"
+    ],
+    "balanced_acc": 0.385,
+    "chance": 0.25,
+    "per_hand": {
+     "1": {
+      "correct": 23,
+      "n": 43
+     },
+     "2": {
+      "correct": 14,
+      "n": 43
+     },
+     "3": {
+      "correct": 5,
+      "n": 19
+     },
+     "5": {
+      "correct": 8,
+      "n": 14
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 0,
+     "draws_tried": 400,
+     "mean": null,
+     "sd": null,
+     "z": null,
+     "ratio": null
+    }
+   },
+   "herbal": {
+    "hands": [
+     "1",
+     "2",
+     "5"
+    ],
+    "balanced_acc": 0.54,
+    "chance": 0.333,
+    "per_hand": {
+     "1": {
+      "correct": 33,
+      "n": 43
+     },
+     "2": {
+      "correct": 6,
+      "n": 11
+     },
+     "5": {
+      "correct": 4,
+      "n": 10
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 0,
+     "draws_tried": 400,
+     "mean": null,
+     "sd": null,
+     "z": null,
+     "ratio": null
+    }
+   },
+   "control_planted_shear": 0.913,
+   "control_same_hand_split": 0.48
+  },
+  "lig_ch": {
+   "all": {
+    "hands": [
+     "1",
+     "2",
+     "3",
+     "5"
+    ],
+    "balanced_acc": 0.418,
+    "chance": 0.25,
+    "per_hand": {
+     "1": {
+      "correct": 21,
+      "n": 34
+     },
+     "2": {
+      "correct": 11,
+      "n": 27
+     },
+     "3": {
+      "correct": 19,
+      "n": 34
+     },
+     "5": {
+      "correct": 0,
+      "n": 7
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 0,
+     "draws_tried": 400,
+     "mean": null,
+     "sd": null,
+     "z": null,
+     "ratio": null
+    }
+   },
+   "herbal": {
+    "hands": [
+     "1",
+     "2",
+     "5"
+    ],
+    "balanced_acc": 0.573,
+    "chance": 0.333,
+    "per_hand": {
+     "1": {
+      "correct": 23,
+      "n": 34
+     },
+     "2": {
+      "correct": 10,
+      "n": 25
+     },
+     "5": {
+      "correct": 0,
+      "n": 7
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 0,
+     "draws_tried": 400,
+     "mean": null,
+     "sd": null,
+     "z": null,
+     "ratio": null
+    }
+   },
+   "control_planted_shear": 0.873,
+   "control_same_hand_split": 0.507
+  },
+  "lig_ckh": {
+   "all": {
+    "hands": [
+     "1",
+     "2"
+    ],
+    "balanced_acc": 0.659,
+    "chance": 0.5,
+    "per_hand": {
+     "1": {
+      "correct": 13,
+      "n": 13
+     },
+     "2": {
+      "correct": 5,
+      "n": 12
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 30,
+     "draws_tried": 49,
+     "mean": 0.479,
+     "sd": 0.096,
+     "z": 1.88,
+     "ratio": 1.38
+    }
+   },
+   "herbal": {
+    "hands": [
+     "1",
+     "2"
+    ],
+    "balanced_acc": 0.665,
+    "chance": 0.5,
+    "per_hand": {
+     "1": {
+      "correct": 10,
+      "n": 13
+     },
+     "2": {
+      "correct": 5,
+      "n": 9
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 30,
+     "draws_tried": 61,
+     "mean": 0.475,
+     "sd": 0.1325,
+     "z": 1.44,
+     "ratio": 1.4
+    }
+   }
+  },
+  "lig_cph": {
+   "all": null,
+   "herbal": null
+  },
+  "lig_cth": {
+   "all": null,
+   "herbal": null,
+   "control_planted_shear": 1.0,
+   "control_same_hand_split": 0.605
+  },
+  "lig_sh": {
+   "all": {
+    "hands": [
+     "1",
+     "2"
+    ],
+    "balanced_acc": 0.741,
+    "chance": 0.5,
+    "per_hand": {
+     "1": {
+      "correct": 20,
+      "n": 24
+     },
+     "2": {
+      "correct": 33,
+      "n": 42
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 30,
+     "draws_tried": 32,
+     "mean": 0.481,
+     "sd": 0.0797,
+     "z": 3.27,
+     "ratio": 1.54
+    }
+   },
+   "herbal": {
+    "hands": [
+     "1",
+     "2"
+    ],
+    "balanced_acc": 0.749,
+    "chance": 0.5,
+    "per_hand": {
+     "1": {
+      "correct": 20,
+      "n": 24
+     },
+     "2": {
+      "correct": 21,
+      "n": 35
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 30,
+     "draws_tried": 34,
+     "mean": 0.51,
+     "sd": 0.1093,
+     "z": 2.19,
+     "ratio": 1.47
+    }
+   },
+   "control_planted_shear": 0.952,
+   "control_same_hand_split": 0.622
+  },
+  "m": {
+   "all": null,
+   "herbal": null,
+   "control_planted_shear": 0.732,
+   "control_same_hand_split": 0.521
+  },
+  "n": {
+   "all": {
+    "hands": [
+     "1",
+     "2",
+     "3"
+    ],
+    "balanced_acc": 0.455,
+    "chance": 0.333,
+    "per_hand": {
+     "1": {
+      "correct": 20,
+      "n": 37
+     },
+     "2": {
+      "correct": 34,
+      "n": 52
+     },
+     "3": {
+      "correct": 8,
+      "n": 35
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 10,
+     "draws_tried": 400,
+     "mean": 0.353,
+     "sd": 0.1008,
+     "z": 1.01,
+     "ratio": 1.29
+    }
+   },
+   "herbal": {
+    "hands": [
+     "1",
+     "2"
+    ],
+    "balanced_acc": 0.685,
+    "chance": 0.5,
+    "per_hand": {
+     "1": {
+      "correct": 19,
+      "n": 37
+     },
+     "2": {
+      "correct": 38,
+      "n": 45
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 30,
+     "draws_tried": 31,
+     "mean": 0.477,
+     "sd": 0.0758,
+     "z": 2.74,
+     "ratio": 1.44
+    }
+   },
+   "control_planted_shear": 0.802,
+   "control_same_hand_split": 0.401
+  },
+  "o": {
+   "all": {
+    "hands": [
+     "1",
+     "2",
+     "3"
+    ],
+    "balanced_acc": 0.347,
+    "chance": 0.333,
+    "per_hand": {
+     "1": {
+      "correct": 27,
+      "n": 56
+     },
+     "2": {
+      "correct": 13,
+      "n": 48
+     },
+     "3": {
+      "correct": 23,
+      "n": 46
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 3,
+     "draws_tried": 400,
+     "mean": 0.304,
+     "sd": 0.0719,
+     "z": 0.6,
+     "ratio": 1.14
+    }
+   },
+   "herbal": {
+    "hands": [
+     "1",
+     "2",
+     "5"
+    ],
+    "balanced_acc": 0.517,
+    "chance": 0.333,
+    "per_hand": {
+     "1": {
+      "correct": 30,
+      "n": 56
+     },
+     "2": {
+      "correct": 9,
+      "n": 31
+     },
+     "5": {
+      "correct": 13,
+      "n": 36
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 9,
+     "draws_tried": 400,
+     "mean": 0.32,
+     "sd": 0.1282,
+     "z": 1.53,
+     "ratio": 1.61
+    }
+   },
+   "control_planted_shear": 0.98,
+   "control_same_hand_split": 0.428
+  },
+  "p": {
+   "all": null,
+   "herbal": null
+  },
+  "q": {
+   "all": {
+    "hands": [
+     "1",
+     "2"
+    ],
+    "balanced_acc": 0.617,
+    "chance": 0.5,
+    "per_hand": {
+     "1": {
+      "correct": 3,
+      "n": 11
+     },
+     "2": {
+      "correct": 16,
+      "n": 17
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 30,
+     "draws_tried": 30,
+     "mean": 0.496,
+     "sd": 0.1085,
+     "z": 1.11,
+     "ratio": 1.24
+    }
+   },
+   "herbal": {
+    "hands": [
+     "1",
+     "2"
+    ],
+    "balanced_acc": 0.604,
+    "chance": 0.5,
+    "per_hand": {
+     "1": {
+      "correct": 6,
+      "n": 14
+     },
+     "2": {
+      "correct": 7,
+      "n": 8
+     }
+    },
+    "n_splits": 3,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 30,
+     "draws_tried": 47,
+     "mean": 0.495,
+     "sd": 0.0911,
+     "z": 1.2,
+     "ratio": 1.22
+    }
+   }
+  },
+  "r": {
+   "all": {
+    "hands": [
+     "1",
+     "2",
+     "3"
+    ],
+    "balanced_acc": 0.454,
+    "chance": 0.333,
+    "per_hand": {
+     "1": {
+      "correct": 12,
+      "n": 23
+     },
+     "2": {
+      "correct": 25,
+      "n": 40
+     },
+     "3": {
+      "correct": 4,
+      "n": 18
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 2,
+     "draws_tried": 400,
+     "mean": null,
+     "sd": null,
+     "z": null,
+     "ratio": null
+    }
+   },
+   "herbal": {
+    "hands": [
+     "1",
+     "2"
+    ],
+    "balanced_acc": 0.681,
+    "chance": 0.5,
+    "per_hand": {
+     "1": {
+      "correct": 14,
+      "n": 23
+     },
+     "2": {
+      "correct": 21,
+      "n": 28
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 30,
+     "draws_tried": 30,
+     "mean": 0.484,
+     "sd": 0.0861,
+     "z": 2.29,
+     "ratio": 1.41
+    }
+   },
+   "control_planted_shear": 1.0,
+   "control_same_hand_split": 0.592
+  },
+  "s": {
+   "all": {
+    "hands": [
+     "1",
+     "2"
+    ],
+    "balanced_acc": 0.756,
+    "chance": 0.5,
+    "per_hand": {
+     "1": {
+      "correct": 12,
+      "n": 18
+     },
+     "2": {
+      "correct": 18,
+      "n": 20
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 30,
+     "draws_tried": 30,
+     "mean": 0.505,
+     "sd": 0.0972,
+     "z": 2.57,
+     "ratio": 1.5
+    }
+   },
+   "herbal": {
+    "hands": [
+     "1",
+     "2"
+    ],
+    "balanced_acc": 0.824,
+    "chance": 0.5,
+    "per_hand": {
+     "1": {
+      "correct": 17,
+      "n": 18
+     },
+     "2": {
+      "correct": 13,
+      "n": 19
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 30,
+     "draws_tried": 34,
+     "mean": 0.499,
+     "sd": 0.0983,
+     "z": 3.3,
+     "ratio": 1.65
+    }
+   },
+   "control_planted_shear": 0.887,
+   "control_same_hand_split": 0.546
+  },
+  "t": {
+   "all": {
+    "hands": [
+     "1",
+     "2"
+    ],
+    "balanced_acc": 0.62,
+    "chance": 0.5,
+    "per_hand": {
+     "1": {
+      "correct": 12,
+      "n": 16
+     },
+     "2": {
+      "correct": 4,
+      "n": 9
+     }
+    },
+    "n_splits": 2,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 30,
+     "draws_tried": 70,
+     "mean": 0.52,
+     "sd": 0.0948,
+     "z": 1.06,
+     "ratio": 1.19
+    }
+   },
+   "herbal": null,
+   "control_planted_shear": 0.976,
+   "control_same_hand_split": 0.502
+  },
+  "y": {
+   "all": {
+    "hands": [
+     "1",
+     "2",
+     "3",
+     "5"
+    ],
+    "balanced_acc": 0.406,
+    "chance": 0.25,
+    "per_hand": {
+     "1": {
+      "correct": 18,
+      "n": 36
+     },
+     "2": {
+      "correct": 13,
+      "n": 43
+     },
+     "3": {
+      "correct": 10,
+      "n": 30
+     },
+     "5": {
+      "correct": 16,
+      "n": 31
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 0,
+     "draws_tried": 400,
+     "mean": null,
+     "sd": null,
+     "z": null,
+     "ratio": null
+    }
+   },
+   "herbal": {
+    "hands": [
+     "1",
+     "2",
+     "5"
+    ],
+    "balanced_acc": 0.575,
+    "chance": 0.333,
+    "per_hand": {
+     "1": {
+      "correct": 18,
+      "n": 36
+     },
+     "2": {
+      "correct": 9,
+      "n": 22
+     },
+     "5": {
+      "correct": 14,
+      "n": 16
+     }
+    },
+    "n_splits": 5,
+    "null": {
+     "kind": "hand labels permuted among pages; draws kept only when the same hands pass the crop minimums (same chance level)",
+     "seeds": 5,
+     "draws_tried": 400,
+     "mean": 0.407,
+     "sd": 0.0194,
+     "z": 8.65,
+     "ratio": 1.41
+    }
+   },
+   "control_planted_shear": 0.882,
+   "control_same_hand_split": 0.561
+  }
+ }
+}

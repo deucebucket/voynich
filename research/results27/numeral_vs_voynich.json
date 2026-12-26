@@ -1,0 +1,4697 @@
+{
+ "summary": {
+  "real_mean_top3": 0.3601334656619529,
+  "null_mean": 0.3938602752522486,
+  "null_sd": 0.0012348619598516871,
+  "z": -27.312210341588642,
+  "ratio": 0.9143685928501033,
+  "matched_null_mean": 0.398511179846312,
+  "matched_null_sd": 0.0035725364144588686,
+  "matched_z": -10.742427712992859,
+  "matched_ratio": 0.9036972709293635,
+  "matched_null_note": "pseudo-numeral glyphs drawn from letters + simple signs (| I . - = / + x : o l and dots) in the same skeleton-length bin as each real numeral glyph; with replacement",
+  "scripts_null_mean": 0.3576325384000196,
+  "scripts_null_sd": 0.003782174330835581,
+  "scripts_z": 0.6612406100754298,
+  "scripts_ratio": 1.0069930081673273,
+  "scripts_matched_null_mean": 0.35554121094054353,
+  "scripts_matched_null_sd": 0.0034108479887933053,
+  "scripts_matched_z": 1.3463674536354957,
+  "scripts_matched_ratio": 1.0129162374996168,
+  "scripts_null_note": "letters (non-numeral code points) of 37 other scripts, 1140 glyphs; plain = random draw; matched = same skeleton-length bin per numeral glyph",
+  "n_seeds": 30,
+  "n_voynich": 120,
+  "n_numeral_glyphs": 505,
+  "n_systems_with_glyphs": 45,
+  "n_letter_pool": 600,
+  "note": "top-3 = mean of D over the 3 best systems (best glyph per system); lower D = more similar; D=1 ~ median random Voynich-letter pair",
+  "real_mean_top3_without_schematic": 0.3604808449818425,
+  "system_in_top3_counts": {
+   "indian_regional_digits": 32,
+   "southeast_asian_other": 28,
+   "medieval_hindu_arabic_europe": 18,
+   "phoenician_aramaic_family": 18,
+   "chinese_standard_financial": 14,
+   "ogham_notches": 14,
+   "computus_calendar_notations": 14,
+   "tibetan": 14,
+   "mongolian_phagspa": 13,
+   "greek_ionic_alphabetic": 12,
+   "arabic_abjad": 12,
+   "egyptian_hieroglyphic": 12,
+   "latin_ms_number_marks": 11,
+   "mayan": 10,
+   "chinese_counting_rods": 10,
+   "devanagari_positional": 10,
+   "syriac": 10,
+   "suzhou_huama": 10,
+   "rumi_fasi": 10,
+   "babylonian_cuneiform": 10,
+   "hebrew_alphabetic": 10,
+   "arabic_east_digits": 9,
+   "ethiopic": 8,
+   "brahmi": 6,
+   "kharosthi": 6,
+   "roman_medieval": 5,
+   "khmer": 5,
+   "armenian": 4,
+   "cyrillic": 3,
+   "greek_attic_acrophonic": 3,
+   "old_south_arabian_hatran": 3,
+   "iranian_middle_persian": 3,
+   "japanese": 3,
+   "roman_classical": 2,
+   "aegean_linear": 2,
+   "coptic": 2,
+   "glagolitic": 1,
+   "tally_marks": 1,
+   "georgian": 1,
+   "cistercian": 1
+  },
+  "system_nearest_counts": {
+   "indian_regional_digits": 15,
+   "medieval_hindu_arabic_europe": 10,
+   "egyptian_hieroglyphic": 7,
+   "arabic_abjad": 6,
+   "chinese_standard_financial": 6,
+   "phoenician_aramaic_family": 6,
+   "mongolian_phagspa": 5,
+   "ogham_notches": 5,
+   "greek_ionic_alphabetic": 5,
+   "tibetan": 5,
+   "southeast_asian_other": 5,
+   "suzhou_huama": 5,
+   "babylonian_cuneiform": 5,
+   "syriac": 4,
+   "computus_calendar_notations": 4,
+   "arabic_east_digits": 4,
+   "roman_medieval": 3,
+   "mayan": 2,
+   "cyrillic": 2,
+   "ethiopic": 2,
+   "brahmi": 2,
+   "iranian_middle_persian": 2,
+   "rumi_fasi": 2,
+   "khmer": 1,
+   "devanagari_positional": 1,
+   "latin_ms_number_marks": 1,
+   "armenian": 1,
+   "japanese": 1,
+   "chinese_counting_rods": 1,
+   "tally_marks": 1,
+   "greek_attic_acrophonic": 1
+  },
+  "best_pair_per_system": [
+   {
+    "system": "arabic_abjad",
+    "glyph": "1",
+    "voynich": "c061",
+    "eva": "(first piece of) k",
+    "D": 0.07397228389023597
+   },
+   {
+    "system": "phoenician_aramaic_family",
+    "glyph": "na100",
+    "voynich": "c100",
+    "eva": "(first piece of) t",
+    "D": 0.1280255372240905
+   },
+   {
+    "system": "medieval_hindu_arabic_europe",
+    "glyph": "1",
+    "voynich": "c111",
+    "eva": "(first piece of) t",
+    "D": 0.14205794821672343
+   },
+   {
+    "system": "babylonian_cuneiform",
+    "glyph": "2",
+    "voynich": "c057",
+    "eva": "ch",
+    "D": 0.19045336729792897
+   },
+   {
+    "system": "suzhou_huama",
+    "glyph": "20",
+    "voynich": "c084",
+    "eva": "t",
+    "D": 0.21825965762829794
+   },
+   {
+    "system": "tibetan",
+    "glyph": "1",
+    "voynich": "c100",
+    "eva": "(first piece of) t",
+    "D": 0.23153463644335012
+   },
+   {
+    "system": "roman_medieval",
+    "glyph": "1",
+    "voynich": "c104",
+    "eva": "(none)",
+    "D": 0.23176140269837014
+   },
+   {
+    "system": "syriac",
+    "glyph": "7",
+    "voynich": "c051",
+    "eva": "i",
+    "D": 0.2328066503017397
+   },
+   {
+    "system": "iranian_middle_persian",
+    "glyph": "ip1",
+    "voynich": "c080",
+    "eva": "(second piece of) y",
+    "D": 0.23498557176112667
+   },
+   {
+    "system": "egyptian_hieroglyphic",
+    "glyph": "1000",
+    "voynich": "c118",
+    "eva": "y",
+    "D": 0.24249983776745004
+   },
+   {
+    "system": "old_south_arabian_hatran",
+    "glyph": "sa50",
+    "voynich": "c100",
+    "eva": "(first piece of) t",
+    "D": 0.24452250822453286
+   },
+   {
+    "system": "hebrew_alphabetic",
+    "glyph": "6",
+    "voynich": "c080",
+    "eva": "(second piece of) y",
+    "D": 0.24821904535305397
+   },
+   {
+    "system": "greek_ionic_alphabetic",
+    "glyph": "8",
+    "voynich": "c016",
+    "eva": "y",
+    "D": 0.251911822114151
+   },
+   {
+    "system": "rumi_fasi",
+    "glyph": "1",
+    "voynich": "c040",
+    "eva": "r",
+    "D": 0.25263183603480244
+   },
+   {
+    "system": "arabic_east_digits",
+    "glyph": "9",
+    "voynich": "c100",
+    "eva": "(first piece of) t",
+    "D": 0.2614353671945984
+   },
+   {
+    "system": "devanagari_positional",
+    "glyph": "9",
+    "voynich": "c100",
+    "eva": "(first piece of) t",
+    "D": 0.2668928786799556
+   },
+   {
+    "system": "latin_ms_number_marks",
+    "glyph": "sup_a",
+    "voynich": "c046",
+    "eva": "y",
+    "D": 0.26919321327781515
+   },
+   {
+    "system": "brahmi",
+    "glyph": "9",
+    "voynich": "c116",
+    "eva": "(second piece of) k",
+    "D": 0.272019445077366
+   },
+   {
+    "system": "southeast_asian_other",
+    "glyph": "my3",
+    "voynich": "c040",
+    "eva": "r",
+    "D": 0.274122738684471
+   },
+   {
+    "system": "mongolian_phagspa",
+    "glyph": "9",
+    "voynich": "c030",
+    "eva": "r",
+    "D": 0.2775408481060028
+   },
+   {
+    "system": "kharosthi",
+    "glyph": "100",
+    "voynich": "c103",
+    "eva": "(second piece of) y",
+    "D": 0.2814731087066614
+   },
+   {
+    "system": "ogham_notches",
+    "glyph": "b5",
+    "voynich": "c026",
+    "eva": "q",
+    "D": 0.2830810036355936
+   },
+   {
+    "system": "indian_regional_digits",
+    "glyph": "ta8",
+    "voynich": "c093",
+    "eva": "cth y",
+    "D": 0.28538426478683643
+   },
+   {
+    "system": "chinese_standard_financial",
+    "glyph": "f9",
+    "voynich": "c102",
+    "eva": "cth",
+    "D": 0.28740544238368876
+   },
+   {
+    "system": "ethiopic",
+    "glyph": "100",
+    "voynich": "c077",
+    "eva": "d",
+    "D": 0.29305346879809935
+   },
+   {
+    "system": "khmer",
+    "glyph": "8",
+    "voynich": "c053",
+    "eva": "y",
+    "D": 0.2973200804941461
+   },
+   {
+    "system": "cistercian",
+    "glyph": "10",
+    "voynich": "c104",
+    "eva": "(none)",
+    "D": 0.2978805913044538
+   },
+   {
+    "system": "armenian",
+    "glyph": "9",
+    "voynich": "c093",
+    "eva": "cth y",
+    "D": 0.3036319430664698
+   },
+   {
+    "system": "japanese",
+    "glyph": "d1",
+    "voynich": "c058",
+    "eva": "cth",
+    "D": 0.30655285868879123
+   },
+   {
+    "system": "chinese_counting_rods",
+    "glyph": "t7",
+    "voynich": "c084",
+    "eva": "t",
+    "D": 0.31021705745718947
+   },
+   {
+    "system": "aegean_linear",
+    "glyph": "7",
+    "voynich": "c065",
+    "eva": "ch",
+    "D": 0.3223285428697811
+   },
+   {
+    "system": "computus_calendar_notations",
+    "glyph": "epact1",
+    "voynich": "c067",
+    "eva": "sh",
+    "D": 0.32298036544672126
+   },
+   {
+    "system": "coptic",
+    "glyph": "7",
+    "voynich": "c083",
+    "eva": "l",
+    "D": 0.3414805190975134
+   },
+   {
+    "system": "mayan",
+    "glyph": "13",
+    "voynich": "c109",
+    "eva": "(none)",
+    "D": 0.3416426696503785
+   },
+   {
+    "system": "glagolitic",
+    "glyph": "9",
+    "voynich": "c065",
+    "eva": "ch",
+    "D": 0.3610865048272861
+   },
+   {
+    "system": "greek_attic_acrophonic",
+    "glyph": "10",
+    "voynich": "c053",
+    "eva": "y",
+    "D": 0.36115289646425724
+   },
+   {
+    "system": "georgian",
+    "glyph": "1",
+    "voynich": "c046",
+    "eva": "y",
+    "D": 0.36597091600274867
+   },
+   {
+    "system": "roman_classical",
+    "glyph": "10",
+    "voynich": "c017",
+    "eva": "l",
+    "D": 0.3683518479120974
+   },
+   {
+    "system": "roman_apostrophus_vinculum",
+    "glyph": "5000",
+    "voynich": "c046",
+    "eva": "y",
+    "D": 0.3748746171940327
+   },
+   {
+    "system": "gothic",
+    "glyph": "7",
+    "voynich": "c032",
+    "eva": "d",
+    "D": 0.38207550417007463
+   },
+   {
+    "system": "tally_marks",
+    "glyph": "1",
+    "voynich": "c092",
+    "eva": "o",
+    "D": 0.3881845289101555
+   },
+   {
+    "system": "cyrillic",
+    "glyph": "3",
+    "voynich": "c116",
+    "eva": "(second piece of) k",
+    "D": 0.3908526092541762
+   },
+   {
+    "system": "etruscan",
+    "glyph": "1",
+    "voynich": "c104",
+    "eva": "(none)",
+    "D": 0.3977123290498935
+   },
+   {
+    "system": "aztec_nahuatl",
+    "glyph": "20",
+    "voynich": "c063",
+    "eva": "o",
+    "D": 0.4440089372140066
+   },
+   {
+    "system": "tironian_notes",
+    "glyph": "et",
+    "voynich": "c040",
+    "eva": "r",
+    "D": 0.5542823535201284
+   }
+  ],
+  "global_best_D_real": 0.07397228389023597,
+  "global_best_D_null_mean": 0.17182584214005103,
+  "global_best_D_null_sd": 0.0054299793347533775,
+  "controls": {
+   "digits_two_fonts_top1": {
+    "hits": 6,
+    "n": 10,
+    "chance": 0.1,
+    "note": "Noto Sans digits 0-9 vs Liberation Serif digits 0-9"
+   },
+   "voynich_self_retrieval_warped": {
+    "top1": 92,
+    "n": 120,
+    "chance": 0.008333333333333333,
+    "median_self_D": 0.125146956332446
+   }
+  },
+  "classes_z_below_minus2": 66,
+  "classes_z_above_plus2": 23,
+  "weighted_real_mean_top3": 0.37524322107463953,
+  "weighted_null_mean_top3": 0.4067981142309325,
+  "gallows_group": {
+   "n_classes": 14,
+   "classes": [
+    "c020:k",
+    "c021:k",
+    "c025:t",
+    "c031:k",
+    "c033:t",
+    "c035:cth",
+    "c036:t",
+    "c049:k",
+    "c052:k",
+    "c058:cth",
+    "c084:t",
+    "c086:k",
+    "c089:t",
+    "c102:cth"
+   ],
+   "mean_best_D_by_system": {
+    "southeast_asian_other": 0.37203087399740437,
+    "indian_regional_digits": 0.38068284444916756,
+    "greek_ionic_alphabetic": 0.4032047085876873,
+    "tibetan": 0.41109532198575105,
+    "suzhou_huama": 0.4200982798441347,
+    "computus_calendar_notations": 0.4268842174542202,
+    "medieval_hindu_arabic_europe": 0.442879199427623,
+    "mongolian_phagspa": 0.4431611857909389,
+    "armenian": 0.44462711557987467,
+    "devanagari_positional": 0.4460878218050386,
+    "latin_ms_number_marks": 0.45134394797067884,
+    "chinese_standard_financial": 0.4549040786403125,
+    "kharosthi": 0.4561200294935751,
+    "ethiopic": 0.4567919552292793,
+    "khmer": 0.45990182257644224,
+    "glagolitic": 0.46764269618537063,
+    "ogham_notches": 0.48119833844015253,
+    "brahmi": 0.4933627734606202,
+    "phoenician_aramaic_family": 0.49574899145519513,
+    "cyrillic": 0.5069180996017694,
+    "gothic": 0.5107884226461238,
+    "roman_medieval": 0.5121512576792947,
+    "arabic_east_digits": 0.512594271252204,
+    "georgian": 0.5141615389363563,
+    "coptic": 0.5263113321250497,
+    "rumi_fasi": 0.5344424137483933,
+    "old_south_arabian_hatran": 0.5440445188152905,
+    "greek_attic_acrophonic": 0.5539756818061315,
+    "syriac": 0.5543116805458752,
+    "hebrew_alphabetic": 0.5547110641808539,
+    "iranian_middle_persian": 0.5812119137484751,
+    "japanese": 0.5853039134100221,
+    "arabic_abjad": 0.5912683918988012,
+    "chinese_counting_rods": 0.627472657857815,
+    "roman_classical": 0.6385157698915707,
+    "mayan": 0.6465673060218226,
+    "egyptian_hieroglyphic": 0.649381018163201,
+    "aegean_linear": 0.6652437372701517,
+    "babylonian_cuneiform": 0.7225520674548743,
+    "roman_apostrophus_vinculum": 0.7437186037876221,
+    "etruscan": 0.7792996281756189,
+    "cistercian": 0.9032263798309899,
+    "aztec_nahuatl": 0.9074253708384638,
+    "tally_marks": 0.907710416566032,
+    "tironian_notes": 0.945837495976987
+   },
+   "cistercian_mean_best_D": 0.9032263798309899,
+   "cistercian_rank": 42,
+   "n_systems": 45,
+   "cistercian_mean_best_D_other_classes": 0.9241266857227568,
+   "note": "best glyph per system per class, averaged over classes; Cistercian marks are wide composites so a stem+loop shape comparison is weak evidence of anything"
+  },
+  "i_classes_vs_roman_medieval": {
+   "classes": [
+    "c003",
+    "c005",
+    "c051",
+    "c062",
+    "c079"
+   ],
+   "best_D_to_roman_i": [
+    0.7548970634342798,
+    0.843542767438761,
+    0.6798571011869524,
+    1.1383332819811958,
+    1.3125736320161672
+   ],
+   "rank_of_roman_among_systems": [
+    33,
+    32,
+    30,
+    18,
+    24
+   ]
+  },
+  "i_runs_units": {
+   "voynich_running": {
+    "1": {
+     "count": 2423,
+     "followed_by_n": 1679,
+     "word_final": 10
+    },
+    "2": {
+     "count": 4080,
+     "followed_by_n": 3873,
+     "word_final": 1
+    },
+    "3": {
+     "count": 173,
+     "followed_by_n": 157,
+     "word_final": 1
+    },
+    "4": {
+     "count": 1,
+     "followed_by_n": 1,
+     "word_final": 0
+    }
+   },
+   "voynich_all": {
+    "1": {
+     "count": 2618,
+     "followed_by_n": 1729,
+     "word_final": 12
+    },
+    "2": {
+     "count": 4398,
+     "followed_by_n": 4150,
+     "word_final": 2
+    },
+    "3": {
+     "count": 184,
+     "followed_by_n": 166,
+     "word_final": 2
+    },
+    "4": {
+     "count": 1,
+     "followed_by_n": 1,
+     "word_final": 0
+    }
+   },
+   "latin_bede": {
+    "1": {
+     "count": 24097,
+     "followed_by_n": 3280,
+     "word_final": 2598
+    },
+    "2": {
+     "count": 285,
+     "followed_by_n": 0,
+     "word_final": 129
+    }
+   },
+   "italian_dante": {
+    "1": {
+     "count": 13938,
+     "followed_by_n": 1138,
+     "word_final": 5847
+    },
+    "2": {
+     "count": 4,
+     "followed_by_n": 0,
+     "word_final": 4
+    }
+   }
+  }
+ },
+ "classes": [
+  {
+   "id": "c000",
+   "n": 1478,
+   "eva": "o",
+   "eva_share": 0.8700947225981055,
+   "nearest": [
+    {
+     "system": "mayan",
+     "glyph": "0",
+     "D": 0.3446024059941785,
+     "file": "glyphs/mayan/0.png",
+     "schematic": false
+    },
+    {
+     "system": "mongolian_phagspa",
+     "glyph": "0",
+     "D": 0.374087060961837,
+     "file": "glyphs/mongolian_phagspa/0.png",
+     "schematic": false
+    },
+    {
+     "system": "chinese_standard_financial",
+     "glyph": "100",
+     "D": 0.4218909677706247,
+     "file": "glyphs/chinese_standard_financial/100.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3801934782422134,
+   "null_mean": 0.46626293513842065,
+   "null_sd": 0.011258140092107405,
+   "matched_null": 0.47194020607653187,
+   "z": -7.645086004166961
+  },
+  {
+   "id": "c001",
+   "n": 1153,
+   "eva": "o",
+   "eva_share": 0.8430182133564614,
+   "nearest": [
+    {
+     "system": "mongolian_phagspa",
+     "glyph": "0",
+     "D": 0.3979988155908909,
+     "file": "glyphs/mongolian_phagspa/0.png",
+     "schematic": false
+    },
+    {
+     "system": "chinese_counting_rods",
+     "glyph": "u9",
+     "D": 0.4264545415233963,
+     "file": "glyphs/chinese_counting_rods/u9.png",
+     "schematic": false
+    },
+    {
+     "system": "mayan",
+     "glyph": "0",
+     "D": 0.42756414464727116,
+     "file": "glyphs/mayan/0.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.4173391672538527,
+   "null_mean": 0.4613746422186986,
+   "null_sd": 0.006787861054300259,
+   "matched_null": 0.4830388507555637,
+   "z": -6.487385072439481
+  },
+  {
+   "id": "c002",
+   "n": 1068,
+   "eva": "a",
+   "eva_share": 0.802434456928839,
+   "nearest": [
+    {
+     "system": "ogham_notches",
+     "glyph": "b5",
+     "D": 0.38340789192899666,
+     "file": "glyphs/ogham_notches/b5.png",
+     "schematic": false
+    },
+    {
+     "system": "chinese_standard_financial",
+     "glyph": "f7",
+     "D": 0.3851280315588058,
+     "file": "glyphs/chinese_standard_financial/f7.png",
+     "schematic": false
+    },
+    {
+     "system": "devanagari_positional",
+     "glyph": "7",
+     "D": 0.4341493156336613,
+     "file": "glyphs/devanagari_positional/7.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.4008950797071546,
+   "null_mean": 0.44901071436183676,
+   "null_sd": 0.004286507112880969,
+   "matched_null": 0.4582494362680461,
+   "z": -11.224902271873589
+  },
+  {
+   "id": "c003",
+   "n": 965,
+   "eva": "i",
+   "eva_share": 0.5937823834196891,
+   "nearest": [
+    {
+     "system": "cyrillic",
+     "glyph": "6",
+     "D": 0.45941510202736763,
+     "file": "glyphs/cyrillic/6.png",
+     "schematic": false
+    },
+    {
+     "system": "ethiopic",
+     "glyph": "2",
+     "D": 0.4611712879405266,
+     "file": "glyphs/ethiopic/2.png",
+     "schematic": false
+    },
+    {
+     "system": "greek_ionic_alphabetic",
+     "glyph": "90",
+     "D": 0.46441667534165937,
+     "file": "glyphs/greek_ionic_alphabetic/90.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.46166768843651784,
+   "null_mean": 0.42711126304148994,
+   "null_sd": 0.01325816576669146,
+   "matched_null": 0.42592931940689077,
+   "z": 2.6064256094473133
+  },
+  {
+   "id": "c004",
+   "n": 836,
+   "eva": "o",
+   "eva_share": 0.6399521531100478,
+   "nearest": [
+    {
+     "system": "mongolian_phagspa",
+     "glyph": "0",
+     "D": 0.4373681802306535,
+     "file": "glyphs/mongolian_phagspa/0.png",
+     "schematic": false
+    },
+    {
+     "system": "mayan",
+     "glyph": "0",
+     "D": 0.4444909316721045,
+     "file": "glyphs/mayan/0.png",
+     "schematic": false
+    },
+    {
+     "system": "chinese_counting_rods",
+     "glyph": "u9",
+     "D": 0.4560416858313767,
+     "file": "glyphs/chinese_counting_rods/u9.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.4459669325780449,
+   "null_mean": 0.4759411131255438,
+   "null_sd": 0.006850124150655205,
+   "matched_null": 0.5110825545187471,
+   "z": -4.37571283564534
+  },
+  {
+   "id": "c005",
+   "n": 779,
+   "eva": "i",
+   "eva_share": 0.7509627727856226,
+   "nearest": [
+    {
+     "system": "syriac",
+     "glyph": "7",
+     "D": 0.44534253502714793,
+     "file": "glyphs/syriac/7.png",
+     "schematic": false
+    },
+    {
+     "system": "cyrillic",
+     "glyph": "6",
+     "D": 0.4738707496140709,
+     "file": "glyphs/cyrillic/6.png",
+     "schematic": false
+    },
+    {
+     "system": "devanagari_positional",
+     "glyph": "7",
+     "D": 0.483893436428464,
+     "file": "glyphs/devanagari_positional/7.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.46770224035656094,
+   "null_mean": 0.4887458618118662,
+   "null_sd": 0.00820954289459795,
+   "matched_null": 0.42915109209703106,
+   "z": -2.5633118874183
+  },
+  {
+   "id": "c006",
+   "n": 767,
+   "eva": "d",
+   "eva_share": 0.863102998696219,
+   "nearest": [
+    {
+     "system": "ethiopic",
+     "glyph": "2",
+     "D": 0.30428092072142965,
+     "file": "glyphs/ethiopic/2.png",
+     "schematic": false
+    },
+    {
+     "system": "greek_ionic_alphabetic",
+     "glyph": "4",
+     "D": 0.3150719050100088,
+     "file": "glyphs/greek_ionic_alphabetic/4.png",
+     "schematic": false
+    },
+    {
+     "system": "arabic_abjad",
+     "glyph": "6",
+     "D": 0.32042258119130024,
+     "file": "glyphs/arabic_abjad/6.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3132584689742462,
+   "null_mean": 0.31870421306774627,
+   "null_sd": 0.006975307884904904,
+   "matched_null": 0.3297398325738937,
+   "z": -0.7807172676302655
+  },
+  {
+   "id": "c007",
+   "n": 761,
+   "eva": "ch",
+   "eva_share": 0.9316688567674113,
+   "nearest": [
+    {
+     "system": "indian_regional_digits",
+     "glyph": "si9",
+     "D": 0.33578678558536823,
+     "file": "glyphs/indian_regional_digits/si9.png",
+     "schematic": false
+    },
+    {
+     "system": "mayan",
+     "glyph": "17",
+     "D": 0.3972862493931669,
+     "file": "glyphs/mayan/17.png",
+     "schematic": false
+    },
+    {
+     "system": "computus_calendar_notations",
+     "glyph": "epact2",
+     "D": 0.4497490828563398,
+     "file": "glyphs/computus_calendar_notations/epact2.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3942740392782917,
+   "null_mean": 0.37140500128427195,
+   "null_sd": 0.008710877643142613,
+   "matched_null": 0.39272173246797093,
+   "z": 2.6253422795670245
+  },
+  {
+   "id": "c008",
+   "n": 746,
+   "eva": "e",
+   "eva_share": 0.3806970509383378,
+   "nearest": [
+    {
+     "system": "indian_regional_digits",
+     "glyph": "ta1000",
+     "D": 0.4354958391074588,
+     "file": "glyphs/indian_regional_digits/ta1000.png",
+     "schematic": false
+    },
+    {
+     "system": "southeast_asian_other",
+     "glyph": "th5",
+     "D": 0.44549927230948827,
+     "file": "glyphs/southeast_asian_other/th5.png",
+     "schematic": false
+    },
+    {
+     "system": "medieval_hindu_arabic_europe",
+     "glyph": "6",
+     "D": 0.45245550108584703,
+     "file": "glyphs/medieval_hindu_arabic_europe/6.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.44448353750093134,
+   "null_mean": 0.4425876449177543,
+   "null_sd": 0.004276593902911413,
+   "matched_null": 0.45081073428653895,
+   "z": 0.4433182534745889
+  },
+  {
+   "id": "c009",
+   "n": 713,
+   "eva": "e",
+   "eva_share": 0.4431977559607293,
+   "nearest": [
+    {
+     "system": "arabic_abjad",
+     "glyph": "5",
+     "D": 0.41092540005674955,
+     "file": "glyphs/arabic_abjad/5.png",
+     "schematic": false
+    },
+    {
+     "system": "ethiopic",
+     "glyph": "2",
+     "D": 0.4137409208857471,
+     "file": "glyphs/ethiopic/2.png",
+     "schematic": false
+    },
+    {
+     "system": "devanagari_positional",
+     "glyph": "3",
+     "D": 0.43876970717930974,
+     "file": "glyphs/devanagari_positional/3.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.42114534270726883,
+   "null_mean": 0.4274785047069365,
+   "null_sd": 0.008291410553460107,
+   "matched_null": 0.4392116623757708,
+   "z": -0.7638219329523878
+  },
+  {
+   "id": "c010",
+   "n": 710,
+   "eva": "e",
+   "eva_share": 0.4591549295774648,
+   "nearest": [
+    {
+     "system": "greek_ionic_alphabetic",
+     "glyph": "2",
+     "D": 0.3442965544992852,
+     "file": "glyphs/greek_ionic_alphabetic/2.png",
+     "schematic": false
+    },
+    {
+     "system": "southeast_asian_other",
+     "glyph": "lo2",
+     "D": 0.37290313443280126,
+     "file": "glyphs/southeast_asian_other/lo2.png",
+     "schematic": false
+    },
+    {
+     "system": "egyptian_hieroglyphic",
+     "glyph": "1000000",
+     "D": 0.37994646764993567,
+     "file": "glyphs/egyptian_hieroglyphic/1000000.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3657153855273407,
+   "null_mean": 0.34507132846590743,
+   "null_sd": 0.0026198054859407445,
+   "matched_null": 0.3543035929684707,
+   "z": 7.8799931110255965
+  },
+  {
+   "id": "c011",
+   "n": 703,
+   "eva": "y",
+   "eva_share": 0.8961593172119487,
+   "nearest": [
+    {
+     "system": "medieval_hindu_arabic_europe",
+     "glyph": "4",
+     "D": 0.3187140466530328,
+     "file": "glyphs/medieval_hindu_arabic_europe/4.png",
+     "schematic": true
+    },
+    {
+     "system": "arabic_east_digits",
+     "glyph": "9",
+     "D": 0.33761317419987447,
+     "file": "glyphs/arabic_east_digits/9.png",
+     "schematic": false
+    },
+    {
+     "system": "greek_ionic_alphabetic",
+     "glyph": "8",
+     "D": 0.35768182375034874,
+     "file": "glyphs/greek_ionic_alphabetic/8.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.33800301486775197,
+   "null_mean": 0.33907836512309075,
+   "null_sd": 0.0072502705506540975,
+   "matched_null": 0.34641519376919117,
+   "z": -0.148318617837392
+  },
+  {
+   "id": "c012",
+   "n": 675,
+   "eva": "y",
+   "eva_share": 0.8325925925925926,
+   "nearest": [
+    {
+     "system": "medieval_hindu_arabic_europe",
+     "glyph": "4",
+     "D": 0.3140176104068486,
+     "file": "glyphs/medieval_hindu_arabic_europe/4.png",
+     "schematic": true
+    },
+    {
+     "system": "suzhou_huama",
+     "glyph": "20",
+     "D": 0.32268057767396424,
+     "file": "glyphs/suzhou_huama/20.png",
+     "schematic": false
+    },
+    {
+     "system": "latin_ms_number_marks",
+     "glyph": "con",
+     "D": 0.3310337802351407,
+     "file": "glyphs/latin_ms_number_marks/con.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.32257732277198453,
+   "null_mean": 0.3536531120622299,
+   "null_sd": 0.005275553329516983,
+   "matched_null": 0.3597673514445952,
+   "z": -5.890525876375643
+  },
+  {
+   "id": "c013",
+   "n": 624,
+   "eva": "d",
+   "eva_share": 0.7323717948717948,
+   "nearest": [
+    {
+     "system": "computus_calendar_notations",
+     "glyph": "epact9",
+     "D": 0.38217211208431934,
+     "file": "glyphs/computus_calendar_notations/epact9.png",
+     "schematic": false
+    },
+    {
+     "system": "phoenician_aramaic_family",
+     "glyph": "ph1",
+     "D": 0.42681914123137876,
+     "file": "glyphs/phoenician_aramaic_family/ph1.png",
+     "schematic": false
+    },
+    {
+     "system": "syriac",
+     "glyph": "7",
+     "D": 0.4728826792765099,
+     "file": "glyphs/syriac/7.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.4272913108640693,
+   "null_mean": 0.49513106753275743,
+   "null_sd": 0.008357486314033472,
+   "matched_null": 0.4274760231945215,
+   "z": -8.117243152110447
+  },
+  {
+   "id": "c014",
+   "n": 591,
+   "eva": "e",
+   "eva_share": 0.20473773265651438,
+   "nearest": [
+    {
+     "system": "medieval_hindu_arabic_europe",
+     "glyph": "6",
+     "D": 0.33821997845034035,
+     "file": "glyphs/medieval_hindu_arabic_europe/6.png",
+     "schematic": false
+    },
+    {
+     "system": "southeast_asian_other",
+     "glyph": "th5",
+     "D": 0.40618887205003484,
+     "file": "glyphs/southeast_asian_other/th5.png",
+     "schematic": false
+    },
+    {
+     "system": "mongolian_phagspa",
+     "glyph": "6",
+     "D": 0.4099960634846208,
+     "file": "glyphs/mongolian_phagspa/6.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3848016379949987,
+   "null_mean": 0.43942658718856364,
+   "null_sd": 0.004108023865632608,
+   "matched_null": 0.4421505633362836,
+   "z": -13.297132072045782
+  },
+  {
+   "id": "c015",
+   "n": 591,
+   "eva": "d",
+   "eva_share": 0.8900169204737732,
+   "nearest": [
+    {
+     "system": "computus_calendar_notations",
+     "glyph": "epact9",
+     "D": 0.3752538637190984,
+     "file": "glyphs/computus_calendar_notations/epact9.png",
+     "schematic": false
+    },
+    {
+     "system": "chinese_standard_financial",
+     "glyph": "f1",
+     "D": 0.37641397885451616,
+     "file": "glyphs/chinese_standard_financial/f1.png",
+     "schematic": false
+    },
+    {
+     "system": "armenian",
+     "glyph": "10",
+     "D": 0.4081024464700423,
+     "file": "glyphs/armenian/10.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3865900963478856,
+   "null_mean": 0.424031793147705,
+   "null_sd": 0.0031000560767612847,
+   "matched_null": 0.44112067364309737,
+   "z": -12.077744335899705
+  },
+  {
+   "id": "c016",
+   "n": 571,
+   "eva": "y",
+   "eva_share": 0.8073555166374781,
+   "nearest": [
+    {
+     "system": "greek_ionic_alphabetic",
+     "glyph": "8",
+     "D": 0.251911822114151,
+     "file": "glyphs/greek_ionic_alphabetic/8.png",
+     "schematic": false
+    },
+    {
+     "system": "latin_ms_number_marks",
+     "glyph": "con",
+     "D": 0.27085821328566134,
+     "file": "glyphs/latin_ms_number_marks/con.png",
+     "schematic": false
+    },
+    {
+     "system": "tibetan",
+     "glyph": "1",
+     "D": 0.27708729803269216,
+     "file": "glyphs/tibetan/1.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.2666191111441682,
+   "null_mean": 0.2578935132100572,
+   "null_sd": 0.006495592661035641,
+   "matched_null": 0.2651929231525113,
+   "z": 1.3433103099493753
+  },
+  {
+   "id": "c017",
+   "n": 548,
+   "eva": "l",
+   "eva_share": 0.8959854014598541,
+   "nearest": [
+    {
+     "system": "roman_medieval",
+     "glyph": "10",
+     "D": 0.3361259557236422,
+     "file": "glyphs/roman_medieval/10.png",
+     "schematic": false
+    },
+    {
+     "system": "greek_attic_acrophonic",
+     "glyph": "1000",
+     "D": 0.3683518479120974,
+     "file": "glyphs/greek_attic_acrophonic/1000.png",
+     "schematic": false
+    },
+    {
+     "system": "roman_classical",
+     "glyph": "10",
+     "D": 0.3683518479120974,
+     "file": "glyphs/roman_classical/10.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.357609883849279,
+   "null_mean": 0.329517182734409,
+   "null_sd": 0.0011485422836706263,
+   "matched_null": 0.3295457007735447,
+   "z": 24.459418738742364
+  },
+  {
+   "id": "c018",
+   "n": 524,
+   "eva": "(none)",
+   "eva_share": 0.30916030534351147,
+   "nearest": [
+    {
+     "system": "ogham_notches",
+     "glyph": "b3",
+     "D": 0.5193333365135996,
+     "file": "glyphs/ogham_notches/b3.png",
+     "schematic": false
+    },
+    {
+     "system": "mayan",
+     "glyph": "0",
+     "D": 0.5501727621384431,
+     "file": "glyphs/mayan/0.png",
+     "schematic": false
+    },
+    {
+     "system": "indian_regional_digits",
+     "glyph": "si1",
+     "D": 0.5944211738279093,
+     "file": "glyphs/indian_regional_digits/si1.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.554642424159984,
+   "null_mean": 0.6581443540312482,
+   "null_sd": 0.008044913067107154,
+   "matched_null": 0.6296455517519313,
+   "z": -12.865510931241323
+  },
+  {
+   "id": "c019",
+   "n": 501,
+   "eva": "a",
+   "eva_share": 0.7025948103792415,
+   "nearest": [
+    {
+     "system": "tibetan",
+     "glyph": "5",
+     "D": 0.2512417672940743,
+     "file": "glyphs/tibetan/5.png",
+     "schematic": false
+    },
+    {
+     "system": "ogham_notches",
+     "glyph": "b4",
+     "D": 0.29359914847016266,
+     "file": "glyphs/ogham_notches/b4.png",
+     "schematic": false
+    },
+    {
+     "system": "indian_regional_digits",
+     "glyph": "ta100",
+     "D": 0.429796355555071,
+     "file": "glyphs/indian_regional_digits/ta100.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3248790904397693,
+   "null_mean": 0.3455772452382749,
+   "null_sd": 0.031692430467968234,
+   "matched_null": 0.3880616717982089,
+   "z": -0.6530945667398645
+  },
+  {
+   "id": "c020",
+   "n": 470,
+   "eva": "k",
+   "eva_share": 0.9,
+   "nearest": [
+    {
+     "system": "southeast_asian_other",
+     "glyph": "th5",
+     "D": 0.32765420559855535,
+     "file": "glyphs/southeast_asian_other/th5.png",
+     "schematic": false
+    },
+    {
+     "system": "tibetan",
+     "glyph": "9",
+     "D": 0.33099403829633767,
+     "file": "glyphs/tibetan/9.png",
+     "schematic": false
+    },
+    {
+     "system": "indian_regional_digits",
+     "glyph": "si9",
+     "D": 0.3719488359843224,
+     "file": "glyphs/indian_regional_digits/si9.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.34353235995973846,
+   "null_mean": 0.3277942762277435,
+   "null_sd": 0.005501796073111382,
+   "matched_null": 0.33309158224300206,
+   "z": 2.8605351165914157
+  },
+  {
+   "id": "c021",
+   "n": 440,
+   "eva": "k",
+   "eva_share": 0.7704545454545455,
+   "nearest": [
+    {
+     "system": "khmer",
+     "glyph": "5",
+     "D": 0.3203668948125542,
+     "file": "glyphs/khmer/5.png",
+     "schematic": false
+    },
+    {
+     "system": "southeast_asian_other",
+     "glyph": "lo5",
+     "D": 0.36337517747663606,
+     "file": "glyphs/southeast_asian_other/lo5.png",
+     "schematic": false
+    },
+    {
+     "system": "chinese_standard_financial",
+     "glyph": "f2",
+     "D": 0.39212459960198986,
+     "file": "glyphs/chinese_standard_financial/f2.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.35862222396372667,
+   "null_mean": 0.36401627385051577,
+   "null_sd": 0.004361091339203339,
+   "matched_null": 0.3798147406626971,
+   "z": -1.2368575272530125
+  },
+  {
+   "id": "c022",
+   "n": 417,
+   "eva": "r",
+   "eva_share": 0.7050359712230215,
+   "nearest": [
+    {
+     "system": "medieval_hindu_arabic_europe",
+     "glyph": "2",
+     "D": 0.314249283013625,
+     "file": "glyphs/medieval_hindu_arabic_europe/2.png",
+     "schematic": false
+    },
+    {
+     "system": "brahmi",
+     "glyph": "9",
+     "D": 0.34541229809106705,
+     "file": "glyphs/brahmi/9.png",
+     "schematic": false
+    },
+    {
+     "system": "rumi_fasi",
+     "glyph": "7",
+     "D": 0.36014105529819873,
+     "file": "glyphs/rumi_fasi/7.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3399342121342969,
+   "null_mean": 0.3458258550278693,
+   "null_sd": 0.0056289014377087125,
+   "matched_null": 0.3490052216841664,
+   "z": -1.046677031405539
+  },
+  {
+   "id": "c023",
+   "n": 405,
+   "eva": "(none)",
+   "eva_share": 0.24938271604938272,
+   "nearest": [
+    {
+     "system": "brahmi",
+     "glyph": "4",
+     "D": 0.3042714862777346,
+     "file": "glyphs/brahmi/4.png",
+     "schematic": false
+    },
+    {
+     "system": "babylonian_cuneiform",
+     "glyph": "2",
+     "D": 0.4800532881512956,
+     "file": "glyphs/babylonian_cuneiform/2.png",
+     "schematic": false
+    },
+    {
+     "system": "ogham_notches",
+     "glyph": "b5",
+     "D": 0.6494935411106049,
+     "file": "glyphs/ogham_notches/b5.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.4779394385132117,
+   "null_mean": 0.6200828829312919,
+   "null_sd": 0.010173190213688382,
+   "matched_null": 0.5630390998925799,
+   "z": -13.97235552073584
+  },
+  {
+   "id": "c024",
+   "n": 394,
+   "eva": "r",
+   "eva_share": 0.5279187817258884,
+   "nearest": [
+    {
+     "system": "mongolian_phagspa",
+     "glyph": "9",
+     "D": 0.3139197278447199,
+     "file": "glyphs/mongolian_phagspa/9.png",
+     "schematic": false
+    },
+    {
+     "system": "arabic_east_digits",
+     "glyph": "p6",
+     "D": 0.32125600128943665,
+     "file": "glyphs/arabic_east_digits/p6.png",
+     "schematic": false
+    },
+    {
+     "system": "medieval_hindu_arabic_europe",
+     "glyph": "2",
+     "D": 0.34453736865592305,
+     "file": "glyphs/medieval_hindu_arabic_europe/2.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.32657103259669323,
+   "null_mean": 0.3284366807501016,
+   "null_sd": 0.0066866081627644375,
+   "matched_null": 0.33007922160347497,
+   "z": -0.2790125918825239
+  },
+  {
+   "id": "c025",
+   "n": 380,
+   "eva": "t",
+   "eva_share": 0.8526315789473684,
+   "nearest": [
+    {
+     "system": "suzhou_huama",
+     "glyph": "2",
+     "D": 0.354256557622435,
+     "file": "glyphs/suzhou_huama/2.png",
+     "schematic": false
+    },
+    {
+     "system": "kharosthi",
+     "glyph": "1000",
+     "D": 0.37070272241908464,
+     "file": "glyphs/kharosthi/1000.png",
+     "schematic": false
+    },
+    {
+     "system": "southeast_asian_other",
+     "glyph": "th9",
+     "D": 0.3732700000258249,
+     "file": "glyphs/southeast_asian_other/th9.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.36607642668911483,
+   "null_mean": 0.3456660129602604,
+   "null_sd": 0.007222012837210471,
+   "matched_null": 0.35914809070936105,
+   "z": 2.8261388289915037
+  },
+  {
+   "id": "c026",
+   "n": 374,
+   "eva": "q",
+   "eva_share": 0.9037433155080213,
+   "nearest": [
+    {
+     "system": "ogham_notches",
+     "glyph": "b5",
+     "D": 0.2830810036355936,
+     "file": "glyphs/ogham_notches/b5.png",
+     "schematic": false
+    },
+    {
+     "system": "indian_regional_digits",
+     "glyph": "ta9",
+     "D": 0.31138229172095166,
+     "file": "glyphs/indian_regional_digits/ta9.png",
+     "schematic": false
+    },
+    {
+     "system": "phoenician_aramaic_family",
+     "glyph": "ia100",
+     "D": 0.32386411649577124,
+     "file": "glyphs/phoenician_aramaic_family/ia100.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.30610913728410544,
+   "null_mean": 0.43163730468888833,
+   "null_sd": 0.0013487971465011642,
+   "matched_null": 0.4364180861193269,
+   "z": -93.06668142331597
+  },
+  {
+   "id": "c027",
+   "n": 364,
+   "eva": "e",
+   "eva_share": 0.3626373626373626,
+   "nearest": [
+    {
+     "system": "indian_regional_digits",
+     "glyph": "ta9",
+     "D": 0.29909783282882235,
+     "file": "glyphs/indian_regional_digits/ta9.png",
+     "schematic": false
+    },
+    {
+     "system": "ogham_notches",
+     "glyph": "b5",
+     "D": 0.3031704578212048,
+     "file": "glyphs/ogham_notches/b5.png",
+     "schematic": false
+    },
+    {
+     "system": "rumi_fasi",
+     "glyph": "3",
+     "D": 0.3285492431782566,
+     "file": "glyphs/rumi_fasi/3.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3102725112760946,
+   "null_mean": 0.4299730964234629,
+   "null_sd": 0.011383050956198378,
+   "matched_null": 0.44996486239318234,
+   "z": -10.51568468702175
+  },
+  {
+   "id": "c028",
+   "n": 350,
+   "eva": "l",
+   "eva_share": 0.8057142857142857,
+   "nearest": [
+    {
+     "system": "tibetan",
+     "glyph": "9",
+     "D": 0.34319845150692824,
+     "file": "glyphs/tibetan/9.png",
+     "schematic": false
+    },
+    {
+     "system": "suzhou_huama",
+     "glyph": "2",
+     "D": 0.3878661811426134,
+     "file": "glyphs/suzhou_huama/2.png",
+     "schematic": false
+    },
+    {
+     "system": "old_south_arabian_hatran",
+     "glyph": "ha20",
+     "D": 0.4045294572178825,
+     "file": "glyphs/old_south_arabian_hatran/ha20.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3785313632891414,
+   "null_mean": 0.36968569036355675,
+   "null_sd": 0.008908191617134643,
+   "matched_null": 0.37773172493171114,
+   "z": 0.9929817759632014
+  },
+  {
+   "id": "c029",
+   "n": 346,
+   "eva": "l",
+   "eva_share": 0.7745664739884393,
+   "nearest": [
+    {
+     "system": "devanagari_positional",
+     "glyph": "3",
+     "D": 0.34947000268506206,
+     "file": "glyphs/devanagari_positional/3.png",
+     "schematic": false
+    },
+    {
+     "system": "greek_ionic_alphabetic",
+     "glyph": "2",
+     "D": 0.363884471382514,
+     "file": "glyphs/greek_ionic_alphabetic/2.png",
+     "schematic": false
+    },
+    {
+     "system": "suzhou_huama",
+     "glyph": "4",
+     "D": 0.3809693459012624,
+     "file": "glyphs/suzhou_huama/4.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.36477460665627953,
+   "null_mean": 0.3654752364079576,
+   "null_sd": 0.004683659037927119,
+   "matched_null": 0.37465381505807493,
+   "z": -0.14959022345869152
+  },
+  {
+   "id": "c030",
+   "n": 340,
+   "eva": "r",
+   "eva_share": 0.5088235294117647,
+   "nearest": [
+    {
+     "system": "medieval_hindu_arabic_europe",
+     "glyph": "2",
+     "D": 0.2079066358859868,
+     "file": "glyphs/medieval_hindu_arabic_europe/2.png",
+     "schematic": false
+    },
+    {
+     "system": "mongolian_phagspa",
+     "glyph": "9",
+     "D": 0.2775408481060028,
+     "file": "glyphs/mongolian_phagspa/9.png",
+     "schematic": false
+    },
+    {
+     "system": "devanagari_positional",
+     "glyph": "3",
+     "D": 0.3210649441080494,
+     "file": "glyphs/devanagari_positional/3.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.26883747603334635,
+   "null_mean": 0.329284844414698,
+   "null_sd": 0.007713463177834341,
+   "matched_null": 0.33536917545173084,
+   "z": -7.83660453821192
+  },
+  {
+   "id": "c031",
+   "n": 339,
+   "eva": "k",
+   "eva_share": 0.4218289085545723,
+   "nearest": [
+    {
+     "system": "suzhou_huama",
+     "glyph": "2",
+     "D": 0.33716910972774095,
+     "file": "glyphs/suzhou_huama/2.png",
+     "schematic": false
+    },
+    {
+     "system": "medieval_hindu_arabic_europe",
+     "glyph": "9",
+     "D": 0.3422329346189522,
+     "file": "glyphs/medieval_hindu_arabic_europe/9.png",
+     "schematic": false
+    },
+    {
+     "system": "latin_ms_number_marks",
+     "glyph": "us",
+     "D": 0.36248448452281495,
+     "file": "glyphs/latin_ms_number_marks/us.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.34729550962316935,
+   "null_mean": 0.3531385637246907,
+   "null_sd": 0.002433934564368585,
+   "matched_null": 0.3591104717344276,
+   "z": -2.4006609653354465
+  },
+  {
+   "id": "c032",
+   "n": 329,
+   "eva": "d",
+   "eva_share": 0.24012158054711247,
+   "nearest": [
+    {
+     "system": "tibetan",
+     "glyph": "9",
+     "D": 0.3235381898615545,
+     "file": "glyphs/tibetan/9.png",
+     "schematic": false
+    },
+    {
+     "system": "computus_calendar_notations",
+     "glyph": "epact5",
+     "D": 0.34363364396818374,
+     "file": "glyphs/computus_calendar_notations/epact5.png",
+     "schematic": false
+    },
+    {
+     "system": "ethiopic",
+     "glyph": "5",
+     "D": 0.36344862196481026,
+     "file": "glyphs/ethiopic/5.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3435401519315162,
+   "null_mean": 0.27995415634690207,
+   "null_sd": 0.010329849649283629,
+   "matched_null": 0.2910654355016342,
+   "z": 6.155558075665287
+  },
+  {
+   "id": "c033",
+   "n": 307,
+   "eva": "t",
+   "eva_share": 0.6482084690553745,
+   "nearest": [
+    {
+     "system": "southeast_asian_other",
+     "glyph": "th9",
+     "D": 0.34220551746504807,
+     "file": "glyphs/southeast_asian_other/th9.png",
+     "schematic": false
+    },
+    {
+     "system": "kharosthi",
+     "glyph": "1000",
+     "D": 0.3616661125946897,
+     "file": "glyphs/kharosthi/1000.png",
+     "schematic": false
+    },
+    {
+     "system": "suzhou_huama",
+     "glyph": "2",
+     "D": 0.36635390485999847,
+     "file": "glyphs/suzhou_huama/2.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3567418449732454,
+   "null_mean": 0.3475233231801754,
+   "null_sd": 0.00893431719713314,
+   "matched_null": 0.3603648302586633,
+   "z": 1.031810328406261
+  },
+  {
+   "id": "c034",
+   "n": 303,
+   "eva": "ch",
+   "eva_share": 0.7656765676567657,
+   "nearest": [
+    {
+     "system": "indian_regional_digits",
+     "glyph": "si9",
+     "D": 0.3648174315168456,
+     "file": "glyphs/indian_regional_digits/si9.png",
+     "schematic": false
+    },
+    {
+     "system": "mayan",
+     "glyph": "13",
+     "D": 0.4539921223549022,
+     "file": "glyphs/mayan/13.png",
+     "schematic": false
+    },
+    {
+     "system": "syriac",
+     "glyph": "5",
+     "D": 0.4572752157221075,
+     "file": "glyphs/syriac/5.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.4253615898646184,
+   "null_mean": 0.3975731471718659,
+   "null_sd": 0.007757639334711034,
+   "matched_null": 0.4161380957138523,
+   "z": 3.5820741222578976
+  },
+  {
+   "id": "c035",
+   "n": 302,
+   "eva": "cth",
+   "eva_share": 0.2947019867549669,
+   "nearest": [
+    {
+     "system": "indian_regional_digits",
+     "glyph": "ta9",
+     "D": 0.3672463608370668,
+     "file": "glyphs/indian_regional_digits/ta9.png",
+     "schematic": false
+    },
+    {
+     "system": "brahmi",
+     "glyph": "5",
+     "D": 0.4393097138847368,
+     "file": "glyphs/brahmi/5.png",
+     "schematic": false
+    },
+    {
+     "system": "ogham_notches",
+     "glyph": "b5",
+     "D": 0.4467557652006361,
+     "file": "glyphs/ogham_notches/b5.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.4177706133074799,
+   "null_mean": 0.43473972798049154,
+   "null_sd": 0.009102600858608244,
+   "matched_null": 0.443291506191006,
+   "z": -1.8642048654434034
+  },
+  {
+   "id": "c036",
+   "n": 300,
+   "eva": "t",
+   "eva_share": 0.43333333333333335,
+   "nearest": [
+    {
+     "system": "medieval_hindu_arabic_europe",
+     "glyph": "6",
+     "D": 0.36439720171451984,
+     "file": "glyphs/medieval_hindu_arabic_europe/6.png",
+     "schematic": false
+    },
+    {
+     "system": "computus_calendar_notations",
+     "glyph": "epact5",
+     "D": 0.37276693319725895,
+     "file": "glyphs/computus_calendar_notations/epact5.png",
+     "schematic": false
+    },
+    {
+     "system": "khmer",
+     "glyph": "3",
+     "D": 0.37575651493852613,
+     "file": "glyphs/khmer/3.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3709735499501017,
+   "null_mean": 0.2964832048530587,
+   "null_sd": 0.007462752726812443,
+   "matched_null": 0.31241877163545034,
+   "z": 9.981616414516196
+  },
+  {
+   "id": "c037",
+   "n": 296,
+   "eva": "n",
+   "eva_share": 0.7162162162162162,
+   "nearest": [
+    {
+     "system": "southeast_asian_other",
+     "glyph": "lo4",
+     "D": 0.376808541324126,
+     "file": "glyphs/southeast_asian_other/lo4.png",
+     "schematic": false
+    },
+    {
+     "system": "indian_regional_digits",
+     "glyph": "ta10",
+     "D": 0.3783726418323021,
+     "file": "glyphs/indian_regional_digits/ta10.png",
+     "schematic": false
+    },
+    {
+     "system": "mongolian_phagspa",
+     "glyph": "7",
+     "D": 0.4018658226028716,
+     "file": "glyphs/mongolian_phagspa/7.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.38568233525309986,
+   "null_mean": 0.4467185200281568,
+   "null_sd": 0.003124161331533431,
+   "matched_null": 0.45883856660888017,
+   "z": -19.53681604793519
+  },
+  {
+   "id": "c038",
+   "n": 290,
+   "eva": "y",
+   "eva_share": 0.7068965517241379,
+   "nearest": [
+    {
+     "system": "latin_ms_number_marks",
+     "glyph": "Con",
+     "D": 0.2869000844801945,
+     "file": "glyphs/latin_ms_number_marks/Con.png",
+     "schematic": false
+    },
+    {
+     "system": "tibetan",
+     "glyph": "3",
+     "D": 0.3786944450531763,
+     "file": "glyphs/tibetan/3.png",
+     "schematic": false
+    },
+    {
+     "system": "southeast_asian_other",
+     "glyph": "lo8",
+     "D": 0.408661332013756,
+     "file": "glyphs/southeast_asian_other/lo8.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3580852871823756,
+   "null_mean": 0.4010603158273532,
+   "null_sd": 0.006459495249088678,
+   "matched_null": 0.4101109436541108,
+   "z": -6.6530000154486695
+  },
+  {
+   "id": "c039",
+   "n": 286,
+   "eva": "sh",
+   "eva_share": 0.5734265734265734,
+   "nearest": [
+    {
+     "system": "iranian_middle_persian",
+     "glyph": "sg1",
+     "D": 0.4946589398952274,
+     "file": "glyphs/iranian_middle_persian/sg1.png",
+     "schematic": false
+    },
+    {
+     "system": "chinese_counting_rods",
+     "glyph": "u7",
+     "D": 0.5291442022257197,
+     "file": "glyphs/chinese_counting_rods/u7.png",
+     "schematic": false
+    },
+    {
+     "system": "khmer",
+     "glyph": "9",
+     "D": 0.5458073536707462,
+     "file": "glyphs/khmer/9.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.523203498597231,
+   "null_mean": 0.4720780528426645,
+   "null_sd": 0.011647632919094658,
+   "matched_null": 0.4995108546965354,
+   "z": 4.389341741823937
+  },
+  {
+   "id": "c040",
+   "n": 275,
+   "eva": "r",
+   "eva_share": 0.6290909090909091,
+   "nearest": [
+    {
+     "system": "rumi_fasi",
+     "glyph": "1",
+     "D": 0.25263183603480244,
+     "file": "glyphs/rumi_fasi/1.png",
+     "schematic": false
+    },
+    {
+     "system": "southeast_asian_other",
+     "glyph": "my3",
+     "D": 0.274122738684471,
+     "file": "glyphs/southeast_asian_other/my3.png",
+     "schematic": false
+    },
+    {
+     "system": "medieval_hindu_arabic_europe",
+     "glyph": "2",
+     "D": 0.276558264925147,
+     "file": "glyphs/medieval_hindu_arabic_europe/2.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.26777094654814015,
+   "null_mean": 0.41605374410196894,
+   "null_sd": 0.002268711025675559,
+   "matched_null": 0.4150479772699167,
+   "z": -65.35990283283058
+  },
+  {
+   "id": "c041",
+   "n": 274,
+   "eva": "o",
+   "eva_share": 0.25547445255474455,
+   "nearest": [
+    {
+     "system": "arabic_east_digits",
+     "glyph": "5",
+     "D": 0.4018515215926291,
+     "file": "glyphs/arabic_east_digits/5.png",
+     "schematic": false
+    },
+    {
+     "system": "chinese_counting_rods",
+     "glyph": "u5",
+     "D": 0.5340749739437773,
+     "file": "glyphs/chinese_counting_rods/u5.png",
+     "schematic": false
+    },
+    {
+     "system": "chinese_standard_financial",
+     "glyph": "f1",
+     "D": 0.5437081597392079,
+     "file": "glyphs/chinese_standard_financial/f1.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.4932115517585381,
+   "null_mean": 0.4162413257294511,
+   "null_sd": 0.029056530260940357,
+   "matched_null": 0.4799644462554661,
+   "z": 2.6489819220973314
+  },
+  {
+   "id": "c042",
+   "n": 272,
+   "eva": "ch",
+   "eva_share": 0.6580882352941176,
+   "nearest": [
+    {
+     "system": "babylonian_cuneiform",
+     "glyph": "3",
+     "D": 0.22368643858913423,
+     "file": "glyphs/babylonian_cuneiform/3.png",
+     "schematic": false
+    },
+    {
+     "system": "indian_regional_digits",
+     "glyph": "si5",
+     "D": 0.35020916653372053,
+     "file": "glyphs/indian_regional_digits/si5.png",
+     "schematic": false
+    },
+    {
+     "system": "computus_calendar_notations",
+     "glyph": "epact3",
+     "D": 0.36665831225170636,
+     "file": "glyphs/computus_calendar_notations/epact3.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3135179724581871,
+   "null_mean": 0.6215220689619082,
+   "null_sd": 0.006273174469749781,
+   "matched_null": 0.6152025901789929,
+   "z": -49.09859416318965
+  },
+  {
+   "id": "c043",
+   "n": 265,
+   "eva": "o",
+   "eva_share": 0.13962264150943396,
+   "nearest": [
+    {
+     "system": "chinese_standard_financial",
+     "glyph": "f4",
+     "D": 0.39849661779871287,
+     "file": "glyphs/chinese_standard_financial/f4.png",
+     "schematic": false
+    },
+    {
+     "system": "tibetan",
+     "glyph": "4",
+     "D": 0.4553376463118428,
+     "file": "glyphs/tibetan/4.png",
+     "schematic": false
+    },
+    {
+     "system": "latin_ms_number_marks",
+     "glyph": "pro",
+     "D": 0.45837209014965263,
+     "file": "glyphs/latin_ms_number_marks/pro.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.43740211808673607,
+   "null_mean": 0.4844100531239495,
+   "null_sd": 0.0036155636265007597,
+   "matched_null": 0.488181181450294,
+   "z": -13.001547446465919
+  },
+  {
+   "id": "c044",
+   "n": 265,
+   "eva": "n",
+   "eva_share": 0.769811320754717,
+   "nearest": [
+    {
+     "system": "indian_regional_digits",
+     "glyph": "ta10",
+     "D": 0.4013043398426006,
+     "file": "glyphs/indian_regional_digits/ta10.png",
+     "schematic": false
+    },
+    {
+     "system": "tibetan",
+     "glyph": "7",
+     "D": 0.4610247720865153,
+     "file": "glyphs/tibetan/7.png",
+     "schematic": false
+    },
+    {
+     "system": "syriac",
+     "glyph": "2",
+     "D": 0.5095732075598175,
+     "file": "glyphs/syriac/2.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.45730077316297785,
+   "null_mean": 0.5196005967202639,
+   "null_sd": 0.015879755611423917,
+   "matched_null": 0.5374284492702003,
+   "z": -3.9232228227268617
+  },
+  {
+   "id": "c045",
+   "n": 260,
+   "eva": "(second piece of) ch",
+   "eva_share": 0.5269230769230769,
+   "nearest": [
+    {
+     "system": "ogham_notches",
+     "glyph": "b3",
+     "D": 0.3499712623066903,
+     "file": "glyphs/ogham_notches/b3.png",
+     "schematic": false
+    },
+    {
+     "system": "glagolitic",
+     "glyph": "3",
+     "D": 0.4709920229627949,
+     "file": "glyphs/glagolitic/3.png",
+     "schematic": false
+    },
+    {
+     "system": "indian_regional_digits",
+     "glyph": "ta1",
+     "D": 0.47281320972528884,
+     "file": "glyphs/indian_regional_digits/ta1.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.4312588316649247,
+   "null_mean": 0.4855620378900523,
+   "null_sd": 0.005906105135123521,
+   "matched_null": 0.4970866246988789,
+   "z": -9.194417604889846
+  },
+  {
+   "id": "c046",
+   "n": 257,
+   "eva": "y",
+   "eva_share": 0.19455252918287938,
+   "nearest": [
+    {
+     "system": "medieval_hindu_arabic_europe",
+     "glyph": "6",
+     "D": 0.25911021537075085,
+     "file": "glyphs/medieval_hindu_arabic_europe/6.png",
+     "schematic": false
+    },
+    {
+     "system": "latin_ms_number_marks",
+     "glyph": "sup_a",
+     "D": 0.26919321327781515,
+     "file": "glyphs/latin_ms_number_marks/sup_a.png",
+     "schematic": false
+    },
+    {
+     "system": "southeast_asian_other",
+     "glyph": "th5",
+     "D": 0.2771769201865256,
+     "file": "glyphs/southeast_asian_other/th5.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.2684934496116972,
+   "null_mean": 0.2721091226377495,
+   "null_sd": 0.012618506004103582,
+   "matched_null": 0.29198319019365554,
+   "z": -0.2865373078508007
+  },
+  {
+   "id": "c047",
+   "n": 255,
+   "eva": "l",
+   "eva_share": 0.3764705882352941,
+   "nearest": [
+    {
+     "system": "indian_regional_digits",
+     "glyph": "si9",
+     "D": 0.35608466278824735,
+     "file": "glyphs/indian_regional_digits/si9.png",
+     "schematic": false
+    },
+    {
+     "system": "mayan",
+     "glyph": "17",
+     "D": 0.3686229013600188,
+     "file": "glyphs/mayan/17.png",
+     "schematic": false
+    },
+    {
+     "system": "greek_attic_acrophonic",
+     "glyph": "10000",
+     "D": 0.4052324618395522,
+     "file": "glyphs/greek_attic_acrophonic/10000.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.37664667532927276,
+   "null_mean": 0.38263352315480836,
+   "null_sd": 0.0014157666644875422,
+   "matched_null": 0.3859697721490945,
+   "z": -4.228693715577004
+  },
+  {
+   "id": "c048",
+   "n": 255,
+   "eva": "d",
+   "eva_share": 0.1450980392156863,
+   "nearest": [
+    {
+     "system": "arabic_abjad",
+     "glyph": "5",
+     "D": 0.39500385804182764,
+     "file": "glyphs/arabic_abjad/5.png",
+     "schematic": false
+    },
+    {
+     "system": "indian_regional_digits",
+     "glyph": "ta9",
+     "D": 0.46286043120236625,
+     "file": "glyphs/indian_regional_digits/ta9.png",
+     "schematic": false
+    },
+    {
+     "system": "ogham_notches",
+     "glyph": "b5",
+     "D": 0.4785027916387857,
+     "file": "glyphs/ogham_notches/b5.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.44545569362765985,
+   "null_mean": 0.4284478041593082,
+   "null_sd": 0.009577005118191506,
+   "matched_null": 0.4516214521548329,
+   "z": 1.7759088026523422
+  },
+  {
+   "id": "c049",
+   "n": 247,
+   "eva": "k",
+   "eva_share": 0.6437246963562753,
+   "nearest": [
+    {
+     "system": "indian_regional_digits",
+     "glyph": "ta1000",
+     "D": 0.3508646896837939,
+     "file": "glyphs/indian_regional_digits/ta1000.png",
+     "schematic": false
+    },
+    {
+     "system": "southeast_asian_other",
+     "glyph": "th5",
+     "D": 0.3961690262289349,
+     "file": "glyphs/southeast_asian_other/th5.png",
+     "schematic": false
+    },
+    {
+     "system": "tibetan",
+     "glyph": "9",
+     "D": 0.4109076034950534,
+     "file": "glyphs/tibetan/9.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.38598043980259406,
+   "null_mean": 0.3912317216424801,
+   "null_sd": 0.0032302958335956376,
+   "matched_null": 0.3977853158342911,
+   "z": -1.6256344572646761
+  },
+  {
+   "id": "c050",
+   "n": 246,
+   "eva": "ch",
+   "eva_share": 0.3943089430894309,
+   "nearest": [
+    {
+     "system": "indian_regional_digits",
+     "glyph": "ta9",
+     "D": 0.305749237990938,
+     "file": "glyphs/indian_regional_digits/ta9.png",
+     "schematic": false
+    },
+    {
+     "system": "ogham_notches",
+     "glyph": "b5",
+     "D": 0.3058620179138881,
+     "file": "glyphs/ogham_notches/b5.png",
+     "schematic": false
+    },
+    {
+     "system": "brahmi",
+     "glyph": "10",
+     "D": 0.3665211980537892,
+     "file": "glyphs/brahmi/10.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.32604415131953846,
+   "null_mean": 0.49221147509587365,
+   "null_sd": 0.0014747934706110476,
+   "matched_null": 0.4969630551074175,
+   "z": -112.67151259896407
+  },
+  {
+   "id": "c051",
+   "n": 242,
+   "eva": "i",
+   "eva_share": 0.18181818181818182,
+   "nearest": [
+    {
+     "system": "syriac",
+     "glyph": "7",
+     "D": 0.2328066503017397,
+     "file": "glyphs/syriac/7.png",
+     "schematic": false
+    },
+    {
+     "system": "arabic_abjad",
+     "glyph": "1",
+     "D": 0.34575716718708116,
+     "file": "glyphs/arabic_abjad/1.png",
+     "schematic": false
+    },
+    {
+     "system": "phoenician_aramaic_family",
+     "glyph": "ph1",
+     "D": 0.3613661186272113,
+     "file": "glyphs/phoenician_aramaic_family/ph1.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.313309978705344,
+   "null_mean": 0.38452809789911147,
+   "null_sd": 0.008234952123583482,
+   "matched_null": 0.3037993485766823,
+   "z": -8.64827256755246
+  },
+  {
+   "id": "c052",
+   "n": 241,
+   "eva": "k",
+   "eva_share": 0.6639004149377593,
+   "nearest": [
+    {
+     "system": "greek_ionic_alphabetic",
+     "glyph": "5",
+     "D": 0.3160104407566576,
+     "file": "glyphs/greek_ionic_alphabetic/5.png",
+     "schematic": false
+    },
+    {
+     "system": "old_south_arabian_hatran",
+     "glyph": "ha20",
+     "D": 0.33212936446736396,
+     "file": "glyphs/old_south_arabian_hatran/ha20.png",
+     "schematic": false
+    },
+    {
+     "system": "computus_calendar_notations",
+     "glyph": "epact5",
+     "D": 0.33824710312864614,
+     "file": "glyphs/computus_calendar_notations/epact5.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.32879563611755586,
+   "null_mean": 0.3158198084432878,
+   "null_sd": 0.0024526467979039614,
+   "matched_null": 0.31804896156662593,
+   "z": 5.2905385295668035
+  },
+  {
+   "id": "c053",
+   "n": 237,
+   "eva": "y",
+   "eva_share": 0.10126582278481013,
+   "nearest": [
+    {
+     "system": "roman_medieval",
+     "glyph": "500",
+     "D": 0.2777101656186124,
+     "file": "glyphs/roman_medieval/500.png",
+     "schematic": false
+    },
+    {
+     "system": "khmer",
+     "glyph": "8",
+     "D": 0.2973200804941461,
+     "file": "glyphs/khmer/8.png",
+     "schematic": false
+    },
+    {
+     "system": "southeast_asian_other",
+     "glyph": "lo6",
+     "D": 0.2999869482635129,
+     "file": "glyphs/southeast_asian_other/lo6.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.29167239812542384,
+   "null_mean": 0.27071165874500414,
+   "null_sd": 0.008030394724983968,
+   "matched_null": 0.2879321178262245,
+   "z": 2.610175151793226
+  },
+  {
+   "id": "c054",
+   "n": 235,
+   "eva": "o",
+   "eva_share": 0.4340425531914894,
+   "nearest": [
+    {
+     "system": "mongolian_phagspa",
+     "glyph": "0",
+     "D": 0.3708186888523301,
+     "file": "glyphs/mongolian_phagspa/0.png",
+     "schematic": false
+    },
+    {
+     "system": "chinese_counting_rods",
+     "glyph": "u9",
+     "D": 0.3936494130507945,
+     "file": "glyphs/chinese_counting_rods/u9.png",
+     "schematic": false
+    },
+    {
+     "system": "mayan",
+     "glyph": "0",
+     "D": 0.41328335547909206,
+     "file": "glyphs/mayan/0.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.39258381912740553,
+   "null_mean": 0.45431908880526023,
+   "null_sd": 0.011555258919721399,
+   "matched_null": 0.46842682825482923,
+   "z": -5.342611945274457
+  },
+  {
+   "id": "c055",
+   "n": 234,
+   "eva": "q",
+   "eva_share": 0.2222222222222222,
+   "nearest": [
+    {
+     "system": "indian_regional_digits",
+     "glyph": "si9",
+     "D": 0.38448165289524316,
+     "file": "glyphs/indian_regional_digits/si9.png",
+     "schematic": false
+    },
+    {
+     "system": "kharosthi",
+     "glyph": "3",
+     "D": 0.5125262705319309,
+     "file": "glyphs/kharosthi/3.png",
+     "schematic": false
+    },
+    {
+     "system": "tibetan",
+     "glyph": "9",
+     "D": 0.5184466208760639,
+     "file": "glyphs/tibetan/9.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.4718181814344127,
+   "null_mean": 0.4416166534081985,
+   "null_sd": 0.0058397009707574785,
+   "matched_null": 0.4614167077158511,
+   "z": 5.171758452306202
+  },
+  {
+   "id": "c056",
+   "n": 231,
+   "eva": "(first piece of) t",
+   "eva_share": 0.09523809523809523,
+   "nearest": [
+    {
+     "system": "phoenician_aramaic_family",
+     "glyph": "ph1",
+     "D": 0.13881854947816064,
+     "file": "glyphs/phoenician_aramaic_family/ph1.png",
+     "schematic": false
+    },
+    {
+     "system": "arabic_abjad",
+     "glyph": "1",
+     "D": 0.2669818660957233,
+     "file": "glyphs/arabic_abjad/1.png",
+     "schematic": false
+    },
+    {
+     "system": "hebrew_alphabetic",
+     "glyph": "7",
+     "D": 0.376274249127605,
+     "file": "glyphs/hebrew_alphabetic/7.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.2606915549004963,
+   "null_mean": 0.28703534369699135,
+   "null_sd": 0.011614382279984596,
+   "matched_null": 0.2673685566118224,
+   "z": -2.2682038435819565
+  },
+  {
+   "id": "c057",
+   "n": 229,
+   "eva": "ch",
+   "eva_share": 0.4366812227074236,
+   "nearest": [
+    {
+     "system": "babylonian_cuneiform",
+     "glyph": "2",
+     "D": 0.19045336729792897,
+     "file": "glyphs/babylonian_cuneiform/2.png",
+     "schematic": false
+    },
+    {
+     "system": "indian_regional_digits",
+     "glyph": "ta9",
+     "D": 0.3014151297191881,
+     "file": "glyphs/indian_regional_digits/ta9.png",
+     "schematic": false
+    },
+    {
+     "system": "rumi_fasi",
+     "glyph": "3",
+     "D": 0.3555160442846666,
+     "file": "glyphs/rumi_fasi/3.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.28246151376726125,
+   "null_mean": 0.487569536897772,
+   "null_sd": 0.017150477881194195,
+   "matched_null": 0.5329405348448913,
+   "z": -11.959317553250093
+  },
+  {
+   "id": "c058",
+   "n": 220,
+   "eva": "cth",
+   "eva_share": 0.08636363636363636,
+   "nearest": [
+    {
+     "system": "indian_regional_digits",
+     "glyph": "ta5",
+     "D": 0.28971822039939904,
+     "file": "glyphs/indian_regional_digits/ta5.png",
+     "schematic": false
+    },
+    {
+     "system": "japanese",
+     "glyph": "d1",
+     "D": 0.30655285868879123,
+     "file": "glyphs/japanese/d1.png",
+     "schematic": false
+    },
+    {
+     "system": "southeast_asian_other",
+     "glyph": "lo6",
+     "D": 0.33609345892749215,
+     "file": "glyphs/southeast_asian_other/lo6.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3107881793385608,
+   "null_mean": 0.34975074039724563,
+   "null_sd": 0.0037202269014277745,
+   "matched_null": 0.3561570490731908,
+   "z": -10.473165110054554
+  },
+  {
+   "id": "c059",
+   "n": 219,
+   "eva": "e",
+   "eva_share": 0.5616438356164384,
+   "nearest": [
+    {
+     "system": "chinese_standard_financial",
+     "glyph": "f4",
+     "D": 0.46649905196872216,
+     "file": "glyphs/chinese_standard_financial/f4.png",
+     "schematic": false
+    },
+    {
+     "system": "devanagari_positional",
+     "glyph": "5",
+     "D": 0.47300638897398,
+     "file": "glyphs/devanagari_positional/5.png",
+     "schematic": false
+    },
+    {
+     "system": "latin_ms_number_marks",
+     "glyph": "pro",
+     "D": 0.5070466004939549,
+     "file": "glyphs/latin_ms_number_marks/pro.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.48218401381221904,
+   "null_mean": 0.5381389567180148,
+   "null_sd": 0.0027715505712655737,
+   "matched_null": 0.5470522444875132,
+   "z": -20.18903183542245
+  },
+  {
+   "id": "c060",
+   "n": 219,
+   "eva": "sh",
+   "eva_share": 0.1461187214611872,
+   "nearest": [
+    {
+     "system": "rumi_fasi",
+     "glyph": "1",
+     "D": 0.4578387573630306,
+     "file": "glyphs/rumi_fasi/1.png",
+     "schematic": false
+    },
+    {
+     "system": "southeast_asian_other",
+     "glyph": "my6",
+     "D": 0.4655027495181261,
+     "file": "glyphs/southeast_asian_other/my6.png",
+     "schematic": false
+    },
+    {
+     "system": "mongolian_phagspa",
+     "glyph": "8",
+     "D": 0.5235324190581289,
+     "file": "glyphs/mongolian_phagspa/8.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.4822913086464285,
+   "null_mean": 0.545866841441207,
+   "null_sd": 0.008201964749276905,
+   "matched_null": 0.5490391543124551,
+   "z": -7.751255581673626
+  },
+  {
+   "id": "c061",
+   "n": 216,
+   "eva": "(first piece of) k",
+   "eva_share": 0.17592592592592593,
+   "nearest": [
+    {
+     "system": "arabic_abjad",
+     "glyph": "1",
+     "D": 0.07397228389023597,
+     "file": "glyphs/arabic_abjad/1.png",
+     "schematic": false
+    },
+    {
+     "system": "phoenician_aramaic_family",
+     "glyph": "ph1",
+     "D": 0.198179581735485,
+     "file": "glyphs/phoenician_aramaic_family/ph1.png",
+     "schematic": false
+    },
+    {
+     "system": "hebrew_alphabetic",
+     "glyph": "7",
+     "D": 0.2496906763637058,
+     "file": "glyphs/hebrew_alphabetic/7.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.1739475139964756,
+   "null_mean": 0.21146954431876044,
+   "null_sd": 0.008749430686037667,
+   "matched_null": 0.1821683646632996,
+   "z": -4.288510576311198
+  },
+  {
+   "id": "c062",
+   "n": 212,
+   "eva": "i",
+   "eva_share": 0.10377358490566038,
+   "nearest": [
+    {
+     "system": "chinese_standard_financial",
+     "glyph": "f4",
+     "D": 0.43800719163588353,
+     "file": "glyphs/chinese_standard_financial/f4.png",
+     "schematic": false
+    },
+    {
+     "system": "latin_ms_number_marks",
+     "glyph": "per",
+     "D": 0.44066357185569266,
+     "file": "glyphs/latin_ms_number_marks/per.png",
+     "schematic": false
+    },
+    {
+     "system": "southeast_asian_other",
+     "glyph": "lo8",
+     "D": 0.48911250079678903,
+     "file": "glyphs/southeast_asian_other/lo8.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.4559277547627884,
+   "null_mean": 0.43726657041018147,
+   "null_sd": 0.012410311730257629,
+   "matched_null": 0.4561120798563794,
+   "z": 1.503683650703583
+  },
+  {
+   "id": "c063",
+   "n": 208,
+   "eva": "o",
+   "eva_share": 0.17307692307692307,
+   "nearest": [
+    {
+     "system": "phoenician_aramaic_family",
+     "glyph": "na100",
+     "D": 0.31573078494591766,
+     "file": "glyphs/phoenician_aramaic_family/na100.png",
+     "schematic": false
+    },
+    {
+     "system": "arabic_east_digits",
+     "glyph": "p4",
+     "D": 0.34623981698684253,
+     "file": "glyphs/arabic_east_digits/p4.png",
+     "schematic": false
+    },
+    {
+     "system": "southeast_asian_other",
+     "glyph": "my9",
+     "D": 0.3773942740580538,
+     "file": "glyphs/southeast_asian_other/my9.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3464549586636047,
+   "null_mean": 0.3883806665954309,
+   "null_sd": 0.008217095362690987,
+   "matched_null": 0.3853630241332287,
+   "z": -5.102253409389994
+  },
+  {
+   "id": "c064",
+   "n": 205,
+   "eva": "q",
+   "eva_share": 0.3024390243902439,
+   "nearest": [
+    {
+     "system": "babylonian_cuneiform",
+     "glyph": "2",
+     "D": 0.25182728500893903,
+     "file": "glyphs/babylonian_cuneiform/2.png",
+     "schematic": false
+    },
+    {
+     "system": "indian_regional_digits",
+     "glyph": "ta9",
+     "D": 0.31293831576131853,
+     "file": "glyphs/indian_regional_digits/ta9.png",
+     "schematic": false
+    },
+    {
+     "system": "rumi_fasi",
+     "glyph": "3",
+     "D": 0.32321027979846473,
+     "file": "glyphs/rumi_fasi/3.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.2959919601895741,
+   "null_mean": 0.5089269753260045,
+   "null_sd": 0.0051412909909822205,
+   "matched_null": 0.5286849280410967,
+   "z": -41.41663525625786
+  },
+  {
+   "id": "c065",
+   "n": 201,
+   "eva": "ch",
+   "eva_share": 0.20398009950248755,
+   "nearest": [
+    {
+     "system": "armenian",
+     "glyph": "10",
+     "D": 0.3099141534380676,
+     "file": "glyphs/armenian/10.png",
+     "schematic": false
+    },
+    {
+     "system": "ogham_notches",
+     "glyph": "b5",
+     "D": 0.31953462218988743,
+     "file": "glyphs/ogham_notches/b5.png",
+     "schematic": false
+    },
+    {
+     "system": "aegean_linear",
+     "glyph": "7",
+     "D": 0.3223285428697811,
+     "file": "glyphs/aegean_linear/7.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.317259106165912,
+   "null_mean": 0.33685408677160766,
+   "null_sd": 0.005284158173789544,
+   "matched_null": 0.3487309066443707,
+   "z": -3.7082494984046948
+  },
+  {
+   "id": "c066",
+   "n": 196,
+   "eva": "y",
+   "eva_share": 0.5714285714285714,
+   "nearest": [
+    {
+     "system": "japanese",
+     "glyph": "d3",
+     "D": 0.3531540569090951,
+     "file": "glyphs/japanese/d3.png",
+     "schematic": false
+    },
+    {
+     "system": "ogham_notches",
+     "glyph": "b5",
+     "D": 0.3537161905066899,
+     "file": "glyphs/ogham_notches/b5.png",
+     "schematic": false
+    },
+    {
+     "system": "chinese_standard_financial",
+     "glyph": "f3",
+     "D": 0.36642572046241884,
+     "file": "glyphs/chinese_standard_financial/f3.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.35776532262606797,
+   "null_mean": 0.41719414276392885,
+   "null_sd": 0.0023046046150576377,
+   "matched_null": 0.42285169752470336,
+   "z": -25.78698053565863
+  },
+  {
+   "id": "c067",
+   "n": 189,
+   "eva": "sh",
+   "eva_share": 0.3492063492063492,
+   "nearest": [
+    {
+     "system": "computus_calendar_notations",
+     "glyph": "epact1",
+     "D": 0.32298036544672126,
+     "file": "glyphs/computus_calendar_notations/epact1.png",
+     "schematic": false
+    },
+    {
+     "system": "arabic_abjad",
+     "glyph": "100",
+     "D": 0.335564111796188,
+     "file": "glyphs/arabic_abjad/100.png",
+     "schematic": false
+    },
+    {
+     "system": "phoenician_aramaic_family",
+     "glyph": "na20",
+     "D": 0.3732626703546769,
+     "file": "glyphs/phoenician_aramaic_family/na20.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.343935715865862,
+   "null_mean": 0.45256621033054134,
+   "null_sd": 0.01630928385651592,
+   "matched_null": 0.47358078549616767,
+   "z": -6.660653451109416
+  },
+  {
+   "id": "c068",
+   "n": 181,
+   "eva": "y",
+   "eva_share": 0.16574585635359115,
+   "nearest": [
+    {
+     "system": "suzhou_huama",
+     "glyph": "2",
+     "D": 0.3241166897459554,
+     "file": "glyphs/suzhou_huama/2.png",
+     "schematic": false
+    },
+    {
+     "system": "southeast_asian_other",
+     "glyph": "th9",
+     "D": 0.34112264467495607,
+     "file": "glyphs/southeast_asian_other/th9.png",
+     "schematic": false
+    },
+    {
+     "system": "latin_ms_number_marks",
+     "glyph": "sup_a",
+     "D": 0.3493550774646904,
+     "file": "glyphs/latin_ms_number_marks/sup_a.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3381981372952006,
+   "null_mean": 0.3462416891718864,
+   "null_sd": 0.005373814082362305,
+   "matched_null": 0.35461830771385155,
+   "z": -1.4968047380502545
+  },
+  {
+   "id": "c069",
+   "n": 180,
+   "eva": "d",
+   "eva_share": 0.45,
+   "nearest": [
+    {
+     "system": "computus_calendar_notations",
+     "glyph": "epact9",
+     "D": 0.3279853165404698,
+     "file": "glyphs/computus_calendar_notations/epact9.png",
+     "schematic": false
+    },
+    {
+     "system": "phoenician_aramaic_family",
+     "glyph": "ph1",
+     "D": 0.4331506162626684,
+     "file": "glyphs/phoenician_aramaic_family/ph1.png",
+     "schematic": false
+    },
+    {
+     "system": "syriac",
+     "glyph": "7",
+     "D": 0.46862501304358,
+     "file": "glyphs/syriac/7.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.40992031528223943,
+   "null_mean": 0.4706506322739211,
+   "null_sd": 0.013136114727364366,
+   "matched_null": 0.428566272590502,
+   "z": -4.623156361600252
+  },
+  {
+   "id": "c070",
+   "n": 177,
+   "eva": "l",
+   "eva_share": 0.24293785310734464,
+   "nearest": [
+    {
+     "system": "phoenician_aramaic_family",
+     "glyph": "ph20",
+     "D": 0.3817614235992273,
+     "file": "glyphs/phoenician_aramaic_family/ph20.png",
+     "schematic": false
+    },
+    {
+     "system": "khmer",
+     "glyph": "9",
+     "D": 0.40341708867208315,
+     "file": "glyphs/khmer/9.png",
+     "schematic": false
+    },
+    {
+     "system": "greek_ionic_alphabetic",
+     "glyph": "6",
+     "D": 0.40516190236248273,
+     "file": "glyphs/greek_ionic_alphabetic/6.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.39678013821126434,
+   "null_mean": 0.44858750657148233,
+   "null_sd": 0.013118405746021584,
+   "matched_null": 0.46341092841349607,
+   "z": -3.94921192513943
+  },
+  {
+   "id": "c071",
+   "n": 175,
+   "eva": "y",
+   "eva_share": 0.7657142857142857,
+   "nearest": [
+    {
+     "system": "tibetan",
+     "glyph": "1",
+     "D": 0.2404554700016421,
+     "file": "glyphs/tibetan/1.png",
+     "schematic": false
+    },
+    {
+     "system": "phoenician_aramaic_family",
+     "glyph": "na100",
+     "D": 0.25643142162709925,
+     "file": "glyphs/phoenician_aramaic_family/na100.png",
+     "schematic": false
+    },
+    {
+     "system": "hebrew_alphabetic",
+     "glyph": "10",
+     "D": 0.2951893969979466,
+     "file": "glyphs/hebrew_alphabetic/10.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.2640254295422293,
+   "null_mean": 0.3986299414684612,
+   "null_sd": 0.00470111133236456,
+   "matched_null": 0.40608797942924146,
+   "z": -28.632481508589834
+  },
+  {
+   "id": "c072",
+   "n": 175,
+   "eva": "d",
+   "eva_share": 0.4342857142857143,
+   "nearest": [
+    {
+     "system": "phoenician_aramaic_family",
+     "glyph": "ph1",
+     "D": 0.34712645344455995,
+     "file": "glyphs/phoenician_aramaic_family/ph1.png",
+     "schematic": false
+    },
+    {
+     "system": "ethiopic",
+     "glyph": "2",
+     "D": 0.3585529864717435,
+     "file": "glyphs/ethiopic/2.png",
+     "schematic": false
+    },
+    {
+     "system": "computus_calendar_notations",
+     "glyph": "epact9",
+     "D": 0.3843629331326427,
+     "file": "glyphs/computus_calendar_notations/epact9.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.36334745768298204,
+   "null_mean": 0.3826561551834914,
+   "null_sd": 0.0107008605734322,
+   "matched_null": 0.38493039373584376,
+   "z": -1.8044058759201629
+  },
+  {
+   "id": "c073",
+   "n": 175,
+   "eva": "sh",
+   "eva_share": 0.7314285714285714,
+   "nearest": [
+    {
+     "system": "chinese_counting_rods",
+     "glyph": "u7",
+     "D": 0.38912583678403667,
+     "file": "glyphs/chinese_counting_rods/u7.png",
+     "schematic": false
+    },
+    {
+     "system": "iranian_middle_persian",
+     "glyph": "sg1",
+     "D": 0.5810108766322631,
+     "file": "glyphs/iranian_middle_persian/sg1.png",
+     "schematic": false
+    },
+    {
+     "system": "coptic",
+     "glyph": "1",
+     "D": 0.59120880322854,
+     "file": "glyphs/coptic/1.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.5204485055482799,
+   "null_mean": 0.47490696932771026,
+   "null_sd": 0.02759404119091844,
+   "matched_null": 0.5086955337763611,
+   "z": 1.6504119224532454
+  },
+  {
+   "id": "c074",
+   "n": 169,
+   "eva": "o",
+   "eva_share": 0.6331360946745562,
+   "nearest": [
+    {
+     "system": "tally_marks",
+     "glyph": "5",
+     "D": 0.4017162336601135,
+     "file": "glyphs/tally_marks/5.png",
+     "schematic": false
+    },
+    {
+     "system": "chinese_counting_rods",
+     "glyph": "t3",
+     "D": 0.41667290488161624,
+     "file": "glyphs/chinese_counting_rods/t3.png",
+     "schematic": false
+    },
+    {
+     "system": "chinese_standard_financial",
+     "glyph": "0",
+     "D": 0.4435570775174044,
+     "file": "glyphs/chinese_standard_financial/0.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.42064873868637803,
+   "null_mean": 0.4496379243031992,
+   "null_sd": 0.0043546623304830424,
+   "matched_null": 0.45842253069618105,
+   "z": -6.657044050660408
+  },
+  {
+   "id": "c075",
+   "n": 169,
+   "eva": "n",
+   "eva_share": 0.4970414201183432,
+   "nearest": [
+    {
+     "system": "chinese_standard_financial",
+     "glyph": "2",
+     "D": 0.3854678034788527,
+     "file": "glyphs/chinese_standard_financial/2.png",
+     "schematic": false
+    },
+    {
+     "system": "syriac",
+     "glyph": "2",
+     "D": 0.38697517618439015,
+     "file": "glyphs/syriac/2.png",
+     "schematic": false
+    },
+    {
+     "system": "indian_regional_digits",
+     "glyph": "ta10",
+     "D": 0.4291827369545959,
+     "file": "glyphs/indian_regional_digits/ta10.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.4005419055392796,
+   "null_mean": 0.5060629374042397,
+   "null_sd": 0.006038740227175658,
+   "matched_null": 0.5165591740918836,
+   "z": -17.47401120453586
+  },
+  {
+   "id": "c076",
+   "n": 167,
+   "eva": "ch",
+   "eva_share": 0.1437125748502994,
+   "nearest": [
+    {
+     "system": "syriac",
+     "glyph": "2",
+     "D": 0.3338795100803391,
+     "file": "glyphs/syriac/2.png",
+     "schematic": false
+    },
+    {
+     "system": "indian_regional_digits",
+     "glyph": "ta8",
+     "D": 0.38956775225165957,
+     "file": "glyphs/indian_regional_digits/ta8.png",
+     "schematic": false
+    },
+    {
+     "system": "computus_calendar_notations",
+     "glyph": "epact4",
+     "D": 0.40571932829448887,
+     "file": "glyphs/computus_calendar_notations/epact4.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.37638886354216256,
+   "null_mean": 0.5690663936444075,
+   "null_sd": 0.007657527770901747,
+   "matched_null": 0.5735393247501055,
+   "z": -25.161842138211817
+  },
+  {
+   "id": "c077",
+   "n": 164,
+   "eva": "d",
+   "eva_share": 0.16463414634146342,
+   "nearest": [
+    {
+     "system": "ethiopic",
+     "glyph": "100",
+     "D": 0.29305346879809935,
+     "file": "glyphs/ethiopic/100.png",
+     "schematic": false
+    },
+    {
+     "system": "arabic_east_digits",
+     "glyph": "p4",
+     "D": 0.3047315682184664,
+     "file": "glyphs/arabic_east_digits/p4.png",
+     "schematic": false
+    },
+    {
+     "system": "southeast_asian_other",
+     "glyph": "my3",
+     "D": 0.32208773926154705,
+     "file": "glyphs/southeast_asian_other/my3.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.306624258759371,
+   "null_mean": 0.2629282362463936,
+   "null_sd": 0.0046183848242471355,
+   "matched_null": 0.26105364401955294,
+   "z": 9.46131920888192
+  },
+  {
+   "id": "c078",
+   "n": 156,
+   "eva": "d",
+   "eva_share": 0.4166666666666667,
+   "nearest": [
+    {
+     "system": "indian_regional_digits",
+     "glyph": "ta8",
+     "D": 0.3694886539047322,
+     "file": "glyphs/indian_regional_digits/ta8.png",
+     "schematic": false
+    },
+    {
+     "system": "rumi_fasi",
+     "glyph": "3",
+     "D": 0.3835958077452915,
+     "file": "glyphs/rumi_fasi/3.png",
+     "schematic": false
+    },
+    {
+     "system": "brahmi",
+     "glyph": "10",
+     "D": 0.4123682419171452,
+     "file": "glyphs/brahmi/10.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3884842345223896,
+   "null_mean": 0.4893516919265872,
+   "null_sd": 0.006722301177991221,
+   "matched_null": 0.5026705627592495,
+   "z": -15.004897836106958
+  },
+  {
+   "id": "c079",
+   "n": 155,
+   "eva": "i",
+   "eva_share": 0.1870967741935484,
+   "nearest": [
+    {
+     "system": "indian_regional_digits",
+     "glyph": "ta6",
+     "D": 0.43779171113410104,
+     "file": "glyphs/indian_regional_digits/ta6.png",
+     "schematic": false
+    },
+    {
+     "system": "mayan",
+     "glyph": "17",
+     "D": 0.4663848504679262,
+     "file": "glyphs/mayan/17.png",
+     "schematic": false
+    },
+    {
+     "system": "computus_calendar_notations",
+     "glyph": "epact2",
+     "D": 0.4999596015639762,
+     "file": "glyphs/computus_calendar_notations/epact2.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.46804538772200116,
+   "null_mean": 0.4984771158980551,
+   "null_sd": 0.003617686756213188,
+   "matched_null": 0.5058365117194383,
+   "z": -8.411927791111616
+  },
+  {
+   "id": "c080",
+   "n": 154,
+   "eva": "(second piece of) y",
+   "eva_share": 0.37662337662337664,
+   "nearest": [
+    {
+     "system": "iranian_middle_persian",
+     "glyph": "ip1",
+     "D": 0.23498557176112667,
+     "file": "glyphs/iranian_middle_persian/ip1.png",
+     "schematic": false
+    },
+    {
+     "system": "hebrew_alphabetic",
+     "glyph": "6",
+     "D": 0.24821904535305397,
+     "file": "glyphs/hebrew_alphabetic/6.png",
+     "schematic": false
+    },
+    {
+     "system": "arabic_abjad",
+     "glyph": "1",
+     "D": 0.3116273643922501,
+     "file": "glyphs/arabic_abjad/1.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.2649439938354769,
+   "null_mean": 0.330618079853479,
+   "null_sd": 0.0077400423020181405,
+   "matched_null": 0.31751221358505344,
+   "z": -8.484976563487473
+  },
+  {
+   "id": "c081",
+   "n": 151,
+   "eva": "n",
+   "eva_share": 0.4768211920529801,
+   "nearest": [
+    {
+     "system": "tibetan",
+     "glyph": "2",
+     "D": 0.41568348246977804,
+     "file": "glyphs/tibetan/2.png",
+     "schematic": false
+    },
+    {
+     "system": "greek_ionic_alphabetic",
+     "glyph": "3",
+     "D": 0.4205494450307085,
+     "file": "glyphs/greek_ionic_alphabetic/3.png",
+     "schematic": false
+    },
+    {
+     "system": "phoenician_aramaic_family",
+     "glyph": "ph20",
+     "D": 0.43694031828185526,
+     "file": "glyphs/phoenician_aramaic_family/ph20.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.42439108192744723,
+   "null_mean": 0.4413430890189785,
+   "null_sd": 0.013653756502188016,
+   "matched_null": 0.47252403420255334,
+   "z": -1.2415635101776719
+  },
+  {
+   "id": "c082",
+   "n": 147,
+   "eva": "sh",
+   "eva_share": 0.2857142857142857,
+   "nearest": [
+    {
+     "system": "babylonian_cuneiform",
+     "glyph": "2",
+     "D": 0.1970335708716039,
+     "file": "glyphs/babylonian_cuneiform/2.png",
+     "schematic": false
+    },
+    {
+     "system": "indian_regional_digits",
+     "glyph": "ta9",
+     "D": 0.33623752623464553,
+     "file": "glyphs/indian_regional_digits/ta9.png",
+     "schematic": false
+    },
+    {
+     "system": "rumi_fasi",
+     "glyph": "3",
+     "D": 0.3905990352922472,
+     "file": "glyphs/rumi_fasi/3.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3079567107994989,
+   "null_mean": 0.5747429235652658,
+   "null_sd": 0.007186747609758394,
+   "matched_null": 0.5903988105424971,
+   "z": -37.12196255251174
+  },
+  {
+   "id": "c083",
+   "n": 147,
+   "eva": "l",
+   "eva_share": 0.10204081632653061,
+   "nearest": [
+    {
+     "system": "egyptian_hieroglyphic",
+     "glyph": "1000000",
+     "D": 0.30488595018357845,
+     "file": "glyphs/egyptian_hieroglyphic/1000000.png",
+     "schematic": false
+    },
+    {
+     "system": "kharosthi",
+     "glyph": "100",
+     "D": 0.31422437589891,
+     "file": "glyphs/kharosthi/100.png",
+     "schematic": false
+    },
+    {
+     "system": "coptic",
+     "glyph": "7",
+     "D": 0.3414805190975134,
+     "file": "glyphs/coptic/7.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.32019694839333396,
+   "null_mean": 0.35387957251945606,
+   "null_sd": 0.0012507762983884816,
+   "matched_null": 0.3525266226040425,
+   "z": -26.929353586381254
+  },
+  {
+   "id": "c084",
+   "n": 147,
+   "eva": "t",
+   "eva_share": 0.47619047619047616,
+   "nearest": [
+    {
+     "system": "suzhou_huama",
+     "glyph": "20",
+     "D": 0.21825965762829794,
+     "file": "glyphs/suzhou_huama/20.png",
+     "schematic": false
+    },
+    {
+     "system": "mongolian_phagspa",
+     "glyph": "9",
+     "D": 0.29334614574369183,
+     "file": "glyphs/mongolian_phagspa/9.png",
+     "schematic": false
+    },
+    {
+     "system": "chinese_counting_rods",
+     "glyph": "t7",
+     "D": 0.31021705745718947,
+     "file": "glyphs/chinese_counting_rods/t7.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.2739409536097264,
+   "null_mean": 0.3062821490568296,
+   "null_sd": 0.0020065081243359015,
+   "matched_null": 0.31120531829904435,
+   "z": -16.11814023412787
+  },
+  {
+   "id": "c085",
+   "n": 140,
+   "eva": "(none)",
+   "eva_share": 0.07857142857142857,
+   "nearest": [
+    {
+     "system": "arabic_east_digits",
+     "glyph": "p6",
+     "D": 0.2827301072106596,
+     "file": "glyphs/arabic_east_digits/p6.png",
+     "schematic": false
+    },
+    {
+     "system": "rumi_fasi",
+     "glyph": "5",
+     "D": 0.3152171138067519,
+     "file": "glyphs/rumi_fasi/5.png",
+     "schematic": false
+    },
+    {
+     "system": "hebrew_alphabetic",
+     "glyph": "7",
+     "D": 0.36544599928838595,
+     "file": "glyphs/hebrew_alphabetic/7.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3211310734352658,
+   "null_mean": 0.34949952350967106,
+   "null_sd": 0.001369881997148412,
+   "matched_null": 0.34853226815947785,
+   "z": -20.7086664579806
+  },
+  {
+   "id": "c086",
+   "n": 140,
+   "eva": "k",
+   "eva_share": 0.6071428571428571,
+   "nearest": [
+    {
+     "system": "indian_regional_digits",
+     "glyph": "ta1000",
+     "D": 0.3014575964590379,
+     "file": "glyphs/indian_regional_digits/ta1000.png",
+     "schematic": false
+    },
+    {
+     "system": "old_south_arabian_hatran",
+     "glyph": "ha100",
+     "D": 0.31786775655356786,
+     "file": "glyphs/old_south_arabian_hatran/ha100.png",
+     "schematic": false
+    },
+    {
+     "system": "southeast_asian_other",
+     "glyph": "th5",
+     "D": 0.3547385273714353,
+     "file": "glyphs/southeast_asian_other/th5.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.32468796012801365,
+   "null_mean": 0.36095961272432786,
+   "null_sd": 0.002516850001665226,
+   "matched_null": 0.3666069788460105,
+   "z": -14.411521608675194
+  },
+  {
+   "id": "c087",
+   "n": 137,
+   "eva": "y",
+   "eva_share": 0.17518248175182483,
+   "nearest": [
+    {
+     "system": "suzhou_huama",
+     "glyph": "20",
+     "D": 0.29383242382661523,
+     "file": "glyphs/suzhou_huama/20.png",
+     "schematic": false
+    },
+    {
+     "system": "medieval_hindu_arabic_europe",
+     "glyph": "4",
+     "D": 0.3044172313649125,
+     "file": "glyphs/medieval_hindu_arabic_europe/4.png",
+     "schematic": true
+    },
+    {
+     "system": "chinese_standard_financial",
+     "glyph": "1000",
+     "D": 0.3115710983310505,
+     "file": "glyphs/chinese_standard_financial/1000.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.30327358450752606,
+   "null_mean": 0.3626819569404515,
+   "null_sd": 0.0067224929334637725,
+   "matched_null": 0.378750535964994,
+   "z": -8.837251921819917
+  },
+  {
+   "id": "c088",
+   "n": 137,
+   "eva": "n",
+   "eva_share": 0.6642335766423357,
+   "nearest": [
+    {
+     "system": "mongolian_phagspa",
+     "glyph": "7",
+     "D": 0.32903114978707776,
+     "file": "glyphs/mongolian_phagspa/7.png",
+     "schematic": false
+    },
+    {
+     "system": "indian_regional_digits",
+     "glyph": "si7",
+     "D": 0.34600591693303695,
+     "file": "glyphs/indian_regional_digits/si7.png",
+     "schematic": false
+    },
+    {
+     "system": "aegean_linear",
+     "glyph": "7",
+     "D": 0.3574059191822123,
+     "file": "glyphs/aegean_linear/7.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.34414766196744234,
+   "null_mean": 0.32732825273764876,
+   "null_sd": 0.01098689952462601,
+   "matched_null": 0.3689529891489851,
+   "z": 1.5308602450795472
+  },
+  {
+   "id": "c089",
+   "n": 135,
+   "eva": "t",
+   "eva_share": 0.4444444444444444,
+   "nearest": [
+    {
+     "system": "egyptian_hieroglyphic",
+     "glyph": "1000000",
+     "D": 0.2974624199598966,
+     "file": "glyphs/egyptian_hieroglyphic/1000000.png",
+     "schematic": false
+    },
+    {
+     "system": "ethiopic",
+     "glyph": "20",
+     "D": 0.3123575447872304,
+     "file": "glyphs/ethiopic/20.png",
+     "schematic": false
+    },
+    {
+     "system": "southeast_asian_other",
+     "glyph": "lo3",
+     "D": 0.3239001661021404,
+     "file": "glyphs/southeast_asian_other/lo3.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.31124004361642243,
+   "null_mean": 0.3124033650331395,
+   "null_sd": 0.003927563816365516,
+   "matched_null": 0.3175774718839543,
+   "z": -0.2961940721817437
+  },
+  {
+   "id": "c090",
+   "n": 134,
+   "eva": "d",
+   "eva_share": 0.09701492537313433,
+   "nearest": [
+    {
+     "system": "greek_ionic_alphabetic",
+     "glyph": "4",
+     "D": 0.271383066969283,
+     "file": "glyphs/greek_ionic_alphabetic/4.png",
+     "schematic": false
+    },
+    {
+     "system": "devanagari_positional",
+     "glyph": "3",
+     "D": 0.28287396491980527,
+     "file": "glyphs/devanagari_positional/3.png",
+     "schematic": false
+    },
+    {
+     "system": "ethiopic",
+     "glyph": "2",
+     "D": 0.2963042962839289,
+     "file": "glyphs/ethiopic/2.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.283520442724339,
+   "null_mean": 0.2726138505390273,
+   "null_sd": 0.0026748242821710397,
+   "matched_null": 0.27854910185889337,
+   "z": 4.077497045511435
+  },
+  {
+   "id": "c091",
+   "n": 126,
+   "eva": "r",
+   "eva_share": 0.3888888888888889,
+   "nearest": [
+    {
+     "system": "medieval_hindu_arabic_europe",
+     "glyph": "9",
+     "D": 0.33618349145437904,
+     "file": "glyphs/medieval_hindu_arabic_europe/9.png",
+     "schematic": false
+    },
+    {
+     "system": "latin_ms_number_marks",
+     "glyph": "us",
+     "D": 0.35183981161168365,
+     "file": "glyphs/latin_ms_number_marks/us.png",
+     "schematic": false
+    },
+    {
+     "system": "tibetan",
+     "glyph": "9",
+     "D": 0.3622157111209539,
+     "file": "glyphs/tibetan/9.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3500796713956722,
+   "null_mean": 0.35554753859902616,
+   "null_sd": 0.0030565860870662175,
+   "matched_null": 0.3675559556311176,
+   "z": -1.7888799002295546
+  },
+  {
+   "id": "c092",
+   "n": 125,
+   "eva": "o",
+   "eva_share": 0.144,
+   "nearest": [
+    {
+     "system": "greek_attic_acrophonic",
+     "glyph": "1",
+     "D": 0.37721939600591975,
+     "file": "glyphs/greek_attic_acrophonic/1.png",
+     "schematic": false
+    },
+    {
+     "system": "roman_classical",
+     "glyph": "1",
+     "D": 0.37721939600591975,
+     "file": "glyphs/roman_classical/1.png",
+     "schematic": false
+    },
+    {
+     "system": "chinese_counting_rods",
+     "glyph": "t1",
+     "D": 0.3881845289101555,
+     "file": "glyphs/chinese_counting_rods/t1.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.38087444030733164,
+   "null_mean": 0.38063411277050635,
+   "null_sd": 0.001941201818335712,
+   "matched_null": 0.29775074704328275,
+   "z": 0.12380341433428148
+  },
+  {
+   "id": "c093",
+   "n": 125,
+   "eva": "cth y",
+   "eva_share": 0.056,
+   "nearest": [
+    {
+     "system": "indian_regional_digits",
+     "glyph": "ta8",
+     "D": 0.28538426478683643,
+     "file": "glyphs/indian_regional_digits/ta8.png",
+     "schematic": false
+    },
+    {
+     "system": "southeast_asian_other",
+     "glyph": "my8",
+     "D": 0.29459398182896185,
+     "file": "glyphs/southeast_asian_other/my8.png",
+     "schematic": false
+    },
+    {
+     "system": "armenian",
+     "glyph": "9",
+     "D": 0.3036319430664698,
+     "file": "glyphs/armenian/9.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.29453672989408936,
+   "null_mean": 0.3089839487554953,
+   "null_sd": 0.0017124982881152823,
+   "matched_null": 0.3093351361318836,
+   "z": -8.436335688820076
+  },
+  {
+   "id": "c094",
+   "n": 121,
+   "eva": "(none)",
+   "eva_share": 0.06611570247933884,
+   "nearest": [
+    {
+     "system": "chinese_standard_financial",
+     "glyph": "f4",
+     "D": 0.33801567721494863,
+     "file": "glyphs/chinese_standard_financial/f4.png",
+     "schematic": false
+    },
+    {
+     "system": "suzhou_huama",
+     "glyph": "30",
+     "D": 0.4404807834710779,
+     "file": "glyphs/suzhou_huama/30.png",
+     "schematic": false
+    },
+    {
+     "system": "georgian",
+     "glyph": "2",
+     "D": 0.44125298658552464,
+     "file": "glyphs/georgian/2.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.406583149090517,
+   "null_mean": 0.4914459528997564,
+   "null_sd": 0.0053698410199478,
+   "matched_null": 0.4988925591027594,
+   "z": -15.803594126976632
+  },
+  {
+   "id": "c095",
+   "n": 121,
+   "eva": "(first piece of) y",
+   "eva_share": 0.06611570247933884,
+   "nearest": [
+    {
+     "system": "southeast_asian_other",
+     "glyph": "my4",
+     "D": 0.34371300621156275,
+     "file": "glyphs/southeast_asian_other/my4.png",
+     "schematic": false
+    },
+    {
+     "system": "hebrew_alphabetic",
+     "glyph": "7",
+     "D": 0.35223766230793896,
+     "file": "glyphs/hebrew_alphabetic/7.png",
+     "schematic": false
+    },
+    {
+     "system": "egyptian_hieroglyphic",
+     "glyph": "10000",
+     "D": 0.35739032220538947,
+     "file": "glyphs/egyptian_hieroglyphic/10000.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3511136635749637,
+   "null_mean": 0.28214666270965355,
+   "null_sd": 0.009663235221416603,
+   "matched_null": 0.28118295313030556,
+   "z": 7.137050081882381
+  },
+  {
+   "id": "c096",
+   "n": 118,
+   "eva": "(none)",
+   "eva_share": 0.11864406779661017,
+   "nearest": [
+    {
+     "system": "ogham_notches",
+     "glyph": "b5",
+     "D": 0.36589813018137957,
+     "file": "glyphs/ogham_notches/b5.png",
+     "schematic": false
+    },
+    {
+     "system": "devanagari_positional",
+     "glyph": "7",
+     "D": 0.3940733556561363,
+     "file": "glyphs/devanagari_positional/7.png",
+     "schematic": false
+    },
+    {
+     "system": "japanese",
+     "glyph": "d3",
+     "D": 0.42455427543914803,
+     "file": "glyphs/japanese/d3.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.39484192042555466,
+   "null_mean": 0.4130410483025115,
+   "null_sd": 0.015574519357086555,
+   "matched_null": 0.43829027558506817,
+   "z": -1.1685193161454919
+  },
+  {
+   "id": "c097",
+   "n": 110,
+   "eva": "r",
+   "eva_share": 0.06363636363636363,
+   "nearest": [
+    {
+     "system": "egyptian_hieroglyphic",
+     "glyph": "10000",
+     "D": 0.2724655065443695,
+     "file": "glyphs/egyptian_hieroglyphic/10000.png",
+     "schematic": false
+    },
+    {
+     "system": "roman_medieval",
+     "glyph": "1",
+     "D": 0.2885334216760709,
+     "file": "glyphs/roman_medieval/1.png",
+     "schematic": false
+    },
+    {
+     "system": "babylonian_cuneiform",
+     "glyph": "1",
+     "D": 0.30163958634695726,
+     "file": "glyphs/babylonian_cuneiform/1.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.28754617152246587,
+   "null_mean": 0.29758179505225046,
+   "null_sd": 0.002960795562020708,
+   "matched_null": 0.29740056572391027,
+   "z": -3.3895012100849664
+  },
+  {
+   "id": "c098",
+   "n": 109,
+   "eva": "r",
+   "eva_share": 0.3853211009174312,
+   "nearest": [
+    {
+     "system": "medieval_hindu_arabic_europe",
+     "glyph": "2",
+     "D": 0.2753706656213196,
+     "file": "glyphs/medieval_hindu_arabic_europe/2.png",
+     "schematic": false
+    },
+    {
+     "system": "mongolian_phagspa",
+     "glyph": "9",
+     "D": 0.3354876732687445,
+     "file": "glyphs/mongolian_phagspa/9.png",
+     "schematic": false
+    },
+    {
+     "system": "devanagari_positional",
+     "glyph": "3",
+     "D": 0.34152041745078054,
+     "file": "glyphs/devanagari_positional/3.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.31745958544694824,
+   "null_mean": 0.37857697459022854,
+   "null_sd": 0.006266651187189895,
+   "matched_null": 0.3772443747849484,
+   "z": -9.752797397662288
+  },
+  {
+   "id": "c099",
+   "n": 104,
+   "eva": "(second piece of) sh",
+   "eva_share": 0.16346153846153846,
+   "nearest": [
+    {
+     "system": "arabic_abjad",
+     "glyph": "7",
+     "D": 0.33672257387366006,
+     "file": "glyphs/arabic_abjad/7.png",
+     "schematic": false
+    },
+    {
+     "system": "babylonian_cuneiform",
+     "glyph": "1",
+     "D": 0.4212365445652825,
+     "file": "glyphs/babylonian_cuneiform/1.png",
+     "schematic": false
+    },
+    {
+     "system": "egyptian_hieroglyphic",
+     "glyph": "1000",
+     "D": 0.42397908258809064,
+     "file": "glyphs/egyptian_hieroglyphic/1000.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3939794003423444,
+   "null_mean": 0.41242150140835643,
+   "null_sd": 0.008162740362823218,
+   "matched_null": 0.410388800897233,
+   "z": -2.259302389514093
+  },
+  {
+   "id": "c100",
+   "n": 103,
+   "eva": "(first piece of) t",
+   "eva_share": 0.0970873786407767,
+   "nearest": [
+    {
+     "system": "phoenician_aramaic_family",
+     "glyph": "na100",
+     "D": 0.1280255372240905,
+     "file": "glyphs/phoenician_aramaic_family/na100.png",
+     "schematic": false
+    },
+    {
+     "system": "medieval_hindu_arabic_europe",
+     "glyph": "1",
+     "D": 0.21807275293259393,
+     "file": "glyphs/medieval_hindu_arabic_europe/1.png",
+     "schematic": false
+    },
+    {
+     "system": "tibetan",
+     "glyph": "1",
+     "D": 0.23153463644335012,
+     "file": "glyphs/tibetan/1.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.19254430886667817,
+   "null_mean": 0.3413717641787624,
+   "null_sd": 0.010396326327506042,
+   "matched_null": 0.3468453469184433,
+   "z": -14.315387600227304
+  },
+  {
+   "id": "c101",
+   "n": 101,
+   "eva": "(none)",
+   "eva_share": 0.0891089108910891,
+   "nearest": [
+    {
+     "system": "babylonian_cuneiform",
+     "glyph": "10",
+     "D": 0.27189753481894957,
+     "file": "glyphs/babylonian_cuneiform/10.png",
+     "schematic": false
+    },
+    {
+     "system": "greek_ionic_alphabetic",
+     "glyph": "7",
+     "D": 0.31044361980078583,
+     "file": "glyphs/greek_ionic_alphabetic/7.png",
+     "schematic": false
+    },
+    {
+     "system": "latin_ms_number_marks",
+     "glyph": "et",
+     "D": 0.46420905040746113,
+     "file": "glyphs/latin_ms_number_marks/et.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3488500683423989,
+   "null_mean": 0.32911280098796364,
+   "null_sd": 0.0055136526197966445,
+   "matched_null": 0.33107081856809945,
+   "z": 3.5797075252549533
+  },
+  {
+   "id": "c102",
+   "n": 98,
+   "eva": "cth",
+   "eva_share": 0.15306122448979592,
+   "nearest": [
+    {
+     "system": "chinese_standard_financial",
+     "glyph": "f9",
+     "D": 0.28740544238368876,
+     "file": "glyphs/chinese_standard_financial/f9.png",
+     "schematic": false
+    },
+    {
+     "system": "indian_regional_digits",
+     "glyph": "ta3",
+     "D": 0.33062960658712587,
+     "file": "glyphs/indian_regional_digits/ta3.png",
+     "schematic": false
+    },
+    {
+     "system": "armenian",
+     "glyph": "9",
+     "D": 0.3413542444178319,
+     "file": "glyphs/armenian/9.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.31979643112954886,
+   "null_mean": 0.3466169372845387,
+   "null_sd": 0.0033719199963883947,
+   "matched_null": 0.35327222914321443,
+   "z": -7.9540731184736515
+  },
+  {
+   "id": "c103",
+   "n": 97,
+   "eva": "(second piece of) y",
+   "eva_share": 0.5979381443298969,
+   "nearest": [
+    {
+     "system": "egyptian_hieroglyphic",
+     "glyph": "10000",
+     "D": 0.2710380980671209,
+     "file": "glyphs/egyptian_hieroglyphic/10000.png",
+     "schematic": false
+    },
+    {
+     "system": "kharosthi",
+     "glyph": "100",
+     "D": 0.2814731087066614,
+     "file": "glyphs/kharosthi/100.png",
+     "schematic": false
+    },
+    {
+     "system": "medieval_hindu_arabic_europe",
+     "glyph": "1",
+     "D": 0.28407023191847425,
+     "file": "glyphs/medieval_hindu_arabic_europe/1.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.2788604795640855,
+   "null_mean": 0.21971478767197744,
+   "null_sd": 0.006059873143081213,
+   "matched_null": 0.2205011763458489,
+   "z": 9.760217868491035
+  },
+  {
+   "id": "c104",
+   "n": 97,
+   "eva": "(none)",
+   "eva_share": 0.1958762886597938,
+   "nearest": [
+    {
+     "system": "roman_medieval",
+     "glyph": "1",
+     "D": 0.23176140269837014,
+     "file": "glyphs/roman_medieval/1.png",
+     "schematic": false
+    },
+    {
+     "system": "arabic_abjad",
+     "glyph": "1",
+     "D": 0.24885716290526796,
+     "file": "glyphs/arabic_abjad/1.png",
+     "schematic": false
+    },
+    {
+     "system": "babylonian_cuneiform",
+     "glyph": "1",
+     "D": 0.29103691095585943,
+     "file": "glyphs/babylonian_cuneiform/1.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.2572184921864992,
+   "null_mean": 0.22315184950473196,
+   "null_sd": 0.007940653902145881,
+   "matched_null": 0.22442481728977245,
+   "z": 4.290155295951862
+  },
+  {
+   "id": "c105",
+   "n": 93,
+   "eva": "(none)",
+   "eva_share": 0.11827956989247312,
+   "nearest": [
+    {
+     "system": "arabic_abjad",
+     "glyph": "1",
+     "D": 0.10247230655708782,
+     "file": "glyphs/arabic_abjad/1.png",
+     "schematic": false
+    },
+    {
+     "system": "syriac",
+     "glyph": "7",
+     "D": 0.2332032691907388,
+     "file": "glyphs/syriac/7.png",
+     "schematic": false
+    },
+    {
+     "system": "phoenician_aramaic_family",
+     "glyph": "ph1",
+     "D": 0.3127878248586352,
+     "file": "glyphs/phoenician_aramaic_family/ph1.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.2161544668688206,
+   "null_mean": 0.22500556263934074,
+   "null_sd": 0.01258816312655118,
+   "matched_null": 0.2003113017902321,
+   "z": -0.7031284055036479
+  },
+  {
+   "id": "c106",
+   "n": 93,
+   "eva": "(second piece of) sh",
+   "eva_share": 0.3655913978494624,
+   "nearest": [
+    {
+     "system": "syriac",
+     "glyph": "9",
+     "D": 0.37716762711155627,
+     "file": "glyphs/syriac/9.png",
+     "schematic": false
+    },
+    {
+     "system": "egyptian_hieroglyphic",
+     "glyph": "100000",
+     "D": 0.3961793446952801,
+     "file": "glyphs/egyptian_hieroglyphic/100000.png",
+     "schematic": false
+    },
+    {
+     "system": "southeast_asian_other",
+     "glyph": "my6",
+     "D": 0.42907894554048887,
+     "file": "glyphs/southeast_asian_other/my6.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.4008086391157751,
+   "null_mean": 0.3897679710523618,
+   "null_sd": 0.011656936036898198,
+   "matched_null": 0.4022384409369106,
+   "z": 0.9471328556091374
+  },
+  {
+   "id": "c107",
+   "n": 91,
+   "eva": "o",
+   "eva_share": 0.0989010989010989,
+   "nearest": [
+    {
+     "system": "greek_ionic_alphabetic",
+     "glyph": "6",
+     "D": 0.39424414052079376,
+     "file": "glyphs/greek_ionic_alphabetic/6.png",
+     "schematic": false
+    },
+    {
+     "system": "phoenician_aramaic_family",
+     "glyph": "ph20",
+     "D": 0.41895040139156847,
+     "file": "glyphs/phoenician_aramaic_family/ph20.png",
+     "schematic": false
+    },
+    {
+     "system": "southeast_asian_other",
+     "glyph": "lo5",
+     "D": 0.4772642104477778,
+     "file": "glyphs/southeast_asian_other/lo5.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.43015291745338,
+   "null_mean": 0.42932081224693125,
+   "null_sd": 0.0108615921644651,
+   "matched_null": 0.45132338465313765,
+   "z": 0.07660986688132441
+  },
+  {
+   "id": "c108",
+   "n": 87,
+   "eva": "(first piece of) ch",
+   "eva_share": 0.5747126436781609,
+   "nearest": [
+    {
+     "system": "arabic_east_digits",
+     "glyph": "3",
+     "D": 0.3789814962144137,
+     "file": "glyphs/arabic_east_digits/3.png",
+     "schematic": false
+    },
+    {
+     "system": "rumi_fasi",
+     "glyph": "5",
+     "D": 0.39587579883186286,
+     "file": "glyphs/rumi_fasi/5.png",
+     "schematic": false
+    },
+    {
+     "system": "ogham_notches",
+     "glyph": "b5",
+     "D": 0.39654820142707714,
+     "file": "glyphs/ogham_notches/b5.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.39046849882445117,
+   "null_mean": 0.5537256411092668,
+   "null_sd": 0.0010138855750105188,
+   "matched_null": 0.5546523964032747,
+   "z": -161.02111055481913
+  },
+  {
+   "id": "c109",
+   "n": 85,
+   "eva": "(none)",
+   "eva_share": 0.2,
+   "nearest": [
+    {
+     "system": "mayan",
+     "glyph": "13",
+     "D": 0.3416426696503785,
+     "file": "glyphs/mayan/13.png",
+     "schematic": false
+    },
+    {
+     "system": "indian_regional_digits",
+     "glyph": "ta6",
+     "D": 0.3838827255049084,
+     "file": "glyphs/indian_regional_digits/ta6.png",
+     "schematic": false
+    },
+    {
+     "system": "computus_calendar_notations",
+     "glyph": "epact2",
+     "D": 0.4116926126124807,
+     "file": "glyphs/computus_calendar_notations/epact2.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.37907266925592253,
+   "null_mean": 0.36926339220456206,
+   "null_sd": 0.00534049155985283,
+   "matched_null": 0.3847455060922907,
+   "z": 1.8367738446265702
+  },
+  {
+   "id": "c110",
+   "n": 79,
+   "eva": "(second piece of) a",
+   "eva_share": 0.16455696202531644,
+   "nearest": [
+    {
+     "system": "cyrillic",
+     "glyph": "6",
+     "D": 0.3912163494305415,
+     "file": "glyphs/cyrillic/6.png",
+     "schematic": false
+    },
+    {
+     "system": "indian_regional_digits",
+     "glyph": "bn2",
+     "D": 0.4473064136664815,
+     "file": "glyphs/indian_regional_digits/bn2.png",
+     "schematic": false
+    },
+    {
+     "system": "devanagari_positional",
+     "glyph": "7",
+     "D": 0.45217953046224646,
+     "file": "glyphs/devanagari_positional/7.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.4302340978530898,
+   "null_mean": 0.4509204260014925,
+   "null_sd": 0.00791236264758557,
+   "matched_null": 0.3951038879288659,
+   "z": -2.6144309172032396
+  },
+  {
+   "id": "c111",
+   "n": 76,
+   "eva": "(first piece of) t",
+   "eva_share": 0.35526315789473684,
+   "nearest": [
+    {
+     "system": "medieval_hindu_arabic_europe",
+     "glyph": "1",
+     "D": 0.14205794821672343,
+     "file": "glyphs/medieval_hindu_arabic_europe/1.png",
+     "schematic": false
+    },
+    {
+     "system": "phoenician_aramaic_family",
+     "glyph": "na100",
+     "D": 0.17460964886064034,
+     "file": "glyphs/phoenician_aramaic_family/na100.png",
+     "schematic": false
+    },
+    {
+     "system": "hebrew_alphabetic",
+     "glyph": "6",
+     "D": 0.2564595010300992,
+     "file": "glyphs/hebrew_alphabetic/6.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.191042366035821,
+   "null_mean": 0.21106842018724936,
+   "null_sd": 0.013612731541026804,
+   "matched_null": 0.22303261569586624,
+   "z": -1.4711266890077161
+  },
+  {
+   "id": "c112",
+   "n": 69,
+   "eva": "i n",
+   "eva_share": 0.11594202898550725,
+   "nearest": [
+    {
+     "system": "arabic_east_digits",
+     "glyph": "p6",
+     "D": 0.35175350341714023,
+     "file": "glyphs/arabic_east_digits/p6.png",
+     "schematic": false
+    },
+    {
+     "system": "egyptian_hieroglyphic",
+     "glyph": "1000000",
+     "D": 0.35891185567175743,
+     "file": "glyphs/egyptian_hieroglyphic/1000000.png",
+     "schematic": false
+    },
+    {
+     "system": "southeast_asian_other",
+     "glyph": "my4",
+     "D": 0.36196921062173465,
+     "file": "glyphs/southeast_asian_other/my4.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.3575448565702108,
+   "null_mean": 0.24886466504234628,
+   "null_sd": 0.005256788056842563,
+   "matched_null": 0.26853424522376385,
+   "z": 20.674253874881973
+  },
+  {
+   "id": "c113",
+   "n": 66,
+   "eva": "n",
+   "eva_share": 0.42424242424242425,
+   "nearest": [
+    {
+     "system": "southeast_asian_other",
+     "glyph": "lo3",
+     "D": 0.3507892030229995,
+     "file": "glyphs/southeast_asian_other/lo3.png",
+     "schematic": false
+    },
+    {
+     "system": "mongolian_phagspa",
+     "glyph": "4",
+     "D": 0.3529418132309783,
+     "file": "glyphs/mongolian_phagspa/4.png",
+     "schematic": false
+    },
+    {
+     "system": "computus_calendar_notations",
+     "glyph": "epact4",
+     "D": 0.40235850413987795,
+     "file": "glyphs/computus_calendar_notations/epact4.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.36869650679795196,
+   "null_mean": 0.416734969411615,
+   "null_sd": 0.0068079374557860235,
+   "matched_null": 0.42600270245724314,
+   "z": -7.056242198082068
+  },
+  {
+   "id": "c114",
+   "n": 63,
+   "eva": "y",
+   "eva_share": 0.1111111111111111,
+   "nearest": [
+    {
+     "system": "egyptian_hieroglyphic",
+     "glyph": "10000",
+     "D": 0.2966548819164915,
+     "file": "glyphs/egyptian_hieroglyphic/10000.png",
+     "schematic": false
+    },
+    {
+     "system": "southeast_asian_other",
+     "glyph": "my7",
+     "D": 0.3055032212197043,
+     "file": "glyphs/southeast_asian_other/my7.png",
+     "schematic": false
+    },
+    {
+     "system": "kharosthi",
+     "glyph": "100",
+     "D": 0.3376155922347682,
+     "file": "glyphs/kharosthi/100.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.313257898456988,
+   "null_mean": 0.2942764841880529,
+   "null_sd": 0.007259254895884033,
+   "matched_null": 0.29518830144668473,
+   "z": 2.6147878709851584
+  },
+  {
+   "id": "c115",
+   "n": 62,
+   "eva": "(second piece of) t",
+   "eva_share": 0.1774193548387097,
+   "nearest": [
+    {
+     "system": "arabic_abjad",
+     "glyph": "1",
+     "D": 0.12576798384320081,
+     "file": "glyphs/arabic_abjad/1.png",
+     "schematic": false
+    },
+    {
+     "system": "phoenician_aramaic_family",
+     "glyph": "ph1",
+     "D": 0.1299572748581479,
+     "file": "glyphs/phoenician_aramaic_family/ph1.png",
+     "schematic": false
+    },
+    {
+     "system": "hebrew_alphabetic",
+     "glyph": "7",
+     "D": 0.2550296387276633,
+     "file": "glyphs/hebrew_alphabetic/7.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.17025163247633734,
+   "null_mean": 0.2143504060756083,
+   "null_sd": 0.009930781840570446,
+   "matched_null": 0.1818120638932085,
+   "z": -4.440614028847077
+  },
+  {
+   "id": "c116",
+   "n": 61,
+   "eva": "(second piece of) k",
+   "eva_share": 0.32786885245901637,
+   "nearest": [
+    {
+     "system": "brahmi",
+     "glyph": "9",
+     "D": 0.272019445077366,
+     "file": "glyphs/brahmi/9.png",
+     "schematic": false
+    },
+    {
+     "system": "arabic_east_digits",
+     "glyph": "p4",
+     "D": 0.29621111987229404,
+     "file": "glyphs/arabic_east_digits/p4.png",
+     "schematic": false
+    },
+    {
+     "system": "hebrew_alphabetic",
+     "glyph": "7",
+     "D": 0.2991636653205379,
+     "file": "glyphs/hebrew_alphabetic/7.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.28913141009006593,
+   "null_mean": 0.22689016565755654,
+   "null_sd": 0.01741794249813379,
+   "matched_null": 0.22700666183874826,
+   "z": 3.5733979984019415
+  },
+  {
+   "id": "c117",
+   "n": 58,
+   "eva": "(second piece of) y",
+   "eva_share": 0.13793103448275862,
+   "nearest": [
+    {
+     "system": "phoenician_aramaic_family",
+     "glyph": "ph20",
+     "D": 0.3852454393320377,
+     "file": "glyphs/phoenician_aramaic_family/ph20.png",
+     "schematic": false
+    },
+    {
+     "system": "hebrew_alphabetic",
+     "glyph": "10",
+     "D": 0.49251611574735055,
+     "file": "glyphs/hebrew_alphabetic/10.png",
+     "schematic": false
+    },
+    {
+     "system": "medieval_hindu_arabic_europe",
+     "glyph": "1",
+     "D": 0.5132090409353661,
+     "file": "glyphs/medieval_hindu_arabic_europe/1.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.4636568653382514,
+   "null_mean": 0.5526509679194895,
+   "null_sd": 0.012217247230578824,
+   "matched_null": 0.5696085097730985,
+   "z": -7.2843001060167385
+  },
+  {
+   "id": "c118",
+   "n": 54,
+   "eva": "y",
+   "eva_share": 0.09259259259259259,
+   "nearest": [
+    {
+     "system": "egyptian_hieroglyphic",
+     "glyph": "1000",
+     "D": 0.24249983776745004,
+     "file": "glyphs/egyptian_hieroglyphic/1000.png",
+     "schematic": false
+    },
+    {
+     "system": "roman_medieval",
+     "glyph": "1",
+     "D": 0.3284351664027352,
+     "file": "glyphs/roman_medieval/1.png",
+     "schematic": false
+    },
+    {
+     "system": "babylonian_cuneiform",
+     "glyph": "1",
+     "D": 0.3401658359047867,
+     "file": "glyphs/babylonian_cuneiform/1.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.30370028002499067,
+   "null_mean": 0.3291717573262933,
+   "null_sd": 0.010402025436385099,
+   "matched_null": 0.32786517910602603,
+   "z": -2.448703380738036
+  },
+  {
+   "id": "c119",
+   "n": 30,
+   "eva": "(none)",
+   "eva_share": 0.2,
+   "nearest": [
+    {
+     "system": "egyptian_hieroglyphic",
+     "glyph": "100000",
+     "D": 0.4314132292234484,
+     "file": "glyphs/egyptian_hieroglyphic/100000.png",
+     "schematic": false
+    },
+    {
+     "system": "cistercian",
+     "glyph": "800",
+     "D": 0.4403298982972369,
+     "file": "glyphs/cistercian/800.png",
+     "schematic": false
+    },
+    {
+     "system": "chinese_counting_rods",
+     "glyph": "t2",
+     "D": 0.47286435210442584,
+     "file": "glyphs/chinese_counting_rods/t2.png",
+     "schematic": false
+    }
+   ],
+   "top3_mean": 0.44820249320837036,
+   "null_mean": 0.5399921409769102,
+   "null_sd": 0.004869284913977275,
+   "matched_null": 0.5306060116354038,
+   "z": -18.85074103064226
+  }
+ ],
+ "params": {
+  "FR": 48,
+  "FIT": 40,
+  "THR": 170,
+  "m_hu": 16.51251030352106,
+  "m_ch": 0.09866492077708244,
+  "seed0": 20261121
+ }
+}

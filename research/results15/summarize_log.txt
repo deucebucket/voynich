@@ -1,0 +1,68 @@
+## Positive control
+
+corpora 41; top-1 0.683; top-3 0.854; top-1 same language 0.707; Voynich own-half rank 1; PASS = False
+
+| held-out sample | rank of own corpus | three nearest | D to own | D to nearest other |
+|---|---|---|---|---|
+| greek_nt | 20 | old_english, kabyle_nt, greek_herodotus | 1.20 | 0.47 |
+| old_georgian | 15 | greek_herodotus, uyghur_ud, basque_1571 | 1.33 | 0.87 |
+| turkish_bible | 14 | basque_1571, geez, greek_herodotus | 0.95 | 0.74 |
+| ocs | 9 | old_georgian, sanskrit_vedic, old_east_slavic | 1.10 | 0.81 |
+| mongolian_wiki | 5 | greek_herodotus, old_english, basque_1571 | 0.79 | 0.69 |
+| coptic_bohairic | 5 | coptic_sahidic, uyghur_ud, gothic | 0.78 | 0.63 |
+| italian_prose | 3 | gothic, italian_dante, italian_prose | 0.42 | 0.35 |
+| german_luther | 2 | malay_indonesian, german_luther, romani_nt | 0.68 | 0.65 |
+| old_east_slavic | 2 | ocs, old_east_slavic, uyghur_ud | 0.60 | 0.44 |
+| basque_1571 | 2 | greek_herodotus, basque_1571, gothic | 0.53 | 0.46 |
+| armenian_classical | 2 | kabyle_nt, armenian_classical, old_norse | 0.66 | 0.66 |
+| syriac_peshitta | 2 | persian_shahnameh, syriac_peshitta, italian_dante | 0.58 | 0.48 |
+| kabyle_nt | 2 | coptic_bohairic, kabyle_nt, romani_nt | 0.57 | 0.57 |
+| old_french | 1 | old_french, italian_prose, gothic | 0.31 | 0.45 |
+| old_english | 1 | old_english, old_norse, gothic | 0.38 | 0.51 |
+| old_norse | 1 | old_norse, old_french, greek_byzantine | 0.48 | 0.64 |
+| gothic | 1 | gothic, italian_dante, basque_1571 | 0.33 | 0.47 |
+| czech_kralice | 1 | czech_kralice, armenian_classical, old_norse | 0.37 | 0.55 |
+| hungarian_bible | 1 | hungarian_bible, old_georgian, armenian_classical | 0.63 | 0.64 |
+| romani_nt | 1 | romani_nt, malay_indonesian, hindi_bible | 0.19 | 0.50 |
+| hindi_bible | 1 | hindi_bible, tibetan_classical, vietnamese_bible | 0.47 | 0.72 |
+| greek_byzantine | 1 | greek_byzantine, italian_prose, greek_herodotus | 0.30 | 0.41 |
+| greek_herodotus | 1 | greek_herodotus, italian_prose, italian_dante | 0.41 | 0.60 |
+| hebrew_biblical | 1 | hebrew_biblical, korean_bible, geez | 0.40 | 0.61 |
+| arabic_quran | 1 | arabic_quran, greek_nt, kannada_bible | 1.01 | 1.15 |
+| geez | 1 | geez, hebrew_biblical, korean_bible | 0.48 | 0.58 |
+| persian_shahnameh | 1 | persian_shahnameh, old_french, syriac_peshitta | 0.42 | 0.61 |
+| uyghur_ud | 1 | uyghur_ud, coptic_sahidic, old_east_slavic | 0.22 | 0.54 |
+| coptic_sahidic | 1 | coptic_sahidic, uyghur_ud, greek_herodotus | 0.52 | 0.61 |
+| chinese_classical | 1 | chinese_classical, vietnamese_bible, hindi_bible | 0.58 | 1.35 |
+| sanskrit_vedic | 1 | sanskrit_vedic, turkish_bible, czech_kralice | 0.68 | 0.70 |
+| tibetan_classical | 1 | tibetan_classical, hindi_bible, romani_nt | 0.32 | 0.69 |
+| akkadian | 1 | akkadian, tibetan_classical, hindi_bible | 0.92 | 1.13 |
+| korean_bible | 1 | korean_bible, hebrew_biblical, greek_herodotus | 0.59 | 0.80 |
+| kannada_bible | 1 | kannada_bible, korean_bible, old_georgian | 0.45 | 0.93 |
+| vietnamese_bible | 1 | vietnamese_bible, hindi_bible, tibetan_classical | 0.56 | 1.12 |
+| malay_indonesian | 1 | malay_indonesian, romani_nt, basque_1571 | 0.38 | 0.53 |
+| nahuatl_nt | 1 | nahuatl_nt, kannada_bible, arabic_quran | 0.48 | 1.12 |
+| latin_bede | 1 | latin_bede, latin_caesar, old_georgian | 0.21 | 0.52 |
+| latin_caesar | 1 | latin_caesar, old_georgian, latin_bede | 0.29 | 0.49 |
+| italian_dante | 1 | italian_dante, old_french, italian_prose | 0.30 | 0.50 |
+| voynich | 1 | voynich, korean_bible, greek_nt | 0.46 | 3.46 |
+
+tau (same language, different text, full size) = 1.17: latin_bede|latin_caesar 0.77, italian_dante|italian_prose 0.84, greek_nt|greek_herodotus 1.17; median nearest-neighbour distance between different languages = 0.64
+
+
+## Languages nearest to Voynich, full size (34,873 tokens)
+
+| # | item | flags | D | boot D median [5%, 95%] | P(rank 1) | P(top 3) | boot rank median [5%, 95%] |
+|---|---|---|---|---|---|---|---|
+| 1 | hungarian_bible | (later text)  | 6.15 | 2.89 [2.49, 3.46] | 0.02 | 0.08 | 12 [2, 28] |
+| 2 | geez | T  | 6.18 | 2.84 [2.33, 3.35] | 0.08 | 0.37 | 7 [1, 22] |
+| 3 | latin_bede |  | 6.24 | 2.89 [2.35, 3.64] | 0.07 | 0.20 | 10 [1, 30] |
+| 4 | italian_dante |  | 6.32 | 2.85 [2.41, 3.65] | 0.03 | 0.15 | 8 [2, 22] |
+| 5 | greek_herodotus |  | 6.33 | 2.87 [2.41, 3.48] | 0.08 | 0.20 | 8 [1, 27] |
+| 6 | gothic |  | 6.38 | 2.91 [2.45, 3.53] | 0.05 | 0.13 | 10 [1, 23] |
+| 7 | ocs |  | 6.42 | 2.98 [2.59, 3.65] | 0.03 | 0.08 | 15 [2, 30] |
+| 8 | mongolian_wiki | T (later text)  | 6.45 | 3.12 [2.52, 3.61] | 0.00 | 0.02 | 17 [4, 32] |
+| 9 | korean_bible | (later text)  | 6.47 | 2.83 [2.30, 3.44] | 0.13 | 0.33 | 6 [1, 23] |
+| 10 | persian_shahnameh | T  | 6.48 | 3.14 [2.68, 3.71] | 0.00 | 0.00 | 25 [13, 33] |
+| 11 | chinese_classical |  | 6.50 | 2.68 [2.13, 3.32] | 0.38 | 0.77 | 2 [1, 5] |
+| 12 | coptic_bohairic | T  | 6.50 | 3.15 [2.65, 3.72] | 0.00 | 0.00 | 23 [10, 33] |

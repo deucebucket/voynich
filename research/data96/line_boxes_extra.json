@@ -1,0 +1,327 @@
+{
+ "method": "Method, per page (no fitting to the transcription beyond counting):\n1. Darkness map: round 17's cached deskewed map (results17/cache/dark/<page>.npz, with its theta\n   and ty) when there is one; otherwise darkness_of() of the scan, unrotated (theta = 0, ty = 0).\n2. Text rows: text-like ink (the round-22 tool's lines.textish at darkness > 30) summed per row,\n   smoothed; peaks 55+ px apart with prominence >= 15% of the 99th percentile. Pitch = median\n   row spacing. A row's x-extent is the 1st-99th percentile of its ink.\n3. Blocks: rows separated by a gap > 1.6 x pitch start a new block; a lone row narrower than a\n   quarter of the text width (a mark, stain or page edge) is dropped, and while there are more\n   blocks than paragraphs, lone rows at the very top or bottom are dropped too.\n4. Left margin: every row of a block starts at the block's median left edge.\n5. Matching: blocks are matched to the transcription's paragraphs in order, only if the number\n   of blocks equals the number of paragraphs. In a block, rows are matched to lines in order when\n   the counts are equal. If the block has one row fewer and the paragraph's last line is short\n   (<= 15 characters: a paragraph-final fragment written at the end of the previous row), the\n   other lines are matched and the short one stays unboxed. Any other block is left unboxed.\nNothing is forced: unmatched lines get no box.\n6. Visual check: a page is written to the output only when listed in VERIFIED, after its overlay\n   (--viz) was looked at and every box sat on its ink row. Two-column pages whose columns' rows are\n   offset (f1v, f8r) put the profile's peaks between rows and failed this check.",
+ "pages": {
+  "f1r": {
+   "blocks": [
+    1,
+    5,
+    3,
+    10,
+    6,
+    1
+   ],
+   "lines": {
+    "1": {
+     "h": 0.0223,
+     "w": 0.60751,
+     "x": 0.19998,
+     "y": 0.13281
+    },
+    "11": {
+     "h": 0.0223,
+     "w": 0.71164,
+     "x": 0.19473,
+     "y": 0.39389
+    },
+    "12": {
+     "h": 0.0223,
+     "w": 0.66353,
+     "x": 0.19448,
+     "y": 0.41709
+    },
+    "13": {
+     "h": 0.0223,
+     "w": 0.66487,
+     "x": 0.1942,
+     "y": 0.44259
+    },
+    "14": {
+     "h": 0.0223,
+     "w": 0.65074,
+     "x": 0.19396,
+     "y": 0.46405
+    },
+    "15": {
+     "h": 0.0223,
+     "w": 0.76009,
+     "x": 0.19371,
+     "y": 0.48646
+    },
+    "16": {
+     "h": 0.0223,
+     "w": 0.7648,
+     "x": 0.1935,
+     "y": 0.50533
+    },
+    "17": {
+     "h": 0.0223,
+     "w": 0.74058,
+     "x": 0.19327,
+     "y": 0.52596
+    },
+    "18": {
+     "h": 0.0223,
+     "w": 0.62281,
+     "x": 0.19301,
+     "y": 0.54972
+    },
+    "19": {
+     "h": 0.0223,
+     "w": 0.59993,
+     "x": 0.19277,
+     "y": 0.57167
+    },
+    "2": {
+     "h": 0.0223,
+     "w": 0.65242,
+     "x": 0.19973,
+     "y": 0.155
+    },
+    "20": {
+     "h": 0.0223,
+     "w": 0.60363,
+     "x": 0.19253,
+     "y": 0.59293
+    },
+    "22": {
+     "h": 0.0223,
+     "w": 0.57083,
+     "x": 0.18485,
+     "y": 0.66366
+    },
+    "23": {
+     "h": 0.0223,
+     "w": 0.57546,
+     "x": 0.18456,
+     "y": 0.68997
+    },
+    "24": {
+     "h": 0.0223,
+     "w": 0.56679,
+     "x": 0.18433,
+     "y": 0.71118
+    },
+    "25": {
+     "h": 0.0223,
+     "w": 0.55266,
+     "x": 0.18408,
+     "y": 0.7329
+    },
+    "26": {
+     "h": 0.0223,
+     "w": 0.56208,
+     "x": 0.18382,
+     "y": 0.75683
+    },
+    "27": {
+     "h": 0.0223,
+     "w": 0.59707,
+     "x": 0.18358,
+     "y": 0.77899
+    },
+    "3": {
+     "h": 0.0223,
+     "w": 0.69448,
+     "x": 0.19946,
+     "y": 0.17931
+    },
+    "4": {
+     "h": 0.0223,
+     "w": 0.69953,
+     "x": 0.19919,
+     "y": 0.20402
+    },
+    "5": {
+     "h": 0.0223,
+     "w": 0.64838,
+     "x": 0.19894,
+     "y": 0.22668
+    },
+    "7": {
+     "h": 0.0223,
+     "w": 0.52961,
+     "x": 0.26162,
+     "y": 0.27875
+    },
+    "8": {
+     "h": 0.0223,
+     "w": 0.536,
+     "x": 0.26136,
+     "y": 0.30187
+    },
+    "9": {
+     "h": 0.0223,
+     "w": 0.50707,
+     "x": 0.26111,
+     "y": 0.32434
+    }
+   },
+   "lines_boxed": 24,
+   "lines_total": 28,
+   "note": "paragraph 1: last line f1r:6 shares a row, left unboxed; paragraph 2: last line f1r:10 shares a row, left unboxed; paragraph 3: last line f1r:21 shares a row, left unboxed; paragraph 4: last line f1r:28 shares a row, left unboxed",
+   "paragraphs": [
+    6,
+    4,
+    11,
+    7
+   ],
+   "pitch": 84.0,
+   "rows": 26,
+   "size": [
+    2972,
+    3766
+   ],
+   "theta": 0.008726646259971648,
+   "ty": 27.935263501167334,
+   "verified": "single column; 24 of 28 lines boxed; lines 6, 10, 21, 28 are paragraph-final fragments on the previous row"
+  },
+  "f3r": {
+   "blocks": [
+    10,
+    4,
+    3,
+    3
+   ],
+   "lines": {
+    "1": {
+     "h": 0.01963,
+     "w": 0.3495,
+     "x": 0.14758,
+     "y": 0.1494
+    },
+    "10": {
+     "h": 0.01963,
+     "w": 0.17261,
+     "x": 0.14869,
+     "y": 0.33216
+    },
+    "11": {
+     "h": 0.01963,
+     "w": 0.32051,
+     "x": 0.14267,
+     "y": 0.44097
+    },
+    "12": {
+     "h": 0.01963,
+     "w": 0.31865,
+     "x": 0.14279,
+     "y": 0.46034
+    },
+    "13": {
+     "h": 0.01963,
+     "w": 0.33203,
+     "x": 0.1429,
+     "y": 0.47941
+    },
+    "14": {
+     "h": 0.01963,
+     "w": 0.2765,
+     "x": 0.14301,
+     "y": 0.49701
+    },
+    "15": {
+     "h": 0.01963,
+     "w": 0.66295,
+     "x": 0.15455,
+     "y": 0.52953
+    },
+    "16": {
+     "h": 0.01963,
+     "w": 0.65961,
+     "x": 0.15467,
+     "y": 0.54916
+    },
+    "17": {
+     "h": 0.01963,
+     "w": 0.35489,
+     "x": 0.15479,
+     "y": 0.56926
+    },
+    "18": {
+     "h": 0.01963,
+     "w": 0.66704,
+     "x": 0.15467,
+     "y": 0.61122
+    },
+    "19": {
+     "h": 0.01963,
+     "w": 0.67298,
+     "x": 0.1548,
+     "y": 0.6319
+    },
+    "2": {
+     "h": 0.01963,
+     "w": 0.65622,
+     "x": 0.14771,
+     "y": 0.17067
+    },
+    "20": {
+     "h": 0.01963,
+     "w": 0.45039,
+     "x": 0.15491,
+     "y": 0.64949
+    },
+    "3": {
+     "h": 0.01963,
+     "w": 0.60301,
+     "x": 0.14784,
+     "y": 0.19303
+    },
+    "4": {
+     "h": 0.01963,
+     "w": 0.24508,
+     "x": 0.14796,
+     "y": 0.21216
+    },
+    "5": {
+     "h": 0.01963,
+     "w": 0.28484,
+     "x": 0.14808,
+     "y": 0.23252
+    },
+    "6": {
+     "h": 0.01963,
+     "w": 0.69026,
+     "x": 0.1482,
+     "y": 0.25046
+    },
+    "7": {
+     "h": 0.01963,
+     "w": 0.64827,
+     "x": 0.14833,
+     "y": 0.27307
+    },
+    "8": {
+     "h": 0.01963,
+     "w": 0.60554,
+     "x": 0.14844,
+     "y": 0.29064
+    },
+    "9": {
+     "h": 0.01963,
+     "w": 0.32869,
+     "x": 0.14857,
+     "y": 0.31229
+    }
+   },
+   "lines_boxed": 20,
+   "lines_total": 20,
+   "note": "",
+   "paragraphs": [
+    10,
+    4,
+    3,
+    3
+   ],
+   "pitch": 74.0,
+   "rows": 20,
+   "size": [
+    2691,
+    3770
+   ],
+   "theta": -0.004363323129985824,
+   "ty": 2.0,
+   "verified": "single column beside the plant; 20 of 20 lines; right ends of some rows run into the leaves"
+  }
+ }
+}

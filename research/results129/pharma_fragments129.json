@@ -1,0 +1,2111 @@
+{
+  "generated_at": "2026-11-24 05:32:29",
+  "primary_all20_10b": {
+    "label": "primary_all20_10b",
+    "verdict": "NOT_SHOWN_NULL",
+    "metrics": {
+      "F4_any4": {
+        "n_links": 20,
+        "hits": 6,
+        "null_mean": 4.42585,
+        "null_sd": 1.5742698922944214,
+        "p": 0.24103794810259488,
+        "per_link_hit": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "per_link_null_p": [
+          0.2,
+          0.4,
+          0.4,
+          0.5,
+          0.1,
+          0.0,
+          0.6,
+          0.1,
+          0.0,
+          0.0,
+          0.0,
+          0.6,
+          0.3,
+          0.0,
+          0.1,
+          0.2,
+          0.4,
+          0.4,
+          0.0,
+          0.0
+        ],
+        "p_holm": 0.48207589620518976
+      },
+      "F4_core4": {
+        "n_links": 20,
+        "hits": 2,
+        "null_mean": 2.1099,
+        "null_sd": 1.095938887028928,
+        "p": 0.7029648517574121,
+        "per_link_hit": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "per_link_null_p": [
+          0.2,
+          0.0,
+          0.4,
+          0.0,
+          0.0,
+          0.0,
+          0.6,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.6,
+          0.3,
+          0.0,
+          0.1,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "p_holm": 0.7029648517574121
+      },
+      "F4_rare4": {
+        "n_links": 20,
+        "hits": 4,
+        "null_mean": 3.43965,
+        "null_sd": 1.4751158177695036,
+        "p": 0.4680765961701915,
+        "per_link_hit": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "per_link_null_p": [
+          0.2,
+          0.4,
+          0.2,
+          0.5,
+          0.1,
+          0.0,
+          0.6,
+          0.1,
+          0.0,
+          0.0,
+          0.0,
+          0.1,
+          0.3,
+          0.0,
+          0.1,
+          0.2,
+          0.4,
+          0.2,
+          0.0,
+          0.0
+        ]
+      },
+      "F4_idf": {
+        "n_links": 20,
+        "mean_pct": 0.5499999999999999,
+        "null_mean": 0.50018125,
+        "null_sd": 0.04654399628971527,
+        "z": 1.0703582410479062,
+        "p": 0.15204239788010598,
+        "p_holm": 0.45612719364031795
+      },
+      "F4_maxlen": {
+        "n_links": 20,
+        "mean_pct": 0.5475,
+        "null_mean": 0.500033625,
+        "null_sd": 0.045174819812331596,
+        "z": 1.0507263824667834,
+        "p": 0.15429228538573073
+      }
+    },
+    "details": [
+      {
+        "pharma": "f88r",
+        "fragment": 11,
+        "herbal": "f90r2",
+        "tier": "similar",
+        "label_words": [
+          "am",
+          "otor",
+          "otoram"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f88v",
+        "fragment": 22,
+        "herbal": "f94v",
+        "tier": "similar",
+        "label_words": [
+          "dararda"
+        ],
+        "any4": 1,
+        "core4": 0,
+        "rare4": 1,
+        "max_len": 4,
+        "idf_score": 13.392,
+        "shared": [
+          "dararda:a.r.a.r"
+        ]
+      },
+      {
+        "pharma": "f89r1",
+        "fragment": 25,
+        "herbal": "f57r",
+        "tier": "similar",
+        "label_words": [
+          "otoldy"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f89r1",
+        "fragment": 28,
+        "herbal": "f30r",
+        "tier": "similar",
+        "label_words": [
+          "otorain"
+        ],
+        "any4": 1,
+        "core4": 1,
+        "rare4": 1,
+        "max_len": 5,
+        "idf_score": 13.56,
+        "shared": [
+          "otorain:o.r.a.i.n|o.r.a.i"
+        ]
+      },
+      {
+        "pharma": "f89r1",
+        "fragment": 31,
+        "herbal": "f33r",
+        "tier": "similar",
+        "label_words": [
+          "sydarary"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f89v2",
+        "fragment": 50,
+        "herbal": "f10v",
+        "tier": "similar",
+        "label_words": [
+          "okam"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f89v2",
+        "fragment": 54,
+        "herbal": "f48v",
+        "tier": "same",
+        "label_words": [
+          "chokam"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f89v2",
+        "fragment": 56,
+        "herbal": "f24r",
+        "tier": "similar",
+        "label_words": [
+          "dykaran"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f89v2",
+        "fragment": 61,
+        "herbal": "f48r",
+        "tier": "same",
+        "label_words": [
+          "daseky"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f99r",
+        "fragment": 80,
+        "herbal": "f51r",
+        "tier": "similar",
+        "label_words": [
+          "oaro"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f99r",
+        "fragment": 94,
+        "herbal": "f96v",
+        "tier": "similar",
+        "label_words": [
+          "tolsasy"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f99v",
+        "fragment": 95,
+        "herbal": "f44r",
+        "tier": "similar",
+        "label_words": [
+          "otoldy"
+        ],
+        "any4": 1,
+        "core4": 1,
+        "rare4": 0,
+        "max_len": 4,
+        "idf_score": 4.226,
+        "shared": [
+          "otoldy:o.t.o.l"
+        ]
+      },
+      {
+        "pharma": "f99v",
+        "fragment": 110,
+        "herbal": "f34v",
+        "tier": "similar",
+        "label_words": [
+          "chor",
+          "olekor",
+          "otal"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f100r",
+        "fragment": 116,
+        "herbal": "f96v",
+        "tier": "similar",
+        "label_words": [
+          "sochorcfhy"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f100v",
+        "fragment": 133,
+        "herbal": "f13v",
+        "tier": "similar",
+        "label_words": [
+          "opchor"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f100v",
+        "fragment": 136,
+        "herbal": "f90v2",
+        "tier": "similar",
+        "label_words": [
+          "ykchochdy"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f102r2",
+        "fragment": 212,
+        "herbal": "f18v",
+        "tier": "same",
+        "label_words": [
+          "koldarod"
+        ],
+        "any4": 1,
+        "core4": 0,
+        "rare4": 1,
+        "max_len": 4,
+        "idf_score": 12.589,
+        "shared": [
+          "koldarod:d.a.r.o"
+        ]
+      },
+      {
+        "pharma": "f102r2",
+        "fragment": 213,
+        "herbal": "f23r",
+        "tier": "same",
+        "label_words": [
+          "odalydary"
+        ],
+        "any4": 1,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 4,
+        "idf_score": 5.13,
+        "shared": [
+          "odalydary:o.d.a.l"
+        ]
+      },
+      {
+        "pharma": "f102v2",
+        "fragment": 225,
+        "herbal": "f36r",
+        "tier": "similar",
+        "label_words": [
+          "sarol"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f102v1",
+        "fragment": 240,
+        "herbal": "f19r",
+        "tier": "same",
+        "label_words": [
+          "loralody"
+        ],
+        "any4": 1,
+        "core4": 0,
+        "rare4": 1,
+        "max_len": 4,
+        "idf_score": 8.997,
+        "shared": [
+          "loralody:l.o.d.y"
+        ]
+      }
+    ]
+  },
+  "sensitivity_dts_split": {
+    "label": "sensitivity_dts_split",
+    "verdict": "NOT_SHOWN_NULL",
+    "metrics": {
+      "F4_any4": {
+        "n_links": 20,
+        "hits": 6,
+        "null_mean": 4.42585,
+        "null_sd": 1.5742698922944214,
+        "p": 0.24103794810259488,
+        "per_link_hit": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "per_link_null_p": [
+          0.2,
+          0.4,
+          0.4,
+          0.5,
+          0.1,
+          0.0,
+          0.6,
+          0.1,
+          0.0,
+          0.0,
+          0.0,
+          0.6,
+          0.3,
+          0.0,
+          0.1,
+          0.2,
+          0.4,
+          0.4,
+          0.0,
+          0.0
+        ],
+        "p_holm": 0.48207589620518976
+      },
+      "F4_core4": {
+        "n_links": 20,
+        "hits": 2,
+        "null_mean": 2.1099,
+        "null_sd": 1.095938887028928,
+        "p": 0.7029648517574121,
+        "per_link_hit": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "per_link_null_p": [
+          0.2,
+          0.0,
+          0.4,
+          0.0,
+          0.0,
+          0.0,
+          0.6,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.6,
+          0.3,
+          0.0,
+          0.1,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "p_holm": 0.7029648517574121
+      },
+      "F4_rare4": {
+        "n_links": 20,
+        "hits": 4,
+        "null_mean": 3.43965,
+        "null_sd": 1.4751158177695036,
+        "p": 0.4680765961701915,
+        "per_link_hit": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "per_link_null_p": [
+          0.2,
+          0.4,
+          0.2,
+          0.5,
+          0.1,
+          0.0,
+          0.6,
+          0.1,
+          0.0,
+          0.0,
+          0.0,
+          0.1,
+          0.3,
+          0.0,
+          0.1,
+          0.2,
+          0.4,
+          0.2,
+          0.0,
+          0.0
+        ]
+      },
+      "F4_idf": {
+        "n_links": 20,
+        "mean_pct": 0.5499999999999999,
+        "null_mean": 0.50018125,
+        "null_sd": 0.04654399628971527,
+        "z": 1.0703582410479062,
+        "p": 0.15204239788010598,
+        "p_holm": 0.45612719364031795
+      },
+      "F4_maxlen": {
+        "n_links": 20,
+        "mean_pct": 0.5475,
+        "null_mean": 0.500033625,
+        "null_sd": 0.045174819812331596,
+        "z": 1.0507263824667834,
+        "p": 0.15429228538573073
+      }
+    },
+    "details": [
+      {
+        "pharma": "f88r",
+        "fragment": 11,
+        "herbal": "f90r2",
+        "tier": "similar",
+        "label_words": [
+          "am",
+          "otor",
+          "otoram"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f88v",
+        "fragment": 22,
+        "herbal": "f94v",
+        "tier": "similar",
+        "label_words": [
+          "dararda"
+        ],
+        "any4": 1,
+        "core4": 0,
+        "rare4": 1,
+        "max_len": 4,
+        "idf_score": 13.392,
+        "shared": [
+          "dararda:a.r.a.r"
+        ]
+      },
+      {
+        "pharma": "f89r1",
+        "fragment": 25,
+        "herbal": "f57r",
+        "tier": "similar",
+        "label_words": [
+          "otoldy"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f89r1",
+        "fragment": 28,
+        "herbal": "f30r",
+        "tier": "similar",
+        "label_words": [
+          "otorain"
+        ],
+        "any4": 1,
+        "core4": 1,
+        "rare4": 1,
+        "max_len": 5,
+        "idf_score": 13.56,
+        "shared": [
+          "otorain:o.r.a.i.n|o.r.a.i"
+        ]
+      },
+      {
+        "pharma": "f89r1",
+        "fragment": 31,
+        "herbal": "f33r",
+        "tier": "similar",
+        "label_words": [
+          "sydarary"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f89v2",
+        "fragment": 50,
+        "herbal": "f10v",
+        "tier": "similar",
+        "label_words": [
+          "okam"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f89v2",
+        "fragment": 54,
+        "herbal": "f48v",
+        "tier": "same",
+        "label_words": [
+          "chokam"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f89v2",
+        "fragment": 56,
+        "herbal": "f24r",
+        "tier": "similar",
+        "label_words": [
+          "dykaran"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f89v2",
+        "fragment": 61,
+        "herbal": "f48r",
+        "tier": "same",
+        "label_words": [
+          "daseky"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f99r",
+        "fragment": 80,
+        "herbal": "f51r",
+        "tier": "similar",
+        "label_words": [
+          "oaro"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f99r",
+        "fragment": 94,
+        "herbal": "f96v",
+        "tier": "similar",
+        "label_words": [
+          "tolsasy"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f99v",
+        "fragment": 95,
+        "herbal": "f44r",
+        "tier": "similar",
+        "label_words": [
+          "otoldy"
+        ],
+        "any4": 1,
+        "core4": 1,
+        "rare4": 0,
+        "max_len": 4,
+        "idf_score": 4.226,
+        "shared": [
+          "otoldy:o.t.o.l"
+        ]
+      },
+      {
+        "pharma": "f99v",
+        "fragment": 110,
+        "herbal": "f34v",
+        "tier": "similar",
+        "label_words": [
+          "chor",
+          "olekor",
+          "otal"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f100r",
+        "fragment": 116,
+        "herbal": "f96v",
+        "tier": "similar",
+        "label_words": [
+          "sochorcfhy"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f100v",
+        "fragment": 133,
+        "herbal": "f13v",
+        "tier": "similar",
+        "label_words": [
+          "opchor"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f100v",
+        "fragment": 136,
+        "herbal": "f90v2",
+        "tier": "similar",
+        "label_words": [
+          "ykchochdy"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f102r2",
+        "fragment": 212,
+        "herbal": "f18v",
+        "tier": "same",
+        "label_words": [
+          "koldarod"
+        ],
+        "any4": 1,
+        "core4": 0,
+        "rare4": 1,
+        "max_len": 4,
+        "idf_score": 12.589,
+        "shared": [
+          "koldarod:d.a.r.o"
+        ]
+      },
+      {
+        "pharma": "f102r2",
+        "fragment": 213,
+        "herbal": "f23r",
+        "tier": "same",
+        "label_words": [
+          "odalydary"
+        ],
+        "any4": 1,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 4,
+        "idf_score": 5.13,
+        "shared": [
+          "odalydary:o.d.a.l"
+        ]
+      },
+      {
+        "pharma": "f102v2",
+        "fragment": 225,
+        "herbal": "f36r",
+        "tier": "similar",
+        "label_words": [
+          "sarol"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f102v1",
+        "fragment": 240,
+        "herbal": "f19r",
+        "tier": "same",
+        "label_words": [
+          "loralody"
+        ],
+        "any4": 1,
+        "core4": 0,
+        "rare4": 1,
+        "max_len": 4,
+        "idf_score": 8.997,
+        "shared": [
+          "loralody:l.o.d.y"
+        ]
+      }
+    ]
+  },
+  "sensitivity_min3": {
+    "label": "sensitivity_min3",
+    "verdict": "NOT_SHOWN_NULL",
+    "metrics": {
+      "F4_any4": {
+        "n_links": 20,
+        "hits": 13,
+        "null_mean": 13.5301,
+        "null_sd": 1.5889053530689141,
+        "p": 0.743662816859157,
+        "per_link_hit": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "per_link_null_p": [
+          0.7,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.3,
+          0.8,
+          0.5,
+          0.6,
+          0.1,
+          0.5,
+          0.9,
+          0.8,
+          0.7,
+          0.2,
+          0.9,
+          0.9,
+          1.0,
+          0.2,
+          0.6
+        ],
+        "p_holm": 1.0
+      },
+      "F4_core4": {
+        "n_links": 20,
+        "hits": 5,
+        "null_mean": 3.98815,
+        "null_sd": 1.3274026056113757,
+        "p": 0.34223288835558224,
+        "per_link_hit": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "per_link_null_p": [
+          0.6,
+          0.0,
+          0.4,
+          0.0,
+          0.0,
+          0.3,
+          0.8,
+          0.0,
+          0.0,
+          0.1,
+          0.0,
+          0.6,
+          0.7,
+          0.0,
+          0.2,
+          0.0,
+          0.0,
+          0.0,
+          0.2,
+          0.0
+        ],
+        "p_holm": 1.0
+      },
+      "F4_rare4": {
+        "n_links": 20,
+        "hits": 5,
+        "null_mean": 4.6061,
+        "null_sd": 1.6709525409537238,
+        "p": 0.5140242987850607,
+        "per_link_hit": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "per_link_null_p": [
+          0.2,
+          0.6,
+          0.2,
+          0.5,
+          0.4,
+          0.0,
+          0.6,
+          0.2,
+          0.0,
+          0.1,
+          0.0,
+          0.1,
+          0.4,
+          0.0,
+          0.2,
+          0.3,
+          0.4,
+          0.2,
+          0.2,
+          0.0
+        ]
+      },
+      "F4_idf": {
+        "n_links": 20,
+        "mean_pct": 0.5175,
+        "null_mean": 0.500244625,
+        "null_sd": 0.0627069490103137,
+        "z": 0.27517484540926856,
+        "p": 0.3960301984900755,
+        "p_holm": 1.0
+      },
+      "F4_maxlen": {
+        "n_links": 20,
+        "mean_pct": 0.5375,
+        "null_mean": 0.5000611250000001,
+        "null_sd": 0.05852379604032469,
+        "z": 0.6397205501537073,
+        "p": 0.2672866356682166
+      }
+    },
+    "details": [
+      {
+        "pharma": "f88r",
+        "fragment": 11,
+        "herbal": "f90r2",
+        "tier": "similar",
+        "label_words": [
+          "am",
+          "otor",
+          "otoram"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f88v",
+        "fragment": 22,
+        "herbal": "f94v",
+        "tier": "similar",
+        "label_words": [
+          "dararda"
+        ],
+        "any4": 1,
+        "core4": 0,
+        "rare4": 1,
+        "max_len": 4,
+        "idf_score": 13.392,
+        "shared": [
+          "dararda:a.r.a.r|a.r.a"
+        ]
+      },
+      {
+        "pharma": "f89r1",
+        "fragment": 25,
+        "herbal": "f57r",
+        "tier": "similar",
+        "label_words": [
+          "otoldy"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f89r1",
+        "fragment": 28,
+        "herbal": "f30r",
+        "tier": "similar",
+        "label_words": [
+          "otorain"
+        ],
+        "any4": 1,
+        "core4": 1,
+        "rare4": 1,
+        "max_len": 5,
+        "idf_score": 13.56,
+        "shared": [
+          "otorain:o.r.a.i.n|o.r.a.i"
+        ]
+      },
+      {
+        "pharma": "f89r1",
+        "fragment": 31,
+        "herbal": "f33r",
+        "tier": "similar",
+        "label_words": [
+          "sydarary"
+        ],
+        "any4": 1,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 3,
+        "idf_score": 1.007,
+        "shared": [
+          "sydarary:d.a.r"
+        ]
+      },
+      {
+        "pharma": "f89v2",
+        "fragment": 50,
+        "herbal": "f10v",
+        "tier": "similar",
+        "label_words": [
+          "okam"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f89v2",
+        "fragment": 54,
+        "herbal": "f48v",
+        "tier": "same",
+        "label_words": [
+          "chokam"
+        ],
+        "any4": 1,
+        "core4": 1,
+        "rare4": 0,
+        "max_len": 3,
+        "idf_score": 1.391,
+        "shared": [
+          "chokam:o.k.a"
+        ]
+      },
+      {
+        "pharma": "f89v2",
+        "fragment": 56,
+        "herbal": "f24r",
+        "tier": "similar",
+        "label_words": [
+          "dykaran"
+        ],
+        "any4": 1,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 3,
+        "idf_score": 3.103,
+        "shared": [
+          "dykaran:k.a.r"
+        ]
+      },
+      {
+        "pharma": "f89v2",
+        "fragment": 61,
+        "herbal": "f48r",
+        "tier": "same",
+        "label_words": [
+          "daseky"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f99r",
+        "fragment": 80,
+        "herbal": "f51r",
+        "tier": "similar",
+        "label_words": [
+          "oaro"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f99r",
+        "fragment": 94,
+        "herbal": "f96v",
+        "tier": "similar",
+        "label_words": [
+          "tolsasy"
+        ],
+        "any4": 1,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 3,
+        "idf_score": 1.429,
+        "shared": [
+          "tolsasy:t.o.l"
+        ]
+      },
+      {
+        "pharma": "f99v",
+        "fragment": 95,
+        "herbal": "f44r",
+        "tier": "similar",
+        "label_words": [
+          "otoldy"
+        ],
+        "any4": 1,
+        "core4": 1,
+        "rare4": 0,
+        "max_len": 4,
+        "idf_score": 4.226,
+        "shared": [
+          "otoldy:o.t.o.l|o.t.o"
+        ]
+      },
+      {
+        "pharma": "f99v",
+        "fragment": 110,
+        "herbal": "f34v",
+        "tier": "similar",
+        "label_words": [
+          "chor",
+          "olekor",
+          "otal"
+        ],
+        "any4": 1,
+        "core4": 1,
+        "rare4": 0,
+        "max_len": 3,
+        "idf_score": 3.527,
+        "shared": [
+          "chor:ch.o.r",
+          "otal:o.t.a|t.a.l"
+        ]
+      },
+      {
+        "pharma": "f100r",
+        "fragment": 116,
+        "herbal": "f96v",
+        "tier": "similar",
+        "label_words": [
+          "sochorcfhy"
+        ],
+        "any4": 1,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 3,
+        "idf_score": 0.879,
+        "shared": [
+          "sochorcfhy:ch.o.r"
+        ]
+      },
+      {
+        "pharma": "f100v",
+        "fragment": 133,
+        "herbal": "f13v",
+        "tier": "similar",
+        "label_words": [
+          "opchor"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f100v",
+        "fragment": 136,
+        "herbal": "f90v2",
+        "tier": "similar",
+        "label_words": [
+          "ykchochdy"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f102r2",
+        "fragment": 212,
+        "herbal": "f18v",
+        "tier": "same",
+        "label_words": [
+          "koldarod"
+        ],
+        "any4": 1,
+        "core4": 0,
+        "rare4": 1,
+        "max_len": 4,
+        "idf_score": 12.589,
+        "shared": [
+          "koldarod:d.a.r.o|a.r.o"
+        ]
+      },
+      {
+        "pharma": "f102r2",
+        "fragment": 213,
+        "herbal": "f23r",
+        "tier": "same",
+        "label_words": [
+          "odalydary"
+        ],
+        "any4": 1,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 4,
+        "idf_score": 5.13,
+        "shared": [
+          "odalydary:o.d.a.l|d.a.l"
+        ]
+      },
+      {
+        "pharma": "f102v2",
+        "fragment": 225,
+        "herbal": "f36r",
+        "tier": "similar",
+        "label_words": [
+          "sarol"
+        ],
+        "any4": 1,
+        "core4": 1,
+        "rare4": 1,
+        "max_len": 3,
+        "idf_score": 5.969,
+        "shared": [
+          "sarol:a.r.o"
+        ]
+      },
+      {
+        "pharma": "f102v1",
+        "fragment": 240,
+        "herbal": "f19r",
+        "tier": "same",
+        "label_words": [
+          "loralody"
+        ],
+        "any4": 1,
+        "core4": 0,
+        "rare4": 1,
+        "max_len": 4,
+        "idf_score": 8.997,
+        "shared": [
+          "loralody:l.o.d.y|l.o.d"
+        ]
+      }
+    ]
+  },
+  "strict_assignment": {
+    "label": "strict_assignment",
+    "verdict": "NOT_SHOWN_NULL",
+    "metrics": {
+      "F4_any4": {
+        "n_links": 17,
+        "hits": 6,
+        "null_mean": 4.0983,
+        "null_sd": 1.5145137165406855,
+        "p": 0.17394130293485327,
+        "per_link_hit": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "per_link_null_p": [
+          0.2,
+          0.4,
+          0.4,
+          0.5,
+          0.1,
+          0.0,
+          0.0,
+          0.1,
+          0.6,
+          0.4,
+          0.0,
+          0.1,
+          0.2,
+          0.4,
+          0.5,
+          0.0,
+          0.0
+        ],
+        "p_holm": 0.34788260586970654
+      },
+      "F4_core4": {
+        "n_links": 17,
+        "hits": 2,
+        "null_mean": 1.6956,
+        "null_sd": 1.000045321239106,
+        "p": 0.5546222688865556,
+        "per_link_hit": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "per_link_null_p": [
+          0.2,
+          0.0,
+          0.4,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.6,
+          0.4,
+          0.0,
+          0.1,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "p_holm": 0.5546222688865556
+      },
+      "F4_rare4": {
+        "n_links": 17,
+        "hits": 4,
+        "null_mean": 3.02915,
+        "null_sd": 1.4049195590667718,
+        "p": 0.35318234088295586,
+        "per_link_hit": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "per_link_null_p": [
+          0.2,
+          0.4,
+          0.2,
+          0.5,
+          0.1,
+          0.0,
+          0.0,
+          0.1,
+          0.1,
+          0.4,
+          0.0,
+          0.1,
+          0.2,
+          0.4,
+          0.2,
+          0.0,
+          0.0
+        ]
+      },
+      "F4_idf": {
+        "n_links": 17,
+        "mean_pct": 0.5705882352941176,
+        "null_mean": 0.49987367647058817,
+        "null_sd": 0.0521278465125259,
+        "z": 1.3565601411625035,
+        "p": 0.09694515274236289,
+        "p_holm": 0.2908354582270887
+      },
+      "F4_maxlen": {
+        "n_links": 17,
+        "mean_pct": 0.5676470588235294,
+        "null_mean": 0.49982014705882355,
+        "null_sd": 0.05088816513866643,
+        "z": 1.3328622004720077,
+        "p": 0.09789510524473777
+      }
+    },
+    "details": [
+      {
+        "pharma": "f88r",
+        "fragment": 11,
+        "herbal": "f90r2",
+        "tier": "similar",
+        "label_words": [
+          "am",
+          "otor",
+          "otoram"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f88v",
+        "fragment": 22,
+        "herbal": "f94v",
+        "tier": "similar",
+        "label_words": [
+          "dararda"
+        ],
+        "any4": 1,
+        "core4": 0,
+        "rare4": 1,
+        "max_len": 4,
+        "idf_score": 13.392,
+        "shared": [
+          "dararda:a.r.a.r"
+        ]
+      },
+      {
+        "pharma": "f89r1",
+        "fragment": 25,
+        "herbal": "f57r",
+        "tier": "similar",
+        "label_words": [
+          "otoldy"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f89r1",
+        "fragment": 28,
+        "herbal": "f30r",
+        "tier": "similar",
+        "label_words": [
+          "otorain"
+        ],
+        "any4": 1,
+        "core4": 1,
+        "rare4": 1,
+        "max_len": 5,
+        "idf_score": 13.56,
+        "shared": [
+          "otorain:o.r.a.i.n|o.r.a.i"
+        ]
+      },
+      {
+        "pharma": "f89r1",
+        "fragment": 31,
+        "herbal": "f33r",
+        "tier": "similar",
+        "label_words": [
+          "sydarary"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f89v2",
+        "fragment": 61,
+        "herbal": "f48r",
+        "tier": "same",
+        "label_words": [
+          "daseky"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f99r",
+        "fragment": 80,
+        "herbal": "f51r",
+        "tier": "similar",
+        "label_words": [
+          "oaro"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f99r",
+        "fragment": 94,
+        "herbal": "f96v",
+        "tier": "similar",
+        "label_words": [
+          "tolsasy"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f99v",
+        "fragment": 95,
+        "herbal": "f44r",
+        "tier": "similar",
+        "label_words": [
+          "otoldy"
+        ],
+        "any4": 1,
+        "core4": 1,
+        "rare4": 0,
+        "max_len": 4,
+        "idf_score": 4.226,
+        "shared": [
+          "otoldy:o.t.o.l"
+        ]
+      },
+      {
+        "pharma": "f99v",
+        "fragment": 110,
+        "herbal": "f34v",
+        "tier": "similar",
+        "label_words": [
+          "chor",
+          "olekor",
+          "otal"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f100r",
+        "fragment": 116,
+        "herbal": "f96v",
+        "tier": "similar",
+        "label_words": [
+          "sochorcfhy"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f100v",
+        "fragment": 133,
+        "herbal": "f13v",
+        "tier": "similar",
+        "label_words": [
+          "opchor"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f100v",
+        "fragment": 136,
+        "herbal": "f90v2",
+        "tier": "similar",
+        "label_words": [
+          "ykchochdy"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f102r2",
+        "fragment": 212,
+        "herbal": "f18v",
+        "tier": "same",
+        "label_words": [
+          "koldarod"
+        ],
+        "any4": 1,
+        "core4": 0,
+        "rare4": 1,
+        "max_len": 4,
+        "idf_score": 12.589,
+        "shared": [
+          "koldarod:d.a.r.o"
+        ]
+      },
+      {
+        "pharma": "f102r2",
+        "fragment": 213,
+        "herbal": "f23r",
+        "tier": "same",
+        "label_words": [
+          "odalydary"
+        ],
+        "any4": 1,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 4,
+        "idf_score": 5.13,
+        "shared": [
+          "odalydary:o.d.a.l"
+        ]
+      },
+      {
+        "pharma": "f102v2",
+        "fragment": 225,
+        "herbal": "f36r",
+        "tier": "similar",
+        "label_words": [
+          "sarol"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f102v1",
+        "fragment": 240,
+        "herbal": "f19r",
+        "tier": "same",
+        "label_words": [
+          "loralody"
+        ],
+        "any4": 1,
+        "core4": 0,
+        "rare4": 1,
+        "max_len": 4,
+        "idf_score": 8.997,
+        "shared": [
+          "loralody:l.o.d.y"
+        ]
+      }
+    ]
+  },
+  "same_tier_only": {
+    "label": "same_tier_only",
+    "verdict": "NOT_SHOWN_NULL",
+    "metrics": {
+      "F4_any4": {
+        "n_links": 5,
+        "hits": 3,
+        "null_mean": 1.59025,
+        "null_sd": 0.9049839154893112,
+        "p": 0.15724213789310534,
+        "per_link_hit": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "per_link_null_p": [
+          0.6,
+          0.0,
+          0.4,
+          0.5,
+          0.0
+        ],
+        "p_holm": 0.3144842757862107
+      },
+      "F4_core4": {
+        "n_links": 5,
+        "hits": 0,
+        "null_mean": 0.50045,
+        "null_sd": 0.5000122979636658,
+        "p": 1.0,
+        "per_link_hit": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "per_link_null_p": [
+          0.6,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "p_holm": 1.0
+      },
+      "F4_rare4": {
+        "n_links": 5,
+        "hits": 2,
+        "null_mean": 1.2235,
+        "null_sd": 0.8516360808471597,
+        "p": 0.3575321233938303,
+        "per_link_hit": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "per_link_null_p": [
+          0.6,
+          0.0,
+          0.4,
+          0.2,
+          0.0
+        ]
+      },
+      "F4_idf": {
+        "n_links": 5,
+        "mean_pct": 0.65,
+        "null_mean": 0.49933299999999997,
+        "null_sd": 0.1077907048534457,
+        "z": 1.3977735854390207,
+        "p": 0.09624518774061297,
+        "p_holm": 0.2887355632218389
+      },
+      "F4_maxlen": {
+        "n_links": 5,
+        "mean_pct": 0.63,
+        "null_mean": 0.4997075000000001,
+        "null_sd": 0.10448696244037341,
+        "z": 1.246973755930102,
+        "p": 0.16064196790160493
+      }
+    },
+    "details": [
+      {
+        "pharma": "f89v2",
+        "fragment": 54,
+        "herbal": "f48v",
+        "tier": "same",
+        "label_words": [
+          "chokam"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f89v2",
+        "fragment": 61,
+        "herbal": "f48r",
+        "tier": "same",
+        "label_words": [
+          "daseky"
+        ],
+        "any4": 0,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 0,
+        "idf_score": 0.0,
+        "shared": []
+      },
+      {
+        "pharma": "f102r2",
+        "fragment": 212,
+        "herbal": "f18v",
+        "tier": "same",
+        "label_words": [
+          "koldarod"
+        ],
+        "any4": 1,
+        "core4": 0,
+        "rare4": 1,
+        "max_len": 4,
+        "idf_score": 12.589,
+        "shared": [
+          "koldarod:d.a.r.o"
+        ]
+      },
+      {
+        "pharma": "f102r2",
+        "fragment": 213,
+        "herbal": "f23r",
+        "tier": "same",
+        "label_words": [
+          "odalydary"
+        ],
+        "any4": 1,
+        "core4": 0,
+        "rare4": 0,
+        "max_len": 4,
+        "idf_score": 5.13,
+        "shared": [
+          "odalydary:o.d.a.l"
+        ]
+      },
+      {
+        "pharma": "f102v1",
+        "fragment": 240,
+        "herbal": "f19r",
+        "tier": "same",
+        "label_words": [
+          "loralody"
+        ],
+        "any4": 1,
+        "core4": 0,
+        "rare4": 1,
+        "max_len": 4,
+        "idf_score": 8.997,
+        "shared": [
+          "loralody:l.o.d.y"
+        ]
+      }
+    ]
+  },
+  "elapsed_sec": 0.87
+}

@@ -1,0 +1,115 @@
+{
+ "note": "Pilot fine-tune of kraken Reichenau Latin incunabula on silver (model-consensus) lines of the 1584 Doctrina and 1585 Tercero, scored on the held-out QC pages with the unchanged cer() plumbing of scripts15/world_americas_histocr.py. Gate is < 0.05.",
+ "ground_truth": {
+  "digital_transcription_found": false,
+  "searched": "archive.org OCR text (errors, e.g. long s misread), Univ. Valladolid / Salamanca / LoC / PUCP facsimiles only; Taylor 2000 (Amerindia 25) transcribes only the Platica breve in normalised spelling with a French translation; the 1773 Tercero reprint is a different typeface. No PD/CC line-level diplomatic transcription of either 1584/1585 book found.",
+  "silver": {
+   "doctrina_1584": {
+    "lines_total": 2884,
+    "lines_accepted": 1267,
+    "chars": 29866,
+    "pages_with_lines": 91,
+    "train_pages_cols": 0
+   },
+   "tercero_1585": {
+    "lines_total": 5808,
+    "lines_accepted": 1530,
+    "chars": 49113,
+    "pages_with_lines": 147,
+    "train_pages_cols": 0
+   },
+   "train_columns": 210,
+   "val_columns": 24,
+   "train_lines": 2358,
+   "val_lines": 268,
+   "agree_rule": "Reichenau vs CATMuS-large and vs CATMuS-small each <= 1 edit, >= 12 chars, after lowercase, long s/f -> s, punctuation removed",
+   "qc_error_estimate": {
+    "doctrina_1584": {
+     "qc_lines": 348,
+     "accepted": 188,
+     "located_in_reference": 98,
+     "located_chars": 1872,
+     "located_edits": 364,
+     "est_line_cer": 0.1944
+    },
+    "tercero_1585": {
+     "qc_lines": 212,
+     "accepted": 69,
+     "located_in_reference": 36,
+     "located_chars": 1028,
+     "located_edits": 254,
+     "est_line_cer": 0.2471
+    }
+   }
+  },
+  "bonsai_vlm_used": false,
+  "bonsai_vlm_reason": "Bonsai VLM output exists only for the QC pages (it needs the GPU router; this run was CPU only), so agreement is among three kraken recognisers on shared line polygons.",
+  "training_pages": {
+   "doctrina_1584": 56,
+   "tercero_1585": 80
+  },
+  "qc_pages_excluded": {
+   "doctrina_1584": [
+    40,
+    70,
+    100
+   ],
+   "tercero_1585": [
+    60,
+    130,
+    250
+   ]
+  },
+  "validation": "10 percent of training pages (page-level), per book"
+ },
+ "train": {
+  "start": "reichenau_lat.mlmodel",
+  "epochs_run": 5,
+  "seconds": 2222,
+  "batch": 8,
+  "lr": 0.0003,
+  "stopped": "manually after 5 epochs (about 37 min): silver validation accuracy flat at 0.978-0.981 from epoch 0 because the labels are the starting model's own output, and QC CER did not move",
+  "val_acc": {
+   "ep0": 0.9807,
+   "ep1": 0.9779,
+   "ep2": 0.9813,
+   "ep3": 0.9788,
+   "ep4": 0.9799
+  }
+ },
+ "qc_cer": {
+  "zero_shot_reichenau": {
+   "doctrina_1584#0": 0.2495,
+   "doctrina_1584#1": 0.6079,
+   "tercero_1585#0": 0.1524
+  },
+  "bonsai_vlm": {
+   "doctrina_1584#0": 0.1709,
+   "doctrina_1584#1": 0.2697,
+   "tercero_1585#0": 0.1034
+  },
+  "finetuned": {
+   "ep0": {
+    "doctrina_1584#0": 0.2335,
+    "doctrina_1584#1": 0.5947,
+    "tercero_1585#0": 0.1532
+   },
+   "ep2": {
+    "doctrina_1584#0": 0.2558,
+    "doctrina_1584#1": 0.5961,
+    "tercero_1585#0": 0.1337
+   },
+   "ep4": {
+    "doctrina_1584#0": 0.2569,
+    "doctrina_1584#1": 0.6053,
+    "tercero_1585#0": 0.1439
+   }
+  }
+ },
+ "verdict": "No gain; every source stays above the 5 percent gate, so no full-book run was made.",
+ "hand_correction_estimate": {
+  "why": "silver lines carry about 19-25 percent CER on the QC pages (agreement of three recognisers does not remove their shared errors, exact agreement was no better), so training on them cannot beat the teacher",
+  "needed": "about 500 hand-corrected lines per book (Doctrina Quechua, Doctrina Aymara and Tercero each have their own spelling habits; the same Ricardo type is shared) for a first useful model, 1000 for margin",
+  "time": "correcting a pre-filled line takes roughly 20-40 s, so about 3-6 hours per 500 lines; the 1000-line total across both books is roughly 6-12 hours"
+ }
+}

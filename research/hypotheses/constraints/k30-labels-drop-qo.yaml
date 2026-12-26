@@ -1,0 +1,19 @@
+id: "k30-labels-drop-qo"
+code: "K30"
+title: "Labels drop qo-: where running text starts qo-, labels start with plain o-"
+strength: "consistent"
+kind: "finding"
+statement: "qo- starts 0.9% of label words against 10.4% of section- and length-matched paragraph words (z -10.2) while o- starts 52.2% against 21.0% (z +25.5); the qo/o one-glyph swap is positional across the whole book (class by line slot and preceding unit), not free."
+evidence:
+  - "scripts18/REPORT18_LABELS.md"
+  - "results18/labels.json"
+  - "scripts36/REPORT36_STRUCTURE_FINDER.md"
+  - "scripts78/REPORT78_LAYOUT_REGISTER.md"
+  - "scripts85/REPORT85_LABEL_SPELLING.md"
+caveats:
+  - "A shape observation: it does not show a label is a qo-word with the q dropped."
+  - "One transliteration; the label contrast is round 18, the swap analysis round 36 (twin test uninformative under its gate)."
+  - "Round 78 (#292, review 2): labels certified within page with pages as units (33 pages, o-initial +0.258, qo -0.145, against the same page's paragraph words; two nulls, in-regime plant, negatives pass). Rings show the same direction on 8 pages, 7 of one hand (candidate). The excess is a selection among existing word types; layout versus word class is not separated; ring openers unresolved (the image lock is unstable across thresholds)."
+  - "Round 85 (#332, spelling vs selection): no evidence that labels are the page's paragraph words respelled (respelled-pair rate 0.083 vs null 0.097; spelling simulations 0.19-0.23); label stems are o-favouring in paragraphs (book-wide stem o-share 0.203 vs 0.158, z +7.6; lambda 0.89 toward selection); half the label vocabulary is rare or absent in paragraphs (59% of tokens attested vs 79% for draws). Preregistered class withheld: one of three classifier controls failed (prefix-spelling 70% vs gate 80%), skeleton negatives 13-27% false positives."
+cells:
+  - {"c": "glossary-label-list", "r": "compatible", "why": "A word list written in its own positional shape fits; the contender states no signature."}

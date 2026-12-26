@@ -1,0 +1,812 @@
+{
+ "families": {
+  "A_line": {
+   "gain": -9.640609580649845e-05,
+   "best": "rtl",
+   "vs_shuffled": {
+    "mean": 0.0005713682106547658,
+    "sd": 0.0005684041534020516,
+    "max": 0.0019953389801801204,
+    "z": -1.1748230593750162,
+    "rank": 28,
+    "n": 30
+   },
+   "vs_timm": {
+    "mean": 0.0009308035799206517,
+    "sd": 0.0008901448257816196,
+    "max": 0.0030514728143891784,
+    "z": -1.1539803928256016,
+    "rank": 28,
+    "n": 30
+   },
+   "p": 0.8799672436826211,
+   "languages": {
+    "latin_bede": {
+     "gain": -0.0005633331397881704,
+     "z_vs_shuffled": -1.9962932073093478,
+     "best": "rev_page",
+     "improvement": false
+    },
+    "italian_dante": {
+     "gain": -9.184814428421383e-06,
+     "z_vs_shuffled": -1.0213736504359114,
+     "best": "rev_page",
+     "improvement": false
+    },
+    "italian_prose": {
+     "gain": -6.13795487027514e-05,
+     "z_vs_shuffled": -1.1132004500149266,
+     "best": "rev_page",
+     "improvement": false
+    },
+    "hebrew_biblical": {
+     "gain": 0.0003242189228220308,
+     "z_vs_shuffled": -0.43481260007246625,
+     "best": "rev_page",
+     "improvement": false
+    },
+    "arabic_quran": {
+     "gain": 1.6203778822260732e-05,
+     "z_vs_shuffled": -0.9767072047410225,
+     "best": "rev_page",
+     "improvement": false
+    }
+   },
+   "search_biased": false,
+   "pc_pass": false,
+   "D_gain": -0.044880755259117056,
+   "D_gain_null_shuffled": {
+    "mean": 0.001379887941162905,
+    "sd": 0.00252005739872976,
+    "max": 0.005921969097362201,
+    "z": -18.35697997339177,
+    "rank": 31,
+    "n": 30
+   },
+   "D_gain_null_timm": {
+    "mean": 6.549453066269084e-05,
+    "sd": 0.0007158104632212286,
+    "max": 0.0017036355867283692,
+    "z": -62.79071360247586,
+    "rank": 31,
+    "n": 30
+   },
+   "best_score": {
+    "D_nearest": 1.4877182214521332,
+    "nearest": "chinese_classical",
+    "nwce": 4.400828224161641,
+    "nwce_ratio": 0.9714956823224672,
+    "mi1_excess": 0.061688930079449256,
+    "h2": 2.6724217886757895,
+    "lfirst_js": 0.047614703237182206,
+    "llast_js": 0.018475060902006006
+   },
+   "p_holm": 1.0,
+   "holm_significant": false,
+   "finds_language_like_order": false
+  },
+  "B_glyph": {
+   "gain": -0.1428689819723561,
+   "best": "mirror",
+   "vs_shuffled": {
+    "mean": -0.1292587699802841,
+    "sd": 0.0013579823660964502,
+    "max": -0.12579992008864727,
+    "z": -10.022377559433883,
+    "rank": 31,
+    "n": 30
+   },
+   "vs_timm": {
+    "mean": 0.00038781626456110276,
+    "sd": 0.0008382428585409118,
+    "max": 0.0025133959609240364,
+    "z": -170.90130476778208,
+    "rank": 31,
+    "n": 30
+   },
+   "p": 1.0,
+   "languages": {
+    "latin_bede": {
+     "gain": -0.29357126672800804,
+     "z_vs_shuffled": -120.99751870861459,
+     "best": "glyph_rev",
+     "improvement": false
+    },
+    "italian_dante": {
+     "gain": -0.049944119952798294,
+     "z_vs_shuffled": 58.40624444592568,
+     "best": "glyph_rev",
+     "improvement": false
+    },
+    "italian_prose": {
+     "gain": -0.0770646634043266,
+     "z_vs_shuffled": 38.435040011594985,
+     "best": "glyph_rev",
+     "improvement": false
+    },
+    "hebrew_biblical": {
+     "gain": -0.012535841977982076,
+     "z_vs_shuffled": 85.95319859551977,
+     "best": "mirror",
+     "improvement": false
+    },
+    "arabic_quran": {
+     "gain": 0.13783475499497777,
+     "z_vs_shuffled": 196.6840893103995,
+     "best": "mirror",
+     "improvement": true
+    }
+   },
+   "search_biased": true,
+   "pc_pass": true,
+   "D_gain": -0.1428689819723561,
+   "D_gain_null_shuffled": {
+    "mean": -0.1292587699802841,
+    "sd": 0.0013579823660964502,
+    "max": -0.12579992008864727,
+    "z": -10.022377559433883,
+    "rank": 31,
+    "n": 30
+   },
+   "D_gain_null_timm": {
+    "mean": 0.00038781626456110276,
+    "sd": 0.0008382428585409118,
+    "max": 0.0025133959609240364,
+    "z": -170.90130476778208,
+    "rank": 31,
+    "n": 30
+   },
+   "best_score": {
+    "D_nearest": 1.5857064481653722,
+    "nearest": "chinese_classical",
+    "nwce": 4.411290118857657,
+    "nwce_ratio": 0.9738051761287219,
+    "mi1_excess": 0.06184064872065692,
+    "h2": 2.6079094840939234,
+    "lfirst_js": 0.06573977546656304,
+    "llast_js": 0.16156793149004478
+   },
+   "p_holm": 1.0,
+   "holm_significant": false,
+   "finds_language_like_order": false
+  },
+  "C_every_nth": {
+   "gain": -0.023661509692500398,
+   "best": "every2",
+   "vs_shuffled": {
+    "mean": 0.0017609504997457555,
+    "sd": 0.0010832892540650785,
+    "max": 0.00418777022832929,
+    "z": -23.46784120385902,
+    "rank": 31,
+    "n": 30
+   },
+   "vs_timm": {
+    "mean": 0.00126809110234654,
+    "sd": 0.0015466094192249774,
+    "max": 0.00409975208382024,
+    "z": -16.118872990790027,
+    "rank": 31,
+    "n": 30
+   },
+   "p": 1.0,
+   "languages": {
+    "latin_bede": {
+     "gain": -0.04806191702596181,
+     "z_vs_shuffled": -45.99221061110467,
+     "best": "every2",
+     "improvement": false
+    },
+    "italian_dante": {
+     "gain": -0.07321538581922066,
+     "z_vs_shuffled": -69.211741958683,
+     "best": "every2",
+     "improvement": false
+    },
+    "italian_prose": {
+     "gain": -0.0764776800062959,
+     "z_vs_shuffled": -72.22321297146503,
+     "best": "every2",
+     "improvement": false
+    },
+    "hebrew_biblical": {
+     "gain": -0.06993715456920226,
+     "z_vs_shuffled": -66.18555921227734,
+     "best": "every2",
+     "improvement": false
+    },
+    "arabic_quran": {
+     "gain": -0.10537525930170621,
+     "z_vs_shuffled": -98.89898695054882,
+     "best": "every2",
+     "improvement": false
+    }
+   },
+   "search_biased": false,
+   "pc_pass": true,
+   "D_gain": -0.12535036828260382,
+   "D_gain_null_shuffled": {
+    "mean": 0.004644031009123391,
+    "sd": 0.00449551944788685,
+    "max": 0.010722227631126957,
+    "z": -28.91643575312125,
+    "rank": 31,
+    "n": 30
+   },
+   "D_gain_null_timm": {
+    "mean": -0.0002778787389793684,
+    "sd": 0.0010694155165183248,
+    "max": 0.001983868542444256,
+    "z": -116.95406286119778,
+    "rank": 31,
+    "n": 30
+   },
+   "best_score": {
+    "D_nearest": 1.56818783447562,
+    "nearest": "chinese_classical",
+    "nwce": 4.507576998140443,
+    "nwce_ratio": 0.9950607859191611,
+    "mi1_excess": 0.008739899170023213,
+    "h2": 2.6742798323227586,
+    "lfirst_js": 0.0026672497095634046,
+    "llast_js": 0.0029378781688115837
+   },
+   "p_holm": 1.0,
+   "holm_significant": false,
+   "finds_language_like_order": false
+  },
+  "D_column": {
+   "gain": -0.022587467574670155,
+   "best": "col_par",
+   "vs_shuffled": {
+    "mean": 0.00112210209458794,
+    "sd": 0.0011254213054989835,
+    "max": 0.003171952650648676,
+    "z": -21.06728347278433,
+    "rank": 31,
+    "n": 30
+   },
+   "vs_timm": {
+    "mean": -2.7836744549774118e-05,
+    "sd": 0.0021620288704271465,
+    "max": 0.003610283653308428,
+    "z": -10.434472517318111,
+    "rank": 31,
+    "n": 30
+   },
+   "p": 1.0,
+   "languages": {
+    "latin_bede": {
+     "gain": -0.057546775978878924,
+     "z_vs_shuffled": -52.13059126106962,
+     "best": "col_page",
+     "improvement": false
+    },
+    "italian_dante": {
+     "gain": -0.09086582812953649,
+     "z_vs_shuffled": -81.7364393002488,
+     "best": "col_page",
+     "improvement": false
+    },
+    "italian_prose": {
+     "gain": -0.10421721332018494,
+     "z_vs_shuffled": -93.5998944573633,
+     "best": "col_par_inv",
+     "improvement": false
+    },
+    "hebrew_biblical": {
+     "gain": -0.13247000777494866,
+     "z_vs_shuffled": -118.70408816394783,
+     "best": "col_par_inv",
+     "improvement": false
+    },
+    "arabic_quran": {
+     "gain": -0.20104231676018836,
+     "z_vs_shuffled": -179.63443367116787,
+     "best": "col_par_inv",
+     "improvement": false
+    }
+   },
+   "search_biased": false,
+   "pc_pass": true,
+   "D_gain": -0.1088795670476872,
+   "D_gain_null_shuffled": {
+    "mean": 0.003252738842745469,
+    "sd": 0.004419106428900788,
+    "max": 0.011341178883492065,
+    "z": -25.374429807141926,
+    "rank": 31,
+    "n": 30
+   },
+   "D_gain_null_timm": {
+    "mean": -0.0025759507495128823,
+    "sd": 0.0028515580266073905,
+    "max": 0.0035023073514148795,
+    "z": -37.279134882149975,
+    "rank": 31,
+    "n": 30
+   },
+   "best_score": {
+    "D_nearest": 1.5517170332407033,
+    "nearest": "chinese_classical",
+    "nwce": 4.502711639547407,
+    "nwce_ratio": 0.9939867438013309,
+    "mi1_excess": 0.009163318316070479,
+    "h2": 2.674588519617604,
+    "lfirst_js": 0.008960580287149578,
+    "llast_js": 0.005323619043852781
+   },
+   "p_holm": 1.0,
+   "holm_significant": false,
+   "finds_language_like_order": false
+  },
+  "E_columnar": {
+   "gain": -0.024543689664276783,
+   "best": "paragraph|8",
+   "vs_shuffled": {
+    "mean": 0.0038875066699729415,
+    "sd": 0.0012074750587822204,
+    "max": 0.006796745618266297,
+    "z": -23.54599055894666,
+    "rank": 31,
+    "n": 30
+   },
+   "vs_timm": {
+    "mean": 0.0030865275702214516,
+    "sd": 0.0014239965271021485,
+    "max": 0.00610118735793286,
+    "z": -19.403289761335365,
+    "rank": 31,
+    "n": 30
+   },
+   "p": 1.0,
+   "languages": {
+    "latin_bede": {
+     "gain": -0.056822845306252236,
+     "z_vs_shuffled": -50.27876272446872,
+     "best": "paragraph|8",
+     "improvement": false
+    },
+    "italian_dante": {
+     "gain": -0.08672306462639177,
+     "z_vs_shuffled": -75.04136059567851,
+     "best": "page|8",
+     "improvement": false
+    },
+    "italian_prose": {
+     "gain": -0.10096202309173476,
+     "z_vs_shuffled": -86.83370227742179,
+     "best": "paragraph|7",
+     "improvement": false
+    },
+    "hebrew_biblical": {
+     "gain": -0.13503126713179353,
+     "z_vs_shuffled": -115.04897992830658,
+     "best": "paragraph|8",
+     "improvement": false
+    },
+    "arabic_quran": {
+     "gain": -0.20504890982548443,
+     "z_vs_shuffled": -173.0358030800047,
+     "best": "paragraph|8",
+     "improvement": false
+    }
+   },
+   "search_biased": false,
+   "pc_pass": true,
+   "best_key": [
+    3,
+    1,
+    2,
+    7,
+    0,
+    6,
+    4,
+    5
+   ],
+   "D_gain": -0.13331869541962194,
+   "D_gain_null_shuffled": {
+    "mean": 0.012294186121303523,
+    "sd": 0.004909897575685358,
+    "max": 0.02454148899819364,
+    "z": -29.657010008116067,
+    "rank": 31,
+    "n": 30
+   },
+   "D_gain_null_timm": {
+    "mean": -0.001400009637166096,
+    "sd": 0.0014129548371773115,
+    "max": 0.0012996173882746653,
+    "z": -93.36369593099838,
+    "rank": 31,
+    "n": 30
+   },
+   "best_score": {
+    "D_nearest": 1.576156161612638,
+    "nearest": "chinese_classical",
+    "nwce": 4.511573230536765,
+    "nwce_ratio": 0.9959429658909374,
+    "mi1_excess": 0.005443149941180059,
+    "h2": 2.677478471936544,
+    "lfirst_js": 0.005971424911058313,
+    "llast_js": 0.0018580018756928008
+   },
+   "p_holm": 1.0,
+   "holm_significant": false,
+   "finds_language_like_order": false
+  },
+  "G_circle": {
+   "gain": 0.007817290403812294,
+   "best": "rot50",
+   "vs_shuffled": {
+    "mean": 0.005753502391592698,
+    "sd": 0.0035313366166388463,
+    "max": 0.013677013594438736,
+    "z": 0.5844212082460508,
+    "rank": 8,
+    "n": 30
+   },
+   "vs_timm": {
+    "mean": 0.006091782581760052,
+    "sd": 0.003536318026970783,
+    "max": 0.014238830838698813,
+    "z": 0.487939096227246,
+    "rank": 9,
+    "n": 30
+   },
+   "p": 0.31279649044919305,
+   "languages": {
+    "latin_bede": {
+     "gain": 0.003389971492500976,
+     "z_vs_shuffled": -0.6693020676520351,
+     "best": "ccw_ring_rev",
+     "improvement": false
+    }
+   },
+   "pc_pass": false,
+   "D_gain": null,
+   "search_biased": false,
+   "p_holm": 1.0,
+   "holm_significant": false,
+   "finds_language_like_order": false
+  }
+ },
+ "found": [],
+ "overall": "no tested keyed reading order makes the Voynich text more language-like than the same search finds in text with no hidden order",
+ "own_shuffle": {
+  "nwce_real": 4.400391509233177,
+  "null_mean": 4.52995139787032,
+  "null_sd": 0.004306762295496783,
+  "z_orig": -30.082897487194217,
+  "ratio_orig": 0.9713992762266616,
+  "best_orders": {
+   "A_line": {
+    "ratio": 0.9714956823224672,
+    "z": -29.981495343658157
+   },
+   "B_glyph": {
+    "ratio": 0.9738051761287219,
+    "z": -27.55231676861692
+   },
+   "C_every_nth": {
+    "ratio": 0.9950607859191611,
+    "z": -5.195178696830305
+   },
+   "D_column": {
+    "ratio": 0.9939867438013309,
+    "z": -6.324880839463998
+   },
+   "E_columnar": {
+    "ratio": 0.9959429658909374,
+    "z": -4.267281561550712
+   }
+  }
+ },
+ "orig_score": {
+  "D_nearest": 1.4428374661930161,
+  "nearest": "chinese_classical",
+  "nwce": 4.400391509233177,
+  "nwce_ratio": 0.9713992762266603,
+  "mi1_excess": 0.06147260754244238,
+  "h2": 2.607555529222397,
+  "lfirst_js": 0.14059086914264618,
+  "llast_js": 0.06422930454999626
+ },
+ "pc_rates": {
+  "E": {
+   "latin_bede|3": {
+    "rate": 1.0,
+    "n": 30
+   },
+   "italian_dante|3": {
+    "rate": 1.0,
+    "n": 30
+   },
+   "latin_bede|5": {
+    "rate": 1.0,
+    "n": 30
+   },
+   "italian_dante|5": {
+    "rate": 1.0,
+    "n": 30
+   },
+   "latin_bede|7": {
+    "rate": 1.0,
+    "n": 30
+   },
+   "italian_dante|7": {
+    "rate": 0.9666666666666667,
+    "n": 30
+   }
+  },
+  "fixed": {
+   "A_line|boustro_odd|latin_bede": {
+    "rate": 1.0,
+    "n": 30
+   },
+   "A_line|rev_lines|latin_bede": {
+    "rate": 0.5333333333333333,
+    "n": 30
+   },
+   "A_line|rtl|latin_bede": {
+    "rate": 0.5333333333333333,
+    "n": 30
+   },
+   "C_every_nth|every5_inv|latin_bede": {
+    "rate": 1.0,
+    "n": 30
+   },
+   "C_every_nth|every3|latin_bede": {
+    "rate": 1.0,
+    "n": 30
+   },
+   "D_column|col_page|latin_bede": {
+    "rate": 1.0,
+    "n": 30
+   },
+   "A_line|boustro_odd|italian_dante": {
+    "rate": 1.0,
+    "n": 30
+   },
+   "A_line|rev_lines|italian_dante": {
+    "rate": 0.5,
+    "n": 30
+   },
+   "A_line|rtl|italian_dante": {
+    "rate": 0.5,
+    "n": 30
+   },
+   "C_every_nth|every5_inv|italian_dante": {
+    "rate": 1.0,
+    "n": 30
+   },
+   "C_every_nth|every3|italian_dante": {
+    "rate": 1.0,
+    "n": 30
+   },
+   "D_column|col_page|italian_dante": {
+    "rate": 1.0,
+    "n": 30
+   }
+  },
+  "B": {
+   "latin_bede": {
+    "rate": 1.0,
+    "n": 30
+   },
+   "italian_dante": {
+    "rate": 1.0,
+    "n": 30
+   }
+  },
+  "G": {
+   "ring_rev": 0.26666666666666666,
+   "ccw": 0.3333333333333333,
+   "ccw_ring_rev": 0.36666666666666664,
+   "spiral_odd": 0.7666666666666667,
+   "spiral_even": 0.7666666666666667,
+   "radial": 1.0,
+   "rot25": 0.7,
+   "rot50": 0.5666666666666667,
+   "rot75": 0.5333333333333333
+  }
+ },
+ "language_orig": {
+  "latin_bede": {
+   "D_nearest": 0.4472858578978566,
+   "nearest": "greek_herodotus",
+   "nwce": 3.3339763058344722,
+   "nwce_ratio": 0.9388430269418373,
+   "mi1_excess": 0.07072119888458564,
+   "h2": 3.4747975722686935,
+   "lfirst_js": 0.0007779340281492199,
+   "llast_js": 0.0009447067869297475
+  },
+  "italian_dante": {
+   "D_nearest": 0.3385749512420799,
+   "nearest": "old_french",
+   "nwce": 4.347502788283894,
+   "nwce_ratio": 0.90864351579654,
+   "mi1_excess": 0.3008100584595489,
+   "h2": 3.3834750216036458,
+   "lfirst_js": 0.000747696344885154,
+   "llast_js": 0.000675978692454288
+  },
+  "italian_prose": {
+   "D_nearest": 0.2826225259693852,
+   "nearest": "gothic",
+   "nwce": 4.418270054025674,
+   "nwce_ratio": 0.8937447725991408,
+   "mi1_excess": 0.2777734741683153,
+   "h2": 3.3334806457204476,
+   "lfirst_js": 0.0008307762708120985,
+   "llast_js": 0.0009573575663940623
+  },
+  "hebrew_biblical": {
+   "D_nearest": 0.6171996184014863,
+   "nearest": "geez",
+   "nwce": 3.4166449638488885,
+   "nwce_ratio": 0.8571050996973764,
+   "mi1_excess": 0.15150130148023208,
+   "h2": 3.6290009033373654,
+   "lfirst_js": 0.0008652657317159175,
+   "llast_js": 0.001015717028711483
+  },
+  "arabic_quran": {
+   "D_nearest": 0.8120748968579773,
+   "nearest": "hebrew_biblical",
+   "nwce": 3.0037392487838357,
+   "nwce_ratio": 0.7912215247341046,
+   "mi1_excess": 0.17086803870615222,
+   "h2": 3.233571829411831,
+   "lfirst_js": 0.001160118226267071,
+   "llast_js": 0.0010043809404797093
+  }
+ },
+ "secondary": {
+  "voynich_orig": {
+   "D_nearest": 1.4428374661930161,
+   "nwce_ratio": 0.9713992762266603,
+   "mi1_excess": 0.06147260754244238,
+   "h2": 2.607555529222397,
+   "lfirst_js": 0.14059086914264618,
+   "llast_js": 0.06422930454999626
+  },
+  "voynich_A_line": {
+   "D_nearest": 1.4877182214521332,
+   "nwce_ratio": 0.9714956823224672,
+   "mi1_excess": 0.061688930079449256,
+   "h2": 2.6724217886757895,
+   "lfirst_js": 0.047614703237182206,
+   "llast_js": 0.018475060902006006
+  },
+  "shuffled_A_line_mean": {
+   "D_nearest": 1.5939452146760815,
+   "nwce_ratio": 0.9996717321220118,
+   "mi1_excess": 0.0003344200216513789,
+   "h2": 2.676421002872217,
+   "lfirst_js": 0.0029408718742837676,
+   "llast_js": 0.0020024579478203877
+  },
+  "timm_A_line_mean": {
+   "D_nearest": 1.4623011809862243,
+   "nwce_ratio": 0.9901579869882127,
+   "mi1_excess": 0.0076047491299787995,
+   "h2": 3.88876326041986,
+   "lfirst_js": 0.00109627420855618,
+   "llast_js": 0.000656535101913193
+  },
+  "voynich_B_glyph": {
+   "D_nearest": 1.5857064481653722,
+   "nwce_ratio": 0.9738051761287219,
+   "mi1_excess": 0.06184064872065692,
+   "h2": 2.6079094840939234,
+   "lfirst_js": 0.06573977546656304,
+   "llast_js": 0.16156793149004478
+  },
+  "shuffled_B_glyph_mean": {
+   "D_nearest": 1.7245838725975282,
+   "nwce_ratio": 1.0025930120391993,
+   "mi1_excess": 0.00020810626207765266,
+   "h2": 2.6763854168043055,
+   "lfirst_js": 0.0024402210838047602,
+   "llast_js": 0.0023625180961539876
+  },
+  "timm_B_glyph_mean": {
+   "D_nearest": 1.461978859252326,
+   "nwce_ratio": 0.9908414223134325,
+   "mi1_excess": 0.007556022808279641,
+   "h2": 3.888730906880846,
+   "lfirst_js": 0.0009046398000952138,
+   "llast_js": 0.000905289040198201
+  },
+  "voynich_C_every_nth": {
+   "D_nearest": 1.56818783447562,
+   "nwce_ratio": 0.9950607859191611,
+   "mi1_excess": 0.008739899170023213,
+   "h2": 2.6742798323227586,
+   "lfirst_js": 0.0026672497095634046,
+   "llast_js": 0.0029378781688115837
+  },
+  "shuffled_C_every_nth_mean": {
+   "D_nearest": 1.5906810716081208,
+   "nwce_ratio": 0.9984821498329207,
+   "mi1_excess": 0.001864645341311244,
+   "h2": 2.6767648216640447,
+   "lfirst_js": 0.003068030792781893,
+   "llast_js": 0.001963102367804872
+  },
+  "timm_C_every_nth_mean": {
+   "D_nearest": 1.4626445542558661,
+   "nwce_ratio": 0.9898206994657868,
+   "mi1_excess": 0.00850779532104658,
+   "h2": 3.888653042846834,
+   "lfirst_js": 0.0010161747943407185,
+   "llast_js": 0.0006640094575797618
+  },
+  "voynich_D_column": {
+   "D_nearest": 1.5517170332407033,
+   "nwce_ratio": 0.9939867438013309,
+   "mi1_excess": 0.009163318316070479,
+   "h2": 2.674588519617604,
+   "lfirst_js": 0.008960580287149578,
+   "llast_js": 0.005323619043852781
+  },
+  "shuffled_D_column_mean": {
+   "D_nearest": 1.5920723637744991,
+   "nwce_ratio": 0.9991209982380785,
+   "mi1_excess": 0.0009194907150771869,
+   "h2": 2.676782071283675,
+   "lfirst_js": 0.0031017722606011054,
+   "llast_js": 0.0019793513619922524
+  },
+  "timm_D_column_mean": {
+   "D_nearest": 1.4649426262664,
+   "nwce_ratio": 0.991116627312683,
+   "mi1_excess": 0.008295133984521218,
+   "h2": 3.8887709727487203,
+   "lfirst_js": 0.0011254854142911908,
+   "llast_js": 0.0006189935328618621
+  },
+  "voynich_E_columnar": {
+   "D_nearest": 1.576156161612638,
+   "nwce_ratio": 0.9959429658909374,
+   "mi1_excess": 0.005443149941180059,
+   "h2": 2.677478471936544,
+   "lfirst_js": 0.005971424911058313,
+   "llast_js": 0.0018580018756928008
+  },
+  "shuffled_E_columnar_mean": {
+   "D_nearest": 1.5830309164959409,
+   "nwce_ratio": 0.9963555936626939,
+   "mi1_excess": 0.003672302174394319,
+   "h2": 2.6768057996100127,
+   "lfirst_js": 0.0029486564182052257,
+   "llast_js": 0.001888219334560333
+  },
+  "timm_E_columnar_mean": {
+   "D_nearest": 1.463766685154053,
+   "nwce_ratio": 0.9880022629979118,
+   "mi1_excess": 0.010041432815965527,
+   "h2": 3.8887598219612847,
+   "lfirst_js": 0.0009175735887499428,
+   "llast_js": 0.0005547227028474666
+  },
+  "shuffled_orig_mean": {
+   "D_nearest": 1.5953251026172444,
+   "nwce_ratio": 1.0002431003326666,
+   "mi1_excess": 0.00029914574239485,
+   "h2": 2.6765419814845894,
+   "lfirst_js": 0.002965790729735716,
+   "llast_js": 0.0020042675028060747
+  },
+  "timm_orig_mean": {
+   "D_nearest": 1.462366675516887,
+   "nwce_ratio": 0.9910887905681331,
+   "mi1_excess": 0.007618797471779172,
+   "h2": 3.8886549245909054,
+   "lfirst_js": 0.0009858761146671088,
+   "llast_js": 0.0006810947102875636
+  }
+ }
+}

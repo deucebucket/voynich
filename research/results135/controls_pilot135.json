@@ -1,0 +1,79 @@
+{
+  "generated_at": "2026-11-24 07:05:52",
+  "PC_LATIN_DECORATED": {
+    "n_C": 452,
+    "n_P": 448,
+    "top3_for_C": [
+      [
+        "c",
+        0.4728,
+        0.4882
+      ],
+      [
+        "t",
+        0.0425,
+        0.0443
+      ],
+      [
+        "q",
+        0.0423,
+        0.0497
+      ]
+    ],
+    "top3_for_P": [
+      [
+        "p",
+        0.4574,
+        0.4524
+      ],
+      [
+        "t",
+        0.0163,
+        0.0119
+      ],
+      [
+        "m",
+        0.0076,
+        0.0071
+      ]
+    ],
+    "diag": {
+      "cos": {
+        "obs": 1.7095,
+        "null_sd": 0.1784,
+        "z": 9.64,
+        "p": 0.002
+      },
+      "log_cos": {
+        "obs": 0.9287,
+        "null_sd": 0.039,
+        "z": 23.83,
+        "p": 0.002
+      },
+      "js_sim": {
+        "obs": 0.9393,
+        "null_sd": 0.0391,
+        "z": 24.08,
+        "p": 0.002
+      }
+    },
+    "pass": true
+  },
+  "PC_VOY_DECORATED": {
+    "n_seeds": 30,
+    "pos_mode": "all",
+    "top1_p_to_t_rate": 1.0,
+    "top1_f_to_k_rate": 1.0,
+    "diag_power_p01": 1.0,
+    "pass": true
+  },
+  "NC_UNDIFFERENTIATED": {
+    "n_seeds": 200,
+    "fpr_cos": 0.05,
+    "fpr_log_cos": 0.055,
+    "fpr_js_sim": 0.07,
+    "pass": true
+  },
+  "all_controls_pass": true,
+  "elapsed_sec": 172.54
+}

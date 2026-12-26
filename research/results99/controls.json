@@ -1,0 +1,314 @@
+{
+ "PC1_derived_script": {
+  "U->U": {
+   "T": 0.22222,
+   "null_mean": 0.33487,
+   "null_sd": 0.01827,
+   "z": -6.1663,
+   "ratio": 0.66361,
+   "p": 0.0005,
+   "B": 2000,
+   "nR": 123,
+   "nN": 1140,
+   "gate_pass": true
+  },
+  "U->Dpre": {
+   "T": 0.36935,
+   "null_mean": 0.41182,
+   "null_sd": 0.02026,
+   "z": -2.09592,
+   "ratio": 0.89687,
+   "p": 0.01996,
+   "B": 500,
+   "nR": 85,
+   "nN": 1140
+  },
+  "U->Dlater": {
+   "T": 0.46348,
+   "null_mean": 0.47821,
+   "null_sd": 0.02122,
+   "z": -0.69413,
+   "ratio": 0.9692,
+   "p": 0.24551,
+   "B": 500,
+   "nR": 22,
+   "nN": 1140
+  },
+  "Dpre->U": {
+   "T": 0.37711,
+   "null_mean": 0.36002,
+   "null_sd": 0.01545,
+   "z": 1.10585,
+   "ratio": 1.04746,
+   "p": 0.8523,
+   "B": 500,
+   "nR": 123,
+   "nN": 1140
+  },
+  "Dpre->Dpre": {
+   "T": 0.22269,
+   "null_mean": 0.3332,
+   "null_sd": 0.01768,
+   "z": -6.25203,
+   "ratio": 0.66834,
+   "p": 0.0005,
+   "B": 2000,
+   "nR": 85,
+   "nN": 1140,
+   "gate_pass": true
+  },
+  "Dpre->Dlater": {
+   "T": 0.39381,
+   "null_mean": 0.45306,
+   "null_sd": 0.02709,
+   "z": -2.18696,
+   "ratio": 0.86922,
+   "p": 0.00399,
+   "B": 500,
+   "nR": 22,
+   "nN": 1140
+  },
+  "Dlater->U": {
+   "T": 0.33587,
+   "null_mean": 0.36059,
+   "null_sd": 0.01546,
+   "z": -1.59962,
+   "ratio": 0.93142,
+   "p": 0.0519,
+   "B": 500,
+   "nR": 123,
+   "nN": 1140
+  },
+  "Dlater->Dpre": {
+   "T": 0.31589,
+   "null_mean": 0.36789,
+   "null_sd": 0.01916,
+   "z": -2.71424,
+   "ratio": 0.85864,
+   "p": 0.002,
+   "B": 500,
+   "nR": 85,
+   "nN": 1140
+  },
+  "Dlater->Dlater": {
+   "T": 0.29574,
+   "null_mean": 0.46781,
+   "null_sd": 0.03015,
+   "z": -5.70727,
+   "ratio": 0.63218,
+   "p": 0.0005,
+   "B": 2000,
+   "nR": 22,
+   "nN": 1140,
+   "gate_pass": true
+  }
+ },
+ "PC2_planted": {
+  "T": 0.32458,
+  "null_mean": 0.36546,
+  "null_sd": 0.01333,
+  "z": -3.06701,
+  "ratio": 0.88814,
+  "p": 0.001,
+  "B": 2000,
+  "nR": 70,
+  "nN": 1080,
+  "gate_pass": true,
+  "n_planted": 10,
+  "same_60_without_planted_p": 0.29341
+ },
+ "PC3_named_machinery": {
+  "rows": [
+   {
+    "query": "pc3:tin_ore:U:u1F729",
+    "target": "tin_ore",
+    "set": "U",
+    "p": 0.22355289421157684,
+    "ratio": 0.72
+   },
+   {
+    "query": "pc3:tin_ore:Dpre:m1_tin_ore",
+    "target": "tin_ore",
+    "set": "Dpre",
+    "p": 0.001996007984031936,
+    "ratio": 0.25
+   },
+   {
+    "query": "pc3:tin:U:u2643",
+    "target": "tin",
+    "set": "U",
+    "p": 0.001996007984031936,
+    "ratio": 0.207
+   },
+   {
+    "query": "pc3:tin:Dpre:m1_hermes_tin",
+    "target": "tin",
+    "set": "Dpre",
+    "p": 0.001996007984031936,
+    "ratio": 0.225
+   },
+   {
+    "query": "pc3:tin:Dpre:m1_tin",
+    "target": "tin",
+    "set": "Dpre",
+    "p": 0.001996007984031936,
+    "ratio": 0.303
+   },
+   {
+    "query": "pc3:distill:U:u1F760",
+    "target": "distill",
+    "set": "U",
+    "p": 0.001996007984031936,
+    "ratio": 0.261
+   },
+   {
+    "query": "pc3:sublimate:U:u1F75E",
+    "target": "sublimate",
+    "set": "U",
+    "p": 0.6666666666666666,
+    "ratio": 1.037
+   },
+   {
+    "query": "pc3:sublimate:Dpre:m3_sublimed_vapours",
+    "target": "sublimate",
+    "set": "Dpre",
+    "p": 0.09580838323353294,
+    "ratio": 0.795
+   },
+   {
+    "query": "pc3:sublimate:Dlater:p6_sublimed",
+    "target": "sublimate",
+    "set": "Dlater",
+    "p": 0.05588822355289421,
+    "ratio": 0.661
+   },
+   {
+    "query": "pc3:precipitate:U:u1F75F",
+    "target": "precipitate",
+    "set": "U",
+    "p": 0.7485029940119761,
+    "ratio": 1.075
+   },
+   {
+    "query": "pc3:dissolve:U:u1F761",
+    "target": "dissolve",
+    "set": "U",
+    "p": 0.08183632734530938,
+    "ratio": 0.71
+   },
+   {
+    "query": "pc3:dissolve:U:u1F762",
+    "target": "dissolve",
+    "set": "U",
+    "p": 0.20958083832335328,
+    "ratio": 0.813
+   },
+   {
+    "query": "pc3:retort:U:u1F76D",
+    "target": "retort",
+    "set": "U",
+    "p": 0.001996007984031936,
+    "ratio": 0.247
+   },
+   {
+    "query": "pc3:gum:U:u1F749",
+    "target": "gum",
+    "set": "U",
+    "p": 0.001996007984031936,
+    "ratio": 0.222
+   },
+   {
+    "query": "pc3:jupiter_sign:Dpre:m1_jupiter",
+    "target": "jupiter_sign",
+    "set": "Dpre",
+    "p": 0.25748502994011974,
+    "ratio": 0.85
+   },
+   {
+    "query": "pc3:jupiter_sign:Dlater:p5_jupiter_electrum",
+    "target": "jupiter_sign",
+    "set": "Dlater",
+    "p": 0.31137724550898205,
+    "ratio": 0.641
+   }
+  ],
+  "frac_p_below_005": 0.4375,
+  "gate_pass": false
+ },
+ "calibration_null_scripts": {
+  "p": {
+   "arabic": 0.998,
+   "armenian": 1.0,
+   "bengali": 0.17365,
+   "brahmi": 0.95808,
+   "canadian": 1.0,
+   "cherokee": 0.80439,
+   "coptic": 0.82236,
+   "cuneiform": 0.98004,
+   "cyrillic": 0.92016,
+   "devanagari": 0.52495,
+   "egyptian": 1.0,
+   "ethiopic": 0.67864,
+   "georgian": 0.97206,
+   "glagolitic": 0.7984,
+   "gothic": 0.99401,
+   "gujarati": 0.00798,
+   "gurmukhi": 0.51896,
+   "hebrew": 0.97405,
+   "hiragana": 1.0,
+   "kannada": 0.91816,
+   "katakana": 1.0,
+   "kharoshthi": 0.05389,
+   "khmer": 0.84431,
+   "lao": 1.0,
+   "linearb": 0.95609,
+   "mongolian": 0.85429,
+   "myanmar": 1.0,
+   "ogham": 1.0,
+   "phoenician": 0.09182,
+   "sinhala": 0.99202,
+   "syriac": 0.9022,
+   "tamil": 0.55689,
+   "telugu": 0.86028,
+   "thai": 0.78244,
+   "tibetan": 0.91617
+  },
+  "fpr_005": 0.02857142857142857,
+  "n": 35
+ },
+ "negative_latin": {
+  "U": {
+   "T": 0.31148,
+   "null_mean": 0.28515,
+   "null_sd": 0.01703,
+   "z": 1.54578,
+   "ratio": 1.09233,
+   "p": 0.93812,
+   "B": 500,
+   "nR": 123,
+   "nN": 1140
+  },
+  "Dpre": {
+   "T": 0.30958,
+   "null_mean": 0.25461,
+   "null_sd": 0.01592,
+   "z": 3.45198,
+   "ratio": 1.2159,
+   "p": 1.0,
+   "B": 500,
+   "nR": 85,
+   "nN": 1140
+  },
+  "Dlater": {
+   "T": 0.47372,
+   "null_mean": 0.3748,
+   "null_sd": 0.02796,
+   "z": 3.53783,
+   "ratio": 1.26392,
+   "p": 1.0,
+   "B": 500,
+   "nR": 22,
+   "nN": 1140
+  }
+ }
+}

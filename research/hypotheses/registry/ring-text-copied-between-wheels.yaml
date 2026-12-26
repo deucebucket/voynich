@@ -1,0 +1,32 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "ring-text-copied-between-wheels"
+title: "Ring text is copied, reversed or shifted between wheels, and zodiac ring openers or month names carry a pattern"
+family: "other"
+owner_words: null
+owner_sources: "issues #182, #124 (the project owner); review #298"
+issues: [182, 124]
+predictions:
+  - "No copied, reversed or shifted ring between wheels"
+  - "Zodiac ring openers are o-initial beyond a pooled shuffle"
+simulator: null
+positive_controls:
+  - "Planted 6-word runs: 20/20 detected."
+nulls:
+  - "Pooled shuffles; round 43 reads data/eva_words.jsonl (round-1 source) rather than corpus 10b."
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts43/ preregistration."
+  G2:
+    status: "detectable"
+    evidence: "Round 43 (scripts43/REPORT43_RINGS_MONTHS.md): planted 6-word runs found 20/20."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "partial"
+    evidence: "Arm A rejected narrowly: no copied, reversed or shifted ring (longest shared run 2 words vs null 2.1, no trigram). Review #298 grade: verdict understated for openers: ring openers ot/ok 47 of 79 vs 24.3 expected (zodiac 27/36, non-zodiac 20/43) are label-like and the opposite of paragraph line starts (ot/ok 191 vs 402.7 expected); the report skipped the line-initial control. Not certifiable until ring start points are checked on the images (test #292). Arm B (month-name shift, month = sign + 3) is descriptive. Round 90 (#333, scripts90/REPORT90_RING_STARTS.md; preregistered PR #355): an automated cyclic ring aligner (polar strip, word-width and gallows profile DP, start cues gap/crowding/ink discontinuity/drawn object, 10-run stability and permuted-width validity gates) failed its synthetic positive control (start within one word 33% vs gate 80%; locked synthetic rings 65% vs 90%; opener plant detected 40%); 1 of 74 real rings locks. Verdict instrument failed: ring openers remain a ZL-order fact (45/79 vs 23.6), not certified as scribal starts; a blind human read of the strips is the open route."
+  G5:
+    status: "untested"
+    evidence: "No test run."
+verdict: "Not copied between wheels (narrow). Ring openers are label-like, opposite to paragraph line starts, pending an image check; rebuild on corpus 10b. Round 90: the image check failed as an instrument (automated aligner 33% start recovery on synthetic rings, 1 of 74 real rings locked); openers stay uncertified."

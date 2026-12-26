@@ -1,0 +1,34 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "music-notation"
+title: "The text is musical notation (stepwise motion, transposed motifs, cadential formulas), which would explain the repetition"
+family: "music"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #87"
+issues: [87]
+predictions:
+  - "Voynich matches chant on H2, word lengths, one-edit rate, adjacent repeats, n-gram repeats, line-end formula behaviour"
+  - "Interval-shape (contour-invariant) repeats are over-represented under the true pitch order of chant and, if music, for some glyph ordering of Voynich"
+simulator: null
+positive_controls:
+  - "Planned: lib10 battery separates chant (CANTUS/Volpiano) from Latin, Italian and generated text; held-out half ranks nearest to chant; transposition search recovers the true order on chant with a scrambled alphabet"
+nulls:
+  - "Planned: 30+ own-shuffle seeds; the same search on shuffled Voynich"
+gates:
+  G1:
+    status: "stated"
+    evidence: "Issue #87 'Test' section states the corpus, controls, comparison statistics and transposition test."
+  G2:
+    status: "detectable"
+    evidence: "No test run. Planned in issue #87. Round 163 (scripts163/REPORT163_PROPOSAL_V_CHANT_VOLPIANO_PERIOD_LANGUAGES.md): PC-VOLPIANO-REPEAT power 1.00 on all three chant representations; NC-SHUF-MELODY passes (FPR 0.000) after the Addendum A length-permuted null; NC-SHUF-TOKEN FPR 0.000-0.033."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #87."
+  G4:
+    status: "rejected"
+    evidence: "No test run. Planned in issue #87. Round 163 (scripts163/REPORT163_PROPOSAL_V_CHANT_VOLPIANO_PERIOD_LANGUAGES.md; narrow: pre-1450 CantusCorpus chant, Volpiano melodies and chant texts as tested): CHANT_MUSIC_FALSIFIED under Addendum A; all 4 chant representations sit at R107_v2 D 7.68-8.20 (above 6.0, p_holm about 0), each diverging on 2-3 of the 4 core axes. Round 146 (scripts146/REPORT146_F116V_GOTHIC_NEUMES.md): Gregorian neume shapes sit at chance against Voynich core glyph shapes (#21-#29 of 40), a visual statement only."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #87."
+verdict: "Falsified in the form tested by round 163 (appended below); the earlier text follows. Against: near-absent repetition of 4+ word phrases (scripts13/REPORT13_HYBRID_COMPOUNDS_PHRASES.md) would be odd for refrains, though through-composed chant repeats less. Round 20 (scripts20/REPORT20_GENRE_CONTROLS.md) tests Latin chant-type texts (litany, hymns, psalms), not notation: none shows Voynich's combination (same-line doubling above chance, a line-final class, no refrain). Round 163 (scripts163/REPORT163_PROPOSAL_V_CHANT_VOLPIANO_PERIOD_LANGUAGES.md): CHANT_MUSIC_FALSIFIED (D 7.68-8.20 for all 4 chant representations). Narrow: notation systems other than the pre-1450 chant data tested are not covered. The project owner proposed (#87): [project hypothesis, see Research Questions in the ledger]"

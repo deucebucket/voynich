@@ -1,0 +1,34 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "scramble-random-within-words"
+title: "Letters are randomly scrambled inside or across written words"
+family: "cipher"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #65"
+  - "scripts12/REPORT12_SPACING.md"
+issues: [65]
+predictions:
+  - "Per-token, per-type and across-word scrambles leave Voynich's H2 and within-word MI inside the scrambled-language band"
+simulator: null
+positive_controls:
+  - "14 B transforms visible; random scrambling raises H2 to 3.8-3.9 and drops within-word MI to 0.05-0.20 in Bede"
+nulls:
+  - "30-seed own shuffles; Voynich sits 621 null sd above its own glyph shuffle"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts12/spacing/criteria.py, B2 consistency criterion (quoted in scripts12/REPORT12_SPACING.md)."
+  G2:
+    status: "detectable"
+    evidence: "scripts12/REPORT12_SPACING.md, positive controls table: every random scramble inside or across words is visible."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #65."
+  G4:
+    status: "rejected"
+    evidence: "scripts12/REPORT12_SPACING.md: scrambling gives H2 3.8 to 3.9 and within-word MI 0.05 to 0.20; Voynich has H2 2.59 and within-word MI 1.49."
+  G5:
+    status: "untested"
+    evidence: "One transcription and tokenizer."
+verdict: "Rejected: random scrambling of letters inside or across written words cannot produce Voynich's low entropy and high within-word MI."

@@ -1,0 +1,31 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "isolating-syllabic-language"
+title: "The underlying language is a syllable-based isolating language written in an alphabetic (romanized) form, one syllable per written word (Stolfi's 'Chinese theory'), possibly under an encoding"
+family: "language"
+owner_words: null
+owner_sources: null
+issues: [43, 291]
+predictions:
+  - "On several independent measures at once (one-glyph boundary F1, word-length distribution, type/token and hapax at equal tokens, within-word h2, positional edge lock-in, slot-template fit), Voynich lies nearer to romanized isolating languages than to agglutinative, inflected, tonal-but-not-isolating or syllabary texts, and within its own-half spread of at least one of them"
+simulator: null
+positive_controls:
+  - "Round 79: substitution-encoded pinyin identical to its source on all seven measures (PASS); pinyin F1 0.957 and slot-fit null z +50.7 (PASS); verbose-encoded pinyin nearest an isolating corpus (FAIL: nearest Latin Bede)"
+nulls:
+  - "Round 79: units permuted inside words, 30 seeds, every corpus (F1, H2IN, EDGE, SLOT); glyph-shuffled Voynich above the own-half threshold in 30/30 seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts79/PREREG79_ISOLATING_PROFILE.md (PR #319), merged before any round-79 number: seven measures, own-half calibration (T95 from 30 random page halves; Currier A vs B as the lenient line), group decision rule, controls."
+  G2:
+    status: "detectable"
+    evidence: "scripts79/REPORT79_ISOLATING_PROFILE.md: for the as-written form the instrument separates language types (substitution control identical, pinyin F1 0.957, slot null z +50.7, glyph-shuffled Voynich 30/30 above T95). For the encoded form it is blind: verbose-encoded pinyin lands nearest Latin, Finnish and Turkish (PC2 FAIL)."
+  G3:
+    status: "untested"
+    evidence: "No simulator of an isolating language under an encoding exists in the contender set."
+  G4:
+    status: "partial"
+    evidence: "scripts79/REPORT79_ISOLATING_PROFILE.md. Preregistered verdict 'inconclusive (instrument)': the NEG1 check (word-shuffled Voynich within T95) was misspecified (contiguous sample against page-mixed halves; direct same-page check D 0.03). Secondary (deviation D1): no corpus within Voynich's own spread. The nearest is romanized Vietnamese with tone letters, D 22.8 = 12.3 x T95 = 2.9 x Currier A-vs-B distance. The isolating group median (47.9) is worse than the tonal, not fully isolating group (Yoruba and Ewe, 36.3), better than agglutinative (70.6) and inflected (78.3). Isolating texts are nearest on word-internal order (F1, edge lock-in, h2 within words) but farthest on vocabulary: Voynich TTR 0.296 and hapax 0.205 at 11,000 tokens against 0.03-0.10 and 0.002-0.031 for every romanized isolating text (Finnish 0.271 matches). Leg tested: the language written as is, one syllable per word. Leg not tested: the language under a verbose or other length-changing encoding (PC2 blind)."
+  G5:
+    status: "untested"
+    evidence: "Not run under a second transliteration or other glyph carvings (round 74 covered F1 only)."
+verdict: "Inconclusive; nothing within the own-half spread; type order depends on word-length weighting (ties under the preregistered cap). As written, one romanized syllable per word, an isolating language does not fit: Voynich's vocabulary is 3 to 10 times richer than any syllable inventory tried (TTR 0.30 vs 0.03-0.10), and the nearest isolating corpus (Vietnamese with tone letters) is 12 times Voynich's own-half threshold and 2.9 times its Currier A-vs-B distance away. On word-internal order (boundary F1, edge lock-in, within-word h2) the isolating texts are the nearest type, so Voynich combines isolating-like word structure with an agglutinative-sized vocabulary, which none of the 17 corpora shows. Round 79's preregistered verdict is 'inconclusive (instrument)' because one check was misspecified; the distances do not depend on it. An isolating language under a verbose or syllable-merging encoding is not excluded (the method is blind to it). Profile similarity is not identification; no meanings."

@@ -1,0 +1,92 @@
+{
+ "score_max_abs_error": 0.0,
+ "frames_match": true,
+ "substitution_latin": {
+  "U1": {
+   "ids_identical": true,
+   "held_plain": 0.022726764975648177,
+   "held_encrypted": 0.022726764975648177,
+   "frame_plain": 0.7077262275518816,
+   "frame_encrypted": 0.7077262275518816,
+   "stab_plain": 0.015047666298141922,
+   "stab_encrypted": 0.015047666298141922
+  },
+  "U2": {
+   "ids_identical": true,
+   "held_plain": 0.043304932542428724,
+   "held_encrypted": 0.043304932542428724,
+   "frame_plain": 1.0,
+   "frame_encrypted": 1.0,
+   "stab_plain": 0.11119165783750627,
+   "stab_encrypted": 0.11119165783750627
+  },
+  "U3": {
+   "ids_identical": true,
+   "held_plain": 0.7621133957581976,
+   "held_encrypted": 0.7621133957581976,
+   "frame_plain": 0.9663637340582805,
+   "frame_encrypted": 0.9663637340582805,
+   "stab_plain": 0.20375578766161878,
+   "stab_encrypted": 0.20375578766161878
+  }
+ },
+ "substitution_behaves_like_latin": true,
+ "planted": {
+  "planted_reference": {
+   "held": {
+    "real": 0.6962560206539598,
+    "shuffled": -0.010359404619486938,
+    "z": 14.604796407418053
+   },
+   "stab": {
+    "real": 0.685899169661038,
+    "shuffled": -0.00015071901607159312,
+    "z": 7.674501769895673
+   },
+   "gold_ari": {
+    "real": 0.9311028325644666,
+    "shuffled": 0.24709256157063192,
+    "z": 9.434352064742544
+   },
+   "gold_acc": {
+    "real": 0.20229701178764956,
+    "shuffled": 0.13970474374815003,
+    "z": 0.28883388581428826
+   },
+   "frame": {
+    "real": 0.36062500000000003,
+    "shuffled": 0.364825,
+    "z": -0.07714645790366421
+   }
+  },
+  "pooled_R1_reference": {
+   "held": {
+    "real": 0.5109591868384097,
+    "shuffled": -0.00769042562276807,
+    "z": 7.24260936682789
+   },
+   "stab": {
+    "real": 0.39252940442032613,
+    "shuffled": -0.0003123820870546993,
+    "z": 4.487593597096385
+   },
+   "gold_ari": {
+    "real": 0.736662335805219,
+    "shuffled": 0.2137113562194662,
+    "z": 6.656999384390199
+   },
+   "gold_acc": {
+    "real": 0.10027349775670409,
+    "shuffled": 0.1563576497590958,
+    "z": -0.6793434106335046
+   },
+   "frame": {
+    "real": 0.47162499999999996,
+    "shuffled": 0.4932999999999999,
+    "z": -0.26145944984135444
+   }
+  }
+ },
+ "planted_recovered": true,
+ "all_pass": true
+}

@@ -1,0 +1,153 @@
+{
+ "lines_with_equal_word_count": 104,
+ "e_runs": {
+  "zl 1 -> model 0": 22,
+  "zl 1 -> model 1": 139,
+  "zl 1 -> model 2": 6,
+  "zl 1 -> model 3": 3,
+  "zl 2 -> model 0": 2,
+  "zl 2 -> model 1": 8,
+  "zl 2 -> model 2": 71,
+  "zl 2 -> model 3": 1,
+  "zl 2 -> model 5": 1,
+  "zl 3 -> model 0": 1,
+  "zl 3 -> model 1": 1,
+  "zl 3 -> model 3": 11,
+  "zl 3 -> model 4": 1,
+  "zl 3 -> model 5": 1
+ },
+ "i_runs": {
+  "zl 1 -> model 0": 5,
+  "zl 1 -> model 1": 32,
+  "zl 1 -> model 2": 2,
+  "zl 1 -> model 3": 1,
+  "zl 2 -> model 0": 8,
+  "zl 2 -> model 1": 8,
+  "zl 2 -> model 2": 107,
+  "zl 2 -> model 3": 2
+ },
+ "e_run_exact_share": {
+  "1": 0.8176470588235294,
+  "2": 0.8554216867469879,
+  "3": 0.7333333333333333
+ },
+ "i_run_exact_share": {
+  "1": 0.8,
+  "2": 0.856,
+  "3": 0.0
+ },
+ "gallows_bench_confusions": {
+  "ch-><del>": 55,
+  "t-><del>": 32,
+  "k-><del>": 32,
+  "sh-><del>": 28,
+  "ch->sh": 21,
+  "sh->ch": 14,
+  "t->k": 11,
+  "cth-><del>": 9,
+  "k->t": 8,
+  "p->t": 8,
+  "p-><del>": 8,
+  "f-><del>": 5,
+  "ckh-><del>": 4,
+  "cth->t": 3,
+  "sh->t": 3,
+  "cfh-><del>": 2,
+  "p->k": 2,
+  "k->ch": 2,
+  "f->k": 2,
+  "cph-><del>": 2,
+  "ckh->cph": 1,
+  "cth->ckh": 1,
+  "sh->k": 1,
+  "cth->ch": 1,
+  "ch->t": 1,
+  "t->ch": 1,
+  "cph->p": 1,
+  "f->p": 1,
+  "k->cth": 1,
+  "ch->k": 1,
+  "ch->ckh": 1,
+  "ch->cph": 1,
+  "f->t": 1,
+  "cfh->ckh": 1,
+  "sh->f": 1
+ },
+ "per_unit_selected": {
+  "<sp>": {
+   "n_ref": 1856,
+   "errors": 235,
+   "error_rate": 0.12661637931034483
+  },
+  "e": {
+   "n_ref": 1000,
+   "errors": 157,
+   "error_rate": 0.157
+  },
+  "i": {
+   "n_ref": 700,
+   "errors": 92,
+   "error_rate": 0.13142857142857142
+  },
+  "ch": {
+   "n_ref": 687,
+   "errors": 110,
+   "error_rate": 0.16011644832605532
+  },
+  "k": {
+   "n_ref": 499,
+   "errors": 56,
+   "error_rate": 0.11222444889779559
+  },
+  "t": {
+   "n_ref": 325,
+   "errors": 53,
+   "error_rate": 0.16307692307692306
+  },
+  "sh": {
+   "n_ref": 294,
+   "errors": 55,
+   "error_rate": 0.1870748299319728
+  },
+  "p": {
+   "n_ref": 79,
+   "errors": 27,
+   "error_rate": 0.34177215189873417
+  },
+  "cth": {
+   "n_ref": 68,
+   "errors": 19,
+   "error_rate": 0.27941176470588236
+  },
+  "ckh": {
+   "n_ref": 55,
+   "errors": 14,
+   "error_rate": 0.2545454545454545
+  },
+  "f": {
+   "n_ref": 22,
+   "errors": 10,
+   "error_rate": 0.45454545454545453
+  },
+  "h": {
+   "n_ref": 15,
+   "errors": 13,
+   "error_rate": 0.8666666666666667
+  },
+  "cph": {
+   "n_ref": 12,
+   "errors": 4,
+   "error_rate": 0.3333333333333333
+  },
+  "cfh": {
+   "n_ref": 7,
+   "errors": 4,
+   "error_rate": 0.5714285714285714
+  },
+  "c": {
+   "n_ref": 4,
+   "errors": 3,
+   "error_rate": 0.75
+  }
+ }
+}

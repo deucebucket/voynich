@@ -1,0 +1,31 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "sections-text-distinct"
+title: "The illustration sections (herbal, biological, stars, pharmaceutical) carry different text (widely accepted)"
+family: "content-structure"
+owner_words: null
+owner_sources: null
+issues: []
+predictions:
+  - "Pages are assigned to their section from word frequencies within one Currier language, beyond permuted labels"
+simulator: null
+positive_controls:
+  - "Bede / Caesar / Dante pages separated at 0.93"
+nulls:
+  - "Section labels permuted within the language, 50 seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts114/PREREG114_RESEARCHER_ALPHABETS.md B5"
+  G2:
+    status: "detectable"
+    evidence: "Positive 0.93; negative (Bede pages labelled by the Voynich section of their skeleton page) z 0.15."
+  G3:
+    status: "untested"
+    evidence: "Not run."
+  G4:
+    status: "consistent"
+    evidence: "scripts114/REPORT114_RESEARCHER_ALPHABETS.md B5: within Currier B balanced accuracy 0.95 (z 8.9; herbal 32, biological 19, stars 23 pages), within A (herbal vs pharmaceutical) 0.88 (z 4.8). Exploratory: within hand 2 alone, herbal vs biological 1.00 (z 3.8)."
+  G5:
+    status: "partial"
+    evidence: "Within B, section and scribe are partly confounded (stars = hand 3, biological = hand 2); the within-hand-2 split is exploratory."
+verdict: "Consistent: the text differs by section within each language and, exploratorily, within one scribe. Vocabulary clustering is not diagnostic of meaning (page-level-vocabulary-clustering)."

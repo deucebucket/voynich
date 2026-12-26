@@ -1,0 +1,117 @@
+{
+  "@context" : "http://iiif.io/api/presentation/2/context.json",
+  "@type" : "sc:Manifest",
+  "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~994471~270689/manifest",
+  "label" : "Binding of manuscript",
+  "attribution" : "Medieval Collection",
+  "service" : {
+    "@context" : "http://iiif.io/api/search/1/context.json",
+    "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/services/Man4MedievalVC~4~4~994471~270689/search",
+    "profile" : "http://iiif.io/api/search/1/search"
+  },
+  "sequences" : [ {
+    "@type" : "sc:Sequence",
+    "canvases" : [ {
+      "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~994471~270689/canvas/c1",
+      "@type" : "sc:Canvas",
+      "label" : "Binding of manuscript",
+      "description" : "",
+      "metadata" : [ {
+        "label" : "Image Number",
+        "value" : "JRL21070205"
+      }, {
+        "label" : "Reference Number",
+        "value" : "Christie MS 3 f 4 (2)"
+      }, {
+        "label" : "Image Title",
+        "value" : "Binding of manuscript"
+      }, {
+        "label" : "Parent Work Title",
+        "value" : "[... Philosophia Morali]"
+      }, {
+        "label" : "Alternative Parent Work Title",
+        "value" : "[Guillaume de Conches, Moralium Dogma Philosophorum]"
+      }, {
+        "label" : "Creator Attribution",
+        "value" : "William, of Conches, 1080-approximately 1150"
+      }, {
+        "label" : "Date Created",
+        "value" : "[15th century?]"
+      }, {
+        "label" : "Page",
+        "value" : "Spine"
+      }, {
+        "label" : "Subject",
+        "value" : "Bookbinding"
+      }, {
+        "label" : "Category of Material",
+        "value" : "Manuscripts"
+      }, {
+        "label" : "Sub-Category",
+        "value" : "Bindings"
+      }, {
+        "label" : "Item Height",
+        "value" : "220 mm"
+      }, {
+        "label" : "Item Width",
+        "value" : "160 mm"
+      }, {
+        "label" : "Current Repository",
+        "value" : "The University of Manchester Library, U.K."
+      }, {
+        "label" : "Provenance",
+        "value" : "Christie, Richard Copley, 1830-1901, former owner"
+      }, {
+        "label" : "Rights Holder - Image",
+        "value" : "The University of Manchester Library"
+      }, {
+        "label" : "Access Rights",
+        "value" : "<a rel=\"license\" href=\"http://creativecommons.org/licenses/by-nc-sa/4.0/\"><img alt=\"Creative Commons License\" style=\"border-width:0\" src=\"https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png\"></a>"
+      }, {
+        "label" : "Date Captured (yyyy-mm-dd)",
+        "value" : "2021-07-06"
+      }, {
+        "label" : "Image Creation Technique",
+        "value" : "Digital capture by The University of Manchester Library"
+      }, {
+        "label" : "Date Image Added (yyyy-mm)",
+        "value" : "2021-08"
+      }, {
+        "label" : "Metadata Language",
+        "value" : "eng-GB"
+      }, {
+        "label" : "Collection Code",
+        "value" : "Medieval"
+      } ],
+      "thumbnail" : {
+        "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~994471~270689/full/!96,96/0/default.jpg",
+        "format" : "image/jpeg"
+      },
+      "images" : [ {
+        "@type" : "oa:Annotation",
+        "motivation" : "sc:painting",
+        "resource" : {
+          "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~994471~270689/full/!1024,1024/0/default.jpg",
+          "@type" : "dctypes:Image",
+          "service" : {
+            "@context" : "http://iiif.io/api/image/2/context.json",
+            "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~994471~270689",
+            "profile" : "http://iiif.io/api/image/2/level1.json",
+            "protocol" : "http://iiif.io/api/image"
+          },
+          "format" : "image/jpeg",
+          "width" : 887,
+          "height" : 6500
+        },
+        "on" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~994471~270689/canvas/c1"
+      } ],
+      "width" : 887,
+      "height" : 6500
+    } ]
+  } ],
+  "logo" : {
+    "@id" : "https://luna.manchester.ac.uk/luna/images/LUNAIIIF80.png",
+    "format" : "image/png"
+  },
+  "related" : "https://luna.manchester.ac.uk/luna/servlet/detail/Man4MedievalVC~4~4~994471~270689"
+}

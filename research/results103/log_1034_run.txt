@@ -1,0 +1,13 @@
+deciding set test_set_O>0 (fallback: fewer than 40 extended free bars) 83 reference 461
+layout model {"n": 872, "type_ridge": {"mae": 0.25272317443436776, "r2": 0.03286695975575987}, "type_gbr": {"mae": 0.25264142702288717, "r2": 0.03296915076697364}, "layout_ridge": {"mae": 0.2957997898805345, "r2": 0.02209676009597637}, "layout_gbr": {"mae": 0.2582461154093699, "r2": 0.12434140612228542}, "median_only_mae": 0.2507824916146724, "deciding_mae_layout": 0.4508125899151591, "deciding_mae_median": 0.4074098677209326, "by_type_median_L": {"p": 0.9543778801843319, "f": 0.8356681034482758, "cph": 0.7764550264550265, "cfh": 1.0464572192513368, "t": 0.7142857142857143, "k": 0.625, "cth": 0.7293202293202293, "ckh": 0.6378800675675675}}
+Traceback (most recent call last):
+  File "scripts103/1034_tests.py", line 520, in <module>
+    main()
+    ~~~~^^
+  File "scripts103/1034_tests.py", line 472, in main
+    res["voynich"] = full_battery(L, D, c.SEED, bigram=big, label="VOYNICH deciding")
+                     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "scripts103/1034_tests.py", line 353, in full_battery
+    round(v["shuffle"]["z"], 2) if isinstance(v.get("shuffle"), dict) else round(v.get("z", 0), 2),
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+TypeError: type NoneType doesn't define __round__ method

@@ -1,0 +1,547 @@
+{
+ "_doc": "Per-round settings for reproduce.py. Keys are round keys as listed by `python3 reproduce.py --list`. Fields: commands (list, run in order from the shadow root), timeout (s), rtol/atol, ignore (regexes on JSON leaf paths), exclude_files (regexes on result paths), seed (globs of committed inputs copied into the fresh results dir), extra_results (more fresh dirs), copy (more dirs copied instead of symlinked), skip (reason; round not run), known_issue (run and reported, never hidden), pythonhashseed.",
+ "default_timeout": 3600,
+ "smoke": [
+  "10",
+  "26",
+  "49",
+  "104",
+  "117",
+  "126",
+  "159",
+  "168",
+  "171",
+  "172"
+ ],
+ "fast": [
+  "10"
+ ],
+ "rounds": {
+  "154": {
+   "known_issue": "Known non-reproducible: the script uses Python's salted built-in hash(), so simulator values change from run to run (see research/REPORT172_SLOT_ORDER_HEAD_TO_HEAD.md, reproduction table; source issue #684). Run and reported, not hidden."
+  },
+  "157": {
+   "known_issue": "Known non-reproducible: the script uses Python's salted built-in hash(), so simulator values change from run to run (see research/REPORT172_SLOT_ORDER_HEAD_TO_HEAD.md, reproduction table; source issue #684). Run and reported, not hidden. Applies to Round 157a (1572_m5_rerun_157a.py)."
+  },
+  "10": {
+   "commands": [
+    "python3 scripts10/01_build_corpora10.py",
+    "python3 scripts10/02_build_corpora10b.py",
+    "python3 scripts10/00_validate.py",
+    "python3 scripts10/03_paragraph_initial_recheck.py"
+   ],
+   "timeout": 5400,
+   "note": "Rebuilds the round-10 corpora from the fetched raw texts (make data), then validates."
+  },
+  "26": {
+   "skip": "needs inputs the kit cannot ship: 260 reads the private workshop database, 261 reads full-resolution page images from a local image library (fetchable from the Beinecke IIIF service, no fetch script yet), and 262 validates data26/prior_research_by_page.json, which is withheld for privacy (it names the owner)."
+  },
+  "104": {
+   "commands": [
+    "python3 scripts104/1040_scales.py",
+    "python3 scripts104/1041_grid.py bede",
+    "python3 scripts104/1041_grid.py dante",
+    "python3 scripts104/1042_posctrl.py",
+    "python3 scripts104/1043_perm.py",
+    "python3 scripts104/1044_report.py"
+   ],
+   "timeout": 18000
+  },
+  "172": {
+   "commands": [
+    "python3 scripts172/1721_reproduce.py",
+    "python3 scripts172/1722_head_to_head.py controls",
+    "python3 scripts172/1722_head_to_head.py eval",
+    "python3 scripts172/1722_head_to_head.py controls --addendum",
+    "python3 scripts172/1722_head_to_head.py eval --addendum",
+    "python3 scripts172/1723_diagnostics.py",
+    "python3 scripts172/1724_junction_posthoc.py"
+   ],
+   "exclude_files": [
+    "results172/repro"
+   ],
+   "timeout": 7200,
+   "note": "1720 (re-running R154/R157a) is not run: those rounds use the salted hash() and are known non-reproducible; their repro outputs are not compared.",
+   "needs_input": [
+    "data63/units63.json"
+   ],
+   "needs_input_note": "imports round 159, which needs data63/units63.json"
+  },
+  "116": {
+   "skip": "needs full-resolution page images (a local image library built from the Beinecke IIIF service; no fetch script in the kit)"
+  },
+  "160c": {
+   "skip": "needs the private workshop image library (library/manuscripts/voynich/r28/manifest.json and crops); the labels themselves are published in data/human_labels/R160c"
+  },
+  "23": {
+   "skip": "needs the Latin PROIEL treebank corpus (data11/corpora/la_proiel.json.gz, mirror-only input) and the external VADUGWI reference implementation (vendor/, not included)"
+  },
+  "73": {
+   "skip": "needs results22/work/voynich_manifest.json, an intermediate built from full page images that the kit does not ship"
+  },
+  "42": {
+   "known_issue": "Known non-reproducible in part: 421_seriation.py permutes sections in the order of a Python set of strings ('for s in set(secs.tolist())') with one shared random generator, so the permutation p-values in results42/adoption.json depend on the unrecorded PYTHONHASHSEED of the published run (e.g. /VW/p 0.00890 vs 0.00700). Other files match exactly."
+  },
+  "12": {
+   "commands": [
+    "python3 scripts12/121_voynich.py",
+    "python3 scripts12/122_segmentation.py",
+    "python3 scripts12/123_markers.py 5",
+    "python3 scripts12/120_grid.py singles 30",
+    "python3 scripts12/120_grid.py combos 10",
+    "python3 scripts12/120_grid.py top 30 B:alpha+C:edge_classes_type,B:alpha+A:merge_short,B:alpha+C:edge_classes_type+A:merge_short,B:keysort+A:merge_short,B:keysort+C:edge_classes_type+A:merge_short",
+    "python3 scripts12/124_fit.py"
+   ],
+   "note": "commands from scripts12/run_all.sh"
+  },
+  "15b": {
+   "needs_input": [
+    "data15/corpora/"
+   ],
+   "commands": [
+    "python3 scripts15b/150b_criteria.py",
+    "python3 scripts15b/151b_build_kaqchikel.py",
+    "python3 scripts15b/152b_battery.py even full mid kaq trans",
+    "python3 scripts15b/153b_rank.py",
+    "python3 scripts15b/154b_bootstrap.py",
+    "python3 scripts15b/155b_summarize.py"
+   ],
+   "needs_input_note": "world corpora built by scripts15/150_fetch.py + 151_build.py"
+  },
+  "15c": {
+   "needs_input": [
+    "data15/corpora/"
+   ],
+   "commands": [
+    "python3 scripts15c/150c_criteria.py",
+    "python3 scripts15c/152c_battery.py even full mid k5",
+    "python3 scripts15c/153c_rank.py",
+    "python3 scripts15c/152c_battery.py trans",
+    "python3 scripts15c/153c_rank.py",
+    "python3 scripts15c/154c_bootstrap.py",
+    "python3 scripts15c/155c_summarize.py"
+   ],
+   "needs_input_note": "world corpora built by scripts15/150_fetch.py + 151_build.py"
+  },
+  "15d": {
+   "needs_input": [
+    "data15/corpora/"
+   ],
+   "needs_input_note": "world corpora built by scripts15/150_fetch.py + 151_build.py"
+  },
+  "16": {
+   "needs_input": [
+    "library/manuscripts/voynich/source/"
+   ],
+   "needs_input_note": "full-resolution Beinecke page images, not shipped"
+  },
+  "19": {
+   "commands": [
+    "python3 scripts19/10_doubling.py controls",
+    "python3 scripts19/10_doubling.py voynich",
+    "python3 scripts19/20_lineend.py controls",
+    "python3 scripts19/20_lineend.py voynich",
+    "python3 scripts19/30_operator.py controls",
+    "python3 scripts19/30_operator.py voynich"
+   ]
+  },
+  "35": {
+   "commands": [
+    "python3 scripts35/354_transcribers.py"
+   ],
+   "needs_input": [
+    "library/manuscripts/voynich/source/"
+   ],
+   "needs_input_note": "350 and 352 to 355 need the full-resolution page images"
+  },
+  "41": {
+   "commands": [
+    "python3 scripts41/412_parts_census.py",
+    "python3 scripts41/413_voynich_compare.py"
+   ],
+   "seed": [
+    "results41/labels_pass1.txt",
+    "results41/labels_pass2.txt",
+    "results41/sample.json",
+    "results41/pass2_ids.json"
+   ],
+   "note": "410 and 411 build the eye-labelling sheets; the labels are committed"
+  },
+  "56": {
+   "skip": "by-eye object catalogue: 561 needs the full-resolution page images and the private workshop database, 560 is an interactive viewer, 562 pushes to a local workshop; results56 holds only PNG contact sheets"
+  },
+  "14": {
+   "commands": [
+    "python3 scripts14/140_criteria.py",
+    "python3 scripts14/142_profile.py",
+    "python3 scripts14/143_names.py",
+    "python3 scripts14/141_positive_controls.py",
+    "python3 scripts14/145_start_bound.py",
+    "python3 scripts14/144_summarize.py",
+    "python3 scripts14/146_key_indicator.py",
+    "python3 scripts14/147_summarize_key.py"
+   ],
+   "timeout": 21600,
+   "note": "order from REPORT14 (Reproduce); 148 applies only to results produced before the layout fix"
+  },
+  "15": {
+   "commands": [
+    "python3 scripts15/150_fetch.py",
+    "python3 scripts15/151_build.py",
+    "python3 scripts15/152_criteria.py",
+    "python3 scripts15/153_battery.py",
+    "python3 scripts15/153_battery.py even",
+    "python3 scripts15/154_rank.py",
+    "python3 scripts15/155_bootstrap.py",
+    "python3 scripts15/156_summarize.py"
+   ],
+   "timeout": 43200,
+   "note": "fetches the world corpora from the web (some sources rate-limit or have moved, which can change short corpora)",
+   "known_issue": "a few battery jobs (half, even, trans) use web-fetched corpora that have changed since the published run and differ slightly"
+  },
+  "17": {
+   "needs_input": [
+    "library/manuscripts/voynich/source/"
+   ],
+   "needs_input_note": "full-resolution Beinecke page images, not shipped",
+   "commands": [
+    "python3 scripts17/170_criteria.py",
+    "python3 scripts17/171_measure.py",
+    "python3 scripts17/172_positive_control.py",
+    "python3 scripts17/173_primary.py",
+    "python3 scripts17/174_secondary.py",
+    "python3 scripts17/175_scope.py",
+    "python3 scripts17/176_crossing.py",
+    "python3 scripts17/177_locate_crops.py",
+    "python3 scripts17/179_split_gallows.py",
+    "python3 scripts17/178_examples.py"
+   ]
+  },
+  "18": {
+   "known_issue": "Monte Carlo draw order depends on the Python string hash seed (a set of strings feeds one random generator in 180_label_tests.py); observed counts are identical and null statistics agree to about 1%, z-scores shift by up to about 4%; the qualitative result is unchanged"
+  },
+  "32": {
+   "extra_results": [
+    "data32"
+   ],
+   "timeout": 5400,
+   "note": "downloads scans from archive.org and fonts at run time (needs network); compares data32 index JSON only"
+  },
+  "55": {
+   "needs_input": [
+    "library/manuscripts/voynich/source/"
+   ],
+   "needs_input_note": "full-resolution Beinecke page images, not shipped",
+   "commands": [
+    "python3 scripts55/550_strokes.py",
+    "python3 scripts55/551_ghost_pc.py",
+    "python3 scripts55/552_ghost_real.py",
+    "python3 scripts55/553_verdict.py",
+    "python3 scripts55/554_offset_text_only.py"
+   ]
+  },
+  "58": {
+   "commands": [
+    "python3 scripts58/581_fit.py",
+    "python3 scripts58/582_run.py",
+    "python3 scripts58/583_score.py --select",
+    "python3 scripts58/581_fit.py --sel I_learn",
+    "python3 scripts58/582_run.py",
+    "python3 scripts58/583_score.py"
+   ],
+   "timeout": 21600
+  },
+  "40": {
+   "timeout": 28800,
+   "note": "401_labels.py runs 620k single-threaded permutation statistics: about 2-3 h on an idle machine"
+  },
+  "66": {
+   "needs_input": [
+    "library/manuscripts/voynich/source/"
+   ],
+   "needs_input_note": "full-resolution page images and the private workshop database (663), not shipped"
+  },
+  "76": {
+   "known_issue": "small differences (about 3e-4 relative) in the Italian d_first line-grammar setting (linegrammar.json, verdict.json); cause not confirmed (float or annealing-selection sensitivity); conclusions unchanged"
+  },
+  "77": {
+   "commands": [
+    "python3 scripts77/771_run.py 1000 200",
+    "python3 scripts77/772_controls.py",
+    "python3 scripts77/773_report.py"
+   ],
+   "timeout": 14400
+  },
+  "91": {
+   "commands": [
+    "python3 scripts91/911_run.py controls",
+    "python3 scripts91/911_run.py voynich",
+    "python3 scripts91/913_doubles.py controls",
+    "python3 scripts91/913_doubles.py voynich",
+    "python3 scripts91/912_verdict.py"
+   ],
+   "timeout": 14400
+  },
+  "94": {
+   "commands": [
+    "python3 scripts94/941_run.py controls",
+    "python3 scripts94/941_run.py voynich",
+    "python3 scripts94/942_verdict.py",
+    "python3 scripts94/943_exploratory.py"
+   ],
+   "seed": [
+    "results94/natural_closers.json"
+   ],
+   "exclude_files": [
+    "natural_closers"
+   ],
+   "timeout": 7200,
+   "note": "the natural-text closer step (941_run.py natural) needs data63/units63.json (mirror-only); the committed natural_closers.json is used as given"
+  },
+  "103": {
+   "needs_input": [
+    "library/manuscripts/voynich/source/"
+   ],
+   "needs_input_note": "full-resolution page images and the round-17 darkness cache built from them, not shipped"
+  },
+  "118": {
+   "needs_input": [
+    "library/manuscripts/voynich/source/"
+   ],
+   "needs_input_note": "full-resolution page images and stroke traces built from them, not shipped"
+  },
+  "130": {
+   "needs_input": [
+    "library/manuscripts/voynich/source/"
+   ],
+   "needs_input_note": "glyph crops cut from the full-resolution page images, not shipped"
+  },
+  "37": {
+   "ignore": [
+    "/sec$"
+   ]
+  },
+  "69": {
+   "seed": [
+    "results69/groups.json",
+    "results69/assign.json",
+    "results69/agreement.json",
+    "results69/textpos_check.json"
+   ],
+   "commands": [
+    "python3 scripts69/693_tests.py",
+    "python3 scripts69/695_lackfit_exploratory.py"
+   ],
+   "note": "690, 691, 692 and 694 need the full-resolution page images (not shipped); 693 and 695 are re-run from the committed group and assignment files"
+  },
+  "93": {
+   "seed": [
+    "results93/paragraphs.json",
+    "results93/located.json",
+    "results93/work/sheet_key.json",
+    "results93/work/labels/*.json"
+   ],
+   "commands": [
+    "python3 scripts93/934_composite_text.py",
+    "python3 scripts93/935_catalogue.py",
+    "python3 scripts93/936_tests.py",
+    "python3 scripts93/937_structure.py",
+    "python3 scripts93/938_numbers.py",
+    "python3 scripts93/938_numbers.py --finalize",
+    "python3 scripts93/940_families.py",
+    "python3 scripts93/941_tables.py"
+   ],
+   "needs_input": [
+    "data63/units63.json"
+   ],
+   "needs_input_note": "930, 931, 933 and 939 need the page images (their outputs are seeded); 938 needs data63/units63.json, built from mirror-only inputs"
+  },
+  "105": {
+   "needs_input": [
+    "results96/stroketrace/pages",
+    "library/manuscripts/voynich/source/"
+   ],
+   "needs_input_note": "stroke traces of the page images and the CATMuS control fetch, not shipped",
+   "commands": [
+    "python3 scripts105/1050_controls.py fetch",
+    "python3 scripts105/1050_controls.py build",
+    "python3 scripts105/1050_controls.py trace",
+    "python3 scripts105/1051_pages.py",
+    "python3 scripts105/1052_align.py",
+    "python3 scripts105/1053_t1_stats.py",
+    "python3 scripts105/1054_t3_compression.py",
+    "python3 scripts105/1055_t2_closure.py"
+   ]
+  },
+  "109": {
+   "commands": [
+    "python3 scripts109/1091_pairs.py plain_latin plain_italian single_latin single_italian timm topic2_latin topic2_italian topicdis_latin"
+   ],
+   "timeout": 14400,
+   "note": "a subset of the corpora; the full round-109 run (pairs and mix) takes about 14 h"
+  },
+  "111": {
+   "commands": [
+    "python3 scripts111/1113_codes.py",
+    "python3 scripts111/1119b_s_hook_carving.py"
+   ],
+   "note": "1110 to 1112, 1114 to 1118 and 1119 need the page images and stroke traces (not shipped), or push to a local workshop"
+  },
+  "115": {
+   "commands": [
+    "python3 scripts115/1153_v101map.py",
+    "python3 scripts115/1156_patterns.py"
+   ],
+   "note": "1150 to 1152 need the page images and ink traces (not shipped); 1150 also fails on an entry of results95/font_v3/mapping.json without a 'glyph' key, which changed after round 115 ran"
+  },
+  "141": {
+   "commands": [
+    "python3 scripts141/1411_controls_pilot.py"
+   ],
+   "note": "1412 arm 3 needs the full-resolution sheet images (not shipped); the controls are re-run"
+  },
+  "159": {
+   "needs_input": [
+    "data63/units63.json"
+   ],
+   "needs_input_note": "genre-control units built from mirror-only inputs (see research/data63/SOURCES.md)"
+  },
+  "160a": {
+   "needs_input": [
+    "library/manuscripts/voynich/source/"
+   ],
+   "needs_input_note": "full-resolution page images, not shipped"
+  },
+  "164": {
+   "commands": [
+    "python3 scripts164/1640_fetch_genre_corpora.py all",
+    "python3 scripts164/1641_proposal_w.py controls",
+    "python3 scripts164/1641_proposal_w.py eval",
+    "python3 scripts164/1642_addendum_a_within_language.py"
+   ],
+   "timeout": 7200,
+   "note": "fetches public texts (Gutenberg, archive.org, it.wikisource) at run time; needs network, and the fetched pages may have changed"
+  },
+  "53": {
+   "ignore": [
+    "/sec$"
+   ]
+  },
+  "54": {
+   "ignore": [
+    "/sec$"
+   ]
+  },
+  "96": {
+   "needs_input": [
+    "library/manuscripts/voynich/source/"
+   ],
+   "needs_input_note": "full-resolution page images, stroke traces built from them and cached deskew data, not shipped"
+  },
+  "114": {
+   "note": "needs the brotli package (in requirements.txt) for WOFF2 output"
+  },
+  "120": {
+   "needs_input": [
+    "library/manuscripts/voynich/source/0121-f67r.jpg"
+   ],
+   "needs_input_note": "full-resolution f67r page image, not shipped"
+  },
+  "146": {
+   "needs_input": [
+    "library/manuscripts/voynich/source/0206-f116v.jpg"
+   ],
+   "needs_input_note": "full-resolution f116v page image, not shipped"
+  },
+  "153": {
+   "needs_input": [
+    "var/r153/Zurich_Rh15_1375.jpg",
+    "var/r152/catmus_diplomatic_14_15c.jsonl"
+   ],
+   "needs_input_note": "dated-hand page images and caches, not shipped"
+  },
+  "156": {
+   "needs_input": [
+    "data63/units63.json"
+   ],
+   "needs_input_note": "genre-control units built from mirror-only inputs (see research/data63/SOURCES.md)"
+  },
+  "161": {
+   "needs_input": [
+    "data63/units63.json"
+   ],
+   "needs_input_note": "imports round 156, which needs data63/units63.json"
+  },
+  "162": {
+   "commands": [
+    "python3 scripts162/1620_fetch_menota.py",
+    "python3 scripts162/1621_fetch_aberdeen.py",
+    "python3 scripts162/1622_build.py",
+    "python3 scripts162/1623_run.py controls",
+    "python3 scripts162/1623_run.py controls_addA",
+    "python3 scripts162/1623_run.py eval"
+   ]
+  },
+  "90": {
+   "commands": [
+    "python3 scripts90/900_tune.py '{\"sigma\":0.25,\"w_crowd\":0.5,\"w_disc\":0.25,\"zclip\":8,\"eta\":2.0}'",
+    "python3 scripts90/901_validate.py"
+   ],
+   "exclude_files": [
+    "results90/real_rings.json",
+    "results90/real_rings_merged.json",
+    "results90/tests.json"
+   ],
+   "ignore": [
+    "/frozen$"
+   ],
+   "timeout": 14400,
+   "note": "902 and 903 need page images (not shipped); 900 is run with the frozen parameters"
+  },
+  "102": {
+   "timeout": 10800,
+   "commands": [
+    "python3 scripts102/1021_inventories.py"
+   ],
+   "note": "1022 to 1028 need the font-v3 glyph crops cut from the page images (results95/work/crops, not shipped)"
+  },
+  "134": {
+   "extra_results": [
+    "results77b"
+   ],
+   "timeout": 14400,
+   "note": "writes its results to results77b/"
+  },
+  "163": {
+   "commands": [
+    "python3 scripts163/1630_fetch_period_corpora.py",
+    "python3 scripts163/1631_proposal_v.py controls",
+    "python3 scripts163/1631_proposal_v.py eval",
+    "python3 scripts163/1632_addendum_a_nc_melody_diag.py"
+   ],
+   "timeout": 14400
+  },
+  "167": {
+   "commands": [
+    "python3 scripts167/1671_capfree.py controls",
+    "python3 scripts167/1671_capfree.py eval",
+    "python3 scripts167/1672_split_diag.py"
+   ],
+   "timeout": 10800
+  },
+  "168": {
+   "commands": [
+    "python3 scripts168/1681_sdhalf_recal.py controls",
+    "python3 scripts168/1681_sdhalf_recal.py eval"
+   ],
+   "timeout": 10800
+  },
+  "131": {
+   "known_issue": "null pools are built by iterating a Python set of strings (1311_controls_pilot.py) before random draws, so null means and z-scores depend on the unrecorded hash seed of the published run (differences about 1%); observed values match"
+  },
+  "125": {
+   "known_issue": "calibrated entropies and control z-scores differ by a few percent from the published run; cause not determined (draw-order or hash-seed dependence is the likeliest); not investigated further"
+  }
+ },
+ "_fast_note": "CI subset: rounds that need only inputs fetchable by `make data` (round 10 rebuilds its corpora and validates, ~12 min)."
+}

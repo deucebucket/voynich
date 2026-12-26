@@ -1,0 +1,35 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "americas-language-mixed-with-latin"
+title: "Someone from the Americas wrote with their own language mixed into Latin ([project hypothesis, see Research Questions in the ledger])"
+family: "origin"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #66 (comment)"
+  - "scripts15d/REPORT15d_HYBRIDS.md"
+issues: [66, 110]
+predictions:
+  - "A mix of Latin (or Greek or Italian) with Nahuatl or Quechua, at some grain (segment runs, word alternation, matrix with embedded content words, fused affixes), lies nearer Voynich than its better parent in the certified battery"
+  - "A Latin matrix with embedded Nahuatl names gives a rare-word layer with different glyph phonotactics"
+simulator: null
+positive_controls:
+  - "scripts15d/REPORT15d_HYBRIDS.md: composition check (achieved share within 0.02; 3 segment mixtures failed and were dropped); same-language control Caesar+Bede PASS (fused50 borderline at D 1.204 against tau 1.209); identification control FAIL (a parent in the top 3 in 39% of segment and word cells against an 80% bar)"
+nulls:
+  - "Certified 15b/15c battery nulls (30 seeds); post hoc single-language controls (shuffled parent, self-fused, self-mixed), not pre-registered; no real code-switched corpus could be obtained"
+gates:
+  G1:
+    status: "stated"
+    evidence: "results15d/criteria.json written before any mixture number (scripts15d/REPORT15d_HYBRIDS.md)."
+  G2:
+    status: "blind"
+    evidence: "scripts15d/REPORT15d_HYBRIDS.md 'Controls': the identification control FAILS (a parent in the top 3 in 39% of segment and word cells, 56% matrix, 13% fused; both-parents-nearer 63%), so by the pre-registered rule the battery is not a mixture detector and a mixture's position says nothing about its parents."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "untested"
+    evidence: "No decisive test, because G2 is blind. Distances only (scripts15d/REPORT15d_HYBRIDS.md): 29 of 453 cells are under tau, 22 beside a parent already under tau, six of the other seven reproduced by fusing Chinese with itself; the project owner's pairs (Latin, Greek or Italian with Nahuatl or Quechua) are not nearer than their better parent at any grain or share, and mixing two orthographies raises glyph entropy, away from Voynich. Phrase- and sentence-level switching is judged separately in code-switching-runs."
+  G5:
+    status: "untested"
+    evidence: "Not run."
+verdict: "Blind for composition: the distance battery failed its mixture-identification control. What was measured: no Latin/Greek/Italian + Nahuatl/Quechua mixture is nearer Voynich than its better parent at any grain or share, and phrase-level switching is excluded separately by round 13. Not covered: a real code-switched corpus, any Spanish corpus (none available), and word-alternation, matrix and fused grains beyond the synthetic mixers."

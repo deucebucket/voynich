@@ -1,0 +1,31 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "boustrophedon"
+title: "Alternate lines are written in opposite directions (boustrophedon)"
+family: "layout-markup"
+owner_words: null
+owner_sources: null
+issues: [31, 37]
+predictions:
+  - "Un-flipping alternate lines lowers glyph bigram entropy H2 (as it does for boustrophedon-encoded controls)"
+simulator: null
+positive_controls:
+  - "Auditor: boustrophedon-encoding each corpus then un-flipping drops H2 by 0.538 (Voynich-skeleton control), 0.189 (Dante), 0.146 (Bede)"
+nulls:
+  - "Voynich's FULL delta +0.538 equals its own shuffle's +0.547"
+gates:
+  G1:
+    status: "stated"
+    evidence: "REPORT5.md criterion (H2 drop on un-flipped streams); restated in #31."
+  G2:
+    status: "detectable"
+    evidence: "audit/AUDIT_ROUNDS_4-6.md, Round 5 item 2: the test would have seen real boustrophedon, and survives phase misalignment."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #31."
+  G4:
+    status: "rejected"
+    evidence: "audit/AUDIT_ROUNDS_4-6.md, Round 5: signal is entirely word-internal glyph order; rules out glyph-reversed alternate lines. 'All lines run the same direction' supported. Round 21 (scripts21/REPORT21_PLANT_KEY_READ_ORDER.md, results21/testB_voynich.json): reading alternate lines reversed (odd or even) gives next-word conditional-entropy lift 0.099 and 0.097 against 0.132 for the written order, a non-saturated metric; reversing the words in every line is indistinguishable (0.1325 vs 0.1322)."
+  G5:
+    status: "untested"
+    evidence: "Line-level Bede comparison not yet rerun on pseudo-line corpora (#31, #37)."
+verdict: "Glyph-reversed alternate lines are ruled out (auditor: conclusion solid); word-order-only boustrophedon rests on a weak saturated-metric test and the per-line classifier is not yet built (#31)."

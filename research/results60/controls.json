@@ -1,0 +1,192 @@
+{
+ "T4_positive_f025": {
+  "K": 43,
+  "result": {
+   "a_same_section": {
+    "obs": 0.7158072590827942,
+    "null_mean": 0.7530786395072937,
+    "null_sd": 0.025702042505145073,
+    "z": -1.450132966041565,
+    "p": 0.06989301069893011
+   },
+   "b_any_section": {
+    "obs": 0.7158072590827942,
+    "null_mean": 0.7278450131416321,
+    "null_sd": 0.0253366120159626,
+    "z": -0.47511300444602966,
+    "p": 0.3197680231976802
+   },
+   "exploratory_d_same_page": {
+    "obs": 0.7158072590827942,
+    "null_mean": 0.7400915622711182,
+    "null_sd": 0.025073064491152763,
+    "z": -0.9685415029525757,
+    "p": 0.1670832916708329
+   }
+  },
+  "planted_pair_scores_mean": 0.38255719459334087,
+  "real_pair_scores_mean": 0.8951976299285889
+ },
+ "T4_negative": {
+  "replicates": 100,
+  "fpr_p_lt_005": 0.03,
+  "exploratory_fpr_same_page_null": 0.06
+ },
+ "parts_positive_f025": {
+  "K": 43,
+  "result": {
+   "T1_exact": {
+    "a_same_section": {
+     "obs": 69.0,
+     "null_mean": 62.3186,
+     "null_sd": 6.106414171999799,
+     "z": 1.0941609612130017,
+     "p": 0.1566843315668433
+    },
+    "b_any_section": {
+     "obs": 69.0,
+     "null_mean": 67.4631,
+     "null_sd": 6.371611914578602,
+     "z": 0.24121054775534748,
+     "p": 0.43395660433956607
+    },
+    "exploratory_d_same_page": {
+     "obs": 69.0,
+     "null_mean": 63.8274,
+     "null_sd": 5.93410559730782,
+     "z": 0.871673062634191,
+     "p": 0.2104789521047895
+    }
+   },
+   "T2_within1": {
+    "a_same_section": {
+     "obs": 101.0,
+     "null_mean": 98.9076,
+     "null_sd": 6.292651447521942,
+     "z": 0.3325148417085756,
+     "p": 0.40515948405159485
+    },
+    "b_any_section": {
+     "obs": 101.0,
+     "null_mean": 102.7221,
+     "null_sd": 6.405050475210948,
+     "z": -0.2688659529952074,
+     "p": 0.6427357264273572
+    },
+    "exploratory_d_same_page": {
+     "obs": 101.0,
+     "null_mean": 100.2367,
+     "null_sd": 6.011129104419568,
+     "z": 0.12698113561374005,
+     "p": 0.48285171482851713
+    }
+   },
+   "T3_position": {
+    "a_same_section": {
+     "obs": 45.0,
+     "null_mean": 7.5521,
+     "null_sd": 2.5539940465866398,
+     "z": 14.662485235644281,
+     "p": 9.999000099990002e-05
+    },
+    "b_any_section": {
+     "obs": 45.0,
+     "null_mean": 7.8712,
+     "null_sd": 2.787724979261764,
+     "z": 13.31867392809757,
+     "p": 9.999000099990002e-05
+    },
+    "exploratory_d_same_page": {
+     "obs": 45.0,
+     "null_mean": 12.2649,
+     "null_sd": 2.9757567088053416,
+     "z": 11.000596891249875,
+     "p": 9.999000099990002e-05
+    }
+   }
+  }
+ },
+ "parts_positive_sweep": {
+  "0.05": {
+   "K": 9,
+   "detection_rate": {
+    "T1_exact": {
+     "a_same_section": 0.0,
+     "b_any_section": 0.0
+    },
+    "T2_within1": {
+     "a_same_section": 0.0,
+     "b_any_section": 0.0
+    },
+    "T3_position": {
+     "a_same_section": 1.0,
+     "b_any_section": 1.0
+    }
+   }
+  },
+  "0.1": {
+   "K": 17,
+   "detection_rate": {
+    "T1_exact": {
+     "a_same_section": 0.0,
+     "b_any_section": 0.0
+    },
+    "T2_within1": {
+     "a_same_section": 0.0,
+     "b_any_section": 0.0
+    },
+    "T3_position": {
+     "a_same_section": 1.0,
+     "b_any_section": 1.0
+    }
+   }
+  },
+  "0.25": {
+   "K": 43,
+   "detection_rate": {
+    "T1_exact": {
+     "a_same_section": 0.2,
+     "b_any_section": 0.1
+    },
+    "T2_within1": {
+     "a_same_section": 0.0,
+     "b_any_section": 0.0
+    },
+    "T3_position": {
+     "a_same_section": 1.0,
+     "b_any_section": 1.0
+    }
+   }
+  },
+  "0.5": {
+   "K": 86,
+   "detection_rate": {
+    "T1_exact": {
+     "a_same_section": 1.0,
+     "b_any_section": 1.0
+    },
+    "T2_within1": {
+     "a_same_section": 1.0,
+     "b_any_section": 1.0
+    },
+    "T3_position": {
+     "a_same_section": 1.0,
+     "b_any_section": 1.0
+    }
+   }
+  }
+ },
+ "parts_negative": {
+  "replicates": 100,
+  "fpr_p_lt_005": {
+   "T1_exact": 0.0,
+   "T2_within1": 0.0,
+   "T3_position": 0.23
+  },
+  "exploratory_fpr_same_page_null": {
+   "T1_exact": 0.03,
+   "T2_within1": 0.04,
+   "T3_position": 0.04
+  }
+ }
+}

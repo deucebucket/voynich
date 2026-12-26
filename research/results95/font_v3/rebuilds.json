@@ -1,0 +1,70 @@
+{
+ "note": "Owner's -1 votes: each entry rebuilds the glyph from an up-voted alternate, else the v2 shape, else a re-cut from the next-best crop, and republishes it as version + 1 (scripts95/955_vote_pack.py collect; applied by 952_build_fonts.py)",
+ "rebuilds": {
+  "v3:VoynichWorkshop:lig_sh": [
+   {
+    "from_version": "1",
+    "use": "v2",
+    "note": [
+     "the suggestions seem to have seperate symbols above the bench. verify these."
+    ]
+   }
+  ],
+  "v3:VoynichWorkshop-Hand1:lig_sh": [
+   {
+    "from_version": "1",
+    "use": "v2",
+    "note": [
+     "different symbols above in the example"
+    ]
+   }
+  ],
+  "v3:VoynichWorkshop-Hand2:lig_sh": [
+   {
+    "from_version": "1",
+    "use": "v2",
+    "note": [
+     "different symbols in the display as the others,"
+    ]
+   }
+  ],
+  "v3:VoynichWorkshop-Hand3:lig_sh": [
+   {
+    "from_version": "1",
+    "use": "v2",
+    "note": []
+   }
+  ],
+  "v3:VoynichWorkshop-Hand5:lig_sh": [
+   {
+    "from_version": "1",
+    "use": "v2",
+    "note": []
+   }
+  ],
+  "v3:VoynichWorkshop:f": [
+   {
+    "from_version": "1",
+    "use": "v2",
+    "note": []
+   },
+   {
+    "from_version": "3",
+    "use": "v2",
+    "note": []
+   }
+  ],
+  "v3:VoynichWorkshop:g": [
+   {
+    "from_version": "1",
+    "use": "alt:v3:VoynichWorkshop-Hand1:g",
+    "note": []
+   },
+   {
+    "from_version": "3",
+    "use": "v2",
+    "note": []
+   }
+  ]
+ }
+}

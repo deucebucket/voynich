@@ -1,0 +1,115 @@
+{
+ "round": 164,
+ "addendum": "A2",
+ "tests": {
+  "WL_EN": {
+   "acc": 0.8529411764705882,
+   "p": 0.000999000999000999,
+   "n": 34,
+   "classes": [
+    "INSTRUCTION_EN",
+    "TRAVEL_EN"
+   ],
+   "confusion": {
+    "INSTRUCTION_EN->INSTRUCTION_EN": 14,
+    "INSTRUCTION_EN->TRAVEL_EN": 3,
+    "TRAVEL_EN->INSTRUCTION_EN": 2,
+    "TRAVEL_EN->TRAVEL_EN": 15
+   },
+   "struct_only": {
+    "acc": 0.5,
+    "p": 0.5994005994005994,
+    "n": 34,
+    "classes": [
+     "INSTRUCTION_EN",
+     "TRAVEL_EN"
+    ],
+    "confusion": {
+     "INSTRUCTION_EN->INSTRUCTION_EN": 9,
+     "INSTRUCTION_EN->TRAVEL_EN": 8,
+     "TRAVEL_EN->INSTRUCTION_EN": 9,
+     "TRAVEL_EN->TRAVEL_EN": 8
+    }
+   },
+   "n_per_class": [
+    17,
+    17
+   ],
+   "p_holm": 0.002997002997002997,
+   "pass": true
+  },
+  "WL_IT": {
+   "acc": 0.6333333333333333,
+   "p": 0.15384615384615385,
+   "n": 30,
+   "classes": [
+    "INSTRUCTION_IT",
+    "TRAVEL_IT"
+   ],
+   "confusion": {
+    "INSTRUCTION_IT->INSTRUCTION_IT": 8,
+    "INSTRUCTION_IT->TRAVEL_IT": 7,
+    "TRAVEL_IT->INSTRUCTION_IT": 4,
+    "TRAVEL_IT->TRAVEL_IT": 11
+   },
+   "struct_only": {
+    "acc": 0.5333333333333333,
+    "p": 0.5134865134865135,
+    "n": 30,
+    "classes": [
+     "INSTRUCTION_IT",
+     "TRAVEL_IT"
+    ],
+    "confusion": {
+     "INSTRUCTION_IT->INSTRUCTION_IT": 6,
+     "INSTRUCTION_IT->TRAVEL_IT": 9,
+     "TRAVEL_IT->INSTRUCTION_IT": 5,
+     "TRAVEL_IT->TRAVEL_IT": 10
+    }
+   },
+   "n_per_class": [
+    15,
+    15
+   ],
+   "p_holm": 0.15384615384615385,
+   "pass": false
+  },
+  "WL_LA": {
+   "acc": 0.9666666666666667,
+   "p": 0.000999000999000999,
+   "n": 60,
+   "classes": [
+    "GENERIC",
+    "WOMENS_MED"
+   ],
+   "confusion": {
+    "GENERIC->GENERIC": 29,
+    "GENERIC->WOMENS_MED": 1,
+    "WOMENS_MED->GENERIC": 1,
+    "WOMENS_MED->WOMENS_MED": 29
+   },
+   "struct_only": {
+    "acc": 0.8166666666666667,
+    "p": 0.000999000999000999,
+    "n": 60,
+    "classes": [
+     "GENERIC",
+     "WOMENS_MED"
+    ],
+    "confusion": {
+     "GENERIC->GENERIC": 25,
+     "GENERIC->WOMENS_MED": 5,
+     "WOMENS_MED->GENERIC": 6,
+     "WOMENS_MED->WOMENS_MED": 24
+    }
+   },
+   "n_per_class": [
+    30,
+    30
+   ],
+   "p_holm": 0.002997002997002997,
+   "pass": true
+  }
+ },
+ "pass": false
+}

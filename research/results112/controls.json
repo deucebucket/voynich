@@ -1,0 +1,27 @@
+{
+ "P1_planted_intrusions": {
+  "n": 229,
+  "detected": 29,
+  "recall": 0.1266,
+  "attributed_to_own_line_by_core": 200,
+  "target": 0.8,
+  "passed": false
+ },
+ "P2_planted_fragments": {
+  "n": 300,
+  "detected": 300,
+  "recall": 1.0,
+  "target": 0.8,
+  "passed": true
+ },
+ "N2_top_lines": {
+  "n_lines": 171,
+  "n_instances": 6946,
+  "intrusion_from_above_rate": 0.0,
+  "book_rate": 0.1013,
+  "ratio": 0.0,
+  "target_ratio_max": 0.5,
+  "passed": true,
+  "note": "top line = first mapped line of the page; anything above it is not text of a mapped line"
+ }
+}

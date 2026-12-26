@@ -1,0 +1,38 @@
+# Prior and external research: open-access status and the grade of this project's own retest, one line per
+# ledger/claims/*.md file (plus the two reference compilations). Read by tools/ledger/external.py.
+# open_access: yes | partly | no | n/a (from ledger/INDEX.md "Sources": which sources were openly downloadable).
+# retest_grade: grade of THIS project's retest result (Holds | Partial Support | Not interpretable), or "Not retested here".
+# retest_null_strength: STRONG | WEAK | MIXED | N/A, as in the Evidence Ledger.
+# status_public: replaces the claim file's Status in the public sheet ('refuted' only where a powered retest exists).
+# retest_pointer: a retest in ledger/retests/ that bears on the claim when the claim file has no 'Retested here' section.
+# open_access may carry a short note in brackets (2026-11-28 accuracy pass).
+claim_id	open_access	retest_grade	retest_null_strength	retest_basis	status_public	retest_pointer
+amancio-network-statistics	yes	Not retested here	N/A	Measurement not rerun; the inference shares the gap the Montemurro-Zanette retest exposed.		Bears on the inference only: ledger/retests/keyword-section-information/ shows a meaningless copy process passes a shuffle-normalized test of this kind; the measurement was not rerun.
+bax-plant-names	yes	Not retested here	N/A	Untestable as published (no fixed reading rules to apply to held-out words).		
+bowern-lindemann-character-entropy	partly	Not retested here	N/A	Entropy gap overlaps round 1 and REPORT10_FOUNDATION.md; the 2021 review itself is not open access.		
+cheshire-proto-romance	partly (accepted manuscript free at the University of Bristol repository)	Not retested here	N/A	No fixed rules to retest; status from the literature review only.	disputed in the literature; not retested here (no claim of refutation is made by this ledger)	
+currier-languages-hands	yes	Not retested here	N/A	No dedicated retest in ledger/retests; rounds that cite Currier A/B are listed in the next column.		
+davis-five-scribes	yes (free at the Penn repository, repository.upenn.edu/mss_sims/vol5/iss1/6)	Not retested here	N/A	Paleographic method; rounds that use the hand assignment are listed in the next column.		
+friedman-synthetic-language	yes (Tiltman 1967 and D'Imperio 1978 are free NSA PDFs)	Not retested here	N/A	Untestable as stated; one prediction partly addressed by rounds 7-8.		
+gaskell-bowern-gibberish	yes	Partial Support	WEAK	Retest (ledger/retests/wordlen-autocorrelation): positive control and 30-seed own-shuffle nulls; gibberish is unsigned (19% above z=2, 14% below z=-2), not positive as a class; 30 seeds is below the README rule-10 default of 200 and no power figure is stated.		
+hauer-kondrak-hebrew-anagram	yes	Not retested here	N/A	Not rerun; status from the literature review only.		
+landini-spectral-analysis	no	Not retested here	N/A	Superseded by tests with nulls; not rerun.		
+line-position-effects	partly	Partial Support	N/A	Side result of the word-length retest: the same-line-position null gives +0.048 against +0.120 (z = +14.6), so the positional profile explains part, not all, of the autocorrelation; 30 seeds.		
+matlach-symbol-roles	yes	Not retested here	N/A	Not rerun; status from the literature review only.		Not retested; the nearest-neighbour-is-the-generator result agrees with the adjacent one-edit result in ledger/retests/self-citation-local-similarity/.
+mccrone-pigments	partly	Not retested here	N/A	Physical analysis; not retestable from this repository.		
+montemurro-zanette-keywords	yes	Partial Support	N/A	Retest (ledger/retests/keyword-section-information): the measurement replicates (Voynich 0.168 bits/word, z = +29); two meaningless texts score above it (the generator 0.456 and a 50%-copy text 0.700), while the 10%-copy control (0.111) scores below it, so the statistic does not separate meaningful from generated text in this test; 30 shuffles per text, below the rule-10 default of 200.	measurement supported; the inference 'genuine linguistic structure' is not supported by this project's retest (Partial Support, 30 shuffles per text): two meaningless texts score as high or higher; not a powered refutation	
+multispectral-imaging	partly	Not retested here	N/A	Imaging data (ten folios); see ledger/msi_2014.md.		
+naibbe-cipher	yes (article CC BY 4.0 per Crossref and OpenAlex; the publisher page was not checked by an automated fetch); code and data open	Partial Support	WEAK	Retests on the published ciphertext: word-length autocorrelation -0.024 (z = -4.1) against Voynich +0.120, adjacent one-edit excess below its null, section information 0.002 bits/word; 30 seeds per null, no power figure, one published sample.	supported as an existence demonstration for word shape and entropy; not supported as a model of the text's sequential structure in this project's retests on the one published ciphertext (WEAK null, 30 seeds, no power figure)	
+radiocarbon-dating	no	Not retested here	N/A	Physical measurement; not retestable from this repository.		
+reddy-knight-2011	yes	Not retested here	N/A	Overlaps rounds 1-2 (see the overlap table in ledger/INDEX.md); not rerun as such.		
+rugg-table-grille-hoax	no	Not retested here	N/A	Not rerun; status from the literature review only.		
+schinner-random-walk	no	Not retested here	N/A	Not rerun; status from the literature review only.		Partly bears on it: ledger/retests/self-citation-local-similarity/ (one-edit excess over the within-page null); the claim itself was not retested.
+sterneck-topic-modeling	yes	Not retested here	N/A	Not rerun; status from the literature review only.		Bears on it: ledger/retests/keyword-section-information/ shows page-vocabulary structure at language-like strength in a meaningless generated text (the control this paper lacks); the topic model itself was not rerun.
+stolfi-chinese-tonal	archived copies only (the cited pages now return 404)	Not retested here	N/A	Not rerun; status from the literature review only.		
+stolfi-word-grammar	archived copies only (the cited pages now return 404)	Not retested here	N/A	Not rerun; status from the literature review only.		
+timm-schinner-self-citation	partly	Partial Support	MIXED	Retests on the published generator text: adjacent one-glyph excess shared with Voynich (z = +10.2 vs +9.9); word-length autocorrelation absent in the generator (z = -2.0, a WEAK null: no power figure) and section information about three times too large; 30 seeds per null. Open preprint: Timm 2014 (arXiv:1407.6639) covers the generator idea only; the 2020 Timm & Schinner journal article is a different paper.	contested; partly supported and partly not supported by this project's retests on the published generator text (30 seeds per null; Partial Support, MIXED)	
+verbose-cipher-proposals	partly	Partial Support	WEAK	Retested only indirectly, through the Naibbe ciphertext (a verbose homophonic cipher): matches character-level structure, fails the word-order and page-level statistics tried; 30 seeds, no power figure.		
+zandbergen-transliteration-statistics	yes	Not retested here	N/A	Reference data used throughout; not a claim retested as such.		
+zattera-slot-grammar	yes	Not retested here	N/A	Overlaps round 8's combination grid; not rerun as such.		
+msi_2014	yes	Not retested here	N/A	Imaging data set (ten folios, 2014, released 2024); used for physical discussion, not a statistical claim.		
+alchemical_signs_history	partly	Not retested here	N/A	Dated history of alchemical signs compiled for the Symbol Lab; reference material, not a claim.		

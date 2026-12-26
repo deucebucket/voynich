@@ -1,0 +1,203 @@
+{
+ "provenance": {
+  "date": "2026-11-21",
+  "owner_verbatim": [
+   "[project hypothesis, see Research Questions in the ledger]",
+   "[project hypothesis, see Research Questions in the ledger]"
+  ],
+  "correction": "The @165 / Hudd 93 idea is a COMPOSITE under a trade-book hypothesis: a merchant mark (Hudd 93, B with a feathered arrow) merged with the Voynich 8 (EVA d) turned at an angle. The scores in this file compare @165 with Hudd 93 ALONE (single-mark lookalike), which is not Owner's idea; they are kept as numbers but do not test it. The composite test is results30/canon/PREREG_composite_165.md and results30/canon/composite_165/.",
+  "see": "results30/canon/PROVENANCE_165.md"
+ },
+ "meta": {
+  "exploratory": true,
+  "preregistered": false,
+  "method": "round-45 shape+structure metric (scripts45/451_shape_test.py code), 8 orientations, 488 Hudd marks, null = 37 scripts' letters (830)",
+  "calibration": "metric constants from v1 glyphs x Latin/Greek letters, as round 45; the same constants are used for the clean and the fast-hand run",
+  "fast_hand": "4x upsample of the 48-grid normalised mask, closing, Zhang-Suen skeleton, spurs < 8% of height pruned, one pen width; applied to all 488 marks, all null letters, and the queries",
+  "at165_masks": {
+   "with_diagonal_box": [
+    1306,
+    2649,
+    1374,
+    2776
+   ],
+   "without_diagonal_box": [
+    1306,
+    2701,
+    1363,
+    2776
+   ],
+   "corrected_head_stem_box": [
+    1321,
+    2700,
+    1363,
+    2776
+   ],
+   "corrected_head_stem_foot_box": [
+    1318,
+    2700,
+    1363,
+    2816
+   ],
+   "corrected": "issue #181: diagonal + '<' (the tail of line 10's y) erased along their line; 'head_stem' = the new v2 @165, 'head_stem_foot' = the same plus the stem's landing on the 'o' of line 12 (one sign over two lines, candidate; the o is ZL ',o,' with uncertain spaces)",
+   "note": "'with': keeps the long diagonal from the line above (box margin top 48 px) and is cut only from the next line; 'without': the diagonal erased above y=2697 and a 7-px strip erased along its line inside the glyph body (ownership uncertain there)"
+  },
+  "eyre_note": "Hudd 139's svg carries a small separate plate-number label; 'label_removed' drops components < 8% of the mark's largest; the curled bar is rows 148-220, cols 120-385 of a 400-px render (the staff stub through the bar stays in)"
+ },
+ "clean": {
+  "at165_with_diagonal": {
+   "best_mark": "hudd.215",
+   "best_D": 0.4601515233516693,
+   "p_query": 0.20689655172413793,
+   "n_matched_null": 28,
+   "targets": {
+    "hudd.93": {
+     "D": 0.9746658205986023,
+     "rank_of_488": 58,
+     "best_orientation": 3,
+     "p_pair": 0.641395908543923,
+     "percentile_of_null_best": 0.9963855421686747
+    }
+   }
+  },
+  "at165_without_diagonal": {
+   "best_mark": "hudd.336",
+   "best_D": 0.40515613555908203,
+   "p_query": 0.11320754716981132,
+   "n_matched_null": 52,
+   "targets": {
+    "hudd.93": {
+     "D": 0.5288809537887573,
+     "rank_of_488": 3,
+     "best_orientation": 3,
+     "p_pair": 0.032490974729241874,
+     "percentile_of_null_best": 0.4795180722891566
+    }
+   }
+  },
+  "at165_corrected_head_stem": {
+   "best_mark": "hudd.454",
+   "best_D": 0.2825198769569397,
+   "p_query": 0.15789473684210525,
+   "n_matched_null": 18,
+   "targets": {
+    "hudd.93": {
+     "D": 0.8060329556465149,
+     "rank_of_488": 29,
+     "best_orientation": 3,
+     "p_pair": 0.34416365824308065,
+     "percentile_of_null_best": 0.9710843373493976
+    }
+   }
+  },
+  "at165_corrected_head_stem_foot": {
+   "best_mark": "hudd.413",
+   "best_D": 0.45858481526374817,
+   "p_query": 0.3684210526315789,
+   "n_matched_null": 18,
+   "targets": {
+    "hudd.93": {
+     "D": 1.0614509582519531,
+     "rank_of_488": 45,
+     "best_orientation": 3,
+     "p_pair": 0.7581227436823105,
+     "percentile_of_null_best": 0.9975903614457832
+    }
+   }
+  },
+  "positive_control_warped_rot90_query": {
+   "hudd.93": {
+    "D": 0.22244973480701447,
+    "rank_of_488": 1,
+    "best_orientation": 1,
+    "p_pair": 0.0012033694344163659,
+    "percentile_of_null_best": 0.0012048192771084338
+   },
+   "hudd.139": {
+    "D": 0.28339362144470215,
+    "rank_of_488": 3,
+    "best_orientation": 1,
+    "p_pair": 0.0012033694344163659,
+    "percentile_of_null_best": 0.012048192771084338
+   }
+  }
+ },
+ "fast_hand": {
+  "at165_with_diagonal": {
+   "best_mark": "hudd.347",
+   "best_D": 0.38495519757270813,
+   "p_query": 0.2430806257521059,
+   "n_matched_null": 830,
+   "targets": {
+    "hudd.93": {
+     "D": 1.0362780094146729,
+     "rank_of_488": 87,
+     "best_orientation": 7,
+     "p_pair": 0.5752105896510229,
+     "percentile_of_null_best": 0.9987951807228915
+    }
+   }
+  },
+  "at165_without_diagonal": {
+   "best_mark": "hudd.412",
+   "best_D": 0.33887815475463867,
+   "p_query": 0.26,
+   "n_matched_null": 49,
+   "targets": {
+    "hudd.93": {
+     "D": 0.8263875246047974,
+     "rank_of_488": 96,
+     "best_orientation": 7,
+     "p_pair": 0.28760529482551145,
+     "percentile_of_null_best": 0.9891566265060241
+    }
+   }
+  },
+  "at165_corrected_head_stem": {
+   "best_mark": "hudd.454",
+   "best_D": 0.36651158332824707,
+   "p_query": 0.3055555555555556,
+   "n_matched_null": 35,
+   "targets": {
+    "hudd.93": {
+     "D": 1.0054064989089966,
+     "rank_of_488": 115,
+     "best_orientation": 7,
+     "p_pair": 0.529482551143201,
+     "percentile_of_null_best": 0.9987951807228915
+    }
+   }
+  },
+  "at165_corrected_head_stem_foot": {
+   "best_mark": "hudd.418",
+   "best_D": 0.289711058139801,
+   "p_query": 0.044524669073405534,
+   "n_matched_null": 830,
+   "targets": {
+    "hudd.93": {
+     "D": 1.5518079996109009,
+     "rank_of_488": 161,
+     "best_orientation": 7,
+     "p_pair": 0.9350180505415162,
+     "percentile_of_null_best": 1.0
+    }
+   }
+  },
+  "positive_control_warped_rot90_query": {
+   "hudd.93": {
+    "D": 0.1783018708229065,
+    "rank_of_488": 1,
+    "best_orientation": 1,
+    "p_pair": 0.0012033694344163659,
+    "percentile_of_null_best": 0.0012048192771084338
+   },
+   "hudd.139": {
+    "D": 0.17211531102657318,
+    "rank_of_488": 1,
+    "best_orientation": 1,
+    "p_pair": 0.0012033694344163659,
+    "percentile_of_null_best": 0.0012048192771084338
+   }
+  }
+ }
+}

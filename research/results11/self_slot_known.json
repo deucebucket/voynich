@@ -1,0 +1,2754 @@
+{
+ "n_seeds": 30,
+ "min_count": 5,
+ "languages": {
+  "la_proiel": {
+   "self_token_share": 0.016272152373334667,
+   "eligible_types": 1122,
+   "true_self_types": [
+    "nobis",
+    "me",
+    "ego",
+    "nos",
+    "mihi",
+    "nostris",
+    "nostros"
+   ],
+   "decoders": {
+    "par": {
+     "SELF": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.3937961132941218,
+       "sd": 0.004051158368602979,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.24477329758344507,
+       "sd": 0.002510546539059265,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {
+      "nobis": 949,
+      "me": 1092,
+      "ego": 926,
+      "nos": 931,
+      "mihi": 936,
+      "nostris": 1000,
+      "nostros": 500
+     },
+     "self_type_best_rank": 500,
+     "self_type_median_rank": 936.0,
+     "self_type_auc": 0.19205637411915438,
+     "top10_by_self_posterior": [
+      {
+       "type": "conversus",
+       "count": 7,
+       "self_posterior": 0.023936508169263116,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "videns",
+       "count": 8,
+       "self_posterior": 0.022944444655881618,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "datum",
+       "count": 5,
+       "self_posterior": 0.02231111121930513,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "ingressus",
+       "count": 6,
+       "self_posterior": 0.022148148237235477,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "veniens",
+       "count": 8,
+       "self_posterior": 0.02213888909459929,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "scimus",
+       "count": 6,
+       "self_posterior": 0.022000000376399192,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "postquam",
+       "count": 11,
+       "self_posterior": 0.021494949679291043,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "ideo",
+       "count": 12,
+       "self_posterior": 0.021314815020460707,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "exiit",
+       "count": 6,
+       "self_posterior": 0.02111111134448215,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "quicumque",
+       "count": 12,
+       "self_posterior": 0.021092592839220894,
+       "gold_majority": "FUNCTION"
+      }
+     ]
+    },
+    "corpus": {
+     "SELF": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.4441217047773074,
+       "sd": 0.01335238775003041,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.23929737719569627,
+       "sd": 0.005724323499030578,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {
+      "nobis": 81,
+      "me": 101,
+      "ego": 121,
+      "nos": 338,
+      "mihi": 434,
+      "nostris": 520,
+      "nostros": 1033
+     },
+     "self_type_best_rank": 81,
+     "self_type_median_rank": 338.0,
+     "self_type_auc": 0.5,
+     "top10_by_self_posterior": [
+      {
+       "type": "liber",
+       "count": 7,
+       "self_posterior": 0.0,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "iesu",
+       "count": 59,
+       "self_posterior": 0.0,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "christi",
+       "count": 46,
+       "self_posterior": 0.0,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "filii",
+       "count": 27,
+       "self_posterior": 0.0,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "david",
+       "count": 15,
+       "self_posterior": 0.0,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "abraham",
+       "count": 6,
+       "self_posterior": 0.0,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "genuit",
+       "count": 40,
+       "self_posterior": 0.0,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "isaac",
+       "count": 7,
+       "self_posterior": 0.0,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "autem",
+       "count": 502,
+       "self_posterior": 0.0,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "iacob",
+       "count": 11,
+       "self_posterior": 0.0,
+       "gold_majority": "ENTITY"
+      }
+     ]
+    },
+    "lex": {
+     "SELF": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.40974597842037724,
+       "sd": 0.031050818148428874,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.4483723488364098,
+       "sd": 0.03674294569811457,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {
+      "nobis": 782,
+      "me": 793,
+      "ego": 802,
+      "nos": 914,
+      "mihi": 960,
+      "nostris": 988,
+      "nostros": 1110
+     },
+     "self_type_best_rank": 782,
+     "self_type_median_rank": 914.0,
+     "self_type_auc": 0.17488789237668165,
+     "top10_by_self_posterior": [
+      {
+       "type": "datum",
+       "count": 5,
+       "self_posterior": 0.17199999925742546,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "visus",
+       "count": 5,
+       "self_posterior": 0.10200000012479722,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "data",
+       "count": 10,
+       "self_posterior": 0.08633333369017475,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "date",
+       "count": 5,
+       "self_posterior": 0.08000000052899123,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "thomas",
+       "count": 5,
+       "self_posterior": 0.0753333327781823,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "vere",
+       "count": 5,
+       "self_posterior": 0.07433333349635618,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "prophetam",
+       "count": 7,
+       "self_posterior": 0.06633333276613719,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "legati",
+       "count": 5,
+       "self_posterior": 0.06399999960462252,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "audivit",
+       "count": 5,
+       "self_posterior": 0.056666666701643005,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "dabo",
+       "count": 5,
+       "self_posterior": 0.0563333331392871,
+       "gold_majority": "ACTION"
+      }
+     ]
+    }
+   }
+  },
+  "la_ittb": {
+   "self_token_share": 0.002099543040632333,
+   "eligible_types": 1122,
+   "true_self_types": [
+    "me",
+    "ego",
+    "nos",
+    "nobis",
+    "mihi"
+   ],
+   "decoders": {
+    "par": {
+     "SELF": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.41197190797792255,
+       "sd": 0.0068377257892602425,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.12631497404911302,
+       "sd": 0.002247770068672405,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {
+      "me": 278,
+      "ego": 621,
+      "nos": 921,
+      "nobis": 694,
+      "mihi": 358
+     },
+     "self_type_best_rank": 278,
+     "self_type_median_rank": 621.0,
+     "self_type_auc": 0.4884512085944494,
+     "top10_by_self_posterior": [
+      {
+       "type": "ostendi",
+       "count": 5,
+       "self_posterior": 0.003111111168000433,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "attribui",
+       "count": 5,
+       "self_posterior": 0.0030666667193306814,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "act.",
+       "count": 5,
+       "self_posterior": 0.0030222222701719514,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "corporalis",
+       "count": 7,
+       "self_posterior": 0.003015873071891048,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "rom.",
+       "count": 8,
+       "self_posterior": 0.0030000000512460244,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "posse",
+       "count": 6,
+       "self_posterior": 0.002962963022360647,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "isaiae",
+       "count": 9,
+       "self_posterior": 0.00296296301299121,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "uirtuti",
+       "count": 5,
+       "self_posterior": 0.0028888889483127877,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "terminatur",
+       "count": 6,
+       "self_posterior": 0.002888888942439937,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "libro",
+       "count": 7,
+       "self_posterior": 0.0028571429017576434,
+       "gold_majority": "ENTITY"
+      }
+     ]
+    },
+    "corpus": {
+     "SELF": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.5249196006080082,
+       "sd": 0.04312308039646582,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.24616159268727245,
+       "sd": 0.026717207142859297,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {
+      "me": 7,
+      "ego": 49,
+      "nos": 362,
+      "nobis": 428,
+      "mihi": 631
+     },
+     "self_type_best_rank": 7,
+     "self_type_median_rank": 362.0,
+     "self_type_auc": 0.5,
+     "top10_by_self_posterior": [
+      {
+       "type": "et",
+       "count": 1205,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "non",
+       "count": 927,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "erunt",
+       "count": 13,
+       "self_posterior": 0.0,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "dii",
+       "count": 5,
+       "self_posterior": 0.0,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "alii",
+       "count": 16,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "praeter",
+       "count": 42,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "me",
+       "count": 10,
+       "self_posterior": 0.0,
+       "gold_majority": "SELF"
+      },
+      {
+       "type": "unus",
+       "count": 17,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "dominus",
+       "count": 39,
+       "self_posterior": 0.0,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "una",
+       "count": 38,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      }
+     ]
+    },
+    "lex": {
+     "SELF": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.0009101581188789128,
+       "sd": 0.00331931223784329,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.00026041666666666666,
+       "sd": 0.0009910473894627438,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.4399721892027512,
+       "sd": 0.10646544915247576,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.5117321248741189,
+       "sd": 0.12390466437543261,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {
+      "me": 209,
+      "ego": 250,
+      "nos": 531,
+      "nobis": 587,
+      "mihi": 757
+     },
+     "self_type_best_rank": 209,
+     "self_type_median_rank": 531.0,
+     "self_type_auc": 0.4091316025067144,
+     "top10_by_self_posterior": [
+      {
+       "type": "act.",
+       "count": 5,
+       "self_posterior": 0.009333333182086546,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "sustentationem",
+       "count": 5,
+       "self_posterior": 0.005666666560061276,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "bonis",
+       "count": 5,
+       "self_posterior": 0.005333333231012026,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "sap.",
+       "count": 5,
+       "self_posterior": 0.003999999912579854,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "atque",
+       "count": 5,
+       "self_posterior": 0.0036666665997356174,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "corruptibili",
+       "count": 5,
+       "self_posterior": 0.0036666665899463824,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "aeternitatem",
+       "count": 5,
+       "self_posterior": 0.003666666589035756,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "prouerb.",
+       "count": 5,
+       "self_posterior": 0.003666666589035756,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "materialium",
+       "count": 5,
+       "self_posterior": 0.003333333271038201,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "postea",
+       "count": 5,
+       "self_posterior": 0.0033333332650363444,
+       "gold_majority": "MODIFIER"
+      }
+     ]
+    }
+   }
+  },
+  "it_isdt": {
+   "self_token_share": 0.001683583837595159,
+   "eligible_types": 1205,
+   "true_self_types": [
+    "io",
+    "me",
+    "mi",
+    "noi"
+   ],
+   "decoders": {
+    "par": {
+     "SELF": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.23005436748311114,
+       "sd": 0.05379003196564922,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.002109284172064441,
+       "sd": 0.0005588146912560968,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {
+      "io": 11,
+      "me": 133,
+      "mi": 177,
+      "noi": 348
+     },
+     "self_type_best_rank": 11,
+     "self_type_median_rank": 155.0,
+     "self_type_auc": 0.8628226477935054,
+     "top10_by_self_posterior": [
+      {
+       "type": "e'",
+       "count": 7,
+       "self_posterior": 0.006222222329601251,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "quante",
+       "count": 10,
+       "self_posterior": 0.0057777778721945705,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "signora",
+       "count": 8,
+       "self_posterior": 0.00458333337451202,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "sezione",
+       "count": 7,
+       "self_posterior": 0.004539682631052113,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "certo",
+       "count": 9,
+       "self_posterior": 0.00451851858622682,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "francia",
+       "count": 5,
+       "self_posterior": 0.004044444510788002,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "sì",
+       "count": 7,
+       "self_posterior": 0.003587301634272486,
+       "gold_majority": "MISC"
+      },
+      {
+       "type": "tuttavia",
+       "count": 15,
+       "self_posterior": 0.003570370427786169,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "dunque",
+       "count": 5,
+       "self_posterior": 0.0035555556173953746,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "allora",
+       "count": 5,
+       "self_posterior": 0.0034222222867009264,
+       "gold_majority": "MODIFIER"
+      }
+     ]
+    },
+    "corpus": {
+     "SELF": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.3627868965892847,
+       "sd": 0.04365037098562986,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0058406687704146585,
+       "sd": 0.000824199149017059,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {
+      "io": 238,
+      "me": 240,
+      "mi": 243,
+      "noi": 308
+     },
+     "self_type_best_rank": 238,
+     "self_type_median_rank": 241.5,
+     "self_type_auc": 0.5,
+     "top10_by_self_posterior": [
+      {
+       "type": "e",
+       "count": 1053,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "si",
+       "count": 303,
+       "self_posterior": 0.0,
+       "gold_majority": "OTHER"
+      },
+      {
+       "type": "ancora",
+       "count": 26,
+       "self_posterior": 0.0,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "che",
+       "count": 643,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "cosa",
+       "count": 41,
+       "self_posterior": 0.0,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "vuole",
+       "count": 7,
+       "self_posterior": 0.0,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "adesso",
+       "count": 12,
+       "self_posterior": 0.0,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "tudjman",
+       "count": 6,
+       "self_posterior": 0.0,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "quello",
+       "count": 35,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "i",
+       "count": 393,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      }
+     ]
+    },
+    "lex": {
+     "SELF": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.0004661575777336325,
+       "sd": 0.0005811121209272966,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0007827788649706457,
+       "sd": 0.0009750936969127981,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.2390480403740315,
+       "sd": 0.04768027293705981,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.2796656147926701,
+       "sd": 0.06032347106680172,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {
+      "io": 17,
+      "me": 319,
+      "mi": 322,
+      "noi": 383
+     },
+     "self_type_best_rank": 17,
+     "self_type_median_rank": 320.5,
+     "self_type_auc": 0.5954412989175687,
+     "top10_by_self_posterior": [
+      {
+       "type": "dov'",
+       "count": 8,
+       "self_posterior": 0.07100000107251107,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "qual",
+       "count": 14,
+       "self_posterior": 0.048999999086310475,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "penso",
+       "count": 5,
+       "self_posterior": 0.009999999785795808,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "qualora",
+       "count": 5,
+       "self_posterior": 0.006666666533797979,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "vedute",
+       "count": 6,
+       "self_posterior": 0.0056666665125638255,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "certo",
+       "count": 9,
+       "self_posterior": 0.00533333322306474,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "imposte",
+       "count": 5,
+       "self_posterior": 0.004666666551637981,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "signora",
+       "count": 8,
+       "self_posterior": 0.004333333174387614,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "e'",
+       "count": 7,
+       "self_posterior": 0.0036666665951824847,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "chiaro",
+       "count": 5,
+       "self_posterior": 0.0033333333298150034,
+       "gold_majority": "MODIFIER"
+      }
+     ]
+    }
+   }
+  },
+  "it_old": {
+   "self_token_share": 0.03343578049868636,
+   "eligible_types": 959,
+   "true_self_types": [
+    "mi",
+    "io",
+    "ci",
+    "noi",
+    "i'",
+    "me",
+    "n'",
+    "m'",
+    "meco"
+   ],
+   "decoders": {
+    "par": {
+     "SELF": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.02222222222222222,
+       "sd": 0.08456937723415413,
+       "n": 30
+      },
+      "recall": {
+       "mean": 3.580379520229144e-05,
+       "sd": 0.00013625570982946425,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.3894684466050002,
+       "sd": 0.007426856808497601,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.06722030839895013,
+       "sd": 0.0016393713698863751,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {
+      "mi": 945,
+      "io": 937,
+      "ci": 460,
+      "noi": 810,
+      "i'": 901,
+      "me": 878,
+      "n'": 333,
+      "m'": 889,
+      "meco": 624
+     },
+     "self_type_best_rank": 333,
+     "self_type_median_rank": 878.0,
+     "self_type_auc": 0.2126315789473684,
+     "top10_by_self_posterior": [
+      {
+       "type": "vo'",
+       "count": 6,
+       "self_posterior": 0.05355555537884457,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "ahi",
+       "count": 9,
+       "self_posterior": 0.052765432184587124,
+       "gold_majority": "MISC"
+      },
+      {
+       "type": "cominciai",
+       "count": 8,
+       "self_posterior": 0.05188888901482871,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "oh",
+       "count": 13,
+       "self_posterior": 0.04917948724292721,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "deh",
+       "count": 5,
+       "self_posterior": 0.04808888892235469,
+       "gold_majority": "MISC"
+      },
+      {
+       "type": "veramente",
+       "count": 7,
+       "self_posterior": 0.04746031750777619,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "cominciò",
+       "count": 24,
+       "self_posterior": 0.045749999993235625,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "eravam",
+       "count": 6,
+       "self_posterior": 0.0436296297708005,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "molte",
+       "count": 5,
+       "self_posterior": 0.04297777791749355,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "ecco",
+       "count": 11,
+       "self_posterior": 0.04288888884221364,
+       "gold_majority": "MODIFIER"
+      }
+     ]
+    },
+    "corpus": {
+     "SELF": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.5060660592222225,
+       "sd": 0.04037199791822778,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.011491141732283465,
+       "sd": 0.0012070153253660634,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {
+      "mi": 16,
+      "io": 22,
+      "ci": 62,
+      "noi": 86,
+      "i'": 118,
+      "me": 132,
+      "n'": 178,
+      "m'": 375,
+      "meco": 456
+     },
+     "self_type_best_rank": 16,
+     "self_type_median_rank": 118.0,
+     "self_type_auc": 0.4994736842105263,
+     "top10_by_self_posterior": [
+      {
+       "type": "convene",
+       "count": 5,
+       "self_posterior": 0.0002222222267339627,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "al",
+       "count": 217,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "de",
+       "count": 259,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "la",
+       "count": 941,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "mente",
+       "count": 34,
+       "self_posterior": 0.0,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "che",
+       "count": 1451,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "si",
+       "count": 393,
+       "self_posterior": 0.0,
+       "gold_majority": "OTHER"
+      },
+      {
+       "type": "dinanzi",
+       "count": 26,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "a",
+       "count": 780,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "pietà",
+       "count": 6,
+       "self_posterior": 0.0,
+       "gold_majority": "ENTITY"
+      }
+     ]
+    },
+    "lex": {
+     "SELF": {
+      "precision": {
+       "mean": 0.012194088294653271,
+       "sd": 0.026894994941507246,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.008104768964665185,
+       "sd": 0.017742892111231572,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.024329478337838686,
+       "sd": 0.032738945549762,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.02556390977443609,
+       "sd": 0.033657189523226695,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.25925460045818133,
+       "sd": 0.08244704751028821,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.2719898293963255,
+       "sd": 0.08837895738003361,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {
+      "mi": 799,
+      "io": 803,
+      "ci": 824,
+      "noi": 338,
+      "i'": 470,
+      "me": 851,
+      "n'": 741,
+      "m'": 916,
+      "meco": 530
+     },
+     "self_type_best_rank": 338,
+     "self_type_median_rank": 799.0,
+     "self_type_auc": 0.25128654970760234,
+     "top10_by_self_posterior": [
+      {
+       "type": "quali",
+       "count": 12,
+       "self_posterior": 0.37033333256377116,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "pier",
+       "count": 5,
+       "self_posterior": 0.36766666684150695,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "esso",
+       "count": 19,
+       "self_posterior": 0.33333333612730104,
+       "gold_majority": "OTHER"
+      },
+      {
+       "type": "fui",
+       "count": 50,
+       "self_posterior": 0.32500000038339444,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "corse",
+       "count": 5,
+       "self_posterior": 0.32366666783775305,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "vo'",
+       "count": 6,
+       "self_posterior": 0.3173333329780234,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "mostrava",
+       "count": 6,
+       "self_posterior": 0.3143333323550721,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "siate",
+       "count": 5,
+       "self_posterior": 0.29800000175808866,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "vieni",
+       "count": 8,
+       "self_posterior": 0.2776666683693934,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "sùbito",
+       "count": 9,
+       "self_posterior": 0.26633333044635754,
+       "gold_majority": "MODIFIER"
+      }
+     ]
+    }
+   }
+  },
+  "en_ewt": {
+   "self_token_share": 0.03086344450679484,
+   "eligible_types": 1228,
+   "true_self_types": [
+    "i",
+    "me",
+    "my",
+    "us",
+    "our",
+    "we",
+    "myself",
+    "mine"
+   ],
+   "decoders": {
+    "par": {
+     "SELF": {
+      "precision": {
+       "mean": 0.027254901960784315,
+       "sd": 0.06573351111536695,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.00015810276679841895,
+       "sd": 0.0003827938324992113,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.3425612540370936,
+       "sd": 0.013115895190586797,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.036324993927617205,
+       "sd": 0.0014132012067165757,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {
+      "i": 606,
+      "me": 778,
+      "my": 367,
+      "us": 939,
+      "our": 698,
+      "we": 617,
+      "myself": 72,
+      "mine": 212
+     },
+     "self_type_best_rank": 72,
+     "self_type_median_rank": 611.5,
+     "self_type_auc": 0.5642418032786884,
+     "top10_by_self_posterior": [
+      {
+       "type": "molly",
+       "count": 8,
+       "self_posterior": 0.1326388888737064,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "01/26/2001",
+       "count": 5,
+       "self_posterior": 0.12982222198430254,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "debra",
+       "count": 19,
+       "self_posterior": 0.12695906441128166,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "thanks",
+       "count": 44,
+       "self_posterior": 0.1172777779155488,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "07/17/2000",
+       "count": 5,
+       "self_posterior": 0.1171111115122007,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "laurie",
+       "count": 5,
+       "self_posterior": 0.1132444446084389,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "regards",
+       "count": 23,
+       "self_posterior": 0.10385507276466395,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "oh",
+       "count": 6,
+       "self_posterior": 0.10122222225625861,
+       "gold_majority": "MISC"
+      },
+      {
+       "type": "dave",
+       "count": 6,
+       "self_posterior": 0.09896296271821292,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "anyway",
+       "count": 5,
+       "self_posterior": 0.0941333334365454,
+       "gold_majority": "MISC"
+      }
+     ]
+    },
+    "corpus": {
+     "SELF": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.2016947835439823,
+       "sd": 0.06947128443060192,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0013683102582786818,
+       "sd": 0.0005142047975235825,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {
+      "i": 21,
+      "me": 123,
+      "my": 179,
+      "us": 235,
+      "our": 438,
+      "we": 442,
+      "myself": 796,
+      "mine": 1020
+     },
+     "self_type_best_rank": 21,
+     "self_type_median_rank": 336.5,
+     "self_type_auc": 0.4967213114754098,
+     "top10_by_self_posterior": [
+      {
+       "type": "07/17/2000",
+       "count": 5,
+       "self_posterior": 0.00622222235613951,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "11/10/2000",
+       "count": 5,
+       "self_posterior": 0.0055555556849059134,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "01/26/2001",
+       "count": 5,
+       "self_posterior": 0.004444444525572988,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "laurie",
+       "count": 5,
+       "self_posterior": 0.003111111198227715,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "susan",
+       "count": 6,
+       "self_posterior": 0.00022222222929337517,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "fast",
+       "count": 5,
+       "self_posterior": 0.00022222222777566424,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "leonardo",
+       "count": 5,
+       "self_posterior": 0.00022222222767218395,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "dave",
+       "count": 6,
+       "self_posterior": 0.00022222222756180499,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "one",
+       "count": 116,
+       "self_posterior": 0.0,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "week",
+       "count": 29,
+       "self_posterior": 0.0,
+       "gold_majority": "ENTITY"
+      }
+     ]
+    },
+    "lex": {
+     "SELF": {
+      "precision": {
+       "mean": 0.13286984033252905,
+       "sd": 0.2070035067308772,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.18405797101449278,
+       "sd": 0.2889992093386303,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.10006344119381169,
+       "sd": 0.19038772613644772,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.10683403068340308,
+       "sd": 0.20633884322220453,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.23035026474636078,
+       "sd": 0.1680124714130722,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.23584729981378028,
+       "sd": 0.17268599844303642,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {
+      "i": 35,
+      "me": 1000,
+      "my": 1022,
+      "us": 1047,
+      "our": 1101,
+      "we": 52,
+      "myself": 119,
+      "mine": 59
+     },
+     "self_type_best_rank": 35,
+     "self_type_median_rank": 559.5,
+     "self_type_auc": 0.5335040983606557,
+     "top10_by_self_posterior": [
+      {
+       "type": "regards",
+       "count": 23,
+       "self_posterior": 1.0,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "thanks",
+       "count": 44,
+       "self_posterior": 1.0,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "sara",
+       "count": 18,
+       "self_posterior": 1.0,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "debra",
+       "count": 19,
+       "self_posterior": 1.0,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "molly",
+       "count": 8,
+       "self_posterior": 0.9973333333995608,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "jeff",
+       "count": 13,
+       "self_posterior": 0.9940000001437962,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "01/26/2001",
+       "count": 5,
+       "self_posterior": 0.9573333341340224,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "laurie",
+       "count": 5,
+       "self_posterior": 0.9506666670733028,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "mike",
+       "count": 9,
+       "self_posterior": 0.9410000012211501,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "11/10/2000",
+       "count": 5,
+       "self_posterior": 0.9310000011054799,
+       "gold_majority": "MODIFIER"
+      }
+     ]
+    }
+   }
+  },
+  "hi_hdtb": {
+   "self_token_share": 0.001652892561983471,
+   "eligible_types": 1269,
+   "true_self_types": [
+    "हम",
+    "मुझे",
+    "हमें",
+    "मैं",
+    "मैंने"
+   ],
+   "decoders": {
+    "par": {
+     "SELF": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.8381655867550545,
+       "sd": 0.0025741598943694413,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.4608315295815296,
+       "sd": 0.0025992128452772597,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {
+      "हम": 1084,
+      "मुझे": 52,
+      "हमें": 395,
+      "मैं": 193,
+      "मैंने": 1102
+     },
+     "self_type_best_rank": 52,
+     "self_type_median_rank": 395.0,
+     "self_type_auc": 0.5552215189873417,
+     "top10_by_self_posterior": [
+      {
+       "type": "बहरहाल",
+       "count": 9,
+       "self_posterior": 0.006716049493473171,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "हालांकि",
+       "count": 35,
+       "self_posterior": 0.006177777863448929,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "गौरतलब",
+       "count": 16,
+       "self_posterior": 0.0053194445333107805,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "उल्लेखनीय",
+       "count": 6,
+       "self_posterior": 0.005111111174644557,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "इसलिए",
+       "count": 18,
+       "self_posterior": 0.004851851933802425,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "इनका",
+       "count": 5,
+       "self_posterior": 0.0046222222831370655,
+       "gold_majority": "OTHER"
+      },
+      {
+       "type": "उनका",
+       "count": 14,
+       "self_posterior": 0.0044761905411849654,
+       "gold_majority": "OTHER"
+      },
+      {
+       "type": "इससे",
+       "count": 31,
+       "self_posterior": 0.0042867384115313914,
+       "gold_majority": "OTHER"
+      },
+      {
+       "type": "जबकि",
+       "count": 31,
+       "self_posterior": 0.004071684652288435,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "हिमाचल",
+       "count": 5,
+       "self_posterior": 0.003955555619644897,
+       "gold_majority": "ENTITY"
+      }
+     ]
+    },
+    "corpus": {
+     "SELF": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.9700608250294497,
+       "sd": 0.001408141623844904,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.5489763708513709,
+       "sd": 0.01088689768896306,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {
+      "हम": 503,
+      "मुझे": 773,
+      "हमें": 804,
+      "मैं": 955,
+      "मैंने": 971
+     },
+     "self_type_best_rank": 503,
+     "self_type_median_rank": 804.0,
+     "self_type_auc": 0.5,
+     "top10_by_self_posterior": [
+      {
+       "type": "बस",
+       "count": 22,
+       "self_posterior": 0.0,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "अपने",
+       "count": 89,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "और",
+       "count": 496,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "बेटी",
+       "count": 5,
+       "self_posterior": 0.0,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "को",
+       "count": 977,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "उन्होंने",
+       "count": 146,
+       "self_posterior": 0.0,
+       "gold_majority": "OTHER"
+      },
+      {
+       "type": "इसकी",
+       "count": 24,
+       "self_posterior": 0.0,
+       "gold_majority": "OTHER"
+      },
+      {
+       "type": "कोई",
+       "count": 84,
+       "self_posterior": 0.0,
+       "gold_majority": "OTHER"
+      },
+      {
+       "type": "सूचना",
+       "count": 19,
+       "self_posterior": 0.0,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "नहीं",
+       "count": 248,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      }
+     ]
+    },
+    "lex": {
+     "SELF": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.27888611336523816,
+       "sd": 0.030483264705777502,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.29112362563690003,
+       "sd": 0.03159278350615702,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.7993270843738699,
+       "sd": 0.008666713094497423,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.7420003607503606,
+       "sd": 0.0149496530110865,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {
+      "हम": 644,
+      "मुझे": 4,
+      "हमें": 899,
+      "मैं": 118,
+      "मैंने": 3
+     },
+     "self_type_best_rank": 3,
+     "self_type_median_rank": 118.0,
+     "self_type_auc": 0.7512658227848101,
+     "top10_by_self_posterior": [
+      {
+       "type": "शिवराज",
+       "count": 6,
+       "self_posterior": 0.08766666680524747,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "परवेज",
+       "count": 6,
+       "self_posterior": 0.015666666526740626,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "मैंने",
+       "count": 7,
+       "self_posterior": 0.011999999859680732,
+       "gold_majority": "SELF"
+      },
+      {
+       "type": "मुझे",
+       "count": 5,
+       "self_posterior": 0.011999999762326479,
+       "gold_majority": "SELF"
+      },
+      {
+       "type": "कांशी",
+       "count": 5,
+       "self_posterior": 0.009666666487480205,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "केवल",
+       "count": 5,
+       "self_posterior": 0.007999999807278316,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "भीतर",
+       "count": 6,
+       "self_posterior": 0.005999999853223563,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "तत्कालीन",
+       "count": 5,
+       "self_posterior": 0.004999999890414377,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "नटवर",
+       "count": 5,
+       "self_posterior": 0.0046666665768457785,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "प्राकृतिक",
+       "count": 5,
+       "self_posterior": 0.004333333238897224,
+       "gold_majority": "MODIFIER"
+      }
+     ]
+    }
+   }
+  },
+  "ga_idt": {
+   "self_token_share": 0.0023681640625,
+   "eligible_types": 1046,
+   "true_self_types": [
+    "mé",
+    "mise",
+    "muid",
+    "sinn"
+   ],
+   "decoders": {
+    "par": {
+     "SELF": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.619254489766223,
+       "sd": 0.0029632500055188607,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.2173966535433071,
+       "sd": 0.0019650539106041407,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {
+      "mé": 152,
+      "mise": 51,
+      "muid": 352,
+      "sinn": 505
+     },
+     "self_type_best_rank": 51,
+     "self_type_median_rank": 252.0,
+     "self_type_auc": 0.748080614203455,
+     "top10_by_self_posterior": [
+      {
+       "type": "fheadar",
+       "count": 5,
+       "self_posterior": 0.01137777786014367,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "theannta",
+       "count": 6,
+       "self_posterior": 0.010777777930231833,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "ionann",
+       "count": 6,
+       "self_posterior": 0.009555555640347302,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "fhan",
+       "count": 7,
+       "self_posterior": 0.008412698527134938,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "foireann",
+       "count": 8,
+       "self_posterior": 0.008277777887862693,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "fhéadfadh",
+       "count": 13,
+       "self_posterior": 0.007931624048679035,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "chóir",
+       "count": 19,
+       "self_posterior": 0.007836257398289033,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "hé",
+       "count": 5,
+       "self_posterior": 0.007600000027947128,
+       "gold_majority": "OTHER"
+      },
+      {
+       "type": "fhearr",
+       "count": 5,
+       "self_posterior": 0.0075111111947725765,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "cáil",
+       "count": 7,
+       "self_posterior": 0.007269841365031025,
+       "gold_majority": "ENTITY"
+      }
+     ]
+    },
+    "corpus": {
+     "SELF": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.7298947225269413,
+       "sd": 0.08575158475974756,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.08025754593175853,
+       "sd": 0.04559472964094657,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {
+      "mé": 53,
+      "mise": 318,
+      "muid": 359,
+      "sinn": 597
+     },
+     "self_type_best_rank": 53,
+     "self_type_median_rank": 338.5,
+     "self_type_auc": 0.5,
+     "top10_by_self_posterior": [
+      {
+       "type": "b'",
+       "count": 37,
+       "self_posterior": 0.0,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "fhearr",
+       "count": 5,
+       "self_posterior": 0.0,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "nó",
+       "count": 201,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "curtha",
+       "count": 16,
+       "self_posterior": 0.0,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "beo",
+       "count": 10,
+       "self_posterior": 0.0,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "i",
+       "count": 707,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "ná",
+       "count": 134,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "a",
+       "count": 1908,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "bheith",
+       "count": 88,
+       "self_posterior": 0.0,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "roimh",
+       "count": 28,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      }
+     ]
+    },
+    "lex": {
+     "SELF": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.08522976185241607,
+       "sd": 0.12025426176590635,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.15271485077310318,
+       "sd": 0.22114241810618418,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.48605709671451613,
+       "sd": 0.09680299838121423,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.4687664041994751,
+       "sd": 0.08711928769850669,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {
+      "mé": 192,
+      "mise": 39,
+      "muid": 469,
+      "sinn": 673
+     },
+     "self_type_best_rank": 39,
+     "self_type_median_rank": 330.5,
+     "self_type_auc": 0.5654990403071017,
+     "top10_by_self_posterior": [
+      {
+       "type": "ith",
+       "count": 6,
+       "self_posterior": 0.10933333224289947,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "amharc",
+       "count": 5,
+       "self_posterior": 0.06933333377407656,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "fhéach",
+       "count": 5,
+       "self_posterior": 0.06233333171980664,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "fhan",
+       "count": 7,
+       "self_posterior": 0.06166666633780632,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "fhearr",
+       "count": 5,
+       "self_posterior": 0.04966666630384409,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "iarr",
+       "count": 5,
+       "self_posterior": 0.041000000923871995,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "hé",
+       "count": 5,
+       "self_posterior": 0.03866666631831063,
+       "gold_majority": "OTHER"
+      },
+      {
+       "type": "chuala",
+       "count": 5,
+       "self_posterior": 0.037666666391843726,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "fheadar",
+       "count": 5,
+       "self_posterior": 0.033333332778679,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "dócha",
+       "count": 5,
+       "self_posterior": 0.032666666236809555,
+       "gold_majority": "MODIFIER"
+      }
+     ]
+    }
+   }
+  },
+  "ar_padt": {
+   "self_token_share": 4.972155926809865e-05,
+   "eligible_types": 1510,
+   "true_self_types": [],
+   "decoders": {
+    "par": {
+     "SELF": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.6738870471633293,
+       "sd": 0.0016817633605142508,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.18553868402024581,
+       "sd": 0.0002995687955005353,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {},
+     "self_type_best_rank": null,
+     "self_type_median_rank": null,
+     "self_type_auc": null,
+     "top10_by_self_posterior": [
+      {
+       "type": "ودعا",
+       "count": 6,
+       "self_posterior": 0.0006666666833545874,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "وطالب",
+       "count": 5,
+       "self_posterior": 0.0005333333454595672,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "واضافت",
+       "count": 8,
+       "self_posterior": 0.0005000000125282289,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "وأوضح",
+       "count": 16,
+       "self_posterior": 0.0005000000112389292,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "جابر",
+       "count": 6,
+       "self_posterior": 0.0004814814932174873,
+       "gold_majority": "MISC"
+      },
+      {
+       "type": "واوضح",
+       "count": 8,
+       "self_posterior": 0.0004722222330154316,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "وأكد",
+       "count": 15,
+       "self_posterior": 0.0004592592702525756,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "ويقضي",
+       "count": 5,
+       "self_posterior": 0.00044444445353691224,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "وأضاف",
+       "count": 27,
+       "self_posterior": 0.00041975309610264047,
+       "gold_majority": "ACTION"
+      },
+      {
+       "type": "وكشف",
+       "count": 7,
+       "self_posterior": 0.00041269842306685577,
+       "gold_majority": "ACTION"
+      }
+     ]
+    },
+    "corpus": {
+     "SELF": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.8281488286272377,
+       "sd": 0.0036208778831611113,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.15937977022575725,
+       "sd": 0.0008128806435294112,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {},
+     "self_type_best_rank": null,
+     "self_type_median_rank": null,
+     "self_type_auc": null,
+     "top10_by_self_posterior": [
+      {
+       "type": "نحو",
+       "count": 42,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "40",
+       "count": 9,
+       "self_posterior": 0.0,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "من",
+       "count": 852,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "16",
+       "count": 15,
+       "self_posterior": 0.0,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "7",
+       "count": 17,
+       "self_posterior": 0.0,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "اف",
+       "count": 22,
+       "self_posterior": 0.0,
+       "gold_majority": "MISC"
+      },
+      {
+       "type": "ب",
+       "count": 36,
+       "self_posterior": 0.0,
+       "gold_majority": "MISC"
+      },
+      {
+       "type": "ضبط",
+       "count": 6,
+       "self_posterior": 0.0,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "رجال",
+       "count": 22,
+       "self_posterior": 0.0,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "امس",
+       "count": 19,
+       "self_posterior": 0.0,
+       "gold_majority": "MODIFIER"
+      }
+     ]
+    },
+    "lex": {
+     "SELF": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "OTHER": {
+      "precision": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "n": 30
+      }
+     },
+     "ACTION": {
+      "precision": {
+       "mean": 0.5156724103672207,
+       "sd": 0.024813003981156063,
+       "n": 30
+      },
+      "recall": {
+       "mean": 0.40924720816260945,
+       "sd": 0.01771701824901728,
+       "n": 30
+      }
+     },
+     "self_type_ranks": {},
+     "self_type_best_rank": null,
+     "self_type_median_rank": null,
+     "self_type_auc": null,
+     "top10_by_self_posterior": [
+      {
+       "type": "نحو",
+       "count": 42,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "40",
+       "count": 9,
+       "self_posterior": 0.0,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "من",
+       "count": 852,
+       "self_posterior": 0.0,
+       "gold_majority": "FUNCTION"
+      },
+      {
+       "type": "16",
+       "count": 15,
+       "self_posterior": 0.0,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "7",
+       "count": 17,
+       "self_posterior": 0.0,
+       "gold_majority": "MODIFIER"
+      },
+      {
+       "type": "اف",
+       "count": 22,
+       "self_posterior": 0.0,
+       "gold_majority": "MISC"
+      },
+      {
+       "type": "ب",
+       "count": 36,
+       "self_posterior": 0.0,
+       "gold_majority": "MISC"
+      },
+      {
+       "type": "ضبط",
+       "count": 6,
+       "self_posterior": 0.0,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "رجال",
+       "count": 22,
+       "self_posterior": 0.0,
+       "gold_majority": "ENTITY"
+      },
+      {
+       "type": "امس",
+       "count": 19,
+       "self_posterior": 0.0,
+       "gold_majority": "MODIFIER"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

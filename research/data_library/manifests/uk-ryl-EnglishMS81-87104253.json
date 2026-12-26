@@ -1,0 +1,141 @@
+{
+  "@context" : "http://iiif.io/api/presentation/2/context.json",
+  "@type" : "sc:Manifest",
+  "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~134187~104253/manifest",
+  "label" : "Flyleaf",
+  "attribution" : "Medieval Collection",
+  "service" : {
+    "@context" : "http://iiif.io/api/search/1/context.json",
+    "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/services/Man4MedievalVC~4~4~134187~104253/search",
+    "profile" : "http://iiif.io/api/search/1/search"
+  },
+  "sequences" : [ {
+    "@type" : "sc:Sequence",
+    "canvases" : [ {
+      "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~134187~104253/canvas/c1",
+      "@type" : "sc:Canvas",
+      "label" : "Flyleaf",
+      "description" : "",
+      "metadata" : [ {
+        "label" : "Image Number",
+        "value" : "JRL0911924dc"
+      }, {
+        "label" : "Reference Number",
+        "value" : "English MS 81"
+      }, {
+        "label" : "Link to Catalogue",
+        "value" : "<A href=https://www.librarysearch.manchester.ac.uk/primo-explore/fulldisplay?docid=44MAN_ELGAR_DSgb133abw&context=L&vid=MU_NUI&search_scope=BLENDED&tab=local&lang=en_US>UoM online catalogue.</a>"
+      }, {
+        "label" : "Image Title",
+        "value" : "Flyleaf"
+      }, {
+        "label" : "Parent Work Title",
+        "value" : "New Testament"
+      }, {
+        "label" : "Alternative Parent Work Title",
+        "value" : "Later Version Wycliffe New Testament"
+      }, {
+        "label" : "Display Creator",
+        "value" : "Wycliffe, John, -1384"
+      }, {
+        "label" : "Date Created",
+        "value" : "14th century [late]"
+      }, {
+        "label" : "Image Sequence Number",
+        "value" : "000e"
+      }, {
+        "label" : "Description",
+        "value" : "Blank flyleaf."
+      }, {
+        "label" : "Category of Material",
+        "value" : "Manuscripts"
+      }, {
+        "label" : "Sub-Category",
+        "value" : "Codex"
+      }, {
+        "label" : "Support",
+        "value" : "Paper"
+      }, {
+        "label" : "Item Height",
+        "value" : "270 mm"
+      }, {
+        "label" : "Item Width",
+        "value" : "192 mm"
+      }, {
+        "label" : "Current Repository",
+        "value" : "The University of Manchester Library, U.K."
+      }, {
+        "label" : "Provenance",
+        "value" : "<a href=\"http://archives.li.man.ac.uk/ead/search/?operation=full&recid=gb133abw\">Ashburnham Collection</a>"
+      }, {
+        "label" : "Provenance",
+        "value" : "Simonson, William, fellow of Merton College, Oxford."
+      }, {
+        "label" : "Provenance",
+        "value" : "Reynolds, Edward (Fellow of Merton 1620 and warden 1660-1, bishop of Norwich 1661-76)"
+      }, {
+        "label" : "Provenance",
+        "value" : "Wilson, Lea"
+      }, {
+        "label" : "Provenance",
+        "value" : "Danvers, Anne, Dame, \"widowe, sumtyme wyffe to Sr William Danvers, knyght, hoose soule God assoyle hathe gevyn this present Booke unto mastre confessor and his Bretherne encloosed in Syon, etc.\""
+      }, {
+        "label" : "Rights Holder - Image",
+        "value" : "The University of Manchester Library"
+      }, {
+        "label" : "Rights holder - Work",
+        "value" : "The University of Manchester Library"
+      }, {
+        "label" : "Access Rights",
+        "value" : "<a rel=\"license\" href=\"http://creativecommons.org/licenses/by-nc-sa/4.0/\"><img alt=\"Creative Commons License\" style=\"border-width:0\" src=\"https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png\" /></a>"
+      }, {
+        "label" : "Date Captured (yyyy-mm-dd)",
+        "value" : "2009-04-15"
+      }, {
+        "label" : "Multi Page Number",
+        "value" : "25"
+      }, {
+        "label" : "Image Creation Technique",
+        "value" : "Digital capture by The University of Manchester Library"
+      }, {
+        "label" : "Date Image Added (yyyy-mm)",
+        "value" : "2009-07"
+      }, {
+        "label" : "Metadata Language",
+        "value" : "eng-GB"
+      }, {
+        "label" : "Collection Code",
+        "value" : "Medieval"
+      } ],
+      "thumbnail" : {
+        "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~134187~104253/full/!96,96/0/default.jpg",
+        "format" : "image/jpeg"
+      },
+      "images" : [ {
+        "@type" : "oa:Annotation",
+        "motivation" : "sc:painting",
+        "resource" : {
+          "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~134187~104253/full/!1024,1024/0/default.jpg",
+          "@type" : "dctypes:Image",
+          "service" : {
+            "@context" : "http://iiif.io/api/image/2/context.json",
+            "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~134187~104253",
+            "profile" : "http://iiif.io/api/image/2/level1.json",
+            "protocol" : "http://iiif.io/api/image"
+          },
+          "format" : "image/jpeg",
+          "width" : 5320,
+          "height" : 6516
+        },
+        "on" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~134187~104253/canvas/c1"
+      } ],
+      "width" : 5320,
+      "height" : 6516
+    } ]
+  } ],
+  "logo" : {
+    "@id" : "https://luna.manchester.ac.uk/luna/images/LUNAIIIF80.png",
+    "format" : "image/png"
+  },
+  "related" : "https://luna.manchester.ac.uk/luna/servlet/detail/Man4MedievalVC~4~4~134187~104253"
+}

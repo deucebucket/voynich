@@ -1,0 +1,502 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://iiif.vam.ac.uk/collections/O1726479/manifest.json",
+  "@type": "sc:Manifest",
+  "label": "Book of Hours for the use of Troyes",
+  "metadata": [
+    {
+      "label": "Title",
+      "value": "Book of Hours for the use of Troyes"
+    },
+    {
+      "label": "Object Type",
+      "value": "Manuscript"
+    },
+    {
+      "label": "Brief Description",
+      "value": "Manuscript, Book of Hours for the use of Troyes, attributed to the workshop of the Rohan Master, France (Troyes?), ca. 1420-1430."
+    },
+    {
+      "label": "Place",
+      "value": "Troyes (made)"
+    },
+    {
+      "label": "Accession Number",
+      "value": "MSL/1902/1647 (Reid 5)"
+    },
+    {
+      "label": "Rights Statement",
+      "value": "Image and metadata usage subject to V&A <a href=\"https://www.vam.ac.uk/info/va-websites-terms-conditions\">Terms and Conditions</a>"
+    },
+    {
+      "label": "Manifest",
+      "value": "https://iiif.vam.ac.uk/collections/O1726479/manifest.json"
+    }
+  ],
+  "description": "Manuscript, Book of Hours for the use of Troyes, attributed to the workshop of the Rohan Master, France (Troyes?), ca. 1420-1430.",
+  "attribution": "\u00a9Victoria and Albert Museum, London",
+  "license": "https://www.vam.ac.uk/info/va-websites-terms-conditions",
+  "logo": "https://framemark.vam.ac.uk/logos/valogo_social_2021/full/200,200/0/default.jpg",
+  "viewingDirection": "left-to-right",
+  "viewingHint": "paged",
+  "sequences": [
+    {
+      "@id": "https://iiif.vam.ac.uk/collections/O1726479/sequence/normal",
+      "@type": "sc:Sequence",
+      "canvases": [
+        {
+          "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c0",
+          "@type": "sc:Canvas",
+          "label": "Image 0",
+          "thumbnail": "https://framemark.vam.ac.uk/collections/2010EB1280/full/!100,100/0/default.jpg",
+          "height": 2500,
+          "width": 1736,
+          "images": [
+            {
+              "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c0/annotation/a0",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2010EB1280/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 2500,
+                "width": 1736,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2010EB1280",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c0"
+            }
+          ]
+        },
+        {
+          "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c1",
+          "@type": "sc:Canvas",
+          "label": "Image 1",
+          "thumbnail": "https://framemark.vam.ac.uk/collections/2010EB1279/full/!100,100/0/default.jpg",
+          "height": 2500,
+          "width": 1736,
+          "images": [
+            {
+              "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c1/annotation/a0",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2010EB1279/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 2500,
+                "width": 1736,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2010EB1279",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c1"
+            }
+          ]
+        },
+        {
+          "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c2",
+          "@type": "sc:Canvas",
+          "label": "Image 2",
+          "thumbnail": "https://framemark.vam.ac.uk/collections/2010EB1275/full/!100,100/0/default.jpg",
+          "height": 2500,
+          "width": 1736,
+          "images": [
+            {
+              "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c2/annotation/a0",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2010EB1275/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 2500,
+                "width": 1736,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2010EB1275",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c2"
+            }
+          ]
+        },
+        {
+          "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c3",
+          "@type": "sc:Canvas",
+          "label": "Image 3",
+          "thumbnail": "https://framemark.vam.ac.uk/collections/2010EB1274/full/!100,100/0/default.jpg",
+          "height": 2500,
+          "width": 1736,
+          "images": [
+            {
+              "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c3/annotation/a0",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2010EB1274/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 2500,
+                "width": 1736,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2010EB1274",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c3"
+            }
+          ]
+        },
+        {
+          "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c4",
+          "@type": "sc:Canvas",
+          "label": "Image 4",
+          "thumbnail": "https://framemark.vam.ac.uk/collections/2010EB1289/full/!100,100/0/default.jpg",
+          "height": 2500,
+          "width": 1736,
+          "images": [
+            {
+              "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c4/annotation/a0",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2010EB1289/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 2500,
+                "width": 1736,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2010EB1289",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c4"
+            }
+          ]
+        },
+        {
+          "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c5",
+          "@type": "sc:Canvas",
+          "label": "Image 5",
+          "thumbnail": "https://framemark.vam.ac.uk/collections/2010EB1273/full/!100,100/0/default.jpg",
+          "height": 2500,
+          "width": 1736,
+          "images": [
+            {
+              "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c5/annotation/a0",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2010EB1273/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 2500,
+                "width": 1736,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2010EB1273",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c5"
+            }
+          ]
+        },
+        {
+          "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c6",
+          "@type": "sc:Canvas",
+          "label": "Image 6",
+          "thumbnail": "https://framemark.vam.ac.uk/collections/2010EB1272/full/!100,100/0/default.jpg",
+          "height": 2500,
+          "width": 1736,
+          "images": [
+            {
+              "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c6/annotation/a0",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2010EB1272/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 2500,
+                "width": 1736,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2010EB1272",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c6"
+            }
+          ]
+        },
+        {
+          "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c7",
+          "@type": "sc:Canvas",
+          "label": "Image 7",
+          "thumbnail": "https://framemark.vam.ac.uk/collections/2010EB1410/full/!100,100/0/default.jpg",
+          "height": 2500,
+          "width": 1736,
+          "images": [
+            {
+              "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c7/annotation/a0",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2010EB1410/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 2500,
+                "width": 1736,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2010EB1410",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c7"
+            }
+          ]
+        },
+        {
+          "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c8",
+          "@type": "sc:Canvas",
+          "label": "Image 8",
+          "thumbnail": "https://framemark.vam.ac.uk/collections/2010EB1278/full/!100,100/0/default.jpg",
+          "height": 2500,
+          "width": 1736,
+          "images": [
+            {
+              "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c8/annotation/a0",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2010EB1278/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 2500,
+                "width": 1736,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2010EB1278",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c8"
+            }
+          ]
+        },
+        {
+          "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c9",
+          "@type": "sc:Canvas",
+          "label": "Image 9",
+          "thumbnail": "https://framemark.vam.ac.uk/collections/2010EB1281/full/!100,100/0/default.jpg",
+          "height": 2500,
+          "width": 1736,
+          "images": [
+            {
+              "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c9/annotation/a0",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2010EB1281/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 2500,
+                "width": 1736,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2010EB1281",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c9"
+            }
+          ]
+        },
+        {
+          "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c10",
+          "@type": "sc:Canvas",
+          "label": "Image 10",
+          "thumbnail": "https://framemark.vam.ac.uk/collections/2010EB1411/full/!100,100/0/default.jpg",
+          "height": 2500,
+          "width": 1736,
+          "images": [
+            {
+              "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c10/annotation/a0",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2010EB1411/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 2500,
+                "width": 1736,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2010EB1411",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c10"
+            }
+          ]
+        },
+        {
+          "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c11",
+          "@type": "sc:Canvas",
+          "label": "Image 11",
+          "thumbnail": "https://framemark.vam.ac.uk/collections/2010EB1282/full/!100,100/0/default.jpg",
+          "height": 2500,
+          "width": 1736,
+          "images": [
+            {
+              "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c11/annotation/a0",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2010EB1282/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 2500,
+                "width": 1736,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2010EB1282",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c11"
+            }
+          ]
+        },
+        {
+          "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c12",
+          "@type": "sc:Canvas",
+          "label": "Image 12",
+          "thumbnail": "https://framemark.vam.ac.uk/collections/2010EB1287/full/!100,100/0/default.jpg",
+          "height": 2500,
+          "width": 1736,
+          "images": [
+            {
+              "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c12/annotation/a0",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2010EB1287/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 2500,
+                "width": 1736,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2010EB1287",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c12"
+            }
+          ]
+        },
+        {
+          "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c13",
+          "@type": "sc:Canvas",
+          "label": "Image 13",
+          "thumbnail": "https://framemark.vam.ac.uk/collections/2010EB1277/full/!100,100/0/default.jpg",
+          "height": 2500,
+          "width": 1736,
+          "images": [
+            {
+              "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c13/annotation/a0",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2010EB1277/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 2500,
+                "width": 1736,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2010EB1277",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c13"
+            }
+          ]
+        },
+        {
+          "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c14",
+          "@type": "sc:Canvas",
+          "label": "Image 14",
+          "thumbnail": "https://framemark.vam.ac.uk/collections/2010EB1288/full/!100,100/0/default.jpg",
+          "height": 2500,
+          "width": 1736,
+          "images": [
+            {
+              "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c14/annotation/a0",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2010EB1288/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 2500,
+                "width": 1736,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2010EB1288",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c14"
+            }
+          ]
+        },
+        {
+          "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c15",
+          "@type": "sc:Canvas",
+          "label": "Image 15",
+          "thumbnail": "https://framemark.vam.ac.uk/collections/2010EB1276/full/!100,100/0/default.jpg",
+          "height": 2500,
+          "width": 1736,
+          "images": [
+            {
+              "@id": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c15/annotation/a0",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2010EB1276/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 2500,
+                "width": 1736,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2010EB1276",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://iiif.vam.ac.uk/collections/O1726479/canvas/c15"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "related": {
+    "@id": "http://collections.vam.ac.uk/item/O1726479",
+    "@format": "text/html"
+  }
+}

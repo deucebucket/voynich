@@ -1,0 +1,32 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "currier-two-languages-ab"
+title: "Currier's two 'languages' A and B are two populations of text (widely accepted)"
+family: "other"
+owner_words: null
+owner_sources: null
+issues: []
+predictions:
+  - "An A/B direction learned from hand 1 (A) vs hand 2 (B) classifies the B pages of other scribes as B"
+  - "A and B separate within one section (herbal)"
+simulator: null
+positive_controls:
+  - "Bede vs Dante pages transfer to Caesar / Italian prose at 1.00 (round 114)"
+nulls:
+  - "Label permutation, 50 seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts114/PREREG114_RESEARCHER_ALPHABETS.md B1; ledger/claims/currier-languages-hands.md"
+  G2:
+    status: "detectable"
+    evidence: "Round 114 B1 positive control: transfer 1.00 (Caesar as Latin, Italian prose as Italian); negative control (random labels) z 1.69."
+  G3:
+    status: "untested"
+    evidence: "Not run."
+  G4:
+    status: "consistent"
+    evidence: "scripts114/REPORT114_RESEARCHER_ALPHABETS.md B1: within herbal pages A vs B LOPO balanced accuracy 1.00 (z 8.3, words; bigrams z 5.9); trained on hand 1 vs hand 2, hands 3 and 5 B pages are called B 0.97 (words) / 1.00 (bigrams). The preregistered z >= 3 for transfer is not met (z 1.23) because the permutation null is bimodal: the positive control also reaches only z 1.0, so B1a is inconclusive (instrument)."
+  G5:
+    status: "partial"
+    evidence: "Holds on word types and on glyph bigrams. Not separable from scribe: A is written by hand 1 only (plus 2 hand-3 pages, which the A/B direction calls B on words and split on bigrams), so 'A vs B' cannot be told from 'hand 1 vs the rest'."
+verdict: "Consistent as two populations: B is one population across scribes 2, 3 and 5 and A/B survives within the herbal section. What it cannot show: whether A is a language or simply hand 1's text, since no other scribe writes A in quantity. Nothing here says A or B is a language."

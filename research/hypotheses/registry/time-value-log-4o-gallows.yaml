@@ -1,0 +1,39 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "time-value-log-4o-gallows"
+title: "A fast-written log: 4/o (qo) words are time pieces and the gallows and bench forms are numbers or values"
+family: "concept-notation"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+  - "[project hypothesis, see Research Questions in the ledger]"
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issues #170, #181, #188"
+  - "scripts34/REPORT34_TIME_AND_VALUE.md"
+issues: [170, 181, 188]
+predictions:
+  - "P1: value signs combine like digits (corrected NMI with the rest of the word below the language 5th percentile)"
+  - "P2: values change between entries (same-class agreement within a line above adjacent lines)"
+  - "P3: qo-words occur about once per line (VMR below the shuffle)"
+  - "P4: qo-followers cycle (informative only with a drift-robust null)"
+simulator: null
+positive_controls:
+  - "Simulated log (qo + 7-day piece + moon e-run + y; Cistercian-style value tokens; fast-hand drops): passes P1-P4"
+nulls:
+  - "1,000 permutations each (sign shuffle, within-page word shuffle, within-page shuffle, within-section shuffle); Bede, Italian and Timm negatives"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts34/PREREG34_TIME_AND_VALUE.md (PR #200, before measurement)."
+  G2:
+    status: "detectable"
+    evidence: "scripts34/REPORT34_TIME_AND_VALUE.md: the simulated log passes P1-P4; Bede, Italian and Timm fail P1-P3, so P1-P3 are informative and P4 is not (all three pass it)."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "rejected"
+    evidence: "scripts34/REPORT34_TIME_AND_VALUE.md: 1 of 4 passes (rule: at least 3 for supported, at most 1 for not supported). P2 passes (A p 0.001, B p 0.001; small, partly the paragraph-first-line effect); P1 fails (corrected NMI 0.184, shuffle p 0.0002); P3 fails (A p 0.64, B p 0.995); P4 uninformative."
+  G5:
+    status: "partial"
+    evidence: "Currier A and B run separately; not run on a second transliteration."
+verdict: "H-log not supported: one informative prediction of four passes. Signs are tied to the rest of their word (corrected NMI 0.184, not digit-like) and qo-words clump rather than one per entry line. Narrow: tests a one-entry-per-line log of this form; the simulator embodies the hypothesis, so a log with entries wrapping lines or several per line would weaken P2 and P3. No value is assigned to any glyph."

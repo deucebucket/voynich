@@ -1,0 +1,120 @@
+{
+  "@context" : "http://iiif.io/api/presentation/2/context.json",
+  "@type" : "sc:Manifest",
+  "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~995261~315315/manifest",
+  "label" : "Binding of manuscript",
+  "attribution" : "Medieval Collection",
+  "service" : {
+    "@context" : "http://iiif.io/api/search/1/context.json",
+    "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/services/Man4MedievalVC~4~4~995261~315315/search",
+    "profile" : "http://iiif.io/api/search/1/search"
+  },
+  "sequences" : [ {
+    "@type" : "sc:Sequence",
+    "canvases" : [ {
+      "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~995261~315315/canvas/c1",
+      "@type" : "sc:Canvas",
+      "label" : "Binding of manuscript",
+      "description" : "",
+      "metadata" : [ {
+        "label" : "Image Number",
+        "value" : "JRL262018546"
+      }, {
+        "label" : "Reference Number",
+        "value" : "Latin MS 466"
+      }, {
+        "label" : "Image Title",
+        "value" : "Binding of manuscript"
+      }, {
+        "label" : "Parent Work Title",
+        "value" : "Horae B. V. M."
+      }, {
+        "label" : "Alternative Parent Work Title",
+        "value" : "Horae"
+      }, {
+        "label" : "Date Created",
+        "value" : "15th century"
+      }, {
+        "label" : "Page",
+        "value" : "Fore edge"
+      }, {
+        "label" : "Subject",
+        "value" : "Bookbinding"
+      }, {
+        "label" : "Category of Material",
+        "value" : "Manuscripts"
+      }, {
+        "label" : "Sub-Category",
+        "value" : "Bindings"
+      }, {
+        "label" : "Support",
+        "value" : "Vellum"
+      }, {
+        "label" : "Item Height",
+        "value" : "69 mm"
+      }, {
+        "label" : "Item Width",
+        "value" : "62 mm"
+      }, {
+        "label" : "Current Repository",
+        "value" : "The University of Manchester Library, U.K."
+      }, {
+        "label" : "Rights Holder - Image",
+        "value" : "The University of Manchester Library"
+      }, {
+        "label" : "Access Rights",
+        "value" : "<a rel=\"license\" href=\"http://creativecommons.org/licenses/by-nc-sa/4.0/\"><img alt=\"Creative Commons License\" style=\"border-width:0\" src=\"https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png\" /></a>"
+      }, {
+        "label" : "References",
+        "value" : "Ker, N.R., 'Medieval Manuscripts in British Libraries, vol. III Lampeter-Oxford' (Oxford, 1983)"
+      }, {
+        "label" : "Date Captured (yyyy-mm-dd)",
+        "value" : "2026-09-11"
+      }, {
+        "label" : "Image Creation Technique",
+        "value" : "Digital capture by The University of Manchester Library"
+      }, {
+        "label" : "Date Image Added (yyyy-mm)",
+        "value" : "2026-09"
+      }, {
+        "label" : "Educational Notes",
+        "value" : "Medieval Manuscripts exhibition"
+      }, {
+        "label" : "Metadata Language",
+        "value" : "eng-GB"
+      }, {
+        "label" : "Collection Code",
+        "value" : "Medieval"
+      } ],
+      "thumbnail" : {
+        "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~995261~315315/full/!96,96/0/default.jpg",
+        "format" : "image/jpeg"
+      },
+      "images" : [ {
+        "@type" : "oa:Annotation",
+        "motivation" : "sc:painting",
+        "resource" : {
+          "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~995261~315315/full/!1024,1024/0/default.jpg",
+          "@type" : "dctypes:Image",
+          "service" : {
+            "@context" : "http://iiif.io/api/image/2/context.json",
+            "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~995261~315315",
+            "profile" : "http://iiif.io/api/image/2/level1.json",
+            "protocol" : "http://iiif.io/api/image"
+          },
+          "format" : "image/jpeg",
+          "width" : 3084,
+          "height" : 6500
+        },
+        "on" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~995261~315315/canvas/c1"
+      } ],
+      "width" : 3084,
+      "height" : 6500
+    } ]
+  } ],
+  "logo" : {
+    "@id" : "https://luna.manchester.ac.uk/luna/images/LUNAIIIF80.png",
+    "format" : "image/png"
+  },
+  "related" : "https://luna.manchester.ac.uk/luna/servlet/detail/Man4MedievalVC~4~4~995261~315315"
+}

@@ -1,0 +1,747 @@
+{
+ "voynich": {
+  "block_kind": "page",
+  "n_blocks": 227,
+  "splits": {
+   "PARITY": {
+    "pos_even": {
+     "tokens": 20913,
+     "glyphs": 91246,
+     "H1": 3.9863,
+     "H2": 2.7144,
+     "neighbor_div_median": 1.0,
+     "repeated_bigram_rate": 0.1233,
+     "one_edit_rate_pct": 4.206,
+     "mean_word_len": 4.363,
+     "n_pairs": 20686
+    },
+    "pos_odd": {
+     "tokens": 17852,
+     "glyphs": 75142,
+     "H1": 3.9563,
+     "H2": 2.6297,
+     "neighbor_div_median": 1.0,
+     "repeated_bigram_rate": 0.1594,
+     "one_edit_rate_pct": 4.482,
+     "mean_word_len": 4.209,
+     "n_pairs": 17625
+    }
+   },
+   "LINEPAR": {
+    "line_even": {
+     "tokens": 19937,
+     "glyphs": 85738,
+     "H1": 3.9836,
+     "H2": 2.636,
+     "neighbor_div_median": 0.9919,
+     "repeated_bigram_rate": 0.1612,
+     "one_edit_rate_pct": 4.703,
+     "mean_word_len": 4.3,
+     "n_pairs": 19710
+    },
+    "line_odd": {
+     "tokens": 18828,
+     "glyphs": 80650,
+     "H1": 3.9641,
+     "H2": 2.5996,
+     "neighbor_div_median": 0.9773,
+     "repeated_bigram_rate": 0.1743,
+     "one_edit_rate_pct": 4.419,
+     "mean_word_len": 4.284,
+     "n_pairs": 18603
+    }
+   },
+   "QINIT": {
+    "q_initial": {
+     "tokens": 5381,
+     "glyphs": 25595,
+     "H1": 3.6047,
+     "H2": 1.6966,
+     "neighbor_div_median": 0.9,
+     "repeated_bigram_rate": 0.4583,
+     "one_edit_rate_pct": 12.686,
+     "mean_word_len": 4.757,
+     "n_pairs": 5163
+    },
+    "non_q": {
+     "tokens": 33384,
+     "glyphs": 140793,
+     "H1": 3.8994,
+     "H2": 2.6401,
+     "neighbor_div_median": 0.9688,
+     "repeated_bigram_rate": 0.2222,
+     "one_edit_rate_pct": 5.055,
+     "mean_word_len": 4.217,
+     "n_pairs": 33157
+    }
+   },
+   "GALLOWS": {
+    "gallows": {
+     "tokens": 19732,
+     "glyphs": 97271,
+     "H1": 3.9478,
+     "H2": 2.5822,
+     "neighbor_div_median": 1.0,
+     "repeated_bigram_rate": 0.1464,
+     "one_edit_rate_pct": 5.173,
+     "mean_word_len": 4.93,
+     "n_pairs": 19506
+    },
+    "non_gallows": {
+     "tokens": 19033,
+     "glyphs": 69117,
+     "H1": 3.6418,
+     "H2": 2.3545,
+     "neighbor_div_median": 0.9183,
+     "repeated_bigram_rate": 0.4152,
+     "one_edit_rate_pct": 8.343,
+     "mean_word_len": 3.631,
+     "n_pairs": 18806
+    }
+   },
+   "HALF": {
+    "first_half": {
+     "tokens": 20913,
+     "glyphs": 91033,
+     "H1": 3.9562,
+     "H2": 2.6248,
+     "neighbor_div_median": 1.0,
+     "repeated_bigram_rate": 0.1644,
+     "one_edit_rate_pct": 4.626,
+     "mean_word_len": 4.353,
+     "n_pairs": 20686
+    },
+    "second_half": {
+     "tokens": 17852,
+     "glyphs": 75355,
+     "H1": 3.981,
+     "H2": 2.6155,
+     "neighbor_div_median": 1.0,
+     "repeated_bigram_rate": 0.1634,
+     "one_edit_rate_pct": 4.267,
+     "mean_word_len": 4.221,
+     "n_pairs": 17625
+    }
+   }
+  },
+  "BASELINE": {
+   "tokens": 38765,
+   "glyphs": 166388,
+   "H1": 3.9747,
+   "H2": 2.6224,
+   "neighbor_div_median": 0.9722,
+   "repeated_bigram_rate": 0.2234,
+   "one_edit_rate_pct": 4.57,
+   "mean_word_len": 4.292,
+   "n_pairs": 38538
+  },
+  "GLYPHPAR": {
+   "glyphs_even_pos": {
+    "glyphs": 92905,
+    "H1": 3.9378,
+    "H2": 3.4126
+   },
+   "glyphs_odd_pos": {
+    "glyphs": 73483,
+    "H1": 3.8239,
+    "H2": 3.4017
+   }
+  }
+ },
+ "latin": {
+  "block_kind": "fixed10",
+  "n_blocks": 127,
+  "splits": {
+   "PARITY": {
+    "pos_even": {
+     "tokens": 19681,
+     "glyphs": 118529,
+     "H1": 3.9495,
+     "H2": 3.4948,
+     "neighbor_div_median": 1.0,
+     "repeated_bigram_rate": 0.0929,
+     "one_edit_rate_pct": 0.363,
+     "mean_word_len": 6.023,
+     "n_pairs": 19554
+    },
+    "pos_odd": {
+     "tokens": 19088,
+     "glyphs": 116707,
+     "H1": 3.9469,
+     "H2": 3.4996,
+     "neighbor_div_median": 0.9834,
+     "repeated_bigram_rate": 0.0858,
+     "one_edit_rate_pct": 0.269,
+     "mean_word_len": 6.114,
+     "n_pairs": 18961
+    }
+   },
+   "LINEPAR": {
+    "line_even": {
+     "tokens": 18875,
+     "glyphs": 115023,
+     "H1": 3.9485,
+     "H2": 3.4835,
+     "neighbor_div_median": 0.9167,
+     "repeated_bigram_rate": 0.1443,
+     "one_edit_rate_pct": 0.181,
+     "mean_word_len": 6.094,
+     "n_pairs": 18748
+    },
+    "line_odd": {
+     "tokens": 19894,
+     "glyphs": 120213,
+     "H1": 3.9482,
+     "H2": 3.4849,
+     "neighbor_div_median": 0.9091,
+     "repeated_bigram_rate": 0.1545,
+     "one_edit_rate_pct": 0.192,
+     "mean_word_len": 6.043,
+     "n_pairs": 19767
+    }
+   },
+   "QINIT": {
+    "q_initial": {
+     "tokens": 2171,
+     "glyphs": 9714,
+     "H1": 3.1175,
+     "H2": 1.5426,
+     "neighbor_div_median": 0.6652,
+     "repeated_bigram_rate": 0.7666,
+     "one_edit_rate_pct": 14.188,
+     "mean_word_len": 4.474,
+     "n_pairs": 2044
+    },
+    "non_q": {
+     "tokens": 36598,
+     "glyphs": 225522,
+     "H1": 3.9289,
+     "H2": 3.4902,
+     "neighbor_div_median": 0.9062,
+     "repeated_bigram_rate": 0.1854,
+     "one_edit_rate_pct": 0.211,
+     "mean_word_len": 6.162,
+     "n_pairs": 36471
+    }
+   },
+   "GALLOWS": {
+    "gallows": {
+     "tokens": 20566,
+     "glyphs": 147400,
+     "H1": 3.8601,
+     "H2": 3.3529,
+     "neighbor_div_median": 0.9444,
+     "repeated_bigram_rate": 0.1141,
+     "one_edit_rate_pct": 0.328,
+     "mean_word_len": 7.167,
+     "n_pairs": 20439
+    },
+    "non_gallows": {
+     "tokens": 18203,
+     "glyphs": 87836,
+     "H1": 3.808,
+     "H2": 3.339,
+     "neighbor_div_median": 0.9,
+     "repeated_bigram_rate": 0.2832,
+     "one_edit_rate_pct": 0.586,
+     "mean_word_len": 4.825,
+     "n_pairs": 18076
+    }
+   },
+   "HALF": {
+    "first_half": {
+     "tokens": 19681,
+     "glyphs": 116779,
+     "H1": 3.9554,
+     "H2": 3.492,
+     "neighbor_div_median": 0.9,
+     "repeated_bigram_rate": 0.1741,
+     "one_edit_rate_pct": 0.24,
+     "mean_word_len": 5.934,
+     "n_pairs": 19554
+    },
+    "second_half": {
+     "tokens": 19088,
+     "glyphs": 118457,
+     "H1": 3.9406,
+     "H2": 3.474,
+     "neighbor_div_median": 0.9286,
+     "repeated_bigram_rate": 0.1275,
+     "one_edit_rate_pct": 0.163,
+     "mean_word_len": 6.206,
+     "n_pairs": 18961
+    }
+   }
+  },
+  "BASELINE": {
+   "tokens": 38769,
+   "glyphs": 235236,
+   "H1": 3.9484,
+   "H2": 3.4854,
+   "neighbor_div_median": 0.9,
+   "repeated_bigram_rate": 0.2015,
+   "one_edit_rate_pct": 0.197,
+   "mean_word_len": 6.068,
+   "n_pairs": 38642
+  },
+  "GLYPHPAR": {
+   "glyphs_even_pos": {
+    "glyphs": 127029,
+    "H1": 4.0385,
+    "H2": 3.8406
+   },
+   "glyphs_odd_pos": {
+    "glyphs": 108207,
+    "H1": 3.775,
+    "H2": 3.6407
+   }
+  }
+ },
+ "italian": {
+  "block_kind": "para",
+  "n_blocks": 1855,
+  "splits": {
+   "PARITY": {
+    "pos_even": {
+     "tokens": 20727,
+     "glyphs": 79008,
+     "H1": 3.9449,
+     "H2": 3.4262,
+     "neighbor_div_median": 0.9167,
+     "repeated_bigram_rate": 0.2733,
+     "one_edit_rate_pct": 3.725,
+     "mean_word_len": 3.812,
+     "n_pairs": 18872
+    },
+    "pos_odd": {
+     "tokens": 18042,
+     "glyphs": 70694,
+     "H1": 3.9428,
+     "H2": 3.4256,
+     "neighbor_div_median": 0.9464,
+     "repeated_bigram_rate": 0.2219,
+     "one_edit_rate_pct": 3.385,
+     "mean_word_len": 3.918,
+     "n_pairs": 16189
+    }
+   },
+   "LINEPAR": {
+    "line_even": {
+     "tokens": 26052,
+     "glyphs": 100251,
+     "H1": 3.945,
+     "H2": 3.3939,
+     "neighbor_div_median": 0.824,
+     "repeated_bigram_rate": 0.3691,
+     "one_edit_rate_pct": 2.471,
+     "mean_word_len": 3.848,
+     "n_pairs": 24197
+    },
+    "line_odd": {
+     "tokens": 12717,
+     "glyphs": 49451,
+     "H1": 3.9419,
+     "H2": 3.3822,
+     "neighbor_div_median": 0.8192,
+     "repeated_bigram_rate": 0.3228,
+     "one_edit_rate_pct": 2.678,
+     "mean_word_len": 3.889,
+     "n_pairs": 10942
+    }
+   },
+   "QINIT": {
+    "q_initial": {
+     "tokens": 1086,
+     "glyphs": 5502,
+     "H1": 3.1996,
+     "H2": 1.2321,
+     "neighbor_div_median": 0.8819,
+     "repeated_bigram_rate": 0.4387,
+     "one_edit_rate_pct": 11.462,
+     "mean_word_len": 5.066,
+     "n_pairs": 253
+    },
+    "non_q": {
+     "tokens": 37683,
+     "glyphs": 144200,
+     "H1": 3.9177,
+     "H2": 3.3983,
+     "neighbor_div_median": 0.8071,
+     "repeated_bigram_rate": 0.4007,
+     "one_edit_rate_pct": 2.568,
+     "mean_word_len": 3.827,
+     "n_pairs": 35828
+    }
+   },
+   "GALLOWS": {
+    "gallows": {
+     "tokens": 11629,
+     "glyphs": 62954,
+     "H1": 3.8047,
+     "H2": 3.2268,
+     "neighbor_div_median": 1.0,
+     "repeated_bigram_rate": 0.1091,
+     "one_edit_rate_pct": 0.716,
+     "mean_word_len": 5.414,
+     "n_pairs": 9777
+    },
+    "non_gallows": {
+     "tokens": 27140,
+     "glyphs": 86748,
+     "H1": 3.7559,
+     "H2": 3.2018,
+     "neighbor_div_median": 0.7574,
+     "repeated_bigram_rate": 0.5418,
+     "one_edit_rate_pct": 5.425,
+     "mean_word_len": 3.196,
+     "n_pairs": 25290
+    }
+   },
+   "HALF": {
+    "first_half": {
+     "tokens": 20727,
+     "glyphs": 74504,
+     "H1": 3.9487,
+     "H2": 3.3659,
+     "neighbor_div_median": 0.7954,
+     "repeated_bigram_rate": 0.4137,
+     "one_edit_rate_pct": 3.179,
+     "mean_word_len": 3.595,
+     "n_pairs": 18872
+    },
+    "second_half": {
+     "tokens": 18042,
+     "glyphs": 75198,
+     "H1": 3.9295,
+     "H2": 3.4052,
+     "neighbor_div_median": 0.8889,
+     "repeated_bigram_rate": 0.2294,
+     "one_edit_rate_pct": 2.008,
+     "mean_word_len": 4.168,
+     "n_pairs": 16189
+    }
+   }
+  },
+  "BASELINE": {
+   "tokens": 38769,
+   "glyphs": 149702,
+   "H1": 3.9442,
+   "H2": 3.3919,
+   "neighbor_div_median": 0.8071,
+   "repeated_bigram_rate": 0.4048,
+   "one_edit_rate_pct": 2.408,
+   "mean_word_len": 3.861,
+   "n_pairs": 36914
+  },
+  "GLYPHPAR": {
+   "glyphs_even_pos": {
+    "glyphs": 85511,
+    "H1": 4.0113,
+    "H2": 3.811
+   },
+   "glyphs_odd_pos": {
+    "glyphs": 64191,
+    "H1": 3.6698,
+    "H2": 3.5753
+   }
+  }
+ },
+ "generated": {
+  "block_kind": "page",
+  "n_blocks": 227,
+  "splits": {
+   "PARITY": {
+    "pos_even": {
+     "tokens": 20913,
+     "glyphs": 105152,
+     "H1": 3.9076,
+     "H2": 3.8891,
+     "neighbor_div_median": 1.0,
+     "repeated_bigram_rate": 0.0434,
+     "one_edit_rate_pct": 6.671,
+     "mean_word_len": 5.028,
+     "n_pairs": 20686
+    },
+    "pos_odd": {
+     "tokens": 17852,
+     "glyphs": 89560,
+     "H1": 3.9071,
+     "H2": 3.8886,
+     "neighbor_div_median": 1.0,
+     "repeated_bigram_rate": 0.0409,
+     "one_edit_rate_pct": 7.081,
+     "mean_word_len": 5.017,
+     "n_pairs": 17625
+    }
+   },
+   "LINEPAR": {
+    "line_even": {
+     "tokens": 19937,
+     "glyphs": 100098,
+     "H1": 3.9083,
+     "H2": 3.8888,
+     "neighbor_div_median": 1.0,
+     "repeated_bigram_rate": 0.0407,
+     "one_edit_rate_pct": 6.565,
+     "mean_word_len": 5.021,
+     "n_pairs": 19710
+    },
+    "line_odd": {
+     "tokens": 18828,
+     "glyphs": 94614,
+     "H1": 3.9064,
+     "H2": 3.8886,
+     "neighbor_div_median": 1.0,
+     "repeated_bigram_rate": 0.0421,
+     "one_edit_rate_pct": 6.639,
+     "mean_word_len": 5.025,
+     "n_pairs": 18603
+    }
+   },
+   "QINIT": {
+    "q_initial": {
+     "tokens": 2489,
+     "glyphs": 12611,
+     "H1": 3.644,
+     "H2": 3.5174,
+     "neighbor_div_median": 0.8,
+     "repeated_bigram_rate": 0.1835,
+     "one_edit_rate_pct": 26.256,
+     "mean_word_len": 5.067,
+     "n_pairs": 2289
+    },
+    "non_q": {
+     "tokens": 36276,
+     "glyphs": 182101,
+     "H1": 3.9029,
+     "H2": 3.8841,
+     "neighbor_div_median": 1.0,
+     "repeated_bigram_rate": 0.0573,
+     "one_edit_rate_pct": 6.763,
+     "mean_word_len": 5.02,
+     "n_pairs": 36049
+    }
+   },
+   "GALLOWS": {
+    "gallows": {
+     "tokens": 18615,
+     "glyphs": 115311,
+     "H1": 3.8543,
+     "H2": 3.8212,
+     "neighbor_div_median": 1.0,
+     "repeated_bigram_rate": 0.0363,
+     "one_edit_rate_pct": 6.521,
+     "mean_word_len": 6.195,
+     "n_pairs": 18388
+    },
+    "non_gallows": {
+     "tokens": 20150,
+     "glyphs": 79401,
+     "H1": 3.701,
+     "H2": 3.6837,
+     "neighbor_div_median": 0.9706,
+     "repeated_bigram_rate": 0.128,
+     "one_edit_rate_pct": 12.873,
+     "mean_word_len": 3.94,
+     "n_pairs": 19925
+    }
+   },
+   "HALF": {
+    "first_half": {
+     "tokens": 20913,
+     "glyphs": 105007,
+     "H1": 3.9069,
+     "H2": 3.8881,
+     "neighbor_div_median": 1.0,
+     "repeated_bigram_rate": 0.0416,
+     "one_edit_rate_pct": 6.691,
+     "mean_word_len": 5.021,
+     "n_pairs": 20686
+    },
+    "second_half": {
+     "tokens": 17852,
+     "glyphs": 89705,
+     "H1": 3.9079,
+     "H2": 3.8894,
+     "neighbor_div_median": 1.0,
+     "repeated_bigram_rate": 0.0422,
+     "one_edit_rate_pct": 6.803,
+     "mean_word_len": 5.025,
+     "n_pairs": 17625
+    }
+   }
+  },
+  "BASELINE": {
+   "tokens": 38765,
+   "glyphs": 194712,
+   "H1": 3.9075,
+   "H2": 3.8898,
+   "neighbor_div_median": 1.0,
+   "repeated_bigram_rate": 0.0554,
+   "one_edit_rate_pct": 6.609,
+   "mean_word_len": 5.023,
+   "n_pairs": 38538
+  },
+  "GLYPHPAR": {
+   "glyphs_even_pos": {
+    "glyphs": 107208,
+    "H1": 3.908,
+    "H2": 3.8929
+   },
+   "glyphs_odd_pos": {
+    "glyphs": 87504,
+    "H1": 3.9052,
+    "H2": 3.8909
+   }
+  }
+ },
+ "shuffled": {
+  "block_kind": "page",
+  "n_blocks": 227,
+  "splits": {
+   "PARITY": {
+    "pos_even": {
+     "tokens": 20913,
+     "glyphs": 89864,
+     "H1": 3.9739,
+     "H2": 2.6886,
+     "neighbor_div_median": 1.0,
+     "repeated_bigram_rate": 0.1312,
+     "one_edit_rate_pct": 3.485,
+     "mean_word_len": 4.297,
+     "n_pairs": 20686
+    },
+    "pos_odd": {
+     "tokens": 17852,
+     "glyphs": 76524,
+     "H1": 3.9752,
+     "H2": 2.6784,
+     "neighbor_div_median": 1.0,
+     "repeated_bigram_rate": 0.1217,
+     "one_edit_rate_pct": 3.523,
+     "mean_word_len": 4.287,
+     "n_pairs": 17625
+    }
+   },
+   "LINEPAR": {
+    "line_even": {
+     "tokens": 19937,
+     "glyphs": 85724,
+     "H1": 3.9748,
+     "H2": 2.6906,
+     "neighbor_div_median": 1.0,
+     "repeated_bigram_rate": 0.1267,
+     "one_edit_rate_pct": 3.354,
+     "mean_word_len": 4.3,
+     "n_pairs": 19710
+    },
+    "line_odd": {
+     "tokens": 18828,
+     "glyphs": 80664,
+     "H1": 3.9744,
+     "H2": 2.6776,
+     "neighbor_div_median": 1.0,
+     "repeated_bigram_rate": 0.127,
+     "one_edit_rate_pct": 3.392,
+     "mean_word_len": 4.284,
+     "n_pairs": 18603
+    }
+   },
+   "QINIT": {
+    "q_initial": {
+     "tokens": 5381,
+     "glyphs": 25595,
+     "H1": 3.6047,
+     "H2": 1.6966,
+     "neighbor_div_median": 0.9,
+     "repeated_bigram_rate": 0.4544,
+     "one_edit_rate_pct": 11.137,
+     "mean_word_len": 4.757,
+     "n_pairs": 5163
+    },
+    "non_q": {
+     "tokens": 33384,
+     "glyphs": 140793,
+     "H1": 3.8994,
+     "H2": 2.6938,
+     "neighbor_div_median": 1.0,
+     "repeated_bigram_rate": 0.1849,
+     "one_edit_rate_pct": 3.779,
+     "mean_word_len": 4.217,
+     "n_pairs": 33157
+    }
+   },
+   "GALLOWS": {
+    "gallows": {
+     "tokens": 19732,
+     "glyphs": 97271,
+     "H1": 3.9478,
+     "H2": 2.5935,
+     "neighbor_div_median": 1.0,
+     "repeated_bigram_rate": 0.1246,
+     "one_edit_rate_pct": 3.568,
+     "mean_word_len": 4.93,
+     "n_pairs": 19506
+    },
+    "non_gallows": {
+     "tokens": 19033,
+     "glyphs": 69117,
+     "H1": 3.6418,
+     "H2": 2.3945,
+     "neighbor_div_median": 0.9231,
+     "repeated_bigram_rate": 0.3906,
+     "one_edit_rate_pct": 7.285,
+     "mean_word_len": 3.631,
+     "n_pairs": 18806
+    }
+   },
+   "HALF": {
+    "first_half": {
+     "tokens": 20913,
+     "glyphs": 89643,
+     "H1": 3.9733,
+     "H2": 2.6895,
+     "neighbor_div_median": 1.0,
+     "repeated_bigram_rate": 0.1302,
+     "one_edit_rate_pct": 3.278,
+     "mean_word_len": 4.286,
+     "n_pairs": 20686
+    },
+    "second_half": {
+     "tokens": 17852,
+     "glyphs": 76745,
+     "H1": 3.976,
+     "H2": 2.6791,
+     "neighbor_div_median": 1.0,
+     "repeated_bigram_rate": 0.1207,
+     "one_edit_rate_pct": 3.478,
+     "mean_word_len": 4.299,
+     "n_pairs": 17625
+    }
+   }
+  },
+  "BASELINE": {
+   "tokens": 38765,
+   "glyphs": 166388,
+   "H1": 3.9747,
+   "H2": 2.6871,
+   "neighbor_div_median": 1.0,
+   "repeated_bigram_rate": 0.1805,
+   "one_edit_rate_pct": 3.363,
+   "mean_word_len": 4.292,
+   "n_pairs": 38538
+  },
+  "GLYPHPAR": {
+   "glyphs_even_pos": {
+    "glyphs": 92905,
+    "H1": 3.9378,
+    "H2": 3.4629
+   },
+   "glyphs_odd_pos": {
+    "glyphs": 73483,
+    "H1": 3.8239,
+    "H2": 3.4351
+   }
+  }
+ }
+}

@@ -1,0 +1,49 @@
+# R19r step cells
+
+| transcription | carving | spaces | stratum | statistic | n | observed | null mean | z | p_emp | p_holm | z latin_bede | z latin_caesar | z italian_dante | z italian_prose | z latin_encrypted | z timm_generated | z voynich_shuffled |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| zl | glyph | split | all | ll_step_minus_decay | 739 | 32.160 | 0.542 | 19.4 | 0.0005 | 0.0225 | 0.2 | 1.0 | 0.3 | -1.5 | 0.2 | -0.1 | -0.7 |
+| zl | glyph | split | all | dll_best | 739 | 121 | -0.004 | 87.8 | 0.0005 | 0.0225 | -0.4 | -0.6 | 0.4 | 0.7 | -0.4 | -0.1 | -0.3 |
+| zl | glyph | split | all | paired_z_decay_minus_step_line | 739 | -3.149 | -0.427 | -2.7 | 0.0020 | 0.0300 | -0.1 | -0.8 | -0.2 | 1.4 | -0.1 | 0.2 | 0.7 |
+| zl | glyph | split | currier=A | ll_step_minus_decay | 234 | 11.679 | 0.542 | 7.8 | 0.0005 | 0.0225 | 1.9 | -1.7 | 0.3 | 0.2 | 1.9 | 0.3 | 1.1 |
+| zl | glyph | split | currier=A | dll_best | 234 | 35.095 | -0.037 | 26.6 | 0.0005 | 0.0225 | 0.2 | 1.1 | -0.7 | -1.0 | 0.2 | 0.7 | 0.6 |
+| zl | glyph | split | currier=A | paired_z_decay_minus_step_line | 234 | -2.192 | -0.480 | -1.7 | 0.0495 | 0.2474 | -1.1 | 1.4 | -0.4 | -0.5 | -1.1 | -0.3 | -1.0 |
+| zl | glyph | split | currier=B | ll_step_minus_decay | 478 | 29.551 | 0.490 | 19.4 | 0.0005 | 0.0225 | -0.6 | 1.7 | -0.3 | -0.4 | -0.6 | 2.2 | 0.3 |
+| zl | glyph | split | currier=B | dll_best | 478 | 94.756 | -0.052 | 73.0 | 0.0005 | 0.0225 | 1.0 | -0.2 | 1.4 | -1.0 | 1.0 | 0.5 | -0.6 |
+| zl | glyph | split | currier=B | paired_z_decay_minus_step_line | 478 | -3.367 | -0.439 | -2.8 | 0.0035 | 0.0490 | 1.0 | -2.0 | 0.4 | 0.7 | 1.0 | -1.8 | -0.3 |
+| it | glyph | split | all | ll_step_minus_decay | 769 | 19.252 | 0.487 | 11.6 | 0.0005 | 0.0225 | -0.8 | -0.1 | -1.1 | 0.5 | -0.8 | -0.5 | 1.6 |
+| it | glyph | split | all | dll_best | 769 | 104 | -0.017 | 76.1 | 0.0005 | 0.0225 | -0.4 | 0.4 | 0.5 | -1.4 | -0.4 | -1.7 | -0.7 |
+| it | glyph | split | all | paired_z_decay_minus_step_line | 769 | -2.049 | -0.401 | -1.6 | 0.0590 | 0.2474 | 0.8 | 0.0 | 1.0 | -1.0 | 0.8 | 0.4 | -1.5 |
+| it | glyph | split | currier=A | ll_step_minus_decay | 250 | 11.967 | 0.446 | 8.1 | 0.0005 | 0.0225 | -0.5 | -0.3 | 1.5 | 0.6 | -0.5 | 1.5 | -0.3 |
+| it | glyph | split | currier=A | dll_best | 250 | 45.608 | -0.051 | 35.0 | 0.0005 | 0.0225 | 0.4 | -0.4 | -0.3 | -0.2 | 0.4 | -0.3 | -1.1 |
+| it | glyph | split | currier=A | paired_z_decay_minus_step_line | 250 | -2.151 | -0.419 | -1.7 | 0.0505 | 0.2474 | 0.7 | 0.5 | -2.8 | -0.6 | 0.7 | -1.7 | 0.5 |
+| it | glyph | split | currier=B | ll_step_minus_decay | 491 | 19.202 | 0.510 | 12.9 | 0.0005 | 0.0225 | -2.0 | -0.2 | -1.5 | 2.9 | -2.0 | 1.1 | -0.6 |
+| it | glyph | split | currier=B | dll_best | 491 | 76.277 | -0.063 | 55.9 | 0.0005 | 0.0225 | 1.6 | -0.6 | 2.2 | -0.8 | 1.6 | 0.3 | -0.4 |
+| it | glyph | split | currier=B | paired_z_decay_minus_step_line | 491 | -2.483 | -0.427 | -2.0 | 0.0150 | 0.1199 | 1.6 | 0.1 | 1.3 | -2.1 | 1.6 | -1.4 | 0.9 |
+| rf | glyph | split | all | ll_step_minus_decay | 739 | 27.829 | 0.556 | 16.7 | 0.0005 | 0.0225 | 0.5 | -0.3 | 0.4 | 0.2 | 0.5 | -0.6 | -0.2 |
+| rf | glyph | split | all | dll_best | 739 | 108 | -0.024 | 78.8 | 0.0005 | 0.0225 | -0.0 | -1.1 | 0.8 | 0.5 | -0.0 | 2.1 | -0.8 |
+| rf | glyph | split | all | paired_z_decay_minus_step_line | 739 | -3.021 | -0.432 | -2.5 | 0.0065 | 0.0720 | -1.0 | 0.3 | -0.6 | -0.2 | -1.0 | 0.7 | 0.2 |
+| rf | glyph | split | currier=A | ll_step_minus_decay | 234 | 15.296 | 0.537 | 10.1 | 0.0005 | 0.0225 | -0.7 | 0.7 | -1.9 | -0.5 | -0.7 | 1.0 | -2.2 |
+| rf | glyph | split | currier=A | dll_best | 234 | 40.183 | -0.021 | 30.3 | 0.0005 | 0.0225 | -0.3 | -0.1 | 0.8 | 0.2 | -0.3 | 1.5 | 0.9 |
+| rf | glyph | split | currier=A | paired_z_decay_minus_step_line | 234 | -2.763 | -0.464 | -2.3 | 0.0130 | 0.1169 | 0.6 | -0.9 | 1.7 | 0.6 | 0.6 | -0.5 | 2.1 |
+| rf | glyph | split | currier=B | ll_step_minus_decay | 478 | 21.970 | 0.518 | 14.3 | 0.0005 | 0.0225 | 0.1 | 1.1 | 2.4 | -0.1 | 0.1 | 0.4 | 0.6 |
+| rf | glyph | split | currier=B | dll_best | 478 | 76.557 | -0.065 | 57.5 | 0.0005 | 0.0225 | -0.5 | -2.5 | 0.0 | 1.4 | -0.5 | 0.3 | -0.9 |
+| rf | glyph | split | currier=B | paired_z_decay_minus_step_line | 478 | -2.913 | -0.448 | -2.4 | 0.0105 | 0.1049 | -0.3 | -0.8 | -1.4 | 0.1 | -0.3 | -0.3 | -0.3 |
+| gc | raw | split | all | ll_step_minus_decay | 774 | 13.584 | 1.086 | 6.0 | 0.0005 | 0.0225 | 1.5 | 0.9 | -0.1 | -1.0 | 1.5 | 1.5 | -0.6 |
+| gc | raw | split | all | dll_best | 774 | 92.423 | 0.533 | 56.1 | 0.0005 | 0.0225 | -0.6 | -1.0 | -0.4 | -1.4 | -0.6 | 0.8 | -0.4 |
+| gc | raw | split | all | paired_z_decay_minus_step_line | 774 | -1.425 | -0.541 | -0.9 | 0.1984 | 0.2474 | -1.4 | -0.8 | 0.1 | 1.1 | -1.4 | -2.0 | 0.7 |
+| gc | raw | split | currier=A | ll_step_minus_decay | 233 | 20.394 | 0.530 | 13.4 | 0.0005 | 0.0225 | -0.0 | 0.7 | 0.3 | 1.6 | -0.0 | 0.0 | -2.1 |
+| gc | raw | split | currier=A | dll_best | 233 | 54.058 | -0.038 | 40.8 | 0.0005 | 0.0225 | -0.8 | -0.5 | 0.5 | -0.4 | -0.8 | -0.7 | 0.6 |
+| gc | raw | split | currier=A | paired_z_decay_minus_step_line | 233 | -3.151 | -0.448 | -2.6 | 0.0060 | 0.0720 | -0.0 | -0.9 | -0.6 | -1.6 | -0.0 | 0.0 | 2.0 |
+| gc | raw | split | currier=B | ll_step_minus_decay | 518 | 14.611 | 0.315 | 9.4 | 0.0005 | 0.0225 | -1.8 | 0.4 | -0.4 | -0.6 | -1.8 | -1.1 | 0.1 |
+| gc | raw | split | currier=B | dll_best | 518 | 66.663 | -0.109 | 51.5 | 0.0005 | 0.0225 | -0.8 | -0.5 | 0.1 | -0.6 | -0.8 | -0.6 | -0.1 |
+| gc | raw | split | currier=B | paired_z_decay_minus_step_line | 518 | -1.791 | -0.306 | -1.4 | 0.0870 | 0.2474 | 1.5 | -0.5 | 0.4 | 0.8 | 1.5 | 1.3 | 0.0 |
+| zl | glyph | split | all | ll_step_minus_decay | 426 | 26.419 | 0.463 | 17.7 | 0.0005 | 0.0225 | -0.7 | -0.5 | 0.8 | 1.1 | 0.1 | 0.0 | 0.6 |
+| zl | glyph | split | all | dll_best | 426 | 81.569 | -0.068 | 62.2 | 0.0005 | 0.0225 | -0.3 | -1.4 | -0.6 | -0.0 | 0.4 | 0.5 | 0.1 |
+| zl | glyph | split | all | paired_z_decay_minus_step_line | 426 | -3.053 | -0.411 | -2.6 | 0.0040 | 0.0520 | 0.9 | 0.6 | -0.9 | -2.0 | -0.1 | 0.0 | -0.9 |
+| rf | glyph | split | all | ll_step_minus_decay | 419 | 21.027 | 0.558 | 13.8 | 0.0005 | 0.0225 | -0.9 | -0.2 | -1.3 | 0.1 | 1.3 | 1.9 | 0.9 |
+| rf | glyph | split | all | dll_best | 419 | 81.880 | -0.001 | 61.7 | 0.0005 | 0.0225 | 0.1 | -1.0 | 0.3 | -3.7 | 1.1 | -0.3 | 0.0 |
+| rf | glyph | split | all | paired_z_decay_minus_step_line | 419 | -2.585 | -0.448 | -2.2 | 0.0195 | 0.1364 | 1.0 | 0.2 | 1.5 | 0.1 | -1.0 | -1.7 | -1.1 |
+| it | glyph | split | all | ll_step_minus_decay | 442 | 18.169 | 0.482 | 12.2 | 0.0005 | 0.0225 | 0.0 | 1.2 | -1.7 | 0.5 | 0.2 | -0.1 | -0.7 |
+| it | glyph | split | all | dll_best | 442 | 74.521 | -0.062 | 56.4 | 0.0005 | 0.0225 | 0.0 | -1.2 | 0.4 | -0.5 | -0.5 | -1.4 | -0.4 |
+| it | glyph | split | all | paired_z_decay_minus_step_line | 442 | -2.297 | -0.434 | -1.8 | 0.0345 | 0.2069 | -0.0 | -1.7 | 1.2 | -1.0 | -0.4 | 0.1 | 1.7 |

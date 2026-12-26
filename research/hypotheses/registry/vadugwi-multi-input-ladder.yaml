@@ -1,0 +1,34 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "vadugwi-multi-input-ladder"
+title: "At each scale (word, sentence, paragraph, memory) state is a fitted multi-input combination, not a fixed two-term rule"
+family: "language"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #51 (also quoted in docs/ideas/2026-11-18-paragraph-role-consensus.md)"
+issues: [51]
+predictions:
+  - "A synthetic hierarchy built by a known multi-input rule is recovered (form and approximate weights)"
+  - "Per-scale fits beat the best two-input rule on held-out error"
+simulator: null
+positive_controls:
+  - "Planned: synthetic hierarchy with a known multi-input rule"
+nulls:
+  - "Planned: 30+ own-shuffle seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "Issue #51 'What to do' and acceptance list."
+  G2:
+    status: "untested"
+    evidence: "No test run. Planned in issue #51."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #51."
+  G4:
+    status: "untested"
+    evidence: "No test run. Planned in issue #51."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #51."
+verdict: "Not tested. Gated behind the structure stage."

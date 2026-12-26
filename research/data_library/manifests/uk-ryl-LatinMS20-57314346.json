@@ -1,0 +1,114 @@
+{
+  "@context" : "http://iiif.io/api/presentation/2/context.json",
+  "@type" : "sc:Manifest",
+  "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~995257~314346/manifest",
+  "label" : "St Wilgefortis",
+  "attribution" : "Medieval Collection",
+  "service" : {
+    "@context" : "http://iiif.io/api/search/1/context.json",
+    "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/services/Man4MedievalVC~4~4~995257~314346/search",
+    "profile" : "http://iiif.io/api/search/1/search"
+  },
+  "sequences" : [ {
+    "@type" : "sc:Sequence",
+    "canvases" : [ {
+      "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~995257~314346/canvas/c1",
+      "@type" : "sc:Canvas",
+      "label" : "St Wilgefortis",
+      "description" : "",
+      "metadata" : [ {
+        "label" : "Image Number",
+        "value" : "jrl1502655"
+      }, {
+        "label" : "Reference Number",
+        "value" : "Latin MS 20"
+      }, {
+        "label" : "Image Title",
+        "value" : "St Wilgefortis"
+      }, {
+        "label" : "Parent Work Title",
+        "value" : "Horae and Psalter [Sarum]"
+      }, {
+        "label" : "Date Created",
+        "value" : "15th century"
+      }, {
+        "label" : "Page",
+        "value" : "78"
+      }, {
+        "label" : "Image Sequence Number",
+        "value" : "078"
+      }, {
+        "label" : "Description",
+        "value" : "Illustrated: St Wilgefortis, female bearded saint. Elaborate borders with gold. Fifteenth century. Written in the Low Countries for English use."
+      }, {
+        "label" : "Language Code",
+        "value" : "lat"
+      }, {
+        "label" : "Subject",
+        "value" : "Christianity"
+      }, {
+        "label" : "Subject",
+        "value" : "Book of Hours"
+      }, {
+        "label" : "Subject",
+        "value" : "Catholic Chrurch"
+      }, {
+        "label" : "Category of Material",
+        "value" : "Manuscripts"
+      }, {
+        "label" : "Sub-Category",
+        "value" : "Codex"
+      }, {
+        "label" : "Sub-Category",
+        "value" : "Miniatures (paintings)"
+      }, {
+        "label" : "Medium",
+        "value" : "Ink"
+      }, {
+        "label" : "Support",
+        "value" : "Vellum"
+      }, {
+        "label" : "Current Repository",
+        "value" : "The University of Manchester Library, U.K."
+      }, {
+        "label" : "Rights Holder - Image",
+        "value" : "The University of Manchester Library"
+      }, {
+        "label" : "Rights holder - Work",
+        "value" : "The University of Manchester Library"
+      }, {
+        "label" : "Date Captured (yyyy-mm-dd)",
+        "value" : "2014-10-07"
+      } ],
+      "thumbnail" : {
+        "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~995257~314346/full/!96,96/0/default.jpg",
+        "format" : "image/jpeg"
+      },
+      "images" : [ {
+        "@type" : "oa:Annotation",
+        "motivation" : "sc:painting",
+        "resource" : {
+          "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~995257~314346/full/!1024,1024/0/default.jpg",
+          "@type" : "dctypes:Image",
+          "service" : {
+            "@context" : "http://iiif.io/api/image/2/context.json",
+            "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~995257~314346",
+            "profile" : "http://iiif.io/api/image/2/level1.json",
+            "protocol" : "http://iiif.io/api/image"
+          },
+          "format" : "image/jpeg",
+          "width" : 5288,
+          "height" : 6000
+        },
+        "on" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~995257~314346/canvas/c1"
+      } ],
+      "width" : 5288,
+      "height" : 6000
+    } ]
+  } ],
+  "logo" : {
+    "@id" : "https://luna.manchester.ac.uk/luna/images/LUNAIIIF80.png",
+    "format" : "image/png"
+  },
+  "related" : "https://luna.manchester.ac.uk/luna/servlet/detail/Man4MedievalVC~4~4~995257~314346"
+}

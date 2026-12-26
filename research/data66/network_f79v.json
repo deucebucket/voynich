@@ -1,0 +1,518 @@
+{
+ "page": "f79v",
+ "image": "0144-f79v.jpg",
+ "by": "pass1-B",
+ "nodes": [
+  {
+   "id": "N1",
+   "type": "source",
+   "box": [
+    0.234,
+    0.04,
+    0.386,
+    0.085
+   ],
+   "note": "scalloped canopy with water curtain falling beneath it"
+  },
+  {
+   "id": "N2",
+   "type": "junction",
+   "point": [
+    0.244,
+    0.178
+   ],
+   "note": "tube T1 below funnel; a pipe leaves its side toward N3 and a stream leaves its base"
+  },
+  {
+   "id": "N3",
+   "type": "vessel",
+   "box": [
+    0.29,
+    0.13,
+    0.35,
+    0.152
+   ],
+   "note": "small tub holding upper figure"
+  },
+  {
+   "id": "N4",
+   "type": "vessel",
+   "box": [
+    0.22,
+    0.24,
+    0.385,
+    0.32
+   ],
+   "note": "tub holding reclining figure"
+  },
+  {
+   "id": "N5",
+   "type": "junction",
+   "point": [
+    0.206,
+    0.372
+   ],
+   "note": "tube ring at end of wide pipe from N4"
+  },
+  {
+   "id": "N6",
+   "type": "pool",
+   "box": [
+    0.212,
+    0.481,
+    0.25,
+    0.5
+   ],
+   "outline": [
+    [
+     0.214,
+     0.489
+    ],
+    [
+     0.222,
+     0.482
+    ],
+    [
+     0.238,
+     0.481
+    ],
+    [
+     0.247,
+     0.485
+    ],
+    [
+     0.249,
+     0.495
+    ],
+    [
+     0.24,
+     0.499
+    ],
+    [
+     0.225,
+     0.499
+    ],
+    [
+     0.216,
+     0.496
+    ]
+   ],
+   "note": "small blue puddle where stream ends; no outline drawn, painted water only"
+  },
+  {
+   "id": "N7",
+   "type": "pool",
+   "box": [
+    0.249,
+    0.504,
+    0.28,
+    0.527
+   ],
+   "outline": [
+    [
+     0.249,
+     0.515
+    ],
+    [
+     0.254,
+     0.507
+    ],
+    [
+     0.264,
+     0.504
+    ],
+    [
+     0.275,
+     0.507
+    ],
+    [
+     0.28,
+     0.515
+    ],
+    [
+     0.275,
+     0.523
+    ],
+    [
+     0.263,
+     0.527
+    ],
+    [
+     0.253,
+     0.523
+    ]
+   ],
+   "note": "small round blue-filled fringed disc held toward by figure; no pipe"
+  },
+  {
+   "id": "N8",
+   "type": "vessel",
+   "box": [
+    0.293,
+    0.538,
+    0.34,
+    0.565
+   ],
+   "note": "bowl on which standing figure stands; wide pipe leaves its base"
+  },
+  {
+   "id": "N9",
+   "type": "junction",
+   "point": [
+    0.263,
+    0.6
+   ],
+   "note": "tube ring 1"
+  },
+  {
+   "id": "N10",
+   "type": "junction",
+   "point": [
+    0.263,
+    0.633
+   ],
+   "note": "tube ring 2"
+  },
+  {
+   "id": "N11",
+   "type": "junction",
+   "point": [
+    0.26,
+    0.69
+   ],
+   "note": "top of vase-shaped part with two small cups"
+  },
+  {
+   "id": "N12",
+   "type": "outlet",
+   "point": [
+    0.269,
+    0.752
+   ],
+   "note": "ring at narrow end of vase; stream issues below"
+  },
+  {
+   "id": "N13",
+   "type": "pool",
+   "box": [
+    0.233,
+    0.8,
+    0.903,
+    0.94
+   ],
+   "outline": [
+    [
+     0.233,
+     0.865
+    ],
+    [
+     0.251,
+     0.813
+    ],
+    [
+     0.3,
+     0.8
+    ],
+    [
+     0.34,
+     0.825
+    ],
+    [
+     0.43,
+     0.822
+    ],
+    [
+     0.533,
+     0.846
+    ],
+    [
+     0.663,
+     0.833
+    ],
+    [
+     0.741,
+     0.846
+    ],
+    [
+     0.793,
+     0.823
+    ],
+    [
+     0.846,
+     0.819
+    ],
+    [
+     0.903,
+     0.857
+    ],
+    [
+     0.898,
+     0.882
+    ],
+    [
+     0.793,
+     0.925
+    ],
+    [
+     0.7,
+     0.935
+    ],
+    [
+     0.6,
+     0.92
+    ],
+    [
+     0.512,
+     0.935
+    ],
+    [
+     0.43,
+     0.905
+    ],
+    [
+     0.324,
+     0.918
+    ],
+    [
+     0.272,
+     0.898
+    ],
+    [
+     0.241,
+     0.886
+    ]
+   ],
+   "note": "long green pool; animals inside/near it at right and bottom are not human"
+  }
+ ],
+ "edges": [
+  {
+   "a": "N1",
+   "b": "N2",
+   "pa": [
+    0.255,
+    0.09
+   ],
+   "pb": [
+    0.244,
+    0.158
+   ],
+   "kind": "stream",
+   "rule": "source",
+   "from": "N1"
+  },
+  {
+   "a": "N2",
+   "b": "N3",
+   "pa": [
+    0.254,
+    0.164
+   ],
+   "pb": [
+    0.298,
+    0.142
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N3"
+  },
+  {
+   "a": "N2",
+   "b": "N4",
+   "pa": [
+    0.244,
+    0.2
+   ],
+   "pb": [
+    0.245,
+    0.238
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N2"
+  },
+  {
+   "a": "N4",
+   "b": "N5",
+   "pa": [
+    0.262,
+    0.308
+   ],
+   "pb": [
+    0.215,
+    0.366
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N4"
+  },
+  {
+   "a": "N5",
+   "b": "N6",
+   "pa": [
+    0.21,
+    0.38
+   ],
+   "pb": [
+    0.225,
+    0.485
+   ],
+   "kind": "stream",
+   "rule": "gravity",
+   "from": "N5"
+  },
+  {
+   "a": "N8",
+   "b": "N9",
+   "pa": [
+    0.265,
+    0.56
+   ],
+   "pb": [
+    0.263,
+    0.598
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N8"
+  },
+  {
+   "a": "N9",
+   "b": "N10",
+   "pa": [
+    0.263,
+    0.61
+   ],
+   "pb": [
+    0.263,
+    0.627
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N9"
+  },
+  {
+   "a": "N10",
+   "b": "N11",
+   "pa": [
+    0.263,
+    0.645
+   ],
+   "pb": [
+    0.263,
+    0.685
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N10"
+  },
+  {
+   "a": "N11",
+   "b": "N12",
+   "pa": [
+    0.265,
+    0.71
+   ],
+   "pb": [
+    0.268,
+    0.745
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N11"
+  },
+  {
+   "a": "N12",
+   "b": "N13",
+   "pa": [
+    0.269,
+    0.757
+   ],
+   "pb": [
+    0.277,
+    0.798
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N12"
+  }
+ ],
+ "figures": [
+  {
+   "id": "F1",
+   "box": [
+    0.287,
+    0.078,
+    0.39,
+    0.155
+   ],
+   "head": [
+    0.317,
+    0.087
+   ],
+   "body": [
+    0.322,
+    0.12
+   ],
+   "node": "N3"
+  },
+  {
+   "id": "F2",
+   "box": [
+    0.22,
+    0.23,
+    0.385,
+    0.31
+   ],
+   "head": [
+    0.249,
+    0.244
+   ],
+   "body": [
+    0.3,
+    0.265
+   ],
+   "node": "N4",
+   "note": "reclining, arms stretched right"
+  },
+  {
+   "id": "F3",
+   "box": [
+    0.294,
+    0.471,
+    0.343,
+    0.554
+   ],
+   "head": [
+    0.305,
+    0.48
+   ],
+   "body": [
+    0.31,
+    0.505
+   ],
+   "node": "N8",
+   "note": "stands in bowl, arm toward N7"
+  },
+  {
+   "id": "F4",
+   "box": [
+    0.25,
+    0.77,
+    0.47,
+    0.9
+   ],
+   "head": [
+    0.333,
+    0.789
+   ],
+   "body": [
+    0.313,
+    0.824
+   ],
+   "node": "N13",
+   "note": "human head and torso; lower body drawn as a long spotted tail running right"
+  }
+ ],
+ "notes": "Left-margin cascade: canopy N1 -> funnel/tube N2 (side pipe to tub N3 with figure; stream from base to tub N4 with figure) -> wide pipe -> ring N5 -> stream to puddle N6. Separate chain starting at bowl N8 (figure standing) -> wide pipe -> rings N9,N10 -> vase N11 -> ring N12 -> stream into long green pool N13. The link from N5/N6 to N8 is not drawn (gap), so the two chains are recorded as separate. Faint pencil sketches in the left margin and the facing-page strip at right are ignored. Animals in the pool (red, cream, lizard) not recorded as figures."
+}

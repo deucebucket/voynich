@@ -1,0 +1,51 @@
+{
+ "positive_broad_nib": {
+  "true": {
+   "width": 0.15,
+   "contrast": 1.5,
+   "phi_deg": 30.0
+  },
+  "median": 0.1564,
+  "nib": {
+   "phi_deg": 30.0,
+   "w_thin": 0.1341,
+   "w_thick": 0.1717,
+   "contrast": 1.281,
+   "mse": 0.0006533347304899146
+  },
+  "null": {
+   "mean": 1.08,
+   "sd": 0.014,
+   "z": 14.37
+  },
+  "mean_width": 0.1529
+ },
+ "negative_round_pen": {
+  "true": {
+   "width": 0.15,
+   "contrast": 1.0,
+   "phi_deg": 30.0
+  },
+  "median": 0.156,
+  "nib": {
+   "phi_deg": 135.0,
+   "w_thin": 0.1538,
+   "w_thick": 0.1587,
+   "contrast": 1.032,
+   "mse": 0.0007275495167962105
+  },
+  "null": {
+   "mean": 1.019,
+   "sd": 0.0063,
+   "z": 2.03
+  },
+  "mean_width": 0.1562
+ },
+ "photo_psf": {
+  "n_profiles": 3351,
+  "edge_rise_10_90_px": 2.375,
+  "sigma_px": 0.928,
+  "fwhm_raw_xh": 0.1364,
+  "width_quarter_raw_xh": 0.1897
+ }
+}

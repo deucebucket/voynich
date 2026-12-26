@@ -1,0 +1,31 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "line-initial-glyph-marker"
+title: "The first glyph of a line-initial word is a marker, not a letter"
+family: "layout-markup"
+owner_words: null
+owner_sources: null
+issues: [65, 69]
+predictions:
+  - "Deleting the first glyph of line-initial words raises their known-type share to the 0.874 baseline, while the same deletion damages language"
+simulator: null
+positive_controls:
+  - "A glyph planted at line starts is detected (R12 'can see')"
+nulls:
+  - "Second words (0.874 to 0.733 when stripped), language (0.79 to 0.07)"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts12/spacing/criteria.py, criterion C2 (quoted in scripts12/REPORT12_SPACING.md)."
+  G2:
+    status: "detectable"
+    evidence: "scripts12/REPORT12_SPACING.md, 'What the tests can and cannot see': a glyph planted at line starts is seen; the share of lines affected in Voynich cannot be. Round 51 (scripts51/REPORT51_LINE_START_TWINS.md): positive controls pass; the shuffle gate failed (+2.04, disclosed). Review grade: sound with caveats."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #65."
+  G4:
+    status: "partial"
+    evidence: "REOPENED by Independent review #298 (review/REVIEW_37_68.md): the round-12 test was a global null-glyph test (scripts12/REPORT12_SPACING.md C4: stripped share 0.702 to 0.810 against a 0.874 baseline), which is not a positional test. Round 51 (scripts51/REPORT51_LINE_START_TWINS.md) finds line-initial enriched words are a prefix (s/d/t/o/sh) plus an ordinary word, the stripped remainder attested mid-line (PSTRIP z +9.0, reproduced); round 53 (scripts53/REPORT53_LINE_GRAMMAR.md) builds its grammar on it. Partial: round 72 (scripts72/REPORT72_LINE_START_CONSERVATION.md) shows (preregistered class inconclusive: LEX-real failed its rho gate) that the line-start forms do not conserve stem mass (C z +37.0 EVAL, all strata; controls ADD 1/30, LEX-real 26/30), so 'a unit added to an ordinary word' fails; the positional distribution stands; the global-deletion leg stays rejected. Round 127 (scripts127/REPORT127_LINE_START_88B.md, #371): with dch/tch/sch carving corrected and a preregistered prefix set (d, s, t, y), a pure spelling rule is falsified (0 of 6 targets) and the result is HYBRID_INTERMEDIATE / SELECTED_SET (chedy family 0.92-0.93, qok- stems bare). Round 158 (scripts158/REPORT158_PROPOSAL_R_PAGE_TOP_VS_MIDPAGE_L1.md): line-1 {p,f} is a paragraph-start rule (15.3x body) plus a page-top excess (1.36x)."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #65."
+verdict: "Criterion not met: deleting line-initial first glyphs does not restore the baseline, though a partial signal remains as a lead. Narrow reading only. REOPENED (Independent review #298 (review/REVIEW_37_68.md), rounds 51 and 53): the earlier 'rejected' covers only the global deletion test. A positional line-start prefix is supported as a distribution (bare stems depleted at line start: aiin 0 vs 39 expected; transfers across the quire split) but the 'prefix added to an ordinary word' operation is falsified as stated by round 72 (scripts72/REPORT72_LINE_START_CONSERVATION.md, preregistered #289): stem token mass is not conserved at the line start (C z +37.0 EVAL), the stems under s/d/t are a selected set and the prefix depends on the stem; o and sh carry no line-start excess. A line-start marker survives only as a stem-dependent rule or selected set, not as a unit added to any word. K14's cell for this contender is narrowed to the global-deletion leg. REVIEW 2 (review/REVIEW_69_79.md, PR #334): the round-72 label 'falsified as stated' went past the prereg stop rule ('if ADD or LEX-real fails, no Voynich verdict beyond inconclusive'; LEX-real failed, instrument_ok false). Corrected: preregistered class inconclusive; a free added unit is not supported (S z +28, P z +23, ADD control passes); line-start s/d/t forms are stem-selected and the prefix depends on the stem; o and sh carry no line-start excess. Vocabulary versus spelling rule is open. Erratum: R in the round-72 code was 1 - one_r, not the prereg's R; the hand-2 sentence is dropped; quote rho 0.68 as uncalibrated. Natural line-broken texts also fail the conservation statistic at the same effect size. Round 88 (scripts88/REPORT88_LINE_START_72B.md, #327): the line-start s/d/t/o forms fit a selected line-start set over word wrap, not a stem-dependent spelling rule applied to whatever word starts the line (spelling rule rejected on S, stem conservation and ratio dispersion; preregistered label neither as modelled, set side). Round 98 (scripts98/REPORT98_LINE_START_88B.md, #371, preregistered): round 88's 'set side' rested on a carving artefact (dch/tch/sch as single units, y outside the prefix set). Corrected: line-start words carry a front unit s/d/t/y in about 40% of eligible lines, stem-dependently (P z +28.5 EVAL); a free unit added to any word is still not supported (S z +47.3); spelling rule versus selected set: 'neither as modelled' on EVAL with s/d/t/y (stem selection set-like, ratio dispersion spelling-like), 'selected set' on the full corpus and in Currier B, Currier A no power. A positional marker survives as a stem-dependent front unit; whether it is a rule on any word or a selected vocabulary is open. Rounds 127 and 158: a pure line-start spelling rule is falsified; the line-start effect is a selected-set hybrid, and line-1 {p,f} is a paragraph-start rule with a page-top excess."

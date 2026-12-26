@@ -1,0 +1,430 @@
+{
+ "n_labelled": 320,
+ "n_glyph": 56,
+ "n_not_glyph": 238,
+ "n_unclear": 26,
+ "ink_accuracy": 0.518,
+ "ink_ci": [
+  0.39,
+  0.643
+ ],
+ "zl_accuracy": 0.607,
+ "zl_ci": [
+  0.476,
+  0.724
+ ],
+ "rf1b_accuracy": 0.607,
+ "v101_accuracy": 0.589,
+ "not_glyph_by_src": {
+  "match": 168,
+  "ink": 33,
+  "reader": 37
+ },
+ "by": {
+  "conf=0.5-0.9": {
+   "acc": 0.312,
+   "n": 16,
+   "ci": [
+    0.142,
+    0.556
+   ]
+  },
+  "conf=<0.5": {
+   "acc": 0.5,
+   "n": 4,
+   "ci": [
+    0.15,
+    0.85
+   ]
+  },
+  "conf=>=0.9": {
+   "acc": 0.611,
+   "n": 36,
+   "ci": [
+    0.449,
+    0.752
+   ]
+  },
+  "flag=disagrees-all": {
+   "acc": 0.133,
+   "n": 15,
+   "ci": [
+    0.037,
+    0.379
+   ]
+  },
+  "flag=disagrees-all,missed": {
+   "acc": 0.0,
+   "n": 1,
+   "ci": [
+    0.0,
+    0.793
+   ]
+  },
+  "flag=none": {
+   "acc": 0.675,
+   "n": 40,
+   "ci": [
+    0.52,
+    0.799
+   ]
+  },
+  "hand=1": {
+   "acc": 0.571,
+   "n": 7,
+   "ci": [
+    0.25,
+    0.842
+   ]
+  },
+  "hand=2": {
+   "acc": 0.455,
+   "n": 11,
+   "ci": [
+    0.213,
+    0.72
+   ]
+  },
+  "hand=3": {
+   "acc": 0.455,
+   "n": 11,
+   "ci": [
+    0.213,
+    0.72
+   ]
+  },
+  "hand=4": {
+   "acc": 0.778,
+   "n": 9,
+   "ci": [
+    0.453,
+    0.937
+   ]
+  },
+  "hand=5": {
+   "acc": 0.5,
+   "n": 10,
+   "ci": [
+    0.237,
+    0.763
+   ]
+  },
+  "hand=None": {
+   "acc": 0.375,
+   "n": 8,
+   "ci": [
+    0.137,
+    0.694
+   ]
+  },
+  "src=ink": {
+   "acc": 0.0,
+   "n": 1,
+   "ci": [
+    0.0,
+    0.793
+   ]
+  },
+  "src=match": {
+   "acc": 0.537,
+   "n": 54,
+   "ci": [
+    0.406,
+    0.663
+   ]
+  },
+  "src=reader": {
+   "acc": 0.0,
+   "n": 1,
+   "ci": [
+    0.0,
+    0.793
+   ]
+  }
+ },
+ "calibration": [
+  {
+   "bin": "0.2-0.3",
+   "n": 2,
+   "mean_conf": 0.282,
+   "acc": 0.5
+  },
+  {
+   "bin": "0.3-0.4",
+   "n": 1,
+   "mean_conf": 0.321,
+   "acc": 1.0
+  },
+  {
+   "bin": "0.4-0.5",
+   "n": 1,
+   "mean_conf": 0.405,
+   "acc": 0.0
+  },
+  {
+   "bin": "0.5-0.6",
+   "n": 8,
+   "mean_conf": 0.567,
+   "acc": 0.25
+  },
+  {
+   "bin": "0.6-0.7",
+   "n": 4,
+   "mean_conf": 0.615,
+   "acc": 0.5
+  },
+  {
+   "bin": "0.7-0.8",
+   "n": 3,
+   "mean_conf": 0.762,
+   "acc": 0.333
+  },
+  {
+   "bin": "0.8-0.9",
+   "n": 1,
+   "mean_conf": 0.881,
+   "acc": 0.0
+  },
+  {
+   "bin": "0.9-1.0",
+   "n": 36,
+   "mean_conf": 0.995,
+   "acc": 0.611
+  }
+ ],
+ "top_confusions": [
+  [
+   "eye a / ink o",
+   3
+  ],
+  [
+   "eye o / ink a",
+   3
+  ],
+  [
+   "eye s / ink r",
+   2
+  ],
+  [
+   "eye d / ink r",
+   2
+  ],
+  [
+   "eye e / ink d",
+   1
+  ],
+  [
+   "eye d / ink l",
+   1
+  ],
+  [
+   "eye r / ink s",
+   1
+  ],
+  [
+   "eye l / ink k",
+   1
+  ],
+  [
+   "eye n / ink i",
+   1
+  ],
+  [
+   "eye a / ink e",
+   1
+  ],
+  [
+   "eye o / ink r",
+   1
+  ],
+  [
+   "eye y / ink sh",
+   1
+  ],
+  [
+   "eye y / ink a",
+   1
+  ],
+  [
+   "eye a / ink ch",
+   1
+  ],
+  [
+   "eye d / ink a",
+   1
+  ]
+ ],
+ "pass2": {
+  "n": 100,
+  "kappa": 0.107,
+  "agree": 0.58
+ },
+ "weighted": {
+  "note": "design-weighted book-wide estimates (stratum population / sampled count)",
+  "share_box_holds_one_glyph": 0.331,
+  "share_not_one_glyph": 0.555,
+  "share_unclear": 0.114,
+  "ink_accuracy_given_one_glyph": 0.627,
+  "zl_accuracy_given_one_glyph": 0.635,
+  "ink_right_glyph_in_right_place": 0.208
+ },
+ "strata_population": {
+  "1|0|False": 2890,
+  "1|0|True": 350,
+  "1|1|False": 8133,
+  "1|1|True": 1913,
+  "1|2|False": 19726,
+  "1|2|True": 678,
+  "2|0|False": 3628,
+  "2|0|True": 294,
+  "2|1|False": 9031,
+  "2|1|True": 2170,
+  "2|2|False": 24391,
+  "2|2|True": 796,
+  "3|0|False": 5391,
+  "3|0|True": 190,
+  "3|1|False": 11686,
+  "3|1|True": 3177,
+  "3|2|False": 31345,
+  "3|2|True": 1405,
+  "4|0|False": 19,
+  "4|1|False": 37,
+  "4|1|True": 7,
+  "4|2|False": 77,
+  "4|2|True": 9,
+  "5|0|False": 443,
+  "5|0|True": 18,
+  "5|1|False": 1138,
+  "5|1|True": 218,
+  "5|2|False": 2273,
+  "5|2|True": 91,
+  "None|0|False": 74,
+  "None|1|False": 486,
+  "None|1|True": 66,
+  "None|2|False": 1583,
+  "None|2|True": 33
+ },
+ "strata_sampled": {
+  "1|0|False": 11,
+  "1|0|True": 9,
+  "1|1|False": 11,
+  "1|1|True": 9,
+  "1|2|False": 11,
+  "1|2|True": 9,
+  "2|0|False": 10,
+  "2|0|True": 9,
+  "2|1|False": 12,
+  "2|1|True": 9,
+  "2|2|False": 9,
+  "2|2|True": 9,
+  "3|0|False": 9,
+  "3|0|True": 9,
+  "3|1|False": 9,
+  "3|1|True": 9,
+  "3|2|False": 12,
+  "3|2|True": 10,
+  "4|0|False": 9,
+  "4|1|False": 9,
+  "4|1|True": 7,
+  "4|2|False": 9,
+  "4|2|True": 9,
+  "5|0|False": 9,
+  "5|0|True": 9,
+  "5|1|False": 10,
+  "5|1|True": 9,
+  "5|2|False": 10,
+  "5|2|True": 9,
+  "None|0|False": 9,
+  "None|1|False": 9,
+  "None|1|True": 9,
+  "None|2|False": 9,
+  "None|2|True": 9
+ },
+ "spots": {
+  "a1-edge": {
+   "y": 3,
+   "n": 32,
+   "u": 0,
+   "judged": 35,
+   "precision": 0.086,
+   "ci": [
+    0.03,
+    0.224
+   ],
+   "precision_unclear_as_no": 0.086
+  },
+  "a1-edge-strong": {
+   "y": 11,
+   "n": 3,
+   "u": 1,
+   "judged": 14,
+   "precision": 0.786,
+   "ci": [
+    0.524,
+    0.924
+   ],
+   "precision_unclear_as_no": 0.733
+  },
+  "a1-excess": {
+   "y": 4,
+   "n": 12,
+   "u": 4,
+   "judged": 16,
+   "precision": 0.25,
+   "ci": [
+    0.102,
+    0.495
+   ],
+   "precision_unclear_as_no": 0.2
+  },
+  "a2": {
+   "y": 2,
+   "n": 27,
+   "u": 1,
+   "judged": 29,
+   "precision": 0.069,
+   "ci": [
+    0.019,
+    0.22
+   ],
+   "precision_unclear_as_no": 0.067
+  },
+  "all a1/a2": {
+   "y": 20,
+   "n": 74,
+   "u": 6,
+   "judged": 94,
+   "precision": 0.213,
+   "ci": [
+    0.142,
+    0.306
+   ],
+   "precision_unclear_as_no": 0.2
+  },
+  "r": {
+   "y": 11,
+   "n": 6,
+   "u": 3,
+   "judged": 17,
+   "precision": 0.647,
+   "ci": [
+    0.413,
+    0.827
+   ],
+   "precision_unclear_as_no": 0.55
+  },
+  "r (reverse)": {
+   "y": 11,
+   "n": 6,
+   "u": 3,
+   "judged": 17,
+   "precision": 0.647,
+   "ci": [
+    0.413,
+    0.827
+   ],
+   "precision_unclear_as_no": 0.55
+  }
+ },
+ "n_spots_labelled": 120
+}

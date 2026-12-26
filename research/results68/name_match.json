@@ -1,0 +1,315 @@
+{
+ "pool_pages": 105,
+ "inspected_pages": 125,
+ "tierA_pairs": [
+  [
+   "f25v",
+   "dragon"
+  ],
+  [
+   "f43v",
+   "snake"
+  ],
+  [
+   "f49r",
+   "snake"
+  ],
+  [
+   "f33r",
+   "human"
+  ],
+  [
+   "f2v",
+   "human"
+  ]
+ ],
+ "A1_strict": {
+  "K": 0,
+  "matched_pairs": [],
+  "per_pair_null_rate": {
+   "f25v": 0.0192,
+   "f43v": 0.0192,
+   "f49r": 0.0192,
+   "f33r": 0.0,
+   "f2v": 0.0
+  },
+  "null_mean": 0.0573,
+  "null_sd": 0.2368,
+  "z": -0.24,
+  "ratio": 0.0,
+  "p_mc": 1.0,
+  "p_exact": 0.9999999999999999,
+  "p_min_attainable_K5": 0.0,
+  "p_at_K2": 0.0010952435138825672
+ },
+ "A2_liberal": {
+  "K": 2,
+  "matched_pairs": [
+   "f43v",
+   "f33r"
+  ],
+  "per_pair_null_rate": {
+   "f25v": 0.0288,
+   "f43v": 0.0192,
+   "f49r": 0.0288,
+   "f33r": 0.0192,
+   "f2v": 0.0288
+  },
+  "null_mean": 0.1237,
+  "null_sd": 0.3471,
+  "z": 5.41,
+  "ratio": 16.2,
+  "p_mc": 0.0057199428005719945,
+  "p_exact": 0.005895993496460343,
+  "p_min_attainable_K5": 8.876812753001003e-09,
+  "p_at_K2": 0.005895993496460343
+ },
+ "A3_liberal_no_circular": {
+  "K": 0,
+  "matched_pairs": [],
+  "per_pair_null_rate": {
+   "f25v": 0.0288,
+   "f43v": 0.0192,
+   "f49r": 0.0288,
+   "f33r": 0.0192,
+   "f2v": 0.0288
+  },
+  "null_mean": 0.1237,
+  "null_sd": 0.3471,
+  "z": -0.36,
+  "ratio": 0.0,
+  "p_mc": 1.0,
+  "p_exact": 0.9999999999999998,
+  "p_min_attainable_K5": 8.876812753001003e-09,
+  "p_at_K2": 0.005895993496460343
+ },
+ "S1_with_Owner_f25v": {
+  "K": 3,
+  "matched_pairs": [
+   "f25v",
+   "f43v",
+   "f33r"
+  ],
+  "per_pair_null_rate": {
+   "f25v": 0.0288,
+   "f43v": 0.0192,
+   "f49r": 0.0288,
+   "f33r": 0.0192,
+   "f2v": 0.0288
+  },
+  "null_mean": 0.1237,
+  "null_sd": 0.3471,
+  "z": 8.29,
+  "ratio": 24.3,
+  "p_mc": 0.00018999810001899982,
+  "p_exact": 0.00014653250705137184,
+  "p_min_attainable_K5": 8.876812753001003e-09,
+  "p_at_K2": 0.005895993496460343
+ },
+ "S2_beast_collapse": {
+  "K": 3,
+  "matched_pairs": [
+   "f25v",
+   "f43v",
+   "f33r"
+  ],
+  "per_pair_null_rate": {
+   "f25v": 0.0288,
+   "f43v": 0.0192,
+   "f49r": 0.0288,
+   "f33r": 0.0192,
+   "f2v": 0.0288
+  },
+  "null_mean": 0.1237,
+  "null_sd": 0.3471,
+  "z": 8.29,
+  "ratio": 24.3,
+  "p_mc": 0.00018999810001899982,
+  "p_exact": 0.00014653250705137184,
+  "p_min_attainable_K5": 8.876812753001003e-09,
+  "p_at_K2": 0.005895993496460343
+ },
+ "pool_matches_liberal": {
+  "dragon": [
+   "f43v",
+   "f46r",
+   "f6r"
+  ],
+  "snake": [
+   "f43v",
+   "f46r",
+   "f6r"
+  ],
+  "human": [
+   "f33r",
+   "f37v",
+   "f51r"
+  ]
+ },
+ "pool_matches_strict": {
+  "dragon": [
+   "f46r",
+   "f6r"
+  ],
+  "snake": [
+   "f46r",
+   "f6r"
+  ],
+  "human": []
+ },
+ "own_page_ids": {
+  "f25v": [
+   [
+    "pr0127",
+    "voynich.nu plant tables ('ELV'",
+    "'ELV' column: plantago; 'ThP' column: leontopodium, edelweiss, platago"
+   ]
+  ],
+  "f43v": [
+   [
+    "pr0062",
+    "R. Zandbergen (voynich.nu)",
+    "Right-hand plant 'could perhaps be a lunaria' (site author, comparing to the Wellcome MS)."
+   ],
+   [
+    "pr0163",
+    "voynich.nu plant tables ('ELV'",
+    "'ELV' column: polygonum; 'ThP' column: polygonum? bistorta?"
+   ]
+  ],
+  "f49r": [
+   [
+    "pr0173",
+    "voynich.nu plant tables ('ELV'",
+    "'ELV' column: convolvulus?; 'ThP' column: tamus communis (Holm), Scammonia"
+   ]
+  ],
+  "f33r": [
+   [
+    "pr0142",
+    "voynich.nu plant tables ('ELV'",
+    "'ELV' column: mandragora?"
+   ]
+  ],
+  "f2v": [
+   [
+    "pr0135",
+    "voynich.nu plant tables ('ELV'",
+    "'ELV' column: colosia?, villarsia, limnanthemum; 'ThP' column: coliocasia, Egyptian lotus;"
+   ]
+  ]
+ },
+ "B_control": {
+  "liberal": {
+   "voynich": "2/5",
+   "control": "2/6",
+   "fisher_p": 1.0,
+   "control_items": [
+    [
+     "Vienna 93 Mandragora",
+     "human",
+     true
+    ],
+    [
+     "Vienna 93 Mandragora",
+     "dog",
+     false
+    ],
+    [
+     "Kassel Mandragora",
+     "human",
+     true
+    ],
+    [
+     "Kassel Mandragora",
+     "dog",
+     false
+    ],
+    [
+     "Kassel millefolium",
+     "snake",
+     false
+    ],
+    [
+     "1484 print Plantago",
+     "scorpion",
+     false
+    ]
+   ]
+  },
+  "strict": {
+   "voynich": "0/5",
+   "control": "0/6",
+   "fisher_p": 1.0,
+   "control_items": [
+    [
+     "Vienna 93 Mandragora",
+     "human",
+     false
+    ],
+    [
+     "Vienna 93 Mandragora",
+     "dog",
+     false
+    ],
+    [
+     "Kassel Mandragora",
+     "human",
+     false
+    ],
+    [
+     "Kassel Mandragora",
+     "dog",
+     false
+    ],
+    [
+     "Kassel millefolium",
+     "snake",
+     false
+    ],
+    [
+     "1484 print Plantago",
+     "scorpion",
+     false
+    ]
+   ]
+  },
+  "reverse_liberal": {
+   "voynich": "2/6",
+   "voynich_pages": [
+    "f33r",
+    "f37v",
+    "f43v",
+    "f46r",
+    "f51r",
+    "f6r"
+   ],
+   "control": "2/4",
+   "fisher_p": 1.0
+  },
+  "animal_page_rate": {
+   "voynich": "5/125",
+   "control": "4/17"
+  }
+ },
+ "holm": {
+  "raw": {
+   "A1": 0.9999999999999999,
+   "A2": 0.005895993496460343,
+   "A3": 0.9999999999999998,
+   "B": 1.0
+  },
+  "adjusted": {
+   "A2": 0.02358397398584137,
+   "A3": 1,
+   "A1": 1,
+   "B": 1
+  }
+ },
+ "sources_hash": {
+  "data26/prior_research_by_page.json": "426fb035d95a397d",
+  "data68/lexicon68.json": "39875d6f79e6fc66",
+  "data68/inventory68.json": "39d30d8b18ed055c",
+  "data68/control_psa68.json": "346c237ddeb2e19c"
+ }
+}

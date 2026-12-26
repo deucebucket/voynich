@@ -1,0 +1,33 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "ludling-per-word-transform"
+title: "Pig-Latin-style ludling: a per-word transform (free-variation suffix, infix, word splitting) applied over made-up symbols"
+family: "cipher"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #32 (from REPORT6.md)"
+issues: [32, 36]
+predictions:
+  - "Some member of a ludling grid (one-glyph or conditional suffix, 2-3 free variants, syllable infix, word splitting) fits word length, final-glyph share, H2 and next-word conditional entropy lift jointly"
+simulator: null
+positive_controls:
+  - "Planned: joint fit must find a planted ludling and report the nearest miss"
+nulls:
+  - "Planned: 30+ own-shuffle seeds, lift ratios"
+gates:
+  G1:
+    status: "stated"
+    evidence: "#32 'What to do': joint fit on lift ratios, nearest miss reported."
+  G2:
+    status: "blind"
+    evidence: "audit/AUDIT_ROUNDS_4-6.md, Round 6: the metric saturates (median hits the 1.000 ceiling); free-variation suffixes reach 0.957-1.000, bracketing Voynich's 0.972; the four tested transforms were near-bijective, so their flat result was a tautology; no positive control."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #32."
+  G4:
+    status: "untested"
+    evidence: "Round 6's general 'any per-word transform' kill is withdrawn; the nearest-miss grid has not been run."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #32."
+verdict: "Round 6's general kill is false (it holds only for deterministic, injective, boundary-preserving transforms). Ludling as a family is untested until the joint-fit grid is run (#32, #36)."

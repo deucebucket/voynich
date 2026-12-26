@@ -1,0 +1,43 @@
+{
+ "id": "tironian",
+ "name": "Tironian notes (Roman shorthand)",
+ "region": "Roman Empire; Carolingian and later monasteries",
+ "system_date": {
+  "text": "traditionally Tiro, 1st c. BCE; Carolingian Tironian psalters and dictionaries 8th-11th c.; the et sign persists to the 15th c.",
+  "start": -63,
+  "end": 1500
+ },
+ "caveat": "Only the one Unicode-encoded sign (et) is included. The ~4,000 notes of the Tironian dictionaries exist only as manuscript images; none vectorised here (see README: skipped).",
+ "items": [
+  {
+   "id": "tironian.et",
+   "name": "Tironian sign et",
+   "meaning": "et (and)",
+   "date": {
+    "text": "1st c. BCE origin; common in Insular and medieval MSS to 15th c.",
+    "start": -63,
+    "end": 1500
+   },
+   "pre1450": "yes",
+   "region": "Roman Empire / medieval Europe",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tironian_notes",
+    "https://www.unicode.org/charts/PDF/U2000.pdf",
+    "https://en.wikipedia.org/wiki/Tironian_et"
+   ],
+   "licence": "SIL OFL 1.1 (Junicode 2.100, Peter S. Baker)",
+   "glyph_source": "font Junicode-Regular.ttf, U+204A",
+   "svg": "tironian/svg/et.svg",
+   "png": "tironian/png/et.png",
+   "note": ""
+  }
+ ],
+ "n_signs": 1,
+ "pre1450_counts": {
+  "yes": 1,
+  "likely": 0,
+  "partly": 0,
+  "unverified": 0,
+  "no": 0
+ }
+}

@@ -1,0 +1,38 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "merchant-marks-astrological-composite-signs"
+title: "Glyphs are parts of larger signs, as in merchants' marks and astrological or planetary signs (symbology toolkit: compose, then substitute meanings that must predict context)"
+family: "concept-notation"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issues #181, #183"
+  - "docs/history/people/richard-hatter.md"
+  - "results26/f57v_symbols/README.md"
+  - "results35/README.md"
+issues: [181, 183]
+predictions:
+  - "Rare Voynich glyphs decompose into the same primitives as merchant, planetary or zodiac signs, with the same attachment grammar, more than random assemblies"
+  - "A candidate meaning for a glyph makes context predictions that can fail (an astronomical glyph concentrates on astronomical pages; a weight sign sits in recipe slots), against shuffled-assignment nulls on held-out pages"
+  - "Zodiac shape plus ruling-planet pairs co-occur in pre-1450 merchant marks more than chance (the project owner's h4o)"
+simulator: null
+positive_controls:
+  - "Planned: composite-sign systems (Cistercian numerals, Hangul jamo) rendered as words"
+nulls:
+  - "Planned: random-letter and shuffled-assignment nulls"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts41/, scripts45/, scripts57/ preregistrations."
+  G2:
+    status: "partial"
+    evidence: "Round 41 (scripts41/REPORT41_MARK_PARTS.md): the flag+orb coupling test has power 0.20 (half of flag marks given an orb); the preregistered positive control, a coupling planted in 30% of marks, was not detected and was replaced post hoc. Round 45 (scripts45/REPORT45_SCRIPT_SHAPES.md): the set-level test cannot detect a related alphabet (0 of 35 null scripts reach p < 0.05). Round 57B: negative control fails (2 of 10 random-letter queries at p < 0.003). Review #298: blind for the coupling and for family-level script resemblance. Round 144 (scripts144/REPORT144_COMPOSITE_SIGNS.md, #181) controls pass (PC-LIN-CLASS AUC 1.000; PC-POS-COMP-SYN gain +0.442, z +59.6; NC-ARBITRARY gain -0.014), as do Round 137 (scripts137/REPORT137_LABELS_AND_F1R_MARKS.md, 4 of 4) and Round 146 (scripts146/REPORT146_F116V_GOTHIC_NEUMES.md, 4 of 4). The Round 41 and 45 coupling tests above remain blind."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "partial"
+    evidence: "Not run. Round 144: Arm 1 HYBRID_SLOT_GRAMMAR_NOT_SINGLE_BLOCK (internal order in the composite-block regime, order_dag 0.861/0.867 vs alphabets 0.687 +- 0.028, but 6,336 vocabulary types vs 1,153 +- 616 and repeat rate 0.721/0.776 vs 0.186); Arm 2 POSITIONAL_COMPOSITIONAL_CONTEXT ((piece, slot) gain +0.228, z +34.06); Arm 3 HUDD_ZODIAC_RULER_NULL. Round 137 Arm 2: f1r red V-marks are a generic simple-V family, not Hudd/Rziha specific. Round 166 (scripts166/REPORT166_PROPOSAL_Y_CIPHER_GLYPH_SHAPES.md): core glyph shapes vs Lavinde 1379 and Petrus 1363/64 cipher signs INSTRUMENT_BLIND under the prereg, GEOMETRIC_COINCIDENCE under Addendum A."
+  G5:
+    status: "untested"
+    evidence: "Not run."
+verdict: "Untested. Data only so far: 488 Bristol merchant marks (Hudd 1911, data31), 295 signs from seven symbol systems (data32), 58 numeral systems (data27), a research note on Richard Hatter (docs/history/people/richard-hatter.md), and a round 35 same-shape audit of the rare codes. Descriptive: no rare f57v ring symbol fits a combination of ring members better than common letters do. No Voynich glyph is matched to or given any meaning from these systems. Rounds 41, 45, 56, 57, 60 entered (Independent review #298 (review/REVIEW_37_68.md)). 41 (sound with caveats; README overstated): no coupling seen, test underpowered (power 0.20), not 'not a coupling'. 45 (sound with caveats): 'no match' follows, 'farther' does not; every shape comes from 90 pages, 66 herbal A hand 1. 56: data catalogue (1,058 entries, 475 tagged), not a measurement; part tags are hypothesis-aware. 57 (sound with caveats; sub-test B overstated): family tests careful; sub-test B negative control fails, so 'weak support' for curled crossbars vs lig_ch is not specific. 60 (sound with caveats): T1, T2, T4 uninformative; only T3 under the same-page null is a real null. Blind, not rejected. Rounds 137, 144 and 166: Voynich words are not single composite blocks (hybrid slot grammar), positional composition carries context, and no pre-1450 merchant-mark, zodiac-ruler or cipher-sign match is shown. No glyph is given a meaning."

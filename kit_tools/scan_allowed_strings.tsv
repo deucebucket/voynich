@@ -1,0 +1,77 @@
+# Reviewed exact strings that a hard rule of scan_private.py may match. Columns: rule, match (exact|url), string (compared lower-case), scope (comma globs, !negation, *), reason.
+email	exact	noreply@anthropic.com	*	public commit-trailer address of the AI co-author, quoted in docs and commit text
+email	exact	noreply@users.noreply.github.com	*	neutral commit identity of the kit
+email	exact	business@pglaf.org	research/data/*.txt,research/data67/raw/*	Project Gutenberg licence boilerplate inside public-domain e-texts
+email	exact	gbnewby@pglaf.org	research/data/*.txt,research/data67/raw/*	Project Gutenberg licence boilerplate inside public-domain e-texts
+account-handle	url	github.com/deucebucket/voynich	*	public repository URL of this kit
+private-link	url	github.com/deucebucket/voynich	!research/*	links into this public repository from kit-only files (research/ links point at the private tracker and are reported)
+private-link	url	docs.google.com/spreadsheets/d/1achzz8mbuoxb9prwtcv8unbqedjcclmnyaqzx3vn7te	*	the public evidence ledger sheet
+account-handle	exact	deucebucket/voynich-	kit_tools/test_scan_private.py	test vector for the scanner's own tests
+account-handle	exact	deucebucket/voynich/issues/12	kit_tools/test_scan_private.py	test vector for the scanner's own tests
+home-path	exact	c:\\users\\someone	kit_tools/test_scan_private.py	test vector for the scanner's own tests
+home-path	exact	~/notes	kit_tools/test_scan_private.py	test vector for the scanner's own tests
+host-name	exact	box.tail.ts.net	kit_tools/test_scan_private.py	test vector for the scanner's own tests
+private-ip	exact	10.1.2.3	kit_tools/test_scan_private.py	test vector for the scanner's own tests
+private-ip	exact	100.64.0.1	kit_tools/test_scan_private.py	test vector for the scanner's own tests
+private-ip	exact	172.16.0.1	kit_tools/test_scan_private.py	test vector for the scanner's own tests
+private-ip	exact	192.168.1.1	kit_tools/test_scan_private.py	test vector for the scanner's own tests
+secret-assign	exact	api_key = 'abcdefghijkl'	kit_tools/test_scan_private.py	test vector for the scanner's own tests
+email	exact	score_full@lm.json	research/results108/*,research/scripts108/*,kit_tools/alignment.tsv,kit_tools/research_export.tsv	a results file name (score_<variant>@lm.json), not an address
+email	exact	score_nomodel@lm.json	research/results108/*,research/scripts108/*,kit_tools/alignment.tsv,kit_tools/research_export.tsv	a results file name (score_<variant>@lm.json), not an address
+email	exact	score_v1map@lm.json	research/results108/*,research/scripts108/*,kit_tools/alignment.tsv,kit_tools/research_export.tsv	a results file name (score_<variant>@lm.json), not an address
+token	exact	bearer var/workshop-sync.token	research/scripts56/562_push_notes.py	names the token file of the local app API (no token value)
+host-name	exact	tailnet	kit_tools/scan_private.py,kit_tools/scrub.py	rule names/patterns in the scanner and scrubber
+host-name	exact	tailscale	kit_tools/scan_private.py,kit_tools/scrub.py	rule names/patterns in the scanner and scrubber
+home-path	exact	~/...	kit_tools/scan_private.py	pattern description in the scanner docstring
+private-link	exact	gdrive:	kit_tools/scan_private.py	rule pattern in the scanner
+private-link	exact	voynich.wiki	kit_tools/scan_private.py	rule pattern in the scanner
+account-handle	exact	.com/deucebucket/voynich	kit_tools/scrub.py	regex pattern or rule documentation in the privacy tooling
+account-handle	exact	.com/deucebucket/	kit_tools/scrub.py	regex pattern or rule documentation in the privacy tooling
+account-handle	exact	bdeucebucket/voynich	kit_tools/scrub.py	regex pattern or rule documentation in the privacy tooling
+account-handle	exact	deucebucket	kit_tools/scrub.py	regex pattern or rule documentation in the privacy tooling
+private-link	exact	gdrive	kit_tools/scan_private.py	regex pattern or rule documentation in the privacy tooling
+account-handle	exact	deucebucket/voynich-	kit_tools/scan_private.py	regex pattern or rule documentation in the privacy tooling
+account-handle	exact	.com/deucebucket/voynich/	kit_tools/scan_private.py	regex pattern or rule documentation in the privacy tooling
+account-handle	exact	.com/deucebucket/	kit_tools/scan_private.py	regex pattern or rule documentation in the privacy tooling
+account-handle	exact	deucebucket	kit_tools/scan_private.py	regex pattern or rule documentation in the privacy tooling
+account-handle	exact	github.com/deucebucket	kit_tools/scan_private.py	regex pattern or rule documentation in the privacy tooling
+home-path	exact	~/i1	research/results112/validation/sheets/S29.jpg	random bytes inside the JPEG entropy-coded scan data (offset 302606 of 530946; reviewed)
+home-path	exact	~/_	research/results39/overlays/f69r.jpg	random bytes inside the JPEG entropy-coded scan data (offset 17484; reviewed)
+home-path	exact	~/s	research/results64/overlay/f72v1.jpg	random bytes inside the JPEG entropy-coded scan data (offset 509553; reviewed)
+home-path	exact	~/x	research/results65/crops/gap_1-4_orth.jpg	random bytes inside the JPEG entropy-coded scan data (offset 435765; reviewed)
+email	exact	yt@l.tf	research/results65/crops/gap_6-8_diag.jpg	random bytes inside the JPEG entropy-coded scan data (offset 797665; reviewed)
+home-path	exact	~/xop	research/results96v2/v25/overlay_f54r_L10-12_v231_vs_v25.jpg	random bytes inside the JPEG entropy-coded scan data (offset 133302; reviewed)
+private-link	url	github.com/deucebucket/manuscript-workshop	README.md,docs/WORKSHOP.md,kit_tools/export_rules.json	public repository of the manuscript workshop (owner decision)
+account-handle	url	github.com/deucebucket/manuscript-workshop	README.md,docs/WORKSHOP.md,kit_tools/export_rules.json	public repository of the manuscript workshop (owner decision)
+account-handle	url	deucebucket/manuscript-workshop	README.md,docs/WORKSHOP.md,kit_tools/export_rules.json	public repository of the manuscript workshop (owner decision)
+session-path	exact	var-home-...	kit_tools/scan_private.py	rule pattern or documentation in the privacy tooling or export rules
+session-path	exact	scratchpad/	kit_tools/scan_private.py	rule pattern or documentation in the privacy tooling or export rules
+error-page	exact	client information	kit_tools/scan_private.py	rule pattern or documentation in the privacy tooling or export rules
+error-page	exact	too many requests	kit_tools/scan_private.py	rule pattern or documentation in the privacy tooling or export rules
+error-page	exact	sensitive client	kit_tools/scan_private.py	rule pattern or documentation in the privacy tooling or export rules
+account-handle	exact	bdeucebucket/	kit_tools/scrub.py	rule pattern or documentation in the privacy tooling or export rules
+session-path	exact	-home-someone-	kit_tools/test_scan_private.py	rule pattern or documentation in the privacy tooling or export rules
+error-page	exact	sensitive client	kit_tools/test_scan_private.py	rule pattern or documentation in the privacy tooling or export rules
+private-link	exact	gdrive	kit_tools/scrub.py	regex pattern in the scrubber
+session-path	exact	/0f3e9a2c-1b4d-4c8e-9a7f-5d6e2b1c3a90/	kit_tools/test_scan_private.py	invented test vector (random UUID) for the session-path rule
+session-path	exact	/dc0cd24c-20e3-4f22-9503-f74f8214ff5d/	research/data156/exemplars/manifest.csv	UUID inside a public Bodleian IIIF image URL of a cited exemplar
+error-page	exact	too many requests	research/scripts164/PREREG164_ADDENDUM_A.md	prereg addendum quoting the public mirror rate-limit message as the stated reason for a deviation
+email	exact	dair.okal.qokar.or.or@193.o.ar.odaiin.okeey.darchd.ol	research/results_fontqa/*/lines/lines.json	EVA transliteration line with an extended-glyph code (@NNN), not an address
+email	exact	sheos.aiin.c@178ar.choetey.okal.chy.ykar.ytchey.cheotam	research/results_fontqa/*/lines/lines.json	EVA transliteration line with an extended-glyph code (@NNN), not an address
+private-ip	exact	10.20.30.1	research/data_library/finding_aids/jordanus_hits.jsonl	picture numbering in a third-party manuscript catalogue entry, not a network address
+email	exact	sb@z.fn	research/results_fontqa/v6/lines/lines_VoynichWorkshop.jpg	random bytes inside the JPEG entropy-coded scan data (offset 3412792 of 3862870; reviewed)
+email	exact	v@rc.rx	research/results_fontqa/v6/lines/lines_VoynichWorkshop-Hand2.jpg	random bytes inside the JPEG entropy-coded scan data (offset 1345731 of 1665896; reviewed)
+home-path	exact	~/3	research/results_fontqa/fonts_v4/VoynichWorkshop-Hand3/VoynichWorkshop-Hand3.woff2	random bytes inside the WOFF2 Brotli-compressed font data (offset 26141 of 74764; reviewed)
+home-path	exact	~/5	research/results_fontqa/v5/lines/lines_VoynichWorkshop-Hand1.jpg	random bytes inside the JPEG entropy-coded scan data (offset 187127 of 1102847; reviewed)
+home-path	exact	~/5	research/results_fontqa/v5/lines/lines_VoynichWorkshop.jpg	random bytes inside the JPEG entropy-coded scan data (offset 187127 of 1812797; reviewed)
+home-path	exact	~/5	research/results_fontqa/v6/lines/lines_VoynichWorkshop-Hand1.jpg	random bytes inside the JPEG entropy-coded scan data (offset 187127 of 1778157; reviewed)
+home-path	exact	~/5	research/results_fontqa/v6/lines/lines_VoynichWorkshop.jpg	random bytes inside the JPEG entropy-coded scan data (offset 187127 of 3862870; reviewed)
+home-path	exact	~/_	research/results_fontqa/qa/after/sheets/VoynichWorkshop_02.jpg	random bytes inside the JPEG entropy-coded scan data (offset 547479 of 693083; reviewed)
+home-path	exact	~/l	research/results_fontqa/qa/before/sheets/VoynichBest_01.jpg	random bytes inside the JPEG entropy-coded scan data (offset 53916 of 773511; reviewed)
+home-path	exact	~/rh_	research/results_fontqa/qa/after/sheets/VoynichWorkshop-Hand2_04.jpg	random bytes inside the JPEG entropy-coded scan data (offset 141803 of 288846; reviewed)
+home-path	exact	~/rh_	research/results_fontqa/qa/after/sheets/VoynichWorkshop-Hand3_04.jpg	random bytes inside the JPEG entropy-coded scan data (offset 141808 of 288851; reviewed)
+home-path	exact	~/rh_	research/results_fontqa/qa/before/sheets/VoynichWorkshop-Hand2_04.jpg	random bytes inside the JPEG entropy-coded scan data (offset 141803 of 288846; reviewed)
+home-path	exact	~/rh_	research/results_fontqa/qa/before/sheets/VoynichWorkshop-Hand3_04.jpg	random bytes inside the JPEG entropy-coded scan data (offset 141808 of 288851; reviewed)
+home-path	exact	~/tuw	research/results_fontqa/qa/after/sheets/VoynichWorkshop_03.jpg	random bytes inside the JPEG entropy-coded scan data (offset 396358 of 625405; reviewed)
+home-path	exact	~/u	research/results_fontqa/qa/before/sheets/VoynichWorkshop-Hand3_11.jpg	random bytes inside the JPEG entropy-coded scan data (offset 304648 of 525617; reviewed)
+home-path	exact	~/zsg	research/results_fontqa/fonts_v5/VoynichWorkshop-Hand5/VoynichWorkshop-Hand5.woff2	random bytes inside the WOFF2 Brotli-compressed font data (offset 23594 of 46664; reviewed)

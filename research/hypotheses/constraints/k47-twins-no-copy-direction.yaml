@@ -1,0 +1,16 @@
+id: "k47-twins-no-copy-direction"
+code: "K47"
+title: "Twin pairs share qo/o 0.54 and ch/sh 0.25 with a positional asymmetry and no copy direction"
+strength: "consistent"
+kind: "finding"
+statement: "qo/o and ch/sh pair shares (0.54, 0.25) are produced by no mechanism unless calibrated to them. Twins have no copy direction and weak clustering (1.16, the same as identical repeats 1.17). Twin rate is lower at both line edges (z -8)."
+evidence:
+  - "scripts37/REPORT37_SIMULATORS.md"
+  - "scripts51/REPORT51_LINE_START_TWINS.md"
+  - "scripts54/REPORT54_WORD_SOURCE.md"
+  - "review/REVIEW_37_68.md"
+caveats:
+  - "Every 'Timm does not do X' result uses one generator implementation."
+  - "Speaks against self-citation with mutation as the sole mechanism; does not exclude copying combined with another."
+cells:
+  - {"c": "timm-schinner-generator", "r": "contradicts", "scope": "leg", "why": "Twins show no direction and cluster no more than identical repeats, against a copy-and-mutate generator. Scope leg: one implementation only."}

@@ -1,0 +1,213 @@
+{
+  "pilot_started": "2026-11-24 02:03:22",
+  "controls": {
+    "PC-ROW-LA": {
+      "n_seeds": 15,
+      "expected": "ROW_ACROSS",
+      "match_rate_comb": 0.0,
+      "match_rate_ed1": 0.0,
+      "verdicts_comb": {
+        "UNRELATED": 15
+      },
+      "verdicts_ed1": {
+        "UNRELATED": 15
+      },
+      "mean_comb_ratios": {
+        "SL": 0.9288,
+        "SS": 1.0856,
+        "CR": 1.0513
+      },
+      "mean_ed1_ratios": {
+        "SL": 0.8803,
+        "SS": 1.1291,
+        "CR": 0.9999
+      }
+    },
+    "PC-COL-LA": {
+      "n_seeds": 15,
+      "expected": "TWO_COLUMNS",
+      "match_rate_comb": 0.0,
+      "match_rate_ed1": 0.0,
+      "verdicts_comb": {
+        "UNRELATED": 15
+      },
+      "verdicts_ed1": {
+        "UNRELATED": 15
+      },
+      "mean_comb_ratios": {
+        "SL": 0.9257,
+        "SS": 0.8876,
+        "CR": 1.0523
+      },
+      "mean_ed1_ratios": {
+        "SL": 0.9354,
+        "SS": 0.9006,
+        "CR": 1.006
+      }
+    },
+    "PC-ROW-IT": {
+      "n_seeds": 15,
+      "expected": "ROW_ACROSS",
+      "match_rate_comb": 0.0,
+      "match_rate_ed1": 0.0,
+      "verdicts_comb": {
+        "UNRELATED": 15
+      },
+      "verdicts_ed1": {
+        "UNRELATED": 15
+      },
+      "mean_comb_ratios": {
+        "SL": 0.9799,
+        "SS": 0.998,
+        "CR": 0.9756
+      },
+      "mean_ed1_ratios": {
+        "SL": 1.0496,
+        "SS": 0.9646,
+        "CR": 0.986
+      }
+    },
+    "PC-COL-IT": {
+      "n_seeds": 15,
+      "expected": "TWO_COLUMNS",
+      "match_rate_comb": 0.0,
+      "match_rate_ed1": 0.0,
+      "verdicts_comb": {
+        "UNRELATED": 15
+      },
+      "verdicts_ed1": {
+        "UNRELATED": 15
+      },
+      "mean_comb_ratios": {
+        "SL": 1.0113,
+        "SS": 0.9441,
+        "CR": 1.0159
+      },
+      "mean_ed1_ratios": {
+        "SL": 0.9968,
+        "SS": 0.9711,
+        "CR": 1.0105
+      }
+    },
+    "PC-ROW-C11-119": {
+      "n_seeds": 20,
+      "expected": "ROW_ACROSS",
+      "match_rate_comb": 0.35,
+      "match_rate_ed1": 0.45,
+      "verdicts_comb": {
+        "BOTH_AMBIGUOUS": 5,
+        "ROW_ACROSS": 7,
+        "UNRELATED": 8
+      },
+      "verdicts_ed1": {
+        "BOTH_AMBIGUOUS": 5,
+        "ROW_ACROSS": 9,
+        "UNRELATED": 6
+      },
+      "mean_comb_ratios": {
+        "SL": 1.1902,
+        "SS": 1.0134,
+        "CR": 0.9773
+      },
+      "mean_ed1_ratios": {
+        "SL": 1.2318,
+        "SS": 1.0139,
+        "CR": 0.9745
+      }
+    },
+    "PC-COL-C11-119": {
+      "n_seeds": 20,
+      "expected": "TWO_COLUMNS",
+      "match_rate_comb": 0.35,
+      "match_rate_ed1": 0.45,
+      "verdicts_comb": {
+        "BOTH_AMBIGUOUS": 7,
+        "TWO_COLUMNS": 7,
+        "UNRELATED": 6
+      },
+      "verdicts_ed1": {
+        "BOTH_AMBIGUOUS": 8,
+        "TWO_COLUMNS": 9,
+        "UNRELATED": 3
+      },
+      "mean_comb_ratios": {
+        "SL": 0.9824,
+        "SS": 1.1884,
+        "CR": 1.0026
+      },
+      "mean_ed1_ratios": {
+        "SL": 0.9764,
+        "SS": 1.2365,
+        "CR": 1.0138
+      }
+    },
+    "PC-ROW-C11-STRONG": {
+      "n_seeds": 20,
+      "expected": "ROW_ACROSS",
+      "match_rate_comb": 1.0,
+      "match_rate_ed1": 1.0,
+      "verdicts_comb": {
+        "ROW_ACROSS": 20
+      },
+      "verdicts_ed1": {
+        "ROW_ACROSS": 20
+      },
+      "mean_comb_ratios": {
+        "SL": 1.5683,
+        "SS": 1.0339,
+        "CR": 0.9644
+      },
+      "mean_ed1_ratios": {
+        "SL": 1.6442,
+        "SS": 1.0502,
+        "CR": 0.9551
+      }
+    },
+    "PC-COL-C11-STRONG": {
+      "n_seeds": 20,
+      "expected": "TWO_COLUMNS",
+      "match_rate_comb": 1.0,
+      "match_rate_ed1": 1.0,
+      "verdicts_comb": {
+        "TWO_COLUMNS": 20
+      },
+      "verdicts_ed1": {
+        "TWO_COLUMNS": 20
+      },
+      "mean_comb_ratios": {
+        "SL": 0.9905,
+        "SS": 1.5132,
+        "CR": 1.0262
+      },
+      "mean_ed1_ratios": {
+        "SL": 0.9765,
+        "SS": 1.5876,
+        "CR": 1.0199
+      }
+    },
+    "NC-SHUF-SEG": {
+      "n_seeds": 20,
+      "expected": "UNRELATED",
+      "match_rate_comb": 0.95,
+      "match_rate_ed1": 1.0,
+      "verdicts_comb": {
+        "UNRELATED": 19,
+        "BOTH_AMBIGUOUS": 1
+      },
+      "verdicts_ed1": {
+        "UNRELATED": 20
+      },
+      "mean_comb_ratios": {
+        "SL": 0.9629,
+        "SS": 1.0084,
+        "CR": 1.004
+      },
+      "mean_ed1_ratios": {
+        "SL": 0.9615,
+        "SS": 1.0113,
+        "CR": 1.0237
+      }
+    }
+  },
+  "elapsed_sec": 16.97
+}

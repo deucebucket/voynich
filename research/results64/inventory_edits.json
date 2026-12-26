@@ -1,0 +1,14 @@
+{
+ "note": "Inventory edits after the by-eye inventory (data64/inventory_<panel>.json, three agent sessions, briefs in data64/INVENTORY_BRIEF.md). Applied by scripts64/640_inventory.py before any attribute tag was made.",
+ "ring_relabel": {
+  "rule": "f73r, f73v: figures labelled 'outer' whose body lies beyond 1000 px from the wheel centre (the 4 figures standing outside the outer text circle at the top) stay 'outer'; the other 16 'outer' figures become 'middle'. This matches f72r2, where the same top group was recorded as its own band, and the ZL label groups 4/16/10.",
+  "panels": [
+   "f73r",
+   "f73v"
+  ],
+  "radius_px": 1000
+ },
+ "inferred_figures": "kept: f72v3 two outer + four faint inner, f72v1 one inner under the hole (flagged in the inventory notes; their tags will mostly be 'unclear')",
+ "added": [],
+ "removed": []
+}

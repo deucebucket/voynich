@@ -1,0 +1,34 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "plant-count-as-read-key"
+title: "The plant part count of a page sets the read order: a count-keyed reading (start at word n and wrap, step by n) makes the text more language-like"
+family: "cipher"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #143"
+  - "scripts21/REPORT21_PLANT_KEY_READ_ORDER.md"
+issues: [143]
+predictions:
+  - "Reading each herbal page with a plant-count-keyed order (3 counts x 9 ways of using the count) lowers next-word conditional entropy beyond what the same procedure gives with another page's count"
+simulator: null
+positive_controls:
+  - "A planted plant-key scramble of Latin is recovered (recovered lift 0.152 against unscrambled 0.152, z 13.0, permuted-count p 0.005) (results21/testB_controls.json)"
+nulls:
+  - "Same procedure with counts permuted across pages; max-statistic over the key family"
+gates:
+  G1:
+    status: "stated"
+    evidence: "results21/criteria.json and amendments written before any Voynich number (scripts21/REPORT21_PLANT_KEY_READ_ORDER.md)."
+  G2:
+    status: "detectable"
+    evidence: "scripts21/REPORT21_PLANT_KEY_READ_ORDER.md Test B controls: planted plant-key scramble recovered (permuted-count p 0.005); negative controls keep the original order. The automatic counts used as keys are unreliable (the counter fails validation)."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "rejected"
+    evidence: "scripts21/REPORT21_PLANT_KEY_READ_ORDER.md 'Plant-count keys': 119 pages, automatic counts: best key 'start at word (total count) and wrap' lift 0.068 against 0.056 for the written order, same procedure with permuted counts 0.066 +- 0.002 (p 0.30); 37 hand-counted pages: 0.048 against 0.036, permuted 0.046 +- 0.003 (p 0.28). The own count does no better than another page's count. Round 122 (scripts122/REPORT122_OPENER_CAPACITY.md): ridge on opener shapes is NULL on all 4 Round-59 plant counts (p_holm 1.0)."
+  G5:
+    status: "untested"
+    evidence: "Not run."
+verdict: "No plant-count reading key beats the written order beyond what another page's count gives (p 0.30 with automatic counts, 0.28 with hand counts). The automatic counts are unreliable, so the 119-page keys are noisy; a key built from the project owner's own part definitions on all herbal pages is untested. Round 59: count-keyed reading orders (every k-th line or word): none wins (best Holm 0.51), none beats a constant k. Review #298 grade sound with caveats."

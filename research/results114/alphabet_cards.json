@@ -1,0 +1,107 @@
+{
+ "eva": {
+  "name": "EVA (Landini-Zandbergen), as written in ZL3b",
+  "who": "Gabriel Landini and René Zandbergen, with Jacques Guy (1990s); ZL transliteration version 3b, 2025.",
+  "thought": "EVA does not decide what a sign is: it writes the strokes it sees and leaves units to the analyst. The bench is c + h, the i-strokes are separate (in, iin, iiin are written as strings), gallows are single letters, rare shapes are @NNN; codes.",
+  "carving": "Strokes, not units. ch and sh are two letters each; benched gallows (cth, ckh, cph, cfh) are three. This font draws the bench as one shape because that is how the ink looks.",
+  "cite": [
+   "voynich.nu transliteration page (archived: ledger/sources/voynich_nu_transliterations/index.html), Table 3 (Basic EVA)",
+   "ZL3b-n.txt (IVTFF, 13/05/2025)"
+  ],
+  "layer": "alpha_eva",
+  "font_file": "results114/fonts/VoynichWorkshopAlphabet-eva.ttf",
+  "note": "Gabriel Landini and René Zandbergen, with Jacques Guy (1990s); ZL transliteration version 3b, 2025. What they thought: EVA does not decide what a sign is: it writes the strokes it sees and leaves units to the analyst. The bench is c + h, the i-strokes are separate (in, iin, iiin are written as strings), gallows are single letters, rare shapes are @NNN; codes. Carving: Strokes, not units. ch and sh are two letters each; benched gallows (cth, ckh, cph, cfh) are three. This font draws the bench as one shape because that is how the ink looks. Sources: voynich.nu transliteration page (archived: ledger/sources/voynich_nu_transliterations/index.html), Table 3 (Basic EVA); ZL3b-n.txt (IVTFF, 13/05/2025). Drawn with our font v3 outlines (Beinecke MS 408), never the researcher's font."
+ },
+ "takahashi": {
+  "name": "Takahashi (IT), EVA",
+  "who": "Takeshi Takahashi, the first essentially complete transliteration (1990s), from the Yale copyflo; the 1999 copy in the Landini-Stolfi interlinear file.",
+  "thought": "Same EVA letters; Takahashi used capitalised EVA for benched or pedestalled signs (Sh), converted to lower case in this copy. Differences from ZL are readings, not inventory.",
+  "carving": "EVA strokes. Inventory in this file: 21 letters (no @ codes).",
+  "cite": [
+   "voynich.nu transliteration page (archived: ledger/sources/voynich_nu_transliterations/index.html), section 'Takeshi Takahashi'",
+   "IT2a-n.txt (IVTFF 2a, 02/02/2023, modified 25/06/2025)"
+  ],
+  "layer": "alpha_takahashi",
+  "font_file": "results114/fonts/VoynichWorkshopAlphabet-takahashi.ttf",
+  "note": "Takeshi Takahashi, the first essentially complete transliteration (1990s), from the Yale copyflo; the 1999 copy in the Landini-Stolfi interlinear file. What they thought: Same EVA letters; Takahashi used capitalised EVA for benched or pedestalled signs (Sh), converted to lower case in this copy. Differences from ZL are readings, not inventory. Carving: EVA strokes. Inventory in this file: 21 letters (no @ codes). Sources: voynich.nu transliteration page (archived: ledger/sources/voynich_nu_transliterations/index.html), section 'Takeshi Takahashi'; IT2a-n.txt (IVTFF 2a, 02/02/2023, modified 25/06/2025). Drawn with our font v3 outlines (Beinecke MS 408), never the researcher's font."
+ },
+ "rf1b": {
+  "name": "Reference transliteration RF1b (extended EVA)",
+  "who": "René Zandbergen, reference file RF1b (with the STA definitions).",
+  "thought": "Extended EVA with rare-sign codes kept in place; a reference reading of every locus.",
+  "carving": "EVA strokes plus @NNN; rare signs (65 distinct codes in paragraph text).",
+  "cite": [
+   "RF1b-e.txt (IVTFF)",
+   "voynich.nu transliteration page (archived: ledger/sources/voynich_nu_transliterations/index.html)"
+  ],
+  "layer": "alpha_rf1b",
+  "font_file": "results114/fonts/VoynichWorkshopAlphabet-rf1b.ttf",
+  "note": "René Zandbergen, reference file RF1b (with the STA definitions). What they thought: Extended EVA with rare-sign codes kept in place; a reference reading of every locus. Carving: EVA strokes plus @NNN; rare signs (65 distinct codes in paragraph text). Sources: RF1b-e.txt (IVTFF); voynich.nu transliteration page (archived: ledger/sources/voynich_nu_transliterations/index.html). Drawn with our font v3 outlines (Beinecke MS 408), never the researcher's font."
+ },
+ "currier": {
+  "name": "Currier (with D'Imperio), 1976",
+  "who": "Prescott Currier, cryptanalyst; transliteration merged with Mary D'Imperio's (1976 seminar).",
+  "thought": "Currier saw two 'languages' (A and B) and several hands. His alphabet treats what he took to be single signs as one character: the benches (S = ch, Z = sh), the benched gallows (Q, X, W, Y), and every i-run with its final (N = in, M = iin, 3 = iiin, T = ir, U = iir, G = il, ...). He did not merge e-runs (ee = CC).",
+  "carving": "Merges i-strokes and benches into units. Table 1 conversion of ZL reproduces Currier's own file at 4.1% code errors (90.0% of aligned words identical). EVA iin -> M 1075; sh -> Z 1360, S 33. A bar under a glyph = one Currier sign covering several of our glyphs.",
+  "cite": [
+   "voynich.nu transliteration page (archived: ledger/sources/voynich_nu_transliterations/index.html), Table 1 (Currier column)",
+   "CD2a-n.txt (IVTFF 2a, 02/02/2023)",
+   "ledger/claims/currier-languages-hands.md"
+  ],
+  "layer": "alpha_currier",
+  "font_file": "results114/fonts/VoynichWorkshopAlphabet-currier.ttf",
+  "note": "Prescott Currier, cryptanalyst; transliteration merged with Mary D'Imperio's (1976 seminar). What they thought: Currier saw two 'languages' (A and B) and several hands. His alphabet treats what he took to be single signs as one character: the benches (S = ch, Z = sh), the benched gallows (Q, X, W, Y), and every i-run with its final (N = in, M = iin, 3 = iiin, T = ir, U = iir, G = il, ...). He did not merge e-runs (ee = CC). Carving: Merges i-strokes and benches into units. Table 1 conversion of ZL reproduces Currier's own file at 4.1% code errors (90.0% of aligned words identical). EVA iin -> M 1075; sh -> Z 1360, S 33. A bar under a glyph = one Currier sign covering several of our glyphs. Sources: voynich.nu transliteration page (archived: ledger/sources/voynich_nu_transliterations/index.html), Table 1 (Currier column); CD2a-n.txt (IVTFF 2a, 02/02/2023); ledger/claims/currier-languages-hands.md. Drawn with our font v3 outlines (Beinecke MS 408), never the researcher's font."
+ },
+ "fsg": {
+  "name": "First Study Group (Friedman), 1940s",
+  "who": "William Friedman's First Study Group; printout found by Jim Reeds, entered with Jacques Guy (Reeds 1995).",
+  "thought": "Friedman's group concentrated on paragraph text and thought the script might be a synthetic (philosophical) language. Their alphabet uses one sign for ch (T) and sh (S), and a separate sign Z for the pedestal under a gallows, so cth is written HZ: gallows plus pedestal, two signs.",
+  "carving": "Benched gallows split into gallows + pedestal; in = N, iin = M as units. Table 1 conversion of ZL reproduces the FSG file at 6.9% code errors. EVA iin -> M 2183; EVA in -> M 629, N 263, E 5.",
+  "cite": [
+   "voynich.nu transliteration page (archived: ledger/sources/voynich_nu_transliterations/index.html), Table 1 (FSG column)",
+   "FG2a-n.txt (Reeds, 18 June 1994; IVTFF 2a)",
+   "ledger/claims/friedman-synthetic-language.md"
+  ],
+  "layer": "alpha_fsg",
+  "font_file": "results114/fonts/VoynichWorkshopAlphabet-fsg.ttf",
+  "note": "William Friedman's First Study Group; printout found by Jim Reeds, entered with Jacques Guy (Reeds 1995). What they thought: Friedman's group concentrated on paragraph text and thought the script might be a synthetic (philosophical) language. Their alphabet uses one sign for ch (T) and sh (S), and a separate sign Z for the pedestal under a gallows, so cth is written HZ: gallows plus pedestal, two signs. Carving: Benched gallows split into gallows + pedestal; in = N, iin = M as units. Table 1 conversion of ZL reproduces the FSG file at 6.9% code errors. EVA iin -> M 2183; EVA in -> M 629, N 263, E 5. Sources: voynich.nu transliteration page (archived: ledger/sources/voynich_nu_transliterations/index.html), Table 1 (FSG column); FG2a-n.txt (Reeds, 18 June 1994; IVTFF 2a); ledger/claims/friedman-synthetic-language.md. Drawn with our font v3 outlines (Beinecke MS 408), never the researcher's font."
+ },
+ "bennett": {
+  "name": "Bennett, 1976",
+  "who": "William R. Bennett (Yale), Scientific and Engineering Problem-Solving with the Computer (1976), with Jonina Duker.",
+  "thought": "Bennett first reported the text's low second-order (conditional) entropy (ledger: bowern-lindemann-character-entropy). His alphabet writes the bench as two strokes (ch = CT, sh = ET, cth = CHT) and gives the left stroke of every bench the same letter as EVA e (C).",
+  "carving": "His own transcription is not available; this layer is ZL converted by voynich.nu Table 1's Bennett column (1945 of 38486 words have a letter his column lacks, shown as a box).",
+  "cite": [
+   "voynich.nu transliteration page (archived: ledger/sources/voynich_nu_transliterations/index.html), Table 1 (Bennett column)"
+  ],
+  "layer": "alpha_bennett",
+  "font_file": "results114/fonts/VoynichWorkshopAlphabet-bennett.ttf",
+  "note": "William R. Bennett (Yale), Scientific and Engineering Problem-Solving with the Computer (1976), with Jonina Duker. What they thought: Bennett first reported the text's low second-order (conditional) entropy (ledger: bowern-lindemann-character-entropy). His alphabet writes the bench as two strokes (ch = CT, sh = ET, cth = CHT) and gives the left stroke of every bench the same letter as EVA e (C). Carving: His own transcription is not available; this layer is ZL converted by voynich.nu Table 1's Bennett column (1945 of 38486 words have a letter his column lacks, shown as a box). Sources: voynich.nu transliteration page (archived: ledger/sources/voynich_nu_transliterations/index.html), Table 1 (Bennett column). Drawn with our font v3 outlines (Beinecke MS 408), never the researcher's font."
+ },
+ "v101": {
+  "name": "Voynich 101 (Glen Claston)",
+  "who": "Glen Claston (GC), complete transliteration in his v101 alphabet (late 1990s / 2000s).",
+  "thought": "Claston kept stroke combinations he took to be single signs as one character and distinguished variants that every earlier alphabet merged. Where EVA writes sh he writes 7 different codes (2 1839, 3 301, 5 206, % 70, + 65, ! 35, # 20, 1 8); ch is 1; ee is one code (C), eee another (d); in = n, iin = m, iiin = M, ir = z.",
+  "carving": "Finest split of shapes, coarsest of strokes: 75 codes with 5 or more aligned uses. Dots under a glyph mark a code he distinguishes from a more frequent code with the same EVA reading (drawn marks, not traced shapes). EVA d -> 8 5791, 7 1465, 6 57, & 14, o 6; EVA y -> 9 9692, ( 189, A 28, o 27, a 5.",
+  "cite": [
+   "voynich.nu transliteration page (archived: ledger/sources/voynich_nu_transliterations/index.html), Tables 6-7 (v101 basic and extended sets; v101a.jpg, v101b.jpg)",
+   "GC2a-n.txt (IVTFF 2a, modified 25/06/2025)"
+  ],
+  "layer": "alpha_v101",
+  "font_file": "results114/fonts/VoynichWorkshopAlphabet-v101.ttf",
+  "note": "Glen Claston (GC), complete transliteration in his v101 alphabet (late 1990s / 2000s). What they thought: Claston kept stroke combinations he took to be single signs as one character and distinguished variants that every earlier alphabet merged. Where EVA writes sh he writes 7 different codes (2 1839, 3 301, 5 206, % 70, + 65, ! 35, # 20, 1 8); ch is 1; ee is one code (C), eee another (d); in = n, iin = m, iiin = M, ir = z. Carving: Finest split of shapes, coarsest of strokes: 75 codes with 5 or more aligned uses. Dots under a glyph mark a code he distinguishes from a more frequent code with the same EVA reading (drawn marks, not traced shapes). EVA d -> 8 5791, 7 1465, 6 57, & 14, o 6; EVA y -> 9 9692, ( 189, A 28, o 27, a 5. Sources: voynich.nu transliteration page (archived: ledger/sources/voynich_nu_transliterations/index.html), Tables 6-7 (v101 basic and extended sets; v101a.jpg, v101b.jpg); GC2a-n.txt (IVTFF 2a, modified 25/06/2025). Drawn with our font v3 outlines (Beinecke MS 408), never the researcher's font."
+ },
+ "stolfi": {
+  "name": "Stolfi's word-grammar elements (our reading)",
+  "who": "Jorge Stolfi, 'A Grammar for Voynichese Words' (2000) and the crust-mantle-core model.",
+  "thought": "Stolfi did not make a transliteration alphabet: his grammar takes EVA letters and builds words in layers (crust q o a y d l r s, mantle benches and e-runs, core gallows). He read the structure as evidence of real content, compatible with a codebook, an invented language or a largely monosyllabic language.",
+  "carving": "Our approximation of his units, shown with a dot between elements: benches, benched gallows, e-runs (ee, eee) and i-runs with their final (in, iin, ir, il, im) are one element each. Not Stolfi's own file.",
+  "cite": [
+   "ledger/sources/stolfi_pages/word-grammar.html",
+   "ledger/claims/stolfi-word-grammar.md"
+  ],
+  "layer": "alpha_stolfi",
+  "font_file": "results114/fonts/VoynichWorkshopAlphabet-stolfi.ttf",
+  "note": "Jorge Stolfi, 'A Grammar for Voynichese Words' (2000) and the crust-mantle-core model. What they thought: Stolfi did not make a transliteration alphabet: his grammar takes EVA letters and builds words in layers (crust q o a y d l r s, mantle benches and e-runs, core gallows). He read the structure as evidence of real content, compatible with a codebook, an invented language or a largely monosyllabic language. Carving: Our approximation of his units, shown with a dot between elements: benches, benched gallows, e-runs (ee, eee) and i-runs with their final (in, iin, ir, il, im) are one element each. Not Stolfi's own file. Sources: ledger/sources/stolfi_pages/word-grammar.html; ledger/claims/stolfi-word-grammar.md. Drawn with our font v3 outlines (Beinecke MS 408), never the researcher's font."
+ }
+}

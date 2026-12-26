@@ -1,0 +1,279 @@
+{
+ "overall_ckh_per_1000": 24.636441402908467,
+ "by_section": {
+  "text_only": {
+   "ckh": 43,
+   "tokens": 2297,
+   "per_1000": 18.72006965607314
+  },
+  "herbal": {
+   "ckh": 303,
+   "tokens": 11550,
+   "per_1000": 26.233766233766232
+  },
+  "stars": {
+   "ckh": 216,
+   "tokens": 11643,
+   "per_1000": 18.551919608348364
+  },
+  "astronomical": {
+   "ckh": 5,
+   "tokens": 279,
+   "per_1000": 17.921146953405017
+  },
+  "cosmological": {
+   "ckh": 12,
+   "tokens": 703,
+   "per_1000": 17.069701280227594
+  },
+  "biological": {
+   "ckh": 178,
+   "tokens": 6259,
+   "per_1000": 28.43904777120946
+  },
+  "pharmaceutical": {
+   "ckh": 107,
+   "tokens": 2339,
+   "per_1000": 45.74604531851219
+  }
+ },
+ "ckh": {
+  "currierA": {
+   "pages": 114,
+   "pharma_pages": 16,
+   "tokens_pharma": 2339,
+   "tokens_other": 8997,
+   "count_pharma": 107,
+   "count_other": 215,
+   "rate_pharma": 45.74604531851219,
+   "rate_other": 23.89685450705791,
+   "ratio": 1.9143124173518797,
+   "D": 21.849190811454278,
+   "null_mean": 0.02730658055398971,
+   "null_sd": 7.296515955749614,
+   "z": 2.990726582829544,
+   "p": 0.0036996300369963003,
+   "n_perm": 10000
+  },
+  "hand1": {
+   "pages": 112,
+   "pharma_pages": 16,
+   "tokens_pharma": 2339,
+   "tokens_other": 8244,
+   "count_pharma": 107,
+   "count_other": 199,
+   "rate_pharma": 45.74604531851219,
+   "rate_other": 24.138767588549246,
+   "ratio": 1.895127626159872,
+   "D": 21.607277729962938,
+   "null_mean": -0.13922963781729086,
+   "null_sd": 7.5801944977585345,
+   "z": 2.8688587574119206,
+   "p": 0.0047995200479952005,
+   "n_perm": 10000
+  },
+  "pharma_vs_herbalA_hand1": {
+   "pages": 111,
+   "pharma_pages": 16,
+   "tokens_pharma": 2339,
+   "tokens_other": 8029,
+   "count_pharma": 107,
+   "count_other": 193,
+   "rate_pharma": 45.74604531851219,
+   "rate_other": 24.037862747540167,
+   "ratio": 1.9030828904784163,
+   "D": 21.708182570972024,
+   "null_mean": -0.11526087926304944,
+   "null_sd": 7.744293346975878,
+   "z": 2.8180032021587946,
+   "p": 0.0045995400459954,
+   "n_perm": 10000
+  }
+ },
+ "secondary_share_of_gallows_hand1": {
+  "pages": 112,
+  "pharma_pages": 16,
+  "tokens_pharma": 993,
+  "tokens_other": 3289,
+  "count_pharma": 107,
+  "count_other": 199,
+  "rate_pharma": 107.75427995971802,
+  "rate_other": 60.50471267862572,
+  "ratio": 1.7809237527010682,
+  "D": 47.249567281092304,
+  "null_mean": -0.49715226609591484,
+  "null_sd": 17.366701681706893,
+  "z": 2.749325716666276,
+  "p": 0.004999500049995001,
+  "n_perm": 10000,
+  "note": "rates are per 1,000 gallows-family units"
+ },
+ "secondary_no_par_first_lines": {
+  "currierA": {
+   "pages": 114,
+   "pharma_pages": 16,
+   "tokens_pharma": 1861,
+   "tokens_other": 7536,
+   "count_pharma": 86,
+   "count_other": 196,
+   "rate_pharma": 46.211714132187,
+   "rate_other": 26.008492569002122,
+   "ratio": 1.7767932535722513,
+   "D": 20.203221563184876,
+   "null_mean": 0.11271114074297957,
+   "null_sd": 8.27108736370829,
+   "z": 2.429004741334813,
+   "p": 0.015398460153984602,
+   "n_perm": 10000
+  },
+  "hand1": {
+   "pages": 112,
+   "pharma_pages": 16,
+   "tokens_pharma": 1861,
+   "tokens_other": 6846,
+   "count_pharma": 86,
+   "count_other": 183,
+   "rate_pharma": 46.211714132187,
+   "rate_other": 26.73093777388256,
+   "ratio": 1.7287726499942744,
+   "D": 19.48077635830444,
+   "null_mean": -0.14703885877074704,
+   "null_sd": 8.645171773456116,
+   "z": 2.2703788578660586,
+   "p": 0.016998300169983,
+   "n_perm": 10000
+  },
+  "pharma_vs_herbalA_hand1": {
+   "pages": 111,
+   "pharma_pages": 16,
+   "tokens_pharma": 1861,
+   "tokens_other": 6668,
+   "count_pharma": 86,
+   "count_other": 177,
+   "rate_pharma": 46.211714132187,
+   "rate_other": 26.544691061787642,
+   "ratio": 1.7409023154430672,
+   "D": 19.667023070399356,
+   "null_mean": -0.09699793090619728,
+   "null_sd": 8.792871646154756,
+   "z": 2.247732230908731,
+   "p": 0.017998200179982,
+   "n_perm": 10000
+  }
+ },
+ "secondary_labels_vs_text": {
+  "label_tokens": 250,
+  "label_ckh_per_1000": 12.0,
+  "text_ckh_per_1000": 45.74604531851219,
+  "label_ckh_count": 3
+ },
+ "comparator_cth": {
+  "currierA": {
+   "pages": 114,
+   "pharma_pages": 16,
+   "tokens_pharma": 2339,
+   "tokens_other": 8997,
+   "count_pharma": 59,
+   "count_other": 495,
+   "rate_pharma": 25.224454895254382,
+   "rate_other": 55.01833944648216,
+   "ratio": 0.4584735771567751,
+   "D": -29.79388455122778,
+   "null_mean": 0.33935286523373437,
+   "null_sd": 11.022106075588917,
+   "z": -2.733891073975305,
+   "p": 0.9989001099890011,
+   "n_perm": 10000
+  },
+  "hand1": {
+   "pages": 112,
+   "pharma_pages": 16,
+   "tokens_pharma": 2339,
+   "tokens_other": 8244,
+   "count_pharma": 59,
+   "count_other": 490,
+   "rate_pharma": 25.224454895254382,
+   "rate_other": 59.437166424065985,
+   "ratio": 0.4243885839928105,
+   "D": -34.21271152881161,
+   "null_mean": 0.0957828458055642,
+   "null_sd": 10.258394081703218,
+   "z": -3.344431311701069,
+   "p": 1.0,
+   "n_perm": 10000
+  },
+  "pharma_vs_herbalA_hand1": {
+   "pages": 111,
+   "pharma_pages": 16,
+   "tokens_pharma": 2339,
+   "tokens_other": 8029,
+   "count_pharma": 59,
+   "count_other": 472,
+   "rate_pharma": 25.224454895254382,
+   "rate_other": 58.786897496574916,
+   "ratio": 0.42908294142796066,
+   "D": -33.562442601320534,
+   "null_mean": 0.17664027082980968,
+   "null_sd": 10.212833940236358,
+   "z": -3.3035965403516108,
+   "p": 0.9998000199980002,
+   "n_perm": 10000
+  }
+ },
+ "comparator_matched_unit": {
+  "unit": "tch",
+  "overall_per_1000": 26.290276589677788,
+  "currierA": {
+   "pages": 114,
+   "pharma_pages": 16,
+   "tokens_pharma": 2339,
+   "tokens_other": 8997,
+   "count_pharma": 15,
+   "count_other": 472,
+   "rate_pharma": 6.412997007268063,
+   "rate_other": 52.461931755029454,
+   "ratio": 0.12224096202201433,
+   "D": -46.048934747761386,
+   "null_mean": 0.6868211119679707,
+   "null_sd": 10.33476051368551,
+   "z": -4.522190504350911,
+   "p": 1.0,
+   "n_perm": 10000
+  },
+  "hand1": {
+   "pages": 112,
+   "pharma_pages": 16,
+   "tokens_pharma": 2339,
+   "tokens_other": 8244,
+   "count_pharma": 15,
+   "count_other": 462,
+   "rate_pharma": 6.412997007268063,
+   "rate_other": 56.040756914119356,
+   "ratio": 0.11443451802579636,
+   "D": -49.627759906851296,
+   "null_mean": 0.5850641499998733,
+   "null_sd": 10.245113292414109,
+   "z": -4.901148735371306,
+   "p": 1.0,
+   "n_perm": 10000
+  },
+  "pharma_vs_herbalA_hand1": {
+   "pages": 111,
+   "pharma_pages": 16,
+   "tokens_pharma": 2339,
+   "tokens_other": 8029,
+   "count_pharma": 15,
+   "count_other": 460,
+   "rate_pharma": 6.412997007268063,
+   "rate_other": 57.29231535683149,
+   "ratio": 0.11193468037251147,
+   "D": -50.87931834956342,
+   "null_mean": 0.5931993750357116,
+   "null_sd": 10.193832959012944,
+   "z": -5.049378181058908,
+   "p": 1.0,
+   "n_perm": 10000
+  }
+ },
+ "pass": true
+}

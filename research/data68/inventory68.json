@@ -1,0 +1,112 @@
+{
+ "note": "By-eye inventory of every herbal-section page image in library/manuscripts/voynich/source (f1-f57 and f87-f100, 110 images present; two-up sheets at ~0.26 scale for screening, then full-resolution crops of every candidate). Shape descriptions only. crop_box = fractional (x0,y0,x1,y1) of the page image used for results68/animals.png. Taken 2026-11-21, before any statistic was computed.",
+ "tierA_definition": "a separately drawn creature or figure (own outline, not a plant organ) placed beside or under the plant",
+ "tierA": [
+  {
+   "page": "f25v",
+   "class": "dragon",
+   "n_items": 1,
+   "shape": "small outline figure, long neck, ears or crest, scaly body, standing at lower right of the root; its open mouth meets the tip of a leaf; drawn in the brown ink of the plant outline, no paint",
+   "crop_box": [
+    0.62,
+    0.62,
+    1.0,
+    0.88
+   ]
+  },
+  {
+   "page": "f43v",
+   "class": "snake",
+   "n_items": 1,
+   "shape": "coiled brown-washed serpentine body with small hairs along the edge, head at the base of the left-hand small plant, tail running down; the plant stem ends in its head",
+   "crop_box": [
+    0.08,
+    0.55,
+    0.55,
+    0.98
+   ]
+  },
+  {
+   "page": "f49r",
+   "class": "snake",
+   "n_items": 2,
+   "shape": "two pale dotted serpentine bodies with heads, one at each end of the root band, partly overlaid by the brown root wash",
+   "crop_box": [
+    0.0,
+    0.82,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "page": "f33r",
+   "class": "human",
+   "n_items": 2,
+   "shape": "two profile heads (faces, hair strokes) at the left and right ends of the horizontal root",
+   "crop_box": [
+    0.0,
+    0.78,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "page": "f2v",
+   "class": "human",
+   "n_items": 30,
+   "shape": "a band of about thirty tiny round faces with small bodies along the ground line at the foot of the page",
+   "crop_box": [
+    0.0,
+    0.82,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "tierB_not_tested": {
+  "definition": "root drawn in an animal-like outline but no separate creature; counted nowhere",
+  "pages": [
+   {
+    "page": "f34v",
+    "shape": "root drawn as two back-to-back four-legged bodies with tail",
+    "crop_box": [
+     0.0,
+     0.62,
+     1.0,
+     0.9
+    ]
+   },
+   {
+    "page": "f1v",
+    "shape": "scale-like hatching over the whole root mass",
+    "crop_box": [
+     0.0,
+     0.78,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "page": "f14r",
+    "shape": "banded root coiled in a loop",
+    "crop_box": null
+   },
+   {
+    "page": "f52r",
+    "shape": "root forming a figure with limbs and a cross-bar",
+    "crop_box": null
+   },
+   {
+    "page": "f17r",
+    "shape": "red eye-shaped mark in the root",
+    "crop_box": [
+     0.2,
+     0.78,
+     0.8,
+     1.0
+    ]
+   }
+  ]
+ },
+ "screened_no_creature": "all other herbal pages (f1r-f57v except the above, f87r-f100r present in the image set). f15r small blotch checked at crop and rejected. f31v dark flower blobs checked and rejected. Pharmaceutical-section jar pages show root fragments only."
+}

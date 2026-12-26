@@ -1,0 +1,32 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "timm-schinner-generator"
+title: "Copy-and-modify self-citation generator (Timm and Schinner) as the sole mechanism"
+family: "generated"
+owner_words: null
+owner_sources: null
+issues: [45, 48]
+predictions:
+  - "A faithful generator at Voynich size matches near-copy clustering, lag-1 length dependence, decay profile and section information"
+simulator: "scripts37/sim37.py::f3 (F3 self-citation, 5 settings); scripts47/sim47.py hybrids sc_k3_*, sc_within*, gsc*; scripts53/sim53.py LG_gscL, LG_gsc3 (line grammar); scripts54/sim54.py W_timmL (copying within the line)"
+positive_controls:
+  - "Retest: copy-and-mutate planted at 1% in shuffled Latin detected at z +7; rate 0 z -0.7 (ledger/retests/README.md)"
+  - "Planned: implementation reproduces the paper's statistics and differs from the round-1 fake"
+nulls:
+  - "within-page shuffles, 30 seeds; one published generator sample of 10,832 tokens, not regenerated"
+gates:
+  G1:
+    status: "stated"
+    evidence: "Issue #45 'What to do'; ledger/claims/timm-schinner-self-citation.md."
+  G2:
+    status: "detectable"
+    evidence: "ledger/retests/README.md, retest 2 positive control (copy-and-mutate at 1%, z +7)."
+  G3:
+    status: "separable"
+    evidence: "Round 37 (scripts37/REPORT37_SIMULATORS.md): held-out seeds of 22 simulator settings in five families are classified to the right family 95.5% of the time (63/66; leave-one-setting-out 0.85) on the 23-metric fingerprint, with the planted-target positive control passing. Round 47 (scripts47/REPORT47_LINE_HYBRIDS.md): 16 hybrids with line rules plus the four round-37 bases, held-out family accuracy 1.00, line-rule accuracy 1.00. Narrow: the project's line-lookback self-citation generator (round-36 twin edits) and the round-23 Timm generator are separable as built; not a faithful Timm-Schinner reimplementation. Fit: sc_k3 reproduces 5 of 23, and is the only family with doubling, twin adjacency and Zipf; it fails h2 (3.57 vs 2.61). Round 47: grille vocabulary + self-citation (gsc_P_EO) has the lowest distance D (4.98) and lowest 15b distance (1.73) of any simulator so far; within-line copying is worse than across-line copying."
+  G4:
+    status: "partial"
+    evidence: "Was G4 rejected on one published generator sample. Moved to partial by Independent review #298 (review/REVIEW_37_68.md): rounds 37-54 test the project's own generator implementation, not Timm's; every 'Timm does not do X' result uses one implementation. Narrow: the one published sample matches near-copy clustering but not length dependence, decay shape or section information; the twins have no copy direction and cluster no more than identical repeats (rounds 37, 51, 54). Round 161 (scripts161/REPORT161_PROPOSAL_T_TS_CODE_REAL_LEDGERS.md): the unmodified published generator (commit a6ede22, jar reproduces the shipped output byte for byte) is TS_PARTIAL_OR_FAIL: D 6.39, 2 of 14 constraints, 8 of 26 metrics on held-out EVAL, fails all five structural checks (e.g. qo- 3.5% vs 14.8%; copies across line breaks)."
+  G5:
+    status: "untested"
+    evidence: "One published sample only (retests Limits); a faithful regeneration with other seeds is #45."
+verdict: "The one published generator sample matches Voynich's near-copy clustering but not its length dependence, decay shape or section information; as the sole mechanism it is not supported. A faithful reimplementation is still open (#45). Rounds 37 and 47: the project's self-citation generator reproduces doubling, twin adjacency and Zipf but not h2 (5 of 23); with grille vocabulary and line rules it has the lowest fingerprint distance so far, still far from the profile. Round 53 (scripts53/REPORT53_LINE_GRAMMAR.md): self-citation inside a line-grammar simulator (copying within the line, LG_gscL) reproduces 10 of 23 on held-out quires and 12 of 23 on the full corpus (15b distance 1.73); copying across lines (LG_gsc3) does worse (8), and copying keeps the doubling ratio far too high (4-6 vs 1.2). Round 54 (scripts54/REPORT54_WORD_SOURCE.md): Timm-Schinner-style copying restricted to the line, inside round 53's line grammar, reproduces 6 of 23 on held-out quires, the fewest of nine sources; its vocabulary is too large (type/token 0.51 vs 0.25), h2 too high (3.35) and one-glyph twin adjacency 6.9 times the shuffle vs 1.3. BOARD CHANGE (Independent review #298 (review/REVIEW_37_68.md)): G4 rejected becomes G4 partial (one implementation tested). Round 42's finding that Timm passes the page-permutation null of round 38 is correct and shows round 38's p 0.004 is too liberal. Round 74 (scripts74/REPORT74_BOUNDARY_CORES_CARVING.md, #291): 22 of 23 self-citation settings reach Voynich's one-glyph boundary F1 0.855 because they copy Voynich words; the round-23 Timm reimplementation scores 0.000, so a generator not seeded with Voynich words must add a terminal glyph class explicitly. Round 80 (#324): copy-and-vary gives the right line-lag shape (monotone adjacency) but about four times Voynich's strength (ED1 lag-1 z +47 vs +12). Round 82 (#324): copy-and-mutate generators give a rarity direction at every strength tested (Timm z +5.3, gsc3 +6 to +11 even at half Voynich's coupling) while Voynich's neighbouring-line variants have none (z -1.2), adding to K47 at the line level. Round 114 (scripts114/REPORT114_RESEARCHER_ALPHABETS.md, H3): its published sample has a Hauer-Kondrak alphagram ratio of 3.24, in Voynich's range (3.38 Currier alphabet), so rigid within-word order does not need anagramming. Round 161 (scripts161/REPORT161_PROPOSAL_T_TS_CODE_REAL_LEDGERS.md): the published code, unmodified, scores D 6.39 (2/14 constraints) and fails all five structural checks."

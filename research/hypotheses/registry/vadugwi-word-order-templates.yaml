@@ -1,0 +1,32 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "vadugwi-word-order-templates"
+title: "Voynich follows a fitted word-order template (SVO, SOV, VSO, free, noun-adjective) over learned roles"
+family: "language"
+owner_words: null
+owner_sources: null
+issues: [52]
+predictions:
+  - "On UD treebanks each language's best-fitting template matches its documented basic order (Latin free, Italian SVO noun-adjective, Turkish/Japanese SOV)"
+  - "A fitted free-flow template is scored alongside the named ones"
+simulator: null
+positive_controls:
+  - "Planned: UD languages with known basic word order"
+nulls:
+  - "Planned: 30+ own-shuffle seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "Issue #52 states the template library and the UD validation criterion."
+  G2:
+    status: "untested"
+    evidence: "No test run. Planned in issue #52."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #52."
+  G4:
+    status: "untested"
+    evidence: "No test run. Planned in issue #52."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #52."
+verdict: "Not tested. Gated behind the structure stage (#49) and the round 11 validation (#47)."

@@ -1,0 +1,32 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "zodiac-figures-follow-sign-properties"
+title: "Zodiac figure position and sign properties carry text or picture structure (figure position within the wheel, sign convention)"
+family: "other"
+owner_words: null
+owner_sources: "review #298"
+issues: [295, 293, 109]
+predictions:
+  - "Figure position within the zodiac wheel predicts text or picture features"
+  - "Sign properties predict figure content"
+simulator: null
+positive_controls:
+  - "Position runs with planted effects (see report)."
+nulls:
+  - "Within-wheel position nulls."
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts64/ preregistration."
+  G2:
+    status: "blind"
+    evidence: "Round 64 T5 (scripts64/REPORT64_ZODIAC_FIGURES.md; review #298 grade sound with caveats): 'sign properties: no link' is untestable: the minimum attainable p is 0.0079 against a 50-test Holm family."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "untested"
+    evidence: "Position nulls (T1-T4) are well controlled and informative: chi-square 14.4, rho -0.73 reproduced; tub/clothing convention steps between Taurus and Gemini; position within the wheel carries nothing detectable. T5 blind."
+  G5:
+    status: "untested"
+    evidence: "No test run."
+verdict: "T5 (sign properties) blind, not rejected: untestable under the 50-test family or give it its own 12-test family with a planted control (review #298). Test #295 asks whether the text steps where the drawing convention steps. Round 71 (PR #306, #295; review 2 sound with caveats, understated for o-initial): nothing passes Holm at Taurus / Gemini (cut 5); strongest is label vocabulary at cut 5 (exact p 0.005, Holm 0.086; block p 0.007, the minimum attainable), drift-sized. The drawing step itself peaks at cut 4 (f71v | f72r1, a leaf boundary), not cut 5; no text measure peaks there. A 0.15 o-initial step at Taurus / Gemini is excluded for ring text and unlikely for labels (p 0.028; equivalence check, not preregistered, candidate). The other 16 measures stay blind (planted 0.15 o-shift located 0-16.5%)."

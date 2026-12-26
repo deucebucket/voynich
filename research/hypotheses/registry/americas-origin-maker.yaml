@@ -1,0 +1,47 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "americas-origin-maker"
+title: "The maker, plants or language come from the Americas (e.g. Maya or Nahua), not Europe"
+family: "origin"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "conversation with the project owner"
+issues: [110]
+contact_evidence:
+  - "Norse at L'Anse aux Meadows, Newfoundland, securely dated to 1021 CE (tree rings)."
+  - "Greenland Norse settlements lasted into the 1400s (Hvalsey wedding recorded 1408), overlapping the vellum window, with walrus-ivory trade to Europe."
+  - "Polynesian-Native American genetic admixture about 1200 CE; pre-Columbian sweet potato in Polynesia (mode of dispersal debated)."
+  - "Iceland mtDNA C1e (Ebenesersdottir et al. 2010): proposed Native American woman about 1000 CE; unresolved, the subclade has not been found in the Americas."
+  - "Bering Strait exchange (Asian metal in pre-contact Alaska) is reported; it links Asia and America, not Europe."
+prior_art:
+  - "Tucker & Talbert (HerbalGram, 2013) argued that the plants are 16th-century Mexican and the words Nahuatl-like. Disputed; it conflicts with the 1404-1438 vellum date unless old vellum was used."
+predictions:
+  - "Plants: diagnostic New World taxa (sunflower, pineapple, capsicum, agave...) identifiable under a blind botanist rubric beyond Old World look-alikes."
+  - "Script: Maya writing is logosyllabic with hundreds of signs, written in glyph blocks; a Maya-script origin predicts a large sign inventory, not Voynich's ~25 frequent glyphs in linear words."
+  - "Language: a Mesoamerican language in an alphabetic encoding should sit near Nahuatl/Maya corpora in the round-15 battery."
+simulator: null
+positive_controls:
+  - "Round-15 battery recognising Nahuatl from held-out samples (it identified nahuatl_nt from its own held-out half)"
+nulls:
+  - "Old World languages and herbal floras"
+gates:
+  G1: {status: "stated", evidence: "Predictions above."}
+  G2:
+    status: "detectable"
+    evidence: "scripts15c/REPORT15c_AMERICAS.md: the enlarged 101-corpus control PASS (top-1 0.970, top-3 1.000); identification survives ten Quechuas and nine Nahuatls, confusion only inside a family. Scope limit: identification inside the pool."
+  G3: {status: "untested", evidence: "Not run."}
+  G4:
+    status: "partial"
+    evidence: "Language leg only. scripts15c/REPORT15c_AMERICAS.md: 60 Americas corpora through the certified battery, none at or under tau (1.209). Best Nahuatl Huasteca Central OT D 1.68 (1.39 tau, rank 2 behind Chinese), Quechua Huallaga OT rank 4; Mayan best Kaqchikel NT 1.99 (1.65 tau, rank 36). scripts15b/REPORT15b_WORLD_LANGUAGES.md: colonial Kaqchikel Annals (10,000-token tier, exploratory) rank 24 of 42 at 3.4 to 4.0 tau. Bible-genre text inflates Americas similarity (54 of 60 Americas corpora are nearer an Old World Bible corpus than a non-Bible one), so family and genre are confounded. The plants leg (blind botanist rubric) and the maker leg are not tested; the Maya script reading is judged structurally unlikely, not tested."
+  G5: {status: "untested", evidence: "Not run."}
+verdict: "Language leg: no Americas language variety is near (best 1.39 tau, none under tau), with a Bible-genre confound; Nahuatl and Quechua sit among the nearest but not apart from Old World languages. Not evidence for an Americas language and not an exclusion of the maker or plant legs, which are untested. Physical: iron-gall ink and European codex form (a maker from abroad could still use local materials). No documented American visitor to Europe before 1438 (the Saga of Erik the Red mentions two boys taken from Markland to Greenland, c. 1010)."
+f25v_dragon_plant:
+  - "the project owner proposed: [project hypothesis, see Research Questions in the ledger] (proposing f25v = green dragon, an eastern North American arum)."
+  - "f25v: a single stalk topped by one fan of about 15-20 lance-shaped leaflets (a pedate leaf), red-brown fibrous root, a small dragon at the leaf tip."
+  - "Two dragon-named arums share this leaf form: Arisaema dracontium (green dragon; eastern North America; pedate leaf of 7-13+ leaflets, often on an arching horseshoe axis) and Dracunculus vulgaris (dragon arum, 'dracontea/serpentaria'; Mediterranean; pedate leaf on a mottled snake-skin stalk, the source of its herbal serpent and dragon imagery)."
+  - "Discriminators to score at full resolution: leaflet count and arrangement (horseshoe vs fan), stalk mottling, tuber vs fibrous root, any spathe. Note: a dragon-as-name-pun requires the plant's dragon NAME; Dracunculus carried it in Latin herbals before 1400, while 'green dragon' / dracontium for the American plant is a post-contact European naming. Test both botanically; the pun argument favours the Old World plant unless an Indigenous name has the same image."
+  - "the project owner proposed: [project hypothesis, see Research Questions in the ledger] Logged as his visual match to A. dracontium; to be scored with the discriminators above against D. vulgaris and other dragon-named arums."
+  - "the project owner proposed: [project hypothesis, see Research Questions in the ledger]"
+  - "Close-up (docs/ideas/img/f25v-dragon-zoom.jpg): the leaf's outline runs straight INTO the dragon's open mouth (eating or exhaling the plant); the dragon's ink looks the same brown as the plant outlines; the green paint stops at the dragon's outline (the painter worked around it). This is weak evidence that the dragon belongs to the original drawing campaign; a later-addition test needs ink spectroscopy or a stroke-overlap check at full resolution."
+  - "Third candidate raised by the 'dragon breath' reading: the dragon TREE (Dracaena draco, Macaronesia; D. cinnabari, Socotra), source of 'dragon's blood', a red resin traded in medieval Europe as medicine and pigment, with legends of dragon origin. Its habit is a rosette of sword-shaped leaves atop a stalk, and f25v paints the root RED-brown. Score it with the same discriminators (leaf count and shape, trunk vs stalk, the red part)."
+  - "the project owner proposed: [project hypothesis, see Research Questions in the ledger]. Noted: D. vulgaris (native to the Balkans and Greece, Crete, the Aegean) matches the leaflet grouping, but its large dark-purple spathe (the 'orchid-looking' flower) does not appear on f25v. f25v shows leaves, stalk, root and dragon only. If the drawing were of D. vulgaris in flower, the spathe would be its most striking feature; its absence fits a non-flowering view, a leaf-only convention, or a different plant. Add 'flowering structure present/absent' to the scoring."

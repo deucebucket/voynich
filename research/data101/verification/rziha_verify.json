@@ -1,0 +1,5021 @@
+{
+ "method": "For each of the 66 plates the plate page (ia07.pdf / ia09.pdf, rendered 200 dpi through the cached var/masons/plates/ PNGs) and a contact sheet were produced and both were looked at with the image viewer. The sheet shows, for every extracted item in plate order (index_on_plate), the plate crop on the left (bbox from the repo's own 321_masons_marks.plate() segmentation, which reproduces the index count for every plate) and the SVG trace on the right at the same scale. trace_ok=true: the trace matches a printed mark with no missing or extra strokes beyond smoothing. trace_ok=false: the item is a fragment of a printed mark (split mark), a merge of two printed marks, a shield outline instead of the mark, a trace that lost strokes/dotted parts, or a broken double-outline trace; trace_note says which. heading_text transcribes the headings the plate prints (German, with the sub-headings and printed mark-number ranges as read; diacritics normalised: ue/oe/ae are printed as umlauts in the scan), years_printed lists the years that appear in those headings or captions; the plates print no other dates. Plates 43 and 69 are not in the index (plate 43 is absent from the scan; 69 not extracted). Marks the segmentation never extracted (missing printed numbers) are noted per plate in 'notes'; they have no item.",
+ "plates": {
+  "1": {
+   "pdf": "ia07",
+   "pdf_page": 139,
+   "heading_text": "Gothische Hütten-Zeichen am St. Stefans Dome in Wien. Caption under the shield: Meisterzeichen des Erbauers der Kanzel in einem Schlüssel aus dem Gaue der Haupthütte von Coln",
+   "years_printed": [],
+   "notes": "plate prints no year. 15 printed marks (Nr 1-15, Nr 1 a shield with the pulpit builder master mark); 16 traces extracted."
+  },
+  "2": {
+   "pdf": "ia07",
+   "pdf_page": 141,
+   "heading_text": "Gothische Hütten Zeichen am St. Stefans-Dome in Wien",
+   "years_printed": [],
+   "notes": "plate prints no year; 20 marks Nr 16-35, all 20 traced"
+  },
+  "3": {
+   "pdf": "ia07",
+   "pdf_page": 143,
+   "heading_text": "Gothische Hütten-Zeichen am St. Stefans-Dome in Wien",
+   "years_printed": [],
+   "notes": "plate prints no year; 20 marks Nr 36-55, all traced"
+  },
+  "4": {
+   "pdf": "ia07",
+   "pdf_page": 145,
+   "heading_text": "Gothische Hütten-Zeichen am St. Stefans-Dome in Wien",
+   "years_printed": [],
+   "notes": "plate prints no year; 20 marks Nr 56-75, all traced"
+  },
+  "5": {
+   "pdf": "ia07",
+   "pdf_page": 147,
+   "heading_text": "Gothische Hütten-Zeichen am St. Stefans-Dome in Wien",
+   "years_printed": [],
+   "notes": "plate prints no year; 20 printed marks Nr 76-95; 22 traces"
+  },
+  "6": {
+   "pdf": "ia07",
+   "pdf_page": 149,
+   "heading_text": "Gothische Hütten-Zeichen am St. Stefans-Dome in Wien (Nr 96-99); shield Nr 100 captioned: Hütten-Zeichen des Wiener Dombaumeisters Friedrich Schmidt im Schlüssel der Haupthütte von Cöln; second heading: Gothische Hütten-Zeichen an der Liebfrauenkirche zu Wiener-Neustadt (Nr 101-108); third heading: Gothische Hütten-Zeichen an der Kirche am Hof in Wien (Nr 109-112)",
+   "years_printed": [],
+   "notes": "plate prints no year; 17 traces for 16 printed marks + shield"
+  },
+  "7": {
+   "pdf": "ia07",
+   "pdf_page": 151,
+   "heading_text": "Gothische Hütten-Zeichen an der Minoritenkirche in Wien",
+   "years_printed": [],
+   "notes": "plate prints no year; 20 printed marks Nr 113-132, 18 traces; Nr 119 (small L-shaped mark) not extracted"
+  },
+  "8": {
+   "pdf": "ia07",
+   "pdf_page": 153,
+   "heading_text": "Gothische Hütten-Zeichen an der Kirche „Maria Stiegen“ in Wien",
+   "years_printed": [],
+   "notes": "plate prints no year; 20 printed marks Nr 133-152, 18 traces; printed Nr 139 and Nr 143 not extracted (all 18 traces match a printed mark)"
+  },
+  "9": {
+   "pdf": "ia07",
+   "pdf_page": 155,
+   "heading_text": "Gothische Hütten-Zeichen an der Kirche „Maria Stiegen“ in Wien (Nr 153-156); (Maria Stiegen). Goth. Hütten-Zeichen am Portale (1473) der Pfarrkirche in Altmünster b. Gmunden. (Nr 157-160); Gothische Hütten-Zeichen an der Pfarrkirche zu Aussee (1498). (Nr 161-164); Goth. Hütten-Zeichen am Portale (1561) des Moserhauses zu Hofgastein. (Nr 165-168); Goth. Hütten-Zeichen auf einem Bauplane in der k.k. Akademie der bild. Künste. (Nr 169-172)",
+   "years_printed": [
+    1473,
+    1498,
+    1561
+   ],
+   "notes": "plate prints three years in sub-headings (1473 Altmünster portal, 1498 Aussee, 1561 Moserhaus Hofgastein); index place field lists only Maria Stiegen. 20 printed marks Nr 153-172, 19 traces; printed Nr 156 not extracted"
+  },
+  "10": {
+   "pdf": "ia07",
+   "pdf_page": 157,
+   "heading_text": "Gothische Hütten-Zeichen an der Pfarrkirche zu Perchtholdsdorf b. Wien. (Nr 173-184); Gothische Hütten-Zeichen an der St. Barbarakirche zu Kuttenberg in Böhmen. (Nr 185-192)",
+   "years_printed": [],
+   "notes": "plate prints no year; 20 printed marks Nr 173-192, 18 traces; printed Nr 173 (house shape) and Nr 176 not extracted"
+  },
+  "11": {
+   "pdf": "ia07",
+   "pdf_page": 159,
+   "heading_text": "Gothische Hütten-Zeichen in Prag. Dom zu St. Veit. Shield Nr 198 captioned: Zeichen des Dombaumeisters Peter Arler von Schwäbisch-Gmünd, in einem Schlüssel des Gaues der obersten Haupthütte von Strassburg",
+   "years_printed": [],
+   "notes": "plate prints no year; printed marks Nr 193-209 (the number 202 is printed twice) with the shield Nr 198; 18 traces"
+  },
+  "12": {
+   "pdf": "ia07",
+   "pdf_page": 161,
+   "heading_text": "Gothische Hütten-Zeichen in Prag. Dom zu St. Veit.",
+   "years_printed": [],
+   "notes": "plate prints no year; 20 marks Nr 210-229, all traced"
+  },
+  "13": {
+   "pdf": "ia07",
+   "pdf_page": 163,
+   "heading_text": "Gothische Hütten-Zeichen in Prag. Teynkirche. (Nr 230-241); Gruft des St. Adalbert (1396). (Nr 242-245); Kais. Burg (Nr 246-247); Rathhaus. (Nr 248-249)",
+   "years_printed": [
+    1396
+   ],
+   "notes": "plate prints one year, 1396, for the Gruft des St. Adalbert group (Nr 242-245); index place field says only Prag, Teynkirche. 20 printed marks Nr 230-249, 21 traces"
+  },
+  "14": {
+   "pdf": "ia07",
+   "pdf_page": 165,
+   "heading_text": "Gothische Hütten-Zeichen in Prag. Brunswick-Säule an der Karlsbrücke. (Nr 250-253); Karlsbrücke, älteste Theile. (Nr 254-257); Karlsbrücke, Restaurationen. (Nr 258-269)",
+   "years_printed": [],
+   "notes": "plate prints no year; 20 marks Nr 250-269, all traced"
+  },
+  "15": {
+   "pdf": "ia07",
+   "pdf_page": 167,
+   "heading_text": "Gothische Hütten-Zeichen in Prag. Pulverthurm und sein Meister (Nr 270-277); Kleinseitner Brückenthurm. (Nr 278-285); Altstädter Brückenthurm. (Nr 286-289)",
+   "years_printed": [],
+   "notes": "plate prints no year; 20 marks Nr 270-289, all traced"
+  },
+  "16": {
+   "pdf": "ia07",
+   "pdf_page": 169,
+   "heading_text": "Gothische Hütten-Zeichen an der Pfarrkirche St. Jakob in Brünn",
+   "years_printed": [],
+   "notes": "plate prints no year; 20 printed marks Nr 290-309, 19 traces"
+  },
+  "17": {
+   "pdf": "ia07",
+   "pdf_page": 171,
+   "heading_text": "Gothische Hütten-Zeichen an der Pfarrkirche St. Jakob in Brünn (Nr 310-317); Goth. Hütten-Zeichen an der Augustiner Kirche in Brünn (Nr 318-329)",
+   "years_printed": [],
+   "notes": "plate prints no year; 20 marks Nr 310-329, all traced"
+  },
+  "18": {
+   "pdf": "ia07",
+   "pdf_page": 173,
+   "heading_text": "Gothische Hütten-Zeichen zu Kolin in Böhmen. St Bartholomei Kirche (Nr 330-333); Schloss, jetzt Brauerei. (Nr 334-337); Goth. Hütten-Zeichen am Kreuzgange auf Burg Zvikov (Klingenberg) in Böhmen. (Nr 338-349)",
+   "years_printed": [],
+   "notes": "plate prints no year; index place field lists only Kolin St. Bartholomaeus; marks Nr 334-349 are from the Schloss and Burg Zvikov (a Romanesque/Gothic castle, which plate 61 also covers). 20 marks Nr 330-349, all traced"
+  },
+  "19": {
+   "pdf": "ia07",
+   "pdf_page": 175,
+   "heading_text": "Gothische Hütten-Zeichen an verschiedenen Bauwerken. St. Peterskirche zu Laun in Böhmen. (Nr 350-353); St. Nicolaikirche zu Laun in Böhmen. (Nr 354-357); Kirche zu Krumau in Böhmen. (Nr 358-359); Brux und Braunau in Böhmen. (Nr 360-361); Iglau St. Jakob. (Nr 362); Hohenfurt in Böhmen. (Nr 363); Leitmeritz. (Nr 364); Maria Feucht in Kärnthen. (Nr 365); Kirchthurm zu Charvatek in Böhmen. (Nr 366-369)",
+   "years_printed": [],
+   "notes": "plate prints no year; 20 printed marks Nr 350-369, 18 traces; printed Nr 350 and Nr 351 (large marks on circles, first row) not extracted"
+  },
+  "20": {
+   "pdf": "ia07",
+   "pdf_page": 177,
+   "heading_text": "Gothische Hütten-Zeichen an verschiedenen Bauwerken. Budweis. (Nr 370); Bensen in Böhmen. (Nr 371); Petschau in Böhmen (Nr 372-373); St. Nicolai-Kirche zu Eger in Böhmen (Nr 374-381); Domkirche in Graz (Nr 382-383); Pfarrkirche zu Villach (Nr 384); Tarvis in Kärnthen. (Nr 385); Capuzinerkirche in Salzburg. (Nr 386); Kreuzgang zu Limburg bei Speyer (Nr 387); Schloss Hardenburg in der Pfalz (Nr 388); St. Maria in Cöln (Nr 389)",
+   "years_printed": [],
+   "notes": "plate prints no year; index place field lists Budweis, Bensen, Petschau only (Eger, Graz, Villach, Tarvis, Salzburg, Limburg, Hardenburg, Cöln omitted). 20 marks Nr 370-389, all traced"
+  },
+  "21": {
+   "pdf": "ia07",
+   "pdf_page": 179,
+   "heading_text": "Gothische Hütten-Zeichen an verschiedenen Bauwerken. Schloss-Capelle zu Sachsen-Altenburg. (Nr 390-393); Hütten-Zeichen an der Wartburg (Nr 394-395); Kirche in Geinhausen. (Nr 396-397); Hütten-Zeichen an der Franziscanerkirche zu Okulusna im Liptauer Comitate. (Nr 398-401); Hütten-Zeichen an der Zápolya Capelle in Kirchdorf im Zipser Comitate. (Nr 402-409)",
+   "years_printed": [],
+   "notes": "plate prints no year; index place field lists Schloss-Capelle Sachsen-Altenburg only. 20 marks Nr 390-409, all traced"
+  },
+  "22": {
+   "pdf": "ia07",
+   "pdf_page": 181,
+   "heading_text": "Gothische Hütten-Zeichen am Dome zu Kaschau",
+   "years_printed": [],
+   "notes": "plate prints no year; 20 marks Nr 410-429, all traced"
+  },
+  "23": {
+   "pdf": "ia07",
+   "pdf_page": 183,
+   "heading_text": "Gothische Hütten-Zeichen an den altgothischen Pfeilern am Dome zu Speyer (Nr 430-437); Gothische Hütten-Zeichen an der Kirche zu Käfermarkt (1470) (Nr 438-441); Gothische Hütten-Zeichen am Dome zu Bautzen in Sachsen (Nr 442-445); Goth. Hütten-Zeichen an der St. Peter und Paul's Kirche zu Weil die Stadt, Württemberg (Nr 446-449)",
+   "years_printed": [
+    1470
+   ],
+   "notes": "plate prints 1470 for the Käfermarkt group (Nr 438-441); index place field lists only Dom zu Speyer. 20 marks Nr 430-449, all traced"
+  },
+  "24": {
+   "pdf": "ia07",
+   "pdf_page": 185,
+   "heading_text": "Gothische Hütten-Zeichen an diversen Bauwerken. St. Theobald in Thann. (Nr 450-457); Schloss zu Baden-Baaden (Nr 458-461); Pfarrkirche zu Pirna in Sachsen (Nr 462-465); Rathhaus zu Basel. (Nr 466-469)",
+   "years_printed": [],
+   "notes": "plate prints no year; index place field lists St. Theobald Thann only. 20 marks Nr 450-469, all traced"
+  },
+  "25": {
+   "pdf": "ia07",
+   "pdf_page": 187,
+   "heading_text": "Gothische Hütten-Zeichen an der St. Ulrichs Kirche in Augsburg (Nr 470-477); Goth. Hütten-Zeichen an der Domkirche in Augsburg (Nr 478-481); Goth. Hütten-Zeichen am Dome zu Freiburg in Breisgau. (Nr 482-489)",
+   "years_printed": [],
+   "notes": "plate prints no year; index place field lists only St. Ulrichs-Kirche Augsburg. 20 marks Nr 470-489, all traced"
+  },
+  "26": {
+   "pdf": "ia07",
+   "pdf_page": 189,
+   "heading_text": "Gothische Hütten-Zeichen am Dome zu Meissen (Nr 490-501); Goth. Hütten-Zeichen am Schlosse in Wolfenbüttel (Nr 502-509)",
+   "years_printed": [],
+   "notes": "plate prints no year; index place field lists only Dom zu Meissen. 20 printed marks Nr 490-509, 19 traces"
+  },
+  "27": {
+   "pdf": "ia07",
+   "pdf_page": 191,
+   "heading_text": "Gothische Hütten-Zeichen an der Moritzburg in Halle.",
+   "years_printed": [],
+   "notes": "plate prints no year; 20 marks Nr 510-529, all traced"
+  },
+  "28": {
+   "pdf": "ia07",
+   "pdf_page": 193,
+   "heading_text": "Gothische Hütten-Zeichen an der St. Martinskirche zu Landshut in Bayern. (Nr 530-544); shield Nr 530 captioned: Zeichen des Landshuter Meisters Hanns Stainmezz von Burghausen in einem Schlüssel des Hüttengaues von Strassburg.; Gothische Hütten-Zeichen an der Kirche zu Neustadt in der Pfalz (Nr 545-548)",
+   "years_printed": [],
+   "notes": "plate prints no year; index place field lists only St. Martinskirche Landshut. 19 printed items (Nr 530 shield + Nr 531-548), 19 traces"
+  },
+  "29": {
+   "pdf": "ia09",
+   "pdf_page": 353,
+   "heading_text": "Gothische Hütten-Zeichen am Kloster zu Maulbronn.",
+   "years_printed": [],
+   "notes": "plate prints no year; 20 printed marks Nr 549-568, 21 traces"
+  },
+  "30": {
+   "pdf": "ia09",
+   "pdf_page": 355,
+   "heading_text": "Gothische Hütten-Zeichen in Nürnberg. Hauptzollamt. (Nr 569-572); St. Clara-Kirche. (Nr 573-574); Frauenkirche. (Nr 575-576); Germanisches Museum. (Nr 577-580); St. Lorenz-Kirche. (Nr 581-584); St. Sebaldus. (Nr 585-586); Thurm neben d. Kaserne beim Schlosse. (Nr 587-588)",
+   "years_printed": [],
+   "notes": "plate prints no year; index place field lists only Nürnberg Hauptzollamt. 20 marks Nr 569-588, all traced"
+  },
+  "31": {
+   "pdf": "ia09",
+   "pdf_page": 357,
+   "heading_text": "Gothische Hütten-Zeichen am Dome zu Regensburg",
+   "years_printed": [],
+   "notes": "plate prints no year; 20 marks Nr 589-608, all traced"
+  },
+  "32": {
+   "pdf": "ia09",
+   "pdf_page": 359,
+   "heading_text": "Gothische Hütten-Zeichen am Dome zu Regensburg",
+   "years_printed": [],
+   "notes": "plate prints no year; 20 marks Nr 609-628, all traced"
+  },
+  "33": {
+   "pdf": "ia09",
+   "pdf_page": 361,
+   "heading_text": "Gothische Hütten-Zeichen am Dome zu Regensburg (Nr 629-636); Gothische Hütten-Zeichen an der Dominicanerkirche zu Regensburg (Nr 637-648)",
+   "years_printed": [],
+   "notes": "plate prints no year; index place field lists only Dom zu Regensburg. 20 printed marks Nr 629-648, 23 traces; trace 1 (star Nr 629) has tiny gaps in strokes only"
+  },
+  "34": {
+   "pdf": "ia09",
+   "pdf_page": 363,
+   "heading_text": "Gothische Hütten-Zeichen am Münster zu Ulm",
+   "years_printed": [],
+   "notes": "plate prints no year; 20 marks Nr 649-668, all traced"
+  },
+  "35": {
+   "pdf": "ia09",
+   "pdf_page": 365,
+   "heading_text": "Gothische Hütten-Zeichen an der Stiftskirche zu Stuttgart",
+   "years_printed": [],
+   "notes": "plate prints no year; 20 marks Nr 669-688, all traced"
+  },
+  "36": {
+   "pdf": "ia09",
+   "pdf_page": 367,
+   "heading_text": "Gothische Hütten-Zeichen am Münster zu Strassburg",
+   "years_printed": [],
+   "notes": "plate prints no year; 20 printed marks Nr 689-708, 21 traces"
+  },
+  "37": {
+   "pdf": "ia09",
+   "pdf_page": 369,
+   "heading_text": "Gothische Hütten-Zeichen am St. Stefans-Dome in Wien. Caption below the shields (Nr 714/717): Zeichen des Meisters „Anton Pilgram von Brünn“, am kleinen Chor im nördl. Seitenschiffe zu St. Stefan in Wien, am nördl. Seitenthor zu St. Jacob und am Judenthor in Brünn.",
+   "years_printed": [],
+   "notes": "plate prints no year; Nr 709-725 printed (17 marks); 16 traces; printed Nr 712 (P-shape, vertical with arc) not extracted"
+  },
+  "38": {
+   "pdf": "ia09",
+   "pdf_page": 371,
+   "heading_text": "Gothische Hütten-Zeichen am St. Stefans-Dome in Wien.",
+   "years_printed": [],
+   "notes": "plate prints no year; 14 marks Nr 726-739, all traced"
+  },
+  "39": {
+   "pdf": "ia09",
+   "pdf_page": 373,
+   "heading_text": "Gothische Hütten-Zeichen am St. Stefans-Dome in Wien. (Nr 740-748); Gothische Hütten-Zeichen an der Kirche „Maria-Stiegen“ in Wien (Nr 749-752); Gothische Hütten-Zeichen an der Minoritenkirche in Wien. (Nr 753-756)",
+   "years_printed": [],
+   "notes": "plate prints no year; index place lists only St. Stefans-Dom. 17 marks Nr 740-756, all traced"
+  },
+  "40": {
+   "pdf": "ia09",
+   "pdf_page": 375,
+   "heading_text": "Gothische Hütten-Zeichen in Prag. Dom zu St. Veit.",
+   "years_printed": [],
+   "notes": "plate prints no year; 17 marks Nr 757-773, all traced"
+  },
+  "41": {
+   "pdf": "ia09",
+   "pdf_page": 377,
+   "heading_text": "Gothische Hütten-Zeichen in Prag. Dom zu St. Veit.",
+   "years_printed": [],
+   "notes": "plate prints no year; 10 marks Nr 774-783, all traced"
+  },
+  "42": {
+   "pdf": "ia09",
+   "pdf_page": 379,
+   "heading_text": "Gothische Hütten-Zeichen in Prag. Karlsbrücke (Nr 784-788); Heinrichsthurm. (Nr 789-792); Pulverthurm. (Nr 793-797)",
+   "years_printed": [],
+   "notes": "plate prints no year; index place lists only Prag, Karlsbruecke. 14 marks Nr 784-797, all traced"
+  },
+  "44": {
+   "pdf": "ia09",
+   "pdf_page": 381,
+   "heading_text": "Gothische Hütten-Zeichen an der St. Barbarakirche zu Kuttenberg in Böhmen.",
+   "years_printed": [],
+   "notes": "plate prints no year; printed Nr 810-819 (10 marks) all traced; plate 43 (Nr 798-809 presumably) is not in the scan"
+  },
+  "45": {
+   "pdf": "ia09",
+   "pdf_page": 383,
+   "heading_text": "Gothische Hütten-Zeichen in Brünn an der Pfarrkirche zu St. Jacob, Augustiner-Kirche und Domkirche am Franciscaner-Berg.",
+   "years_printed": [],
+   "notes": "plate prints no year; no per-building sub-headings (one heading for all). 13 printed marks Nr 820-832, 14 traces"
+  },
+  "46": {
+   "pdf": "ia09",
+   "pdf_page": 385,
+   "heading_text": "Gothische Hütten-Zeichen am Dome zu Regensburg.",
+   "years_printed": [],
+   "notes": "plate prints no year; 20 marks Nr 833-852, all traced"
+  },
+  "47": {
+   "pdf": "ia09",
+   "pdf_page": 387,
+   "heading_text": "Gothische Hütten-Zeichen am Dome zu Regensburg",
+   "years_printed": [],
+   "notes": "plate prints no year; 14 marks Nr 853-866, all traced"
+  },
+  "48": {
+   "pdf": "ia09",
+   "pdf_page": 389,
+   "heading_text": "Gothische Hütten-Zeichen am Münster zu Ulm.",
+   "years_printed": [],
+   "notes": "plate prints no year; 17 marks Nr 867-883, all traced"
+  },
+  "49": {
+   "pdf": "ia09",
+   "pdf_page": 391,
+   "heading_text": "Gothische Hütten-Zeichen am Münster zu Ulm (Nr 884-888); Gothische Hütten-Zeichen zu Baden Baden (Nr 889-892)",
+   "years_printed": [],
+   "notes": "plate prints no year; index place lists only Muenster zu Ulm. 9 marks Nr 884-892, all traced"
+  },
+  "50": {
+   "pdf": "ia09",
+   "pdf_page": 393,
+   "heading_text": "Gothische Hütten-Zeichen an verschiedenen Bauwerken. Frauenhaus in Strassburg. (Nr 893-896); Münster in Freiburg (Nr 897-904); Altenburg. - Rathhaus. (Nr 905-906), Wagegebäude. (Nr 907), Schlosskirche (Nr 908); Eisenberg. - Stadtkirche (Nr 909-910), Conrectoratsgebäude. (Nr 911-912)",
+   "years_printed": [],
+   "notes": "plate prints no year; index place lists only Frauenhaus Strassburg. 20 marks Nr 893-912, all traced"
+  },
+  "51": {
+   "pdf": "ia09",
+   "pdf_page": 395,
+   "heading_text": "Gothische Hütten-Zeichen an verschiedenen Bauwerken. Nürnberg. (Nr 913-921); Basel. (Nr 922-929)",
+   "years_printed": [],
+   "notes": "plate prints no year; index place lists only Nuernberg. 17 printed marks Nr 913-929, 18 traces"
+  },
+  "52": {
+   "pdf": "ia09",
+   "pdf_page": 397,
+   "heading_text": "Hütten-Zeichen aus der Zeit der Renaissance. Heidelberger-Schloss.",
+   "years_printed": [],
+   "notes": "plate prints no year; 7 marks Nr 930-936, all traced"
+  },
+  "53": {
+   "pdf": "ia09",
+   "pdf_page": 399,
+   "heading_text": "Hütten-Zeichen aus der Zeit der Spät-Renaissance. Königliches Schloss zu Stuttgart.",
+   "years_printed": [],
+   "notes": "plate prints no year; 7 marks Nr 937-943, all traced"
+  },
+  "54": {
+   "pdf": "ia09",
+   "pdf_page": 401,
+   "heading_text": "Hütten-Zeichen aus der Zeit der Spät-Renaissance. Orangerie zu Dresden.",
+   "years_printed": [],
+   "notes": "plate prints no year; 7 marks Nr 944-950, all traced"
+  },
+  "55": {
+   "pdf": "ia09",
+   "pdf_page": 403,
+   "heading_text": "Hütten-Zeichen aus der Zeit der Spät-Renaissance. Frauenkirche zu Dresden (Nr 951-954); Katholische Kirche zu Dresden (printed split: \"Katholische=\" ... \"zu\" ... \"Kirche Dresden\"; Nr 955-957)",
+   "years_printed": [],
+   "notes": "plate prints no year; index place lists only Frauenkirche Dresden. 7 marks Nr 951-957, all traced"
+  },
+  "56": {
+   "pdf": "ia09",
+   "pdf_page": 405,
+   "heading_text": "Hütten-Zeichen aus der Zeit der Spät-Renaissance. Kreuzkirche zu Dresden",
+   "years_printed": [],
+   "notes": "plate prints no year; 7 marks Nr 958-964, all traced"
+  },
+  "57": {
+   "pdf": "ia09",
+   "pdf_page": 407,
+   "heading_text": "Hüttenzeichen aus der Zeit der Renaissance. Palast Ricardi in Florenz. (Nr 965-972); Palazzo Quaradesi in Florenz. (Nr 973-976); Romanische Hütten-Zeichen. Barbarossabau zu Gelnhausen b. Frankfurt a/M. (Nr 977-978)",
+   "years_printed": [],
+   "notes": "plate prints no year. MIXED-STYLE PLATE: Nr 977-978 are headed Romanische (Romanesque) Barbarossabau Gelnhausen, but the index assigns the whole plate Renaissance / pre1450=no (trace 15 = Nr 977 is wrongly classed). 14 printed marks Nr 965-978, 15 traces; printed Nr 978 (long arrow) not extracted"
+  },
+  "58": {
+   "pdf": "ia09",
+   "pdf_page": 409,
+   "heading_text": "Romanische Hütten-Zeichen. Barbarossabau zu Gelnhausen b. Frankfurt a/M.",
+   "years_printed": [],
+   "notes": "plate prints no year (heading gives style Romanisch only). 20 printed marks Nr 979-998, 16 traces; dotted-line marks Nr 983, 985, 986, 993, 994 not extracted"
+  },
+  "59": {
+   "pdf": "ia09",
+   "pdf_page": 411,
+   "heading_text": "Romanische Hütten-Zeichen. Hambacher Schloss in der Pfalz (Nr 999-1010); Buckelquaderthurm zu Trifels in der Pfalz. (Nr 1011-1014); St. Jakob zu Regensburg. (Nr 1015-1018)",
+   "years_printed": [],
+   "notes": "plate prints no year (style Romanisch only); index place lists only Hambacher Schloss. 20 marks Nr 999-1018, 20 traces"
+  },
+  "60": {
+   "pdf": "ia09",
+   "pdf_page": 413,
+   "heading_text": "Romanische Hütten-Zeichen. Dom zu Worms. (Nr 1019-1031); Dom zu Speyer. (Nr 1032-1035)",
+   "years_printed": [],
+   "notes": "plate prints no year (style Romanisch only). 17 printed marks Nr 1019-1035, 18 traces"
+  },
+  "61": {
+   "pdf": "ia09",
+   "pdf_page": 415,
+   "heading_text": "Romanische Hütten-Zeichen. Am sogen. Markomanenthurm zu Zvikov (Klingenberg) in Böhmen. (Nr 1036-1048); Doppelkapelle zu Eger (Nr 1049-1052)",
+   "years_printed": [],
+   "notes": "plate prints no year (style Romanisch only); index place lists only Markomanenthurm Zvikov. 17 printed marks Nr 1036-1052, 19 traces"
+  },
+  "62": {
+   "pdf": "ia09",
+   "pdf_page": 417,
+   "heading_text": "Romanische Hütten Zeichen. Buckelquaderthurm zu Bruck a. d. Leitha. (Nr 1053-1064); Kloster zu Heiligenkreuz bei Baden N. Oesterreich. (Nr 1065-1069)",
+   "years_printed": [],
+   "notes": "plate prints no year (style Romanisch only); index place lists only Bruck a. d. Leitha. 17 marks Nr 1053-1069, all traced"
+  },
+  "63": {
+   "pdf": "ia09",
+   "pdf_page": 419,
+   "heading_text": "Romanische Hütten-Zeichen. Pfarrkirche zu Botzen in Tirol (Nr 1070-1077); Karner zu Petronell bei Hainburg. (Nr 1078-1081); Pfarrkirche zu Petronell. (Nr 1082-1085); Dom zu Gurk in Kärnthen. (Nr 1086-1089)",
+   "years_printed": [],
+   "notes": "plate prints no year (style Romanisch only); index place lists only Pfarrkirche Botzen. 20 marks Nr 1070-1089, all traced"
+  },
+  "64": {
+   "pdf": "ia09",
+   "pdf_page": 421,
+   "heading_text": "Romanische Hütten-Zeichen. Buckelquaderthürme zu Pottendorf. (Nr 1090-1097); Pfarrkirche zu Zabor in Böhmen. (Nr 1098-1100); Karner zu D. Altenburg b. Hainburg. (Nr 1101); Baptisterium in Florenz. (Nr 1102)",
+   "years_printed": [],
+   "notes": "plate prints no year (style Romanisch only); index place lists only Pottendorf. 13 marks Nr 1090-1102, all traced"
+  },
+  "65": {
+   "pdf": "ia09",
+   "pdf_page": 423,
+   "heading_text": "Byzantinische Zeichen. St. Sala in Acri, gegenwärtig nächst der Marcuskirche in Venedig (Nr 1103-1105); Agia Sophia in Constantinopel. (nach Salzenberg.) (Nr 1106-1107)",
+   "years_printed": [],
+   "notes": "plate prints no year. Marks are drawn as double-outlined (shaded) strokes; all 5 traces (Nr 1103-1107) are broken, disconnected outline fragments, not usable as mark shapes"
+  },
+  "66": {
+   "pdf": "ia09",
+   "pdf_page": 425,
+   "heading_text": "Römische Zeichen. Servilianische Mauer, Palatin u. Capitol. (Nr 1108-1119); An den Bauresten des Diocletian'schen Palastes in Spalato. (Nr 1120-1127)",
+   "years_printed": [],
+   "notes": "plate prints no year (style Römisch only; the Diocletianic palace at Spalato is a Roman-period site but the plate gives no date). The plate spells it Servilianische Mauer (index: Servianische). 20 printed marks Nr 1108-1127, 19 traces; printed Nr 1125 (spoked wheel) not extracted"
+  },
+  "67": {
+   "pdf": "ia09",
+   "pdf_page": 427,
+   "heading_text": "Zeichen aus Pompeji. (Nr 1128-1139); Griechische Zeichen auf Samothrake. (Nr 1140-1147)",
+   "years_printed": [],
+   "notes": "plate prints no year (headings give place only: Pompeji, Samothrake). 20 printed marks Nr 1128-1147, 22 traces"
+  }
+ },
+ "items": {
+  "rziha.t01.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t01.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t01.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t01.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t01.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t01.06": {
+   "trace_ok": false,
+   "trace_note": "one printed mark (two parallel vertical strokes, printed Nr 7) cut into two separate traces"
+  },
+  "rziha.t01.07": {
+   "trace_ok": false,
+   "trace_note": "one printed mark (two parallel vertical strokes, printed Nr 7) cut into two separate traces"
+  },
+  "rziha.t01.08": {
+   "trace_ok": false,
+   "trace_note": "trace is a fragment of the shield border; the master mark inside the shield (printed Nr 1) was not extracted"
+  },
+  "rziha.t01.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t01.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t01.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t01.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t01.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t01.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t01.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t01.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t02.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t02.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t02.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t02.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t02.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t02.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t02.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t02.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t02.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t02.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t02.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t02.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t02.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t02.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t02.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t02.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t02.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t02.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t02.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t02.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t03.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t03.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t03.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t03.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t03.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t03.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t03.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t03.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t03.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t03.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t03.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t03.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t03.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t03.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t03.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t03.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t03.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t03.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t03.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t03.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t04.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t04.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t04.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t04.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t04.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t04.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t04.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t04.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t04.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t04.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t04.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t04.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t04.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t04.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t04.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t04.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t04.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t04.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t04.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t04.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t05.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t05.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t05.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t05.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t05.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t05.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t05.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t05.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t05.09": {
+   "trace_ok": false,
+   "trace_note": "stray single vertical stroke with no printed counterpart (fragment split from the 84/85 marks)"
+  },
+  "rziha.t05.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t05.11": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 85 (cross, dash, two vertical strokes) split: trace 11 has only one vertical, trace 12 is the other stroke alone"
+  },
+  "rziha.t05.12": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 85 (cross, dash, two vertical strokes) split: trace 11 has only one vertical, trace 12 is the other stroke alone"
+  },
+  "rziha.t05.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t05.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t05.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t05.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t05.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t05.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t05.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t05.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t05.21": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t05.22": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t06.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t06.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t06.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t06.04": {
+   "trace_ok": false,
+   "trace_note": "trace is the right-hand edge of the shield outline; the master mark inside the shield (printed Nr 100, Friedrich Schmidt) was not extracted"
+  },
+  "rziha.t06.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t06.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t06.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t06.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t06.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t06.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t06.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t06.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t06.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t06.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t06.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t06.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t06.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t07.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t07.02": {
+   "trace_ok": false,
+   "trace_note": "merges printed Nr 114 with the neighbouring small mark Nr 118 (bottom piece)"
+  },
+  "rziha.t07.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t07.04": {
+   "trace_ok": false,
+   "trace_note": "merges printed Nr 116 with the separate small cross Nr 120 below it"
+  },
+  "rziha.t07.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t07.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t07.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t07.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t07.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t07.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t07.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t07.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t07.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t07.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t07.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t07.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t07.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t07.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t08.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t08.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t08.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t08.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t08.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t08.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t08.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t08.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t08.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t08.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t08.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t08.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t08.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t08.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t08.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t08.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t08.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t08.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t09.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t09.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t09.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t09.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t09.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t09.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t09.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t09.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t09.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t09.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t09.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t09.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t09.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t09.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t09.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t09.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t09.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t09.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t09.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t10.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t10.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t10.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t10.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t10.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t10.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t10.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t10.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t10.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t10.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t10.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t10.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t10.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t10.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t10.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t10.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t10.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t10.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t11.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t11.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t11.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t11.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t11.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t11.06": {
+   "trace_ok": false,
+   "trace_note": "fragments of the interior of the shield (master mark of Peter Arler, printed Nr 198) - not a clean mark trace"
+  },
+  "rziha.t11.07": {
+   "trace_ok": false,
+   "trace_note": "right-hand arc of the shield outline, not a mark"
+  },
+  "rziha.t11.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t11.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t11.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t11.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t11.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t11.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t11.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t11.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t11.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t11.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t11.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t12.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t12.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t12.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t12.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t12.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t12.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t12.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t12.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t12.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t12.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t12.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t12.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t12.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t12.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t12.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t12.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t12.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t12.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t12.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t12.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t13.01": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 230 (a vertical stroke and an L-shape side by side) cut into two traces"
+  },
+  "rziha.t13.02": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 230 (a vertical stroke and an L-shape side by side) cut into two traces"
+  },
+  "rziha.t13.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t13.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t13.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t13.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t13.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t13.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t13.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t13.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t13.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t13.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t13.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t13.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t13.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t13.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t13.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t13.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t13.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t13.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t13.21": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t14.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t14.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t14.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t14.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t14.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t14.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t14.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t14.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t14.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t14.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t14.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t14.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t14.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t14.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t14.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t14.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t14.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t14.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t14.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t14.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t15.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t15.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t15.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t15.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t15.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t15.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t15.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t15.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t15.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t15.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t15.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t15.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t15.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t15.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t15.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t15.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t15.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t15.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t15.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t15.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t16.01": {
+   "trace_ok": false,
+   "trace_note": "merges printed Nr 290 (small hook mark) with printed Nr 291 (arrow and cross)"
+  },
+  "rziha.t16.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t16.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t16.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t16.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t16.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t16.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t16.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t16.09": {
+   "trace_ok": false,
+   "trace_note": "strokes broken into ragged dashes, trace of printed Nr 299 is degraded"
+  },
+  "rziha.t16.10": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 300 traced with broken vertical segments and a stray extra tick to the right"
+  },
+  "rziha.t16.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t16.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t16.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t16.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t16.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t16.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t16.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t16.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t16.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t17.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t17.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t17.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t17.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t17.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t17.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t17.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t17.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t17.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t17.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t17.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t17.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t17.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t17.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t17.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t17.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t17.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t17.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t17.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t17.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t18.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t18.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t18.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t18.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t18.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t18.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t18.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t18.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t18.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t18.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t18.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t18.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t18.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t18.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t18.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t18.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t18.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t18.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t18.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t18.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t19.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t19.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t19.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t19.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t19.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t19.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t19.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t19.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t19.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t19.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t19.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t19.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t19.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t19.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t19.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t19.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t19.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t19.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t20.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t20.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t20.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t20.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t20.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t20.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t20.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t20.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t20.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t20.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t20.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t20.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t20.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t20.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t20.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t20.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t20.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t20.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t20.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t20.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t21.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t21.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t21.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t21.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t21.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t21.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t21.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t21.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t21.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t21.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t21.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t21.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t21.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t21.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t21.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t21.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t21.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t21.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t21.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t21.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t22.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t22.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t22.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t22.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t22.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t22.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t22.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t22.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t22.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t22.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t22.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t22.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t22.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t22.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t22.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t22.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t22.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t22.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t22.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t22.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t23.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t23.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t23.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t23.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t23.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t23.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t23.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t23.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t23.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t23.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t23.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t23.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t23.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t23.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t23.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t23.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t23.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t23.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t23.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t23.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t24.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t24.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t24.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t24.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t24.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t24.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t24.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t24.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t24.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t24.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t24.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t24.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t24.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t24.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t24.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t24.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t24.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t24.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t24.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t24.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t25.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t25.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t25.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t25.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t25.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t25.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t25.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t25.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t25.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t25.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t25.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t25.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t25.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t25.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t25.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t25.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t25.17": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 488 is pale grey on the plate; trace lost the left diagonal stroke and has gaps"
+  },
+  "rziha.t25.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t25.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t25.20": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 489 is pale and thin on the plate; trace is partial (broken upper part)"
+  },
+  "rziha.t26.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t26.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t26.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t26.04": {
+   "trace_ok": false,
+   "trace_note": "merges printed Nr 493 (zigzag) with the separate small cross Nr 497 from the next row"
+  },
+  "rziha.t26.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t26.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t26.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t26.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t26.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t26.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t26.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t26.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t26.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t26.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t26.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t26.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t26.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t26.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t26.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t27.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t27.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t27.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t27.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t27.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t27.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t27.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t27.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t27.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t27.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t27.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t27.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t27.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t27.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t27.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t27.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t27.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t27.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t27.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t27.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t28.01": {
+   "trace_ok": false,
+   "trace_note": "shield with the master mark Hanns Stainmezz (Nr 530): trace is a set of broken fragments of the cross and shield outline, not a usable mark"
+  },
+  "rziha.t28.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t28.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t28.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t28.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t28.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t28.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t28.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t28.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t28.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t28.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t28.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t28.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t28.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t28.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t28.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t28.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t28.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t28.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t29.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t29.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t29.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t29.04": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 552 (vertical stroke above a V) split into two traces (4 = the vertical, 9 = the V)"
+  },
+  "rziha.t29.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t29.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t29.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t29.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t29.09": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 552 (vertical stroke above a V) split into two traces (4 = the vertical, 9 = the V)"
+  },
+  "rziha.t29.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t29.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t29.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t29.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t29.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t29.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t29.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t29.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t29.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t29.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t29.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t29.21": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t30.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t30.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t30.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t30.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t30.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t30.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t30.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t30.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t30.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t30.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t30.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t30.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t30.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t30.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t30.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t30.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t30.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t30.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t30.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t30.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t31.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t31.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t31.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t31.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t31.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t31.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t31.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t31.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t31.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t31.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t31.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t31.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t31.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t31.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t31.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t31.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t31.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t31.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t31.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t31.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t32.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t32.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t32.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t32.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t32.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t32.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t32.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t32.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t32.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t32.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t32.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t32.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t32.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t32.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t32.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t32.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t32.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t32.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t32.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t32.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t33.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t33.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t33.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t33.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t33.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t33.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t33.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t33.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t33.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t33.10": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 638 (diagonal stroke and an L-shaped corner) split into two traces"
+  },
+  "rziha.t33.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t33.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t33.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t33.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t33.15": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 638 (diagonal stroke and an L-shaped corner) split into two traces"
+  },
+  "rziha.t33.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t33.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t33.18": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 645 (three parallel strokes joined to two diverging diagonals) split into two half-traces"
+  },
+  "rziha.t33.19": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 645 (three parallel strokes joined to two diverging diagonals) split into two half-traces"
+  },
+  "rziha.t33.20": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 646 (two collinear diagonal strokes with a gap) traced as two separate marks"
+  },
+  "rziha.t33.21": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 646 (two collinear diagonal strokes with a gap) traced as two separate marks"
+  },
+  "rziha.t33.22": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t33.23": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t34.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t34.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t34.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t34.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t34.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t34.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t34.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t34.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t34.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t34.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t34.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t34.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t34.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t34.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t34.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t34.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t34.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t34.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t34.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t34.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t35.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t35.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t35.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t35.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t35.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t35.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t35.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t35.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t35.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t35.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t35.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t35.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t35.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t35.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t35.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t35.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t35.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t35.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t35.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t35.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t36.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t36.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t36.03": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 691 (vertical stroke above a V) split into two traces (3 = the vertical, 7 = the V)"
+  },
+  "rziha.t36.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t36.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t36.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t36.07": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 691 (vertical stroke above a V) split into two traces (3 = the vertical, 7 = the V)"
+  },
+  "rziha.t36.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t36.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t36.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t36.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t36.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t36.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t36.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t36.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t36.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t36.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t36.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t36.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t36.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t36.21": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t37.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t37.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t37.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t37.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t37.05": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 714 (shield with master mark) traced as the mark plus partial shield-outline arcs; not a clean mark trace"
+  },
+  "rziha.t37.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t37.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t37.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t37.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t37.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t37.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t37.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t37.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t37.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t37.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t37.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t38.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t38.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t38.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t38.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t38.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t38.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t38.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t38.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t38.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t38.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t38.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t38.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t38.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t38.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t39.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t39.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t39.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t39.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t39.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t39.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t39.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t39.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t39.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t39.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t39.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t39.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t39.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t39.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t39.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t39.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t39.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t40.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t40.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t40.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t40.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t40.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t40.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t40.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t40.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t40.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t40.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t40.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t40.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t40.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t40.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t40.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t40.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t40.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t41.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t41.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t41.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t41.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t41.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t41.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t41.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t41.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t41.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t41.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t42.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t42.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t42.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t42.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t42.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t42.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t42.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t42.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t42.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t42.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t42.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t42.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t42.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t42.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t44.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t44.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t44.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t44.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t44.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t44.06": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 816 (long vertical stroke with side arcs): trace is thin and broken into disconnected segments"
+  },
+  "rziha.t44.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t44.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t44.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t44.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t45.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t45.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t45.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t45.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t45.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t45.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t45.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t45.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t45.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t45.10": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 829 (master mark inside a trefoil of three circles) traced only as fragments of the trefoil and shield outline"
+  },
+  "rziha.t45.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t45.12": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 831 has a dashed arc on the left (uncertain part); trace drops the dashed portion"
+  },
+  "rziha.t45.13": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 832 split into two traces (upper arc with triangle, lower arc with V)"
+  },
+  "rziha.t45.14": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 832 split into two traces (upper arc with triangle, lower arc with V)"
+  },
+  "rziha.t46.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t46.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t46.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t46.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t46.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t46.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t46.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t46.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t46.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t46.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t46.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t46.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t46.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t46.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t46.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t46.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t46.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t46.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t46.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t46.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t47.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t47.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t47.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t47.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t47.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t47.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t47.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t47.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t47.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t47.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t47.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t47.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t47.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t47.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t48.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t48.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t48.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t48.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t48.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t48.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t48.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t48.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t48.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t48.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t48.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t48.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t48.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t48.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t48.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t48.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t48.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t49.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t49.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t49.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t49.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t49.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t49.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t49.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t49.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t49.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t50.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t50.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t50.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t50.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t50.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t50.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t50.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t50.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t50.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t50.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t50.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t50.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t50.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t50.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t50.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t50.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t50.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t50.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t50.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t50.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t51.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t51.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t51.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t51.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t51.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t51.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t51.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t51.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t51.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t51.10": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 923 (cross inside a quatrefoil outline) split into two traces (10 = quatrefoil outline, 12 = the cross)"
+  },
+  "rziha.t51.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t51.12": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 923 (cross inside a quatrefoil outline) split into two traces (10 = quatrefoil outline, 12 = the cross)"
+  },
+  "rziha.t51.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t51.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t51.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t51.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t51.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t51.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t52.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t52.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t52.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t52.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t52.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t52.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t52.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t53.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t53.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t53.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t53.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t53.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t53.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t53.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t54.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t54.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t54.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t54.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t54.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t54.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t54.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t55.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t55.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t55.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t55.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t55.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t55.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t55.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t56.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t56.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t56.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t56.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t56.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t56.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t56.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t57.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t57.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t57.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t57.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t57.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t57.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t57.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t57.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t57.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t57.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t57.11": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 975 (three parallel horizontal bars, one mark) cut into three separate line traces"
+  },
+  "rziha.t57.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t57.13": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 975 (three parallel horizontal bars, one mark) cut into three separate line traces"
+  },
+  "rziha.t57.14": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 975 (three parallel horizontal bars, one mark) cut into three separate line traces"
+  },
+  "rziha.t57.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t58.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t58.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t58.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t58.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t58.05": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 984 is a cross inside a dotted circle; trace keeps only the cross, the dotted circle is lost"
+  },
+  "rziha.t58.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t58.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t58.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t58.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t58.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t58.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t58.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t58.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t58.14": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 997 (a chevron above four short vertical bars) split into two traces"
+  },
+  "rziha.t58.15": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 997 (a chevron above four short vertical bars) split into two traces"
+  },
+  "rziha.t58.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t59.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t59.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t59.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t59.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t59.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t59.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t59.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t59.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t59.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t59.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t59.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t59.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t59.13": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 1010 has a dotted arc over the structure; trace lost the dotted arc (left with the base and ticks)"
+  },
+  "rziha.t59.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t59.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t59.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t59.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t59.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t59.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t59.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t60.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t60.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t60.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t60.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t60.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t60.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t60.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t60.08": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 1026 (three short horizontal bars with vertical ticks) split: trace 8 lacks the middle bar, trace 10 holds the middle bar and right vertical"
+  },
+  "rziha.t60.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t60.10": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 1026 (three short horizontal bars with vertical ticks) split: trace 8 lacks the middle bar, trace 10 holds the middle bar and right vertical"
+  },
+  "rziha.t60.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t60.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t60.13": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 1028 has a dotted circle on top of a line and square; trace lost the dotted circle"
+  },
+  "rziha.t60.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t60.15": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 1032 (two half-circles) traced as broken dashed arcs with large gaps"
+  },
+  "rziha.t60.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t60.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t60.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t61.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t61.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t61.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t61.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t61.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t61.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t61.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t61.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t61.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t61.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t61.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t61.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t61.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t61.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t61.15": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 1050 (two parallel chevrons) split into two single-chevron traces"
+  },
+  "rziha.t61.16": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 1050 (two parallel chevrons) split into two single-chevron traces"
+  },
+  "rziha.t61.17": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 1051 (two stair-step strokes) split into two single-stair traces"
+  },
+  "rziha.t61.18": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 1051 (two stair-step strokes) split into two single-stair traces"
+  },
+  "rziha.t61.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t62.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t62.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t62.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t62.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t62.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t62.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t62.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t62.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t62.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t62.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t62.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t62.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t62.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t62.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t62.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t62.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t62.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t63.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t63.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t63.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t63.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t63.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t63.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t63.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t63.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t63.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t63.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t63.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t63.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t63.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t63.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t63.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t63.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t63.17": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t63.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t63.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t63.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t64.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t64.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t64.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t64.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t64.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t64.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t64.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t64.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t64.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t64.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t64.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t64.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t64.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t65.01": {
+   "trace_ok": false,
+   "trace_note": "double-outlined (grey-filled) strokes were traced as broken thin edge fragments with large gaps; the printed mark shapes are only partly recoverable"
+  },
+  "rziha.t65.02": {
+   "trace_ok": false,
+   "trace_note": "double-outlined (grey-filled) strokes were traced as broken thin edge fragments with large gaps; the printed mark shapes are only partly recoverable"
+  },
+  "rziha.t65.03": {
+   "trace_ok": false,
+   "trace_note": "double-outlined (grey-filled) strokes were traced as broken thin edge fragments with large gaps; the printed mark shapes are only partly recoverable"
+  },
+  "rziha.t65.04": {
+   "trace_ok": false,
+   "trace_note": "double-outlined (grey-filled) strokes were traced as broken thin edge fragments with large gaps; the printed mark shapes are only partly recoverable"
+  },
+  "rziha.t65.05": {
+   "trace_ok": false,
+   "trace_note": "double-outlined (grey-filled) strokes were traced as broken thin edge fragments with large gaps; the printed mark shapes are only partly recoverable"
+  },
+  "rziha.t66.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t66.02": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t66.03": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t66.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t66.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t66.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t66.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t66.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t66.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t66.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t66.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t66.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t66.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t66.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t66.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t66.16": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t66.17": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 1124 (a vertical bar left of a crossed circle) split into two traces (17 = the bar, 18 = the crossed circle)"
+  },
+  "rziha.t66.18": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 1124 (a vertical bar left of a crossed circle) split into two traces (17 = the bar, 18 = the crossed circle)"
+  },
+  "rziha.t66.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t67.01": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t67.02": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 1129 (zigzag plus triangle, one mark) split into two traces"
+  },
+  "rziha.t67.03": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 1129 (zigzag plus triangle, one mark) split into two traces"
+  },
+  "rziha.t67.04": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t67.05": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t67.06": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t67.07": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t67.08": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t67.09": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t67.10": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t67.11": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t67.12": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t67.13": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t67.14": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t67.15": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t67.16": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 1142 (an L-shape and a separate vertical bar, one mark) split into two traces"
+  },
+  "rziha.t67.17": {
+   "trace_ok": false,
+   "trace_note": "printed Nr 1142 (an L-shape and a separate vertical bar, one mark) split into two traces"
+  },
+  "rziha.t67.18": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t67.19": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t67.20": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t67.21": {
+   "trace_ok": true,
+   "trace_note": null
+  },
+  "rziha.t67.22": {
+   "trace_ok": true,
+   "trace_note": null
+  }
+ }
+}

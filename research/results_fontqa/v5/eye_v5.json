@@ -1,0 +1,60 @@
+{
+ "_note": "eye review of the v5 candidates (results_fontqa/v5/glyphs, sheets drawn from the per-glyph candidates) and of the line comparison sheets. 'pick': the candidate used instead of the automatic choice; 'reject': glyphs for which the v4 outline is kept. Keys: family name or '*' (all families).",
+ "_reasons": {
+  "h": "the h pool is mostly mislocated boxes (pass 1: 3 clean standalone h); the '+miss' and consensus candidates close loops the v3 / v4 h does not have; the v4 shape restroked is kept",
+  "q": "q drawn from the instances with the following o erased (the v4 bar runs on into the o: spurious ink 0.07 on the held-out half)",
+  "t": "the consensus t is the clean two-stem gallows with the left loop; the v4 restroke draws a cramped right loop",
+  "lig_ckh": "the consensus candidate loses the h-curl at the right end of the bench; the v4 restroke keeps it",
+  "p_flatbar": "the '+miss' stroke is a dot beside the left loop",
+  "f_flatbar": "the '+miss' stroke is a scribble inside the loop; the consensus candidate draws a hook knot at the top",
+  "f": "the '+miss' stroke adds nothing on the held-out half",
+  "t_flatbar": "the '+miss' stroke adds nothing on the held-out half",
+  "c": "Hand 1: the consensus c curls back into a hook (an 's'-like tail the instances do not show by eye); the v4 restroke also passes",
+  "m": "the consensus m is the clean loop-and-tail figure; the other candidates cross the loop into a knot",
+  "lig_sh": "Hand 1: the consensus draws the plume as a cross; the v4 restroke keeps the curled plume",
+  "lig_cph": "the '+miss' strokes leave dots beside the bench; the consensus candidate is speckled",
+  "t@Hand1": "Hand 1: the PASS consensus t squashes the stems under overlapping loops; the v4 + added strokes t keeps the long stems",
+  "a@Hand2": "Hand 2: the consensus a has no tail (it is an o); the v4 restroke keeps the a's tail",
+  "lig_ch@Hand2": "Hand 2: the consensus ch is a single swash with no second c; the v4 restroke keeps both c strokes under the bar",
+  "lig_ckh@Hand2": "Hand 2: the consensus ckh is crowded with dots ('+miss'); the v4 restroke is clean",
+  "k@Hand4": "Hand 4: both pass; the consensus k reduces the loop to a dot, the v4 restroke keeps the loop",
+  "m@Hand4": "Hand 4: the consensus m drops the head loop; the v4 restroke keeps it (coverage 0.99)",
+  "lig_sh@Hand4": "Hand 4: the consensus sh adds a loop under the bench; v4 + added strokes keeps the plume joined and the bench clean",
+  "q@Hand3": "Hand 3: the heavy pen fills the small q loop in the instances, so neither the consensus nor the v4 restroke has it (a dagger shape); the line comparison shows the loop on the page; the unified family's q strokes (instances with the o erased) are drawn with the Hand 3 pen"
+ },
+ "pick": {
+  "VoynichWorkshop": {
+   "q": "mc",
+   "t": "mc",
+   "lig_ckh": "v4",
+   "p_flatbar": "v4",
+   "f_flatbar": "v4",
+   "f": "v4",
+   "t_flatbar": "v4"
+  },
+  "VoynichWorkshop-Hand1": {
+   "c": "v4",
+   "m": "mc",
+   "t": "v4+miss",
+   "lig_sh": "v4",
+   "lig_cph": "v4"
+  },
+  "*": {
+   "h": "v4"
+  },
+  "VoynichWorkshop-Hand2": {
+   "a": "v4",
+   "lig_ch": "v4",
+   "lig_ckh": "v4"
+  },
+  "VoynichWorkshop-Hand4": {
+   "k": "v4",
+   "m": "v4",
+   "lig_sh": "v4+miss"
+  },
+  "VoynichWorkshop-Hand3": {
+   "q": "unified:mc"
+  }
+ },
+ "reject": {}
+}

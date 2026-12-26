@@ -1,0 +1,1049 @@
+{
+ "version": "4.000",
+ "designer": "Voynich Workshop contributors",
+ "license": "SIL OFL 1.1",
+ "families": {
+  "VoynichWorkshop": {
+   "files": {
+    "VoynichWorkshop": {
+     "src": "results95/font_v3/fonts/VoynichWorkshop/VoynichWorkshop.ttf",
+     "ttf": "results_fontqa/fonts_v4/VoynichWorkshop/VoynichWorkshop.ttf",
+     "woff2": "results_fontqa/fonts_v4/VoynichWorkshop/VoynichWorkshop.woff2",
+     "family": "Voynich Workshop",
+     "retraced": [
+      "f",
+      "m",
+      "p",
+      "t",
+      "y",
+      "lig_cth",
+      "lig_ckh",
+      "p_flatbar",
+      "p_hook",
+      "t_flatbar",
+      "p_mixed"
+     ],
+     "patched": [
+      "lig_sh",
+      "lig_cth",
+      "t_hook",
+      "p_mixed"
+     ]
+    },
+    "VoynichWorkshop_dashboard": {
+     "src": "results95/font_v3/fonts/VoynichWorkshop/VoynichWorkshop_dashboard.ttf",
+     "ttf": "results_fontqa/fonts_v4/VoynichWorkshop/VoynichWorkshop_dashboard.ttf",
+     "woff2": "results_fontqa/fonts_v4/VoynichWorkshop/VoynichWorkshop_dashboard.woff2",
+     "family": "Voynich Workshop Dashboard",
+     "retraced": [
+      "f",
+      "m",
+      "p",
+      "t",
+      "y",
+      "lig_cth",
+      "lig_ckh",
+      "p_flatbar",
+      "p_hook",
+      "t_flatbar",
+      "p_mixed"
+     ],
+     "patched": [
+      "lig_sh",
+      "lig_cth",
+      "t_hook",
+      "p_mixed"
+     ]
+    }
+   },
+   "decisions": {
+    "f": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "g": {
+     "decision": "eye override",
+     "used": false
+    },
+    "h": {
+     "decision": "retrace not better than v3",
+     "used": false
+    },
+    "m": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "p": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "t": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "y": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "lig_sh": {
+     "decision": "eye override",
+     "used": false
+    },
+    "lig_cth": {
+     "decision": "improved, not PASS",
+     "used": true
+    },
+    "lig_ckh": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "lig_cph": {
+     "decision": "retrace not better than v3",
+     "used": false
+    },
+    "lig_cfh": {
+     "decision": "eye override",
+     "used": false
+    },
+    "p_flatbar": {
+     "decision": "PASS (in-sample: too few instances to split)",
+     "used": true
+    },
+    "p_hook": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "t_flatbar": {
+     "decision": "improved, not PASS",
+     "used": true
+    },
+    "t_hook": {
+     "decision": "eye override",
+     "used": false
+    },
+    "p_mixed": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "starter.p": {
+     "decision": "retrace not better than v3",
+     "used": false
+    },
+    "patch:lig_sh": {
+     "decision": "patch PASS",
+     "used": true
+    },
+    "patch:lig_cth": {
+     "decision": "patch FIX",
+     "used": true
+    },
+    "patch:lig_cph": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:lig_cfh": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:p_flatbar": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:t_flatbar": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:t_hook": {
+     "decision": "patch FIX",
+     "used": true
+    },
+    "patch:p_mixed": {
+     "decision": "patch PASS",
+     "used": true
+    },
+    "patch:starter.p": {
+     "decision": "patch not better",
+     "used": false
+    }
+   }
+  },
+  "VoynichWorkshop-Hand1": {
+   "files": {
+    "VoynichWorkshop-Hand1": {
+     "src": "results95/font_v3/fonts/VoynichWorkshop-Hand1/VoynichWorkshop-Hand1.ttf",
+     "ttf": "results_fontqa/fonts_v4/VoynichWorkshop-Hand1/VoynichWorkshop-Hand1.ttf",
+     "woff2": "results_fontqa/fonts_v4/VoynichWorkshop-Hand1/VoynichWorkshop-Hand1.woff2",
+     "family": "Voynich Workshop Hand 1",
+     "retraced": [
+      "c",
+      "f",
+      "g",
+      "k",
+      "n",
+      "p",
+      "t",
+      "y",
+      "lig_ckh",
+      "p_hook",
+      "t_flatbar",
+      "p_mixed"
+     ],
+     "patched": [
+      "d",
+      "lig_cth",
+      "lig_ckh"
+     ]
+    },
+    "VoynichWorkshop-Hand1_dashboard": {
+     "src": "results95/font_v3/fonts/VoynichWorkshop-Hand1/VoynichWorkshop-Hand1_dashboard.ttf",
+     "ttf": "results_fontqa/fonts_v4/VoynichWorkshop-Hand1/VoynichWorkshop-Hand1_dashboard.ttf",
+     "woff2": "results_fontqa/fonts_v4/VoynichWorkshop-Hand1/VoynichWorkshop-Hand1_dashboard.woff2",
+     "family": "Voynich Workshop Hand 1 Dashboard",
+     "retraced": [
+      "c",
+      "f",
+      "g",
+      "k",
+      "n",
+      "p",
+      "t",
+      "y",
+      "lig_ckh",
+      "p_hook",
+      "t_flatbar",
+      "p_mixed"
+     ],
+     "patched": [
+      "d",
+      "lig_cth",
+      "lig_ckh"
+     ]
+    }
+   },
+   "decisions": {
+    "c": {
+     "decision": "PASS (in-sample: too few instances to split)",
+     "used": true
+    },
+    "d": {
+     "decision": "retrace not better than v3",
+     "used": false
+    },
+    "e": {
+     "decision": "retrace not better than v3",
+     "used": false
+    },
+    "f": {
+     "decision": "improved, not PASS",
+     "used": true
+    },
+    "g": {
+     "decision": "PASS (in-sample: too few instances to split)",
+     "used": true
+    },
+    "h": {
+     "decision": "eye override",
+     "used": false
+    },
+    "k": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "m": {
+     "decision": "retrace not better than v3",
+     "used": false
+    },
+    "n": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "p": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "q": {
+     "decision": "eye override",
+     "used": false
+    },
+    "t": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "y": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "lig_sh": {
+     "decision": "eye override",
+     "used": false
+    },
+    "lig_cth": {
+     "decision": "retrace not better than v3",
+     "used": false
+    },
+    "lig_ckh": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "lig_cph": {
+     "decision": "retrace not better than v3",
+     "used": false
+    },
+    "lig_cfh": {
+     "decision": "eye override",
+     "used": false
+    },
+    "p_flatbar": {
+     "decision": "eye override",
+     "used": false
+    },
+    "p_hook": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "f_flatbar": {
+     "decision": "eye override",
+     "used": false
+    },
+    "t_flatbar": {
+     "decision": "PASS (in-sample: too few instances to split)",
+     "used": true
+    },
+    "t_hook": {
+     "decision": "retrace not better than v3",
+     "used": false
+    },
+    "p_mixed": {
+     "decision": "improved, not PASS",
+     "used": true
+    },
+    "starter.p": {
+     "decision": "eye override",
+     "used": false
+    },
+    "patch:d": {
+     "decision": "patch PASS",
+     "used": true
+    },
+    "patch:m": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:lig_sh": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:lig_cth": {
+     "decision": "patch FIX",
+     "used": true
+    },
+    "patch:lig_ckh": {
+     "decision": "patch PASS",
+     "used": true
+    },
+    "patch:lig_cfh": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:p_mixed": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:starter.p": {
+     "decision": "patch not better",
+     "used": false
+    }
+   }
+  },
+  "VoynichWorkshop-Hand2": {
+   "files": {
+    "VoynichWorkshop-Hand2": {
+     "src": "results95/font_v3/fonts/VoynichWorkshop-Hand2/VoynichWorkshop-Hand2.ttf",
+     "ttf": "results_fontqa/fonts_v4/VoynichWorkshop-Hand2/VoynichWorkshop-Hand2.ttf",
+     "woff2": "results_fontqa/fonts_v4/VoynichWorkshop-Hand2/VoynichWorkshop-Hand2.woff2",
+     "family": "Voynich Workshop Hand 2",
+     "retraced": [
+      "c",
+      "f",
+      "l",
+      "s",
+      "f_flatbar"
+     ],
+     "patched": [
+      "k",
+      "lig_sh",
+      "lig_cth",
+      "p_mixed"
+     ]
+    },
+    "VoynichWorkshop-Hand2_dashboard": {
+     "src": "results95/font_v3/fonts/VoynichWorkshop-Hand2/VoynichWorkshop-Hand2_dashboard.ttf",
+     "ttf": "results_fontqa/fonts_v4/VoynichWorkshop-Hand2/VoynichWorkshop-Hand2_dashboard.ttf",
+     "woff2": "results_fontqa/fonts_v4/VoynichWorkshop-Hand2/VoynichWorkshop-Hand2_dashboard.woff2",
+     "family": "Voynich Workshop Hand 2 Dashboard",
+     "retraced": [
+      "c",
+      "f",
+      "l",
+      "s",
+      "f_flatbar"
+     ],
+     "patched": [
+      "k",
+      "lig_sh",
+      "lig_cth",
+      "p_mixed"
+     ]
+    }
+   },
+   "decisions": {
+    "c": {
+     "decision": "PASS (in-sample: too few instances to split)",
+     "used": true
+    },
+    "d": {
+     "decision": "eye override",
+     "used": false
+    },
+    "f": {
+     "decision": "PASS (in-sample: too few instances to split)",
+     "used": true
+    },
+    "g": {
+     "decision": "eye override",
+     "used": false
+    },
+    "h": {
+     "decision": "eye override",
+     "used": false
+    },
+    "k": {
+     "decision": "eye override",
+     "used": false
+    },
+    "l": {
+     "decision": "improved, not PASS",
+     "used": true
+    },
+    "m": {
+     "decision": "retrace not better than v3",
+     "used": false
+    },
+    "p": {
+     "decision": "retrace not better than v3",
+     "used": false
+    },
+    "q": {
+     "decision": "eye override",
+     "used": false
+    },
+    "s": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "lig_sh": {
+     "decision": "eye override",
+     "used": false
+    },
+    "lig_cth": {
+     "decision": "eye override",
+     "used": false
+    },
+    "lig_cph": {
+     "decision": "eye override",
+     "used": false
+    },
+    "lig_cfh": {
+     "decision": "eye override",
+     "used": false
+    },
+    "p_hook": {
+     "decision": "retrace not better than v3",
+     "used": false
+    },
+    "f_flatbar": {
+     "decision": "PASS (in-sample: too few instances to split)",
+     "used": true
+    },
+    "p_mixed": {
+     "decision": "retrace not better than v3",
+     "used": false
+    },
+    "starter.p": {
+     "decision": "eye override",
+     "used": false
+    },
+    "patch:d": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:k": {
+     "decision": "patch PASS",
+     "used": true
+    },
+    "patch:p": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:lig_sh": {
+     "decision": "patch PASS",
+     "used": true
+    },
+    "patch:lig_cth": {
+     "decision": "patch FIX",
+     "used": true
+    },
+    "patch:lig_cph": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:lig_cfh": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:p_hook": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:p_mixed": {
+     "decision": "patch PASS",
+     "used": true
+    },
+    "patch:starter.p": {
+     "decision": "patch not better",
+     "used": false
+    }
+   }
+  },
+  "VoynichWorkshop-Hand3": {
+   "files": {
+    "VoynichWorkshop-Hand3": {
+     "src": "results95/font_v3/fonts/VoynichWorkshop-Hand3/VoynichWorkshop-Hand3.ttf",
+     "ttf": "results_fontqa/fonts_v4/VoynichWorkshop-Hand3/VoynichWorkshop-Hand3.ttf",
+     "woff2": "results_fontqa/fonts_v4/VoynichWorkshop-Hand3/VoynichWorkshop-Hand3.woff2",
+     "family": "Voynich Workshop Hand 3",
+     "retraced": [
+      "c",
+      "f",
+      "n",
+      "p",
+      "y",
+      "lig_cth",
+      "lig_ckh",
+      "f_flatbar",
+      "t_flatbar",
+      "p_mixed"
+     ],
+     "patched": [
+      "lig_sh",
+      "starter.p"
+     ]
+    },
+    "VoynichWorkshop-Hand3_dashboard": {
+     "src": "results95/font_v3/fonts/VoynichWorkshop-Hand3/VoynichWorkshop-Hand3_dashboard.ttf",
+     "ttf": "results_fontqa/fonts_v4/VoynichWorkshop-Hand3/VoynichWorkshop-Hand3_dashboard.ttf",
+     "woff2": "results_fontqa/fonts_v4/VoynichWorkshop-Hand3/VoynichWorkshop-Hand3_dashboard.woff2",
+     "family": "Voynich Workshop Hand 3 Dashboard",
+     "retraced": [
+      "c",
+      "f",
+      "n",
+      "p",
+      "y",
+      "lig_cth",
+      "lig_ckh",
+      "f_flatbar",
+      "t_flatbar",
+      "p_mixed"
+     ],
+     "patched": [
+      "lig_sh",
+      "starter.p"
+     ]
+    }
+   },
+   "decisions": {
+    "c": {
+     "decision": "PASS (in-sample: too few instances to split)",
+     "used": true
+    },
+    "f": {
+     "decision": "PASS (in-sample: too few instances to split)",
+     "used": true
+    },
+    "g": {
+     "decision": "eye override",
+     "used": false
+    },
+    "h": {
+     "decision": "eye override",
+     "used": false
+    },
+    "l": {
+     "decision": "retrace not better than v3",
+     "used": false
+    },
+    "n": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "p": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "q": {
+     "decision": "eye override",
+     "used": false
+    },
+    "t": {
+     "decision": "retrace not better than v3",
+     "used": false
+    },
+    "y": {
+     "decision": "PASS (in-sample: too few instances to split)",
+     "used": true
+    },
+    "lig_sh": {
+     "decision": "eye override",
+     "used": false
+    },
+    "lig_cth": {
+     "decision": "PASS (in-sample: too few instances to split)",
+     "used": true
+    },
+    "lig_ckh": {
+     "decision": "improved, not PASS",
+     "used": true
+    },
+    "lig_cph": {
+     "decision": "eye override",
+     "used": false
+    },
+    "lig_cfh": {
+     "decision": "eye override",
+     "used": false
+    },
+    "p_flatbar": {
+     "decision": "eye override",
+     "used": false
+    },
+    "p_hook": {
+     "decision": "eye override",
+     "used": false
+    },
+    "f_flatbar": {
+     "decision": "improved, not PASS",
+     "used": true
+    },
+    "t_flatbar": {
+     "decision": "PASS (in-sample: too few instances to split)",
+     "used": true
+    },
+    "p_mixed": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "starter.p": {
+     "decision": "eye override",
+     "used": false
+    },
+    "patch:l": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:lig_sh": {
+     "decision": "patch PASS",
+     "used": true
+    },
+    "patch:lig_cph": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:lig_cfh": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:p_flatbar": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:starter.p": {
+     "decision": "patch FIX",
+     "used": true
+    }
+   }
+  },
+  "VoynichWorkshop-Hand4": {
+   "files": {
+    "VoynichWorkshop-Hand4": {
+     "src": "results95/font_v3/fonts/VoynichWorkshop-Hand4/VoynichWorkshop-Hand4.ttf",
+     "ttf": "results_fontqa/fonts_v4/VoynichWorkshop-Hand4/VoynichWorkshop-Hand4.ttf",
+     "woff2": "results_fontqa/fonts_v4/VoynichWorkshop-Hand4/VoynichWorkshop-Hand4.woff2",
+     "family": "Voynich Workshop Hand 4",
+     "retraced": [
+      "f",
+      "l",
+      "m",
+      "n",
+      "p",
+      "y",
+      "lig_cth",
+      "lig_ckh",
+      "p_flatbar",
+      "p_hook",
+      "f_flatbar",
+      "p_mixed"
+     ],
+     "patched": [
+      "t",
+      "lig_sh",
+      "lig_cth",
+      "f_flatbar"
+     ]
+    },
+    "VoynichWorkshop-Hand4_dashboard": {
+     "src": "results95/font_v3/fonts/VoynichWorkshop-Hand4/VoynichWorkshop-Hand4_dashboard.ttf",
+     "ttf": "results_fontqa/fonts_v4/VoynichWorkshop-Hand4/VoynichWorkshop-Hand4_dashboard.ttf",
+     "woff2": "results_fontqa/fonts_v4/VoynichWorkshop-Hand4/VoynichWorkshop-Hand4_dashboard.woff2",
+     "family": "Voynich Workshop Hand 4 Dashboard",
+     "retraced": [
+      "f",
+      "l",
+      "m",
+      "n",
+      "p",
+      "y",
+      "lig_cth",
+      "lig_ckh",
+      "p_flatbar",
+      "p_hook",
+      "f_flatbar",
+      "p_mixed"
+     ],
+     "patched": [
+      "t",
+      "lig_sh",
+      "lig_cth",
+      "f_flatbar"
+     ]
+    }
+   },
+   "decisions": {
+    "f": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "g": {
+     "decision": "eye override",
+     "used": false
+    },
+    "h": {
+     "decision": "retrace not better than v3",
+     "used": false
+    },
+    "l": {
+     "decision": "PASS (in-sample: too few instances to split)",
+     "used": true
+    },
+    "m": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "n": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "p": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "q": {
+     "decision": "eye override",
+     "used": false
+    },
+    "t": {
+     "decision": "eye override",
+     "used": false
+    },
+    "y": {
+     "decision": "PASS (in-sample: too few instances to split)",
+     "used": true
+    },
+    "lig_sh": {
+     "decision": "eye override",
+     "used": false
+    },
+    "lig_cth": {
+     "decision": "improved, not PASS",
+     "used": true
+    },
+    "lig_ckh": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "lig_cph": {
+     "decision": "retrace not better than v3",
+     "used": false
+    },
+    "lig_cfh": {
+     "decision": "eye override",
+     "used": false
+    },
+    "p_flatbar": {
+     "decision": "PASS (in-sample: too few instances to split)",
+     "used": true
+    },
+    "p_hook": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "f_flatbar": {
+     "decision": "improved, not PASS",
+     "used": true
+    },
+    "t_flatbar": {
+     "decision": "retrace not better than v3",
+     "used": false
+    },
+    "t_hook": {
+     "decision": "eye override",
+     "used": false
+    },
+    "p_mixed": {
+     "decision": "improved, not PASS",
+     "used": true
+    },
+    "starter.p": {
+     "decision": "retrace not better than v3",
+     "used": false
+    },
+    "patch:t": {
+     "decision": "patch PASS",
+     "used": true
+    },
+    "patch:lig_sh": {
+     "decision": "patch PASS",
+     "used": true
+    },
+    "patch:lig_cth": {
+     "decision": "patch FIX",
+     "used": true
+    },
+    "patch:lig_cph": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:lig_cfh": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:p_flatbar": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:p_hook": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:f_flatbar": {
+     "decision": "patch PASS",
+     "used": true
+    },
+    "patch:t_hook": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:p_mixed": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:starter.p": {
+     "decision": "patch not better",
+     "used": false
+    }
+   }
+  },
+  "VoynichWorkshop-Hand5": {
+   "files": {
+    "VoynichWorkshop-Hand5": {
+     "src": "results95/font_v3/fonts/VoynichWorkshop-Hand5/VoynichWorkshop-Hand5.ttf",
+     "ttf": "results_fontqa/fonts_v4/VoynichWorkshop-Hand5/VoynichWorkshop-Hand5.ttf",
+     "woff2": "results_fontqa/fonts_v4/VoynichWorkshop-Hand5/VoynichWorkshop-Hand5.woff2",
+     "family": "Voynich Workshop Hand 5",
+     "retraced": [
+      "c",
+      "d",
+      "f",
+      "k",
+      "l",
+      "n",
+      "t",
+      "lig_cth",
+      "lig_ckh",
+      "p_hook",
+      "f_flatbar",
+      "p_mixed"
+     ],
+     "patched": [
+      "m",
+      "s",
+      "lig_sh",
+      "lig_cth",
+      "p_hook",
+      "f_flatbar"
+     ]
+    },
+    "VoynichWorkshop-Hand5_dashboard": {
+     "src": "results95/font_v3/fonts/VoynichWorkshop-Hand5/VoynichWorkshop-Hand5_dashboard.ttf",
+     "ttf": "results_fontqa/fonts_v4/VoynichWorkshop-Hand5/VoynichWorkshop-Hand5_dashboard.ttf",
+     "woff2": "results_fontqa/fonts_v4/VoynichWorkshop-Hand5/VoynichWorkshop-Hand5_dashboard.woff2",
+     "family": "Voynich Workshop Hand 5 Dashboard",
+     "retraced": [
+      "c",
+      "d",
+      "f",
+      "k",
+      "l",
+      "n",
+      "t",
+      "lig_cth",
+      "lig_ckh",
+      "p_hook",
+      "f_flatbar",
+      "p_mixed"
+     ],
+     "patched": [
+      "m",
+      "s",
+      "lig_sh",
+      "lig_cth",
+      "p_hook",
+      "f_flatbar"
+     ]
+    }
+   },
+   "decisions": {
+    "c": {
+     "decision": "PASS (in-sample: too few instances to split)",
+     "used": true
+    },
+    "d": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "f": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "g": {
+     "decision": "eye override",
+     "used": false
+    },
+    "h": {
+     "decision": "eye override",
+     "used": false
+    },
+    "k": {
+     "decision": "PASS (in-sample: too few instances to split)",
+     "used": true
+    },
+    "l": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "m": {
+     "decision": "eye override",
+     "used": false
+    },
+    "n": {
+     "decision": "PASS (in-sample: too few instances to split)",
+     "used": true
+    },
+    "p": {
+     "decision": "eye override",
+     "used": false
+    },
+    "q": {
+     "decision": "eye override",
+     "used": false
+    },
+    "s": {
+     "decision": "eye override",
+     "used": false
+    },
+    "t": {
+     "decision": "PASS (in-sample: too few instances to split)",
+     "used": true
+    },
+    "lig_sh": {
+     "decision": "eye override",
+     "used": false
+    },
+    "lig_cth": {
+     "decision": "improved, not PASS",
+     "used": true
+    },
+    "lig_ckh": {
+     "decision": "PASS (held-out)",
+     "used": true
+    },
+    "lig_cph": {
+     "decision": "retrace not better than v3",
+     "used": false
+    },
+    "lig_cfh": {
+     "decision": "eye override",
+     "used": false
+    },
+    "p_hook": {
+     "decision": "PASS (in-sample: too few instances to split)",
+     "used": true
+    },
+    "f_flatbar": {
+     "decision": "improved, not PASS",
+     "used": true
+    },
+    "p_mixed": {
+     "decision": "PASS (in-sample: too few instances to split)",
+     "used": true
+    },
+    "patch:m": {
+     "decision": "patch FIX",
+     "used": true
+    },
+    "patch:p": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:s": {
+     "decision": "patch FIX",
+     "used": true
+    },
+    "patch:lig_sh": {
+     "decision": "patch PASS",
+     "used": true
+    },
+    "patch:lig_cth": {
+     "decision": "patch FIX",
+     "used": true
+    },
+    "patch:lig_cph": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:lig_cfh": {
+     "decision": "patch not better",
+     "used": false
+    },
+    "patch:p_hook": {
+     "decision": "patch PASS",
+     "used": true
+    },
+    "patch:f_flatbar": {
+     "decision": "patch PASS",
+     "used": true
+    }
+   }
+  }
+ }
+}

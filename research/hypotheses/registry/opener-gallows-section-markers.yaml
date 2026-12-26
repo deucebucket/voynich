@@ -1,0 +1,35 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "opener-gallows-section-markers"
+title: "Paragraph-opening gallows (p, f) are section or topic markers, or titles and honorifics"
+family: "layout-markup"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issues #170, #169"
+  - "scripts29/REPORT29_OPENER_MARKERS.md"
+issues: [170, 169]
+predictions:
+  - "Test A: the 60-word vocabulary shift at paragraph breaks exceeds that at other line breaks in both Currier A and B (p < 0.01), against a null matched for window truncation"
+  - "Test B: remainders after stripping the opener gallows are rarer than ordinary line-initial words and recur on pages of the same section"
+simulator: null
+positive_controls:
+  - "A: Bede re-flowed to Voynich line lengths passes (p 0.0002); Italian fails (never p < 0.01). B: synthetic title+name openers pass; the Latin decorated-capital arm fails"
+nulls:
+  - "Within-page, within-page-and-truncation-class, and full-window variants; 10,000 permutations; word-shuffled Voynich negative (the prereg null fails it, so the matched variants are used)"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts29/PREREG29_OPENER_MARKERS.md (binding)."
+  G2:
+    status: "detectable"
+    evidence: "scripts29/REPORT29_OPENER_MARKERS.md: Test A sees a Bede-sized effect but not an Italian one (partly informative); the title control passes; the capital control fails, so the capital arm is uninformative."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "rejected"
+    evidence: "scripts29/REPORT29_OPENER_MARKERS.md: Test A as written (prereg null) is met (z +7.6) but the word-shuffled negative gives the same, so it is a window-length artifact; with truncation matched A p 0.21, B p 0.29; full windows A 0.94, B 0.33. Test B: remainders not rarer (p 0.36 all, 0.58 A, 0.52 B); recurrence p 0.26 all, A 0.88, B 0.023."
+  G5:
+    status: "partial"
+    evidence: "Currier A and B reported separately; Currier A full windows have only 16 usable breaks."
+verdict: "Section-marker and title or name readings are not supported: with window length matched, paragraph breaks do not shift vocabulary more than line breaks (A p 0.21, B p 0.29), and remainders after the opener gallows are not rarer than ordinary line-initial words (p 0.36). Caveats: the Italian control fails, so test A is only partly informative; the capital-letter arm cannot be judged; mid-line p/f words show no topic shift (exploratory, no control)."

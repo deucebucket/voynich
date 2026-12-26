@@ -1,0 +1,36 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "traced-press-copy-rtl-original"
+title: "MS 408 is a traced copy of a mirrored press transfer from a forward original (implies a right-to-left original)"
+family: "physical-production"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #84 (reopened with this version)"
+issues: [84]
+predictions:
+  - "Pen ductus and angle are the tracer's, i.e. normal left-to-right (expected; not discriminating)"
+  - "Because MS 408's straight margin is the LEFT one, the original's straight margin was the RIGHT one: the original was written right-to-left"
+  - "Mirrored Voynich glyph shapes resemble a period right-to-left script more than permuted pairings do; word-final-only glyphs parallel Hebrew/Arabic final forms"
+  - "A faint, diffuse transfer layer lies beneath the pen ink (below round 16's 16% detection limit)"
+simulator: null
+positive_controls:
+  - "Planned: planted faint transfer layers (2-10% contrast) under real pen ink; mirrored known RTL script exemplars"
+nulls:
+  - "Permuted glyph-to-script pairings; LTR scripts (Latin, Greek, Armenian) as controls"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts55/ preregistration (six preregistered predictions)."
+  G2:
+    status: "detectable"
+    evidence: "scripts55/REPORT55_PRESS_COPY.md: simulated tracing and transfer separated on 48/48 pages, mirrored f116v and pages flagged, planted 5% mirrored ghost detected 100% with 3% false positives. Review #298: ductus controls are true by construction and f116v is one weak reference."
+  G3:
+    status: "untested"
+    evidence: "Not run."
+  G4:
+    status: "rejected"
+    evidence: "Narrow (round 55; review #298 grade sound with caveats): not mirrored (axis 133-134 degrees on all pages tested, mirror 47, slant +2.1 forward) and ductus like the direct Latin hand f116v (width CV 0.164 vs 0.171 vs even tracing 0.104). The facing-page offset (18/160 hosts vs 2.7% decoys, p 2.4e-6) is unexplained and carried by drawing/paint set-off, not text; its decoys are not matched for section. Text level pending round 49."
+  G5:
+    status: "untested"
+    evidence: "Not run."
+verdict: "Untested. Survives round 16 only under the forced condition that the original was written right-to-left; the glyph-shape and underlayer tests decide it. Round 55 entered (Independent review #298 (review/REVIEW_37_68.md)): image evidence does not support a traced press-copy; narrow. C6 (facing-page offset) is unexplained."

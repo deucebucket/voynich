@@ -1,0 +1,9 @@
+{
+ "amendment": 1,
+ "date": "2026-11-18",
+ "made_before_any_voynich_number_in_round_19": true,
+ "what": "PC1a planted class is the fixed list ad, est, qui, cum, ut (Bede counts 318-417, page-local E >= 2 before planting; only 5 Bede words clear E >= 2 at useful rank) instead of 12 random words with count 120-600; recall rule stays 80% (4 of 5), false-flag rule unchanged",
+ "why": "The first control run (language controls and positive controls only) planted words with count 120-600. Page-local expected doubles E for a word of count c is about c^2/N * (pairs/N); for c near 120 that is E < 1, below the pre-registered tested-word floor E >= 2, so those words are untestable by design (strong run: 9 of 12 planted flagged, 0 false flags; the 3 unflagged all had E < 2). That is a construction error in the control, not a detector failure. The test thresholds are unchanged.",
+ "first_run_result_kept": "strong p=0.35: n_doubles 1192 vs null 146.5 (z 83); recall 9/12 = 0.75, false over 0. Weak p=0.06: 143 vs 117.6 (z 2.3), recall 5/12. Overwritten in results19/doubling_controls.json by the amended run; numbers quoted here.",
+ "criteria_unchanged": "all thresholds in criteria.json"
+}

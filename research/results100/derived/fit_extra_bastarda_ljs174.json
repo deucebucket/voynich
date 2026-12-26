@@ -1,0 +1,298 @@
+{
+ "set|bastarda_ljs174": {
+  "k": 24,
+  "n_subsets": 20,
+  "obs": [
+   234.2040756171535,
+   117.32860506122702,
+   522.5995006521632,
+   0.0,
+   0.0
+  ],
+  "null_mean": [
+   238.04957883917143,
+   116.84035456105602,
+   535.8885741775248,
+   0.04659295293251045,
+   1.7538314000877595
+  ],
+  "null_sd": [
+   1.967107877127459,
+   1.165314516326929,
+   3.2739022643188505,
+   0.2615570224006191,
+   0.8304246147399296
+  ],
+  "z": [
+   -1.9549020492351232,
+   0.4189860273010116,
+   -4.059092925935994,
+   -0.17813688321856075,
+   -2.111969427261078
+  ],
+  "p": [
+   0.972027972027972,
+   0.34865134865134867,
+   1.0,
+   0.7632367632367633,
+   0.993006993006993
+  ],
+  "coherent": {
+   "devanagari": 228.4806728767413,
+   "bengali": 209.2822172710581,
+   "telugu": 198.02168850174127,
+   "kannada": 205.8205162826138,
+   "gujarati": 245.75765222855438,
+   "gurmukhi": 212.36153259586882,
+   "sinhala": 210.43135694732837,
+   "thai": 214.38277222802066,
+   "lao": 223.23983916112905,
+   "khmer": 208.9208891460581,
+   "tibetan": 236.15010612636374,
+   "myanmar": 225.44188592806313,
+   "ethiopic": 235.8369052184239,
+   "georgian": 243.02010241862732,
+   "armenian": 228.56632041140992,
+   "hebrew": 239.5768644157009,
+   "arabic": 222.63385232540037,
+   "syriac": 241.1287443565387,
+   "gothic": 230.29327024048288,
+   "cyrillic": 231.0706024292164,
+   "cherokee": 226.79707878261374,
+   "canadian": 150.5512682142969,
+   "katakana": 200.4465195166416,
+   "hiragana": 211.60567287674127,
+   "balinese": 213.68086818924127,
+   "javanese": 194.30000915836868,
+   "meetei": 231.14034050136374,
+   "nko": 239.17948865705904,
+   "olchiki": 227.3527431892413,
+   "oriya": 185.52168850174127,
+   "thaana": 247.49071405306313,
+   "yi": 149.4904405665061,
+   "hangul_jamo": 210.57654843204688,
+   "bopomofo": 234.41145866542624
+  },
+  "coherent_max": 247.49071405306313,
+  "above_all_coherent": false,
+  "coherent_rank": 10,
+  "n_coherent": 34,
+  "coherent_z": 0.7087988234506641,
+  "ratio": 0.9838457885925689,
+  "cols": [
+   "gain_l20",
+   "gain_l10",
+   "gain_l40",
+   "X_contribution",
+   "Y_contribution"
+  ],
+  "describe": {
+   "gain": 260.37598008068926,
+   "grammar": [
+    "id|none"
+   ],
+   "rule_use": {
+    "id|none": 27
+   },
+   "n_explained": 27,
+   "pairs": [
+    {
+     "target": "voy|d",
+     "source": "bastarda_ljs174|ljs174.f76v.s_round_3",
+     "rule": "id|none",
+     "D": 0.238525390625,
+     "bits": 10.01843547821045
+    },
+    {
+     "target": "voy|e",
+     "source": "bastarda_ljs174|ljs174.f76v.c_1",
+     "rule": "id|none",
+     "D": 0.302490234375,
+     "bits": 11.29773235321045
+    },
+    {
+     "target": "voy|c",
+     "source": "bastarda_ljs174|ljs174.f76v.c_1",
+     "rule": "id|none",
+     "D": 0.336669921875,
+     "bits": 11.98132610321045
+    },
+    {
+     "target": "voy|g",
+     "source": "bastarda_ljs174|ljs174.f76v.f_1",
+     "rule": "id|none",
+     "D": 0.357177734375,
+     "bits": 12.39148235321045
+    },
+    {
+     "target": "voy|m",
+     "source": "bastarda_ljs174|ljs174.f76v.l_2",
+     "rule": "id|none",
+     "D": 0.3740234375,
+     "bits": 12.72839641571045
+    },
+    {
+     "target": "voy|s",
+     "source": "bastarda_ljs174|ljs174.f76v.p_1",
+     "rule": "id|none",
+     "D": 0.404052734375,
+     "bits": 13.32898235321045
+    },
+    {
+     "target": "voy|x",
+     "source": "bastarda_ljs174|ljs174.f76v.n_1",
+     "rule": "id|none",
+     "D": 0.405517578125,
+     "bits": 13.35827922821045
+    },
+    {
+     "target": "voy|a",
+     "source": "bastarda_ljs174|ljs174.f76v.o_3",
+     "rule": "id|none",
+     "D": 0.435791015625,
+     "bits": 13.96374797821045
+    },
+    {
+     "target": "voy|ch",
+     "source": "bastarda_ljs174|ljs174.f76v.u_4",
+     "rule": "id|none",
+     "D": 0.44189453125,
+     "bits": 14.08581829071045
+    },
+    {
+     "target": "voy|h",
+     "source": "bastarda_ljs174|ljs174.f76v.r_normal_1",
+     "rule": "id|none",
+     "D": 0.453857421875,
+     "bits": 14.32507610321045
+    },
+    {
+     "target": "voy|k",
+     "source": "bastarda_ljs174|ljs174.f76v.t_1",
+     "rule": "id|none",
+     "D": 0.456787109375,
+     "bits": 14.38366985321045
+    },
+    {
+     "target": "voy|i",
+     "source": "bastarda_ljs174|ljs174.f76v.r_normal_1",
+     "rule": "id|none",
+     "D": 0.467529296875,
+     "bits": 14.59851360321045
+    },
+    {
+     "target": "voy|ckh",
+     "source": "bastarda_ljs174|ljs174.f76v.a_1",
+     "rule": "id|none",
+     "D": 0.486083984375,
+     "bits": 14.96960735321045
+    },
+    {
+     "target": "voy|f",
+     "source": "bastarda_ljs174|ljs174.f76v.p_1",
+     "rule": "id|none",
+     "D": 0.490234375,
+     "bits": 15.05261516571045
+    },
+    {
+     "target": "voy|q",
+     "source": "bastarda_ljs174|ljs174.f76v.f_1",
+     "rule": "id|none",
+     "D": 0.5029296875,
+     "bits": 15.30652141571045
+    },
+    {
+     "target": "voy|sh",
+     "source": "bastarda_ljs174|ljs174.f76v.c_2",
+     "rule": "id|none",
+     "D": 0.5107421875,
+     "bits": 15.46277141571045
+    },
+    {
+     "target": "voy|t",
+     "source": "bastarda_ljs174|ljs174.f76v.a_2",
+     "rule": "id|none",
+     "D": 0.5126953125,
+     "bits": 15.50183391571045
+    },
+    {
+     "target": "voy|y",
+     "source": "bastarda_ljs174|ljs174.f76v.l_2",
+     "rule": "id|none",
+     "D": 0.51318359375,
+     "bits": 15.51159954071045
+    },
+    {
+     "target": "voy|l",
+     "source": "bastarda_ljs174|ljs174.f76v.l_1",
+     "rule": "id|none",
+     "D": 0.5263671875,
+     "bits": 15.77527141571045
+    },
+    {
+     "target": "voy|r",
+     "source": "bastarda_ljs174|ljs174.f76v.l_3",
+     "rule": "id|none",
+     "D": 0.56298828125,
+     "bits": 16.507692337036133
+    },
+    {
+     "target": "voy|p",
+     "source": "bastarda_ljs174|ljs174.f76v.q_1",
+     "rule": "id|none",
+     "D": 0.578125,
+     "bits": 16.810426712036133
+    },
+    {
+     "target": "voy|o",
+     "source": "bastarda_ljs174|ljs174.f76v.s_round_1",
+     "rule": "id|none",
+     "D": 0.6767578125,
+     "bits": 18.783082962036133
+    },
+    {
+     "target": "voy|n",
+     "source": "bastarda_ljs174|ljs174.f76v.t_1",
+     "rule": "id|none",
+     "D": 0.69873046875,
+     "bits": 19.222536087036133
+    },
+    {
+     "target": "voy|cth",
+     "source": "bastarda_ljs174|ljs174.f76v.a_1",
+     "rule": "id|none",
+     "D": 0.7109375,
+     "bits": 19.466676712036133
+    },
+    {
+     "target": "voy|v",
+     "source": "bastarda_ljs174|ljs174.f76v.n_1",
+     "rule": "id|none",
+     "D": 0.7275390625,
+     "bits": 19.798707962036133
+    },
+    {
+     "target": "voy|cfh",
+     "source": "bastarda_ljs174|ljs174.f76v.u_3",
+     "rule": "id|none",
+     "D": 0.82958984375,
+     "bits": 21.839723587036133
+    },
+    {
+     "target": "voy|cph",
+     "source": "bastarda_ljs174|ljs174.f76v.o_2",
+     "rule": "id|none",
+     "D": 0.97998046875,
+     "bits": 24.847536087036133
+    }
+   ]
+  },
+  "scrambled": {
+   "scr1": 141.5183978430366,
+   "scr2": 141.85650940859335,
+   "scr3": 130.4726371227202,
+   "scr4": 155.54333236391955,
+   "scr5": 156.66290909656294
+  }
+ }
+}

@@ -1,0 +1,14 @@
+id: "k36-bench-crossbar-height"
+code: "K36"
+title: "The bench crossbar crosses the legs of every bench gallows at about 0.8 of the leg height"
+strength: "exploratory"
+kind: "finding"
+statement: "Eye judgement on 26 bench crops (cth 11, ckh 8, cph 4, cfh 3): the bar crosses the legs in 26 of 26, median height 0.80 (range 0.65 to 0.85), extending past the legs on both sides in 24 of 26. Five of seven readable cph/cfh crops also show a long stroke through the leg at mid height."
+evidence:
+  - "scripts33/REPORT33_GALLOWS_NUBS.md"
+  - "results33/eye_breakdown.json"
+caveats:
+  - "One labeller, no agreement figure; four bench fields were re-entered after unblinding (first pass 22/26)."
+  - "Descriptive, no test."
+cells:
+  - {"c": "glyph-composition-bench-gallows", "r": "compatible", "why": "A bench as gallows plus a crossing ch bar at a fixed height is the composition it describes."}

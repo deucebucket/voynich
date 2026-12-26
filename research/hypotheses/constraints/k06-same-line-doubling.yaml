@@ -1,0 +1,43 @@
+id: "k06-same-line-doubling"
+code: "K06"
+title: "Identical adjacent words on a line occur above chance, concentrated in a few words and in each dialect separately"
+strength: "consistent"
+kind: "finding"
+statement: "285 same-line doubles vs 221.2 +- 14.4 under the within-page shuffle (ratio 1.29, z +4.4). Over: chol 24 vs 8.1 (z +5.5), qokeedy 18 vs 6.9 (z +4.2); under: daiin 11 vs 29.4. Doubles avoid line edges (line-initial z -3.0). chol, chor and shol double in Currier A, the qok- words in B. Runs of 3 or more are not above chance (P(3+|2+) 0.0365 vs 0.0232, z +1.4)."
+evidence:
+  - "scripts19/REPORT19_TEXT_STRUCTURE.md"
+  - "results19/doubling_voynich.json"
+  - "scripts20/REPORT20_GENRE_CONTROLS.md"
+caveats:
+  - "Replication across A and B is underpowered (pre-registered verdict not_stable); the discover-and-replicate statistic is post hoc and suggestive only."
+  - "Four language controls avoid doubling (ratios 0.02 to 0.06); no natural genre tested shows it."
+cells:
+  - {"c": "altered-state-imagery", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "astral-herbal-behenian", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "closed-group-secret-text", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "copying-drift-composite-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "diplomatic-or-war-item", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "fifteenth-century-hoax", "r": "silent", "why": "No signatures stated; the statistical side is judged through the generator contenders."}
+  - {"c": "first-person-diary", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "ghost-text-contamination", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "gift-dowry-heirloom-circulation", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "instruction-book", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "local-copy-near-repeats", "r": "compatible", "why": "Doubles are the exact-repeat end of local copying; round 19 finds near-copies clustered around them."}
+  - {"c": "lost-settlement-relic", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "magnified-views-drawn-as-plants", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "many-to-one-t9-squeeze", "r": "contradicts", "why": "Probe: 4 to 12 keys give at most 1.3 doublings per 1000 against Voynich 8.0 (one run, Bede).", "scope": "leg"}
+  - {"c": "medical-astro-balneological-manual", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "mirror-master-press-copy", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "modern-forgery-voynich-1912", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "nomina-sacra-opening-marks", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "paradise-sacred-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "persecution-driven-secrecy", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "pigment-degradation-alien-plants", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "plants-drawn-from-memory", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "private-household-book", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "sixteenth-century-fake", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "souvenir-travel-piece", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "timm-schinner-generator", "r": "unknown", "why": "The project's own generator overshoots doubling (1,238 vs 285); a faithful one is not built."}
+  - {"c": "traced-press-copy-rtl-original", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "trade-prestige-good", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "working-notebook", "r": "predicts", "why": "List items and ditto repeats give adjacent identical words."}

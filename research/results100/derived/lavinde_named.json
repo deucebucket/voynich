@@ -1,0 +1,486 @@
+{
+ "lavinde_k03_y__owner_crop": {
+  "source": "lavinde1379.k03.pt_y (Meister 1906 p. 171, key 3 (Vat. Arch. Collect. 393, 1379))",
+  "query": "Owner's uploaded Voynich crop (folio not identified; see report)",
+  "identity_D": 0.6287305355072021,
+  "rot180_none_D": 0.6050705909729004,
+  "mirTB_none_D": 0.6164290308952332,
+  "best_rule": "rot180|add_loop",
+  "best_D": 0.4810178577899933,
+  "top5": [
+   [
+    "rot180|add_loop",
+    0.4810178577899933
+   ],
+   [
+    "rot180|add_tail",
+    0.48250067234039307
+   ],
+   [
+    "mirTB|add_tail",
+    0.4918317496776581
+   ],
+   [
+    "rot180|curl",
+    0.49723705649375916
+   ],
+   [
+    "mirTB|curl",
+    0.5049852132797241
+   ]
+  ],
+  "null_letters": {
+   "n": 114,
+   "decile": 5,
+   "mean": 0.9089070558547974,
+   "sd": 0.2037302851676941,
+   "p": 0.017391304347826087
+  },
+  "rank_among_cipher_signs": 123,
+  "n_cipher": 332,
+  "rank_pool": "cipher",
+  "nearest_cipher_signs": [
+   [
+    0.21035824716091156,
+    "lavinde1379.k13.pt_p"
+   ],
+   [
+    0.2527647018432617,
+    "lavinde1379.k03.pt_a"
+   ],
+   [
+    0.2531792223453522,
+    "lavinde1379.k13.pt_i"
+   ],
+   [
+    0.2780822217464447,
+    "lavinde1379.k08.null_2"
+   ],
+   [
+    0.2809625566005707,
+    "lavinde1379.k08.pt_f"
+   ]
+  ],
+  "random_pairs": {
+   "n": 200,
+   "mean": 0.6899994015693665,
+   "sd": 0.3123558759689331,
+   "percentile_of_this_pair": 27.500000000000004
+  }
+ },
+ "lavinde_k04_n__at176": {
+  "source": "lavinde1379.k04.pt_n (Meister 1906 p. 172, key 4 (1379); Owner's Symbol Lab equation flips it both ways (= rot180))",
+  "query": "v2 master @176 (ZL 3 times; RF1b writes @176 where ZL has k)",
+  "identity_D": 0.5320087671279907,
+  "rot180_none_D": 0.5617913603782654,
+  "mirTB_none_D": 0.5840957760810852,
+  "best_rule": "mirLR|add_cross",
+  "best_D": 0.4350264370441437,
+  "top5": [
+   [
+    "mirLR|add_cross",
+    0.4350264370441437
+   ],
+   [
+    "id|add_plume",
+    0.4456031322479248
+   ],
+   [
+    "rot180|add_plume",
+    0.4459730088710785
+   ],
+   [
+    "mirLR|add_plume",
+    0.4470781981945038
+   ],
+   [
+    "mirLR|curl",
+    0.45036453008651733
+   ]
+  ],
+  "null_letters": {
+   "n": 123,
+   "decile": 4,
+   "mean": 0.545914888381958,
+   "sd": 0.13216820359230042,
+   "p": 0.21774193548387097
+  },
+  "rank_among_cipher_signs": 149,
+  "n_cipher": 332,
+  "rank_pool": "cipher",
+  "nearest_cipher_signs": [
+   [
+    0.21145159006118774,
+    "lavinde1379.k15.pt_y"
+   ],
+   [
+    0.21600410342216492,
+    "petrus1363.p36.lower_u"
+   ],
+   [
+    0.21643772721290588,
+    "petrus1363.p99.lower_o"
+   ],
+   [
+    0.2248729169368744,
+    "lavinde1379.k01.pt_l"
+   ],
+   [
+    0.22758479416370392,
+    "lavinde1379.k12.pt_u"
+   ]
+  ],
+  "random_pairs": {
+   "n": 200,
+   "mean": 0.6899994015693665,
+   "sd": 0.3123558759689331,
+   "percentile_of_this_pair": 20.0
+  }
+ },
+ "lavinde_k13_z__f1r_04": {
+  "source": "lavinde1379.k13.pt_z (Meister 1906 p. 173, key 13 (1379); a pi shape, Owner flips it vertically (= mirTB))",
+  "query": "data56 f1r_04, the f1r red V with curled arms (round 35 G6 = @252/@253, paragraph-start marks)",
+  "identity_D": 0.9814615249633789,
+  "rot180_none_D": 0.934026837348938,
+  "mirTB_none_D": 0.9282669425010681,
+  "best_rule": "mirTB|add_plume",
+  "best_D": 0.3496897518634796,
+  "top5": [
+   [
+    "mirTB|add_plume",
+    0.3496897518634796
+   ],
+   [
+    "mirTB|add_loop",
+    0.371721088886261
+   ],
+   [
+    "id|add_plume",
+    0.39591336250305176
+   ],
+   [
+    "mirLR|add_loop",
+    0.4158918559551239
+   ],
+   [
+    "id|add_loop",
+    0.42580747604370117
+   ]
+  ],
+  "null_letters": {
+   "n": 123,
+   "decile": 1,
+   "mean": 0.6836560964584351,
+   "sd": 0.20315204560756683,
+   "p": 0.008064516129032258
+  },
+  "rank_among_cipher_signs": 4,
+  "n_cipher": 332,
+  "rank_pool": "cipher",
+  "nearest_cipher_signs": [
+   [
+    0.27154189348220825,
+    "lavinde1379.k13.pt_t"
+   ],
+   [
+    0.2856843173503876,
+    "lavinde1379.k08.pt_s"
+   ],
+   [
+    0.32602131366729736,
+    "lavinde1379.k23.pt_x"
+   ],
+   [
+    0.3496897518634796,
+    "lavinde1379.k13.pt_z"
+   ],
+   [
+    0.35200250148773193,
+    "lavinde1379.k03.pt_r"
+   ]
+  ],
+  "random_pairs": {
+   "n": 200,
+   "mean": 0.6899994015693665,
+   "sd": 0.3123558759689331,
+   "percentile_of_this_pair": 9.5
+  }
+ },
+ "lavinde_k03_f__v3h3_x": {
+  "source": "lavinde1379.k03.pt_f (Meister 1906 p. 171, key 3 (1379); Owner flips it vertically (= mirTB))",
+  "query": "font v3 Hand 3 master x (results95/font_v3/glyphs/VoynichWorkshop-Hand3/x.svg)",
+  "identity_D": 0.6855305433273315,
+  "rot180_none_D": 0.5292218327522278,
+  "mirTB_none_D": 0.5342906713485718,
+  "best_rule": "mirTB|add_cross",
+  "best_D": 0.4549836814403534,
+  "top5": [
+   [
+    "mirTB|add_cross",
+    0.4549836814403534
+   ],
+   [
+    "rot180|add_cross",
+    0.46506068110466003
+   ],
+   [
+    "mirTB|straighten",
+    0.4723920226097107
+   ],
+   [
+    "rot180|straighten",
+    0.47812339663505554
+   ],
+   [
+    "mirTB|add_fork",
+    0.49551692605018616
+   ]
+  ],
+  "null_letters": {
+   "n": 123,
+   "decile": 1,
+   "mean": 0.5393211841583252,
+   "sd": 0.19615930318832397,
+   "p": 0.3467741935483871
+  },
+  "rank_among_cipher_signs": 66,
+  "n_cipher": 332,
+  "rank_pool": "cipher",
+  "nearest_cipher_signs": [
+   [
+    0.2645128667354584,
+    "lavinde1379.k12.pt_r"
+   ],
+   [
+    0.2863278090953827,
+    "lavinde1379.k23.null_6"
+   ],
+   [
+    0.3112809360027313,
+    "lavinde1379.k23.pt_n"
+   ],
+   [
+    0.3118472695350647,
+    "lavinde1379.k02.pt_u"
+   ],
+   [
+    0.3119580149650574,
+    "petrus1363.p99.lower_o"
+   ]
+  ],
+  "random_pairs": {
+   "n": 200,
+   "mean": 0.6899994015693665,
+   "sd": 0.3123558759689331,
+   "percentile_of_this_pair": 24.0
+  }
+ },
+ "cappelli_pXXXI_04__sh": {
+  "source": "cappelli pXXXI_04 (Cappelli 1899/1901 p. XXXI, '= esse' (two e's, each with a hooked stroke above), retraced in data101)",
+  "query": "v2 master sh",
+  "identity_D": 1.4575369358062744,
+  "rot180_none_D": 1.5269612073898315,
+  "mirTB_none_D": 1.466286063194275,
+  "best_rule": "antitranspose|drop_long",
+  "best_D": 1.1541292667388916,
+  "top5": [
+   [
+    "antitranspose|drop_long",
+    1.1541292667388916
+   ],
+   [
+    "mirLR|drop_long",
+    1.1609033346176147
+   ],
+   [
+    "rot90|drop_long",
+    1.1854721307754517
+   ],
+   [
+    "rot180|drop_long",
+    1.1918785572052002
+   ],
+   [
+    "mirLR|straighten",
+    1.2099779844284058
+   ]
+  ],
+  "null_letters": {
+   "n": 114,
+   "decile": 5,
+   "mean": 0.7981522679328918,
+   "sd": 0.1803879737854004,
+   "p": 0.9739130434782609
+  },
+  "rank_among_cipher_signs": 38,
+  "n_cipher": 40,
+  "rank_pool": "cappelli",
+  "nearest_cipher_signs": [
+   [
+    0.33137160539627075,
+    "cappelli_verified|pXXVI_02"
+   ],
+   [
+    0.4220235049724579,
+    "cappelli_verified|pXXXII_04"
+   ],
+   [
+    0.4532318711280823,
+    "cappelli_verified|pXXVII_03 (retraced)"
+   ],
+   [
+    0.46714600920677185,
+    "cappelli_verified|pXXXIV_01"
+   ],
+   [
+    0.4952467083930969,
+    "cappelli_verified|pXXVI_14"
+   ]
+  ],
+  "random_pairs": {
+   "n": 200,
+   "mean": 0.6899994015693665,
+   "sd": 0.3123558759689331,
+   "percentile_of_this_pair": 90.0
+  }
+ },
+ "cappelli_pXXXI_04__ch": {
+  "source": "cappelli pXXXI_04 (Cappelli 1899/1901 p. XXXI, '= esse' (two e's, each with a hooked stroke above), retraced in data101)",
+  "query": "v2 master ch",
+  "identity_D": 2.278590202331543,
+  "rot180_none_D": 2.2037670612335205,
+  "mirTB_none_D": 2.1765973567962646,
+  "best_rule": "rot270|drop_long",
+  "best_D": 1.7156769037246704,
+  "top5": [
+   [
+    "rot270|drop_long",
+    1.7156769037246704
+   ],
+   [
+    "antitranspose|drop_long",
+    1.718078851699829
+   ],
+   [
+    "transpose|drop_long",
+    1.7276434898376465
+   ],
+   [
+    "rot90|drop_long",
+    1.743180751800537
+   ],
+   [
+    "rot90|add_plume",
+    1.795988917350769
+   ]
+  ],
+  "null_letters": {
+   "n": 114,
+   "decile": 5,
+   "mean": 0.6630725264549255,
+   "sd": 0.18433962762355804,
+   "p": 1.0
+  },
+  "rank_among_cipher_signs": 39,
+  "n_cipher": 40,
+  "rank_pool": "cappelli",
+  "nearest_cipher_signs": [
+   [
+    0.18410247564315796,
+    "cappelli_verified|pXXVI_05"
+   ],
+   [
+    0.2817699611186981,
+    "cappelli_verified|pXXVI_08"
+   ],
+   [
+    0.31440287828445435,
+    "cappelli_verified|pXXXV_00"
+   ],
+   [
+    0.317117303609848,
+    "cappelli_verified|pXXXII_06"
+   ],
+   [
+    0.32728955149650574,
+    "cappelli_verified|pXXVI_01"
+   ]
+  ],
+  "random_pairs": {
+   "n": 200,
+   "mean": 0.6899994015693665,
+   "sd": 0.3123558759689331,
+   "percentile_of_this_pair": 99.5
+  }
+ },
+ "cappelli_pXXXI_04__ee": {
+  "source": "cappelli pXXXI_04 (Cappelli 1899/1901 p. XXXI, '= esse' (two e's, each with a hooked stroke above), retraced in data101)",
+  "query": "v2 e + e side by side (lib99.row_of)",
+  "identity_D": 2.055673122406006,
+  "rot180_none_D": 1.994246244430542,
+  "mirTB_none_D": 1.9991580247879028,
+  "best_rule": "rot90|drop_long",
+  "best_D": 1.433384656906128,
+  "top5": [
+   [
+    "rot90|drop_long",
+    1.433384656906128
+   ],
+   [
+    "antitranspose|drop_long",
+    1.4361823797225952
+   ],
+   [
+    "rot270|drop_long",
+    1.478011131286621
+   ],
+   [
+    "transpose|drop_long",
+    1.5312094688415527
+   ],
+   [
+    "mirLR|drop_long",
+    1.5361253023147583
+   ]
+  ],
+  "null_letters": {
+   "n": 114,
+   "decile": 5,
+   "mean": 0.9277920722961426,
+   "sd": 0.18741880357265472,
+   "p": 0.991304347826087
+  },
+  "rank_among_cipher_signs": 39,
+  "n_cipher": 40,
+  "rank_pool": "cappelli",
+  "nearest_cipher_signs": [
+   [
+    0.40943238139152527,
+    "cappelli_verified|pXXXII_04"
+   ],
+   [
+    0.4424166977405548,
+    "cappelli_verified|pXXXIII_00"
+   ],
+   [
+    0.44387087225914,
+    "cappelli_verified|pXXXV_09 (retraced)"
+   ],
+   [
+    0.4543399214744568,
+    "cappelli_verified|pXXVII_00"
+   ],
+   [
+    0.4720066785812378,
+    "cappelli_verified|pXXXV_01"
+   ]
+  ],
+  "random_pairs": {
+   "n": 200,
+   "mean": 0.6899994015693665,
+   "sd": 0.3123558759689331,
+   "percentile_of_this_pair": 97.5
+  }
+ },
+ "_random_pairs_note": "200 random (cipher sign, v2 core master) pairs, min over the 112 rules; a pair's percentile = share of random pairs closer"
+}

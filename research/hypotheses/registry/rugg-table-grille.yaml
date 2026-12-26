@@ -1,0 +1,31 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "rugg-table-grille"
+title: "A mechanical table-and-grille generator (Rugg) produced the text"
+family: "generated"
+owner_words: null
+owner_sources: null
+issues: [44]
+predictions:
+  - "A faithful Rugg implementation at Voynich size reproduces the lift tables and one-edit adjacency"
+simulator: "scripts37/sim37.py::f4 (F4 table + grille, 4 settings); scripts47/sim47.py hybrids grille_cell_E, grille_cell_EO, gsc*; scripts53/sim53.py LG_grille (line grammar); scripts54/sim54.py W_grilleF, W_rugg (word sources)"
+positive_controls:
+  - "Planned: the implementation reproduces the statistics Rugg's paper reports for his own output"
+nulls:
+  - "Planned: 30+ own-shuffle seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "Issue #44 'What to do'; ledger/claims/rugg-table-grille-hoax.md (status contested)."
+  G2:
+    status: "untested"
+    evidence: "No test run. Planned in issue #44."
+  G3:
+    status: "separable"
+    evidence: "Round 37 (scripts37/REPORT37_SIMULATORS.md): held-out seeds of 22 simulator settings in five families are classified to the right family 95.5% of the time (63/66; leave-one-setting-out 0.85) on the 23-metric fingerprint, with the planted-target positive control passing. Round 47 (scripts47/REPORT47_LINE_HYBRIDS.md): 16 hybrids with line rules plus the four round-37 bases, held-out family accuracy 1.00, line-rule accuracy 1.00. Narrow: F4 Rugg-style prefix/core/suffix table with a 3-hole grille is separable as built (not a faithful reimplementation of Rugg's own tables). Fit: grille_R40_cell is round 37's best single setting (9 of 23; vocabulary far too small, type/token 0.01-0.1); with margin abbreviation + line opener (grille_cell_EO) it is round 47's best hybrid, 12 of 23, but still fails line-initial words, line-last distinctiveness, twin density and the 15b distance (19.3)."
+  G4:
+    status: "untested"
+    evidence: "No test run. Planned in issue #44. Round 161 (scripts161/REPORT161_PROPOSAL_T_TS_CODE_REAL_LEDGERS.md): the Rugg table and grille is UNIMPLEMENTABLE_WITHOUT_INVENTION from the published description, so it was logged and not run."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #44."
+verdict: "Not tested: no faithful implementation exists yet (#44 open). Ledger status: contested. Rounds 37 and 47 built a Rugg-style table+grille simulator (not Rugg's own tables): it is separable from other families (G3) and is the best single family on the fingerprint (9 of 23 metrics; 12 of 23 with margin abbreviation and a line opener), but its vocabulary is far too small and line-initial words, line-last distinctiveness and twin density are not reproduced. Round 53 (scripts53/REPORT53_LINE_GRAMMAR.md): grille words with an independent-line grammar (within-line junction, prefix+stem line start, first-glyph alternation, line-end map, independent twin variation) fitted on quires DEGNOST reproduces 12 of 23 on the held-out quires (equal to grille_cell_EO's 12) and all 7 new line metrics (21 of 34 vs 14), but the grille vocabulary still fails h2, type/token, hapax and Zipf. Round 54 (scripts54/REPORT54_WORD_SOURCE.md): grille words built from FIT pages only with a section-specific line end reproduce 13 of 23 on held-out quires (selected setting, vs 12 for round 53), while a larger Rugg-style table (640 rows, 4 hole patterns, type/token calibrated on FIT) reproduces only 10 of 23 and still fails h2, hapax, Zipf and doubling (12.4 vs 1.2). Independent review #298 (review/REVIEW_37_68.md): the 'N of 23 held-out metrics' counts of rounds 37, 47, 53, 54, 58 are void as a ranking (Voynich FIT vs EVAL half scores 13 of 23; shuffled Voynich 13). Per-metric findings stand. The grille is rank 1 of the surviving families in the review's re-ranking (meets closed lines, word-end class, line-start depletion and the open line-end class by construction; fails h2 3.0-3.1 against 2.6 and the twin asymmetry), pending preregistered tests #288 and #289. Round 74 (scripts74/REPORT74_BOUNDARY_CORES_CARVING.md, #291): all 12 grille/table/slot settings reach Voynich's one-glyph boundary F1 0.855 (0.822-0.914; all 6 line-grammar grilles within 0.05), but they build words from Voynich's own positional chunks, so this is inherited by construction and necessary rather than supporting. Round 80 (scripts80/REPORT80_LINE_LAG.md, #324; preregistered verdict inconclusive (instrument), secondary reading): the round-47/53 grille table walk depletes interior-word overlap at line lags 1-2 (LEX z -14/-28) with a ~4-line period, and line-independent drawing gives no coupling, while Voynich neighbouring lines share words and one-edit variants (LEX +6.3, ED1 +12.2), so a grille needs a neighbour-coupling rule. Round 82 (#324): a neighbour-coupling rule for a grille must be undirected and position-free; copying from the lines above with affix mutation (gsc3) gives a direction Voynich lacks (DIR z +9.9 vs -1.2). Round 161: not runnable without inventing parameters, so no new number."

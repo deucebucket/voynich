@@ -1,0 +1,46 @@
+row_id	kind	column	old	new	note
+# Corrections to curated Evidence Ledger cells, applied by tools/ledger on every build (idempotent).
+# path: replace old with new in the named column (* = any of the first eight columns). z: the curated z is
+# located in a results file (note). note: an audit note. grade: replace a curated Audit Grade (old -> new). Every applied change is written to Audit Notes.
+R105/105b T2	z		+3.71		results105b/t2_robust.json page_or_same_cell/D_rl/G/z=3.7073 (p 0.00498); ADDENDUM105b row 'page, then same section x Currier only' gives +3.71, 0.005. REPORT105 +4.7 (+4.75) is the different round-105 arm with page/cell/anywhere fallback, so no conflict
+R105/105b T2	z		+1.05		results105b/t2_robust.json page_or_same_cell/D_rl/W/z=1.0531 (p 0.1393); ADDENDUM105b same row +1.05, 0.14
+R109	path	*	results109/pairs_voynich.json	results109/pairs_voynich.jsonl	git ls-files lists results109/pairs_voynich.jsonl; no .json variant exists
+R118 (Arm 2)	z		+145.3		results118/wave3_proposal_d.json arm3 (exploratory equations arm)/a_minim_starter_law/z_vs_within_word_shuffle=145.33; REPORT118 'z = +145.33' (97.69%, 12636/12935)
+R120 (Wave-3 Prop. E)	path	*	results120/tick_border.json	results120/f67r_ring_unroll.json	only JSON in results120 (written by scripts120/1201_f67r_ring_unroll.py); contains min p_holm 0.2008, E4 p 0.0748, N=12 p_raw 0.3069 matching REPORT120 E1/E4
+R121 (#378)	path	*	results121/leaf_turn.json	results121/sight_vs_state121.json	written by scripts121/1212_run_voynich.py; contains 1.0754, 1.0910, 3.91, 1.017 as in REPORT121_SIGHT_VS_STATE.md
+R122 (#375) / R123 (#377)	path	*	results122/opener_capacity.json	results122/opener_capacity122.json	scripts122/1222_run_voynich.py output; capacity_bits/L_cat_7slots/h_emp=3.334, L_cat_given_F/h_emp=1.1556
+R122 (#375) / R123 (#377)	path	*	results123/daiin_eval.json	results123/daiin_terminator123.json	scripts123/1232_run_voynich.py output; primary/T1_gap_posnull cv_obs=1.4712 cv_null_mean=1.2314
+R122 (#375) / R123 (#377)	z		+2.78		results123/daiin_terminator123.json primary/T1_gap_posnull/z_gap=2.7807; REPORT123 'z_gap = +2.781' CV 1.4712 vs 1.2314
+R124 (#372)	path	*	results124/drawing_gaps.json	results124/split_line_order124.json	scripts124/1242_run_voynich.py output; contains 1.350, 3.89, 0.900, 1.290 (R_n<->L_n+1 wrap, drawing-gap values)
+R125 (#374) / R134 (#331)	path	*	results125/currier_ab.json	results125/ab_entropy_cal125.json	scripts125/1252_run_voynich.py output; contains R_cal range 0.44 and 1.62
+R125 (#374) / R134 (#331)	path	*	results134/section_hotelling.json	results77b/voynich_omnibus77b.json	round 134 is the renamed 77b: scripts134/1342_run_voynich.py writes results77b/voynich_omnibus77b.json (K.RES) and reads results77b/controls_pilot77b.json; no results134/ directory exists in git or history; p_holm 0.006-0.020 present
+R126 (#370)	path	*	results126/boundary_mi.json	results126/ink_gap_closure126.json	scripts126/1262_run_voynich.py output; contains 0.239, 0.057, 0.108, 0.113, p 0.493
+R128 (#373)	path	*	results128/positional_squeeze.json	results128/squeeze83b_voynich.json	scripts128/1282_run_voynich.py output; contains 0.856, 1.397, 0.68
+R130 (#376) / R131 (#332)	path	*	results130/at165_dreg.json	results130/at165_sharp130.json	scripts130/1302_run_voynich.py output; contains TI_m 1.27 and 1.35
+R130 (#376) / R131 (#332)	path	*	results131/label_register.json	results131/label_o_register131.json	scripts131/1312_run_voynich.py output; contains P_qo 0.0800, null 0.0812, p_holm 0.977
+R132 (#294)	path	*	results132/water_pigments.json	results132/bath_paint_bifolium132.json	scripts132/1322_run_voynich.py output; contains 15.1, 34.8, ICC 0.725, rho 0.367
+R133 / R135 / R140	path	*	results133/gallows_iou.json	results133/gallows_additive133.json	scripts133/1332_run_voynich.py output; contains IoU 0.123-0.236 and p 0.307
+R133 / R135 / R140	path	*	results135/pf_slots.json	results135/gallows_substitutability135.json	scripts135/1352 output name in repo; only non-control JSON in results135
+R133 / R135 / R140	path	*	results140/bench_infix.json	results140/bench_and_split_gallows140.json	scripts140/1402 output; only non-control JSON in results140; contains 0.21 and 0.50
+R136 / R137 / R138 / R139	path	*	results136/ring3.json	results136/f57v_key136.json	only non-control JSON in results136; f57v Ring 3 test (30 scripts)
+R136 / R137 / R138 / R139	path	*	results137/labels.json	results137/labels_and_f1r_marks137.json	only non-control JSON in results137
+R136 / R137 / R138 / R139	path	*	results138/numerals.json	results138/numerals_and_sequences138.json	only non-control JSON in results138
+R136 / R137 / R138 / R139	path	*	results139/months.json	results139/zodiac_months139.json	scripts139 writes zodiac_months139.json; the only non-control JSON in results139
+R143 (#121) / R144 (#181)	path	*	results143/rosettes.json	results143/rosettes_foldout143.json	scripts143 output; contains 61 percent o- and order_dag 0.867
+R143 (#121) / R144 (#181)	path	*	results144/composite_signs.json	results144/eval_144.json	results144 holds only controls_144.json and eval_144.json; eval_144.json arm2 has z_gain 35.23 and gain_pos 0.2413 and order_dag 0.867
+R143 (#121) / R144 (#181)	z		+35.23		results144/eval_144.json arm2/voynich_atomic/z_gain=35.23, gain_pos=0.2413 (row's gain=+0.241)
+R146 (#123b)	z		-2.62		results146/eval_146.json voynich_fontv3_22/all_ranked[1]/z_world=-2.62 (f116v_letters_only, Font v3 set); crops set -3.84 is voynich_crops_22 all_ranked[0]; REPORT146 lines 21-22 quote both
+R155 (Prop. N)	z		-0.115		results155/eval_155.json primary/color/z=-0.115; REPORT155 table 'Colour 0.0085 vs 0.0121 +/- 0.0311 -0.115 p_holm 1.0'
+R156 (Prop. O)	z		6.4		results156/eval_156.json ordinal/B/S4_periodicity max_z=6.4325 (lag 2); REPORT156 line 47 'Currier B shows the same lag-2 peak (6.4)'
+R157/157a (Prop. P)	z		-3.22		results157/eval_157a.json arms/M5c_plus_register/z_scores/ttr=-3.216; REPORT157A 'ttr z = -3.22'
+R157/157a (Prop. P)	z		-5.0		results157/eval_157a.json arms/M5c_plus_register/z_scores/R_ls=-5.009; REPORT157A 'R_ls z = -5.0'
+R160c (Proposal AE crosscheck)	note		scripts_160c_followup/1603_stratified_crosscheck.py		path scripts_160c_followup/1603_stratified_crosscheck.py is not in the repository or its git history (searched file list, deleted-file history and text search); it appears to exist only in an off-repo copy, so this pointer cannot be checked from the repo
+Stroke Pilot (10b)	note				round key 117 assigned: the pilot numbers appear in scripts117/PREREG117_STROKE_PRIMITIVES.md (disclosed sandbox pilot on corpus 10b); the full suite is scripts117/REPORT117_STROKE_PRIMITIVES.md
+Stroke Pilot (10b)	note		downloads/transcription_EVA_corpus10b.txt		downloads/transcription_EVA_corpus10b.txt is a sandbox file not tracked in git; the corpus is rebuilt by scripts10/02_build_corpora10b.py; pilot values are sandbox-computed and not reproduced by a results file
+Q13 Visual/Order	note				no round key: no script, results file or report in git contains these numbers; docs/ideas/2026-11-22-visual-motifs-catalog.md holds observations only. Treat this row as exploratory
+Q13 Visual/Order	note		downloads/transcription_EVA_corpus10b.txt		downloads/transcription_EVA_corpus10b.txt is not tracked in git; the row's numbers were computed off-repo with no tracked script
+Wave 6A Proposal Z (M5c viability)	note				grade reviewed against the README and REPORT_PROPOSAL_Z: report verdict "NULL_OR_PROVISIONAL"; the structural-null calibration (G4) failed in three designs, so null comparisons are descriptive only; README states the same. Curated grade Not interpretable kept (Partial Support would also be arguable because M5c fails its own distance gate).
+R160c (Proposal AE crosscheck)	note				grade reviewed: this row is the stratified sensitivity crosscheck of the AB split, not the Proposal AE clustering line (AE to AE-6 are UNTESTABLE_INSTRUMENT in the README). docs/wave6/WAVE6_SYNTHESIS_AND_STATUS.md calls it HOLDS (all five tiers significant, BORDERLINE_DEPENDENT gate not triggered). Its own script and results are not in the repo, so it cannot be rerun from here.
+R132 (#294)	grade	Audit Grade	Holds	Partial Support	preregistered automatic label was CONTENT_OR_PAGE_LOCAL (pool ICC 0.246 < 0.30 cutoff); the report headline overrides its own prereg label, so Holds overclaims
+R154	grade	Audit Grade	Holds	Partial Support	report verdict is PARTIAL_OR_NO_IMPROVEMENT and Round 157 states R154's numbers are single-draw values
+R154	grade	Audit Grade / Status	Holds	Partial Support	same downgrade as Evidence Ledger R154: verdict PARTIAL_OR_NO_IMPROVEMENT

@@ -1,0 +1,33 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "selective-taboo-concealment"
+title: "Anatomical or sexual-looking material is selectively concealed in a distinct minority vocabulary on bodily or female-figure pages"
+family: "other"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #95"
+issues: [95, 82]
+predictions:
+  - "Pages tagged anatomical-like have a statistically distinct vocabulary (KL or log-odds), page-restricted rare vocabulary and label words versus matched untagged pages of the same section, Currier language and hand"
+simulator: null
+positive_controls:
+  - "Planned: a hidden taboo vocabulary planted on chosen pages of Latin and Italian detected at realistic rates"
+nulls:
+  - "Planned: page-shuffled null within strata, 30+ seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "Issue #95 'Test' section; docs/history/persecution-and-secrecy.md testable prediction 1."
+  G2:
+    status: "detectable"
+    evidence: "Round 67 (scripts67/REPORT67_CONCEALMENT.md; review #298 grade sound with caveats): only A2 (chest arm) is an informative null; A1 (pelvis arm) and V1-V4 are uninformative by the prereg's own rule."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #95."
+  G4:
+    status: "partial"
+    evidence: "Chest arm only: rejected with controls passing (A2 p 0.0059 reproduced). Pelvis arm (A1) and V1-V4 not interpretable: blind."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #95."
+verdict: "Not tested (#95 open). Dossier context: ciphered gynaecological passages in medical manuscripts 1389-1408 are [S]; alternative readings (mandorla frame, seed pods, pareidolia) are listed in the issue. Round 67 entered (Independent review #298 (review/REVIEW_37_68.md)): chest arm rejected, pelvis arm blind."

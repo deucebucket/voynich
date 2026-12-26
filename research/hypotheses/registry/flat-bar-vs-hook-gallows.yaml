@@ -1,0 +1,34 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "flat-bar-vs-hook-gallows"
+title: "Gallows with a flat left bar and gallows with a left hook are different signs, not penmanship"
+family: "layout-markup"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #169"
+  - "scripts28/REPORT28_GALLOWS_VARIANTS.md"
+issues: [169, 170]
+predictions:
+  - "Left-stroke class (none, bar, hook, loop) predicts context beyond page and position, within hands (variant) rather than by page or random rate (penmanship)"
+simulator: null
+positive_controls:
+  - "Context control (erase mostly before ch): pooled gain +0.094, p 0.001, 3 of 3 hands: pass; penmanship control (random per page): gain -0.012, p 0.30: pass"
+nulls:
+  - "1,000 within-page permutations"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts28/PREREG28_GALLOWS_VARIANTS.md (PR #179, merged before any variant statistic)."
+  G2:
+    status: "partial"
+    evidence: "scripts28/REPORT28_GALLOWS_VARIANTS.md: the automatic left-stroke feature failed validation against eye labels (held-out kappa 0.35, required 0.60; bar recall 1/13, hook 0/8). The synthetic controls pass, so the machinery works; the measurement does not. Round 160c (scripts160c/REPORT160C_R28_EYE_LABELS.md): the project owner's blinded double-pass eye labels replace the failed automatic feature (400 of 400 crops, repeat kappa 0.773 vs gate 0.60; 306 certified crops, BAR 107, HOOK 199). The PREREG160C positive control still failed its power bar (PC-ASSOC 19 of 30 seeds vs 80%), so that battery is UNTESTABLE_INSTRUMENT (power). Wave 6 Proposal AB (scripts160c/REPORT160C_AB_VARIANT.md) used a different gate and its own-shuffle control is clean (0 of 30 seeds)."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "partial"
+    evidence: "scripts28/REPORT28_GALLOWS_VARIANTS.md: Glen Claston's v101 transliteration splits EVA f (f/u/w) and p (g/j). Page and hand explain the split strongly; context adds gain pooled but not within at least two hands: undetermined for f and p. k and t minority classes are transcriber disagreement. Round 160c Proposal AB (scripts160c/REPORT160C_AB_VARIANT.md): CERTIFIED_VARIANT_SPLIT. Word position (word-initial HOOK 117/125 = 0.936 vs word-internal 82/181 = 0.453; z 41.86, p_holm 0.0008) and hand (HOOK share Hand 1 0.763, Hand 3 0.712, Hand 2 0.522, Hand 5 0.211; z 12.65, p_holm 0.0008) split the variant; letter (p 0.653 vs f 0.643), paragraph-first, section, Currier, next unit and page do not. Survives the 1603 crosscheck (docs/wave6/WAVE6_SYNTHESIS_AND_STATUS.md). Each hand runs the same positional rule with its own baseline, so the split fits two signs or a scribal habit; it does not choose between them. One rater. Round 158 (scripts158/REPORT158_PROPOSAL_R_PAGE_TOP_VS_MIDPAGE_L1.md): line-1 {p,f} is a paragraph-start rule with a page-top excess."
+  G5:
+    status: "untested"
+    evidence: "Not run."
+verdict: "Undetermined, with the image test blind (feature not validated). v101 does encode the bar/hook distinction on f and p, but the preregistered rule gives undetermined: page and hand explain it and context adds gain only pooled. Post hoc, v101's choice follows word position (word-initial mostly f/g, word-medial u/j), which fits a scribal habit or two signs. The f66r pair (lines 30, 31) is v101 u against w. No meaning is assigned. Rounds 61 and 61b (review #298 grades sound with caveats) cited: positive controls failed in both, so both are 'not interpretable' and this contender stays blind. The subgroup direction (flat bar vs hook) reverses between 61 and 61b. Round 61c (prereg and pilot, controls failed) is pending. Round 61d (blinded visual judgment, PR #299; review 2 sound with caveats): not interpretable (PC1 failed: planted d-composites seen 70% against 80% needed; the d sits beside the staff, so 70% is a ceiling). Raw f/p 11.3% vs k/t 6.0% (within-hand z +1.66, p 0.069). The visible-8 leg is closed; the stroke-composition question stays blind. Three judges of one model family: agreement is consistency, not independent reading. Rounds 160c and Wave 6 AB: the BAR/HOOK variant is a certified distributional split by word position and by hand (cite the UNTESTABLE_INSTRUMENT (power) verdict of the original 160c run alongside, since the AB verdict is under AB's gates). Whether this is two signs or one sign with a scribal habit is not decided."

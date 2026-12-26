@@ -1,0 +1,563 @@
+{
+ "sections": {
+  "biological": {
+   "T1_fl": {
+    "voynich_pass": true,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": true
+   },
+   "T1_word": {
+    "voynich_pass": true,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": true
+   },
+   "T2_last": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": true,
+     "bede:bio_slice": false,
+     "bede:all": true,
+     "italian:bio_slice": false,
+     "italian:all": true
+    },
+    "informative": false
+   },
+   "T2_first": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": true,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": false
+   },
+   "T2A1_last": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": true,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": false
+   },
+   "T2A1_first": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": true,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": false
+   },
+   "T4": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": true
+   },
+   "_t2_used": "T2A1_last",
+   "_verdict": "not supported (T2 uninformative; rests on T4)",
+   "_T3_pass": false
+  },
+  "herbal": {
+   "T1_fl": {
+    "voynich_pass": true,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": true
+   },
+   "T1_word": {
+    "voynich_pass": true,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": true
+   },
+   "T2_last": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": true,
+     "italian:bio_slice": false,
+     "italian:all": true
+    },
+    "informative": false
+   },
+   "T2_first": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": true
+   },
+   "T2A1_last": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": false,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": false
+   },
+   "T2A1_first": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": true
+   },
+   "T4": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": true
+   },
+   "_t2_used": "T2A1_last",
+   "_verdict": "not supported (T2 uninformative; rests on T4)",
+   "_T3_pass": false
+  },
+  "stars": {
+   "T1_fl": {
+    "voynich_pass": true,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": true
+   },
+   "T1_word": {
+    "voynich_pass": true,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": true
+   },
+   "T2_last": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": true,
+     "bede:bio_slice": false,
+     "bede:all": true,
+     "italian:bio_slice": false,
+     "italian:all": true
+    },
+    "informative": false
+   },
+   "T2_first": {
+    "voynich_pass": true,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": true,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": false
+   },
+   "T2A1_last": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": true,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": false
+   },
+   "T2A1_first": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": true,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": false
+   },
+   "T4": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": true
+   },
+   "_t2_used": "T2A1_last",
+   "_verdict": "not supported (T2 uninformative; rests on T4)",
+   "_T3_pass": null
+  },
+  "pharmaceutical": {
+   "T1_fl": {
+    "voynich_pass": true,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": true
+   },
+   "T1_word": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": true
+   },
+   "T2_last": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": true,
+     "italian:bio_slice": false,
+     "italian:all": true
+    },
+    "informative": false
+   },
+   "T2_first": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": true
+   },
+   "T2A1_last": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": false,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": false
+   },
+   "T2A1_first": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": true
+   },
+   "T4": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": true
+   },
+   "_t2_used": "T2A1_last",
+   "_verdict": "not supported (T2 uninformative; rests on T4)",
+   "_T3_pass": false
+  },
+  "text_only": {
+   "T1_fl": {
+    "voynich_pass": true,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": true
+   },
+   "T1_word": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": true
+   },
+   "T2_last": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": true,
+     "bede:bio_slice": false,
+     "bede:all": true,
+     "italian:bio_slice": false,
+     "italian:all": true
+    },
+    "informative": false
+   },
+   "T2_first": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": true,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": false
+   },
+   "T2A1_last": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": false,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": false
+   },
+   "T2A1_first": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": false,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": false
+   },
+   "T4": {
+    "voynich_pass": false,
+    "positive": {
+     "sim": true,
+     "litany": true
+    },
+    "negative": {
+     "timm": false,
+     "bede:bio_slice": false,
+     "bede:all": false,
+     "italian:bio_slice": false,
+     "italian:all": false
+    },
+    "informative": true
+   },
+   "_t2_used": "T2A1_last",
+   "_verdict": "not supported (T2 uninformative; rests on T4)",
+   "_T3_pass": false
+  }
+ },
+ "comparator_bede_nat": {
+  "T1_fl": true,
+  "T1_word": true,
+  "T2_last": true,
+  "T2_first": false,
+  "T2A1_last": false,
+  "T2A1_first": false,
+  "T4": true
+ }
+}

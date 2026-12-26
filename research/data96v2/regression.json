@@ -1,0 +1,190 @@
+{
+ "tracer": "coordinator (by eye, 12x grid)",
+ "note": "Owner's marked-up dashboard screenshot of 2026-11-22 (data96v2/owner_2026-11-22_missing_leg_and_loop.png): the red-marked stroke is missing a leg and the blue-marked stroke missed the loop. Dev data (never held-out): f54r, lines 10/11 at @165. Each case is scored as the share of the target stroke's length within 3 px of the trace (pass >= 0.8).",
+ "snippets": [
+  {
+   "id": "owner_f54r_leg",
+   "page": "f54r",
+   "image": "0107-f54r.jpg",
+   "box": [
+    1345,
+    2640,
+    1380,
+    2685
+   ],
+   "line": "10",
+   "what": "looped y-like glyph on line 10: the down-right leg leaving the loop's crossing (v1 traced loop + down-left tail only)",
+   "strokes": [
+    {
+     "id": "leg",
+     "cls": "text",
+     "line": "L10",
+     "pts": [
+      [
+       1359,
+       2669
+      ],
+      [
+       1364,
+       2673
+      ],
+      [
+       1368,
+       2676
+      ],
+      [
+       1371.5,
+       2678.3
+      ]
+     ]
+    },
+    {
+     "id": "loop",
+     "cls": "text",
+     "line": "L10",
+     "pts": [
+      [
+       1359,
+       2669
+      ],
+      [
+       1355,
+       2662
+      ],
+      [
+       1353.5,
+       2654
+      ],
+      [
+       1357,
+       2648
+      ],
+      [
+       1363,
+       2645.5
+      ],
+      [
+       1367.5,
+       2648
+      ],
+      [
+       1366,
+       2655
+      ],
+      [
+       1362,
+       2663
+      ],
+      [
+       1359,
+       2669
+      ]
+     ]
+    }
+   ],
+   "target": [
+    "leg"
+   ],
+   "junctions": [
+    [
+     1359,
+     2669
+    ]
+   ]
+  },
+  {
+   "id": "owner_f54r_loop",
+   "page": "f54r",
+   "image": "0107-f54r.jpg",
+   "box": [
+    1318,
+    2703,
+    1346,
+    2735
+   ],
+   "line": "11 (@165 row)",
+   "what": "p-like glyph on line 11: the small closed loop at its lower left, left of the stem, where the line-10 tail arrives (v1 traced a large false loop through the tail and the '<' instead)",
+   "strokes": [
+    {
+     "id": "small_loop",
+     "cls": "text",
+     "line": "L11",
+     "pts": [
+      [
+       1333,
+       2709.5
+      ],
+      [
+       1337.5,
+       2711.5
+      ],
+      [
+       1339.8,
+       2717
+      ],
+      [
+       1339.5,
+       2724
+      ],
+      [
+       1336,
+       2728.5
+      ],
+      [
+       1330,
+       2728.3
+      ],
+      [
+       1326.3,
+       2723
+      ],
+      [
+       1326.5,
+       2716
+      ],
+      [
+       1329,
+       2711.3
+      ],
+      [
+       1333,
+       2709.5
+      ]
+     ]
+    }
+   ],
+   "target": [
+    "small_loop"
+   ],
+   "junctions": []
+  },
+  {
+   "id": "owner_f43v_line9_low",
+   "kind": "line attribution (dev case, not held-out)",
+   "page": "f43v",
+   "image": "0086-f43v.jpg",
+   "box": [
+    1441,
+    893,
+    1816,
+    980
+   ],
+   "box_fraction": [
+    0.5,
+    0.237,
+    0.63,
+    0.26
+   ],
+   "owner_call": "ink in line 10's band is written low from line 9 (the short paragraph-final line 'yt[ch:ee]dy.olos.aiin.ockhy'), not part of line 10",
+   "owner_verbatim": "written low on the line",
+   "evidence_2026_11_22": [
+    "ZL3b-n: line 9 = yt[ch:ee]dy.olos.aiin.ockhy<$> (paragraph end); line 10 = <%>tarchor.ar.aldar.chdy.daldar.chepy.yteedy... (paragraph start). The words in the box read daldar chepy, i.e. ZL line 10's 5th-6th words.",
+    "Round-46 CRNN on the ink-rebuilt row 10 (line_zl_map.v1): 'tarCor ar aldar Cdy daldar Ceky ykeedy ...', CER 0.07 vs ZL 10, 0.67 vs ZL 11; row 9 reads 'ytCy olos aiin oKy' and ends at x ~1450, left of the box.",
+    "By eye on the scan: the box's glyphs sit on the same baseline as line 10's first words (x 900-1400); the only ink at line-9 height above the box is the ascender of the p of chepy (x ~1770, y ~880)."
+   ],
+   "v1_result": "v1 (manifest geometry, line 9/10 not shifted on f43v) assigns 563 of 624 px in the box to line 10, 47 px to line 9, 14 px other",
+   "v2_result": "v2.3 assigns 503 of 574 px of traced stroke length in the box to line 10 (text), 12 px to line 9, 59 px other; no stroke flagged as crossing lines",
+   "status": "disputed: v2, the transcription and the OCR signature agree on line 10; Owner's by-eye call is line 9. Kept as a named case for the line-closure work; not counted as a v2 failure or success."
+  }
+ ]
+}

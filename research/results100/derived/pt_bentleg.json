@@ -1,0 +1,41 @@
+{
+ "note": "round-45 distance D (1 = typical random letter pair) after the edit; v2 masters (v3 not merged at run time); not gated, exploratory, shapes only",
+ "pairs": {
+  "t->p": {
+   "identity": 0.8705730438232422,
+   "best_rule": "id|add_tail",
+   "best": 0.6192817091941833,
+   "id_drop_short": 0.784356415271759,
+   "id_add_tail": 0.6192817091941833,
+   "drop_short_then_add_tail": 0.6534076929092407,
+   "rank_of_identity": 29
+  },
+  "k->p": {
+   "identity": 0.5845960974693298,
+   "best_rule": "id|add_cross",
+   "best": 0.29030436277389526,
+   "id_drop_short": 0.7315561771392822,
+   "id_add_tail": 0.451387882232666,
+   "drop_short_then_add_tail": 0.546593427658081,
+   "rank_of_identity": 32
+  },
+  "k->f": {
+   "identity": 0.694098949432373,
+   "best_rule": "rot180|add_plume",
+   "best": 0.37500521540641785,
+   "id_drop_short": 0.6452454924583435,
+   "id_add_tail": 0.5438848733901978,
+   "drop_short_then_add_tail": 0.5167475938796997,
+   "rank_of_identity": 54
+  },
+  "t->f": {
+   "identity": 0.9827319383621216,
+   "best_rule": "id|add_tail",
+   "best": 0.7364404797554016,
+   "id_drop_short": 0.9661785364151001,
+   "id_add_tail": 0.7364404797554016,
+   "drop_short_then_add_tail": 0.7885725498199463,
+   "rank_of_identity": 54
+  }
+ }
+}

@@ -1,0 +1,1590 @@
+{
+ "rows": [
+  {
+   "font": "VoynichWorkshop",
+   "before": {
+    "PASS": 14,
+    "FIX": 18,
+    "EYE": 98,
+    "EMPTY": 0
+   },
+   "after": {
+    "PASS": 24,
+    "FIX": 8,
+    "EYE": 98,
+    "EMPTY": 0
+   }
+  },
+  {
+   "font": "VoynichWorkshop-Hand1",
+   "before": {
+    "PASS": 7,
+    "FIX": 25,
+    "EYE": 98,
+    "EMPTY": 0
+   },
+   "after": {
+    "PASS": 18,
+    "FIX": 11,
+    "EYE": 101,
+    "EMPTY": 0
+   }
+  },
+  {
+   "font": "VoynichWorkshop-Hand2",
+   "before": {
+    "PASS": 10,
+    "FIX": 19,
+    "EYE": 101,
+    "EMPTY": 0
+   },
+   "after": {
+    "PASS": 15,
+    "FIX": 14,
+    "EYE": 101,
+    "EMPTY": 0
+   }
+  },
+  {
+   "font": "VoynichWorkshop-Hand3",
+   "before": {
+    "PASS": 10,
+    "FIX": 21,
+    "EYE": 99,
+    "EMPTY": 0
+   },
+   "after": {
+    "PASS": 20,
+    "FIX": 8,
+    "EYE": 102,
+    "EMPTY": 0
+   }
+  },
+  {
+   "font": "VoynichWorkshop-Hand4",
+   "before": {
+    "PASS": 10,
+    "FIX": 22,
+    "EYE": 98,
+    "EMPTY": 0
+   },
+   "after": {
+    "PASS": 20,
+    "FIX": 12,
+    "EYE": 98,
+    "EMPTY": 0
+   }
+  },
+  {
+   "font": "VoynichWorkshop-Hand5",
+   "before": {
+    "PASS": 7,
+    "FIX": 21,
+    "EYE": 102,
+    "EMPTY": 0
+   },
+   "after": {
+    "PASS": 19,
+    "FIX": 9,
+    "EYE": 102,
+    "EMPTY": 0
+   }
+  },
+  {
+   "font": "VoynichBest",
+   "before": {
+    "PASS": 12,
+    "FIX": 20,
+    "EYE": 92,
+    "EMPTY": 6
+   },
+   "after": null
+  },
+  {
+   "font": "VoynichWriter1",
+   "before": {
+    "PASS": 8,
+    "FIX": 13,
+    "EYE": 1,
+    "EMPTY": 108
+   },
+   "after": null
+  },
+  {
+   "font": "VoynichWriter2",
+   "before": {
+    "PASS": 10,
+    "FIX": 8,
+    "EYE": 1,
+    "EMPTY": 111
+   },
+   "after": null
+  },
+  {
+   "font": "VoynichWriter3",
+   "before": {
+    "PASS": 10,
+    "FIX": 5,
+    "EYE": 2,
+    "EMPTY": 113
+   },
+   "after": null
+  },
+  {
+   "font": "VoynichWriter4",
+   "before": {
+    "PASS": 9,
+    "FIX": 21,
+    "EYE": 91,
+    "EMPTY": 9
+   },
+   "after": null
+  },
+  {
+   "font": "VoynichWriter5",
+   "before": {
+    "PASS": 7,
+    "FIX": 3,
+    "EYE": 1,
+    "EMPTY": 119
+   },
+   "after": null
+  }
+ ],
+ "not_pass_after": {
+  "VoynichWorkshop": {
+   "g": {
+    "coverage": 0.9549,
+    "spurious": 0.0535,
+    "gaps": 1,
+    "missing": 1,
+    "weight": 1.155,
+    "shape_iou": 0.623,
+    "extent": [
+     1.016,
+     1.168
+    ],
+    "n": 9
+   },
+   "h": {
+    "coverage": 0.6312,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 1,
+    "weight": 1.167,
+    "shape_iou": 0.489,
+    "extent": [
+     0.718,
+     1.053
+    ],
+    "n": 22
+   },
+   "lig_cth": {
+    "coverage": 1.0,
+    "spurious": 0.0,
+    "gaps": 1,
+    "missing": 0,
+    "weight": 0.968,
+    "shape_iou": 0.777,
+    "extent": [
+     1.027,
+     0.991
+    ],
+    "n": 55
+   },
+   "lig_cph": {
+    "coverage": 0.9715,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 1,
+    "weight": 1.187,
+    "shape_iou": 0.599,
+    "extent": [
+     1.098,
+     1.156
+    ],
+    "n": 32
+   },
+   "lig_cfh": {
+    "coverage": 0.8773,
+    "spurious": 0.0119,
+    "gaps": 3,
+    "missing": 7,
+    "weight": 1.183,
+    "shape_iou": 0.46,
+    "extent": [
+     1.092,
+     1.205
+    ],
+    "n": 7
+   },
+   "p_flatbar": {
+    "coverage": 0.9568,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 1,
+    "weight": 0.938,
+    "shape_iou": 0.642,
+    "extent": [
+     1.097,
+     1.124
+    ],
+    "n": 9
+   },
+   "t_hook": {
+    "coverage": 0.9776,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 0,
+    "weight": 0.839,
+    "shape_iou": 0.711,
+    "extent": [
+     1.08,
+     1.062
+    ],
+    "n": 24
+   },
+   "starter.p": {
+    "coverage": 0.7094,
+    "spurious": 0.3973,
+    "gaps": 0,
+    "missing": 5,
+    "weight": 1.0,
+    "shape_iou": 0.258,
+    "extent": [
+     1.5,
+     1.012
+    ],
+    "n": 22
+   }
+  },
+  "VoynichWorkshop-Hand1": {
+   "e": {
+    "coverage": 1.0,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 0,
+    "weight": 1.448,
+    "shape_iou": 0.645,
+    "extent": [
+     1.273,
+     1.258
+    ],
+    "n": 41
+   },
+   "g": {
+    "coverage": 0.9591,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 1,
+    "weight": 1.12,
+    "shape_iou": 0.66,
+    "extent": [
+     0.909,
+     0.974
+    ],
+    "n": 7
+   },
+   "h": {
+    "coverage": 0.6848,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 1,
+    "weight": 1.4,
+    "shape_iou": 0.449,
+    "extent": [
+     0.671,
+     1.086
+    ],
+    "n": 7
+   },
+   "m": {
+    "coverage": 0.9029,
+    "spurious": 0.0,
+    "gaps": 1,
+    "missing": 1,
+    "weight": 1.201,
+    "shape_iou": 0.627,
+    "extent": [
+     1.151,
+     0.909
+    ],
+    "n": 35
+   },
+   "q": {
+    "coverage": 0.8053,
+    "spurious": 0.0,
+    "gaps": 1,
+    "missing": 1,
+    "weight": 1.279,
+    "shape_iou": 0.55,
+    "extent": [
+     0.887,
+     1.051
+    ],
+    "n": 41
+   },
+   "lig_sh": {
+    "coverage": 0.9141,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 1,
+    "weight": 1.039,
+    "shape_iou": 0.693,
+    "extent": [
+     0.989,
+     1.101
+    ],
+    "n": 41
+   },
+   "lig_cth": {
+    "coverage": 0.9691,
+    "spurious": 0.1612,
+    "gaps": 1,
+    "missing": 2,
+    "weight": 1.298,
+    "shape_iou": 0.464,
+    "extent": [
+     1.279,
+     1.282
+    ],
+    "n": 41
+   },
+   "lig_cph": {
+    "coverage": 0.9875,
+    "spurious": 0.012,
+    "gaps": 0,
+    "missing": 0,
+    "weight": 1.401,
+    "shape_iou": 0.501,
+    "extent": [
+     1.184,
+     1.152
+    ],
+    "n": 19
+   },
+   "lig_cfh": {
+    "coverage": 0.8773,
+    "spurious": 0.0119,
+    "gaps": 3,
+    "missing": 7,
+    "weight": 1.183,
+    "shape_iou": 0.46,
+    "extent": [
+     1.092,
+     1.205
+    ],
+    "n": 7
+   },
+   "p_mixed": {
+    "coverage": 0.9564,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 1,
+    "weight": 1.04,
+    "shape_iou": 0.749,
+    "extent": [
+     0.972,
+     1.112
+    ],
+    "n": 44
+   },
+   "starter.p": {
+    "coverage": 0.734,
+    "spurious": 0.345,
+    "gaps": 1,
+    "missing": 4,
+    "weight": 1.418,
+    "shape_iou": 0.349,
+    "extent": [
+     1.737,
+     0.92
+    ],
+    "n": 10
+   }
+  },
+  "VoynichWorkshop-Hand2": {
+   "c": {
+    "coverage": 1.0,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 0,
+    "weight": 1.464,
+    "shape_iou": 0.73,
+    "extent": [
+     0.88,
+     1.03
+    ],
+    "n": 10
+   },
+   "d": {
+    "coverage": 0.9266,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 1,
+    "weight": 0.969,
+    "shape_iou": 0.854,
+    "extent": [
+     0.966,
+     1.014
+    ],
+    "n": 41
+   },
+   "g": {
+    "coverage": 0.9487,
+    "spurious": 0.0225,
+    "gaps": 1,
+    "missing": 1,
+    "weight": 1.038,
+    "shape_iou": 0.587,
+    "extent": [
+     1.069,
+     1.051
+    ],
+    "n": 9
+   },
+   "h": {
+    "coverage": 0.9623,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 0,
+    "weight": 1.518,
+    "shape_iou": 0.705,
+    "extent": [
+     0.806,
+     1.103
+    ],
+    "n": 9
+   },
+   "m": {
+    "coverage": 0.9717,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 0,
+    "weight": 0.966,
+    "shape_iou": 0.77,
+    "extent": [
+     0.954,
+     1.093
+    ],
+    "n": 18
+   },
+   "p": {
+    "coverage": 0.8116,
+    "spurious": 0.0315,
+    "gaps": 0,
+    "missing": 2,
+    "weight": 0.833,
+    "shape_iou": 0.535,
+    "extent": [
+     0.787,
+     1.269
+    ],
+    "n": 31
+   },
+   "q": {
+    "coverage": 0.678,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 1,
+    "weight": 1.074,
+    "shape_iou": 0.579,
+    "extent": [
+     0.759,
+     0.98
+    ],
+    "n": 41
+   },
+   "lig_sh": {
+    "coverage": 0.9686,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 1,
+    "weight": 0.899,
+    "shape_iou": 0.754,
+    "extent": [
+     1.022,
+     1.065
+    ],
+    "n": 41
+   },
+   "lig_cth": {
+    "coverage": 0.9855,
+    "spurious": 0.1153,
+    "gaps": 0,
+    "missing": 1,
+    "weight": 1.0,
+    "shape_iou": 0.572,
+    "extent": [
+     1.189,
+     1.347
+    ],
+    "n": 9
+   },
+   "lig_cph": {
+    "coverage": 0.9141,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 4,
+    "weight": 1.167,
+    "shape_iou": 0.652,
+    "extent": [
+     0.924,
+     1.106
+    ],
+    "n": 7
+   },
+   "lig_cfh": {
+    "coverage": 0.8773,
+    "spurious": 0.0119,
+    "gaps": 3,
+    "missing": 7,
+    "weight": 1.183,
+    "shape_iou": 0.46,
+    "extent": [
+     1.092,
+     1.205
+    ],
+    "n": 7
+   },
+   "p_hook": {
+    "coverage": 0.9785,
+    "spurious": 0.0518,
+    "gaps": 0,
+    "missing": 1,
+    "weight": 0.724,
+    "shape_iou": 0.586,
+    "extent": [
+     1.0,
+     0.94
+    ],
+    "n": 22
+   },
+   "p_mixed": {
+    "coverage": 1.0,
+    "spurious": 0.0048,
+    "gaps": 1,
+    "missing": 0,
+    "weight": 0.863,
+    "shape_iou": 0.689,
+    "extent": [
+     0.956,
+     1.137
+    ],
+    "n": 37
+   },
+   "starter.p": {
+    "coverage": 0.5492,
+    "spurious": 0.3855,
+    "gaps": 1,
+    "missing": 5,
+    "weight": 0.962,
+    "shape_iou": 0.247,
+    "extent": [
+     1.435,
+     0.97
+    ],
+    "n": 7
+   }
+  },
+  "VoynichWorkshop-Hand3": {
+   "g": {
+    "coverage": 0.9487,
+    "spurious": 0.0225,
+    "gaps": 1,
+    "missing": 1,
+    "weight": 1.038,
+    "shape_iou": 0.587,
+    "extent": [
+     1.069,
+     1.051
+    ],
+    "n": 9
+   },
+   "h": {
+    "coverage": 0.76,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 2,
+    "weight": 1.142,
+    "shape_iou": 0.645,
+    "extent": [
+     0.845,
+     1.05
+    ],
+    "n": 9
+   },
+   "l": {
+    "coverage": 0.8305,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 2,
+    "weight": 1.095,
+    "shape_iou": 0.786,
+    "extent": [
+     0.787,
+     0.929
+    ],
+    "n": 41
+   },
+   "q": {
+    "coverage": 1.0,
+    "spurious": 0.0519,
+    "gaps": 1,
+    "missing": 0,
+    "weight": 1.016,
+    "shape_iou": 0.733,
+    "extent": [
+     1.009,
+     1.396
+    ],
+    "n": 41
+   },
+   "t": {
+    "coverage": 0.9797,
+    "spurious": 0.0137,
+    "gaps": 0,
+    "missing": 0,
+    "weight": 0.857,
+    "shape_iou": 0.719,
+    "extent": [
+     1.0,
+     1.225
+    ],
+    "n": 39
+   },
+   "lig_cph": {
+    "coverage": 0.9775,
+    "spurious": 0.0,
+    "gaps": 1,
+    "missing": 1,
+    "weight": 1.095,
+    "shape_iou": 0.611,
+    "extent": [
+     0.874,
+     1.026
+    ],
+    "n": 9
+   },
+   "lig_cfh": {
+    "coverage": 0.8773,
+    "spurious": 0.0119,
+    "gaps": 3,
+    "missing": 7,
+    "weight": 1.183,
+    "shape_iou": 0.46,
+    "extent": [
+     1.092,
+     1.205
+    ],
+    "n": 7
+   },
+   "starter.p": {
+    "coverage": 0.894,
+    "spurious": 0.5296,
+    "gaps": 3,
+    "missing": 1,
+    "weight": 0.927,
+    "shape_iou": 0.288,
+    "extent": [
+     2.829,
+     1.367
+    ],
+    "n": 7
+   }
+  },
+  "VoynichWorkshop-Hand4": {
+   "g": {
+    "coverage": 0.9487,
+    "spurious": 0.0225,
+    "gaps": 1,
+    "missing": 1,
+    "weight": 1.038,
+    "shape_iou": 0.587,
+    "extent": [
+     1.069,
+     1.051
+    ],
+    "n": 9
+   },
+   "h": {
+    "coverage": 0.72,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 1,
+    "weight": 1.338,
+    "shape_iou": 0.532,
+    "extent": [
+     0.718,
+     1.079
+    ],
+    "n": 22
+   },
+   "q": {
+    "coverage": 0.8125,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 1,
+    "weight": 0.833,
+    "shape_iou": 0.498,
+    "extent": [
+     0.623,
+     0.95
+    ],
+    "n": 55
+   },
+   "lig_cth": {
+    "coverage": 1.0,
+    "spurious": 0.0,
+    "gaps": 1,
+    "missing": 0,
+    "weight": 1.0,
+    "shape_iou": 0.753,
+    "extent": [
+     1.054,
+     1.009
+    ],
+    "n": 55
+   },
+   "lig_cph": {
+    "coverage": 0.9715,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 1,
+    "weight": 1.187,
+    "shape_iou": 0.599,
+    "extent": [
+     1.098,
+     1.156
+    ],
+    "n": 32
+   },
+   "lig_cfh": {
+    "coverage": 0.8773,
+    "spurious": 0.0119,
+    "gaps": 3,
+    "missing": 7,
+    "weight": 1.183,
+    "shape_iou": 0.46,
+    "extent": [
+     1.092,
+     1.205
+    ],
+    "n": 7
+   },
+   "p_flatbar": {
+    "coverage": 0.9494,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 2,
+    "weight": 1.0,
+    "shape_iou": 0.678,
+    "extent": [
+     1.032,
+     1.0
+    ],
+    "n": 10
+   },
+   "p_hook": {
+    "coverage": 0.9778,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 1,
+    "weight": 0.966,
+    "shape_iou": 0.788,
+    "extent": [
+     1.047,
+     0.946
+    ],
+    "n": 55
+   },
+   "t_flatbar": {
+    "coverage": 0.9896,
+    "spurious": 0.1013,
+    "gaps": 0,
+    "missing": 0,
+    "weight": 0.778,
+    "shape_iou": 0.635,
+    "extent": [
+     1.118,
+     0.956
+    ],
+    "n": 9
+   },
+   "t_hook": {
+    "coverage": 0.875,
+    "spurious": 0.1752,
+    "gaps": 0,
+    "missing": 2,
+    "weight": 1.049,
+    "shape_iou": 0.413,
+    "extent": [
+     1.324,
+     1.579
+    ],
+    "n": 22
+   },
+   "p_mixed": {
+    "coverage": 0.9843,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 1,
+    "weight": 0.966,
+    "shape_iou": 0.772,
+    "extent": [
+     1.072,
+     1.007
+    ],
+    "n": 55
+   },
+   "starter.p": {
+    "coverage": 0.7094,
+    "spurious": 0.3973,
+    "gaps": 0,
+    "missing": 5,
+    "weight": 1.0,
+    "shape_iou": 0.258,
+    "extent": [
+     1.5,
+     1.012
+    ],
+    "n": 22
+   }
+  },
+  "VoynichWorkshop-Hand5": {
+   "g": {
+    "coverage": 0.9487,
+    "spurious": 0.0225,
+    "gaps": 1,
+    "missing": 1,
+    "weight": 1.038,
+    "shape_iou": 0.587,
+    "extent": [
+     1.069,
+     1.051
+    ],
+    "n": 9
+   },
+   "h": {
+    "coverage": 0.7254,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 1,
+    "weight": 1.65,
+    "shape_iou": 0.529,
+    "extent": [
+     0.69,
+     1.079
+    ],
+    "n": 22
+   },
+   "p": {
+    "coverage": 0.707,
+    "spurious": 0.0121,
+    "gaps": 0,
+    "missing": 7,
+    "weight": 0.833,
+    "shape_iou": 0.462,
+    "extent": [
+     0.755,
+     1.181
+    ],
+    "n": 7
+   },
+   "q": {
+    "coverage": 0.5986,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 1,
+    "weight": 1.0,
+    "shape_iou": 0.487,
+    "extent": [
+     0.592,
+     1.143
+    ],
+    "n": 11
+   },
+   "s": {
+    "coverage": 1.0,
+    "spurious": 0.1451,
+    "gaps": 0,
+    "missing": 0,
+    "weight": 1.249,
+    "shape_iou": 0.445,
+    "extent": [
+     1.143,
+     1.318
+    ],
+    "n": 9
+   },
+   "lig_sh": {
+    "coverage": 0.9224,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 1,
+    "weight": 0.963,
+    "shape_iou": 0.768,
+    "extent": [
+     0.959,
+     1.1
+    ],
+    "n": 21
+   },
+   "lig_cth": {
+    "coverage": 1.0,
+    "spurious": 0.0,
+    "gaps": 1,
+    "missing": 0,
+    "weight": 1.0,
+    "shape_iou": 0.753,
+    "extent": [
+     1.054,
+     1.009
+    ],
+    "n": 55
+   },
+   "lig_cph": {
+    "coverage": 0.9715,
+    "spurious": 0.0,
+    "gaps": 0,
+    "missing": 1,
+    "weight": 1.187,
+    "shape_iou": 0.599,
+    "extent": [
+     1.098,
+     1.156
+    ],
+    "n": 32
+   },
+   "lig_cfh": {
+    "coverage": 0.8773,
+    "spurious": 0.0119,
+    "gaps": 3,
+    "missing": 7,
+    "weight": 1.183,
+    "shape_iou": 0.46,
+    "extent": [
+     1.092,
+     1.205
+    ],
+    "n": 7
+   }
+  }
+ },
+ "eye_after": {
+  "VoynichWorkshop": [
+   "at130",
+   "at131",
+   "at132",
+   "at133",
+   "at134",
+   "at135",
+   "at136",
+   "at137",
+   "at138",
+   "at139",
+   "at140",
+   "at145",
+   "at146",
+   "at147",
+   "at148",
+   "at149",
+   "at150",
+   "at151",
+   "at152",
+   "at153",
+   "at154",
+   "at155",
+   "at156",
+   "at159",
+   "at161",
+   "at162",
+   "at163",
+   "at164",
+   "at165",
+   "at166",
+   "at167",
+   "at168",
+   "at169",
+   "at170",
+   "at171",
+   "at172",
+   "at174",
+   "at175",
+   "at176",
+   "at177",
+   "at178",
+   "at179",
+   "at180",
+   "at181",
+   "at182",
+   "at183",
+   "at184",
+   "at185",
+   "at186",
+   "at187",
+   "at188",
+   "at189",
+   "at190",
+   "at191",
+   "at192",
+   "at193",
+   "at194",
+   "at195",
+   "at196",
+   "at197",
+   "at199",
+   "at200",
+   "at201",
+   "at203",
+   "at204",
+   "at206",
+   "at207",
+   "at208",
+   "at209",
+   "at210",
+   "at211",
+   "at212",
+   "at213",
+   "at214",
+   "at216",
+   "at231",
+   "at232",
+   "at233",
+   "at234",
+   "at240",
+   "at241",
+   "at242",
+   "at243",
+   "at244",
+   "at245",
+   "at246",
+   "at252",
+   "at253",
+   "at254",
+   "b",
+   "f_hook",
+   "j",
+   "plume",
+   "u",
+   "v",
+   "w",
+   "x",
+   "z"
+  ],
+  "VoynichWorkshop-Hand1": [
+   "at130",
+   "at131",
+   "at132",
+   "at133",
+   "at134",
+   "at135",
+   "at136",
+   "at137",
+   "at138",
+   "at139",
+   "at140",
+   "at145",
+   "at146",
+   "at147",
+   "at148",
+   "at149",
+   "at150",
+   "at151",
+   "at152",
+   "at153",
+   "at154",
+   "at155",
+   "at156",
+   "at159",
+   "at161",
+   "at162",
+   "at163",
+   "at164",
+   "at165",
+   "at166",
+   "at167",
+   "at168",
+   "at169",
+   "at170",
+   "at171",
+   "at172",
+   "at174",
+   "at175",
+   "at176",
+   "at177",
+   "at178",
+   "at179",
+   "at180",
+   "at181",
+   "at182",
+   "at183",
+   "at184",
+   "at185",
+   "at186",
+   "at187",
+   "at188",
+   "at189",
+   "at190",
+   "at191",
+   "at192",
+   "at193",
+   "at194",
+   "at195",
+   "at196",
+   "at197",
+   "at199",
+   "at200",
+   "at201",
+   "at203",
+   "at204",
+   "at206",
+   "at207",
+   "at208",
+   "at209",
+   "at210",
+   "at211",
+   "at212",
+   "at213",
+   "at214",
+   "at216",
+   "at231",
+   "at232",
+   "at233",
+   "at234",
+   "at240",
+   "at241",
+   "at242",
+   "at243",
+   "at244",
+   "at245",
+   "at246",
+   "at252",
+   "at253",
+   "at254",
+   "b",
+   "f_flatbar",
+   "f_hook",
+   "j",
+   "p_flatbar",
+   "plume",
+   "t_hook",
+   "u",
+   "v",
+   "w",
+   "x",
+   "z"
+  ],
+  "VoynichWorkshop-Hand2": [
+   "at130",
+   "at131",
+   "at132",
+   "at133",
+   "at134",
+   "at135",
+   "at136",
+   "at137",
+   "at138",
+   "at139",
+   "at140",
+   "at145",
+   "at146",
+   "at147",
+   "at148",
+   "at149",
+   "at150",
+   "at151",
+   "at152",
+   "at153",
+   "at154",
+   "at155",
+   "at156",
+   "at159",
+   "at161",
+   "at162",
+   "at163",
+   "at164",
+   "at165",
+   "at166",
+   "at167",
+   "at168",
+   "at169",
+   "at170",
+   "at171",
+   "at172",
+   "at174",
+   "at175",
+   "at176",
+   "at177",
+   "at178",
+   "at179",
+   "at180",
+   "at181",
+   "at182",
+   "at183",
+   "at184",
+   "at185",
+   "at186",
+   "at187",
+   "at188",
+   "at189",
+   "at190",
+   "at191",
+   "at192",
+   "at193",
+   "at194",
+   "at195",
+   "at196",
+   "at197",
+   "at199",
+   "at200",
+   "at201",
+   "at203",
+   "at204",
+   "at206",
+   "at207",
+   "at208",
+   "at209",
+   "at210",
+   "at211",
+   "at212",
+   "at213",
+   "at214",
+   "at216",
+   "at231",
+   "at232",
+   "at233",
+   "at234",
+   "at240",
+   "at241",
+   "at242",
+   "at243",
+   "at244",
+   "at245",
+   "at246",
+   "at252",
+   "at253",
+   "at254",
+   "b",
+   "f_hook",
+   "j",
+   "p_flatbar",
+   "plume",
+   "t_flatbar",
+   "t_hook",
+   "u",
+   "v",
+   "w",
+   "x",
+   "z"
+  ],
+  "VoynichWorkshop-Hand3": [
+   "at130",
+   "at131",
+   "at132",
+   "at133",
+   "at134",
+   "at135",
+   "at136",
+   "at137",
+   "at138",
+   "at139",
+   "at140",
+   "at145",
+   "at146",
+   "at147",
+   "at148",
+   "at149",
+   "at150",
+   "at151",
+   "at152",
+   "at153",
+   "at154",
+   "at155",
+   "at156",
+   "at159",
+   "at161",
+   "at162",
+   "at163",
+   "at164",
+   "at165",
+   "at166",
+   "at167",
+   "at168",
+   "at169",
+   "at170",
+   "at171",
+   "at172",
+   "at174",
+   "at175",
+   "at176",
+   "at177",
+   "at178",
+   "at179",
+   "at180",
+   "at181",
+   "at182",
+   "at183",
+   "at184",
+   "at185",
+   "at186",
+   "at187",
+   "at188",
+   "at189",
+   "at190",
+   "at191",
+   "at192",
+   "at193",
+   "at194",
+   "at195",
+   "at196",
+   "at197",
+   "at199",
+   "at200",
+   "at201",
+   "at203",
+   "at204",
+   "at206",
+   "at207",
+   "at208",
+   "at209",
+   "at210",
+   "at211",
+   "at212",
+   "at213",
+   "at214",
+   "at216",
+   "at231",
+   "at232",
+   "at233",
+   "at234",
+   "at240",
+   "at241",
+   "at242",
+   "at243",
+   "at244",
+   "at245",
+   "at246",
+   "at252",
+   "at253",
+   "at254",
+   "b",
+   "f_flatbar",
+   "f_hook",
+   "j",
+   "p_flatbar",
+   "p_hook",
+   "plume",
+   "t_hook",
+   "u",
+   "v",
+   "w",
+   "x",
+   "z"
+  ],
+  "VoynichWorkshop-Hand4": [
+   "at130",
+   "at131",
+   "at132",
+   "at133",
+   "at134",
+   "at135",
+   "at136",
+   "at137",
+   "at138",
+   "at139",
+   "at140",
+   "at145",
+   "at146",
+   "at147",
+   "at148",
+   "at149",
+   "at150",
+   "at151",
+   "at152",
+   "at153",
+   "at154",
+   "at155",
+   "at156",
+   "at159",
+   "at161",
+   "at162",
+   "at163",
+   "at164",
+   "at165",
+   "at166",
+   "at167",
+   "at168",
+   "at169",
+   "at170",
+   "at171",
+   "at172",
+   "at174",
+   "at175",
+   "at176",
+   "at177",
+   "at178",
+   "at179",
+   "at180",
+   "at181",
+   "at182",
+   "at183",
+   "at184",
+   "at185",
+   "at186",
+   "at187",
+   "at188",
+   "at189",
+   "at190",
+   "at191",
+   "at192",
+   "at193",
+   "at194",
+   "at195",
+   "at196",
+   "at197",
+   "at199",
+   "at200",
+   "at201",
+   "at203",
+   "at204",
+   "at206",
+   "at207",
+   "at208",
+   "at209",
+   "at210",
+   "at211",
+   "at212",
+   "at213",
+   "at214",
+   "at216",
+   "at231",
+   "at232",
+   "at233",
+   "at234",
+   "at240",
+   "at241",
+   "at242",
+   "at243",
+   "at244",
+   "at245",
+   "at246",
+   "at252",
+   "at253",
+   "at254",
+   "b",
+   "f_hook",
+   "j",
+   "plume",
+   "u",
+   "v",
+   "w",
+   "x",
+   "z"
+  ],
+  "VoynichWorkshop-Hand5": [
+   "at130",
+   "at131",
+   "at132",
+   "at133",
+   "at134",
+   "at135",
+   "at136",
+   "at137",
+   "at138",
+   "at139",
+   "at140",
+   "at145",
+   "at146",
+   "at147",
+   "at148",
+   "at149",
+   "at150",
+   "at151",
+   "at152",
+   "at153",
+   "at154",
+   "at155",
+   "at156",
+   "at159",
+   "at161",
+   "at162",
+   "at163",
+   "at164",
+   "at165",
+   "at166",
+   "at167",
+   "at168",
+   "at169",
+   "at170",
+   "at171",
+   "at172",
+   "at174",
+   "at175",
+   "at176",
+   "at177",
+   "at178",
+   "at179",
+   "at180",
+   "at181",
+   "at182",
+   "at183",
+   "at184",
+   "at185",
+   "at186",
+   "at187",
+   "at188",
+   "at189",
+   "at190",
+   "at191",
+   "at192",
+   "at193",
+   "at194",
+   "at195",
+   "at196",
+   "at197",
+   "at199",
+   "at200",
+   "at201",
+   "at203",
+   "at204",
+   "at206",
+   "at207",
+   "at208",
+   "at209",
+   "at210",
+   "at211",
+   "at212",
+   "at213",
+   "at214",
+   "at216",
+   "at231",
+   "at232",
+   "at233",
+   "at234",
+   "at240",
+   "at241",
+   "at242",
+   "at243",
+   "at244",
+   "at245",
+   "at246",
+   "at252",
+   "at253",
+   "at254",
+   "b",
+   "f_hook",
+   "j",
+   "p_flatbar",
+   "plume",
+   "starter.p",
+   "t_flatbar",
+   "t_hook",
+   "u",
+   "v",
+   "w",
+   "x",
+   "z"
+  ]
+ }
+}

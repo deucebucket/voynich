@@ -1,0 +1,172 @@
+{
+ "figs": {
+  "coherence_planted": {
+   "A1_headwear": 0.845,
+   "A2_headwear_type": 0.4,
+   "A3_holds": 0.405,
+   "A4_items": 0.845,
+   "A5_hue": 0.975,
+   "A6_darkness": 0.945,
+   "A7_chroma": 0.935,
+   "A8_size": 0.95,
+   "A9_posture": 0.905
+  },
+  "coherence_shuffled": {
+   "A1_headwear": 0.035,
+   "A2_headwear_type": 0.04,
+   "A3_holds": 0.045,
+   "A4_items": 0.055,
+   "A5_hue": 0.055,
+   "A6_darkness": 0.035,
+   "A7_chroma": 0.045,
+   "A8_size": 0.07,
+   "A9_posture": 0.065
+  },
+  "model_entry": {
+   "A1_headwear": {
+    "G_reject_rate": 0.785,
+    "G_page_slopes_exploratory_reject_rate": 0.77,
+    "group_beats_flowheight": 0.67
+   },
+   "A3_holds": {
+    "G_reject_rate": 0.395,
+    "G_page_slopes_exploratory_reject_rate": 0.37,
+    "group_beats_flowheight": 0.5
+   },
+   "A4_items": {
+    "G_reject_rate": 0.81,
+    "G_page_slopes_exploratory_reject_rate": 0.72,
+    "group_beats_flowheight": 0.795
+   },
+   "A5_hue": {
+    "G_reject_rate": 0.905,
+    "G_page_slopes_exploratory_reject_rate": 0.765,
+    "group_beats_flowheight": 0.84
+   },
+   "A6_darkness": {
+    "G_reject_rate": 0.895,
+    "G_page_slopes_exploratory_reject_rate": 0.7,
+    "group_beats_flowheight": 0.865
+   },
+   "A7_chroma": {
+    "G_reject_rate": 0.94,
+    "G_page_slopes_exploratory_reject_rate": 0.725,
+    "group_beats_flowheight": 0.925
+   },
+   "A8_size": {
+    "G_reject_rate": 0.94,
+    "G_page_slopes_exploratory_reject_rate": 0.81,
+    "group_beats_flowheight": 0.915
+   },
+   "A9_posture": {
+    "G_reject_rate": 0.915,
+    "G_page_slopes_exploratory_reject_rate": 0.79,
+    "group_beats_flowheight": 0.91
+   }
+  },
+  "model_flow": {
+   "A1_headwear": {
+    "G_reject_rate": 0.185,
+    "G_page_slopes_exploratory_reject_rate": 0.325,
+    "flowheight_ge_group": 0.915
+   },
+   "A3_holds": {
+    "G_reject_rate": 0.01,
+    "G_page_slopes_exploratory_reject_rate": 0.025,
+    "flowheight_ge_group": 0.94
+   },
+   "A4_items": {
+    "G_reject_rate": 0.115,
+    "G_page_slopes_exploratory_reject_rate": 0.22,
+    "flowheight_ge_group": 0.91
+   },
+   "A5_hue": {
+    "G_reject_rate": 0.27,
+    "G_page_slopes_exploratory_reject_rate": 0.225,
+    "flowheight_ge_group": 0.955
+   },
+   "A6_darkness": {
+    "G_reject_rate": 0.25,
+    "G_page_slopes_exploratory_reject_rate": 0.205,
+    "flowheight_ge_group": 0.91
+   },
+   "A7_chroma": {
+    "G_reject_rate": 0.27,
+    "G_page_slopes_exploratory_reject_rate": 0.17,
+    "flowheight_ge_group": 0.95
+   },
+   "A8_size": {
+    "G_reject_rate": 0.405,
+    "G_page_slopes_exploratory_reject_rate": 0.34,
+    "flowheight_ge_group": 0.925
+   },
+   "A9_posture": {
+    "G_reject_rate": 0.3,
+    "G_page_slopes_exploratory_reject_rate": 0.31,
+    "flowheight_ge_group": 0.935
+   }
+  },
+  "model_height": {
+   "A1_headwear": {
+    "G_reject_rate": 0.095,
+    "G_page_slopes_exploratory_reject_rate": 0.3,
+    "flowheight_ge_group": 1.0
+   },
+   "A3_holds": {
+    "G_reject_rate": 0.015,
+    "G_page_slopes_exploratory_reject_rate": 0.075,
+    "flowheight_ge_group": 0.99
+   },
+   "A4_items": {
+    "G_reject_rate": 0.115,
+    "G_page_slopes_exploratory_reject_rate": 0.19,
+    "flowheight_ge_group": 1.0
+   },
+   "A5_hue": {
+    "G_reject_rate": 0.165,
+    "G_page_slopes_exploratory_reject_rate": 0.145,
+    "flowheight_ge_group": 1.0
+   },
+   "A6_darkness": {
+    "G_reject_rate": 0.1,
+    "G_page_slopes_exploratory_reject_rate": 0.185,
+    "flowheight_ge_group": 1.0
+   },
+   "A7_chroma": {
+    "G_reject_rate": 0.145,
+    "G_page_slopes_exploratory_reject_rate": 0.15,
+    "flowheight_ge_group": 1.0
+   },
+   "A8_size": {
+    "G_reject_rate": 0.165,
+    "G_page_slopes_exploratory_reject_rate": 0.3,
+    "flowheight_ge_group": 1.0
+   },
+   "A9_posture": {
+    "G_reject_rate": 0.17,
+    "G_page_slopes_exploratory_reject_rate": 0.29,
+    "flowheight_ge_group": 1.0
+   }
+  }
+ },
+ "text": {
+  "T1": {
+   "planted_detection": 0.62,
+   "shuffled_false_positive": 0.065,
+   "runs": 200,
+   "null_draws_per_run": 500
+  },
+  "L1": {
+   "planted_detection": 0.035,
+   "shuffled_false_positive": 0.045,
+   "runs": 200,
+   "null_draws_per_run": 500
+  },
+  "M1": {
+   "planted_detection": 0.0,
+   "shuffled_false_positive": 0.045,
+   "runs": 200,
+   "null_draws_per_run": 500
+  }
+ }
+}

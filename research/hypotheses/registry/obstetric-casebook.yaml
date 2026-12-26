@@ -1,0 +1,38 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "obstetric-casebook"
+title: "An early obstetric / women's-medicine casebook: the women are patients with per-patient records, plus the herbs used"
+family: "genre"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #173 and its comments"
+  - "scripts36/REPORT36_STRUCTURE_FINDER.md"
+issues: [173]
+predictions:
+  - "Zodiac and balneo figure labels (mostly unique) recur in the star-section paragraphs or the balneo text more than shuffled-label nulls (patient identifiers referenced in entries)"
+  - "Plant and pharmaceutical labels are reused in balneo, zodiac and star text more than a label-shuffle null (herbs referenced in treatment)"
+  - "Figure faces, posture and belly shape (tap-to-tag) associate with labels, star colour or ring position against a circular-permutation null"
+  - "Cycles near 28-30 and 9-10 in the star and zodiac sections"
+  - "A medieval women's-medicine genre control (Brewer 2022-type texts) shows the same structure"
+simulator: null
+positive_controls:
+  - "Round 36 simulated register on the Voynich skeleton: own-page label recurrence 100% against 59% (p 0.001); random-name labels 53.9% against 53.4% (p 0.34, fails as intended)"
+nulls:
+  - "Shuffled labels, 1,000 permutations (round 36 T3)"
+gates:
+  G1:
+    status: "stated"
+    evidence: "Issue #173 lists the predictions; the own-page label-recurrence leg was preregistered in scripts36/PREREG36_STRUCTURE_FINDER.md (PR #206, before measurement)."
+  G2:
+    status: "detectable"
+    evidence: "scripts36/REPORT36_STRUCTURE_FINDER.md: the simulated register passes T3 in every section and the random-label negative fails it (T3 only)."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "partial"
+    evidence: "scripts36/REPORT36_STRUCTURE_FINDER.md T3: labels of the biological section occur in their own page's text at 24.4% (127 labels) against a shuffled-label null of 23.8% (p 0.48); no section passes. This is one leg (own-page recurrence), not the star-section or balneo-text recurrence the issue names."
+  G5:
+    status: "untested"
+    evidence: "Not run."
+verdict: "Partly tested, not rejected. On the one leg run, patient-name-like recurrence of labels on their own page is not supported (biological 24.4% against 23.8%, p 0.48). Not run: labels recurring in star or balneo text, herbs reused across sections, face and posture tags, 28-30 and 9-10 cycles, and a women's-medicine genre control. Says nothing about what the figures depict."

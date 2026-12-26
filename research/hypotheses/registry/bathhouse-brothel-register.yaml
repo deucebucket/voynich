@@ -1,0 +1,39 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "bathhouse-brothel-register"
+title: "The bath section is a bathhouse or brothel register: one entry per line with name, day, amount and notes in fixed fields"
+family: "genre"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #173 (variant contender)"
+  - "scripts36/REPORT36_STRUCTURE_FINDER.md"
+issues: [173, 188]
+predictions:
+  - "T4: rows repeat with one or two of five slot words changed (S3 count above the slot-marginal null)"
+  - "T3: label words recur in their own page's text more than shuffled labels"
+  - "T1: slot constraint (first and last positions more constrained than a within-line shuffle)"
+  - "T2: entry templates beat the slot-marginal null"
+simulator: null
+positive_controls:
+  - "Simulated register on the voynich_running skeleton (name, day, month, amount, notes, item, last): passes T1, T3, T4 in every section (bio S3 1,139 vs 448, z +29)"
+  - "data20 litanies: pass T1, T2, T4 (S3 124 vs 3.3)"
+  - "Negatives: Timm fake, Bede, Italian prose fail T1 and T4"
+nulls:
+  - "Within-line shuffle 5,000 permutations (T1); slot-marginal null 20,000 permutations with Holm (T2, T4); shuffled labels 1,000 (T3)"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts36/PREREG36_STRUCTURE_FINDER.md (PR #206) with amendments A1 (PR #207) and A2 (PR #208), each merged before the part it covers was measured."
+  G2:
+    status: "detectable"
+    evidence: "scripts36/REPORT36_STRUCTURE_FINDER.md Controls: T1 and T4 informative in every section; T2 uninformative everywhere (Timm passes the slot-marginal null)."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "rejected"
+    evidence: "scripts36/REPORT36_STRUCTURE_FINDER.md: T4 fails in every section (biological 0 of 12,628 same-page line pairs share 3 of 5 slot words; null 0.3; simulated register 1,139). T3: biological 24.4% vs 23.8% (p 0.48). T1 passes but is the line-edge effect, and Bede sentences pass it too. T2 uninformative."
+  G5:
+    status: "partial"
+    evidence: "Run in biological, herbal (A and B), stars, pharmaceutical and text_only on corpus 10b; not run on a second transliteration."
+verdict: "Register-like layout not supported in any section, the bath section included: no rows repeat with one or two fields changed (0 of 12,628 same-page line pairs in biological; a simulated register gives 1,139) and labels do not recur on their own page (24.4% against 23.8%, p 0.48). Narrow: tests a one-entry-per-line, fixed-slot layout; entries that wrap lines, prose entries or other record forms are not excluded, and the T2 template test was uninformative. Says nothing about what the figures show. Round 63 (catalogue layout) and round 66 (bath section) do not change this status; round 66's pool-level null corrections are noted on bath-water-downstream-dirtier."

@@ -1,0 +1,13 @@
+id: "k38-label-stem-families"
+code: "K38"
+title: "Label words form stem families (a shared stem with 3 or more endings) far more than length-matched running-text words"
+strength: "exploratory"
+kind: "finding"
+statement: "Zodiac labels 16 types against 0.5 expected, pharmaceutical 9 against 0.4, cosmological 9 against 1.8. Zodiac and biological labels are found exactly in running text more often than label-shaped random strings."
+evidence:
+  - "scripts36/REPORT36_STRUCTURE_FINDER.md"
+  - "results36/b_names.json"
+caveats:
+  - "Amendment A2 analysis, requested after the main preregistration; no positive control for the family measure is recorded."
+  - "Latin-script month names and the f116v line are not in the EVA transcription, so were not matched."
+cells:

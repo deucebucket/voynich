@@ -1,0 +1,155 @@
+{
+ "token_format": "see scripts10/lib10.py module docstring",
+ "matched_token_count": 34873,
+ "voynich_running_skeleton": {
+  "pages": 207,
+  "lines": 4129,
+  "mean_words_per_line": 8.446,
+  "mean_lines_per_page": 19.947
+ },
+ "skeleton_seeds": {
+  "latin_bede": 10101,
+  "latin_caesar": 10102,
+  "italian_dante": 10103,
+  "italian_prose": 10104
+ },
+ "latin_orthography": "source letters kept; Bede edition has no v, Caesar edition has v; use lib10.fold_latin_uv on both for cross-text work",
+ "log": {
+  "sources": {
+   "latin_bede": "data/bede{1..5}.html (The Latin Library, Bede, Historia ecclesiastica I-V; round-1 download)",
+   "latin_caesar": "data10/raw/latinlibrary_caesar/gall{1..7}.shtml (thelatinlibrary.com/caesar/gallN.shtml; Latin; book 8, Hirtius, downloaded but not used)",
+   "italian_dante": "data/dante.txt (Project Gutenberg, La Divina Commedia; round-1 download)",
+   "italian_prose": "data10/raw/wikisource_decameron/*.html (it.wikisource.org, Boccaccio, Decameron, ed. Massera, Laterza 1927: Proemio, Giornata prima, Giornata seconda)"
+  },
+  "voynich": {
+   "raw_records": 39018,
+   "dropped_non_az": 253,
+   "dropped_non_az_by_line_type": {
+    "paragraph": 197,
+    "label": 19,
+    "circle": 35,
+    "radius": 2
+   },
+   "raw_by_line_type": {
+    "paragraph": 35070,
+    "label": 1199,
+    "circle": 2395,
+    "radius": 354
+   },
+   "voynich_all_tokens": 38765,
+   "voynich_all_brk": 221,
+   "voynich_all_non_paragraph_tokens": 3892,
+   "voynich_running_tokens": 34873,
+   "voynich_running_brk": 243,
+   "voynich_running_pages": 207,
+   "voynich_running_lines": 4129,
+   "uncertain_spaces_all": 2728,
+   "uncertain_spaces_running": 2446,
+   "glyphs_all": 166388,
+   "glyphs_running": 148658
+  },
+  "controls": {
+   "latin_bede": {
+    "cleaning_counts": {
+     "paragraph_dropped_class_pagehead": 5,
+     "paragraph_dropped_class_smallborder": 10,
+     "paragraph_dropped_class_margin": 5,
+     "date_abbreviations_removed": 0,
+     "praenomen_abbreviations_removed": 0,
+     "roman_numerals_removed": 491,
+     "paragraph_dropped_class_poetry": 5,
+     "paragraph_dropped_class_border": 5,
+     "speaker_labels_removed": 15,
+     "formula_dropped_dating_clause_data_die": 6,
+     "formula_words_dropped": 298,
+     "formula_dropped_salutation_seruus_seruorum_dei": 9,
+     "formula_dropped_valediction_incolumem_custodiat": 8,
+     "formula_dropped_salutation_dilectissimo_fratri": 2,
+     "formula_dropped_exemplar_epistulae_heading": 2,
+     "paragraph_dropped_book5_ch24": 92,
+     "paragraph_dropped_verse_run": 23
+    },
+    "full_tokens": 73444,
+    "full_types": 16609,
+    "full_natural_lines": 2453,
+    "full_natural_pages": 137,
+    "full_mean_words_per_natural_line": 29.94,
+    "matched_tokens": 34873,
+    "matched_types": 10627,
+    "matched_natural_lines": 1202,
+    "matched_natural_pages": 76,
+    "matched_pseudo_lines": 4129,
+    "matched_pseudo_pages": 207,
+    "skeleton_seed": 10101,
+    "letters": "abcdefghiklmnopqrstuvxyz"
+   },
+   "latin_caesar": {
+    "cleaning_counts": {
+     "paragraph_dropped_class_internal_navigation": 7,
+     "date_abbreviations_removed": 4,
+     "praenomen_abbreviations_removed": 67,
+     "roman_numerals_removed": 169
+    },
+    "full_tokens": 44570,
+    "full_types": 9881,
+    "full_natural_lines": 1796,
+    "full_natural_pages": 348,
+    "full_mean_words_per_natural_line": 24.82,
+    "matched_tokens": 34873,
+    "matched_types": 8305,
+    "matched_natural_lines": 1367,
+    "matched_natural_pages": 273,
+    "matched_pseudo_lines": 4129,
+    "matched_pseudo_pages": 207,
+    "skeleton_seed": 10102,
+    "letters": "abcdefghilmnopqrstuvxy"
+   },
+   "italian_dante": {
+    "cleaning_counts": {
+     "trailing_character_table_chars_dropped": 692,
+     "front_matter_lines_dropped": 3,
+     "canto_headings_dropped": 100,
+     "nonverse_lines_dropped": 3
+    },
+    "full_tokens": 101602,
+    "full_types": 12614,
+    "full_natural_lines": 14233,
+    "full_natural_pages": 100,
+    "full_mean_words_per_natural_line": 7.14,
+    "matched_tokens": 34873,
+    "matched_types": 6494,
+    "matched_natural_lines": 4820,
+    "matched_natural_pages": 35,
+    "matched_pseudo_lines": 4129,
+    "matched_pseudo_pages": 207,
+    "skeleton_seed": 10103,
+    "letters": "abcdefghilmnopqrstuvxz"
+   },
+   "italian_prose": {
+    "cleaning_counts": {
+     "paragraphs_kept": 79,
+     "skipped_style": 25,
+     "skipped_span.numeropagina": 192,
+     "skipped_span.numeropaginaFile": 192,
+     "skipped_div.centertext": 24,
+     "skipped_div.smaller-block": 19,
+     "skipped_table": 2,
+     "skipped_div.poem": 3
+    },
+    "full_tokens": 63506,
+    "full_types": 7424,
+    "full_natural_lines": 1267,
+    "full_natural_pages": 25,
+    "full_mean_words_per_natural_line": 50.12,
+    "matched_tokens": 34873,
+    "matched_types": 5322,
+    "matched_natural_lines": 696,
+    "matched_natural_pages": 19,
+    "matched_pseudo_lines": 4129,
+    "matched_pseudo_pages": 207,
+    "skeleton_seed": 10104,
+    "letters": "abcdefghilmnopqrstuvxz"
+   }
+  }
+ }
+}

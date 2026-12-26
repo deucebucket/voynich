@@ -1,0 +1,138 @@
+{
+  "@context" : "http://iiif.io/api/presentation/2/context.json",
+  "@type" : "sc:Manifest",
+  "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~520013~117937/manifest",
+  "label" : "Theological work",
+  "attribution" : "Medieval Collection",
+  "service" : {
+    "@context" : "http://iiif.io/api/search/1/context.json",
+    "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/services/Man4MedievalVC~4~4~520013~117937/search",
+    "profile" : "http://iiif.io/api/search/1/search"
+  },
+  "sequences" : [ {
+    "@type" : "sc:Sequence",
+    "canvases" : [ {
+      "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~520013~117937/canvas/c1",
+      "@type" : "sc:Canvas",
+      "label" : "Theological work",
+      "description" : "",
+      "metadata" : [ {
+        "label" : "Image Number",
+        "value" : "Chethams_HP.728_001"
+      }, {
+        "label" : "Reference Number",
+        "value" : "Chetham's MS HP.728"
+      }, {
+        "label" : "Image Title",
+        "value" : "Theological work"
+      }, {
+        "label" : "Parent Work Title",
+        "value" : "Of the yefte of holy drede"
+      }, {
+        "label" : "Date Created",
+        "value" : "15th century"
+      }, {
+        "label" : "Page",
+        "value" : "728r"
+      }, {
+        "label" : "Image Sequence Number",
+        "value" : "728r"
+      }, {
+        "label" : "Description",
+        "value" : "Fragment of theological work in Middle English mounted on guard in modern album. Text begins halfway down the folio; 'Of the yefte of holy drede'."
+      }, {
+        "label" : "Language Code",
+        "value" : "enm-GB"
+      }, {
+        "label" : "Subject",
+        "value" : "Religion"
+      }, {
+        "label" : "Subject",
+        "value" : "Christianity"
+      }, {
+        "label" : "Subject",
+        "value" : "Theology--History--Middle Ages, 600-1500"
+      }, {
+        "label" : "Category of Material",
+        "value" : "Manuscripts"
+      }, {
+        "label" : "Sub-Category",
+        "value" : "Codex"
+      }, {
+        "label" : "Technique Used",
+        "value" : "Handwriting"
+      }, {
+        "label" : "Medium",
+        "value" : "Ink"
+      }, {
+        "label" : "Support",
+        "value" : "Parchment"
+      }, {
+        "label" : "Item Height",
+        "value" : "244 mm"
+      }, {
+        "label" : "Item Width",
+        "value" : "166 mm"
+      }, {
+        "label" : "Current Repository",
+        "value" : "Chetham's Library, Manchester, UK."
+      }, {
+        "label" : "Rights Holder - Image",
+        "value" : "Chetham's Library, Manchester, UK."
+      }, {
+        "label" : "Rights holder - Work",
+        "value" : "Chetham's Library, Manchester, UK."
+      }, {
+        "label" : "Bibliographic Citation",
+        "value" : "Halliwell, J.O., 'A catalogue of proclamations, broadsides, ballads and poems, presented to the Chetham Library, Manchester', (London, 1860), no. 728."
+      }, {
+        "label" : "Date Captured (yyyy-mm-dd)",
+        "value" : "2009-12-04"
+      }, {
+        "label" : "Multi Page Number",
+        "value" : "5"
+      }, {
+        "label" : "Image Creation Technique",
+        "value" : "Digital capture by The University of Manchester Library"
+      }, {
+        "label" : "Date Image Added (yyyy-mm)",
+        "value" : "2010-07"
+      }, {
+        "label" : "Metadata Language",
+        "value" : "eng-GB"
+      }, {
+        "label" : "Collection Code",
+        "value" : "Medieval"
+      } ],
+      "thumbnail" : {
+        "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~520013~117937/full/!96,96/0/default.jpg",
+        "format" : "image/jpeg"
+      },
+      "images" : [ {
+        "@type" : "oa:Annotation",
+        "motivation" : "sc:painting",
+        "resource" : {
+          "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~520013~117937/full/!1024,1024/0/default.jpg",
+          "@type" : "dctypes:Image",
+          "service" : {
+            "@context" : "http://iiif.io/api/image/2/context.json",
+            "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~520013~117937",
+            "profile" : "http://iiif.io/api/image/2/level1.json",
+            "protocol" : "http://iiif.io/api/image"
+          },
+          "format" : "image/jpeg",
+          "width" : 4085,
+          "height" : 5092
+        },
+        "on" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~520013~117937/canvas/c1"
+      } ],
+      "width" : 4085,
+      "height" : 5092
+    } ]
+  } ],
+  "logo" : {
+    "@id" : "https://luna.manchester.ac.uk/luna/images/LUNAIIIF80.png",
+    "format" : "image/png"
+  },
+  "related" : "https://luna.manchester.ac.uk/luna/servlet/detail/Man4MedievalVC~4~4~520013~117937"
+}

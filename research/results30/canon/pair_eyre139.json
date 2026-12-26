@@ -1,0 +1,219 @@
+{
+ "meta": {
+  "exploratory": true,
+  "preregistered": false,
+  "method": "round-45 shape+structure metric (scripts45/451_shape_test.py code), 8 orientations, 488 Hudd marks, null = 37 scripts' letters (830)",
+  "calibration": "metric constants from v1 glyphs x Latin/Greek letters, as round 45; the same constants are used for the clean and the fast-hand run",
+  "fast_hand": "4x upsample of the 48-grid normalised mask, closing, Zhang-Suen skeleton, spurs < 8% of height pruned, one pen width; applied to all 488 marks, all null letters, and the queries",
+  "at165_masks": {
+   "with_diagonal_box": [
+    1306,
+    2649,
+    1374,
+    2776
+   ],
+   "without_diagonal_box": [
+    1306,
+    2701,
+    1363,
+    2776
+   ],
+   "note": "'with': keeps the long diagonal from the line above (box margin top 48 px) and is cut only from the next line; 'without': the diagonal erased above y=2697 and a 7-px strip erased along its line inside the glyph body (ownership uncertain there)"
+  },
+  "eyre_note": "Hudd 139's svg carries a small separate plate-number label; 'label_removed' drops components < 8% of the mark's largest; the curled bar is rows 148-220, cols 120-385 of a 400-px render (the staff stub through the bar stays in)"
+ },
+ "clean": {
+  "lig_ch": {
+   "best_mark": "hudd.454",
+   "best_D": 0.6373791098594666,
+   "p_query": 0.556390977443609,
+   "n_matched_null": 132,
+   "targets": {
+    "hudd.139": {
+     "D": 1.6372181177139282,
+     "rank_of_488": 128,
+     "best_orientation": 5,
+     "p_pair": 0.9626955475330926,
+     "percentile_of_null_best": 1.0
+    }
+   }
+  },
+  "lig_cth": {
+   "best_mark": "hudd.319",
+   "best_D": 0.37158113718032837,
+   "p_query": 0.11627906976744186,
+   "n_matched_null": 128,
+   "targets": {
+    "hudd.139": {
+     "D": 0.9500159025192261,
+     "rank_of_488": 94,
+     "best_orientation": 3,
+     "p_pair": 0.07220216606498195,
+     "percentile_of_null_best": 0.9927710843373494
+    }
+   }
+  },
+  "lig_ckh": {
+   "best_mark": "hudd.317",
+   "best_D": 0.41871485114097595,
+   "p_query": 0.24210526315789474,
+   "n_matched_null": 94,
+   "targets": {
+    "hudd.139": {
+     "D": 0.995715320110321,
+     "rank_of_488": 71,
+     "best_orientation": 5,
+     "p_pair": 0.0950661853188929,
+     "percentile_of_null_best": 0.9963855421686747
+    }
+   }
+  },
+  "eyre139_label_removed": {
+   "lig_ch": {
+    "D": 0.8711841702461243,
+    "rank_among_488_marks_plus_it": 9,
+    "p_pair": 0.5258724428399518
+   },
+   "lig_cth": {
+    "D": 0.7903754711151123,
+    "rank_among_488_marks_plus_it": 52,
+    "p_pair": 0.35980746089049337
+   },
+   "lig_ckh": {
+    "D": 0.5262013673782349,
+    "rank_among_488_marks_plus_it": 6,
+    "p_pair": 0.0421179302045728
+   }
+  },
+  "eyre139_curled_bar_part": {
+   "lig_ch": {
+    "D": 0.7762975096702576,
+    "rank_among_488_marks_plus_it": 5,
+    "p_pair": 0.09747292418772563
+   },
+   "lig_cth": {
+    "D": 1.3022801876068115,
+    "rank_among_488_marks_plus_it": 256,
+    "p_pair": 0.779783393501805
+   },
+   "lig_ckh": {
+    "D": 1.169288992881775,
+    "rank_among_488_marks_plus_it": 133,
+    "p_pair": 0.6137184115523465
+   }
+  },
+  "positive_control_warped_rot90_query": {
+   "hudd.93": {
+    "D": 0.22244973480701447,
+    "rank_of_488": 1,
+    "best_orientation": 1,
+    "p_pair": 0.0012033694344163659,
+    "percentile_of_null_best": 0.0012048192771084338
+   },
+   "hudd.139": {
+    "D": 0.28339362144470215,
+    "rank_of_488": 3,
+    "best_orientation": 1,
+    "p_pair": 0.0012033694344163659,
+    "percentile_of_null_best": 0.012048192771084338
+   }
+  }
+ },
+ "fast_hand": {
+  "lig_ch": {
+   "best_mark": "hudd.215",
+   "best_D": 0.5645319819450378,
+   "p_query": 0.6474820143884892,
+   "n_matched_null": 138,
+   "targets": {
+    "hudd.139": {
+     "D": 1.4341554641723633,
+     "rank_of_488": 168,
+     "best_orientation": 5,
+     "p_pair": 0.9530685920577617,
+     "percentile_of_null_best": 1.0
+    }
+   }
+  },
+  "lig_cth": {
+   "best_mark": "hudd.247",
+   "best_D": 0.24559545516967773,
+   "p_query": 0.027586206896551724,
+   "n_matched_null": 144,
+   "targets": {
+    "hudd.139": {
+     "D": 1.0154213905334473,
+     "rank_of_488": 198,
+     "best_orientation": 2,
+     "p_pair": 0.5475330926594465,
+     "percentile_of_null_best": 0.9987951807228915
+    }
+   }
+  },
+  "lig_ckh": {
+   "best_mark": "hudd.91",
+   "best_D": 0.4102635085582733,
+   "p_query": 0.5714285714285714,
+   "n_matched_null": 97,
+   "targets": {
+    "hudd.139": {
+     "D": 0.9507312774658203,
+     "rank_of_488": 104,
+     "best_orientation": 2,
+     "p_pair": 0.44765342960288806,
+     "percentile_of_null_best": 0.9987951807228915
+    }
+   }
+  },
+  "eyre139_label_removed": {
+   "lig_ch": {
+    "D": 1.2258812189102173,
+    "rank_among_488_marks_plus_it": 97,
+    "p_pair": 0.8748495788206979
+   },
+   "lig_cth": {
+    "D": 0.518248438835144,
+    "rank_among_488_marks_plus_it": 14,
+    "p_pair": 0.09265944645006016
+   },
+   "lig_ckh": {
+    "D": 0.5112160444259644,
+    "rank_among_488_marks_plus_it": 6,
+    "p_pair": 0.08784596871239471
+   }
+  },
+  "eyre139_curled_bar_part": {
+   "lig_ch": {
+    "D": 0.6365770101547241,
+    "rank_among_488_marks_plus_it": 4,
+    "p_pair": 0.056558363417569195
+   },
+   "lig_cth": {
+    "D": 1.4460748434066772,
+    "rank_among_488_marks_plus_it": 387,
+    "p_pair": 0.9133574007220217
+   },
+   "lig_ckh": {
+    "D": 1.304389238357544,
+    "rank_among_488_marks_plus_it": 306,
+    "p_pair": 0.8351383874849578
+   }
+  },
+  "positive_control_warped_rot90_query": {
+   "hudd.93": {
+    "D": 0.1783018708229065,
+    "rank_of_488": 1,
+    "best_orientation": 1,
+    "p_pair": 0.0012033694344163659,
+    "percentile_of_null_best": 0.0012048192771084338
+   },
+   "hudd.139": {
+    "D": 0.17211531102657318,
+    "rank_of_488": 1,
+    "best_orientation": 1,
+    "p_pair": 0.0012033694344163659,
+    "percentile_of_null_best": 0.0012048192771084338
+   }
+  }
+ }
+}

@@ -1,0 +1,34 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "nomina-sacra-opening-marks"
+title: "Paragraph-initial gallows words are disguised sacred marks or invocation openings (nomina sacra, IHS)"
+family: "historical-context"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "docs/ideas/2026-11-18-tone-tags-markup-layer.md"
+  - "docs/history/persecution-and-secrecy.md"
+issues: [81, 82]
+predictions:
+  - "Repeated multi-token strings are enriched at section or quire openings relative to matched mid-page positions and across scribes (docs/history/persecution-and-secrecy.md, testable prediction 2)"
+simulator: null
+positive_controls:
+  - "Planned: medieval texts with real invocation openings"
+nulls:
+  - "Planned: positional shuffles stratified by scribe"
+gates:
+  G1:
+    status: "stated"
+    evidence: "docs/history/persecution-and-secrecy.md testable prediction 2; docs/ideas/2026-11-18-tone-tags-markup-layer.md follow-up."
+  G2:
+    status: "untested"
+    evidence: "No test run. Planned in issue #82."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #82."
+  G4:
+    status: "untested"
+    evidence: "Context only: scripts14/REPORT14_RARE_WORDS.md shows paragraph-first words are mostly once-only and 70% start with p/pch/t/tch; that is not a test of invocation openings."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #82."
+verdict: "Not tested. Dossier grade for the persecution-motivated reading is [X], weakly supported."

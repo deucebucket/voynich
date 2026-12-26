@@ -1,0 +1,35 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "logographic-glyphs-as-sentences"
+title: "Glyphs are whole words and Voynich 'words' are sentences (logographic, Llull-style concept writing)"
+family: "concept-notation"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #90"
+  - "docs/ideas/2026-11-18-conceptual-feature-language.md"
+issues: [90]
+predictions:
+  - "A slot-template model (each word position a small glyph class) fits Voynich words and symbol-string controls far better than letter-level controls, by held-out likelihood"
+  - "Voynich profile (H2, string length, order consistency, positional rigidity, anagram share, near-repeat rate) sits near UD UPOS strings, Llull combinations or formula text"
+simulator: null
+positive_controls:
+  - "Planned: UD treebank UPOS strings (data11/), Llull Ars brevis combination text, templated formula language; must separate from letter-level language first"
+nulls:
+  - "Planned: 30+ own-shuffle seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "Issue #90 'Test' section."
+  G2:
+    status: "untested"
+    evidence: "Motivation only (not a gate): scripts12/REPORT12_SPACING.md order consistency 0.869 vs 0.63-0.66 in languages."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #90."
+  G4:
+    status: "untested"
+    evidence: "No test run. Planned in issue #90."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #90."
+verdict: "Not tested (#90 open). About 25 glyphs would mean only a closed concept vocabulary fits."

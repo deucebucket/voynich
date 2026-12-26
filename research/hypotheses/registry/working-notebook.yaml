@@ -1,0 +1,41 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "working-notebook"
+title: "A working notebook (zibaldone, merchant's or practitioner's notes, accounts, recipes): a note genre with entries, ditto repeats and amounts"
+family: "genre"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+  - "[project hypothesis, see Research Questions in the ledger]"
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #188 and its comments; issue #155 comment"
+  - "scripts34/REPORT34_TIME_AND_VALUE.md"
+  - "scripts36/REPORT36_STRUCTURE_FINDER.md"
+issues: [188]
+predictions:
+  - "Line-initial repetition ('Item'): account books repeat the line opener (Voynich openers are unusually unique: against)"
+  - "Line-final class (amounts, units): Voynich has a line-final -m/-y class (for)"
+  - "Adjacent repeats (list items, ditto) above chance (Voynich doubling x1.3 over shuffle: for)"
+  - "Dated or updated log: entry-level sequencing, additions in different ink or hand"
+  - "Real note-genre controls (Datini, Veckinchusen ledgers, a zibaldone, an apothecary inventory) through the round 19/20 tests and the 15b battery"
+simulator: null
+positive_controls:
+  - "Round 36 simulated register and data20 litanies (list-like); round 34 simulated fast-written log: all detected by their informative tests"
+nulls:
+  - "As in rounds 34 and 36 (within-page, within-line, slot-marginal; 30+ seeds or 1,000+ permutations)"
+gates:
+  G1:
+    status: "stated"
+    evidence: "Predictions in issue #188; the register-row and dated-log legs were preregistered in rounds 34 and 36."
+  G2:
+    status: "detectable"
+    evidence: "Round 34 and 36 simulators detected by their informative tests; the note-genre controls themselves are not yet sourced."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "partial"
+    evidence: "Two legs run and not supported: register-like rows (scripts36 T4, no section) and the dated fast-written log (scripts34 H-log, 1 of 4). Not run: the real note-genre controls."
+  G5:
+    status: "untested"
+    evidence: "Not run."
+verdict: "Partly tested, not rejected. Two legs fail: no section has register-like repeated rows (round 36) and the fast-written time-and-value log is not supported (round 34). Not run: the real account-book, zibaldone and apothecary-list controls the issue names, and the ink or hand sequencing of a dated log. Exploratory: by cadence features the bath section is the most list-like unit (K32). A notebook of prose notes, or of lists with other layouts, is not excluded."

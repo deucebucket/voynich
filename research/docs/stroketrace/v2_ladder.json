@@ -1,0 +1,121 @@
+{
+ "frozen": "2026-11-22, before the held-out scoring run; chosen on dev (data96 + regression) and synthetic tune only",
+ "selection_rule_for_v2.3": "among the U-Net variants unet / mix / unet+centre / mix+centre: highest mean of dev centreline F and synthetic-tune centreline F (mix+centre 0.883, unet+centre 0.882, mix 0.879, unet 0.874)",
+ "order": [
+  "v1",
+  "v2.1",
+  "v2.2",
+  "v2.3",
+  "v2.4"
+ ],
+ "final": "v2.4",
+ "configs": {
+  "v1": {
+   "impl": "v1"
+  },
+  "v2.1": {
+   "prob": "v1",
+   "graph": "v21",
+   "paint": false,
+   "centre": false,
+   "prm": {
+    "edge_gap_px": 0
+   }
+  },
+  "v2.2": {
+   "prob": "v1",
+   "graph": "v21",
+   "paint": true,
+   "centre": false,
+   "prm": {
+    "edge_gap_px": 0
+   }
+  },
+  "v2.3": {
+   "prob": "mix",
+   "graph": "v21",
+   "paint": true,
+   "centre": true,
+   "prm": {
+    "edge_gap_px": 0
+   }
+  },
+  "v2.4": {
+   "prob": "mix",
+   "graph": "v2",
+   "paint": true,
+   "centre": true,
+   "prm": {
+    "edge_gap_px": 0,
+    "collapse_factor": 1.5,
+    "collapse_px": 10.0
+   },
+   "attr": "dir"
+  },
+  "v2.3.1": {
+   "prob": "mix",
+   "graph": "v21",
+   "paint": true,
+   "centre": true,
+   "prm": {
+    "edge_gap_px": 0
+   },
+   "hair": true
+  },
+  "v2.5": {
+   "prob": "mix",
+   "graph": "v21",
+   "paint": true,
+   "centre": true,
+   "hair": true,
+   "end_extend": true,
+   "leg_prune": true,
+   "prm": {
+    "edge_gap_px": 0,
+    "end_ext_w": 0.6,
+    "centre_t": 0.4,
+    "leg_w": 1.0,
+    "leg_p": 0.7
+   }
+  }
+ },
+ "targets": {
+  "v2.1": [
+   [
+    "junction_f",
+    "all"
+   ]
+  ],
+  "v2.2": [
+   [
+    "cl_precision",
+    "paint"
+   ]
+  ],
+  "v2.3": [
+   [
+    "cl_f",
+    "all"
+   ]
+  ],
+  "v2.4": [
+   [
+    "stroke_f",
+    "all"
+   ],
+   [
+    "junction_f",
+    "all"
+   ]
+  ]
+ },
+ "components": {
+  "unet_weights": "tools/stroketrace/v2/unet_weights.pt (step 3500, synthetic val ink F1 0.935, centre F1 0.761, junction F1 0.506)",
+  "direction_model": "tools/stroketrace/v2/direction_model.json (fitted on synthetic tune, config v2.4, margin 0.2)",
+  "fusion_model": "tools/stroketrace/fusion_model.json (v1, unchanged)"
+ },
+ "shipped": "v2.3.1",
+ "shipped_note": "Added AFTER the held-out run (2026-11-22), applying the plan's ship rule: v2.4 (junction collapse + linking) did not pass its own rule on held-out (stroke F and junction F differences ~0), so the last passing rung, v2.3, ships. v2.1 also failed in isolation (on v1 probabilities); its graph changes stay inside v2.3 because removing them would ship a configuration never measured on held-out. v2.3 vs v1 passes all four primary claims and the dashboard switch rule (results96v2/heldout/shipped_v23_vs_v1.json). Origin attribution of crossing strokes: pen-direction rule (synthetic test 0.684, Wilson 0.638-0.726).",
+ "shipped_note_v231": "2026-11-22 post-run fix (V2_PLAN amendment 2): v2.3 + paint model 'dark ink is never paint unless the colour says so' (tools/stroketrace/v2/paint.py) + hairline sensitivity (hair). Dev F 0.893 -> 0.891, synthetic tune 0.872 -> 0.892; on the 88 heavy glyphs v2.3 left <50% covered (85 book pages), windows re-traced: 34 -> 48 covered. Not re-scored on held-out (single-run rule).",
+ "note_v2.5": "2026-11-27: stroke-assembly rung (end extension to the mask edge, centre ridge at 0.4, protrusion-based leg pruning) on top of v2.3.1, chosen on dev + synthetic tune by docs/stroketrace/V2_5_SELECTION.md. NOT scored on held-out data; not in 'order', not 'final', not 'shipped'. Select with: python3 -m tools.stroketrace.v2.cli2 run --rung v2.5 ... See docs/stroketrace/V2_5_STROKE_ASSEMBLY.md."
+}

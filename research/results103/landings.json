@@ -1,0 +1,2717 @@
+{
+ "agreement_blind": {
+  "near_landing": {
+   "raw": 0.8421052631578947,
+   "kappa": 0.4498069498069496
+  },
+  "far_descends": {
+   "raw": 0.9263157894736842,
+   "kappa": 0.7268993839835729
+  },
+  "far_landing": {
+   "raw": 0.8315789473684211,
+   "kappa": 0.3956262425447316
+  },
+  "bench_under_far_end": {
+   "raw": 0.5789473684210527,
+   "kappa": 0.21178178801078626
+  },
+  "bench_elsewhere_under_bar": {
+   "raw": 0.7368421052631579,
+   "kappa": 0.21043882978723383
+  },
+  "bar_visible": {
+   "raw": 0.7789473684210526,
+   "kappa": 0.5606694560669456
+  },
+  "near_landing_merged": {
+   "raw": 0.8421052631578947,
+   "kappa": 0.4498069498069496,
+   "note": "bench, c-c and c-o merged into one bench-type family (the owner's grouping of bench, c-c and c-o)"
+  },
+  "far_landing_merged": {
+   "raw": 0.8315789473684211,
+   "kappa": 0.3956262425447316,
+   "note": "bench, c-c and c-o merged into one bench-type family (the owner's grouping of bench, c-c and c-o)"
+  }
+ },
+ "agreement_main_vs_blind_on_splits": {
+  "near_landing": 0.1875,
+  "far_descends": 0.625,
+  "far_landing": 0.1875,
+  "bench_under_far_end": 0.8125,
+  "bench_elsewhere_under_bar": 0.75,
+  "near_landing_merged_vs_A": 0.6875,
+  "near_landing_merged_vs_B": 0.125,
+  "far_landing_merged_vs_A": 0.5,
+  "far_landing_merged_vs_B": 0.0625
+ },
+ "n_cases": 95,
+ "n_bar_visible": 47,
+ "counts": {
+  "type": {
+   "f": {
+    "n": 5,
+    "near": {
+     "plain_glyph": 5
+    },
+    "far_descends": {
+     "disputed": 1,
+     "no": 4
+    },
+    "far": {
+     "disputed": 1,
+     "not_descending": 4
+    }
+   },
+   "p": {
+    "n": 29,
+    "near": {
+     "unclear": 1,
+     "plain_glyph": 28
+    },
+    "far_descends": {
+     "no": 29
+    },
+    "far": {
+     "not_descending": 29
+    }
+   },
+   "split": {
+    "n": 13,
+    "near": {
+     "disputed": 8,
+     "plain_glyph": 5
+    },
+    "far_descends": {
+     "disputed": 1,
+     "yes": 10,
+     "partial": 1,
+     "no": 1
+    },
+    "far": {
+     "disputed": 10,
+     "bench": 1,
+     "plain_glyph": 1,
+     "not_descending": 1
+    }
+   }
+  },
+  "hand": {
+   "1": {
+    "n": 17,
+    "near": {
+     "unclear": 1,
+     "plain_glyph": 16
+    },
+    "far_descends": {
+     "no": 16,
+     "disputed": 1
+    },
+    "far": {
+     "not_descending": 16,
+     "disputed": 1
+    }
+   },
+   "2": {
+    "n": 9,
+    "near": {
+     "plain_glyph": 9
+    },
+    "far_descends": {
+     "no": 9
+    },
+    "far": {
+     "not_descending": 9
+    }
+   },
+   "3": {
+    "n": 7,
+    "near": {
+     "plain_glyph": 7
+    },
+    "far_descends": {
+     "no": 7
+    },
+    "far": {
+     "not_descending": 7
+    }
+   },
+   "5": {
+    "n": 1,
+    "near": {
+     "plain_glyph": 1
+    },
+    "far_descends": {
+     "no": 1
+    },
+    "far": {
+     "not_descending": 1
+    }
+   },
+   "None": {
+    "n": 13,
+    "near": {
+     "disputed": 8,
+     "plain_glyph": 5
+    },
+    "far_descends": {
+     "disputed": 1,
+     "yes": 10,
+     "partial": 1,
+     "no": 1
+    },
+    "far": {
+     "disputed": 10,
+     "bench": 1,
+     "plain_glyph": 1,
+     "not_descending": 1
+    }
+   }
+  },
+  "section": {
+   "None": {
+    "n": 13,
+    "near": {
+     "disputed": 8,
+     "plain_glyph": 5
+    },
+    "far_descends": {
+     "disputed": 1,
+     "yes": 10,
+     "partial": 1,
+     "no": 1
+    },
+    "far": {
+     "disputed": 10,
+     "bench": 1,
+     "plain_glyph": 1,
+     "not_descending": 1
+    }
+   },
+   "biological": {
+    "n": 8,
+    "near": {
+     "plain_glyph": 8
+    },
+    "far_descends": {
+     "no": 8
+    },
+    "far": {
+     "not_descending": 8
+    }
+   },
+   "herbal": {
+    "n": 19,
+    "near": {
+     "unclear": 1,
+     "plain_glyph": 18
+    },
+    "far_descends": {
+     "no": 18,
+     "disputed": 1
+    },
+    "far": {
+     "not_descending": 18,
+     "disputed": 1
+    }
+   },
+   "stars": {
+    "n": 7,
+    "near": {
+     "plain_glyph": 7
+    },
+    "far_descends": {
+     "no": 7
+    },
+    "far": {
+     "not_descending": 7
+    }
+   }
+  }
+ },
+ "relation_far_descends": {
+  "n": {
+   "n": 33,
+   "down": 0,
+   "up": 33
+  },
+  "tests": {}
+ },
+ "withdrawn_rule_2x2": {
+  "table": {
+   "down_bench": 9,
+   "down_nobench": 0,
+   "notdown_bench": 7,
+   "notdown_nobench": 18
+  },
+  "P_bench_given_down": 1.0,
+  "P_down_given_bench": 0.5625,
+  "fisher_odds": null,
+  "fisher_p": 0.00021810726515300225,
+  "counterexamples": [],
+  "label": "descriptive; rule withdrawn by Owner"
+ },
+ "slide_baseline": {
+  "n_bars": 22,
+  "observed": 0.18181818181818182,
+  "slide_mean": 0.16113636363636363,
+  "note": "bench-type unit (ch sh cth ckh cph cfh) under the traced bar end, from transcription glyph boxes"
+ },
+ "split_merged_main_and_A": {
+  "S01": {
+   "near_landing": "bench_type",
+   "far_landing": "disputed"
+  },
+  "S02": {
+   "near_landing": "bench_type",
+   "far_landing": "bench_type"
+  },
+  "S03": {
+   "near_landing": "plain_glyph",
+   "far_landing": "bench_type"
+  },
+  "S04": {
+   "near_landing": "bench_type",
+   "far_landing": "bench_type"
+  },
+  "S05": {
+   "near_landing": "bench_type",
+   "far_landing": "bench_type"
+  },
+  "S06": {
+   "near_landing": "bench_type",
+   "far_landing": "bench_type"
+  },
+  "S07": {
+   "near_landing": "bench_type",
+   "far_landing": "disputed"
+  },
+  "S08": {
+   "near_landing": "disputed",
+   "far_landing": "unclear"
+  },
+  "S09": {
+   "near_landing": "disputed",
+   "far_landing": "disputed"
+  },
+  "S10": {
+   "near_landing": "disputed",
+   "far_landing": "disputed"
+  },
+  "S11": {
+   "near_landing": "disputed",
+   "far_landing": "disputed"
+  },
+  "S12": {
+   "near_landing": "bench_type",
+   "far_landing": "bench_type"
+  },
+  "S13": {
+   "near_landing": "bench_type",
+   "far_landing": "disputed"
+  },
+  "S14": {
+   "near_landing": "unclear",
+   "far_landing": "disputed"
+  },
+  "S15": {
+   "near_landing": "plain_glyph",
+   "far_landing": "disputed"
+  },
+  "S16": {
+   "near_landing": "disputed",
+   "far_landing": "bench_type"
+  }
+ },
+ "split_merged_counts": {
+  "near_landing": {
+   "bench_type": 8,
+   "plain_glyph": 2,
+   "disputed": 5,
+   "unclear": 1
+  },
+  "far_landing": {
+   "disputed": 8,
+   "bench_type": 7,
+   "unclear": 1
+  }
+ },
+ "disputes": [
+  {
+   "id": "L001",
+   "field": "bench_elsewhere_under_bar",
+   "A": "unclear",
+   "B": "no",
+   "main": null
+  },
+  {
+   "id": "L003",
+   "field": "bench_under_far_end",
+   "A": "yes",
+   "B": "unclear",
+   "main": null
+  },
+  {
+   "id": "L003",
+   "field": "bar_visible",
+   "A": "yes",
+   "B": "no",
+   "main": null
+  },
+  {
+   "id": "L006",
+   "field": "bench_elsewhere_under_bar",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L007",
+   "field": "bench_under_far_end",
+   "A": "yes",
+   "B": "no",
+   "main": null
+  },
+  {
+   "id": "L007",
+   "field": "bench_elsewhere_under_bar",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L008",
+   "field": "bench_elsewhere_under_bar",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L011",
+   "field": "near_landing",
+   "A": "plain_glyph",
+   "B": "unclear",
+   "main": null
+  },
+  {
+   "id": "L013",
+   "field": "bar_visible",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L014",
+   "field": "bench_under_far_end",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L014",
+   "field": "bar_visible",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L017",
+   "field": "bench_under_far_end",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L017",
+   "field": "bar_visible",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L020",
+   "field": "far_descends",
+   "A": "no",
+   "B": "unclear",
+   "main": null
+  },
+  {
+   "id": "L020",
+   "field": "far_landing",
+   "A": "not_descending",
+   "B": "unclear",
+   "main": null
+  },
+  {
+   "id": "L020",
+   "field": "bench_under_far_end",
+   "A": "no",
+   "B": "unclear",
+   "main": null
+  },
+  {
+   "id": "L021",
+   "field": "bar_visible",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L022",
+   "field": "far_descends",
+   "A": "no",
+   "B": "unclear",
+   "main": null
+  },
+  {
+   "id": "L022",
+   "field": "far_landing",
+   "A": "not_descending",
+   "B": "unclear",
+   "main": null
+  },
+  {
+   "id": "L022",
+   "field": "bench_under_far_end",
+   "A": "no",
+   "B": "unclear",
+   "main": null
+  },
+  {
+   "id": "L023",
+   "field": "bench_under_far_end",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L024",
+   "field": "bar_visible",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L025",
+   "field": "bench_under_far_end",
+   "A": "no",
+   "B": "unclear",
+   "main": null
+  },
+  {
+   "id": "L025",
+   "field": "bar_visible",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L026",
+   "field": "bench_under_far_end",
+   "A": "no",
+   "B": "unclear",
+   "main": null
+  },
+  {
+   "id": "L029",
+   "field": "bench_under_far_end",
+   "A": "no",
+   "B": "unclear",
+   "main": null
+  },
+  {
+   "id": "L029",
+   "field": "bench_elsewhere_under_bar",
+   "A": "unclear",
+   "B": "no",
+   "main": null
+  },
+  {
+   "id": "L030",
+   "field": "bar_visible",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L031",
+   "field": "bench_under_far_end",
+   "A": "unclear",
+   "B": "no",
+   "main": null
+  },
+  {
+   "id": "L031",
+   "field": "bench_elsewhere_under_bar",
+   "A": "yes",
+   "B": "no",
+   "main": null
+  },
+  {
+   "id": "L033",
+   "field": "bench_under_far_end",
+   "A": "no",
+   "B": "unclear",
+   "main": null
+  },
+  {
+   "id": "L034",
+   "field": "bench_under_far_end",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L034",
+   "field": "bar_visible",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L035",
+   "field": "bench_under_far_end",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L035",
+   "field": "bar_visible",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L039",
+   "field": "bench_under_far_end",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L043",
+   "field": "bench_elsewhere_under_bar",
+   "A": "yes",
+   "B": "no",
+   "main": null
+  },
+  {
+   "id": "L049",
+   "field": "bench_under_far_end",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L049",
+   "field": "bench_elsewhere_under_bar",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L049",
+   "field": "bar_visible",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L051",
+   "field": "bench_under_far_end",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L051",
+   "field": "bench_elsewhere_under_bar",
+   "A": "no",
+   "B": "unclear",
+   "main": null
+  },
+  {
+   "id": "L051",
+   "field": "bar_visible",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L052",
+   "field": "near_landing",
+   "A": "unclear",
+   "B": "not_descending",
+   "main": null
+  },
+  {
+   "id": "L052",
+   "field": "bench_under_far_end",
+   "A": "unclear",
+   "B": "no",
+   "main": null
+  },
+  {
+   "id": "L052",
+   "field": "bench_elsewhere_under_bar",
+   "A": "unclear",
+   "B": "no",
+   "main": null
+  },
+  {
+   "id": "L057",
+   "field": "bench_under_far_end",
+   "A": "no",
+   "B": "unclear",
+   "main": null
+  },
+  {
+   "id": "L059",
+   "field": "bench_under_far_end",
+   "A": "yes",
+   "B": "unclear",
+   "main": null
+  },
+  {
+   "id": "L060",
+   "field": "bar_visible",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L062",
+   "field": "bench_under_far_end",
+   "A": "yes",
+   "B": "unclear",
+   "main": null
+  },
+  {
+   "id": "L063",
+   "field": "bench_elsewhere_under_bar",
+   "A": "yes",
+   "B": "no",
+   "main": null
+  },
+  {
+   "id": "L065",
+   "field": "bench_under_far_end",
+   "A": "no",
+   "B": "unclear",
+   "main": null
+  },
+  {
+   "id": "L065",
+   "field": "bar_visible",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L066",
+   "field": "bar_visible",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L067",
+   "field": "bench_under_far_end",
+   "A": "no",
+   "B": "unclear",
+   "main": null
+  },
+  {
+   "id": "L067",
+   "field": "bar_visible",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L069",
+   "field": "bar_visible",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L070",
+   "field": "bar_visible",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L071",
+   "field": "bar_visible",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L072",
+   "field": "near_landing",
+   "A": "unclear",
+   "B": "not_descending",
+   "main": null
+  },
+  {
+   "id": "L072",
+   "field": "bench_under_far_end",
+   "A": "unclear",
+   "B": "no",
+   "main": null
+  },
+  {
+   "id": "L072",
+   "field": "bench_elsewhere_under_bar",
+   "A": "unclear",
+   "B": "no",
+   "main": null
+  },
+  {
+   "id": "L074",
+   "field": "far_descends",
+   "A": "no",
+   "B": "unclear",
+   "main": null
+  },
+  {
+   "id": "L074",
+   "field": "far_landing",
+   "A": "not_descending",
+   "B": "unclear",
+   "main": null
+  },
+  {
+   "id": "L074",
+   "field": "bench_elsewhere_under_bar",
+   "A": "unclear",
+   "B": "no",
+   "main": null
+  },
+  {
+   "id": "L075",
+   "field": "bench_under_far_end",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L075",
+   "field": "bench_elsewhere_under_bar",
+   "A": "no",
+   "B": "unclear",
+   "main": null
+  },
+  {
+   "id": "L075",
+   "field": "bar_visible",
+   "A": "no",
+   "B": "yes",
+   "main": null
+  },
+  {
+   "id": "L076",
+   "field": "near_landing",
+   "A": "unclear",
+   "B": "not_descending",
+   "main": null
+  },
+  {
+   "id": "L076",
+   "field": "bench_under_far_end",
+   "A": "unclear",
+   "B": "no",
+   "main": null
+  },
+  {
+   "id": "L076",
+   "field": "bench_elsewhere_under_bar",
+   "A": "unclear",
+   "B": "no",
+   "main": null
+  },
+  {
+   "id": "L079",
+   "field": "near_landing",
+   "A": "unclear",
+   "B": "plain_glyph",
+   "main": null
+  },
+  {
+   "id": "S01",
+   "field": "near_landing",
+   "A": "c-c",
+   "B": "plain_glyph",
+   "main": "bench"
+  },
+  {
+   "id": "S01",
+   "field": "far_descends",
+   "A": "yes",
+   "B": "no",
+   "main": "unclear"
+  },
+  {
+   "id": "S01",
+   "field": "far_landing",
+   "A": "c-o",
+   "B": "not_descending",
+   "main": "unclear"
+  },
+  {
+   "id": "S02",
+   "field": "near_landing",
+   "A": "c-c",
+   "B": "plain_glyph",
+   "main": "bench"
+  },
+  {
+   "id": "S03",
+   "field": "far_landing",
+   "A": "c-c",
+   "B": "not_descending",
+   "main": "bench"
+  },
+  {
+   "id": "S04",
+   "field": "near_landing",
+   "A": "c-c",
+   "B": "plain_glyph",
+   "main": "bench"
+  },
+  {
+   "id": "S04",
+   "field": "far_landing",
+   "A": "c-c",
+   "B": "plain_glyph",
+   "main": "bench"
+  },
+  {
+   "id": "S05",
+   "field": "near_landing",
+   "A": "c-c",
+   "B": "plain_glyph",
+   "main": "bench"
+  },
+  {
+   "id": "S05",
+   "field": "far_landing",
+   "A": "c-c",
+   "B": "plain_glyph",
+   "main": "bench"
+  },
+  {
+   "id": "S05",
+   "field": "bench_elsewhere_under_bar",
+   "A": "yes",
+   "B": "unclear",
+   "main": "no"
+  },
+  {
+   "id": "S06",
+   "field": "near_landing",
+   "A": "c-c",
+   "B": "plain_glyph",
+   "main": "c-o"
+  },
+  {
+   "id": "S06",
+   "field": "far_landing",
+   "A": "c-c",
+   "B": "plain_glyph",
+   "main": "bench"
+  },
+  {
+   "id": "S07",
+   "field": "near_landing",
+   "A": "c-c",
+   "B": "plain_glyph",
+   "main": "bench"
+  },
+  {
+   "id": "S08",
+   "field": "near_landing",
+   "A": "c-c",
+   "B": "not_descending",
+   "main": "unclear"
+  },
+  {
+   "id": "S09",
+   "field": "far_landing",
+   "A": "unclear",
+   "B": "plain_glyph",
+   "main": "bench"
+  },
+  {
+   "id": "S09",
+   "field": "bench_under_far_end",
+   "A": "unclear",
+   "B": "no",
+   "main": "yes"
+  },
+  {
+   "id": "S10",
+   "field": "bar_visible",
+   "A": "no",
+   "B": "unclear",
+   "main": "yes"
+  },
+  {
+   "id": "S12",
+   "field": "near_landing",
+   "A": "c-c",
+   "B": "plain_glyph",
+   "main": "bench"
+  },
+  {
+   "id": "S12",
+   "field": "far_landing",
+   "A": "c-c",
+   "B": "plain_glyph",
+   "main": "bench"
+  },
+  {
+   "id": "S13",
+   "field": "near_landing",
+   "A": "c-c",
+   "B": "plain_glyph",
+   "main": "bench"
+  },
+  {
+   "id": "S13",
+   "field": "far_landing",
+   "A": "unclear",
+   "B": "plain_glyph",
+   "main": "bench"
+  },
+  {
+   "id": "S15",
+   "field": "far_landing",
+   "A": "c-c",
+   "B": "plain_glyph",
+   "main": "nothing"
+  },
+  {
+   "id": "S15",
+   "field": "bench_elsewhere_under_bar",
+   "A": "yes",
+   "B": "unclear",
+   "main": "no"
+  },
+  {
+   "id": "S16",
+   "field": "far_landing",
+   "A": "c-c",
+   "B": "plain_glyph",
+   "main": "bench"
+  },
+  {
+   "id": "S16",
+   "field": "bench_elsewhere_under_bar",
+   "A": "yes",
+   "B": "unclear",
+   "main": "no"
+  }
+ ],
+ "cases": [
+  {
+   "id": "L001",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f10r:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 2.8488372093023258,
+   "word": "pchocthy",
+   "near_landing": "unclear",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "unclear",
+   "bench_elsewhere_under_bar": "disputed",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L002",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f10v:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 2.2195121951219514,
+   "word": "paiin",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L003",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f112v:25",
+   "line_initial": true,
+   "para_first": false,
+   "hand": "3",
+   "section": "stars",
+   "L": 1.6071428571428572,
+   "word": "pchdaiin",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "disputed"
+  },
+  {
+   "id": "L004",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f112v:35",
+   "line_initial": true,
+   "para_first": false,
+   "hand": "3",
+   "section": "stars",
+   "L": 1.0,
+   "word": "pched",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "yes",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L005",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f112v:7",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "3",
+   "section": "stars",
+   "L": 1.203125,
+   "word": "pcheokeey",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "yes",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L006",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f115v:13",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "3",
+   "section": "stars",
+   "L": 2.359375,
+   "word": "pchdarody",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "disputed",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L007",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f115v:18",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "3",
+   "section": "stars",
+   "L": 2.564516129032258,
+   "word": "pchodain",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "disputed",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L008",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f115v:24",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "3",
+   "section": "stars",
+   "L": 2.925925925925926,
+   "word": "pcheo",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "yes",
+   "bench_elsewhere_under_bar": "disputed",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L009",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f115v:29",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "3",
+   "section": "stars",
+   "L": 1.65625,
+   "word": "polor",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L010",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f115v:31",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "3",
+   "section": "stars",
+   "L": 2.7096774193548385,
+   "word": "pchdair",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "yes",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L011",
+   "kind": "long_bar",
+   "type": "f",
+   "locus": "f115v:41",
+   "line_initial": false,
+   "para_first": true,
+   "hand": "3",
+   "section": "stars",
+   "L": 1.1515151515151516,
+   "word": "fchedol",
+   "near_landing": "disputed",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "unclear",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L012",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f115v:6",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "3",
+   "section": "stars",
+   "L": 1.375,
+   "word": "pchody",
+   "near_landing": "not_descending",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L013",
+   "kind": "long_bar",
+   "type": "f",
+   "locus": "f13v:6",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 1.0857142857142856,
+   "word": "foldaiin",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "disputed"
+  },
+  {
+   "id": "L014",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f14r:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 1.2837837837837838,
+   "word": "pcho",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "disputed"
+  },
+  {
+   "id": "L015",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f14v:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 3.395348837209302,
+   "word": "pdychoiin",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "yes",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L016",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f15v:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 1.4130434782608696,
+   "word": "poror",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L017",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f16r:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 1.2435897435897436,
+   "word": "pocheody",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "disputed"
+  },
+  {
+   "id": "L018",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f16v:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 1.6944444444444444,
+   "word": "pchroiin",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L019",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f18r:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 3.539473684210526,
+   "word": "pdrairdy",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L020",
+   "kind": "long_bar",
+   "type": "f",
+   "locus": "f18r:1",
+   "line_initial": false,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 2.013157894736842,
+   "word": "darodcf",
+   "near_landing": "unclear",
+   "far_descends": "disputed",
+   "far_landing": "disputed",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L021",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f20r:5",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 1.3823529411764706,
+   "word": "pchocthy",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "disputed"
+  },
+  {
+   "id": "L022",
+   "kind": "long_bar",
+   "type": "f",
+   "locus": "f20v:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 3.7857142857142856,
+   "word": "faiis",
+   "near_landing": "plain_glyph",
+   "far_descends": "disputed",
+   "far_landing": "disputed",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L023",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f21r:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 2.3333333333333335,
+   "word": "pchor",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L024",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f21r:4",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 1.0675675675675675,
+   "word": "pchofychy",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "disputed"
+  },
+  {
+   "id": "L025",
+   "kind": "long_bar",
+   "type": "f",
+   "locus": "f21r:8",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 1.3055555555555556,
+   "word": "fcho",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "disputed"
+  },
+  {
+   "id": "L026",
+   "kind": "long_bar",
+   "type": "f",
+   "locus": "f21v:1",
+   "line_initial": false,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 1.3863636363636365,
+   "word": "chofchy",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L027",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f23v:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 1.7297297297297298,
+   "word": "podairol",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L028",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f26v:7",
+   "line_initial": true,
+   "para_first": false,
+   "hand": "2",
+   "section": "herbal",
+   "L": 1.1818181818181819,
+   "word": "pchedy",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L029",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f28r:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 1.881578947368421,
+   "word": "pchodar",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "disputed",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L030",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f29r:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 1.34375,
+   "word": "posaiin",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "disputed"
+  },
+  {
+   "id": "L031",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f30r:8",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 2.7916666666666665,
+   "word": "opchol",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "disputed",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L032",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f33r:5",
+   "line_initial": true,
+   "para_first": false,
+   "hand": "2",
+   "section": "herbal",
+   "L": 1.15,
+   "word": "pair",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L033",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f34r:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "2",
+   "section": "herbal",
+   "L": 1.0166666666666666,
+   "word": "pcheoepchy",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L034",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f34v:6",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "2",
+   "section": "herbal",
+   "L": 1.55,
+   "word": "pchedar",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "disputed"
+  },
+  {
+   "id": "L035",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f36v:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 1.1153846153846154,
+   "word": "pchar",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "disputed"
+  },
+  {
+   "id": "L036",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f39v:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "2",
+   "section": "herbal",
+   "L": 1.1285714285714286,
+   "word": "pdair",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L037",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f39v:12",
+   "line_initial": true,
+   "para_first": false,
+   "hand": "2",
+   "section": "herbal",
+   "L": 1.032258064516129,
+   "word": "paiin",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L038",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f39v:7",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "2",
+   "section": "herbal",
+   "L": 1.1730769230769231,
+   "word": "pardy",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L039",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f40r:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "2",
+   "section": "herbal",
+   "L": 1.0,
+   "word": "pchey",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L040",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f42r:13",
+   "line_initial": true,
+   "para_first": false,
+   "hand": "1",
+   "section": "herbal",
+   "L": 1.2763157894736843,
+   "word": "qopor",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L041",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f42r:16",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 1.8095238095238095,
+   "word": "pydaiin",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L042",
+   "kind": "long_bar",
+   "type": "f",
+   "locus": "f43r:1",
+   "line_initial": false,
+   "para_first": true,
+   "hand": "2",
+   "section": "herbal",
+   "L": 1.7205882352941178,
+   "word": "ofchtar",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L043",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f43r:10",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "2",
+   "section": "herbal",
+   "L": 2.59375,
+   "word": "pshdar",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "disputed",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L044",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f43r:7",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "2",
+   "section": "herbal",
+   "L": 1.3392857142857142,
+   "word": "pshesy",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L045",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f43v:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "2",
+   "section": "herbal",
+   "L": 1.2222222222222223,
+   "word": "pdsairy",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L046",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f44r:1",
+   "line_initial": false,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 1.775,
+   "word": "ypsholy",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L047",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f44r:8",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 1.338235294117647,
+   "word": "pshy",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L048",
+   "kind": "long_bar",
+   "type": "f",
+   "locus": "f47r:6",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 2.3214285714285716,
+   "word": "folr",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "yes",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L049",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f47v:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 4.166666666666667,
+   "word": "psheot",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "disputed",
+   "bar_visible": "disputed"
+  },
+  {
+   "id": "L050",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f48v:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "5",
+   "section": "herbal",
+   "L": 2.787878787878788,
+   "word": "pcheodchy",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "yes",
+   "bench_elsewhere_under_bar": "yes",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L051",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f48v:7",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "5",
+   "section": "herbal",
+   "L": 1.1666666666666667,
+   "word": "pchedar",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "disputed",
+   "bar_visible": "disputed"
+  },
+  {
+   "id": "L052",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f49r:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 5.390243902439025,
+   "word": "pychol",
+   "near_landing": "disputed",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "disputed",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L053",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f4r:5",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 1.7727272727272727,
+   "word": "pydaiin",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L054",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f4v:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 6.845238095238095,
+   "word": "pchooiin",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L055",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f57r:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "5",
+   "section": "herbal",
+   "L": 1.0625,
+   "word": "poeeockhey",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L056",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f79r:13",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "2",
+   "section": "biological",
+   "L": 1.0740740740740742,
+   "word": "pshorol",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L057",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f79r:21",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "2",
+   "section": "biological",
+   "L": 1.9,
+   "word": "pol",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L058",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f79r:26",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "2",
+   "section": "biological",
+   "L": 2.357142857142857,
+   "word": "polaiin",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L059",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f79r:35",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "2",
+   "section": "biological",
+   "L": 3.1451612903225805,
+   "word": "polchedy",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L060",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f79r:38",
+   "line_initial": true,
+   "para_first": false,
+   "hand": "2",
+   "section": "biological",
+   "L": 1.3142857142857143,
+   "word": "pol",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "disputed"
+  },
+  {
+   "id": "L061",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f79r:39",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "2",
+   "section": "biological",
+   "L": 1.7575757575757576,
+   "word": "polkeey",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L062",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f79r:7",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "2",
+   "section": "biological",
+   "L": 2.3620689655172415,
+   "word": "polchedy",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L063",
+   "kind": "long_bar",
+   "type": "f",
+   "locus": "f7r:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 3.391891891891892,
+   "word": "fchodaiin",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "disputed",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L064",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f7v:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 1.9069767441860466,
+   "word": "polyshy",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "yes",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L065",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f80v:19",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "2",
+   "section": "biological",
+   "L": 4.068965517241379,
+   "word": "psheoldy",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "disputed"
+  },
+  {
+   "id": "L066",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f80v:23",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "2",
+   "section": "biological",
+   "L": 1.064516129032258,
+   "word": "polteshol",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "disputed"
+  },
+  {
+   "id": "L067",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f80v:27",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "2",
+   "section": "biological",
+   "L": 1.0,
+   "word": "pshol",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "disputed"
+  },
+  {
+   "id": "L068",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f80v:30",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "2",
+   "section": "biological",
+   "L": 2.0161290322580645,
+   "word": "pol",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L069",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f80v:37",
+   "line_initial": true,
+   "para_first": false,
+   "hand": "2",
+   "section": "biological",
+   "L": 1.8448275862068966,
+   "word": "polshdy",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "disputed"
+  },
+  {
+   "id": "L070",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f80v:38",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "2",
+   "section": "biological",
+   "L": 2.2758620689655173,
+   "word": "polkedy",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "disputed"
+  },
+  {
+   "id": "L071",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f80v:42",
+   "line_initial": true,
+   "para_first": false,
+   "hand": "2",
+   "section": "biological",
+   "L": 1.0833333333333333,
+   "word": "pol",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "disputed"
+  },
+  {
+   "id": "L072",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f80v:7",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "2",
+   "section": "biological",
+   "L": 1.3709677419354838,
+   "word": "polshol",
+   "near_landing": "disputed",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "disputed",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L073",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f81r:16",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "2",
+   "section": "biological",
+   "L": 1.75,
+   "word": "polchdy",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "yes",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L074",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f81r:26",
+   "line_initial": true,
+   "para_first": false,
+   "hand": "2",
+   "section": "biological",
+   "L": 1.2142857142857142,
+   "word": "pchedy",
+   "near_landing": "unclear",
+   "far_descends": "disputed",
+   "far_landing": "disputed",
+   "bench_under_far_end": "unclear",
+   "bench_elsewhere_under_bar": "disputed",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L075",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f81r:8",
+   "line_initial": true,
+   "para_first": false,
+   "hand": "2",
+   "section": "biological",
+   "L": 1.4838709677419355,
+   "word": "pchedy",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "disputed",
+   "bar_visible": "disputed"
+  },
+  {
+   "id": "L076",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f87v:10",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 4.9625,
+   "word": "opcheey",
+   "near_landing": "disputed",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "disputed",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L077",
+   "kind": "long_bar",
+   "type": "p",
+   "locus": "f93v:1",
+   "line_initial": false,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 1.3225806451612903,
+   "word": "opor",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "no"
+  },
+  {
+   "id": "L078",
+   "kind": "long_bar",
+   "type": "f",
+   "locus": "f9v:1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 1.8846153846153846,
+   "word": "fochor",
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "L079",
+   "kind": "long_bar",
+   "type": "cfh",
+   "locus": "f9v:1",
+   "line_initial": false,
+   "para_first": true,
+   "hand": "1",
+   "section": "herbal",
+   "L": 1.5256410256410255,
+   "word": "cfhol",
+   "near_landing": "disputed",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "no"
+  },
+  {
+   "id": "S01",
+   "kind": "split",
+   "type": "split",
+   "locus": "f100r.12",
+   "line_initial": true,
+   "para_first": true,
+   "hand": null,
+   "section": null,
+   "L": null,
+   "near_landing": "disputed",
+   "far_descends": "disputed",
+   "far_landing": "disputed",
+   "bench_under_far_end": "yes",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "S02",
+   "kind": "split",
+   "type": "split",
+   "locus": "f100v.14",
+   "line_initial": true,
+   "para_first": true,
+   "hand": null,
+   "section": null,
+   "L": null,
+   "near_landing": "disputed",
+   "far_descends": "yes",
+   "far_landing": "bench",
+   "bench_under_far_end": "yes",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "S03",
+   "kind": "split",
+   "type": "split",
+   "locus": "f101r.3",
+   "line_initial": true,
+   "para_first": true,
+   "hand": null,
+   "section": null,
+   "L": null,
+   "near_landing": "plain_glyph",
+   "far_descends": "yes",
+   "far_landing": "disputed",
+   "bench_under_far_end": "yes",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "S04",
+   "kind": "split",
+   "type": "split",
+   "locus": "f102r2.16",
+   "line_initial": true,
+   "para_first": true,
+   "hand": null,
+   "section": null,
+   "L": null,
+   "near_landing": "disputed",
+   "far_descends": "yes",
+   "far_landing": "disputed",
+   "bench_under_far_end": "yes",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "S05",
+   "kind": "split",
+   "type": "split",
+   "locus": "f30v.1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": null,
+   "section": null,
+   "L": null,
+   "near_landing": "disputed",
+   "far_descends": "yes",
+   "far_landing": "disputed",
+   "bench_under_far_end": "yes",
+   "bench_elsewhere_under_bar": "disputed",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "S06",
+   "kind": "split",
+   "type": "split",
+   "locus": "f35r.1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": null,
+   "section": null,
+   "L": null,
+   "near_landing": "disputed",
+   "far_descends": "yes",
+   "far_landing": "disputed",
+   "bench_under_far_end": "yes",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "S07",
+   "kind": "split",
+   "type": "split",
+   "locus": "f42r.1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": null,
+   "section": null,
+   "L": null,
+   "near_landing": "disputed",
+   "far_descends": "yes",
+   "far_landing": "plain_glyph",
+   "bench_under_far_end": "unclear",
+   "bench_elsewhere_under_bar": "unclear",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "S08",
+   "kind": "split",
+   "type": "split",
+   "locus": "f68r1.30",
+   "line_initial": true,
+   "para_first": false,
+   "hand": null,
+   "section": null,
+   "L": null,
+   "near_landing": "disputed",
+   "far_descends": "unclear",
+   "far_landing": "unclear",
+   "bench_under_far_end": "unclear",
+   "bench_elsewhere_under_bar": "unclear",
+   "bar_visible": "no"
+  },
+  {
+   "id": "S09",
+   "kind": "split",
+   "type": "split",
+   "locus": "f68r2.7",
+   "line_initial": true,
+   "para_first": false,
+   "hand": null,
+   "section": null,
+   "L": null,
+   "near_landing": "plain_glyph",
+   "far_descends": "partial",
+   "far_landing": "disputed",
+   "bench_under_far_end": "disputed",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "S10",
+   "kind": "split",
+   "type": "split",
+   "locus": "f80r.34",
+   "line_initial": true,
+   "para_first": true,
+   "hand": null,
+   "section": null,
+   "L": null,
+   "near_landing": "unclear",
+   "far_descends": "unclear",
+   "far_landing": "unclear",
+   "bench_under_far_end": "unclear",
+   "bench_elsewhere_under_bar": "unclear",
+   "bar_visible": "disputed"
+  },
+  {
+   "id": "S11",
+   "kind": "split",
+   "type": "split",
+   "locus": "f86v6.13",
+   "line_initial": true,
+   "para_first": true,
+   "hand": null,
+   "section": null,
+   "L": null,
+   "near_landing": "plain_glyph",
+   "far_descends": "no",
+   "far_landing": "not_descending",
+   "bench_under_far_end": "no",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "S12",
+   "kind": "split",
+   "type": "split",
+   "locus": "f8r.14",
+   "line_initial": true,
+   "para_first": true,
+   "hand": null,
+   "section": null,
+   "L": null,
+   "near_landing": "disputed",
+   "far_descends": "yes",
+   "far_landing": "disputed",
+   "bench_under_far_end": "yes",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "S13",
+   "kind": "split",
+   "type": "split",
+   "locus": "f8v.1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": null,
+   "section": null,
+   "L": null,
+   "near_landing": "disputed",
+   "far_descends": "yes",
+   "far_landing": "disputed",
+   "bench_under_far_end": "yes",
+   "bench_elsewhere_under_bar": "no",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "S14",
+   "kind": "split",
+   "type": "split",
+   "locus": "f90v2.1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": null,
+   "section": null,
+   "L": null,
+   "near_landing": "unclear",
+   "far_descends": "unclear",
+   "far_landing": "unclear",
+   "bench_under_far_end": "unclear",
+   "bench_elsewhere_under_bar": "unclear",
+   "bar_visible": "no"
+  },
+  {
+   "id": "S15",
+   "kind": "split",
+   "type": "split",
+   "locus": "f95v1.1",
+   "line_initial": true,
+   "para_first": true,
+   "hand": null,
+   "section": null,
+   "L": null,
+   "near_landing": "plain_glyph",
+   "far_descends": "yes",
+   "far_landing": "disputed",
+   "bench_under_far_end": "yes",
+   "bench_elsewhere_under_bar": "disputed",
+   "bar_visible": "yes"
+  },
+  {
+   "id": "S16",
+   "kind": "split",
+   "type": "split",
+   "locus": "f99v.37",
+   "line_initial": true,
+   "para_first": true,
+   "hand": null,
+   "section": null,
+   "L": null,
+   "near_landing": "plain_glyph",
+   "far_descends": "yes",
+   "far_landing": "disputed",
+   "bench_under_far_end": "yes",
+   "bench_elsewhere_under_bar": "disputed",
+   "bar_visible": "yes"
+  }
+ ]
+}

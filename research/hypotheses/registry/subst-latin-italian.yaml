@@ -1,0 +1,33 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "subst-latin-italian"
+title: "Simple one-to-one substitution cipher of Latin or Italian (round 1 baseline)"
+family: "cipher"
+owner_words: null
+owner_sources: null
+issues: [27]
+predictions:
+  - "Held-out solver score for Voynich falls inside the range of real Latin/Italian when the model is trained on text disjoint from the control"
+  - "Voynich scores better than its own glyph-shuffled text"
+simulator: null
+positive_controls:
+  - "Known-key cipher of Bede solved against a Bede-free model: 21 of 23 key letters (auditor's clean re-test)"
+  - "Dante, same discipline: 19 of 19"
+nulls:
+  - "Glyph-shuffled Voynich on the same solver (auditor, few seeds; #27 asks for 5+ seeds and a noise floor)"
+gates:
+  G1:
+    status: "stated"
+    evidence: "Round 1 criterion (held-out quadgram score against real Latin/Italian), restated in #27; see REPORT.md (unedited record) and audit/AUDIT_ROUNDS_1-3.md."
+  G2:
+    status: "detectable"
+    evidence: "audit/AUDIT_ROUNDS_1-3.md, Round 1 item 3: with disjoint training text the solver recovers 21/23 (Bede-only model) and 19/19 (Dante-only). The ORIGINAL round-1 control (24/24) was in-sample and is not used."
+  G3:
+    status: "untested"
+    evidence: "No confusion matrix against other contenders (no simulators yet)."
+  G4:
+    status: "rejected"
+    evidence: "audit/AUDIT_ROUNDS_1-3.md, Round 1 item 3 table: unseen real text -2.03 (Bede model) / -2.06 (Dante model); Voynich -3.15 / -3.08 to -3.22; glyph-shuffled Voynich -3.19 / -3.11."
+  G5:
+    status: "untested"
+    evidence: "Not run: other transliterations, carvings, languages (#27 open). Audit item 4: the test cannot see beyond the exact language in the model (Dante enciphered against the Latin model scores -3.14, the same as Voynich)."
+verdict: "One-to-one substitution of Bede-like Latin or Dante-like Italian under this glyph tokenization is rejected (auditor's clean re-test); other languages, many-to-one and verbose mappings are untested (#27 open)."

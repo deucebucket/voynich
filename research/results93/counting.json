@@ -1,0 +1,123 @@
+{
+ "n": 623,
+ "slots": [
+  "LG",
+  "LP",
+  "LE",
+  "BR",
+  "R",
+  "CURL",
+  "AT",
+  "BW",
+  "PL",
+  "RLB"
+ ],
+ "complexity_mean": 2.319422150882825,
+ "complexity_counts": {
+  "1": 96,
+  "5": 22,
+  "0": 66,
+  "3": 75,
+  "2": 223,
+  "4": 139,
+  "6": 2
+ },
+ "tests": {
+  "a_slot_mi": {
+   "obs": 4.306451500170502,
+   "null_mean": 2.0367131768981466,
+   "null_sd": 0.04439474008907646,
+   "z": 51.12628925674994,
+   "ratio": 2.114412352714828,
+   "p": 0.0005,
+   "n_perm": 1999,
+   "p_holm": 0.003,
+   "holm_sig": true
+  },
+  "b_within_page": {
+   "obs": 0.09433577728771499,
+   "null_mean": -0.00011784207537222279,
+   "null_sd": 0.04753541173144195,
+   "z": 1.9870159092492212,
+   "ratio": -800.5271206378584,
+   "p": 0.05,
+   "n_perm": 1999,
+   "p_holm": 0.25,
+   "holm_sig": false
+  },
+  "b_autocorr": {
+   "obs": 0.12215943278068106,
+   "null_mean": 0.10275485109308471,
+   "null_sd": 0.02106250489189099,
+   "z": 0.9212855634785898,
+   "ratio": 1.1888434607337215,
+   "p": 0.174,
+   "n_perm": 1999,
+   "p_holm": 0.522,
+   "holm_sig": false
+  },
+  "b_runs": {
+   "obs": -172,
+   "null_mean": -168.15657828914456,
+   "null_sd": 7.08344341887597,
+   "z": -0.5425922794291661,
+   "ratio": 1.0228562078864776,
+   "p": 0.744,
+   "n_perm": 1999,
+   "p_holm": 1.0,
+   "holm_sig": false
+  },
+  "c_within_page": {
+   "obs": 0.16901408450704225,
+   "null_mean": 0.15320101365236607,
+   "null_sd": 0.012392922300265322,
+   "z": 1.2759759539796058,
+   "ratio": 1.1032177952200641,
+   "p": 0.117,
+   "n_perm": 1999,
+   "mean_distance": 2.8708920187793425,
+   "p_holm": 0.468,
+   "holm_sig": false
+  },
+  "c_across_pages": {
+   "obs": 0.1326530612244898,
+   "null_mean": 0.1788981225306531,
+   "null_sd": 0.023511573714414268,
+   "z": -1.9669062508483548,
+   "ratio": 0.741500577803775,
+   "p": 0.9815,
+   "n_perm": 1999,
+   "mean_distance": 3.0918367346938775,
+   "p_holm": 1.0,
+   "holm_sig": false
+  }
+ },
+ "control_rates": {
+  "cistercian": {
+   "a_slot_mi": 0.005,
+   "b_within_page": 0.065,
+   "b_autocorr": 0.425,
+   "b_runs": 0.065,
+   "c_within_page": 0.72,
+   "c_across_pages": 0.905
+  },
+  "cistercian_first_prereg": {
+   "a_slot_mi": 0.0,
+   "b_within_page": 0.035,
+   "b_autocorr": 0.435,
+   "b_runs": 0.04,
+   "c_within_page": 1.0,
+   "c_across_pages": 0.995
+  },
+  "random": {
+   "a_slot_mi": 0.06,
+   "b_within_page": 0.04,
+   "b_autocorr": 0.05,
+   "b_runs": 0.035,
+   "c_within_page": 0.085,
+   "c_across_pages": 0.12
+  }
+ },
+ "method_ok": false,
+ "verdict": "not interpretable (controls not separated)"
+}

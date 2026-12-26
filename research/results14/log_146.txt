@@ -1,0 +1,34 @@
+[   45.9s] latin_bede plain
+[  232.6s] latin_bede titles_keywords_no_key
+$HOME/.local/lib/python3.14/site-packages/numpy/lib/_nanfunctions_impl.py:1997: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+scripts14/positional/keytest.py:155: RuntimeWarning: Mean of empty slice
+  res[null][k] = {"real": rv, "null_mean": float(np.nanmean(vals)), "null_sd": sd,
+[  261.4s] latin_bede titles_unique_no_key
+[  297.9s] latin_bede mono
+[  487.6s] latin_bede vigenere
+[  680.1s] latin_bede vigenere_span10
+[  720.0s] latin_caesar plain
+[  750.6s] latin_caesar titles_keywords_no_key
+[  792.6s] latin_caesar titles_unique_no_key
+[  818.8s] latin_caesar mono
+[  850.4s] latin_caesar vigenere
+[ 1035.4s] latin_caesar vigenere_span10
+[ 1066.0s] italian_dante plain
+[ 1094.2s] italian_dante titles_keywords_no_key
+[ 1122.6s] italian_dante titles_unique_no_key
+[ 1151.4s] italian_dante mono
+[ 1181.0s] italian_dante vigenere
+[ 1340.0s] italian_dante vigenere_span10
+[ 1383.4s] italian_prose plain
+[ 1411.7s] italian_prose titles_keywords_no_key
+[ 1458.3s] italian_prose titles_unique_no_key
+[ 1489.5s] italian_prose mono
+[ 1518.7s] italian_prose vigenere
+[ 1689.0s] italian_prose vigenere_span10
+[ 1795.5s] confound
+[ 2040.7s] voynich running
+[ 2083.6s] voynich merged_spaces
+[ 2092.1s] voynich currier_A
+[ 2121.4s] voynich currier_B
+[ 2121.5s] done

@@ -1,0 +1,1765 @@
+{
+ "voynich": {
+  "inventory": {
+   "prefixes": [
+    "che",
+    "ok",
+    "da",
+    "cho",
+    "ot",
+    "qok",
+    "she",
+    "ol",
+    "ai"
+   ],
+   "suffixes": [
+    "dy",
+    "in",
+    "ey",
+    "ol",
+    "ar",
+    "al",
+    "or",
+    "am",
+    "ir",
+    "ky",
+    "ly",
+    "chy",
+    "ty",
+    "eo",
+    "ckhy",
+    "os",
+    "es",
+    "ry",
+    "cthy",
+    "hy",
+    "od",
+    "ed",
+    "tchy",
+    "shy",
+    "om",
+    "an",
+    "pchy",
+    "ls",
+    "sy",
+    "sho",
+    "oy"
+   ]
+  },
+  "decomposition_coverage": {
+   "n_tokens": 38765,
+   "pct_prefix_hit": 47.49,
+   "pct_suffix_hit": 61.69,
+   "pct_both": 24.07,
+   "pct_neither": 14.88,
+   "n_core_types_all": 3832
+  },
+  "core_x_suffix": {
+   "n_tokens": 23916,
+   "n_cores": 3010,
+   "n_suffixes": 31,
+   "attested_pairs": 5446,
+   "product": 93310,
+   "fill_rate": 0.05836,
+   "n_freq_cores": 250,
+   "distinct_suf_per_freq_core": {
+    "median": 6.5,
+    "mean": 7.17,
+    "max": 28,
+    "hist": {
+     "1": 16,
+     "2": 16,
+     "3": 26,
+     "4": 23,
+     "5": 20,
+     "6-10": 101,
+     ">10": 48
+    }
+   },
+   "suffix_entropy_bits_freq_cores": {
+    "median": 1.952,
+    "mean": 1.769
+   },
+   "suffix_evenness_freq_cores": {
+    "median": 0.724,
+    "mean": 0.681,
+    "n_cores_k_ge2": 234
+   },
+   "jaccard_all_pairs": 0.2061,
+   "jaccard_conditional": 0.2893,
+   "n_core_pairs": 31125,
+   "n_core_pairs_sharing": 22169
+  },
+  "core_x_suffix_null": {
+   "fill_rate": {
+    "mean": 0.08039,
+    "sd": 0.00032,
+    "p2_5": 0.07976,
+    "p97_5": 0.08101,
+    "observed": 0.05836,
+    "p_in_observed_direction": 0.0
+   },
+   "jaccard_all_pairs": {
+    "mean": 0.40584,
+    "sd": 0.00442,
+    "p2_5": 0.3965,
+    "p97_5": 0.4135,
+    "observed": 0.2061,
+    "p_in_observed_direction": 0.0
+   },
+   "jaccard_conditional": {
+    "mean": 0.40584,
+    "sd": 0.00442,
+    "p2_5": 0.3965,
+    "p97_5": 0.4135,
+    "observed": 0.2893,
+    "p_in_observed_direction": 0.0
+   },
+   "k_median": {
+    "mean": 10.92,
+    "sd": 0.26192,
+    "p2_5": 10.0,
+    "p97_5": 11.0,
+    "observed": 6.5,
+    "p_in_observed_direction": 0.0
+   }
+  },
+  "prefix_x_core": {
+   "n_tokens": 18411,
+   "n_prefixes": 9,
+   "n_cores": 927,
+   "attested_pairs": 1557,
+   "product": 8343,
+   "fill_rate": 0.18662
+  }
+ },
+ "latin": {
+  "inventory": {
+   "prefixes": [
+    "qu",
+    "no",
+    "re",
+    "ue",
+    "se",
+    "pr"
+   ],
+   "suffixes": [
+    "um",
+    "us",
+    "is",
+    "em",
+    "it",
+    "am",
+    "re",
+    "ae",
+    "nt",
+    "ue",
+    "es",
+    "at",
+    "ta",
+    "et",
+    "ia",
+    "ur",
+    "te",
+    "st",
+    "er",
+    "ti",
+    "ne",
+    "io",
+    "to",
+    "os",
+    "se",
+    "as",
+    "ns",
+    "ra",
+    "ri",
+    "no",
+    "ni",
+    "ii",
+    "bi",
+    "na"
+   ]
+  },
+  "decomposition_coverage": {
+   "n_tokens": 38769,
+   "pct_prefix_hit": 16.67,
+   "pct_suffix_hit": 67.62,
+   "pct_both": 8.87,
+   "pct_neither": 24.57,
+   "n_core_types_all": 8793
+  },
+  "core_x_suffix": {
+   "n_tokens": 26217,
+   "n_cores": 7347,
+   "n_suffixes": 34,
+   "attested_pairs": 9545,
+   "product": 249798,
+   "fill_rate": 0.03821,
+   "n_freq_cores": 426,
+   "distinct_suf_per_freq_core": {
+    "median": 2.0,
+    "mean": 2.9,
+    "max": 14,
+    "hist": {
+     "1": 105,
+     "2": 110,
+     "3": 78,
+     "4": 61,
+     "5": 32,
+     "6-10": 39,
+     ">10": 1
+    }
+   },
+   "suffix_entropy_bits_freq_cores": {
+    "median": 0.959,
+    "mean": 0.944
+   },
+   "suffix_evenness_freq_cores": {
+    "median": 0.788,
+    "mean": 0.734,
+    "n_cores_k_ge2": 321
+   },
+   "jaccard_all_pairs": 0.098,
+   "jaccard_conditional": 0.306,
+   "n_core_pairs": 90525,
+   "n_core_pairs_sharing": 28983
+  },
+  "core_x_suffix_null": {
+   "fill_rate": {
+    "mean": 0.07355,
+    "sd": 0.00014,
+    "p2_5": 0.07323,
+    "p97_5": 0.07381,
+    "observed": 0.03821,
+    "p_in_observed_direction": 0.0
+   },
+   "jaccard_all_pairs": {
+    "mean": 0.31507,
+    "sd": 0.0023,
+    "p2_5": 0.3104,
+    "p97_5": 0.3199,
+    "observed": 0.098,
+    "p_in_observed_direction": 0.0
+   },
+   "jaccard_conditional": {
+    "mean": 0.31536,
+    "sd": 0.00227,
+    "p2_5": 0.3109,
+    "p97_5": 0.3201,
+    "observed": 0.306,
+    "p_in_observed_direction": 0.0
+   },
+   "k_median": {
+    "mean": 12.0,
+    "sd": 0.0,
+    "p2_5": 12.0,
+    "p97_5": 12.0,
+    "observed": 2.0,
+    "p_in_observed_direction": 0.0
+   }
+  },
+  "prefix_x_core": {
+   "n_tokens": 6464,
+   "n_prefixes": 6,
+   "n_cores": 1179,
+   "attested_pairs": 1227,
+   "product": 7074,
+   "fill_rate": 0.17345
+  }
+ },
+ "italian": {
+  "inventory": {
+   "prefixes": [
+    "ch",
+    "co",
+    "qu",
+    "no",
+    "di"
+   ],
+   "suffixes": [
+    "to",
+    "er",
+    "ra",
+    "te",
+    "ia",
+    "ta",
+    "na",
+    "no",
+    "ro",
+    "re",
+    "ti",
+    "io",
+    "do",
+    "se",
+    "or",
+    "so",
+    "ua",
+    "el",
+    "ar",
+    "ue",
+    "co",
+    "ui",
+    "ai",
+    "ne",
+    "le",
+    "an",
+    "si",
+    "di",
+    "oi",
+    "mo",
+    "on",
+    "li",
+    "de",
+    "ca",
+    "ce"
+   ]
+  },
+  "decomposition_coverage": {
+   "n_tokens": 38769,
+   "pct_prefix_hit": 14.84,
+   "pct_suffix_hit": 43.46,
+   "pct_both": 4.32,
+   "pct_neither": 46.02,
+   "n_core_types_all": 4753
+  },
+  "core_x_suffix": {
+   "n_tokens": 16848,
+   "n_cores": 3215,
+   "n_suffixes": 35,
+   "attested_pairs": 4920,
+   "product": 112525,
+   "fill_rate": 0.04372,
+   "n_freq_cores": 297,
+   "distinct_suf_per_freq_core": {
+    "median": 3,
+    "mean": 4.03,
+    "max": 18,
+    "hist": {
+     "1": 45,
+     "2": 65,
+     "3": 44,
+     "4": 43,
+     "5": 34,
+     "6-10": 54,
+     ">10": 12
+    }
+   },
+   "suffix_entropy_bits_freq_cores": {
+    "median": 1.202,
+    "mean": 1.228
+   },
+   "suffix_evenness_freq_cores": {
+    "median": 0.757,
+    "mean": 0.717,
+    "n_cores_k_ge2": 252
+   },
+   "jaccard_all_pairs": 0.0816,
+   "jaccard_conditional": 0.2292,
+   "n_core_pairs": 43956,
+   "n_core_pairs_sharing": 15650
+  },
+  "core_x_suffix_null": {
+   "fill_rate": {
+    "mean": 0.09206,
+    "sd": 0.00025,
+    "p2_5": 0.09158,
+    "p97_5": 0.0925,
+    "observed": 0.04372,
+    "p_in_observed_direction": 0.0
+   },
+   "jaccard_all_pairs": {
+    "mean": 0.317,
+    "sd": 0.00293,
+    "p2_5": 0.3123,
+    "p97_5": 0.3228,
+    "observed": 0.0816,
+    "p_in_observed_direction": 0.0
+   },
+   "jaccard_conditional": {
+    "mean": 0.3176,
+    "sd": 0.00286,
+    "p2_5": 0.3129,
+    "p97_5": 0.3232,
+    "observed": 0.2292,
+    "p_in_observed_direction": 0.0
+   },
+   "k_median": {
+    "mean": 14.0,
+    "sd": 0.14142,
+    "p2_5": 14,
+    "p97_5": 14,
+    "observed": 3,
+    "p_in_observed_direction": 0.0
+   }
+  },
+  "prefix_x_core": {
+   "n_tokens": 5753,
+   "n_prefixes": 5,
+   "n_cores": 469,
+   "attested_pairs": 518,
+   "product": 2345,
+   "fill_rate": 0.2209
+  }
+ },
+ "exhibit": {
+  "voynich": {
+   "che_family_top_types": [
+    {
+     "word": "chedy",
+     "count": 506,
+     "prefix": "che",
+     "core": "dy",
+     "suffix": null,
+     "surface_remainder_after_che": "dy"
+    },
+    {
+     "word": "chey",
+     "count": 352,
+     "prefix": "che",
+     "core": "y",
+     "suffix": null,
+     "surface_remainder_after_che": "y"
+    },
+    {
+     "word": "cheey",
+     "count": 183,
+     "prefix": "che",
+     "core": "ey",
+     "suffix": null,
+     "surface_remainder_after_che": "ey"
+    },
+    {
+     "word": "cheol",
+     "count": 171,
+     "prefix": "che",
+     "core": "ol",
+     "suffix": null,
+     "surface_remainder_after_che": "ol"
+    },
+    {
+     "word": "cheor",
+     "count": 93,
+     "prefix": "che",
+     "core": "or",
+     "suffix": null,
+     "surface_remainder_after_che": "or"
+    },
+    {
+     "word": "cheody",
+     "count": 91,
+     "prefix": "che",
+     "core": "o",
+     "suffix": "dy",
+     "surface_remainder_after_che": "ody"
+    },
+    {
+     "word": "cheo",
+     "count": 78,
+     "prefix": "che",
+     "core": "o",
+     "suffix": null,
+     "surface_remainder_after_che": "o"
+    },
+    {
+     "word": "cheky",
+     "count": 67,
+     "prefix": "che",
+     "core": "ky",
+     "suffix": null,
+     "surface_remainder_after_che": "ky"
+    },
+    {
+     "word": "cheedy",
+     "count": 59,
+     "prefix": "che",
+     "core": "e",
+     "suffix": "dy",
+     "surface_remainder_after_che": "edy"
+    },
+    {
+     "word": "chear",
+     "count": 51,
+     "prefix": "che",
+     "core": "ar",
+     "suffix": null,
+     "surface_remainder_after_che": "ar"
+    },
+    {
+     "word": "checkhy",
+     "count": 48,
+     "prefix": "che",
+     "core": "ckhy",
+     "suffix": null,
+     "surface_remainder_after_che": "ckhy"
+    },
+    {
+     "word": "ches",
+     "count": 42,
+     "prefix": "che",
+     "core": "s",
+     "suffix": null,
+     "surface_remainder_after_che": "s"
+    },
+    {
+     "word": "chedaiin",
+     "count": 39,
+     "prefix": "che",
+     "core": "dai",
+     "suffix": "in",
+     "surface_remainder_after_che": "daiin"
+    },
+    {
+     "word": "chees",
+     "count": 37,
+     "prefix": "che",
+     "core": "es",
+     "suffix": null,
+     "surface_remainder_after_che": "es"
+    },
+    {
+     "word": "cheos",
+     "count": 37,
+     "prefix": "che",
+     "core": "os",
+     "suffix": null,
+     "surface_remainder_after_che": "os"
+    },
+    {
+     "word": "chedar",
+     "count": 34,
+     "prefix": "che",
+     "core": "d",
+     "suffix": "ar",
+     "surface_remainder_after_che": "dar"
+    },
+    {
+     "word": "cheal",
+     "count": 30,
+     "prefix": "che",
+     "core": "al",
+     "suffix": null,
+     "surface_remainder_after_che": "al"
+    },
+    {
+     "word": "checthy",
+     "count": 30,
+     "prefix": "che",
+     "core": "cthy",
+     "suffix": null,
+     "surface_remainder_after_che": "cthy"
+    },
+    {
+     "word": "chedal",
+     "count": 26,
+     "prefix": "che",
+     "core": "d",
+     "suffix": "al",
+     "surface_remainder_after_che": "dal"
+    },
+    {
+     "word": "cheeky",
+     "count": 24,
+     "prefix": "che",
+     "core": "e",
+     "suffix": "ky",
+     "surface_remainder_after_che": "eky"
+    }
+   ],
+   "rows_for_che_cores": [
+    {
+     "core": "dy",
+     "n_tokens_with_suffix": 19,
+     "suffix_set": [
+      [
+       "ky",
+       5
+      ],
+      [
+       "dy",
+       4
+      ],
+      [
+       "ty",
+       4
+      ],
+      [
+       "tchy",
+       2
+      ],
+      [
+       "pchy",
+       1
+      ],
+      [
+       "ckhy",
+       1
+      ],
+      [
+       "or",
+       1
+      ],
+      [
+       "chy",
+       1
+      ]
+     ]
+    },
+    {
+     "core": "y",
+     "n_tokens_with_suffix": 106,
+     "suffix_set": [
+      [
+       "ty",
+       25
+      ],
+      [
+       "ky",
+       21
+      ],
+      [
+       "tchy",
+       17
+      ],
+      [
+       "dy",
+       16
+      ],
+      [
+       "or",
+       4
+      ],
+      [
+       "sho",
+       4
+      ],
+      [
+       "pchy",
+       4
+      ],
+      [
+       "chy",
+       4
+      ],
+      [
+       "shy",
+       2
+      ],
+      [
+       "ol",
+       2
+      ],
+      [
+       "cthy",
+       1
+      ],
+      [
+       "sy",
+       1
+      ],
+      [
+       "ly",
+       1
+      ],
+      [
+       "ry",
+       1
+      ],
+      [
+       "ar",
+       1
+      ],
+      [
+       "ckhy",
+       1
+      ],
+      [
+       "ey",
+       1
+      ]
+     ]
+    },
+    {
+     "core": "ey",
+     "n_tokens_with_suffix": 2,
+     "suffix_set": [
+      [
+       "dy",
+       1
+      ],
+      [
+       "ty",
+       1
+      ]
+     ]
+    },
+    {
+     "core": "ol",
+     "n_tokens_with_suffix": 60,
+     "suffix_set": [
+      [
+       "dy",
+       31
+      ],
+      [
+       "or",
+       7
+      ],
+      [
+       "shy",
+       4
+      ],
+      [
+       "ar",
+       4
+      ],
+      [
+       "chy",
+       3
+      ],
+      [
+       "ol",
+       3
+      ],
+      [
+       "al",
+       2
+      ],
+      [
+       "am",
+       2
+      ],
+      [
+       "ky",
+       2
+      ],
+      [
+       "om",
+       1
+      ],
+      [
+       "pchy",
+       1
+      ]
+     ]
+    },
+    {
+     "core": "or",
+     "n_tokens_with_suffix": 70,
+     "suffix_set": [
+      [
+       "ol",
+       15
+      ],
+      [
+       "am",
+       12
+      ],
+      [
+       "al",
+       12
+      ],
+      [
+       "ar",
+       11
+      ],
+      [
+       "or",
+       8
+      ],
+      [
+       "om",
+       3
+      ],
+      [
+       "chy",
+       2
+      ],
+      [
+       "shy",
+       2
+      ],
+      [
+       "dy",
+       1
+      ],
+      [
+       "ky",
+       1
+      ],
+      [
+       "an",
+       1
+      ],
+      [
+       "ey",
+       1
+      ],
+      [
+       "sy",
+       1
+      ]
+     ]
+    },
+    {
+     "core": "o",
+     "n_tokens_with_suffix": 488,
+     "suffix_set": [
+      [
+       "dy",
+       240
+      ],
+      [
+       "tchy",
+       46
+      ],
+      [
+       "ckhy",
+       25
+      ],
+      [
+       "ry",
+       23
+      ],
+      [
+       "ly",
+       22
+      ],
+      [
+       "ky",
+       21
+      ],
+      [
+       "ar",
+       20
+      ],
+      [
+       "cthy",
+       18
+      ],
+      [
+       "pchy",
+       15
+      ],
+      [
+       "in",
+       10
+      ],
+      [
+       "ls",
+       9
+      ],
+      [
+       "ty",
+       7
+      ],
+      [
+       "chy",
+       6
+      ],
+      [
+       "al",
+       6
+      ],
+      [
+       "sy",
+       4
+      ],
+      [
+       "or",
+       4
+      ],
+      [
+       "ol",
+       3
+      ],
+      [
+       "ir",
+       2
+      ],
+      [
+       "es",
+       2
+      ],
+      [
+       "hy",
+       2
+      ],
+      [
+       "sho",
+       1
+      ],
+      [
+       "am",
+       1
+      ],
+      [
+       "oy",
+       1
+      ]
+     ]
+    },
+    {
+     "core": "ky",
+     "n_tokens_with_suffix": 2,
+     "suffix_set": [
+      [
+       "ty",
+       1
+      ],
+      [
+       "dy",
+       1
+      ]
+     ]
+    },
+    {
+     "core": "e",
+     "n_tokens_with_suffix": 1984,
+     "suffix_set": [
+      [
+       "dy",
+       703
+      ],
+      [
+       "ey",
+       660
+      ],
+      [
+       "ol",
+       173
+      ],
+      [
+       "or",
+       75
+      ],
+      [
+       "os",
+       54
+      ],
+      [
+       "eo",
+       50
+      ],
+      [
+       "es",
+       49
+      ],
+      [
+       "ky",
+       43
+      ],
+      [
+       "ed",
+       30
+      ],
+      [
+       "al",
+       28
+      ],
+      [
+       "ar",
+       27
+      ],
+      [
+       "chy",
+       22
+      ],
+      [
+       "ty",
+       19
+      ],
+      [
+       "od",
+       19
+      ],
+      [
+       "om",
+       7
+      ],
+      [
+       "oy",
+       7
+      ],
+      [
+       "shy",
+       5
+      ],
+      [
+       "am",
+       3
+      ],
+      [
+       "sy",
+       3
+      ],
+      [
+       "tchy",
+       2
+      ],
+      [
+       "ckhy",
+       2
+      ],
+      [
+       "cthy",
+       1
+      ],
+      [
+       "pchy",
+       1
+      ],
+      [
+       "ly",
+       1
+      ]
+     ]
+    },
+    {
+     "core": "ar",
+     "n_tokens_with_suffix": 94,
+     "suffix_set": [
+      [
+       "al",
+       26
+      ],
+      [
+       "am",
+       22
+      ],
+      [
+       "ar",
+       16
+      ],
+      [
+       "ol",
+       11
+      ],
+      [
+       "or",
+       6
+      ],
+      [
+       "dy",
+       4
+      ],
+      [
+       "om",
+       3
+      ],
+      [
+       "od",
+       2
+      ],
+      [
+       "an",
+       2
+      ],
+      [
+       "os",
+       1
+      ],
+      [
+       "chy",
+       1
+      ]
+     ]
+    },
+    {
+     "core": "ckhy",
+     "n_tokens_with_suffix": 1,
+     "suffix_set": [
+      [
+       "dy",
+       1
+      ]
+     ]
+    },
+    {
+     "core": "s",
+     "n_tokens_with_suffix": 282,
+     "suffix_set": [
+      [
+       "ar",
+       85
+      ],
+      [
+       "ol",
+       67
+      ],
+      [
+       "or",
+       51
+      ],
+      [
+       "al",
+       49
+      ],
+      [
+       "am",
+       13
+      ],
+      [
+       "os",
+       5
+      ],
+      [
+       "an",
+       3
+      ],
+      [
+       "om",
+       2
+      ],
+      [
+       "oy",
+       2
+      ],
+      [
+       "ey",
+       2
+      ],
+      [
+       "ed",
+       1
+      ],
+      [
+       "ky",
+       1
+      ],
+      [
+       "pchy",
+       1
+      ]
+     ]
+    },
+    {
+     "core": "dai",
+     "n_tokens_with_suffix": 111,
+     "suffix_set": [
+      [
+       "in",
+       110
+      ],
+      [
+       "ir",
+       1
+      ]
+     ]
+    },
+    {
+     "core": "es",
+     "n_tokens_with_suffix": 3,
+     "suffix_set": [
+      [
+       "ar",
+       1
+      ],
+      [
+       "es",
+       1
+      ],
+      [
+       "dy",
+       1
+      ]
+     ]
+    },
+    {
+     "core": "os",
+     "n_tokens_with_suffix": 12,
+     "suffix_set": [
+      [
+       "al",
+       4
+      ],
+      [
+       "ar",
+       3
+      ],
+      [
+       "am",
+       1
+      ],
+      [
+       "ey",
+       1
+      ],
+      [
+       "shy",
+       1
+      ],
+      [
+       "dy",
+       1
+      ],
+      [
+       "os",
+       1
+      ]
+     ]
+    },
+    {
+     "core": "d",
+     "n_tokens_with_suffix": 364,
+     "suffix_set": [
+      [
+       "ol",
+       117
+      ],
+      [
+       "or",
+       75
+      ],
+      [
+       "ar",
+       64
+      ],
+      [
+       "al",
+       48
+      ],
+      [
+       "am",
+       15
+      ],
+      [
+       "sho",
+       8
+      ],
+      [
+       "shy",
+       8
+      ],
+      [
+       "om",
+       7
+      ],
+      [
+       "ey",
+       4
+      ],
+      [
+       "dy",
+       3
+      ],
+      [
+       "ls",
+       2
+      ],
+      [
+       "od",
+       2
+      ],
+      [
+       "ky",
+       2
+      ],
+      [
+       "pchy",
+       2
+      ],
+      [
+       "ckhy",
+       2
+      ],
+      [
+       "ly",
+       2
+      ],
+      [
+       "cthy",
+       1
+      ],
+      [
+       "os",
+       1
+      ],
+      [
+       "an",
+       1
+      ]
+     ]
+    },
+    {
+     "core": "al",
+     "n_tokens_with_suffix": 157,
+     "suffix_set": [
+      [
+       "dy",
+       45
+      ],
+      [
+       "or",
+       20
+      ],
+      [
+       "am",
+       18
+      ],
+      [
+       "al",
+       17
+      ],
+      [
+       "ol",
+       14
+      ],
+      [
+       "ar",
+       13
+      ],
+      [
+       "chy",
+       6
+      ],
+      [
+       "om",
+       6
+      ],
+      [
+       "sy",
+       4
+      ],
+      [
+       "ky",
+       4
+      ],
+      [
+       "shy",
+       3
+      ],
+      [
+       "od",
+       3
+      ],
+      [
+       "os",
+       2
+      ],
+      [
+       "oy",
+       1
+      ],
+      [
+       "sho",
+       1
+      ]
+     ]
+    },
+    {
+     "core": "cthy",
+     "n_tokens_with_suffix": 0,
+     "suffix_set": []
+    }
+   ],
+   "top_cores_overall": [
+    {
+     "core": "e",
+     "n_tokens_with_suffix": 1984,
+     "suffix_set": [
+      [
+       "dy",
+       703
+      ],
+      [
+       "ey",
+       660
+      ],
+      [
+       "ol",
+       173
+      ],
+      [
+       "or",
+       75
+      ],
+      [
+       "os",
+       54
+      ],
+      [
+       "eo",
+       50
+      ],
+      [
+       "es",
+       49
+      ],
+      [
+       "ky",
+       43
+      ],
+      [
+       "ed",
+       30
+      ],
+      [
+       "al",
+       28
+      ],
+      [
+       "ar",
+       27
+      ],
+      [
+       "chy",
+       22
+      ],
+      [
+       "ty",
+       19
+      ],
+      [
+       "od",
+       19
+      ],
+      [
+       "om",
+       7
+      ],
+      [
+       "oy",
+       7
+      ],
+      [
+       "shy",
+       5
+      ],
+      [
+       "am",
+       3
+      ],
+      [
+       "sy",
+       3
+      ],
+      [
+       "tchy",
+       2
+      ],
+      [
+       "ckhy",
+       2
+      ],
+      [
+       "cthy",
+       1
+      ],
+      [
+       "pchy",
+       1
+      ],
+      [
+       "ly",
+       1
+      ]
+     ]
+    },
+    {
+     "core": "i",
+     "n_tokens_with_suffix": 951,
+     "suffix_set": [
+      [
+       "in",
+       912
+      ],
+      [
+       "ir",
+       28
+      ],
+      [
+       "ry",
+       3
+      ],
+      [
+       "os",
+       2
+      ],
+      [
+       "dy",
+       2
+      ],
+      [
+       "chy",
+       2
+      ],
+      [
+       "cthy",
+       1
+      ],
+      [
+       "ly",
+       1
+      ]
+     ]
+    },
+    {
+     "core": "ch",
+     "n_tokens_with_suffix": 853,
+     "suffix_set": [
+      [
+       "dy",
+       235
+      ],
+      [
+       "ckhy",
+       141
+      ],
+      [
+       "ar",
+       92
+      ],
+      [
+       "ey",
+       86
+      ],
+      [
+       "cthy",
+       82
+      ],
+      [
+       "al",
+       54
+      ],
+      [
+       "or",
+       30
+      ],
+      [
+       "ol",
+       30
+      ],
+      [
+       "am",
+       18
+      ],
+      [
+       "ky",
+       17
+      ],
+      [
+       "an",
+       13
+      ],
+      [
+       "ty",
+       13
+      ],
+      [
+       "od",
+       7
+      ],
+      [
+       "eo",
+       6
+      ],
+      [
+       "tchy",
+       4
+      ],
+      [
+       "pchy",
+       4
+      ],
+      [
+       "ed",
+       4
+      ],
+      [
+       "shy",
+       3
+      ],
+      [
+       "sy",
+       2
+      ],
+      [
+       "om",
+       2
+      ],
+      [
+       "os",
+       2
+      ],
+      [
+       "chy",
+       2
+      ],
+      [
+       "oy",
+       1
+      ],
+      [
+       "ls",
+       1
+      ],
+      [
+       "ly",
+       1
+      ],
+      [
+       "hy",
+       1
+      ],
+      [
+       "ry",
+       1
+      ],
+      [
+       "sho",
+       1
+      ]
+     ]
+    },
+    {
+     "core": "a",
+     "n_tokens_with_suffix": 762,
+     "suffix_set": [
+      [
+       "in",
+       533
+      ],
+      [
+       "ly",
+       94
+      ],
+      [
+       "ir",
+       68
+      ],
+      [
+       "ry",
+       46
+      ],
+      [
+       "ls",
+       8
+      ],
+      [
+       "ky",
+       5
+      ],
+      [
+       "dy",
+       4
+      ],
+      [
+       "sy",
+       1
+      ],
+      [
+       "os",
+       1
+      ],
+      [
+       "cthy",
+       1
+      ],
+      [
+       "ty",
+       1
+      ]
+     ]
+    },
+    {
+     "core": "ee",
+     "n_tokens_with_suffix": 761,
+     "suffix_set": [
+      [
+       "dy",
+       531
+      ],
+      [
+       "ey",
+       68
+      ],
+      [
+       "ol",
+       37
+      ],
+      [
+       "or",
+       25
+      ],
+      [
+       "os",
+       24
+      ],
+      [
+       "es",
+       18
+      ],
+      [
+       "chy",
+       9
+      ],
+      [
+       "am",
+       7
+      ],
+      [
+       "al",
+       7
+      ],
+      [
+       "ar",
+       6
+      ],
+      [
+       "od",
+       5
+      ],
+      [
+       "sy",
+       4
+      ],
+      [
+       "ed",
+       3
+      ],
+      [
+       "om",
+       3
+      ],
+      [
+       "shy",
+       3
+      ],
+      [
+       "ky",
+       2
+      ],
+      [
+       "ckhy",
+       2
+      ],
+      [
+       "oy",
+       2
+      ],
+      [
+       "ly",
+       1
+      ],
+      [
+       "tchy",
+       1
+      ],
+      [
+       "ry",
+       1
+      ],
+      [
+       "ty",
+       1
+      ],
+      [
+       "eo",
+       1
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

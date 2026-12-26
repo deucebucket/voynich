@@ -1,0 +1,547 @@
+{
+ "calibration": {
+  "T": 2.0659,
+  "T_pos90": 2.2968,
+  "T_neg10": 2.0659,
+  "n_templates": 72,
+  "positive_recall_at_T": 0.84,
+  "false_alarm_at_T": 0.1,
+  "pos_median": 1.5198,
+  "neg_median": 3.0046
+ },
+ "by_source": {
+  "named": {
+   "n": 5,
+   "hits": 0,
+   "outward": 0,
+   "inward": 0,
+   "share": 0.0
+  },
+  "G": {
+   "n": 130,
+   "hits": 4,
+   "outward": 0,
+   "inward": 4,
+   "share": 0.0308
+  },
+  "D_cipher": {
+   "n": 332,
+   "hits": 67,
+   "outward": 7,
+   "inward": 60,
+   "share": 0.2018
+  },
+  "D_briquet": {
+   "n": 251,
+   "hits": 48,
+   "outward": 1,
+   "inward": 47,
+   "share": 0.1912
+  },
+  "D_homeyer": {
+   "n": 364,
+   "hits": 43,
+   "outward": 19,
+   "inward": 24,
+   "share": 0.1181
+  },
+  "D_merchant": {
+   "n": 488,
+   "hits": 1,
+   "outward": 0,
+   "inward": 1,
+   "share": 0.002
+  },
+  "R": {
+   "n": 38,
+   "hits": 2,
+   "outward": 0,
+   "inward": 2,
+   "share": 0.0526
+  },
+  "V_whole": {
+   "n": 3130,
+   "hits": 395,
+   "outward": 23,
+   "inward": 372,
+   "share": 0.1262
+  },
+  "V_root": {
+   "n": 260,
+   "hits": 46,
+   "outward": 2,
+   "inward": 44,
+   "share": 0.1769
+  },
+  "V_top": {
+   "n": 262,
+   "hits": 25,
+   "outward": 4,
+   "inward": 21,
+   "share": 0.0954
+  },
+  "H": {
+   "n": 39,
+   "hits": 12,
+   "outward": 1,
+   "inward": 11,
+   "share": 0.3077
+  }
+ },
+ "V_hits_by_type": {
+  "plant": 91,
+  "tube_pool": 68,
+  "root": 10,
+  "other_part": 64,
+  "stem": 109,
+  "leaf": 48,
+  "flower": 1,
+  "star": 3,
+  "figure": 29,
+  "container": 20,
+  "animal": 14,
+  "other": 9
+ },
+ "V_hits_by_zone": {
+  "root": 46,
+  "whole": 395,
+  "top": 25
+ },
+ "V_hits_by_section": {
+  "herbal": 253,
+  "cosmo": 4,
+  "astro_zodiac": 21,
+  "bath": 45,
+  "rosettes": 8,
+  "pharma": 129,
+  "stars": 1,
+  "binding": 5
+ },
+ "V_hits_by_page": {
+  "100v-and-101r": 24,
+  "101v-part-and-102r": 24,
+  "88v-and-89r": 22,
+  "f90r": 15,
+  "94v-and-95r": 15,
+  "89v-part-and-90r": 11,
+  "f39r": 10,
+  "101v-part": 10,
+  "f99r": 9,
+  "f43r": 7,
+  "f78v": 7,
+  "85v-and-86r-foldout": 7,
+  "f99v": 7,
+  "f100r": 7,
+  "f5v": 6,
+  "f45r": 6,
+  "f96v": 6,
+  "f20r": 5,
+  "f34r": 5,
+  "f39v": 5,
+  "f54r": 5,
+  "f78r": 5,
+  "89v-part": 5,
+  "f96r": 5,
+  "f2r": 4,
+  "f9v": 4,
+  "f17r": 4,
+  "f18v": 4,
+  "f31r": 4,
+  "f33v": 4
+ },
+ "V_orientation_by_zone": {
+  "root": {
+   "rot90": 6,
+   "rot90m": 14,
+   "rot270m": 11,
+   "rot270": 14,
+   "rot180": 1
+  },
+  "top": {
+   "rot180m": 2,
+   "rot90": 6,
+   "rot90m": 8,
+   "rot270": 3,
+   "rot270m": 6
+  },
+  "whole": {
+   "rot180m": 52,
+   "rot270": 47,
+   "rot270m": 31,
+   "rot90m": 31,
+   "rot0": 64,
+   "rot0m": 72,
+   "rot90": 43,
+   "rot180": 55
+  }
+ },
+ "named": {
+  "named:f2r_root_centre": {
+   "s": 3.6642,
+   "hit": false,
+   "transform": "rot90m",
+   "template": {
+    "b": 0.5,
+    "alpha": 20,
+    "r": 0.75,
+    "phi": 240,
+    "outward": true
+   }
+  },
+  "named:f1r_A_top_V": {
+   "s": 2.9423,
+   "hit": false,
+   "transform": "rot270m",
+   "template": {
+    "b": 1.0,
+    "alpha": 35,
+    "r": 0.75,
+    "phi": 180,
+    "outward": false
+   }
+  },
+  "named:f1r_B_low_V": {
+   "s": 3.6759,
+   "hit": false,
+   "transform": "rot90",
+   "template": {
+    "b": 0.5,
+    "alpha": 35,
+    "r": 1.0,
+    "phi": 120,
+    "outward": false
+   }
+  },
+  "named:f1r_C_s_mark": {
+   "s": 3.6915,
+   "hit": false,
+   "transform": "rot180",
+   "template": {
+    "b": 1.0,
+    "alpha": 50,
+    "r": 0.75,
+    "phi": 180,
+    "outward": false
+   }
+  },
+  "named:f1r_D_top_right": {
+   "s": 3.2472,
+   "hit": false,
+   "transform": "rot270m",
+   "template": {
+    "b": 0.5,
+    "alpha": 20,
+    "r": 1.0,
+    "phi": 120,
+    "outward": false
+   }
+  }
+ },
+ "D_hits": [
+  {
+   "key": "D_briquet:briquet_2945",
+   "s": 1.0532,
+   "transform": "rot180m"
+  },
+  {
+   "key": "D_cipher:lavinde1379.k27.null_1",
+   "s": 1.0716,
+   "transform": "rot0"
+  },
+  {
+   "key": "D_cipher:lavinde1379.k02.pt_h",
+   "s": 1.0767,
+   "transform": "rot180"
+  },
+  {
+   "key": "D_cipher:lavinde1379.k05.pt_i",
+   "s": 1.1221,
+   "transform": "rot180m"
+  },
+  {
+   "key": "D_cipher:lavinde1379.k25.null_4",
+   "s": 1.1275,
+   "transform": "rot0"
+  },
+  {
+   "key": "D_briquet:briquet_7517",
+   "s": 1.1367,
+   "transform": "rot0"
+  },
+  {
+   "key": "D_cipher:lavinde1379.k05.pt_h",
+   "s": 1.1387,
+   "transform": "rot0"
+  },
+  {
+   "key": "D_cipher:lavinde1379.k14.null_4",
+   "s": 1.1474,
+   "transform": "rot0"
+  },
+  {
+   "key": "D_briquet:briquet_8934",
+   "s": 1.1621,
+   "transform": "rot180m"
+  },
+  {
+   "key": "D_cipher:lavinde1379.k12.null_3",
+   "s": 1.1794,
+   "transform": "rot0"
+  },
+  {
+   "key": "D_cipher:lavinde1379.k02.pt_i",
+   "s": 1.1826,
+   "transform": "rot0m"
+  },
+  {
+   "key": "D_cipher:lavinde1379.k22.null_4",
+   "s": 1.2276,
+   "transform": "rot0"
+  },
+  {
+   "key": "D_briquet:briquet_2946",
+   "s": 1.2373,
+   "transform": "rot180m"
+  },
+  {
+   "key": "D_briquet:briquet_7518",
+   "s": 1.2479,
+   "transform": "rot0m"
+  },
+  {
+   "key": "D_briquet:briquet_2437",
+   "s": 1.2482,
+   "transform": "rot180m"
+  },
+  {
+   "key": "D_cipher:lavinde1379.k08.pt_l",
+   "s": 1.2523,
+   "transform": "rot0m"
+  },
+  {
+   "key": "D_briquet:briquet_2412",
+   "s": 1.2675,
+   "transform": "rot180m"
+  },
+  {
+   "key": "D_cipher:lavinde1379.k01.null_1",
+   "s": 1.2748,
+   "transform": "rot0"
+  },
+  {
+   "key": "D_cipher:lavinde1379.k01.pt_p",
+   "s": 1.3126,
+   "transform": "rot0"
+  },
+  {
+   "key": "D_cipher:lavinde1379.k08.pt_m",
+   "s": 1.3183,
+   "transform": "rot180"
+  },
+  {
+   "key": "D_briquet:briquet_5674",
+   "s": 1.3649,
+   "transform": "rot0"
+  },
+  {
+   "key": "D_briquet:briquet_8958",
+   "s": 1.3914,
+   "transform": "rot180"
+  },
+  {
+   "key": "D_briquet:briquet_11752",
+   "s": 1.397,
+   "transform": "rot180"
+  },
+  {
+   "key": "D_briquet:briquet_5659",
+   "s": 1.4083,
+   "transform": "rot180m"
+  },
+  {
+   "key": "D_cipher:lavinde1379.k02.null_1",
+   "s": 1.4095,
+   "transform": "rot0"
+  },
+  {
+   "key": "D_cipher:lavinde1379.k02.pt_l",
+   "s": 1.4186,
+   "transform": "rot180m"
+  },
+  {
+   "key": "D_homeyer:homeyer_luebeck_69",
+   "s": 1.4218,
+   "transform": "rot180"
+  },
+  {
+   "key": "D_cipher:lavinde1379.k03.pt_o",
+   "s": 1.4288,
+   "transform": "rot0m"
+  },
+  {
+   "key": "D_briquet:briquet_8950",
+   "s": 1.4446,
+   "transform": "rot180m"
+  },
+  {
+   "key": "D_briquet:briquet_11863",
+   "s": 1.4488,
+   "transform": "rot180"
+  },
+  {
+   "key": "D_briquet:briquet_6179",
+   "s": 1.45,
+   "transform": "rot0"
+  },
+  {
+   "key": "D_briquet:briquet_7499",
+   "s": 1.4552,
+   "transform": "rot0"
+  },
+  {
+   "key": "D_briquet:briquet_8933",
+   "s": 1.4555,
+   "transform": "rot180"
+  },
+  {
+   "key": "D_cipher:lavinde1379.k01.pt_l",
+   "s": 1.4612,
+   "transform": "rot90"
+  },
+  {
+   "key": "D_briquet:briquet_2944",
+   "s": 1.4641,
+   "transform": "rot180"
+  },
+  {
+   "key": "D_cipher:lavinde1379.k03.pt_g",
+   "s": 1.4659,
+   "transform": "rot180m"
+  },
+  {
+   "key": "D_briquet:briquet_8936",
+   "s": 1.483,
+   "transform": "rot180"
+  },
+  {
+   "key": "D_briquet:briquet_11875",
+   "s": 1.4833,
+   "transform": "rot180"
+  },
+  {
+   "key": "D_briquet:briquet_8928",
+   "s": 1.4987,
+   "transform": "rot180"
+  },
+  {
+   "key": "D_cipher:lavinde1379.k13.pt_p",
+   "s": 1.504,
+   "transform": "rot0m"
+  }
+ ],
+ "G_hits": [
+  {
+   "key": "G:at132",
+   "s": 1.6488,
+   "transform": "rot180m"
+  },
+  {
+   "key": "G:at216",
+   "s": 1.6488,
+   "transform": "rot180m"
+  },
+  {
+   "key": "G:at165",
+   "s": 1.6595,
+   "transform": "rot0m"
+  },
+  {
+   "key": "G:f57v_l_over_d",
+   "s": 1.8364,
+   "transform": "rot0m"
+  }
+ ],
+ "over_representation": {
+  "voynich_zones": 522,
+  "voynich_hits": 71,
+  "herbal_zones": 39,
+  "herbal_hits": 12,
+  "fisher_odds": 0.3542,
+  "fisher_p_greater": 0.9979613013277375,
+  "voynich_rate_per_1000px": 0.0506,
+  "herbal_rate_per_1000px": 0.4317,
+  "rate_ratio": 0.1132,
+  "rate_ratio_ci95": [
+   0.0621,
+   0.2065
+  ],
+  "verdict": "not over-represented at the stated rule",
+  "root_only": {
+   "v": "46/260",
+   "h": "8/19",
+   "p": 0.9961383211509127
+  },
+  "top_only": {
+   "v": "25/262",
+   "h": "4/20",
+   "p": 0.9584799151745487
+  }
+ },
+ "sprig_match": [
+  {
+   "page": "f1r",
+   "ncc": 0.6113,
+   "scale": 0.7,
+   "box_full": [
+    388,
+    896,
+    784,
+    1528
+   ]
+  },
+  {
+   "page": "f15r",
+   "ncc": 0.4413,
+   "scale": 0.35,
+   "box_full": [
+    2160,
+    1736,
+    2360,
+    2052
+   ]
+  },
+  {
+   "page": "f69r",
+   "ncc": 0.4325,
+   "scale": 0.35,
+   "box_full": [
+    1900,
+    3196,
+    2100,
+    3512
+   ]
+  },
+  {
+   "page": "f68v",
+   "ncc": 0.4291,
+   "scale": 0.35,
+   "box_full": [
+    6388,
+    1280,
+    6588,
+    1596
+   ]
+  },
+  {
+   "page": "f8v",
+   "ncc": 0.4272,
+   "scale": 0.35,
+   "box_full": [
+    636,
+    2048,
+    836,
+    2364
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "all_passed": true,
+ "pc_jitter": {
+  "auc": 0.9407,
+  "per_window_auc_min": 0.5909,
+  "passed": true
+ },
+ "pc_plant": {
+  "power": 0.85,
+  "median_p": 0.008,
+  "passed": true
+ },
+ "nc_random_labels": {
+  "false_rejection_rate": 0.0,
+  "p_quantiles": [
+   0.183,
+   0.495,
+   0.928
+  ],
+  "passed": true
+ },
+ "n_same_pairs": 17,
+ "n_diff_pairs": 205
+}

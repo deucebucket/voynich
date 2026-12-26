@@ -1,0 +1,87 @@
+fingerprints.jsonl 284 to do, 0 done
+0 ['sim', 'LG_grille', 0, 'eval', None] 7.8
+10 ['sim', 'LG_grille', 2, 'eval', None] 18.0
+20 ['sim', 'LG_grille', 8, 'eval', None] 19.0
+30 ['sim', 'LG_gscL', 7, 'eval', None] 9.2
+40 ['sim', 'LG_gsc3', 0, 'eval', None] 12.2
+50 ['sim', 'LG_gsc3', 3, 'eval', None] 24.6
+60 ['sim', 'LG_gsc3', 8, 'fit', None] 13.2
+70 ['sim', 'LG_abbr', 5, 'fit', None] 10.7
+80 ['sim', 'LG_abbr', 8, 'fit', None] 15.9
+90 ['sim', 'LG_gscL_noJ', 3, 'fit', None] 8.8
+100 ['sim', 'LG_gscL_noJ', 4, 'fit', None] 17.3
+110 ['sim', 'LG_gscL_noLS', 4, 'fit', None] 10.9
+120 ['sim', 'LG_gscL_noLS', 8, 'fit', None] 17.4
+130 ['sim', 'LG_gscL_noALT', 4, 'fit', None] 15.6
+140 ['sim', 'LG_gscL_noALT', 7, 'fit', None] 18.1
+150 ['sim', 'LG_gscL_noLE', 4, 'fit', None] 16.8
+160 ['sim', 'LG_gscL_noLE', 9, 'eval', None] 18.7
+170 ['sim', 'LG_gscL_noTW', 5, 'fit', None] 13.8
+180 ['sim', 'grille_cell_EO', 0, 'eval', None] 13.2
+190 ['sim', 'grille_cell_EO', 4, 'eval', None] 14.2
+200 ['sim', 'grille_cell_EO', 8, 'fit', None] 12.2
+210 ['sim', 'gsc_LSV_LE_TM4', 5, 'fit', None] 10.7
+220 ['sim', 'gsc_LSV_LE_TM4', 9, 'eval', None] 10.3
+scripts37/common37.py:88: RuntimeWarning: Mean of empty slice
+  out["wl_mean"], out["wl_sd"] = float(ln.mean()), float(ln.std())
+$HOME/.local/lib/python3.14/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+$HOME/.local/lib/python3.14/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+$HOME/.local/lib/python3.14/site-packages/numpy/_core/_methods.py:178: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+$HOME/.local/lib/python3.14/site-packages/numpy/_core/_methods.py:211: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+ERROR ['ctl', 'latin_bede', 0, 'eval', None] TypeError: expected non-empty vector for x cts/voynich/scripts37/common37.py", line 89, in fingerprint
+    out["zipf"] = m25.zipf_slope([t["w"] for t in tokens])
+                  ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "scripts25/m25.py", line 379, in zipf_slope
+    return float(np.polyfit(np.log(r), np.log(f), 1)[0])
+                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$HOME/.local/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py", line 645, in polyfit
+    raise TypeError("expected non-empty vector for x")
+TypeError: expected non-empty vector for x
+
+scripts37/common37.py:88: RuntimeWarning: Mean of empty slice
+  out["wl_mean"], out["wl_sd"] = float(ln.mean()), float(ln.std())
+$HOME/.local/lib/python3.14/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+$HOME/.local/lib/python3.14/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+$HOME/.local/lib/python3.14/site-packages/numpy/_core/_methods.py:178: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+$HOME/.local/lib/python3.14/site-packages/numpy/_core/_methods.py:211: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+ERROR ['ctl', 'italian_dante', 0, 'eval', None] TypeError: expected non-empty vector for x cts/voynich/scripts37/common37.py", line 89, in fingerprint
+    out["zipf"] = m25.zipf_slope([t["w"] for t in tokens])
+                  ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "scripts25/m25.py", line 379, in zipf_slope
+    return float(np.polyfit(np.log(r), np.log(f), 1)[0])
+                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$HOME/.local/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py", line 645, in polyfit
+    raise TypeError("expected non-empty vector for x")
+TypeError: expected non-empty vector for x
+
+230 ['sim', 'LG_gscL_noALT', 10, 'eval', None] 10.3
+240 ['ctl', 'shuffled_7', 0, 'eval', None] 9.6
+250 ['sim', 'LG_grille', 1, 'full', None] 103.9
+260 ['sim', 'LG_gscL', 8, 'full', None] 96.2
+270 ['sim', 'LG_gsc3', 6, 'full', None] 105.2
+280 ['sim', 'LG_abbr', 6, 'full', None] 112.2
+splits.jsonl 130 to do, 0 done
+0 ['voy', 'voynich', 0, 'eval', 4] 7.1
+10 ['voy', 'voynich', 0, 'eval', 3] 16.3
+20 ['voy', 'voynich', 0, 'fit', 1] 7.4
+30 ['voy', 'voynich', 0, 'fit', 12] 10.3
+40 ['voy', 'voynich', 0, 'fit', 19] 9.4
+50 ['sim', 'LG_gscL', 10, 'eval', 1] 13.0
+60 ['sim', 'LG_gsc3', 10, 'eval', 0] 11.7
+70 ['sim', 'LG_gsc3', 10, 'eval', 6] 16.9
+80 ['sim', 'LG_abbr', 10, 'eval', 3] 18.0
+90 ['sim', 'LG_gscL_noJ', 10, 'eval', 7] 17.5
+100 ['sim', 'LG_gscL_noLS', 10, 'eval', 9] 13.4
+110 ['sim', 'LG_gscL_noLE', 10, 'eval', 0] 13.7
+120 ['sim', 'LG_gscL_noTW', 10, 'eval', 2] 12.6
+fingerprints.jsonl 2 to do, 282 done
+0 ['ctl', 'italian_dante', 0, 'eval', None] 7.6
+splits.jsonl 0 to do, 130 done

@@ -1,0 +1,399 @@
+{
+ "n_attached": 12,
+ "attrs": [
+  "F",
+  "AT",
+  "AP",
+  "R"
+ ],
+ "top_share": {
+  "obs": 0.25,
+  "null_mean": 0.1326913456728364,
+  "null_sd": 0.04422498686191258,
+  "z": 2.652542434742747,
+  "ratio": 1.8840716305372291,
+  "p": 0.0205,
+  "n_perm": 1999
+ },
+ "neg_entropy": {
+  "obs": -3.0220552088742005,
+  "null_mean": -3.460392069668691,
+  "null_sd": 0.12925498877774005,
+  "z": 3.3912568090368334,
+  "ratio": 0.8733273999103639,
+  "p": 0.0065,
+  "n_perm": 1999
+ },
+ "commonest": {
+  "config": [
+   "split",
+   "half_t",
+   "attached_roof_end",
+   "True"
+  ],
+  "n": 3,
+  "pages": 3
+ },
+ "configs": [
+  {
+   "config": [
+    "split",
+    "half_t",
+    "attached_roof_end",
+    "True"
+   ],
+   "n": 3
+  },
+  {
+   "config": [
+    "p",
+    "other",
+    "adjacent_not_touching",
+    "True"
+   ],
+   "n": 2
+  },
+  {
+   "config": [
+    "split",
+    "other",
+    "attached_on_roof",
+    "True"
+   ],
+   "n": 1
+  },
+  {
+   "config": [
+    "p",
+    "other",
+    "attached_on_roof",
+    "True"
+   ],
+   "n": 1
+  },
+  {
+   "config": [
+    "k",
+    "half_t",
+    "adjacent_not_touching",
+    "False"
+   ],
+   "n": 1
+  },
+  {
+   "config": [
+    "t",
+    "other",
+    "attached_beside_stem",
+    "False"
+   ],
+   "n": 1
+  },
+  {
+   "config": [
+    "other_gallows",
+    "other",
+    "attached_on_roof",
+    "True"
+   ],
+   "n": 1
+  },
+  {
+   "config": [
+    "other_gallows",
+    "other",
+    "attached_roof_end",
+    "True"
+   ],
+   "n": 1
+  },
+  {
+   "config": [
+    "k",
+    "other",
+    "adjacent_not_touching",
+    "False"
+   ],
+   "n": 1
+  }
+ ],
+ "verdict": "free decoration",
+ "same_word_same_config": {
+  "obs": 0.0,
+  "n_pairs": 1
+ },
+ "examples": [
+  {
+   "par": "f8r.p3",
+   "page": "f8r",
+   "config": [
+    "split",
+    "half_t",
+    "attached_roof_end",
+    "True"
+   ],
+   "zl": "<%>{c@132;h}o.{c@196;h}ey.shol.chofydy<->sho.chey.kshey.lody.cholal",
+   "rf": "{c@132;h}o.{c@133;h}ey.shol.chofydy<->sho.chey.kshey.lody.cholal",
+   "gc": "<%>Ko.1c9.2oe.1of989.2o.1c9.h2c9.eo89.1oeae"
+  },
+  {
+   "par": "f14v.p1",
+   "page": "f14v",
+   "config": [
+    "p",
+    "other",
+    "adjacent_not_touching",
+    "True"
+   ],
+   "zl": "<%>pdychoiin.yfodain.otyshy.dy.ypchor.daiin.kol.ydain",
+   "rf": "pdychoiin.yfodain.oty{ch'}y.dy.ypchor.daiin.kol.ydain",
+   "gc": "<%>g891om.9fo8an.ok9,59,89.9g1oy.8am.hoe.98an"
+  },
+  {
+   "par": "f42r.p1",
+   "page": "f42r",
+   "config": [
+    "split",
+    "other",
+    "attached_on_roof",
+    "True"
+   ],
+   "zl": "<%>{c@155;h}o.ofaiin.ctha{ih}{c@196;h}y.otcheey.pchear",
+   "rf": "{c@155;h}o.ofaiin.cthach{c@133;h}y.otcheey.pchear",
+   "gc": "<%>2o.ofam.Ka1K9.ok1cc9.j1cay"
+  },
+  {
+   "par": "f48v.p1",
+   "page": "f48v",
+   "config": [
+    "p",
+    "other",
+    "attached_on_roof",
+    "True"
+   ],
+   "zl": "<%>pcheodchy.dshedy.fchedy.los.aiin.ykeeedy.shey.ypchedy.teedy.chdy.ypair,y.chedyty",
+   "rf": "pcheodchy.dshedy.fchedy.los.aiin.ykeeedy.{ch'}ey.ypchedy.teedy.ch@152;y.ypairy.che@152;yty",
+   "gc": "<%>g1co819.82c89.f1c89.eos.am.9hccc89.5c9.9j1c89.kC89.179.9jaz,9.1c79k9"
+  },
+  {
+   "par": "f49v.p1",
+   "page": "f49v",
+   "config": [
+    "k",
+    "half_t",
+    "adjacent_not_touching",
+    "False"
+   ],
+   "zl": "<%>kshor.shol.cphokchol.ch{cfhh}y",
+   "rf": "kshor.shol.cphokchol.ch{cfhh}y",
+   "gc": "<%>h2oy.2oe.Goh1oe.1r9"
+  },
+  {
+   "par": "f56r.p1",
+   "page": "f56r",
+   "config": [
+    "split",
+    "half_t",
+    "attached_roof_end",
+    "True"
+   ],
+   "zl": "<%>o@167;chal.chchs@168;y.oty.esedy.chy.ychocphy.chorchy.chy",
+   "rf": "o@167;chal.chchs@168;y.oty.esedy.chy.ychocphy.chorchy.chy",
+   "gc": "<%>ok1ae.11s9.ok9.Sc89.19.91oJ9.1oy,19.19"
+  },
+  {
+   "par": "f58v.p1",
+   "page": "f58v",
+   "config": [
+    "t",
+    "other",
+    "attached_beside_stem",
+    "False"
+   ],
+   "zl": "<%>tol.shokchy.opaiin.opaiin.chofaly.ypar.ypal.opal.opaldaiin",
+   "rf": "tol.shokchy.@221;paiin.opaiin.chofaly.ypar.ypal.opal.opal@152;aiin",
+   "gc": "<%>koe.2oh19.Ajam.ojam.1ouae9.9gaY.9jae.ojae.ojae7am"
+  },
+  {
+   "par": "f79v.p2",
+   "page": "f79v",
+   "config": [
+    "p",
+    "other",
+    "adjacent_not_touching",
+    "True"
+   ],
+   "zl": "<%>pchedy.lsheckhedy.qokeey.qokaiin.olky.opchedy,pchedy",
+   "rf": "pchedy.lsheckhedy.qokeey.qokaiin.olky.opchedy.pchedy",
+   "gc": "<%>g1c89.e3cHc89.4ohC9.4oham.oeh9.oj1c89.g1c89"
+  },
+  {
+   "par": "f87v.p1",
+   "page": "f87v",
+   "config": [
+    "other_gallows",
+    "other",
+    "attached_on_roof",
+    "True"
+   ],
+   "zl": "<%>@180;cheey.daiin.cpheodar.shody.dcheody.todor.oeeepchody<->oldar",
+   "rf": "pcheey.daiin.cpheodar.shody.dcheody.todor.oeeepchody<->oldar",
+   "gc": "<%>g1cc9.8am.Jco8ay.+o89.81co89.ko8oy.odj1o89.oe8ay"
+  },
+  {
+   "par": "f95v1.p1",
+   "page": "f95v1",
+   "config": [
+    "split",
+    "half_t",
+    "attached_roof_end",
+    "True"
+   ],
+   "zl": "<%>{c@132;h}olteedy,{c@133;h}oepaiin.oekshy.qofchdaiin.shoyfar.okshy.okain.ar.alfshed",
+   "rf": "{c@132;h}olteedy{c@133;h}oepaiin.oekshy.qofch@152;aiin.shoyfar.okshy.okain.ar.alfshe@152;",
+   "gc": "<%>koekcc89,1o,cjan.och29.4of,17am.2o9uay.oh29.ohan.ay.aeu2c7"
+  },
+  {
+   "par": "f105r.p1",
+   "page": "f105r",
+   "config": [
+    "other_gallows",
+    "other",
+    "attached_roof_end",
+    "True"
+   ],
+   "zl": "<%>@199;aiin,dar.chcphy.qokeey.qopaiin.ypcheeey.saraisl.aiin.cheedy.[?:k]aiin.arody",
+   "rf": "paiindar.chcphy.qokeey.qopaiin.ypcheeey.saraisl.aiin.chee@152;@222;.@176;aiin.arod@222;",
+   "gc": "<%>kam,8ay.1J9.4ohC9.4ojam.9j1d9.s,ay,aise.am.1cc7(.Wam.ayo8("
+  },
+  {
+   "par": "f107v.p14",
+   "page": "f107v",
+   "config": [
+    "k",
+    "other",
+    "adjacent_not_touching",
+    "False"
+   ],
+   "zl": "<%>pol,keeeo.kaii[s:r]r.qokeey.chckhy.lkchaly.lkeey.opchey.rar.aiin.cheokaly",
+   "rf": "pol.keeeo.kaiiss.qokeey.chckhy.lkchaly.lkeey.opchey.rar.aiin.cheokaly",
+   "gc": "<%>goe.hCco.haIs.4ohC9.1H9.eh1ae9.ehC9.og1c9.yay.am.1cohae9"
+  }
+ ],
+ "split_bench": {
+  "n": 13,
+  "configs": [
+   {
+    "config": [
+     "split",
+     "none",
+     "na",
+     "True"
+    ],
+    "n": 7
+   },
+   {
+    "config": [
+     "split",
+     "half_t",
+     "attached_roof_end",
+     "True"
+    ],
+    "n": 3
+   },
+   {
+    "config": [
+     "split",
+     "none",
+     "na",
+     "False"
+    ],
+    "n": 2
+   },
+   {
+    "config": [
+     "split",
+     "other",
+     "attached_on_roof",
+     "True"
+    ],
+    "n": 1
+   }
+  ],
+  "top_share": 0.5384615384615384,
+  "pages": [
+   "f100v",
+   "f101r",
+   "f102r2",
+   "f30v",
+   "f35r",
+   "f42r",
+   "f56r",
+   "f86v6",
+   "f8r",
+   "f8v",
+   "f90v2",
+   "f95v1",
+   "f99v"
+  ],
+  "zl_split_codes": [
+   {
+    "par": "f8r.p3",
+    "zl": "<%>{c@132;h}o.{c@196;h}ey.shol.chofydy<-"
+   },
+   {
+    "par": "f8v.p1",
+    "zl": "<%>{c@216;h}od.soo{c@196;h}<->sol.shol.o"
+   },
+   {
+    "par": "f30v.p1",
+    "zl": "<%>{c@132;h}s{c@133;h}ain.shosaiin.choct"
+   },
+   {
+    "par": "f35r.p1",
+    "zl": "<%>{c@132;h}oo.r,choly,{c@196;h}y.choty."
+   },
+   {
+    "par": "f42r.p1",
+    "zl": "<%>{c@155;h}o.ofaiin.ctha{ih}{c@196;h}y."
+   },
+   {
+    "par": "f56r.p1",
+    "zl": "<%>o@167;chal.chchs@168;y.oty.esedy.chy."
+   },
+   {
+    "par": "f86v6.p2",
+    "zl": "<%>{c@132;h}ol{c@133;h}y.qopaiin.yfchdy."
+   },
+   {
+    "par": "f90v2.p1",
+    "zl": "<%>{c@181;h}da{i@133;h}y.qocfhey.opolrai"
+   },
+   {
+    "par": "f95v1.p1",
+    "zl": "<%>{c@132;h}olteedy,{c@133;h}oepaiin.oek"
+   },
+   {
+    "par": "f99v.p4",
+    "zl": "<%>{c@132;}eol,so{c@133;h}ey.qokol.olkeo"
+   },
+   {
+    "par": "f100v.p1",
+    "zl": "<%>{c@132;h}dee{c@133;h}y.sheocphy.qoteo"
+   },
+   {
+    "par": "f101r.p2",
+    "zl": "<%>@183;ol{c@133;h}eol.okeor.r.sheol.qok"
+   },
+   {
+    "par": "f102r2.p3",
+    "zl": "<%>{c@132;h}ol.d{c@133;h}ody.cthol,soeee"
+   }
+  ]
+ },
+ "composite_class": {
+  "n": 0,
+  "positions": {},
+  "rows": []
+ }
+}

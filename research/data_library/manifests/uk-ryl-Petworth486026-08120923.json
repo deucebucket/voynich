@@ -1,0 +1,159 @@
+{
+  "@context" : "http://iiif.io/api/presentation/2/context.json",
+  "@type" : "sc:Manifest",
+  "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~573608~120923/manifest",
+  "label" : "Lower cover binding",
+  "attribution" : "Medieval Collection",
+  "service" : {
+    "@context" : "http://iiif.io/api/search/1/context.json",
+    "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/services/Man4MedievalVC~4~4~573608~120923/search",
+    "profile" : "http://iiif.io/api/search/1/search"
+  },
+  "sequences" : [ {
+    "@type" : "sc:Sequence",
+    "canvases" : [ {
+      "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~573608~120923/canvas/c1",
+      "@type" : "sc:Canvas",
+      "label" : "Lower cover binding",
+      "description" : "",
+      "metadata" : [ {
+        "label" : "Image Number",
+        "value" : "Petworth_622"
+      }, {
+        "label" : "Reference Number",
+        "value" : "Petworth 486026"
+      }, {
+        "label" : "Image Title",
+        "value" : "Lower cover binding"
+      }, {
+        "label" : "Parent Work Title",
+        "value" : "Canterbury Tales"
+      }, {
+        "label" : "Alternative Parent Work Title",
+        "value" : "Petworth Chaucer"
+      }, {
+        "label" : "Alternative Parent Work Title",
+        "value" : "Leconfield Chaucer"
+      }, {
+        "label" : "Creator",
+        "value" : "Chaucer, Geoffrey, -1400"
+      }, {
+        "label" : "Creator Role",
+        "value" : "Author"
+      }, {
+        "label" : "Display Creator",
+        "value" : "Chaucer, Geoffrey, -1400"
+      }, {
+        "label" : "Date Created",
+        "value" : "15th century [c.1420-1440]"
+      }, {
+        "label" : "Page",
+        "value" : "Lower cover"
+      }, {
+        "label" : "Image Sequence Number",
+        "value" : "309v"
+      }, {
+        "label" : "Description",
+        "value" : "Binding: wooden boards with silver gilt furniture: L-shaped corner pieces, 4 bosses + 1 central boss on both upper and lower boards. Two velvet covered straps with metal clasps (half of upper one missing) from the upper board join pins on the lower board. Metal frame with a 15th century parchment label under a transparent horn window which reads 'Canterbury talis in [Inglyshe?] or [Inglisshe?] writyn on p[ar]chement'. Board covering: cerise silk velvet, not contemporary with textblock (late C18th/19th?)."
+      }, {
+        "label" : "Subject",
+        "value" : "Bookbinding"
+      }, {
+        "label" : "Category of Material",
+        "value" : "Manuscripts"
+      }, {
+        "label" : "Sub-Category",
+        "value" : "Codex"
+      }, {
+        "label" : "Support",
+        "value" : "Velvet"
+      }, {
+        "label" : "Support",
+        "value" : "Wood"
+      }, {
+        "label" : "Time Period Covered",
+        "value" : "19th Century CE [early]"
+      }, {
+        "label" : "Time Period Covered",
+        "value" : "18th Century CE [late]"
+      }, {
+        "label" : "Item Height",
+        "value" : "349 mm"
+      }, {
+        "label" : "Item Width",
+        "value" : "256 mm"
+      }, {
+        "label" : "Item Depth",
+        "value" : "84 (spine) - 92 (foredge ) mm"
+      }, {
+        "label" : "Current Repository",
+        "value" : "National Trust, Petworth House & Park, West Sussex"
+      }, {
+        "label" : "Provenance",
+        "value" : "Northumberland, Henry Percy, Earl of, 1446-1489"
+      }, {
+        "label" : "Provenance",
+        "value" : "Wyndham, Charles Henry, 3rd Baron Leconfield"
+      }, {
+        "label" : "Provenance",
+        "value" : "Seymour, Catherine, Lady"
+      }, {
+        "label" : "Provenance",
+        "value" : "Percy, Elizabeth, Lady"
+      }, {
+        "label" : "Rights Holder - Image",
+        "value" : "National Trust"
+      }, {
+        "label" : "Rights holder - Work",
+        "value" : "National Trust"
+      }, {
+        "label" : "Date Captured (yyyy-mm-dd)",
+        "value" : "2010-03-23"
+      }, {
+        "label" : "Multi Page Number",
+        "value" : "3110"
+      }, {
+        "label" : "Image Creation Technique",
+        "value" : "Digital capture by The University of Manchester Library"
+      }, {
+        "label" : "Date Image Added (yyyy-mm)",
+        "value" : "2010-04"
+      }, {
+        "label" : "Metadata Language",
+        "value" : "eng-GB"
+      }, {
+        "label" : "Collection Code",
+        "value" : "Medieval"
+      } ],
+      "thumbnail" : {
+        "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~573608~120923/full/!96,96/0/default.jpg",
+        "format" : "image/jpeg"
+      },
+      "images" : [ {
+        "@type" : "oa:Annotation",
+        "motivation" : "sc:painting",
+        "resource" : {
+          "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~573608~120923/full/!1024,1024/0/default.jpg",
+          "@type" : "dctypes:Image",
+          "service" : {
+            "@context" : "http://iiif.io/api/image/2/context.json",
+            "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~573608~120923",
+            "profile" : "http://iiif.io/api/image/2/level1.json",
+            "protocol" : "http://iiif.io/api/image"
+          },
+          "format" : "image/jpeg",
+          "width" : 4721,
+          "height" : 5693
+        },
+        "on" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~573608~120923/canvas/c1"
+      } ],
+      "width" : 4721,
+      "height" : 5693
+    } ]
+  } ],
+  "logo" : {
+    "@id" : "https://luna.manchester.ac.uk/luna/images/LUNAIIIF80.png",
+    "format" : "image/png"
+  },
+  "related" : "https://luna.manchester.ac.uk/luna/servlet/detail/Man4MedievalVC~4~4~573608~120923"
+}

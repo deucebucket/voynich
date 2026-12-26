@@ -1,0 +1,12 @@
+calibration {'R_FIT': 0.23577995144933328, 'r_u_FIT': {'s': 0.09670431356451575, 'd': 0.11253132416732611, 't': 0.04197637608823894, 'o': 0.0, 'sh': 0.0}, 'lex_pool_size': 140, 'freq_types': 946}
+ADD eval classes Counter({'prefix': 29, 'prefix (small vocabulary component)': 1}) C holm sig 1 71s
+SIGN eval classes Counter({'prefix': 29, 'prefix (small vocabulary component)': 1}) C holm sig 1 142s
+LEX_real eval classes Counter({'prefix (small vocabulary component)': 19, 'mixed': 7, 'prefix': 4}) C holm sig 26 209s
+LEX_freq eval classes Counter({'prefix (small vocabulary component)': 29, 'prefix': 1}) C holm sig 29 288s
+shuffled eval classes Counter({'no line-start operation (R < 0.02)': 25, 'prefix': 5}) C holm sig 0 364s
+latin_bede {'full': 'no line-start operation (R < 0.02)'} 366s
+italian_dante {'full': 'no line-start operation (R < 0.02)'} 368s
+timm {'eval': 'no line-start operation (R < 0.02)', 'full': 'no line-start operation (R < 0.02)'} 372s
+herbarium_de departure without operation (R < 0.02) {'C': 23.99111602524167, 'B': 12.036978231880633, 'S': 1.5719809117336783, 'P': -0.6905369220167485} 372s
+pittura_it departure without operation (R < 0.02) {'C': 36.4331283468232, 'B': 30.59199753929494, 'S': 2.10986722368789, 'P': -0.22348388645474024} 373s
+pliny_la vocabulary {'C': 525.4002221480588, 'B': 541.5281992612513, 'S': 96.47166605888027, 'P': 3.7900378145231333} 391s

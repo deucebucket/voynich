@@ -1,0 +1,50 @@
+C A1_headwear 0.291 0.6048395160483951
+G A1_headwear 0.286 0.5473452654734526 {'group': -0.0883029799584436, 'knn': -0.1787847810442451, 'height': -0.0056733100998842545, 'flow': -0.002974247281592124, 'flowheight': -0.015259466512967723}
+C A2_headwear_type 0.313 0.3731626837316268
+C A3_holds 0.76 0.028197180281971802
+G A3_holds 0.743 0.020597940205979402 {'group': 0.0035340534797764223, 'knn': -0.18738299514894274, 'height': 0.02608338093286733, 'flow': 0.01963941694104887, 'flowheight': 0.004518766726725465}
+C A4_items 0.473 0.1171882811718828
+G A4_items 0.462 0.1292870712928707 {'group': -0.05007827944842358, 'knn': -0.14657737584200592, 'height': 0.01694842371445926, 'flow': 0.00025098566895986885, 'flowheight': -0.0022520728375754473}
+C A5_hue 0.946 9.999000099990002e-05
+G A5_hue 0.946 9.999000099990002e-05 {'group': 0.3790477504066785, 'knn': 0.4519822525875269, 'height': -0.02566545182421076, 'flow': -0.046773290078709895, 'flowheight': -0.07018568487999377}
+C A6_darkness 0.831 9.999000099990002e-05
+G A6_darkness 0.8 9.999000099990002e-05 {'group': 0.21631006849613754, 'knn': 0.2406317948722937, 'height': 0.0741915986430094, 'flow': 0.07746767209058059, 'flowheight': 0.07446640591494813}
+C A7_chroma 0.797 0.00019998000199980003
+G A7_chroma 0.768 0.009599040095990401 {'group': 0.05545177559378034, 'knn': 0.07859373559456229, 'height': 0.09403104514658756, 'flow': 0.07350003812643569, 'flowheight': 0.08230721746974012}
+C A8_size 0.561 0.1426857314268573
+G A8_size 0.542 0.12718728127187282 {'group': 0.0380453080953751, 'knn': -0.009446098665271574, 'height': -0.004014172507750713, 'flow': 0.01153907628643347, 'flowheight': -0.0016287383748352369}
+C A9_posture 0.609 0.00029997000299970003
+G A9_posture 0.568 0.00039996000399960006 {'group': 0.09156140367090337, 'knn': 0.14236811082828094, 'height': 0.004538895952058919, 'flow': -0.027929994331319596, 'flowheight': 0.02176316356423058}
+ctl C A1_headwear 0.845 0.035
+ctl G A1_headwear entry {'G_reject_rate': 0.785, 'G_page_slopes_exploratory_reject_rate': 0.77, 'group_beats_flowheight': 0.67}
+ctl G A1_headwear flow {'G_reject_rate': 0.185, 'G_page_slopes_exploratory_reject_rate': 0.325, 'flowheight_ge_group': 0.915}
+ctl G A1_headwear height {'G_reject_rate': 0.095, 'G_page_slopes_exploratory_reject_rate': 0.3, 'flowheight_ge_group': 1.0}
+ctl C A2_headwear_type 0.4 0.04
+ctl C A3_holds 0.405 0.045
+ctl G A3_holds entry {'G_reject_rate': 0.395, 'G_page_slopes_exploratory_reject_rate': 0.37, 'group_beats_flowheight': 0.5}
+ctl G A3_holds flow {'G_reject_rate': 0.01, 'G_page_slopes_exploratory_reject_rate': 0.025, 'flowheight_ge_group': 0.94}
+ctl G A3_holds height {'G_reject_rate': 0.015, 'G_page_slopes_exploratory_reject_rate': 0.075, 'flowheight_ge_group': 0.99}
+ctl C A4_items 0.845 0.055
+ctl G A4_items entry {'G_reject_rate': 0.81, 'G_page_slopes_exploratory_reject_rate': 0.72, 'group_beats_flowheight': 0.795}
+ctl G A4_items flow {'G_reject_rate': 0.115, 'G_page_slopes_exploratory_reject_rate': 0.22, 'flowheight_ge_group': 0.91}
+ctl G A4_items height {'G_reject_rate': 0.115, 'G_page_slopes_exploratory_reject_rate': 0.19, 'flowheight_ge_group': 1.0}
+ctl C A5_hue 0.975 0.055
+ctl G A5_hue entry {'G_reject_rate': 0.905, 'G_page_slopes_exploratory_reject_rate': 0.765, 'group_beats_flowheight': 0.84}
+ctl G A5_hue flow {'G_reject_rate': 0.27, 'G_page_slopes_exploratory_reject_rate': 0.225, 'flowheight_ge_group': 0.955}
+ctl G A5_hue height {'G_reject_rate': 0.165, 'G_page_slopes_exploratory_reject_rate': 0.145, 'flowheight_ge_group': 1.0}
+ctl C A6_darkness 0.945 0.035
+ctl G A6_darkness entry {'G_reject_rate': 0.895, 'G_page_slopes_exploratory_reject_rate': 0.7, 'group_beats_flowheight': 0.865}
+ctl G A6_darkness flow {'G_reject_rate': 0.25, 'G_page_slopes_exploratory_reject_rate': 0.205, 'flowheight_ge_group': 0.91}
+ctl G A6_darkness height {'G_reject_rate': 0.1, 'G_page_slopes_exploratory_reject_rate': 0.185, 'flowheight_ge_group': 1.0}
+ctl C A7_chroma 0.935 0.045
+ctl G A7_chroma entry {'G_reject_rate': 0.94, 'G_page_slopes_exploratory_reject_rate': 0.725, 'group_beats_flowheight': 0.925}
+ctl G A7_chroma flow {'G_reject_rate': 0.27, 'G_page_slopes_exploratory_reject_rate': 0.17, 'flowheight_ge_group': 0.95}
+ctl G A7_chroma height {'G_reject_rate': 0.145, 'G_page_slopes_exploratory_reject_rate': 0.15, 'flowheight_ge_group': 1.0}
+ctl C A8_size 0.95 0.07
+ctl G A8_size entry {'G_reject_rate': 0.94, 'G_page_slopes_exploratory_reject_rate': 0.81, 'group_beats_flowheight': 0.915}
+ctl G A8_size flow {'G_reject_rate': 0.405, 'G_page_slopes_exploratory_reject_rate': 0.34, 'flowheight_ge_group': 0.925}
+ctl G A8_size height {'G_reject_rate': 0.165, 'G_page_slopes_exploratory_reject_rate': 0.3, 'flowheight_ge_group': 1.0}
+ctl C A9_posture 0.905 0.065
+ctl G A9_posture entry {'G_reject_rate': 0.915, 'G_page_slopes_exploratory_reject_rate': 0.79, 'group_beats_flowheight': 0.91}
+ctl G A9_posture flow {'G_reject_rate': 0.3, 'G_page_slopes_exploratory_reject_rate': 0.31, 'flowheight_ge_group': 0.935}
+ctl G A9_posture height {'G_reject_rate': 0.17, 'G_page_slopes_exploratory_reject_rate': 0.29, 'flowheight_ge_group': 1.0}

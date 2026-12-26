@@ -1,0 +1,179 @@
+{
+ "split": "test",
+ "n_tiles": 400,
+ "configs": {
+  "v2.3": {
+   "prob": "mix",
+   "graph": "v21",
+   "paint": true,
+   "centre": true,
+   "prm": {
+    "edge_gap_px": 0
+   },
+   "attr": "dir"
+  }
+ },
+ "table": {
+  "v2.3": {
+   "clean": {
+    "cl_precision": 0.978838845781496,
+    "cl_recall": 0.9317676017268536,
+    "cl_f": 0.9547233811550511,
+    "mean_dist": 0.6437324734701626,
+    "mean_dist_all": 0.9826608364987861,
+    "stroke_recall": 0.8772410883779793,
+    "stroke_precision": 0.955470737913486,
+    "junction_recall": 0.4517258629314657,
+    "junction_precision": 0.6283924843423799,
+    "n_gt_strokes": 4741,
+    "n_pred_strokes": 3930,
+    "n_gt_junc": 1999,
+    "n_pred_junc": 1437,
+    "n_tiles": 69
+   },
+   "drawings": {
+    "cl_precision": 0.9796191807245616,
+    "cl_recall": 0.7324915042318543,
+    "cl_f": 0.8382200211332451,
+    "mean_dist": 0.6368846519788106,
+    "mean_dist_all": 2.04713196872568,
+    "stroke_recall": 0.85999608380654,
+    "stroke_precision": 0.9542423545642676,
+    "junction_recall": 0.48048568950563747,
+    "junction_precision": 0.6189944134078212,
+    "n_gt_strokes": 5107,
+    "n_pred_strokes": 4349,
+    "n_gt_junc": 2306,
+    "n_pred_junc": 1790,
+    "n_tiles": 75
+   },
+   "faded": {
+    "cl_precision": 0.9523221578497483,
+    "cl_recall": 0.7866168888395428,
+    "cl_f": 0.8615744116010737,
+    "mean_dist": 0.7574026174843311,
+    "mean_dist_all": 1.7835936888591108,
+    "stroke_recall": 0.6067363530778165,
+    "stroke_precision": 0.9165952584975722,
+    "junction_recall": 0.31988950276243094,
+    "junction_precision": 0.5987590486039297,
+    "n_gt_strokes": 4305,
+    "n_pred_strokes": 3501,
+    "n_gt_junc": 1810,
+    "n_pred_junc": 967,
+    "n_tiles": 64
+   },
+   "ghost": {
+    "cl_precision": 0.9846192108310601,
+    "cl_recall": 0.9267514843087362,
+    "cl_f": 0.9548093600439365,
+    "mean_dist": 0.6679621220581116,
+    "mean_dist_all": 1.0257329846742904,
+    "stroke_recall": 0.8776716689404275,
+    "stroke_precision": 0.9730917078528282,
+    "junction_recall": 0.42099507927829416,
+    "junction_precision": 0.5591866376180101,
+    "n_gt_strokes": 4398,
+    "n_pred_strokes": 3642,
+    "n_gt_junc": 1829,
+    "n_pred_junc": 1377,
+    "n_tiles": 63
+   },
+   "mixed": {
+    "cl_precision": 0.9643257006645478,
+    "cl_recall": 0.683641124586549,
+    "cl_f": 0.8000800700215243,
+    "mean_dist": 0.7025126668273426,
+    "mean_dist_all": 2.3210225196015153,
+    "stroke_recall": 0.6380666049953746,
+    "stroke_precision": 0.9250834091598423,
+    "junction_recall": 0.32651991614255765,
+    "junction_precision": 0.5741935483870968,
+    "n_gt_strokes": 4324,
+    "n_pred_strokes": 3297,
+    "n_gt_junc": 1908,
+    "n_pred_junc": 1085,
+    "n_tiles": 61
+   },
+   "paint": {
+    "cl_precision": 0.9708155398511016,
+    "cl_recall": 0.7476581067572309,
+    "cl_f": 0.8447474419734335,
+    "mean_dist": 0.6600007936358452,
+    "mean_dist_all": 1.969862020223352,
+    "stroke_recall": 0.6638449543328135,
+    "stroke_precision": 0.9435665914221218,
+    "junction_recall": 0.345580404685836,
+    "junction_precision": 0.6739356178608515,
+    "n_gt_strokes": 4489,
+    "n_pred_strokes": 3101,
+    "n_gt_junc": 1878,
+    "n_pred_junc": 963,
+    "n_tiles": 68
+   },
+   "all": {
+    "cl_precision": 0.973105285256915,
+    "cl_recall": 0.7925705158782912,
+    "cl_f": 0.8736083458176207,
+    "mean_dist": 0.676181493550539,
+    "mean_dist_all": 1.7349139568226988,
+    "stroke_recall": 0.7587341032012863,
+    "stroke_precision": 0.9456461961503209,
+    "junction_recall": 0.3948849104859335,
+    "junction_precision": 0.6079537997112482,
+    "n_gt_strokes": 27364,
+    "n_pred_strokes": 21820,
+    "n_gt_junc": 11730,
+    "n_pred_junc": 7619,
+    "n_tiles": 400
+   }
+  }
+ },
+ "attribution": {
+  "v2.3": {
+   "n_tails": 908,
+   "found": 884,
+   "flagged": 729,
+   "attributed": 452,
+   "correct": 322,
+   "accuracy": 0.712,
+   "wilson95": [
+    0.669,
+    0.752
+   ],
+   "coverage": 0.498,
+   "by_flip": {
+    "False": {
+     "n": 226,
+     "correct": 160
+    },
+    "True": {
+     "n": 226,
+     "correct": 162
+    }
+   }
+  }
+ },
+ "direction": {
+  "v2.3": {
+   "n_strokes": 3212,
+   "v1_rule": {
+    "coverage": 0.144,
+    "accuracy": 0.819,
+    "wilson95": [
+     0.781,
+     0.851
+    ]
+   },
+   "v2_model": {
+    "coverage": 0.752,
+    "n": 2415,
+    "accuracy": 0.885,
+    "wilson95": [
+     0.872,
+     0.897
+    ]
+   }
+  }
+ }
+}

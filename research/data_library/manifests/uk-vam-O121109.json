@@ -1,0 +1,82 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://iiif.vam.ac.uk/collections/O121109/manifest.json",
+  "@type": "sc:Manifest",
+  "label": "Signet ring",
+  "metadata": [
+    {
+      "label": "Object Type",
+      "value": "Signet ring"
+    },
+    {
+      "label": "Brief Description",
+      "value": "Gold signet ring with a rectangular bezel set with a Roman cornelian intaglio of a bearded head. Inscribed behind in black letter <i>Mielx a moy</i> The shoulders engraved with sprigs, West Europe, ca.1380"
+    },
+    {
+      "label": "Materials and Techniques",
+      "value": "Engraved gold set with a cornelian intaglio"
+    },
+    {
+      "label": "Place",
+      "value": "Europe (made)"
+    },
+    {
+      "label": "Accession Number",
+      "value": "M.46-1954"
+    },
+    {
+      "label": "Rights Statement",
+      "value": "Image and metadata usage subject to V&A <a href=\"https://www.vam.ac.uk/info/va-websites-terms-conditions\">Terms and Conditions</a>"
+    },
+    {
+      "label": "Manifest",
+      "value": "https://iiif.vam.ac.uk/collections/O121109/manifest.json"
+    }
+  ],
+  "description": "Gold signet ring with a rectangular bezel set with a Roman cornelian intaglio of a bearded head. Inscribed behind in black letter <i>Mielx a moy</i> The shoulders engraved with sprigs, West Europe, ca.1380",
+  "attribution": "\u00a9Victoria and Albert Museum, London",
+  "license": "https://www.vam.ac.uk/info/va-websites-terms-conditions",
+  "logo": "https://framemark.vam.ac.uk/logos/valogo_social_2021/full/200,200/0/default.jpg",
+  "viewingDirection": "left-to-right",
+  "viewingHint": "individuals",
+  "sequences": [
+    {
+      "@id": "https://iiif.vam.ac.uk/collections/O121109/sequence/normal",
+      "@type": "sc:Sequence",
+      "canvases": [
+        {
+          "@id": "https://iiif.vam.ac.uk/collections/O121109/canvas/c0",
+          "@type": "sc:Canvas",
+          "label": "Image 0",
+          "thumbnail": "https://framemark.vam.ac.uk/collections/2006BG2791/full/!100,100/0/default.jpg",
+          "height": 2500,
+          "width": 1788,
+          "images": [
+            {
+              "@id": "https://iiif.vam.ac.uk/collections/O121109/canvas/c0/annotation/a0",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2006BG2791/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 2500,
+                "width": 1788,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2006BG2791",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://iiif.vam.ac.uk/collections/O121109/canvas/c0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "related": {
+    "@id": "http://collections.vam.ac.uk/item/O121109",
+    "@format": "text/html"
+  }
+}

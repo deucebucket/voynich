@@ -1,0 +1,36 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "labels-recur-across-plants"
+title: "Label words are names of the labelled things, and the same names recur on other labelled plants and pages ([project hypothesis, see Research Questions in the ledger])"
+family: "content-structure"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #106"
+  - "scripts18/REPORT18_LABELS.md"
+issues: [106]
+predictions:
+  - "Labels shared between sections (biological, pharmaceutical, zodiac) exceed four nulls: frequency-weighted o-shape pool, frequency-weighted whole vocabulary, uniform over types in the same shape pool, and pooled-and-re-split labels"
+  - "More page pairs share two or more labels than a shuffle gives"
+  - "Recurring zodiac labels sit at the same line index across panels"
+simulator: null
+positive_controls:
+  - "scripts18/REPORT18_LABELS.md: synthetic labelled herbal from Bede (44 folios, planted nominative -us names, a shared core of 30 names, fixed zodiac positions, 4 page pairs sharing 5 names): sharing z +34 on the whole-vocabulary null, pair-specific p 0.001 to 0.003, position z +26.4; negative control (random same-section tokens) mean z within +-0.3 over 12 seeds"
+nulls:
+  - "Four label-sharing nulls as listed; page-pair counts against a within-section and an all-pages shuffle; zodiac index shuffle"
+gates:
+  G1:
+    status: "stated"
+    evidence: "Issue #106 'To do' lists the tests; no separate pre-registration file was written for round 18 (scripts18/REPORT18_LABELS.md was transcribed by the controller from the agent's final message)."
+  G2:
+    status: "detectable"
+    evidence: "scripts18/REPORT18_LABELS.md 'Controls': the planted-sharing positive control is detected in tests 1, 2, 4 and 5; the negative control stays within +-0.3 z. Caveat: the planted-pair control is only reasonably powered when 5 of about 10 labels are shared (3 planted gave p 0.09 to 0.11)."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "rejected"
+    evidence: "scripts18/REPORT18_LABELS.md tests 2, 4 and 5: biological-pharmaceutical overlap is 19 words and not above any of the four nulls (z -8.7, -1.9, -0.4, +0.03); zodiac-pharmaceutical (37) and zodiac-biological (33) are at or below the nulls; 81 page pairs share two or more labels against a null mean of 101 within section (z -2.7) and 131 across all pages (z -5.0); zodiac position alignment 0.011 against 0.035 (z -1.3). Lead only: f88r and f99v share two labels (otaly, otoky; p 0.022 uncorrected for 84 pairs) and f88r shares okol and otaldy with f101v (p 0.011). Round 129 (scripts129/REPORT129_PHARMA_FRAGMENTS.md, #297): NOT_SHOWN / NULL at glyph-fragment level (20 links, 5 variants; detector power 90-93%). Round 137 (scripts137/REPORT137_LABELS_AND_F1R_MARKS.md): pharma and zodiac share 27 label types, AT_BASELINE. Round 155 (scripts155/REPORT155_PROPOSAL_N_PHARMA_LABEL_VISUALS.md): NULL_NO_VISUAL_SIMILARITY for the 10 label words repeating across folios (17 same-label vs 205 different-label pairs, p_holm 1.0)."
+  G5:
+    status: "untested"
+    evidence: "Zodiac paragraph-pool sensitivity run gives the same direction; no second transliteration."
+verdict: "Labels are not shared across sections or pages beyond what the nulls give, so there is no support that the same names recur on other labelled plants. Narrow: it tests word identity only (not names under different spellings); the f88r/f99v pair is an uncorrected lead for a visual check; it says nothing about alchemical content. Round 40 arm B (scripts40/REPORT40_SEQUENCES_LABELS.md; review #298 grade sound with caveats): pharma labels share fewer types with zodiac+biological than a panel-shuffle null (Jaccard 0.062 vs 0.080), but the Jaccard test could not see a 15% planted reuse, so this is a weak null, labelled weak. Round 48 R1 (label of a copied plant on the matched herbal page, 0 of 20 against null 0.60, Cruydeboeck control 10 of 10) is one of the few informative picture nulls in 37-68. Round 43 and the review: ring openers are label-like (ot/ok 47 of 79 vs 24.3 expected); round 90 could not certify the ring starts from the images (aligner failed its synthetic control; 1 of 74 rings locked). Rounds 129, 137 and 155: no fragment-level, cross-section or visual-similarity link between repeated labels is shown."

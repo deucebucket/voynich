@@ -1,0 +1,134 @@
+{
+ "d1|PFX4": {
+  "own_fit_share": {
+   "SPELL": 0.8666666666666667,
+   "SET": 0.8666666666666667,
+   "WRAP": 0.9333333333333333,
+   "SPELL+WRAP": 0.9333333333333333,
+   "SET+WRAP": 0.9
+  },
+  "G_own": {
+   "SPELL": true,
+   "SET": true,
+   "WRAP": true,
+   "SPELL+WRAP": true,
+   "SET+WRAP": true
+  },
+  "ss_shares": {
+   "SPELL->SET": 0.23333333333333334,
+   "SPELL+WRAP->SET+WRAP": 0.9,
+   "SET->SPELL": 1.0,
+   "SET+WRAP->SPELL+WRAP": 1.0
+  },
+  "G_ss": false,
+  "lay_shares": {
+   "WRAP->SPELL&SET": 1.0,
+   "SPELL->WRAP(M2)": 1.0,
+   "SET->WRAP(M2)": 1.0
+  },
+  "G_lay": true,
+  "pos_share": 0.2,
+  "G_pos": false,
+  "shuffled_nonsig_share": 0.9666666666666667,
+  "shuffled_pass": true
+ },
+ "d1|PFX6": {
+  "own_fit_share": {
+   "SPELL": 0.9666666666666667,
+   "SET": 0.8666666666666667,
+   "WRAP": 1.0,
+   "SPELL+WRAP": 0.9666666666666667,
+   "SET+WRAP": 0.9333333333333333
+  },
+  "G_own": {
+   "SPELL": true,
+   "SET": true,
+   "WRAP": true,
+   "SPELL+WRAP": true,
+   "SET+WRAP": true
+  },
+  "ss_shares": {
+   "SPELL->SET": 0.9,
+   "SPELL+WRAP->SET+WRAP": 0.8,
+   "SET->SPELL": 0.9666666666666667,
+   "SET+WRAP->SPELL+WRAP": 1.0
+  },
+  "G_ss": true,
+  "lay_shares": {
+   "WRAP->SPELL&SET": 1.0,
+   "SPELL->WRAP(M2)": 1.0,
+   "SET->WRAP(M2)": 1.0
+  },
+  "G_lay": true,
+  "pos_share": 0.8,
+  "G_pos": true,
+  "shuffled_nonsig_share": 0.9333333333333333,
+  "shuffled_pass": true
+ },
+ "d2|PFX4": {
+  "own_fit_share": {
+   "SPELL": 0.9666666666666667,
+   "SET": 0.9333333333333333,
+   "WRAP": 0.8666666666666667,
+   "SPELL+WRAP": 0.8666666666666667,
+   "SET+WRAP": 0.9333333333333333
+  },
+  "G_own": {
+   "SPELL": true,
+   "SET": true,
+   "WRAP": true,
+   "SPELL+WRAP": true,
+   "SET+WRAP": true
+  },
+  "ss_shares": {
+   "SPELL->SET": 1.0,
+   "SPELL+WRAP->SET+WRAP": 1.0,
+   "SET->SPELL": 1.0,
+   "SET+WRAP->SPELL+WRAP": 1.0
+  },
+  "G_ss": true,
+  "lay_shares": {
+   "WRAP->SPELL&SET": 1.0,
+   "SPELL->WRAP(M2)": 1.0,
+   "SET->WRAP(M2)": 1.0
+  },
+  "G_lay": true,
+  "pos_share": 0.9,
+  "G_pos": true,
+  "shuffled_nonsig_share": 0.8333333333333334,
+  "shuffled_pass": false
+ },
+ "d2|PFX6": {
+  "own_fit_share": {
+   "SPELL": 0.9666666666666667,
+   "SET": 0.8666666666666667,
+   "WRAP": 0.9333333333333333,
+   "SPELL+WRAP": 0.9,
+   "SET+WRAP": 1.0
+  },
+  "G_own": {
+   "SPELL": true,
+   "SET": true,
+   "WRAP": true,
+   "SPELL+WRAP": true,
+   "SET+WRAP": true
+  },
+  "ss_shares": {
+   "SPELL->SET": 1.0,
+   "SPELL+WRAP->SET+WRAP": 0.9666666666666667,
+   "SET->SPELL": 1.0,
+   "SET+WRAP->SPELL+WRAP": 1.0
+  },
+  "G_ss": true,
+  "lay_shares": {
+   "WRAP->SPELL&SET": 1.0,
+   "SPELL->WRAP(M2)": 1.0,
+   "SET->WRAP(M2)": 1.0
+  },
+  "G_lay": true,
+  "pos_share": 1.0,
+  "G_pos": true,
+  "shuffled_nonsig_share": 0.9333333333333333,
+  "shuffled_pass": true
+ }
+}

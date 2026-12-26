@@ -1,0 +1,46 @@
+id: "k03-labels-own-word-shape"
+code: "K03"
+title: "Labels have their own word shape: o- enriched, qo- nearly absent"
+strength: "robust"
+kind: "finding"
+statement: "Against paragraph words matched on section and glyph length (1,023 label tokens): starts with o 52.2% vs 21.0% (z +25.5), ot 17.2% vs 3.8%, ok 16.4% vs 7.0%, qo 0.9% vs 10.4% (z -10.2), ch 6.6% vs 14.3%; mean length 4.90 vs 4.26. The o excess holds separately in zodiac (+22.1), biological (+10.7) and pharmaceutical (+9.9) labels."
+evidence:
+  - "scripts18/REPORT18_LABELS.md"
+  - "results18/labels.json"
+  - "scripts14/REPORT14_RARE_WORDS.md"
+  - "scripts78/REPORT78_LAYOUT_REGISTER.md"
+  - "scripts85/REPORT85_LABEL_SPELLING.md"
+caveats:
+  - "Does not hold for the 'other' labels (mostly 1 to 3 glyph items)."
+  - "One transliteration; the positive control plants -us names, not an o- prefix."
+  - "Round 78 (#292, review 2): labels certified within page with pages as units (33 pages, o-initial +0.258, qo -0.145, against the same page's paragraph words; two nulls, in-regime plant, negatives pass). Rings show the same direction on 8 pages, 7 of one hand (candidate). The excess is a selection among existing word types; layout versus word class is not separated; ring openers unresolved (the image lock is unstable across thresholds)."
+  - "Round 90 (#333, scripts90/REPORT90_RING_STARTS.md; preregistered PR #355): an automated cyclic ring aligner (polar strip, word-width and gallows profile DP, start cues gap/crowding/ink discontinuity/drawn object, 10-run stability and permuted-width validity gates) failed its synthetic positive control (start within one word 33% vs gate 80%; locked synthetic rings 65% vs 90%; opener plant detected 40%); 1 of 74 real rings locks. Verdict instrument failed: ring openers remain a ZL-order fact (45/79 vs 23.6), not certified as scribal starts; a blind human read of the strips is the open route."
+  - "Round 85 (#332, spelling vs selection): no evidence that labels are the page's paragraph words respelled (respelled-pair rate 0.083 vs null 0.097; spelling simulations 0.19-0.23); label stems are o-favouring in paragraphs (book-wide stem o-share 0.203 vs 0.158, z +7.6; lambda 0.89 toward selection); half the label vocabulary is rare or absent in paragraphs (59% of tokens attested vs 79% for draws). Preregistered class withheld: one of three classifier controls failed (prefix-spelling 70% vs gate 80%), skeleton negatives 13-27% false positives."
+cells:
+  - {"c": "altered-state-imagery", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "astral-herbal-behenian", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "closed-group-secret-text", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "copying-drift-composite-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "diplomatic-or-war-item", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "fifteenth-century-hoax", "r": "silent", "why": "No signatures stated; the statistical side is judged through the generator contenders."}
+  - {"c": "first-person-diary", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "ghost-text-contamination", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "gift-dowry-heirloom-circulation", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "glossary-label-list", "r": "unknown", "why": "A label list could explain a separate label shape; no signatures stated."}
+  - {"c": "instruction-book", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "labels-recur-across-plants", "r": "compatible", "why": "Says nothing against labels forming their own shape class."}
+  - {"c": "lost-settlement-relic", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "magnified-views-drawn-as-plants", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "medical-astro-balneological-manual", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "mirror-master-press-copy", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "modern-forgery-voynich-1912", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "nomina-sacra-opening-marks", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "paradise-sacred-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "persecution-driven-secrecy", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "pigment-degradation-alien-plants", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "plants-drawn-from-memory", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "private-household-book", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "sixteenth-century-fake", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "souvenir-travel-piece", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "traced-press-copy-rtl-original", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "trade-prestige-good", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}

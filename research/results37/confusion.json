@@ -1,0 +1,92 @@
+{
+ "families": [
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5"
+ ],
+ "matrix": [
+  [
+   18,
+   3,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   9,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   15,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   12,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   9
+  ]
+ ],
+ "family_accuracy": 0.9545454545454546,
+ "setting_accuracy": 0.7424242424242424,
+ "n_test": 66,
+ "G3_pass": true,
+ "loso_family_accuracy": 0.85,
+ "loso_by_setting": {
+  "verbose_bede": 1.0,
+  "verbose_ital": 0.9,
+  "t9_bede": 1.0,
+  "t9_ital": 1.0,
+  "squeeze_bede": 0.1,
+  "squeeze_ital": 0.2,
+  "flat_bede": 1.0,
+  "abbr_light": 0.7,
+  "abbr_heavy": 1.0,
+  "abbr_gb": 0.8,
+  "timm_r23": 1.0,
+  "sc_k1": 1.0,
+  "sc_k3": 1.0,
+  "sc_k3_fresh30": 1.0,
+  "sc_k3_opener": 1.0,
+  "grille_R40_step": 1.0,
+  "grille_R40_rand": 1.0,
+  "grille_R40_cell": 1.0,
+  "grille_R15_step": 1.0,
+  "log": 1.0,
+  "log_nomoon": 1.0,
+  "log_week": 0.0
+ },
+ "voynich_nearest_setting": "log_nomoon",
+ "voynich_nearest_family": "F5",
+ "setting_errors": {
+  "flat_bede->t9_bede": 2,
+  "abbr_light->abbr_heavy": 2,
+  "abbr_heavy->abbr_light": 2,
+  "log_nomoon->log": 2,
+  "t9_ital->verbose_ital": 1,
+  "squeeze_bede->abbr_light": 1,
+  "squeeze_bede->abbr_gb": 1,
+  "squeeze_ital->squeeze_bede": 1,
+  "squeeze_ital->abbr_heavy": 1,
+  "flat_bede->verbose_bede": 1,
+  "abbr_gb->abbr_light": 1,
+  "grille_R40_rand->grille_R40_step": 1,
+  "grille_R15_step->grille_R40_step": 1
+ }
+}

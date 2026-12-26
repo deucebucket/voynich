@@ -1,0 +1,232 @@
+{
+ "gates": {
+  "ADD": true,
+  "LEX_real": false,
+  "shuffled": true,
+  "latin_bede": true,
+  "latin_bede_E_z": -0.2030738973382891,
+  "italian_dante": true,
+  "italian_dante_E_z": 1.0011701725661035,
+  "timm": true,
+  "timm_E_z": 0.5138409944264103
+ },
+ "instrument_ok": false,
+ "R_injected": 0.2512120138200808,
+ "control_summary": {
+  "ADD": {
+   "eval": {
+    "n": 30,
+    "C_holm_sig": 1,
+    "any_holm_sig": 5,
+    "E_z_ge3": 30,
+    "median_rho": 0.0013538486953617737,
+    "median_R": 0.2541706847458273,
+    "classes": {
+     "prefix (small vocabulary component)": 1,
+     "prefix": 29
+    },
+    "median_z": {
+     "C": 0.13597612018143565,
+     "B": 0.06996208596933093,
+     "S": -0.10182711639065051,
+     "P": 0.06894587495282477
+    }
+   },
+   "full": {
+    "n": 30,
+    "C_holm_sig": 3,
+    "any_holm_sig": 3,
+    "E_z_ge3": 30,
+    "median_rho": 0.004994379301359656,
+    "median_R": 0.25011584283084776,
+    "classes": {
+     "prefix (small vocabulary component)": 3,
+     "prefix": 27
+    },
+    "median_z": {
+     "C": 0.05009758286955759,
+     "B": -0.1320223693665075,
+     "S": 0.08191199545512112,
+     "P": 0.22522112874611167
+    }
+   }
+  },
+  "SIGN": {
+   "eval": {
+    "n": 30,
+    "C_holm_sig": 1,
+    "any_holm_sig": 5,
+    "E_z_ge3": 30,
+    "median_rho": -0.000988100075271735,
+    "median_R": 0.5023650102246036,
+    "classes": {
+     "prefix": 29,
+     "prefix (small vocabulary component)": 1
+    },
+    "median_z": {
+     "C": 0.09119642135050693,
+     "B": 0.09279374497455707,
+     "S": -0.0132652397936202,
+     "P": 0.29895437878333875
+    }
+   },
+   "full": {
+    "n": 30,
+    "C_holm_sig": 1,
+    "any_holm_sig": 5,
+    "E_z_ge3": 30,
+    "median_rho": -0.0007712995597727539,
+    "median_R": 0.503363026753461,
+    "classes": {
+     "prefix": 29,
+     "prefix (small vocabulary component)": 1
+    },
+    "median_z": {
+     "C": -0.1211645745795579,
+     "B": -0.1560211476236286,
+     "S": -0.06507130204123057,
+     "P": 0.12619072983460905
+    }
+   }
+  },
+  "LEX_real": {
+   "eval": {
+    "n": 30,
+    "C_holm_sig": 26,
+    "any_holm_sig": 30,
+    "E_z_ge3": 30,
+    "median_rho": 0.08055734033173559,
+    "median_R": 0.233107311436006,
+    "classes": {
+     "prefix (small vocabulary component)": 19,
+     "prefix": 4,
+     "mixed": 7
+    },
+    "median_z": {
+     "C": 5.184221498959019,
+     "B": -0.02951509003064151,
+     "S": 13.48299553224497,
+     "P": 10.179119786024188
+    }
+   },
+   "full": {
+    "n": 30,
+    "C_holm_sig": 30,
+    "any_holm_sig": 30,
+    "E_z_ge3": 30,
+    "median_rho": 0.19032310700018706,
+    "median_R": 0.23431238740814758,
+    "classes": {
+     "prefix (small vocabulary component)": 15,
+     "mixed": 15
+    },
+    "median_z": {
+     "C": 29.969986661261252,
+     "B": -0.22161049139586841,
+     "S": 52.11104721885787,
+     "P": 41.29486658449301
+    }
+   }
+  },
+  "LEX_freq": {
+   "eval": {
+    "n": 30,
+    "C_holm_sig": 29,
+    "any_holm_sig": 30,
+    "E_z_ge3": 30,
+    "median_rho": 0.09186070924563883,
+    "median_R": 0.22303384844752622,
+    "classes": {
+     "prefix (small vocabulary component)": 29,
+     "prefix": 1
+    },
+    "median_z": {
+     "C": 4.637082004780033,
+     "B": -0.3841763676369686,
+     "S": 12.84953480193736,
+     "P": 4.513350647960923
+    }
+   },
+   "full": {
+    "n": 30,
+    "C_holm_sig": 30,
+    "any_holm_sig": 30,
+    "E_z_ge3": 30,
+    "median_rho": 0.20117943417223466,
+    "median_R": 0.23240421717067378,
+    "classes": {
+     "mixed": 16,
+     "prefix (small vocabulary component)": 14
+    },
+    "median_z": {
+     "C": 12.210450384748416,
+     "B": -0.05287710767044783,
+     "S": 30.33415210996002,
+     "P": 11.852434006799266
+    }
+   }
+  },
+  "shuffled": {
+   "eval": {
+    "n": 30,
+    "C_holm_sig": 0,
+    "any_holm_sig": 3,
+    "E_z_ge3": 1,
+    "median_rho": -0.004760935141720106,
+    "median_R": 0.004155636843777066,
+    "classes": {
+     "no line-start operation (R < 0.02)": 25,
+     "prefix": 5
+    },
+    "median_z": {
+     "C": -0.036154448966515734,
+     "B": -0.28999220947116405,
+     "S": -0.5290988276845919,
+     "P": -0.7691731329110596
+    }
+   },
+   "full": {
+    "n": 30,
+    "C_holm_sig": 1,
+    "any_holm_sig": 2,
+    "E_z_ge3": 0,
+    "median_rho": -0.09856846592988948,
+    "median_R": -0.002708640054519873,
+    "classes": {
+     "no line-start operation (R < 0.02)": 25,
+     "prefix": 4,
+     "departure without operation (R < 0.02)": 1
+    },
+    "median_z": {
+     "C": 0.0817519737260741,
+     "B": -0.049820296986619786,
+     "S": -0.8323464367073334,
+     "P": -1.3647689600052382
+    }
+   }
+  }
+ },
+ "voynich_class": {
+  "eval": "vocabulary",
+  "full": "vocabulary",
+  "fit": "mixed"
+ },
+ "voynich_eval_class": "inconclusive",
+ "agree_eval_full_fit": false,
+ "strata_class": {
+  "currier_A": "mixed",
+  "currier_B": "vocabulary",
+  "hand_1": "mixed",
+  "hand_2": "vocabulary",
+  "hand_3": "mixed"
+ },
+ "pfx_data_class": "prefix (small vocabulary component)",
+ "pfx_data_units": [
+  "d",
+  "dch",
+  "s",
+  "t",
+  "tch",
+  "y"
+ ]
+}

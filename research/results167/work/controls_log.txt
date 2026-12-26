@@ -1,0 +1,27 @@
+19:09:35   G1 splits: 3/31 (58s)
+19:09:35   G1 splits: 6/31 (58s)
+19:09:36   G1 splits: 9/31 (58s)
+19:09:36   G1 splits: 12/31 (59s)
+19:09:37   G1 splits: 15/31 (59s)
+19:10:31   G1 splits: 18/31 (114s)
+19:10:32   G1 splits: 21/31 (115s)
+19:10:32   G1 splits: 24/31 (115s)
+19:10:33   G1 splits: 27/31 (115s)
+19:10:33   G1 splits: 30/31 (116s)
+19:10:52   G1 splits: 31/31 (134s)
+19:10:52 G1 {'canonical_D_A': 0.8727991464466742, 'canonical_D_old': 0.9829277927520175, 'splits_D_A_mean': 0.8702831726492324, 'splits_D_A_sd': 0.0018094756550583284, 'splits_D_A_max': 0.8727991464466742, 'splits_D_old_mean': 1.0104565945811634, 'splits_share_le_1.5': 1.0, 'ref_D_A_mean_vector': {'latin_bede': 3.1830827949477873, 'italian_dante': 3.0966668903395065}, 'bottom_ratio': 0.281038679156678, 'pass': True}
+19:12:47   G2 corruptions: 54/540 (116s)
+19:14:29   G2 corruptions: 108/540 (217s)
+19:16:04   G2 corruptions: 162/540 (313s)
+19:17:45   G2 corruptions: 216/540 (413s)
+19:19:23   G2 corruptions: 270/540 (511s)
+19:20:58   G2 corruptions: 324/540 (607s)
+19:22:32   G2 corruptions: 378/540 (701s)
+19:24:09   G2 corruptions: 432/540 (797s)
+19:25:45   G2 corruptions: 486/540 (894s)
+19:27:13   G2 corruptions: 540/540 (981s)
+19:27:13 G2 {'latin_bede|ORDER': (0.98, [0.0, 0.95, 1.2, 1.42, 1.57]), 'latin_bede|GLYPH': (0.973, [0.0, 1.64, 2.06, 2.2, 2.27]), 'italian_dante|ORDER': (0.96, [0.0, 1.32, 1.58, 1.82, 1.9]), 'italian_dante|GLYPH': (0.937, [0.0, 1.98, 2.26, 2.41, 2.43])}
+19:27:14 G3 1.0 0.88
+19:27:14 G4 {'n_blocks': 1320, 'D_A_share_at_bound': 0.01976010101010101, 'old_D_share_at_cap_or_undefined': 0.5721736596736596, 'S4_pct_share_at_0_or_1': 0.037837315643717395, 'pass': True}
+19:27:15 G5 {'n_corpora': 26, 'tau_first_vs_second_half': 0.6492307692307693, 'tau_halvings_mean': 0.833025641025641, 'tau_halvings_sd': 0.035653993277308754, 'tau_halvings_min': 0.7661538461538462, 'old_D_tau_first_vs_second_half': 0.5507692307692308, 'old_D_tau_halvings_mean': 0.7511794871794872, 'pass': False}
+19:27:15 GATES {'G1_PC_OWN_HALF': True, 'G2_PC_RANK_RECOVERY': True, 'G3_PC_LANGUAGE_SEPARATION': True, 'G4_NO_SATURATION': True, 'G5_NC_STABILITY': False, 'all': False}

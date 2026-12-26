@@ -1,0 +1,397 @@
+{
+ "rule": "master if >= 20 crops and mean IoU >= 0.55, else the best exemplar",
+ "choice": {
+  "sh": {
+   "use": "master",
+   "reason": "50 registered crops, mean IoU 0.576"
+  },
+  "o": {
+   "use": "master",
+   "reason": "50 registered crops, mean IoU 0.813"
+  },
+  "r": {
+   "use": "master",
+   "reason": "50 registered crops, mean IoU 0.647"
+  },
+  "d": {
+   "use": "master",
+   "reason": "50 registered crops, mean IoU 0.715"
+  },
+  "y": {
+   "use": "master",
+   "reason": "50 registered crops, mean IoU 0.718"
+  },
+  "ch": {
+   "use": "master",
+   "reason": "50 registered crops, mean IoU 0.738"
+  },
+  "l": {
+   "use": "master",
+   "reason": "50 registered crops, mean IoU 0.714"
+  },
+  "a": {
+   "use": "master",
+   "reason": "50 registered crops, mean IoU 0.782"
+  },
+  "s": {
+   "use": "exemplar",
+   "reason": "master too soft (mean IoU 0.537 < 0.55); the best single crop is used"
+  },
+  "n": {
+   "use": "master",
+   "reason": "50 registered crops, mean IoU 0.642"
+  },
+  "i": {
+   "use": "master",
+   "reason": "50 registered crops, mean IoU 0.826"
+  },
+  "e": {
+   "use": "master",
+   "reason": "50 registered crops, mean IoU 0.786"
+  },
+  "t": {
+   "use": "master",
+   "reason": "50 registered crops, mean IoU 0.626"
+  },
+  "k": {
+   "use": "master",
+   "reason": "50 registered crops, mean IoU 0.638"
+  },
+  "cth": {
+   "use": "master",
+   "reason": "50 registered crops, mean IoU 0.59"
+  },
+  "ckh": {
+   "use": "master",
+   "reason": "39 registered crops, mean IoU 0.602"
+  },
+  "m": {
+   "use": "master",
+   "reason": "36 registered crops, mean IoU 0.61"
+  },
+  "t_hook": {
+   "use": "v1",
+   "reason": "v1 single pick kept (round-35 boxes cut the tall stems / ring repeats differ)"
+  },
+  "p": {
+   "use": "exemplar",
+   "reason": "master too soft (mean IoU 0.513 < 0.55); the best single crop is used"
+  },
+  "q": {
+   "use": "master",
+   "reason": "20 registered crops, mean IoU 0.684"
+  },
+  "cph": {
+   "use": "exemplar",
+   "reason": "master too soft (mean IoU 0.476 < 0.55); the best single crop is used"
+  },
+  "p_hook": {
+   "use": "v1",
+   "reason": "v1 single pick kept (round-35 boxes cut the tall stems / ring repeats differ)"
+  },
+  "f": {
+   "use": "exemplar",
+   "reason": "master too soft (mean IoU 0.423 < 0.55); the best single crop is used"
+  },
+  "g": {
+   "use": "exemplar",
+   "reason": "master too soft (mean IoU 0.481 < 0.55); the best single crop is used"
+  },
+  "t_flatbar": {
+   "use": "v1",
+   "reason": "v1 single pick kept (round-35 boxes cut the tall stems / ring repeats differ)"
+  },
+  "f_flatbar": {
+   "use": "v1",
+   "reason": "v1 single pick kept (round-35 boxes cut the tall stems / ring repeats differ)"
+  },
+  "p_flatbar": {
+   "use": "v1",
+   "reason": "v1 single pick kept (round-35 boxes cut the tall stems / ring repeats differ)"
+  },
+  "f_hook": {
+   "use": "v1",
+   "reason": "v1 single pick kept (round-35 boxes cut the tall stems / ring repeats differ)"
+  },
+  "@172": {
+   "use": "exemplar",
+   "reason": "only 12 crops; the best single crop is used"
+  },
+  "cfh": {
+   "use": "exemplar",
+   "reason": "only 11 crops; the best single crop is used"
+  },
+  "x": {
+   "use": "exemplar",
+   "reason": "only 11 crops; the best single crop is used"
+  },
+  "@132": {
+   "use": "v1",
+   "reason": "v1 single pick kept (round-35 boxes cut the tall stems / ring repeats differ)"
+  },
+  "@243": {
+   "use": "exemplar",
+   "reason": "only 11 crops; the best single crop is used"
+  },
+  "@171": {
+   "use": "v1",
+   "reason": "v1 single pick kept (round-35 boxes cut the tall stems / ring repeats differ)"
+  },
+  "@169": {
+   "use": "v1",
+   "reason": "v1 single pick kept (round-35 boxes cut the tall stems / ring repeats differ)"
+  },
+  "@196": {
+   "use": "v1",
+   "reason": "v1 single pick kept (round-35 boxes cut the tall stems / ring repeats differ)"
+  },
+  "v": {
+   "use": "exemplar",
+   "reason": "only 8 crops; the best single crop is used"
+  },
+  "@170": {
+   "use": "v1",
+   "reason": "v1 single pick kept (round-35 boxes cut the tall stems / ring repeats differ)"
+  },
+  "@140": {
+   "use": "exemplar",
+   "reason": "only 5 crops; the best single crop is used"
+  },
+  "@152": {
+   "use": "exemplar",
+   "reason": "only 4 crops; the best single crop is used"
+  },
+  "@138": {
+   "use": "exemplar",
+   "reason": "only 4 crops; the best single crop is used"
+  },
+  "@176": {
+   "use": "exemplar",
+   "reason": "only 4 crops; the best single crop is used"
+  },
+  "@246": {
+   "use": "exemplar",
+   "reason": "only 3 crops; the best single crop is used"
+  },
+  "@135": {
+   "use": "exemplar",
+   "reason": "only 3 crops; the best single crop is used"
+  },
+  "@148": {
+   "use": "exemplar",
+   "reason": "only 3 crops; the best single crop is used"
+  },
+  "@175": {
+   "use": "none",
+   "reason": "round-35 box holds neighbouring glyphs or a fragment (checked by eye)"
+  },
+  "@168": {
+   "use": "none",
+   "reason": "round-35 box holds neighbouring glyphs or a fragment (checked by eye)"
+  },
+  "@208": {
+   "use": "exemplar",
+   "reason": "only 2 crops; the best single crop is used"
+  },
+  "@162": {
+   "use": "exemplar",
+   "reason": "only 2 crops; the best single crop is used"
+  },
+  "@146": {
+   "use": "none",
+   "reason": "round-35 box holds neighbouring glyphs or a fragment (checked by eye)"
+  },
+  "@150": {
+   "use": "exemplar",
+   "reason": "only 2 crops; the best single crop is used"
+  },
+  "@191": {
+   "use": "exemplar",
+   "reason": "only 2 crops; the best single crop is used"
+  },
+  "@245": {
+   "use": "exemplar",
+   "reason": "only 2 crops; the best single crop is used"
+  },
+  "@164": {
+   "use": "exemplar",
+   "reason": "only 2 crops; the best single crop is used"
+  },
+  "@194": {
+   "use": "exemplar",
+   "reason": "only 2 crops; the best single crop is used"
+  },
+  "@180": {
+   "use": "exemplar",
+   "reason": "only 2 crops; the best single crop is used"
+  },
+  "@134": {
+   "use": "exemplar",
+   "reason": "only 2 crops; the best single crop is used"
+  },
+  "@183": {
+   "use": "none",
+   "reason": "round-35 box holds neighbouring glyphs or a fragment (checked by eye)"
+  },
+  "@184": {
+   "use": "none",
+   "reason": "round-35 box holds neighbouring glyphs or a fragment (checked by eye)"
+  },
+  "@199": {
+   "use": "none",
+   "reason": "round-35 box holds neighbouring glyphs or a fragment (checked by eye)"
+  },
+  "@145": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@185": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@186": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@188": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@189": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@137": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@154": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@139": {
+   "use": "none",
+   "reason": "round-35 box holds neighbouring glyphs or a fragment (checked by eye)"
+  },
+  "@241": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@242": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@130": {
+   "use": "none",
+   "reason": "round-35 box holds neighbouring glyphs or a fragment (checked by eye)"
+  },
+  "@200": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@244": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@203": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@147": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@149": {
+   "use": "none",
+   "reason": "round-35 box holds neighbouring glyphs or a fragment (checked by eye)"
+  },
+  "@151": {
+   "use": "none",
+   "reason": "round-35 box holds neighbouring glyphs or a fragment (checked by eye)"
+  },
+  "@153": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@155": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@156": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@201": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@136": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@159": {
+   "use": "none",
+   "reason": "round-35 box holds neighbouring glyphs or a fragment (checked by eye)"
+  },
+  "@161": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@163": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@165": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@193": {
+   "use": "none",
+   "reason": "round-35 box holds neighbouring glyphs or a fragment (checked by eye)"
+  },
+  "@166": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@167": {
+   "use": "none",
+   "reason": "round-35 box holds neighbouring glyphs or a fragment (checked by eye)"
+  },
+  "@210": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@131": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@195": {
+   "use": "none",
+   "reason": "round-35 box holds neighbouring glyphs or a fragment (checked by eye)"
+  },
+  "@178": {
+   "use": "none",
+   "reason": "round-35 box holds neighbouring glyphs or a fragment (checked by eye)"
+  },
+  "@204": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@174": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  },
+  "@177": {
+   "use": "none",
+   "reason": "round-35 box holds neighbouring glyphs or a fragment (checked by eye)"
+  },
+  "@207": {
+   "use": "none",
+   "reason": "round-35 box holds neighbouring glyphs or a fragment (checked by eye)"
+  },
+  "@181": {
+   "use": "exemplar",
+   "reason": "only 1 crops; the best single crop is used"
+  }
+ }
+}

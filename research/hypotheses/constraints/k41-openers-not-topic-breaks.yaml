@@ -1,0 +1,15 @@
+id: "k41-openers-not-topic-breaks"
+code: "K41"
+title: "Paragraph breaks are not topic breaks beyond line breaks, and opener-gallows remainders are not rarer than ordinary line-initial words"
+strength: "exploratory"
+kind: "rejection"
+statement: "With window length matched, the 60-word vocabulary shift at paragraph breaks does not exceed that at other line breaks (Currier A p 0.21, B p 0.29); remainders after the opener gallows are not rarer (p 0.36)."
+evidence:
+  - "scripts29/REPORT29_OPENER_MARKERS.md"
+  - "results29/test_a.json"
+  - "results29/test_b.json"
+caveats:
+  - "The Italian control fails, so test A is only partly informative; the capital-letter arm cannot be judged."
+  - "The preregistered null fails its word-shuffled negative (window-length artifact)."
+cells:
+  - {"c": "opener-gallows-section-markers", "r": "contradicts", "why": "Its own registered section-marker and title signatures are not found with window length matched."}

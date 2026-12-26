@@ -1,0 +1,12 @@
+# data26: prior research notes per page, f1r red marks
+
+Data only. Builder `scripts26/260_prior_research.py`, validator `scripts26/262_validate_prior_research.py`, image search `scripts26/261_f1r_red_marks.py` (results in `results26/`).
+
+## prior_research_by_page.json
+`{built_by, built, note, status_vocab, entries: [...]}`; 497 entries (33 global, 464 per page).
+Entry fields: `id` (pr0001...), `scope` ("page"|"global"), `page` (EVA-style folio id such as f1r, f67r2; null for whole-book claims), `workshop_page` + `workshop_page_match` ("exact"|"approximate"|null; id in `var/workshop.db` pages; composite plates such as 70v-part map approximately), `position` (rough, or null), `kind`, `researcher`, `author` ("prior research" or "owner"), `year`, `date`, `claim` (their words or a close paraphrase; quoted text in single quotes), `status` (accepted | disputed | refuted | untested), `status_text`, `confidence`, `source_url`, `source_local`, `our_test` (our report/ledger/result that tested it, else null), `notes`.
+Content: 26 global claims from `ledger/claims` (status from `ledger/INDEX.md`; `our_test` points to ledger retests where done); radiocarbon (f8, f26, f47, f68), multispectral, f1r (ex libris, Marci columns, red marks, retouching, the project owner's observation), 49 later-writing items from `data24/later_writings.json`, per-folio notes read from voynich.nu quire pages q01-q17, q20 and the writing page, Wikipedia (D'Imperio f66r, Stolfi retouching; Tucker & Talbert, Janick & Tucker and Kennedy & Churchill as global entries without per-folio assignments), 118 plant-identification rows (voynich.nu ELV/ThP tables, incl. O'Neill f93r sunflower), 5 Bax readings, and per-folio Currier language / hand from the EVA metadata (227 rows).
+Caveats: voynich.nu pages were read through a summarising fetch tool on 2026-11-21, so wording is close but may not be verbatim; q11, q12, q18, q19 (zodiac/Pharma/recipes quires) were not fetched, nor were Sherwood or per-folio Tucker & Talbert claims or Stolfi's per-folio notes (his site returned HTTP 403; the f1r Stolfi entry is secondhand, confidence low). ELV/ThP are voynich.nu abbreviations not expanded in the text read. Plant identifications are proposals with no consensus.
+
+## results26/f1r_red_marks.json and results26/f1r_red/
+Search for shapes like the red marks on f1r among red components on the other 203 page images. See the `review` block in the JSON for method, limits and verdict. Crops are small PNGs (about 2.6 MB).

@@ -1,0 +1,2468 @@
+{
+ "primary_set": {
+  "all": {
+   "n": 44,
+   "observed": {
+    "boundary": 0.20454545454545456,
+    "gap": 0.022727272727272728,
+    "ending": 0.18181818181818182,
+    "recurrence": 0.23809523809523808,
+    "tvd": 0.4050654428012919
+   },
+   "spanned_glyphs": {
+    "o": 12,
+    "d": 7,
+    "ch": 7,
+    "a": 3,
+    "l": 3,
+    "sh": 2,
+    "q": 1,
+    "y": 1,
+    "e": 1
+   },
+   "unspanned_glyphs": {
+    "o": 29,
+    "i": 19,
+    "d": 18,
+    "y": 15,
+    "r": 14,
+    "a": 12,
+    "ch": 12,
+    "n": 10,
+    "l": 9,
+    "e": 8,
+    "sh": 6,
+    "s": 2
+   },
+   "nulls": {
+    "swap": {
+     "boundary": {
+      "mean": 0.18203636363636364,
+      "p_upper": 0.402959704029597
+     },
+     "gap": {
+      "mean": 0.040693181818181816,
+      "p_upper": 0.8667133286671332
+     },
+     "ending": {
+      "mean": 0.1413431818181818,
+      "p_upper": 0.2558744125587441
+     },
+     "recurrence": {
+      "mean": 0.2346285714285714,
+      "p_upper": 0.5681431856814319
+     },
+     "tvd": {
+      "mean": 0.4052839288938385,
+      "p_upper": 0.47995200479952005
+     }
+    },
+    "uniform": {
+     "boundary": {
+      "mean": 0.30887045454545453,
+      "p_upper": 0.9576042395760423
+     },
+     "gap": {
+      "mean": 0.15873636363636365,
+      "p_upper": 0.9995000499950005
+     },
+     "ending": {
+      "mean": 0.1501340909090909,
+      "p_upper": 0.33686631336866313
+     },
+     "recurrence": {
+      "mean": 0.06186580897625548,
+      "p_upper": 0.0028997100289971
+     },
+     "tvd": {
+      "mean": 0.40540391684855576,
+      "p_upper": 0.49475052494750527
+     }
+    },
+    "same_line_segments": {
+     "recurrence": {
+      "mean": 0.06844285714285714,
+      "p_upper": 0.024797520247975203
+     },
+     "note": "real spans all start at a paragraph-initial gallows, random segments do not; this null is easy to beat for that reason alone"
+    }
+   }
+  },
+  "hooks": {
+   "n_hooked": 17,
+   "end_forms": {
+    "plain": 15,
+    "upturned": 12,
+    "downturned": 16,
+    "both": 1
+   },
+   "boundary_share": 0.17647058823529413,
+   "boundary_null": 0.15235882352941177,
+   "boundary_p": 0.5321467853214679,
+   "o_just_outside_share": 0.35294117647058826,
+   "o_null": 0.3771470588235294,
+   "o_p": 0.7301269873012699,
+   "glyph_just_outside": {
+    "ch": 6,
+    "o": 6,
+    "sh": 2,
+    "y": 2,
+    "r": 1
+   },
+   "glyph_just_outside_expected": {
+    "o": 6.41,
+    "ch": 4.54,
+    "sh": 2.11,
+    "l": 0.89,
+    "y": 0.89,
+    "e": 0.87,
+    "d": 0.71,
+    "r": 0.29,
+    "s": 0.29
+   },
+   "cases": [
+    {
+     "line_id": "f20r:1",
+     "span": "kd",
+     "outside": "ch",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 1.5945945945945823
+    },
+    {
+     "line_id": "f21v:1",
+     "span": "t",
+     "outside": "o",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 13.86486486486487
+    },
+    {
+     "line_id": "f29v:1",
+     "span": "ko",
+     "outside": "o",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 4.714285714285708
+    },
+    {
+     "line_id": "f31r:10",
+     "span": "t",
+     "outside": "o",
+     "boundary": "ending",
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 14.222222222222229
+    },
+    {
+     "line_id": "f32r:6",
+     "span": "f",
+     "outside": "ch",
+     "boundary": null,
+     "form": "both",
+     "drop_x_minus_nearest_glyph_edge_px": 10.454545454545453
+    },
+    {
+     "line_id": "f32v:1",
+     "span": "k",
+     "outside": "ch",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 10.933333333333337
+    },
+    {
+     "line_id": "f37v:8",
+     "span": "to",
+     "outside": "r",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 12.679245283018844
+    },
+    {
+     "line_id": "f40r:8",
+     "span": "k",
+     "outside": "sh",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 20.0
+    },
+    {
+     "line_id": "f43v:6",
+     "span": "t",
+     "outside": "o",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 16.71111111111111
+    },
+    {
+     "line_id": "f44r:5",
+     "span": "t",
+     "outside": "o",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 4.888888888888886
+    },
+    {
+     "line_id": "f44r:8",
+     "span": "psh",
+     "outside": "y",
+     "boundary": "ending",
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 9.181818181818187
+    },
+    {
+     "line_id": "f50v:1",
+     "span": "tch",
+     "outside": "y",
+     "boundary": "ending",
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 17.0
+    },
+    {
+     "line_id": "f51r:1",
+     "span": "t",
+     "outside": "sh",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 3.8695652173913118
+    },
+    {
+     "line_id": "f93v:1",
+     "span": "p",
+     "outside": "o",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 0.62222222222222
+    },
+    {
+     "line_id": "f112v:11",
+     "span": "t",
+     "outside": "ch",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 13.0
+    },
+    {
+     "line_id": "f112v:27",
+     "span": "p",
+     "outside": "ch",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 11.0
+    },
+    {
+     "line_id": "f115v:1",
+     "span": "t",
+     "outside": "ch",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 1.0579710144927503
+    }
+   ]
+  },
+  "extended": {
+   "n": 14,
+   "observed": {
+    "boundary": 0.35714285714285715,
+    "gap": 0.07142857142857142,
+    "ending": 0.2857142857142857,
+    "recurrence": 0.14285714285714285,
+    "tvd": 0.6309523809523809
+   },
+   "spanned_glyphs": {
+    "o": 8,
+    "d": 6,
+    "ch": 4,
+    "a": 3,
+    "l": 3,
+    "sh": 2,
+    "y": 1,
+    "e": 1
+   },
+   "unspanned_glyphs": {
+    "i": 6,
+    "r": 6,
+    "y": 4,
+    "a": 3,
+    "n": 3,
+    "o": 3,
+    "d": 3,
+    "c": 1,
+    "f": 1,
+    "k": 1,
+    "e": 1,
+    "l": 1
+   },
+   "nulls": {
+    "swap": {
+     "boundary": {
+      "mean": 0.2043285714285714,
+      "p_upper": 0.104989501049895
+     },
+     "gap": {
+      "mean": 0.09787857142857141,
+      "p_upper": 0.8435156484351565
+     },
+     "ending": {
+      "mean": 0.10645,
+      "p_upper": 0.0453954604539546
+     },
+     "recurrence": {
+      "mean": 0.10057857142857142,
+      "p_upper": 0.5960403959604039
+     },
+     "tvd": {
+      "mean": 0.5447729017588286,
+      "p_upper": 0.11078892110788921
+     }
+    },
+    "uniform": {
+     "boundary": {
+      "mean": 0.32930714285714285,
+      "p_upper": 0.5164483551644835
+     },
+     "gap": {
+      "mean": 0.16858571428571426,
+      "p_upper": 0.9296070392960704
+     },
+     "ending": {
+      "mean": 0.16072142857142854,
+      "p_upper": 0.1713828617138286
+     },
+     "recurrence": {
+      "mean": 0.04821428571428571,
+      "p_upper": 0.30586941305869414
+     },
+     "tvd": {
+      "mean": 0.5094365044918302,
+      "p_upper": 0.06229377062293771
+     }
+    },
+    "same_line_segments": {
+     "recurrence": {
+      "mean": 0.012635714285714283,
+      "p_upper": 0.08659134086591341
+     },
+     "note": "real spans all start at a paragraph-initial gallows, random segments do not; this null is easy to beat for that reason alone"
+    }
+   }
+  },
+  "hooks_extended": {
+   "n_hooked": 1,
+   "end_forms": {
+    "upturned": 6,
+    "plain": 7,
+    "downturned": 1
+   }
+  },
+  "unclipped": {
+   "n": 23,
+   "observed": {
+    "boundary": 0.21739130434782608,
+    "gap": 0.043478260869565216,
+    "ending": 0.17391304347826086,
+    "recurrence": 0.16666666666666666,
+    "tvd": 0.45217391304347826
+   },
+   "spanned_glyphs": {
+    "o": 6,
+    "d": 4,
+    "q": 1,
+    "y": 1,
+    "a": 1,
+    "sh": 1,
+    "ch": 1
+   },
+   "unspanned_glyphs": {
+    "o": 18,
+    "i": 12,
+    "d": 11,
+    "y": 9,
+    "a": 7,
+    "ch": 7,
+    "r": 7,
+    "n": 6,
+    "l": 5,
+    "sh": 3,
+    "e": 3,
+    "c": 1
+   },
+   "nulls": {
+    "swap": {
+     "boundary": {
+      "mean": 0.16050434782608694,
+      "p_upper": 0.2853714628537146
+     },
+     "gap": {
+      "mean": 0.03931304347826086,
+      "p_upper": 0.6286371362863714
+     },
+     "ending": {
+      "mean": 0.12119130434782607,
+      "p_upper": 0.28347165283471654
+     },
+     "recurrence": {
+      "mean": 0.15726666666666667,
+      "p_upper": 0.7053294670532947
+     },
+     "tvd": {
+      "mean": 0.466419858723823,
+      "p_upper": 0.5465453454654534
+     }
+    },
+    "uniform": {
+     "boundary": {
+      "mean": 0.2950782608695652,
+      "p_upper": 0.8535146485351465
+     },
+     "gap": {
+      "mean": 0.15456521739130435,
+      "p_upper": 0.9779022097790221
+     },
+     "ending": {
+      "mean": 0.14051304347826088,
+      "p_upper": 0.40945905409459055
+     },
+     "recurrence": {
+      "mean": 0.021197697541536553,
+      "p_upper": 0.013798620137986202
+     },
+     "tvd": {
+      "mean": 0.41724609384801614,
+      "p_upper": 0.27047295270472954
+     }
+    },
+    "same_line_segments": {
+     "recurrence": {
+      "mean": 0.05285833333333333,
+      "p_upper": 0.2896710328967103
+     },
+     "note": "real spans all start at a paragraph-initial gallows, random segments do not; this null is easy to beat for that reason alone"
+    }
+   }
+  },
+  "span_glyph_counts": {
+   "0": 23,
+   "1": 10,
+   "3": 6,
+   "4": 2,
+   "5": 1,
+   "7": 1,
+   "8": 1
+  },
+  "spans": [
+   {
+    "line_id": "f4r:1",
+    "gallows": "k",
+    "span": "k",
+    "string": "k",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "odalchy",
+    "length": 0.38,
+    "end_form": "plain",
+    "clipped": false
+   },
+   {
+    "line_id": "f9v:1",
+    "gallows": "f",
+    "span": "fochor",
+    "string": "fochor",
+    "glyphs_after_gallows": 4,
+    "words_reached": 1,
+    "ends_at": "gap",
+    "rest_of_word": "",
+    "length": 1.88,
+    "end_form": "upturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f10v:1",
+    "gallows": "p",
+    "span": "paiind",
+    "string": "paiin.d",
+    "glyphs_after_gallows": 5,
+    "words_reached": 2,
+    "ends_at": "ending",
+    "rest_of_word": "aiin",
+    "length": 2.22,
+    "end_form": "upturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f15v:1",
+    "gallows": "p",
+    "span": "po",
+    "string": "po",
+    "glyphs_after_gallows": 1,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "ror",
+    "length": 1.41,
+    "end_form": "plain",
+    "clipped": false
+   },
+   {
+    "line_id": "f16r:10",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "oror",
+    "length": 0.69,
+    "end_form": "plain",
+    "clipped": true
+   },
+   {
+    "line_id": "f18r:1",
+    "gallows": "p",
+    "span": "pdrairdyd",
+    "string": "pdrairdy.d",
+    "glyphs_after_gallows": 8,
+    "words_reached": 2,
+    "ends_at": "inside a word",
+    "rest_of_word": "arodcf",
+    "length": 3.54,
+    "end_form": "upturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f18v:1",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "old",
+    "length": 0.9,
+    "end_form": "upturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f20r:1",
+    "gallows": "k",
+    "span": "kd",
+    "string": "kd",
+    "glyphs_after_gallows": 1,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "chody",
+    "length": 0.55,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f20r:9",
+    "gallows": "f",
+    "span": "f",
+    "string": "f",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "chodees",
+    "length": 0.86,
+    "end_form": "plain",
+    "clipped": true
+   },
+   {
+    "line_id": "f20v:1",
+    "gallows": "f",
+    "span": "faiisaro",
+    "string": "faiis.ar.o",
+    "glyphs_after_gallows": 7,
+    "words_reached": 3,
+    "ends_at": "inside a word",
+    "rest_of_word": "koy",
+    "length": 3.79,
+    "end_form": "upturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f21v:1",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "oldshy",
+    "length": 0.36,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f23v:6",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "shol",
+    "length": 0.58,
+    "end_form": "upturned",
+    "clipped": true
+   },
+   {
+    "line_id": "f29v:1",
+    "gallows": "k",
+    "span": "ko",
+    "string": "ko",
+    "glyphs_after_gallows": 1,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "oiin",
+    "length": 0.81,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f31r:10",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "ending",
+    "rest_of_word": "ol",
+    "length": 0.3,
+    "end_form": "downturned",
+    "clipped": true
+   },
+   {
+    "line_id": "f32r:6",
+    "gallows": "f",
+    "span": "f",
+    "string": "f",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "cho",
+    "length": 0.74,
+    "end_form": "both",
+    "clipped": false
+   },
+   {
+    "line_id": "f32v:1",
+    "gallows": "k",
+    "span": "k",
+    "string": "k",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "cheodaiin",
+    "length": 0.29,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f37r:4",
+    "gallows": "p",
+    "span": "pch",
+    "string": "pch",
+    "glyphs_after_gallows": 1,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "otchy",
+    "length": 0.64,
+    "end_form": "upturned",
+    "clipped": true
+   },
+   {
+    "line_id": "f37v:8",
+    "gallows": "t",
+    "span": "to",
+    "string": "to",
+    "glyphs_after_gallows": 1,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "r",
+    "length": 0.59,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f39r:6",
+    "gallows": "p",
+    "span": "pch",
+    "string": "pch",
+    "glyphs_after_gallows": 1,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "daiin",
+    "length": 0.97,
+    "end_form": "plain",
+    "clipped": true
+   },
+   {
+    "line_id": "f40r:8",
+    "gallows": "k",
+    "span": "k",
+    "string": "k",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "sheo",
+    "length": 0.38,
+    "end_form": "downturned",
+    "clipped": true
+   },
+   {
+    "line_id": "f42r:16",
+    "gallows": "p",
+    "span": "pyda",
+    "string": "pyda",
+    "glyphs_after_gallows": 3,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "iin",
+    "length": 1.81,
+    "end_form": "plain",
+    "clipped": false
+   },
+   {
+    "line_id": "f43r:1",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "arodaiin",
+    "length": 0.69,
+    "end_form": "upturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f43r:10",
+    "gallows": "p",
+    "span": "pshda",
+    "string": "pshda",
+    "glyphs_after_gallows": 3,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "r",
+    "length": 2.11,
+    "end_form": "plain",
+    "clipped": true
+   },
+   {
+    "line_id": "f43v:6",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "olkchdy",
+    "length": 0.4,
+    "end_form": "downturned",
+    "clipped": true
+   },
+   {
+    "line_id": "f44r:5",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "oy",
+    "length": 0.62,
+    "end_form": "downturned",
+    "clipped": true
+   },
+   {
+    "line_id": "f44r:8",
+    "gallows": "p",
+    "span": "psh",
+    "string": "psh",
+    "glyphs_after_gallows": 1,
+    "words_reached": 1,
+    "ends_at": "ending",
+    "rest_of_word": "y",
+    "length": 1.34,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f46r:6",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "edy",
+    "length": 0.47,
+    "end_form": "plain",
+    "clipped": true
+   },
+   {
+    "line_id": "f50v:1",
+    "gallows": "t",
+    "span": "tch",
+    "string": "tch",
+    "glyphs_after_gallows": 1,
+    "words_reached": 1,
+    "ends_at": "ending",
+    "rest_of_word": "y",
+    "length": 0.93,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f51r:1",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "sholdchy",
+    "length": 0.41,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f55r:1",
+    "gallows": "p",
+    "span": "po",
+    "string": "po",
+    "glyphs_after_gallows": 1,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "daiin",
+    "length": 0.89,
+    "end_form": "upturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f79r:7",
+    "gallows": "p",
+    "span": "polch",
+    "string": "polch",
+    "glyphs_after_gallows": 3,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "edy",
+    "length": 2.36,
+    "end_form": "upturned",
+    "clipped": true
+   },
+   {
+    "line_id": "f79r:35",
+    "gallows": "p",
+    "span": "polche",
+    "string": "polche",
+    "glyphs_after_gallows": 4,
+    "words_reached": 1,
+    "ends_at": "ending",
+    "rest_of_word": "dy",
+    "length": 2.9,
+    "end_form": "plain",
+    "clipped": true
+   },
+   {
+    "line_id": "f80v:30",
+    "gallows": "p",
+    "span": "po",
+    "string": "po",
+    "glyphs_after_gallows": 1,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "l",
+    "length": 2.02,
+    "end_form": "plain",
+    "clipped": true
+   },
+   {
+    "line_id": "f81r:1",
+    "gallows": "p",
+    "span": "p",
+    "string": "p",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "olchoy",
+    "length": 0.69,
+    "end_form": "upturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f93v:1",
+    "gallows": "p",
+    "span": "p",
+    "string": "p",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "ossheody",
+    "length": 0.53,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f96r:1",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "ending",
+    "rest_of_word": "or",
+    "length": 0.36,
+    "end_form": "plain",
+    "clipped": false
+   },
+   {
+    "line_id": "f112v:11",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "chor",
+    "length": 0.18,
+    "end_form": "downturned",
+    "clipped": true
+   },
+   {
+    "line_id": "f112v:27",
+    "gallows": "p",
+    "span": "p",
+    "string": "p",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "chodain",
+    "length": 0.17,
+    "end_form": "downturned",
+    "clipped": true
+   },
+   {
+    "line_id": "f115v:1",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "chedor",
+    "length": 0.72,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f115v:18",
+    "gallows": "p",
+    "span": "pchod",
+    "string": "pchod",
+    "glyphs_after_gallows": 3,
+    "words_reached": 1,
+    "ends_at": "ending",
+    "rest_of_word": "ain",
+    "length": 2.56,
+    "end_form": "plain",
+    "clipped": true
+   },
+   {
+    "line_id": "f115v:29",
+    "gallows": "p",
+    "span": "polo",
+    "string": "polo",
+    "glyphs_after_gallows": 3,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "r",
+    "length": 1.66,
+    "end_form": "upturned",
+    "clipped": true
+   },
+   {
+    "line_id": "f115v:31",
+    "gallows": "p",
+    "span": "pchda",
+    "string": "pchda",
+    "glyphs_after_gallows": 3,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "ir",
+    "length": 2.74,
+    "end_form": "plain",
+    "clipped": true
+   },
+   {
+    "line_id": "f115v:34",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "ending",
+    "rest_of_word": "aiin",
+    "length": 0.71,
+    "end_form": "plain",
+    "clipped": true
+   },
+   {
+    "line_id": "f115v:37",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "shar",
+    "length": 0.81,
+    "end_form": "plain",
+    "clipped": true
+   }
+  ]
+ },
+ "both_tiers": {
+  "all": {
+   "n": 64,
+   "observed": {
+    "boundary": 0.1875,
+    "gap": 0.046875,
+    "ending": 0.140625,
+    "recurrence": 0.3,
+    "tvd": 0.4113207547169811
+   },
+   "spanned_glyphs": {
+    "o": 19,
+    "ch": 9,
+    "d": 8,
+    "l": 6,
+    "a": 4,
+    "y": 2,
+    "sh": 2,
+    "q": 1,
+    "r": 1,
+    "e": 1
+   },
+   "unspanned_glyphs": {
+    "o": 40,
+    "d": 25,
+    "i": 24,
+    "y": 22,
+    "r": 22,
+    "a": 19,
+    "ch": 17,
+    "e": 16,
+    "n": 13,
+    "l": 12,
+    "sh": 11,
+    "k": 4
+   },
+   "nulls": {
+    "swap": {
+     "boundary": {
+      "mean": 0.16793125,
+      "p_upper": 0.37646235376462356
+     },
+     "gap": {
+      "mean": 0.0444421875,
+      "p_upper": 0.5615438456154385
+     },
+     "ending": {
+      "mean": 0.1234890625,
+      "p_upper": 0.39006099390060994
+     },
+     "recurrence": {
+      "mean": 0.2544833333333333,
+      "p_upper": 0.3331666833316668
+     },
+     "tvd": {
+      "mean": 0.3830261783301291,
+      "p_upper": 0.2716728327167283
+     }
+    },
+    "uniform": {
+     "boundary": {
+      "mean": 0.3096375,
+      "p_upper": 0.9907009299070093
+     },
+     "gap": {
+      "mean": 0.1574390625,
+      "p_upper": 0.9987001299870013
+     },
+     "ending": {
+      "mean": 0.1521984375,
+      "p_upper": 0.6593340665933407
+     },
+     "recurrence": {
+      "mean": 0.09315705064293672,
+      "p_upper": 0.00029997000299970003
+     },
+     "tvd": {
+      "mean": 0.38840697984285005,
+      "p_upper": 0.2696730326967303
+     }
+    },
+    "same_line_segments": {
+     "recurrence": {
+      "mean": 0.07389333333333334,
+      "p_upper": 0.0013998600139986002
+     },
+     "note": "real spans all start at a paragraph-initial gallows, random segments do not; this null is easy to beat for that reason alone"
+    }
+   }
+  },
+  "hooks": {
+   "n_hooked": 28,
+   "end_forms": {
+    "plain": 19,
+    "upturned": 17,
+    "downturned": 24,
+    "both": 4
+   },
+   "boundary_share": 0.14285714285714285,
+   "boundary_null": 0.11744642857142855,
+   "boundary_p": 0.42715728427157285,
+   "o_just_outside_share": 0.42857142857142855,
+   "o_null": 0.41500357142857147,
+   "o_p": 0.5145485451454854,
+   "glyph_just_outside": {
+    "o": 12,
+    "ch": 7,
+    "sh": 4,
+    "y": 3,
+    "r": 1,
+    "k": 1
+   },
+   "glyph_just_outside_expected": {
+    "o": 11.62,
+    "ch": 5.36,
+    "sh": 3.61,
+    "d": 1.49,
+    "r": 1.12,
+    "e": 1.05,
+    "l": 1.03,
+    "a": 0.85,
+    "y": 0.82,
+    "s": 0.29,
+    "c": 0.24,
+    "i": 0.18
+   },
+   "cases": [
+    {
+     "line_id": "f13r:1",
+     "span": "t",
+     "outside": "o",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 6.7777777777777715
+    },
+    {
+     "line_id": "f19r:1",
+     "span": "pch",
+     "outside": "o",
+     "boundary": "ending",
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 15.811320754716974
+    },
+    {
+     "line_id": "f19v:1",
+     "span": "po",
+     "outside": "ch",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 12.0
+    },
+    {
+     "line_id": "f20r:1",
+     "span": "kd",
+     "outside": "ch",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 1.5945945945945823
+    },
+    {
+     "line_id": "f21v:1",
+     "span": "t",
+     "outside": "o",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 13.86486486486487
+    },
+    {
+     "line_id": "f29v:1",
+     "span": "ko",
+     "outside": "o",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 4.714285714285708
+    },
+    {
+     "line_id": "f31r:10",
+     "span": "t",
+     "outside": "o",
+     "boundary": "ending",
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 14.222222222222229
+    },
+    {
+     "line_id": "f32r:6",
+     "span": "f",
+     "outside": "ch",
+     "boundary": null,
+     "form": "both",
+     "drop_x_minus_nearest_glyph_edge_px": 10.454545454545453
+    },
+    {
+     "line_id": "f32v:1",
+     "span": "k",
+     "outside": "ch",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 10.933333333333337
+    },
+    {
+     "line_id": "f37r:1",
+     "span": "t",
+     "outside": "o",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 32.0
+    },
+    {
+     "line_id": "f37v:8",
+     "span": "to",
+     "outside": "r",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 12.679245283018844
+    },
+    {
+     "line_id": "f39v:7",
+     "span": "pard",
+     "outside": "y",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 3.2727272727272805
+    },
+    {
+     "line_id": "f40r:8",
+     "span": "k",
+     "outside": "sh",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 20.0
+    },
+    {
+     "line_id": "f43v:6",
+     "span": "t",
+     "outside": "o",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 16.71111111111111
+    },
+    {
+     "line_id": "f44r:1",
+     "span": "t",
+     "outside": "sh",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 7.400000000000006
+    },
+    {
+     "line_id": "f44r:5",
+     "span": "t",
+     "outside": "o",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 4.888888888888886
+    },
+    {
+     "line_id": "f44r:8",
+     "span": "psh",
+     "outside": "y",
+     "boundary": "ending",
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 9.181818181818187
+    },
+    {
+     "line_id": "f50r:1",
+     "span": "p",
+     "outside": "sh",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 10.0
+    },
+    {
+     "line_id": "f50v:1",
+     "span": "tch",
+     "outside": "y",
+     "boundary": "ending",
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 17.0
+    },
+    {
+     "line_id": "f51r:1",
+     "span": "t",
+     "outside": "sh",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 3.8695652173913118
+    },
+    {
+     "line_id": "f54r:1",
+     "span": "p",
+     "outside": "o",
+     "boundary": null,
+     "form": "both",
+     "drop_x_minus_nearest_glyph_edge_px": 5.818181818181813
+    },
+    {
+     "line_id": "f79r:1",
+     "span": "t",
+     "outside": "o",
+     "boundary": null,
+     "form": "both",
+     "drop_x_minus_nearest_glyph_edge_px": 4.599999999999994
+    },
+    {
+     "line_id": "f79r:39",
+     "span": "pol",
+     "outside": "k",
+     "boundary": null,
+     "form": "both",
+     "drop_x_minus_nearest_glyph_edge_px": 24.70270270270271
+    },
+    {
+     "line_id": "f93r:1",
+     "span": "k",
+     "outside": "o",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 1.5135135135135158
+    },
+    {
+     "line_id": "f93v:1",
+     "span": "p",
+     "outside": "o",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 0.62222222222222
+    },
+    {
+     "line_id": "f112v:11",
+     "span": "t",
+     "outside": "ch",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 13.0
+    },
+    {
+     "line_id": "f112v:27",
+     "span": "p",
+     "outside": "ch",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 11.0
+    },
+    {
+     "line_id": "f115v:1",
+     "span": "t",
+     "outside": "ch",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 1.0579710144927503
+    }
+   ]
+  },
+  "extended": {
+   "n": 22,
+   "observed": {
+    "boundary": 0.3181818181818182,
+    "gap": 0.13636363636363635,
+    "ending": 0.18181818181818182,
+    "recurrence": 0.19047619047619047,
+    "tvd": 0.5666666666666667
+   },
+   "spanned_glyphs": {
+    "o": 12,
+    "d": 7,
+    "l": 6,
+    "ch": 5,
+    "a": 4,
+    "y": 2,
+    "sh": 2,
+    "r": 1,
+    "e": 1
+   },
+   "unspanned_glyphs": {
+    "y": 8,
+    "r": 8,
+    "i": 7,
+    "a": 5,
+    "d": 5,
+    "n": 4,
+    "o": 4,
+    "e": 3,
+    "k": 2,
+    "sh": 1,
+    "c": 1,
+    "f": 1
+   },
+   "nulls": {
+    "swap": {
+     "boundary": {
+      "mean": 0.2828090909090909,
+      "p_upper": 0.4330566943305669
+     },
+     "gap": {
+      "mean": 0.12022272727272726,
+      "p_upper": 0.5174482551744826
+     },
+     "ending": {
+      "mean": 0.1625863636363636,
+      "p_upper": 0.49505049495050496
+     },
+     "recurrence": {
+      "mean": 0.12170476190476189,
+      "p_upper": 0.35126487351264873
+     },
+     "tvd": {
+      "mean": 0.47814315789170725,
+      "p_upper": 0.07289271072892711
+     }
+    },
+    "uniform": {
+     "boundary": {
+      "mean": 0.3128681818181818,
+      "p_upper": 0.5644435556444356
+     },
+     "gap": {
+      "mean": 0.1562818181818182,
+      "p_upper": 0.690930906909309
+     },
+     "ending": {
+      "mean": 0.15658636363636363,
+      "p_upper": 0.46335366463353667
+     },
+     "recurrence": {
+      "mean": 0.07306106834900565,
+      "p_upper": 0.1151884811518848
+     },
+     "tvd": {
+      "mean": 0.4422156520694032,
+      "p_upper": 0.0448955104489551
+     }
+    },
+    "same_line_segments": {
+     "recurrence": {
+      "mean": 0.015128571428571427,
+      "p_upper": 0.008999100089991
+     },
+     "note": "real spans all start at a paragraph-initial gallows, random segments do not; this null is easy to beat for that reason alone"
+    }
+   }
+  },
+  "hooks_extended": {
+   "n_hooked": 4,
+   "end_forms": {
+    "upturned": 10,
+    "plain": 8,
+    "downturned": 2,
+    "both": 2
+   },
+   "boundary_share": 0.25,
+   "boundary_null": 0.247975,
+   "boundary_p": 0.8301169883011699,
+   "o_just_outside_share": 0.25,
+   "o_null": 0.18715,
+   "o_p": 0.5798420157984202,
+   "glyph_just_outside": {
+    "y": 2,
+    "o": 1,
+    "k": 1
+   },
+   "glyph_just_outside_expected": {
+    "o": 0.75,
+    "a": 0.51,
+    "y": 0.5,
+    "r": 0.5,
+    "k": 0.26,
+    "l": 0.25,
+    "p": 0.25,
+    "i": 0.25,
+    "sh": 0.25,
+    "e": 0.25,
+    "d": 0.24
+   },
+   "cases": [
+    {
+     "line_id": "f39v:7",
+     "span": "pard",
+     "outside": "y",
+     "boundary": null,
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 3.2727272727272805
+    },
+    {
+     "line_id": "f44r:8",
+     "span": "psh",
+     "outside": "y",
+     "boundary": "ending",
+     "form": "downturned",
+     "drop_x_minus_nearest_glyph_edge_px": 9.181818181818187
+    },
+    {
+     "line_id": "f79r:1",
+     "span": "t",
+     "outside": "o",
+     "boundary": null,
+     "form": "both",
+     "drop_x_minus_nearest_glyph_edge_px": 4.599999999999994
+    },
+    {
+     "line_id": "f79r:39",
+     "span": "pol",
+     "outside": "k",
+     "boundary": null,
+     "form": "both",
+     "drop_x_minus_nearest_glyph_edge_px": 24.70270270270271
+    }
+   ]
+  },
+  "unclipped": {
+   "n": 39,
+   "observed": {
+    "boundary": 0.20512820512820512,
+    "gap": 0.07692307692307693,
+    "ending": 0.1282051282051282,
+    "recurrence": 0.15789473684210525,
+    "tvd": 0.37435897435897436
+   },
+   "spanned_glyphs": {
+    "o": 10,
+    "d": 5,
+    "ch": 3,
+    "y": 2,
+    "a": 2,
+    "l": 1,
+    "q": 1,
+    "r": 1,
+    "sh": 1
+   },
+   "unspanned_glyphs": {
+    "o": 29,
+    "i": 17,
+    "d": 16,
+    "y": 14,
+    "r": 13,
+    "a": 11,
+    "ch": 9,
+    "n": 9,
+    "sh": 8,
+    "e": 8,
+    "l": 7,
+    "c": 2
+   },
+   "nulls": {
+    "swap": {
+     "boundary": {
+      "mean": 0.15147948717948717,
+      "p_upper": 0.19688031196880312
+     },
+     "gap": {
+      "mean": 0.04332564102564103,
+      "p_upper": 0.22827717228277172
+     },
+     "ending": {
+      "mean": 0.10815384615384617,
+      "p_upper": 0.411958804119588
+     },
+     "recurrence": {
+      "mean": 0.20054210526315788,
+      "p_upper": 0.7245275472452755
+     },
+     "tvd": {
+      "mean": 0.4178885713137619,
+      "p_upper": 0.7492250774922508
+     }
+    },
+    "uniform": {
+     "boundary": {
+      "mean": 0.3037435897435897,
+      "p_upper": 0.9414058594140586
+     },
+     "gap": {
+      "mean": 0.15332307692307692,
+      "p_upper": 0.9516048395160484
+     },
+     "ending": {
+      "mean": 0.15042051282051283,
+      "p_upper": 0.7183281671832816
+     },
+     "recurrence": {
+      "mean": 0.04750625625183249,
+      "p_upper": 0.035996400359964
+     },
+     "tvd": {
+      "mean": 0.39884935431609775,
+      "p_upper": 0.6806319368063194
+     }
+    },
+    "same_line_segments": {
+     "recurrence": {
+      "mean": 0.06022105263157894,
+      "p_upper": 0.10698930106989302
+     },
+     "note": "real spans all start at a paragraph-initial gallows, random segments do not; this null is easy to beat for that reason alone"
+    }
+   }
+  },
+  "span_glyph_counts": {
+   "0": 34,
+   "1": 12,
+   "2": 3,
+   "3": 8,
+   "4": 3,
+   "5": 1,
+   "7": 2,
+   "8": 1
+  },
+  "spans": [
+   {
+    "line_id": "f4r:1",
+    "gallows": "k",
+    "span": "k",
+    "string": "k",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "odalchy",
+    "length": 0.38,
+    "end_form": "plain",
+    "clipped": false
+   },
+   {
+    "line_id": "f7v:1",
+    "gallows": "p",
+    "span": "poly",
+    "string": "poly",
+    "glyphs_after_gallows": 3,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "shy",
+    "length": 2.35,
+    "end_form": "upturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f9v:1",
+    "gallows": "f",
+    "span": "fochor",
+    "string": "fochor",
+    "glyphs_after_gallows": 4,
+    "words_reached": 1,
+    "ends_at": "gap",
+    "rest_of_word": "",
+    "length": 1.88,
+    "end_form": "upturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f10v:1",
+    "gallows": "p",
+    "span": "paiind",
+    "string": "paiin.d",
+    "glyphs_after_gallows": 5,
+    "words_reached": 2,
+    "ends_at": "ending",
+    "rest_of_word": "aiin",
+    "length": 2.22,
+    "end_form": "upturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f13r:1",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "orshor",
+    "length": 0.45,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f14v:1",
+    "gallows": "p",
+    "span": "pdychoiin",
+    "string": "pdychoiin",
+    "glyphs_after_gallows": 7,
+    "words_reached": 1,
+    "ends_at": "gap",
+    "rest_of_word": "",
+    "length": 3.4,
+    "end_form": "upturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f15v:1",
+    "gallows": "p",
+    "span": "po",
+    "string": "po",
+    "glyphs_after_gallows": 1,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "ror",
+    "length": 1.41,
+    "end_form": "plain",
+    "clipped": false
+   },
+   {
+    "line_id": "f16r:10",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "oror",
+    "length": 0.69,
+    "end_form": "plain",
+    "clipped": true
+   },
+   {
+    "line_id": "f18r:1",
+    "gallows": "p",
+    "span": "pdrairdyd",
+    "string": "pdrairdy.d",
+    "glyphs_after_gallows": 8,
+    "words_reached": 2,
+    "ends_at": "inside a word",
+    "rest_of_word": "arodcf",
+    "length": 3.54,
+    "end_form": "upturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f18v:1",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "old",
+    "length": 0.9,
+    "end_form": "upturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f19r:1",
+    "gallows": "p",
+    "span": "pch",
+    "string": "pch",
+    "glyphs_after_gallows": 1,
+    "words_reached": 1,
+    "ends_at": "ending",
+    "rest_of_word": "or",
+    "length": 0.96,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f19v:1",
+    "gallows": "p",
+    "span": "po",
+    "string": "po",
+    "glyphs_after_gallows": 1,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "chaiin",
+    "length": 0.31,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f20r:1",
+    "gallows": "k",
+    "span": "kd",
+    "string": "kd",
+    "glyphs_after_gallows": 1,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "chody",
+    "length": 0.55,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f20r:9",
+    "gallows": "f",
+    "span": "f",
+    "string": "f",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "chodees",
+    "length": 0.86,
+    "end_form": "plain",
+    "clipped": true
+   },
+   {
+    "line_id": "f20v:1",
+    "gallows": "f",
+    "span": "faiisaro",
+    "string": "faiis.ar.o",
+    "glyphs_after_gallows": 7,
+    "words_reached": 3,
+    "ends_at": "inside a word",
+    "rest_of_word": "koy",
+    "length": 3.79,
+    "end_form": "upturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f21r:1",
+    "gallows": "p",
+    "span": "pchoro",
+    "string": "pchor.o",
+    "glyphs_after_gallows": 4,
+    "words_reached": 2,
+    "ends_at": "gap",
+    "rest_of_word": "",
+    "length": 2.33,
+    "end_form": "upturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f21v:1",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "oldshy",
+    "length": 0.36,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f23v:6",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "shol",
+    "length": 0.58,
+    "end_form": "upturned",
+    "clipped": true
+   },
+   {
+    "line_id": "f28r:1",
+    "gallows": "p",
+    "span": "pcho",
+    "string": "pcho",
+    "glyphs_after_gallows": 2,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "dar",
+    "length": 1.88,
+    "end_form": "upturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f29v:1",
+    "gallows": "k",
+    "span": "ko",
+    "string": "ko",
+    "glyphs_after_gallows": 1,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "oiin",
+    "length": 0.81,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f30r:1",
+    "gallows": "k",
+    "span": "k",
+    "string": "k",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "eeesy",
+    "length": 0.5,
+    "end_form": "plain",
+    "clipped": false
+   },
+   {
+    "line_id": "f31r:10",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "ending",
+    "rest_of_word": "ol",
+    "length": 0.3,
+    "end_form": "downturned",
+    "clipped": true
+   },
+   {
+    "line_id": "f32r:6",
+    "gallows": "f",
+    "span": "f",
+    "string": "f",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "cho",
+    "length": 0.74,
+    "end_form": "both",
+    "clipped": false
+   },
+   {
+    "line_id": "f32v:1",
+    "gallows": "k",
+    "span": "k",
+    "string": "k",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "cheodaiin",
+    "length": 0.29,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f37r:1",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "ocphol",
+    "length": 0.39,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f37r:4",
+    "gallows": "p",
+    "span": "pch",
+    "string": "pch",
+    "glyphs_after_gallows": 1,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "otchy",
+    "length": 0.64,
+    "end_form": "upturned",
+    "clipped": true
+   },
+   {
+    "line_id": "f37v:8",
+    "gallows": "t",
+    "span": "to",
+    "string": "to",
+    "glyphs_after_gallows": 1,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "r",
+    "length": 0.59,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f39r:6",
+    "gallows": "p",
+    "span": "pch",
+    "string": "pch",
+    "glyphs_after_gallows": 1,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "daiin",
+    "length": 0.97,
+    "end_form": "plain",
+    "clipped": true
+   },
+   {
+    "line_id": "f39r:10",
+    "gallows": "p",
+    "span": "p",
+    "string": "p",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "chdar",
+    "length": 0.92,
+    "end_form": "plain",
+    "clipped": true
+   },
+   {
+    "line_id": "f39v:7",
+    "gallows": "p",
+    "span": "pard",
+    "string": "pard",
+    "glyphs_after_gallows": 3,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "y",
+    "length": 1.17,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f40r:8",
+    "gallows": "k",
+    "span": "k",
+    "string": "k",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "sheo",
+    "length": 0.38,
+    "end_form": "downturned",
+    "clipped": true
+   },
+   {
+    "line_id": "f42r:16",
+    "gallows": "p",
+    "span": "pyda",
+    "string": "pyda",
+    "glyphs_after_gallows": 3,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "iin",
+    "length": 1.81,
+    "end_form": "plain",
+    "clipped": false
+   },
+   {
+    "line_id": "f43r:1",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "arodaiin",
+    "length": 0.69,
+    "end_form": "upturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f43r:10",
+    "gallows": "p",
+    "span": "pshda",
+    "string": "pshda",
+    "glyphs_after_gallows": 3,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "r",
+    "length": 2.11,
+    "end_form": "plain",
+    "clipped": true
+   },
+   {
+    "line_id": "f43v:6",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "olkchdy",
+    "length": 0.4,
+    "end_form": "downturned",
+    "clipped": true
+   },
+   {
+    "line_id": "f44r:1",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "shodpy",
+    "length": 0.55,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f44r:5",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "oy",
+    "length": 0.62,
+    "end_form": "downturned",
+    "clipped": true
+   },
+   {
+    "line_id": "f44r:8",
+    "gallows": "p",
+    "span": "psh",
+    "string": "psh",
+    "glyphs_after_gallows": 1,
+    "words_reached": 1,
+    "ends_at": "ending",
+    "rest_of_word": "y",
+    "length": 1.34,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f46r:6",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "edy",
+    "length": 0.47,
+    "end_form": "plain",
+    "clipped": true
+   },
+   {
+    "line_id": "f46r:14",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "chealkar",
+    "length": 0.72,
+    "end_form": "plain",
+    "clipped": true
+   },
+   {
+    "line_id": "f50r:1",
+    "gallows": "p",
+    "span": "p",
+    "string": "p",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "sheor",
+    "length": 0.56,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f50v:1",
+    "gallows": "t",
+    "span": "tch",
+    "string": "tch",
+    "glyphs_after_gallows": 1,
+    "words_reached": 1,
+    "ends_at": "ending",
+    "rest_of_word": "y",
+    "length": 0.93,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f51r:1",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "sholdchy",
+    "length": 0.41,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f54r:1",
+    "gallows": "p",
+    "span": "p",
+    "string": "p",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "odaiin",
+    "length": 0.72,
+    "end_form": "both",
+    "clipped": false
+   },
+   {
+    "line_id": "f55r:1",
+    "gallows": "p",
+    "span": "po",
+    "string": "po",
+    "glyphs_after_gallows": 1,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "daiin",
+    "length": 0.89,
+    "end_form": "upturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f79r:1",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "orain",
+    "length": 1.07,
+    "end_form": "both",
+    "clipped": false
+   },
+   {
+    "line_id": "f79r:7",
+    "gallows": "p",
+    "span": "polch",
+    "string": "polch",
+    "glyphs_after_gallows": 3,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "edy",
+    "length": 2.36,
+    "end_form": "upturned",
+    "clipped": true
+   },
+   {
+    "line_id": "f79r:35",
+    "gallows": "p",
+    "span": "polche",
+    "string": "polche",
+    "glyphs_after_gallows": 4,
+    "words_reached": 1,
+    "ends_at": "ending",
+    "rest_of_word": "dy",
+    "length": 2.9,
+    "end_form": "plain",
+    "clipped": true
+   },
+   {
+    "line_id": "f79r:39",
+    "gallows": "p",
+    "span": "pol",
+    "string": "pol",
+    "glyphs_after_gallows": 2,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "keey",
+    "length": 1.76,
+    "end_form": "both",
+    "clipped": true
+   },
+   {
+    "line_id": "f80v:1",
+    "gallows": "p",
+    "span": "p",
+    "string": "p",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "chedy",
+    "length": 0.8,
+    "end_form": "upturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f80v:30",
+    "gallows": "p",
+    "span": "po",
+    "string": "po",
+    "glyphs_after_gallows": 1,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "l",
+    "length": 2.02,
+    "end_form": "plain",
+    "clipped": true
+   },
+   {
+    "line_id": "f81r:1",
+    "gallows": "p",
+    "span": "p",
+    "string": "p",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "olchoy",
+    "length": 0.69,
+    "end_form": "upturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f81r:16",
+    "gallows": "p",
+    "span": "pol",
+    "string": "pol",
+    "glyphs_after_gallows": 2,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "chdy",
+    "length": 2.17,
+    "end_form": "plain",
+    "clipped": true
+   },
+   {
+    "line_id": "f93r:1",
+    "gallows": "k",
+    "span": "k",
+    "string": "k",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "odshol",
+    "length": 0.53,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f93v:1",
+    "gallows": "p",
+    "span": "p",
+    "string": "p",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "ossheody",
+    "length": 0.53,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f96r:1",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "ending",
+    "rest_of_word": "or",
+    "length": 0.36,
+    "end_form": "plain",
+    "clipped": false
+   },
+   {
+    "line_id": "f112v:11",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "chor",
+    "length": 0.18,
+    "end_form": "downturned",
+    "clipped": true
+   },
+   {
+    "line_id": "f112v:27",
+    "gallows": "p",
+    "span": "p",
+    "string": "p",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "chodain",
+    "length": 0.17,
+    "end_form": "downturned",
+    "clipped": true
+   },
+   {
+    "line_id": "f115v:1",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "chedor",
+    "length": 0.72,
+    "end_form": "downturned",
+    "clipped": false
+   },
+   {
+    "line_id": "f115v:18",
+    "gallows": "p",
+    "span": "pchod",
+    "string": "pchod",
+    "glyphs_after_gallows": 3,
+    "words_reached": 1,
+    "ends_at": "ending",
+    "rest_of_word": "ain",
+    "length": 2.56,
+    "end_form": "plain",
+    "clipped": true
+   },
+   {
+    "line_id": "f115v:29",
+    "gallows": "p",
+    "span": "polo",
+    "string": "polo",
+    "glyphs_after_gallows": 3,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "r",
+    "length": 1.66,
+    "end_form": "upturned",
+    "clipped": true
+   },
+   {
+    "line_id": "f115v:31",
+    "gallows": "p",
+    "span": "pchda",
+    "string": "pchda",
+    "glyphs_after_gallows": 3,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "ir",
+    "length": 2.74,
+    "end_form": "plain",
+    "clipped": true
+   },
+   {
+    "line_id": "f115v:34",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "ending",
+    "rest_of_word": "aiin",
+    "length": 0.71,
+    "end_form": "plain",
+    "clipped": true
+   },
+   {
+    "line_id": "f115v:37",
+    "gallows": "t",
+    "span": "t",
+    "string": "t",
+    "glyphs_after_gallows": 0,
+    "words_reached": 1,
+    "ends_at": "inside a word",
+    "rest_of_word": "shar",
+    "length": 0.81,
+    "end_form": "plain",
+    "clipped": true
+   }
+  ]
+ }
+}

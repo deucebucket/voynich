@@ -1,0 +1,224 @@
+{
+ "source": "results95/font_v3/hand_test.json (round 95; result known before the prereg)",
+ "method": "nearest per-hand master (mean of the best 40 train crops of each hand, all crops registered to the unified master) on held-out pages: each hand's pages split in half, 5 seeded splits; balanced accuracy vs chance 1/k; null = hand labels permuted among pages (30 seeds); positive control = hand-1 pages split in two and one half sheared by 0.18 (planted scribe difference); negative control = same split, no shear (expect ~0.5). Scope 'herbal' holds section fixed (hand and section are confounded).",
+ "n_glyph_types_scored": 19,
+ "bonferroni_z": 2.79,
+ "passing_glyphs": [
+  "p",
+  "lig_sh"
+ ],
+ "planted_median": 0.928,
+ "same_hand_median": 0.479,
+ "all": {
+  "n_glyphs": 19,
+  "mean_balanced_acc": 0.49,
+  "mean_chance": 0.324,
+  "mean_null": 0.431,
+  "glyphs_z_over_3": [
+   "lig_sh",
+   "p"
+  ],
+  "ranking": [
+   [
+    "p",
+    0.832,
+    3.46
+   ],
+   [
+    "lig_sh",
+    0.522,
+    3.18
+   ],
+   [
+    "lig_cth",
+    0.749,
+    2.75
+   ],
+   [
+    "r",
+    0.482,
+    2.53
+   ],
+   [
+    "lig_ckh",
+    0.738,
+    2.5
+   ],
+   [
+    "m",
+    0.56,
+    0.63
+   ],
+   [
+    "l",
+    0.343,
+    0.16
+   ],
+   [
+    "a",
+    0.406,
+    null
+   ],
+   [
+    "d",
+    0.352,
+    null
+   ],
+   [
+    "e",
+    0.327,
+    null
+   ],
+   [
+    "i",
+    0.405,
+    null
+   ],
+   [
+    "k",
+    0.45,
+    null
+   ],
+   [
+    "lig_ch",
+    0.359,
+    null
+   ],
+   [
+    "n",
+    0.392,
+    null
+   ],
+   [
+    "o",
+    0.326,
+    null
+   ],
+   [
+    "q",
+    0.568,
+    null
+   ],
+   [
+    "s",
+    0.664,
+    null
+   ],
+   [
+    "t",
+    0.451,
+    null
+   ],
+   [
+    "y",
+    0.375,
+    null
+   ]
+  ]
+ },
+ "herbal": {
+  "n_glyphs": 17,
+  "mean_balanced_acc": 0.599,
+  "mean_chance": 0.421,
+  "mean_null": 0.426,
+  "glyphs_z_over_3": [
+   "i",
+   "l",
+   "lig_ckh",
+   "lig_sh",
+   "p",
+   "r",
+   "s"
+  ],
+  "ranking": [
+   [
+    "l",
+    0.486,
+    4.81
+   ],
+   [
+    "lig_sh",
+    0.82,
+    3.82
+   ],
+   [
+    "r",
+    0.751,
+    3.36
+   ],
+   [
+    "i",
+    0.56,
+    3.25
+   ],
+   [
+    "p",
+    0.825,
+    3.25
+   ],
+   [
+    "lig_ckh",
+    0.751,
+    3.08
+   ],
+   [
+    "s",
+    0.765,
+    3.05
+   ],
+   [
+    "lig_ch",
+    0.506,
+    2.39
+   ],
+   [
+    "d",
+    0.506,
+    2.25
+   ],
+   [
+    "q",
+    0.647,
+    1.87
+   ],
+   [
+    "e",
+    0.418,
+    1.82
+   ],
+   [
+    "y",
+    0.468,
+    1.66
+   ],
+   [
+    "n",
+    0.635,
+    1.48
+   ],
+   [
+    "o",
+    0.455,
+    1.4
+   ],
+   [
+    "k",
+    0.583,
+    1.39
+   ],
+   [
+    "t",
+    0.476,
+    1.22
+   ],
+   [
+    "a",
+    0.529,
+    0.1
+   ]
+  ]
+ },
+ "controls_pass": true,
+ "margin_all": 0.059,
+ "verdict": "partial"
+}

@@ -1,0 +1,34 @@
+{
+ "written": "before any full run finished (run66 was in progress, run67/run68 not started)",
+ "seen_before_writing": [
+  "smoke test, one control: Latin+Italian 50/50 mix gives Markov-mixture ARI 0.40 at k=2, supervised ceiling 0.57",
+  "smoke test, single seed: Voynich k=2 gain 0.10 nats/type, its order-2 null 0.10; Bede 0.22 vs 0.18",
+  "smoke test, single seed: Voynich long types split 77% (parts>=2) / 49% (parts>=3); order-2 Markov null 68% / 40%; glyph-shuffle null 10% / 2%; Bede 10% / 4%",
+  "phrase statistics of the real corpora and one shuffle each (function validation); the preliminary probe in docs/ideas"
+ ],
+ "issue66": {
+  "calibration": "order-1 single-model null: mean k=2 held-out gain <= 0.01 nats/type and held-out picks k=1 in >= 80% of seeds",
+  "control_recovery_pass": "ARI >= 0.8 at k=2 (strict). Known from the smoke test to be out of reach for Latin+Italian; reported against the supervised ceiling",
+  "control_detection_pass": "excess = (k=2 held-out gain) - (mean gain of 30 order-2 single-model resamples); a control is DETECTED if its excess exceeds the largest excess of the four unmixed language corpora by more than 4 null sd",
+  "voynich_supported": "all of: (1) excess z > 4 against the order-2 null; (2) excess larger than the largest excess among the four single-language corpora; (3) at least one control family is detected by the same statistic. Otherwise: not supported beyond what one language shows",
+  "crosstab": "Cramer's V of stratum x Currier/hand/section vs 30 random type partitions of the same sizes, z > 4 = related"
+ },
+ "issue67": {
+  "decisive_null": "order-2 Markov pseudo-words of the same lengths (30 seeds). The two glyph-shuffle nulls are reported but declared non-decisive in advance: every corpus beats them trivially",
+  "control_pass": "merge detection: share of split long types (L6, m3) of the merged text exceeds its Markov null with z > 4 at merge rate 1% AND rises monotonically with the rate; rate estimate (excess split tokens / adjacent pairs) within a factor 2 of the injected rate for rates >= 2%",
+  "voynich_signal": "all of: (1) split share z > 4 over the Markov null at L6|m3 and L7|m2; (2) real / Markov-null ratio larger than in all four languages; (3) bigram-attested split share z > 4 over the within-line word shuffle. Otherwise: no compounding signal beyond the null"
+ },
+ "issue68": {
+  "control_scramble_pass": "exact 3-gram coverage of the scrambled text falls below 10% of the original; the stemmer normalization brings back >= 50% of the original stem-level coverage with z > 4 over the within-page null; at least one non-oracle normalization (trunc or data-driven affix stripping) has z > 4",
+  "control_formula_pass": "3 formulas x 5 copies: exact 4-gram coverage z > 4 over the within-page null; inflected copies: exact z < 4 and at least one normalization z > 4; aligned copies: alL3 z > 4 over the rotate-lines null",
+  "voynich_reading": "'repeats beyond own shuffle' at (normalization, n) iff z > 4 against BOTH within-page and within-line nulls; 'language-like' iff its lift ratio lies inside the range of the four language controls. Reported for every normalization and n = 2..6; no single cell is cherry-picked"
+ },
+ "issue66_1b_code_switching": {
+  "added": "after the controller relayed Owner's 'spanglish' question; written before any code-switching code was run",
+  "statistic": "d_run(k) = held-out log-likelihood per token (page folds) of a k-state sticky HMM whose states emit words through a per-state glyph Markov chain, MINUS the same for the k-state mixture with no memory (same emissions, transitions forced to the stationary distribution). d_run > 0 means knowing the previous word's regime helps",
+  "control_positive_pass": "code-switched Latin/Italian, runs of 2-12 words and sentence-level runs: d_run(2) z > 4 over BOTH within-page and within-line shuffles (30 seeds); switch-point F1 >= 0.5 at tolerance +-1 word; recovered mean run length within a factor 1.5 of the truth",
+  "control_negative_pass": "vocabulary-only mix (random interleave, no runs): |z| < 4 on d_run(2) against both nulls",
+  "voynich_reading": "regime structure inside pages iff d_run(2) z > 4 over the within-page shuffle; inside lines (word order) iff z > 4 over the within-line shuffle. It counts as code-switching-LIKE only if, in addition, the excess over the within-line null is larger than that of unmixed Bede and unmixed Decameron, and the regimes are not explained by line position (Cramer's V with line-initial / line-final flags z < 4 against circular label shifts) ",
+  "alignment": "regime label (posterior argmax) x Currier, hand, section, line-initial, line-final, paragraph-initial: Cramer's V against 30 circular shifts of the label sequence; share of switches that fall on a line break vs the share of adjacent word pairs that straddle one"
+ }
+}

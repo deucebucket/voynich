@@ -1,0 +1,32 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "five-scribes-fagin-davis"
+title: "Five scribes wrote the manuscript (Fagin Davis 2020; widely accepted)"
+family: "scribe-transmission"
+owner_words: null
+owner_sources: null
+issues: []
+predictions:
+  - "Glyph shapes from different scribes' pages are told apart on held-out pages beyond a label-permuted null"
+  - "Text statistics also separate the scribes within one language and one section"
+simulator: null
+positive_controls:
+  - "Planted shear on hand-1 pages detected (median 0.93)"
+nulls:
+  - "Hand labels permuted among pages, 30 seeds (round 95)"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts114/PREREG114_RESEARCHER_ALPHABETS.md B2; ledger/claims/davis-five-scribes.md"
+  G2:
+    status: "detectable"
+    evidence: "results95/font_v3/hand_test.json: planted-shear control median 0.93, same-hand split median 0.48."
+  G3:
+    status: "untested"
+    evidence: "Not run."
+  G4:
+    status: "partial"
+    evidence: "scripts114/REPORT114_RESEARCHER_ALPHABETS.md B2 (re-scored, result known before the prereg): 2 of 19 glyph types beat the null at Bonferroni z >= 2.79 (p, lig_sh); mean balanced accuracy 0.49 vs null 0.43 (margin 0.06 < 0.10). Text side (B1c): hands 2, 3, 5 within Currier B separate on word types, balanced accuracy 0.68 (z 5.1), within herbal B 0.56 (z 3.2, 6-20 pages per hand). Round 160c Proposal AB (scripts160c/REPORT160C_AB_VARIANT.md): the BAR/HOOK p/f variant splits by hand (HOOK share Hand 1 0.763, Hand 3 0.712, Hand 2 0.522, Hand 5 0.211; p_holm 0.0008). Wave 6 Proposal AA (docs/wave6/WAVE6_SYNTHESIS_AND_STATUS.md): per-hand decomposition PARTIAL_SUPPORT; 3-slot weighting and directionality are per-hand invariants, C10+ and R121 leaf-turn coupling are cross-hand mixture effects."
+  G5:
+    status: "untested"
+    evidence: "Hand 4 has no aligned paragraph page; the ink classifier covers 19 glyph types."
+verdict: "Partial: the ink supports scribe differences for a few glyph types (p, sh) but most glyph shapes do not separate the five hands beyond chance; the text separates hands within B even inside one section. The exact count of five is not tested by either. Round 160c AB and Wave 6 AA: hands differ on a gallows variant and on which global statistics hold per hand; the count of five is still not tested."

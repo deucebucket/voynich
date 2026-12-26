@@ -1,0 +1,34 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "paragraph-role-consensus"
+title: "Longer paragraphs narrow the possible role assignments (SELF, OTHER, ENTITY, ACTION, MODIFIER, FUNCTION) of repeated words (round 11)"
+family: "language"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "docs/ideas/2026-11-18-paragraph-role-consensus.md"
+issues: [47]
+predictions:
+  - "Role accuracy rises and posterior entropy falls from sentence to paragraph to page, concentrated in repeated words"
+  - "A word-shuffled control shows no such gain (gain G = mean(par) - mean(sent) > 3 s, preregistered)"
+simulator: null
+positive_controls:
+  - "UD treebanks la_proiel and it_isdt with gold slots, words blinded to opaque IDs, 30 seeds (preregistered, not yet reported)"
+nulls:
+  - "Words shuffled inside each paragraph, whole pipeline re-run, new shuffle per seed"
+gates:
+  G1:
+    status: "stated"
+    evidence: "results11/preregistration.json: gain rule G > 3 s, pass conditions (i)-(iii), 30 seeds, written before any eval-document result."
+  G2:
+    status: "blind"
+    evidence: "scripts11/REPORT11_ROLE_CONSENSUS.md 'Criteria' and 'Results': by the pre-registered pass rule (gain on the real text, no gain on word-shuffled text with the whole pipeline re-run, difference above 3 sd, in both Latin PROIEL and Italian ISDT) neither regime passes. Blind regime: gain +0.040 in Italian (2.5 sd) and +0.019 in Latin (1.8 sd), inside seed noise. Structure-given regime: real gain beyond shuffled is large (27.7 sd Italian, 5.8 Latin) but the shuffled text also gains, which the rule forbids; at paragraph size accuracy is below a plain word-frequency count (Italian 0.494 vs 0.625; Latin 0.371 vs 0.485)."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #47."
+  G4:
+    status: "untested"
+    evidence: "scripts11/REPORT11_ROLE_CONSENSUS.md 'Phase 4: Voynich': the Voynich phase was not run because the criteria were not met; no Voynich number, role or meaning is produced."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #47."
+verdict: "Did not pass its pre-registered criteria on UD treebanks, so the Voynich phase was not run. The direction of the idea is right (Italian role accuracy rises sentence 0.437, paragraph 0.494, document 0.567, whole text 0.632), but the blind version is within seed noise, the version given the structure also gains on shuffled text, and paragraph-size accuracy is below word frequency. Blind as a method here; nothing is refuted about Voynich."

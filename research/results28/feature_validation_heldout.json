@@ -1,0 +1,958 @@
+{
+ "n": 91,
+ "accuracy": 0.5714285714285714,
+ "kappa4": 0.3454444854297307,
+ "confusion": {
+  "bar->bar": 1,
+  "bar->hook": 3,
+  "bar->loop": 1,
+  "bar->none": 8,
+  "hook->loop": 2,
+  "hook->none": 6,
+  "loop->bar": 3,
+  "loop->hook": 4,
+  "loop->loop": 34,
+  "loop->none": 8,
+  "none->bar": 1,
+  "none->hook": 1,
+  "none->loop": 2,
+  "none->none": 17
+ },
+ "per_class": {
+  "none": {
+   "n_eye": 21,
+   "precision": 0.4358974358974359,
+   "recall": 0.8095238095238095
+  },
+  "bar": {
+   "n_eye": 13,
+   "precision": 0.2,
+   "recall": 0.07692307692307693
+  },
+  "hook": {
+   "n_eye": 8,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "loop": {
+   "n_eye": 49,
+   "precision": 0.8717948717948718,
+   "recall": 0.6938775510204082
+  }
+ },
+ "present": {
+  "precision": 0.9230769230769231,
+  "recall": 0.6857142857142857
+ },
+ "loops": {
+  "n": 83,
+  "accuracy": 0.5783132530120482,
+  "confusion": {
+   "1->0": 9,
+   "1->1": 17,
+   "1->2": 7,
+   "2->0": 5,
+   "2->1": 14,
+   "2->2": 31
+  }
+ },
+ "rows": [
+  {
+   "id": 2366,
+   "unit": "k",
+   "eye": "none",
+   "feat": "hook",
+   "eye_loops": "1",
+   "feat_loops": 0,
+   "angle": 9.462322208025624,
+   "dev": 0.029279279279279247,
+   "vext": 3.2,
+   "ext": 2.0,
+   "legs": 2
+  },
+  {
+   "id": 2754,
+   "unit": "k",
+   "eye": "none",
+   "feat": "loop",
+   "eye_loops": "1",
+   "feat_loops": 1,
+   "legs": 2
+  },
+  {
+   "id": 977,
+   "unit": "p",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 2,
+   "legs": 1
+  },
+  {
+   "id": 2935,
+   "unit": "k",
+   "eye": "none",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 0,
+   "legs": 2
+  },
+  {
+   "id": 3549,
+   "unit": "k",
+   "eye": "none",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 0,
+   "legs": 2
+  },
+  {
+   "id": 1179,
+   "unit": "f",
+   "eye": "bar",
+   "feat": "hook",
+   "eye_loops": "1",
+   "feat_loops": 2,
+   "angle": 15.233902169019457,
+   "dev": 0.061729823302573324,
+   "vext": 4.0,
+   "ext": 8.0,
+   "legs": 1
+  },
+  {
+   "id": 3838,
+   "unit": "k",
+   "eye": "none",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 1,
+   "legs": 2
+  },
+  {
+   "id": 273,
+   "unit": "k",
+   "eye": "none",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 1,
+   "legs": 2
+  },
+  {
+   "id": 844,
+   "unit": "t",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 1,
+   "legs": 2
+  },
+  {
+   "id": 132,
+   "unit": "t",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 2,
+   "legs": 2
+  },
+  {
+   "id": 1243,
+   "unit": "p",
+   "eye": "hook",
+   "feat": "none",
+   "eye_loops": "U",
+   "feat_loops": 0,
+   "legs": 1
+  },
+  {
+   "id": 3983,
+   "unit": "p",
+   "eye": "loop",
+   "feat": "none",
+   "eye_loops": "2",
+   "feat_loops": 0,
+   "legs": 2
+  },
+  {
+   "id": 2231,
+   "unit": "p",
+   "eye": "bar",
+   "feat": "hook",
+   "eye_loops": "U",
+   "feat_loops": 0,
+   "angle": 37.52886472267677,
+   "dev": 0.04573290221438387,
+   "vext": 4.75,
+   "ext": 5.25,
+   "legs": 1
+  },
+  {
+   "id": 3352,
+   "unit": "t",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 2,
+   "legs": 1
+  },
+  {
+   "id": 3850,
+   "unit": "t",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 2,
+   "legs": 2
+  },
+  {
+   "id": 1355,
+   "unit": "t",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 4,
+   "legs": 3
+  },
+  {
+   "id": 2605,
+   "unit": "p",
+   "eye": "hook",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 1,
+   "legs": 1
+  },
+  {
+   "id": 1464,
+   "unit": "t",
+   "eye": "loop",
+   "feat": "hook",
+   "eye_loops": "2",
+   "feat_loops": 0,
+   "angle": 17.124944227483148,
+   "dev": 0.11026656210029465,
+   "vext": 1.875,
+   "ext": 3.375,
+   "legs": 1
+  },
+  {
+   "id": 2193,
+   "unit": "t",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 2,
+   "legs": 1
+  },
+  {
+   "id": 418,
+   "unit": "t",
+   "eye": "loop",
+   "feat": "none",
+   "eye_loops": "2",
+   "feat_loops": 0,
+   "legs": 2
+  },
+  {
+   "id": 4343,
+   "unit": "t",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 1,
+   "legs": 1
+  },
+  {
+   "id": 3809,
+   "unit": "k",
+   "eye": "none",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 1,
+   "legs": 2
+  },
+  {
+   "id": 1417,
+   "unit": "t",
+   "eye": "none",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 1,
+   "legs": 2
+  },
+  {
+   "id": 361,
+   "unit": "p",
+   "eye": "hook",
+   "feat": "none",
+   "eye_loops": "U",
+   "feat_loops": 1,
+   "legs": 1
+  },
+  {
+   "id": 3575,
+   "unit": "t",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 1,
+   "legs": 2
+  },
+  {
+   "id": 2027,
+   "unit": "f",
+   "eye": "loop",
+   "feat": "hook",
+   "eye_loops": "2",
+   "feat_loops": 1,
+   "angle": 35.91448780095572,
+   "dev": 0.10657439446366777,
+   "vext": 3.0,
+   "ext": 4.25,
+   "legs": 1
+  },
+  {
+   "id": 1620,
+   "unit": "p",
+   "eye": "loop",
+   "feat": "none",
+   "eye_loops": "2",
+   "feat_loops": 3,
+   "legs": 1
+  },
+  {
+   "id": 4261,
+   "unit": "k",
+   "eye": "bar",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 0,
+   "legs": 2
+  },
+  {
+   "id": 2376,
+   "unit": "t",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 1,
+   "legs": 2
+  },
+  {
+   "id": 4404,
+   "unit": "k",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 1,
+   "legs": 2
+  },
+  {
+   "id": 3294,
+   "unit": "k",
+   "eye": "none",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 0,
+   "legs": 2
+  },
+  {
+   "id": 4087,
+   "unit": "t",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 2,
+   "legs": 2
+  },
+  {
+   "id": 3652,
+   "unit": "t",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 2,
+   "legs": 2
+  },
+  {
+   "id": 2857,
+   "unit": "t",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 1,
+   "legs": 2
+  },
+  {
+   "id": 3149,
+   "unit": "t",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 1,
+   "legs": 2
+  },
+  {
+   "id": 878,
+   "unit": "t",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 2,
+   "legs": 2
+  },
+  {
+   "id": 4051,
+   "unit": "f",
+   "eye": "bar",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 2,
+   "legs": 1
+  },
+  {
+   "id": 2131,
+   "unit": "p",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 3,
+   "legs": 1
+  },
+  {
+   "id": 1964,
+   "unit": "p",
+   "eye": "bar",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 1,
+   "legs": 1
+  },
+  {
+   "id": 1037,
+   "unit": "t",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 2,
+   "legs": 2
+  },
+  {
+   "id": 3007,
+   "unit": "t",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 1,
+   "legs": 2
+  },
+  {
+   "id": 3659,
+   "unit": "k",
+   "eye": "none",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 1,
+   "legs": 2
+  },
+  {
+   "id": 4270,
+   "unit": "k",
+   "eye": "none",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 0,
+   "legs": 2
+  },
+  {
+   "id": 1852,
+   "unit": "t",
+   "eye": "loop",
+   "feat": "none",
+   "eye_loops": "2",
+   "feat_loops": 0,
+   "legs": 2
+  },
+  {
+   "id": 1519,
+   "unit": "k",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 1,
+   "legs": 1
+  },
+  {
+   "id": 3914,
+   "unit": "t",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 2,
+   "legs": 2
+  },
+  {
+   "id": 2235,
+   "unit": "p",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 2,
+   "legs": 1
+  },
+  {
+   "id": 2619,
+   "unit": "f",
+   "eye": "bar",
+   "feat": "hook",
+   "eye_loops": "1",
+   "feat_loops": 2,
+   "angle": 6.56019640057127,
+   "dev": 0.02205882352941187,
+   "vext": 2.75,
+   "ext": 6.25,
+   "legs": 1
+  },
+  {
+   "id": 175,
+   "unit": "p",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 2,
+   "legs": 1
+  },
+  {
+   "id": 2233,
+   "unit": "f",
+   "eye": "loop",
+   "feat": "none",
+   "eye_loops": "2",
+   "feat_loops": 1,
+   "legs": 1
+  },
+  {
+   "id": 3399,
+   "unit": "k",
+   "eye": "none",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 1,
+   "legs": 2
+  },
+  {
+   "id": 1010,
+   "unit": "p",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 3,
+   "legs": 1
+  },
+  {
+   "id": 3025,
+   "unit": "k",
+   "eye": "none",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 1,
+   "legs": 2
+  },
+  {
+   "id": 2377,
+   "unit": "k",
+   "eye": "none",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 1,
+   "legs": 2
+  },
+  {
+   "id": 4381,
+   "unit": "p",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 1,
+   "legs": 1
+  },
+  {
+   "id": 496,
+   "unit": "k",
+   "eye": "none",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 2,
+   "legs": 2
+  },
+  {
+   "id": 338,
+   "unit": "k",
+   "eye": "none",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 1,
+   "legs": 2
+  },
+  {
+   "id": 4111,
+   "unit": "k",
+   "eye": "none",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 0,
+   "legs": 2
+  },
+  {
+   "id": 643,
+   "unit": "t",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 1,
+   "legs": 2
+  },
+  {
+   "id": 280,
+   "unit": "t",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 2,
+   "legs": 2
+  },
+  {
+   "id": 4412,
+   "unit": "p",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 3,
+   "legs": 1
+  },
+  {
+   "id": 3617,
+   "unit": "p",
+   "eye": "loop",
+   "feat": "none",
+   "eye_loops": "2",
+   "feat_loops": 3,
+   "legs": 1
+  },
+  {
+   "id": 3189,
+   "unit": "t",
+   "eye": "loop",
+   "feat": "bar",
+   "eye_loops": "2",
+   "feat_loops": 0,
+   "angle": 15.194876556011602,
+   "dev": 0.011931546714155581,
+   "vext": 1.8,
+   "ext": 4.4,
+   "legs": 2
+  },
+  {
+   "id": 3249,
+   "unit": "p",
+   "eye": "hook",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 2,
+   "legs": 1
+  },
+  {
+   "id": 1278,
+   "unit": "p",
+   "eye": "loop",
+   "feat": "hook",
+   "eye_loops": "2",
+   "feat_loops": 1,
+   "angle": 20.866996976931855,
+   "dev": 0.07200772200772192,
+   "vext": 3.4,
+   "ext": 4.0,
+   "legs": 1
+  },
+  {
+   "id": 2402,
+   "unit": "p",
+   "eye": "loop",
+   "feat": "hook",
+   "eye_loops": "2",
+   "feat_loops": 2,
+   "angle": 1.840290746285856,
+   "dev": 0.011708722979113495,
+   "vext": 3.5,
+   "ext": 4.25,
+   "legs": 1
+  },
+  {
+   "id": 4066,
+   "unit": "p",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 2,
+   "legs": 1
+  },
+  {
+   "id": 329,
+   "unit": "p",
+   "eye": "loop",
+   "feat": "none",
+   "eye_loops": "2",
+   "feat_loops": 2,
+   "legs": 1
+  },
+  {
+   "id": 2435,
+   "unit": "p",
+   "eye": "hook",
+   "feat": "loop",
+   "eye_loops": "1",
+   "feat_loops": 2,
+   "legs": 1
+  },
+  {
+   "id": 2787,
+   "unit": "p",
+   "eye": "hook",
+   "feat": "none",
+   "eye_loops": "U",
+   "feat_loops": 0,
+   "legs": 1
+  },
+  {
+   "id": 3146,
+   "unit": "p",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 3,
+   "legs": 1
+  },
+  {
+   "id": 1259,
+   "unit": "p",
+   "eye": "loop",
+   "feat": "bar",
+   "eye_loops": "2",
+   "feat_loops": 2,
+   "angle": 14.810272407106131,
+   "dev": 0.050447449128674264,
+   "vext": 2.0,
+   "ext": 5.25,
+   "legs": 1
+  },
+  {
+   "id": 2306,
+   "unit": "p",
+   "eye": "bar",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 0,
+   "legs": 1
+  },
+  {
+   "id": 1818,
+   "unit": "p",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 3,
+   "legs": 1
+  },
+  {
+   "id": 3569,
+   "unit": "p",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 3,
+   "legs": 1
+  },
+  {
+   "id": 2969,
+   "unit": "f",
+   "eye": "hook",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 1,
+   "legs": 1
+  },
+  {
+   "id": 1619,
+   "unit": "f",
+   "eye": "bar",
+   "feat": "none",
+   "eye_loops": "U",
+   "feat_loops": 0,
+   "legs": 1
+  },
+  {
+   "id": 4022,
+   "unit": "p",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 3,
+   "legs": 1
+  },
+  {
+   "id": 1244,
+   "unit": "f",
+   "eye": "bar",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 0,
+   "legs": 1
+  },
+  {
+   "id": 1240,
+   "unit": "p",
+   "eye": "bar",
+   "feat": "loop",
+   "eye_loops": "1",
+   "feat_loops": 1,
+   "legs": 2
+  },
+  {
+   "id": 1222,
+   "unit": "p",
+   "eye": "loop",
+   "feat": "bar",
+   "eye_loops": "2",
+   "feat_loops": 2,
+   "angle": 25.420559657343926,
+   "dev": 0.009958791208791111,
+   "vext": 2.4,
+   "ext": 2.6,
+   "legs": 1
+  },
+  {
+   "id": 4049,
+   "unit": "p",
+   "eye": "loop",
+   "feat": "loop",
+   "eye_loops": "2",
+   "feat_loops": 3,
+   "legs": 1
+  },
+  {
+   "id": 2540,
+   "unit": "p",
+   "eye": "loop",
+   "feat": "none",
+   "eye_loops": "2",
+   "feat_loops": 2,
+   "legs": 2
+  },
+  {
+   "id": 2185,
+   "unit": "p",
+   "eye": "none",
+   "feat": "loop",
+   "eye_loops": "1",
+   "feat_loops": 2,
+   "legs": 2
+  },
+  {
+   "id": 2909,
+   "unit": "f",
+   "eye": "bar",
+   "feat": "bar",
+   "eye_loops": "U",
+   "feat_loops": 1,
+   "angle": 5.199082939039098,
+   "dev": 0.03439176881799839,
+   "vext": 2.3333333333333335,
+   "ext": 12.0,
+   "legs": 1
+  },
+  {
+   "id": 1066,
+   "unit": "f",
+   "eye": "none",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 1,
+   "legs": 1
+  },
+  {
+   "id": 2478,
+   "unit": "p",
+   "eye": "hook",
+   "feat": "none",
+   "eye_loops": "U",
+   "feat_loops": 0,
+   "legs": 1
+  },
+  {
+   "id": 1529,
+   "unit": "p",
+   "eye": "none",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 1,
+   "legs": 2
+  },
+  {
+   "id": 1065,
+   "unit": "f",
+   "eye": "bar",
+   "feat": "none",
+   "eye_loops": "U",
+   "feat_loops": 0,
+   "legs": 1
+  },
+  {
+   "id": 2622,
+   "unit": "f",
+   "eye": "bar",
+   "feat": "none",
+   "eye_loops": "1",
+   "feat_loops": 2,
+   "legs": 1
+  },
+  {
+   "id": 1225,
+   "unit": "p",
+   "eye": "none",
+   "feat": "bar",
+   "eye_loops": "1",
+   "feat_loops": 1,
+   "angle": 0.19637589470025224,
+   "dev": 0.052389112903225905,
+   "vext": 2.1666666666666665,
+   "ext": 5.166666666666667,
+   "legs": 1
+  }
+ ],
+ "params": {
+  "thr_rel": 0.35,
+  "thr_min": 25,
+  "speck": 0.02,
+  "low_frac": 0.45,
+  "stem_cov": 0.6,
+  "hole_min": 0.6,
+  "none_px": 4.0,
+  "none_ext": 1.5,
+  "upper": 0.7,
+  "bar_angle": 30.0,
+  "bar_ratio": 0.35,
+  "bar_drop": 0.15,
+  "hole_zone": 0.6,
+  "loop_off": 0.5,
+  "near": 1.5,
+  "bar_dev": 0.06,
+  "bar_vext": 2.5
+ },
+ "tuning_log": [
+  "start: the prereg values",
+  "threshold: 5x5 Gaussian blur, then max(Otsu, thr_rel*p99, thr_min) (speckle on faint pages filled the holes)",
+  "hole_min 1.5 -> 0.6 sw^2 (the small left loop of t was missed); holes counted only in the upper hole_zone of the component; slant-aware stem line",
+  "left element = the biggest ink piece (any component) left of the stem line in the upper zone that comes within near*sw of the stem (detached bars count); bar/hook by the column-centre line of that piece: slope < bar_angle, max deviation from a straight line < bar_dev*h, and vertical extent of its far 30% < bar_vext*sw (a hook turns down at its far end); replaces the PCA axis ratio, which a thick short stub fails",
+  "near 2.5 and 4.0 tried: no change on the tuning sample; kept 1.5.  FROZEN here (tuning kappa4 0.655, 37 readable crops) before the held-out sample was scored"
+ ]
+}

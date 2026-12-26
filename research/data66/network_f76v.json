@@ -1,0 +1,253 @@
+{
+ "page": "f76v",
+ "image": "0138-f76v.jpg",
+ "by": "pass1-A",
+ "nodes": [
+  {
+   "id": "N1",
+   "type": "source",
+   "box": [
+    0.145,
+    0.16,
+    0.224,
+    0.249
+   ],
+   "note": "scalloped cone/dome with blue"
+  },
+  {
+   "id": "N2",
+   "type": "outlet",
+   "point": [
+    0.226,
+    0.262
+   ],
+   "note": "blue stream issuing at canopy right edge, falls to figure's hand"
+  },
+  {
+   "id": "N3",
+   "type": "vessel",
+   "box": [
+    0.175,
+    0.455,
+    0.225,
+    0.488
+   ],
+   "note": "barrel with blue inside"
+  },
+  {
+   "id": "N4",
+   "type": "vessel",
+   "box": [
+    0.195,
+    0.573,
+    0.306,
+    0.647
+   ],
+   "note": "scalloped shell tub with blue"
+  },
+  {
+   "id": "N5",
+   "type": "outlet",
+   "point": [
+    0.316,
+    0.775
+   ],
+   "note": "blue lines falling from scaly body, end in nothing"
+  },
+  {
+   "id": "N6",
+   "type": "outlet",
+   "point": [
+    0.26,
+    0.846
+   ],
+   "note": "scaly tail end with drops/rings below"
+  },
+  {
+   "id": "N7",
+   "type": "vessel",
+   "box": [
+    0.772,
+    0.123,
+    0.831,
+    0.159
+   ]
+  },
+  {
+   "id": "N8",
+   "type": "offpage",
+   "point": [
+    0.955,
+    0.09
+   ],
+   "note": "dotted drops arc runs to page edge"
+  },
+  {
+   "id": "N9",
+   "type": "outlet",
+   "point": [
+    0.86,
+    0.05
+   ],
+   "note": "end of dotted arc at figure's raised hand"
+  }
+ ],
+ "edges": [
+  {
+   "a": "N1",
+   "b": "N2",
+   "pa": [
+    0.21,
+    0.24
+   ],
+   "pb": [
+    0.226,
+    0.262
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N1"
+  },
+  {
+   "a": "N4",
+   "b": "N5",
+   "pa": [
+    0.29,
+    0.645
+   ],
+   "pb": [
+    0.316,
+    0.775
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N4",
+   "note": "scaly band from shell winds down past figure F4 and widens; interpretation"
+  },
+  {
+   "a": "N5",
+   "b": "N6",
+   "pa": [
+    0.3,
+    0.78
+   ],
+   "pb": [
+    0.26,
+    0.846
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N5"
+  },
+  {
+   "a": "N8",
+   "b": "N9",
+   "pa": [
+    0.955,
+    0.09
+   ],
+   "pb": [
+    0.86,
+    0.05
+   ],
+   "kind": "stream",
+   "rule": "gravity",
+   "from": "N9",
+   "note": "dotted arc; no clear cue, so gravity rule applied"
+  }
+ ],
+ "figures": [
+  {
+   "id": "F1",
+   "box": [
+    0.147,
+    0.249,
+    0.253,
+    0.35
+   ],
+   "head": [
+    0.197,
+    0.259
+   ],
+   "body": [
+    0.197,
+    0.294
+   ],
+   "node": "N2"
+  },
+  {
+   "id": "F2",
+   "box": [
+    0.172,
+    0.368,
+    0.264,
+    0.473
+   ],
+   "head": [
+    0.218,
+    0.387
+   ],
+   "body": [
+    0.218,
+    0.424
+   ],
+   "node": "N3"
+  },
+  {
+   "id": "F3",
+   "box": [
+    0.163,
+    0.504,
+    0.28,
+    0.632
+   ],
+   "head": [
+    0.243,
+    0.517
+   ],
+   "body": [
+    0.243,
+    0.562
+   ],
+   "node": "N4"
+  },
+  {
+   "id": "F4",
+   "box": [
+    0.24,
+    0.675,
+    0.33,
+    0.74
+   ],
+   "head": [
+    0.283,
+    0.687
+   ],
+   "body": [
+    0.283,
+    0.71
+   ],
+   "node": "none",
+   "note": "human head and arm emerging from scaly winding body; may not be a separate human"
+  },
+  {
+   "id": "F5",
+   "box": [
+    0.77,
+    0.04,
+    0.865,
+    0.16
+   ],
+   "head": [
+    0.823,
+    0.056
+   ],
+   "body": [
+    0.823,
+    0.098
+   ],
+   "node": "N7"
+  }
+ ],
+ "notes": "Faint long outline down the left margin (x 0.15-0.17, y 0.5-0.95) not recorded (unclear if drawing). Red object in F2 hand not recorded. F4 is borderline."
+}

@@ -1,0 +1,34 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "cadence-word-length-lag1"
+title: "Adjacent word lengths are dependent (word-length rhythm), at lag 1 only"
+family: "other"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #30 (from REPORT4.md section 7 heading)"
+issues: [30, 48]
+predictions:
+  - "Lag-1 word-length autocorrelation exceeds within-line and same-line-position shuffles"
+  - "Lags 2 and 3 do not exceed the within-line shuffle"
+simulator: null
+positive_controls:
+  - "AR(1) dependence planted in shuffled text recovered in proportion (phi 0.05 gives r 0.048, z +10; phi 0 gives z 0.0)"
+nulls:
+  - "within-page, within-line and same-line-position shuffles, 30 seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "#30 asks for autocorrelation against a within-line shuffle; ledger/retests/wordlen-autocorrelation/retest_wordlen_autocorr.py."
+  G2:
+    status: "detectable"
+    evidence: "ledger/retests/README.md, retest 1 positive control (planted AR(1))."
+  G3:
+    status: "untested"
+    evidence: "No confusion matrix. Context only: Latin about 0, Italian negative (-0.154/-0.156), Timm & Schinner generator -0.001, Naibbe -0.024, human gibberish median -0.008 (ledger/retests/README.md)."
+  G4:
+    status: "consistent"
+    evidence: "ledger/retests/README.md retest 1: Voynich +0.120 vs within-page shuffle +0.043 (z +18.9); within-line z +13.3; same-line-position z +14.6. Lags 2-3 at z +0.6 and -2.1 (within-line): not rhythm."
+  G5:
+    status: "partial"
+    evidence: "ledger/retests/README.md retest 1: replicates on merged uncertain spaces (+0.107, z +12.3), v101 (+0.209, z +36.1) and Takahashi (+0.100, z +9.9). Not shown by Currier A/B, hand or section."
+verdict: "A word-to-word length dependence at lag 1 is real and replicates across four transcription variants; round 4's lags 2-3 'rhythm' was line composition. This is a measured signature, not evidence for any one origin."

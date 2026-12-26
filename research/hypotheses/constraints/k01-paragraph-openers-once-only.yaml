@@ -1,0 +1,44 @@
+id: "k01-paragraph-openers-once-only"
+code: "K01"
+title: "Paragraph-opening words are mostly one-off words (about 51% once-only)"
+strength: "robust"
+kind: "finding"
+statement: "The first word of a paragraph occurs only once in the whole book at 50.9% (n 739) against 11.7% for words on ordinary lines (corpus 10b; 49.0% against 11.3% on the round-10 corpus); 30-seed within-page nulls give z 25.5."
+evidence:
+  - "scripts14/REPORT14_RARE_WORDS.md"
+  - "results14/profile.json"
+  - "REPORT10b_CORPUS_FIX.md"
+  - "results10b/paragraph_initial_recheck.json"
+caveats:
+  - "Rate on two corpus versions of one transliteration; a second transliteration is not run."
+  - "Says nothing about why the openers are rare."
+cells:
+  - {"c": "altered-state-imagery", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "astral-herbal-behenian", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "closed-group-secret-text", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "copying-drift-composite-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "diplomatic-or-war-item", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "fifteenth-century-hoax", "r": "silent", "why": "No signatures stated; the statistical side is judged through the generator contenders."}
+  - {"c": "first-person-diary", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "gallows-operator-decay", "r": "compatible", "why": "Allows the opener effect; the effect itself is the anchor."}
+  - {"c": "gallows-scope-marker", "r": "compatible", "why": "A scope starting at the paragraph-initial gallows is consistent with a rare-word opener."}
+  - {"c": "ghost-text-contamination", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "gift-dowry-heirloom-circulation", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "instruction-book", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "lost-settlement-relic", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "magnified-views-drawn-as-plants", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "medical-astro-balneological-manual", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "mirror-master-press-copy", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "modern-forgery-voynich-1912", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "nomina-sacra-opening-marks", "r": "unknown", "why": "Predicts repeated strings at openings; opener once-only rate is high, link not tested."}
+  - {"c": "paradise-sacred-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "paragraph-initial-decoration", "r": "compatible", "why": "Predicts the opener effect exists; decoration removes only about half of the once-only excess."}
+  - {"c": "persecution-driven-secrecy", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "pigment-degradation-alien-plants", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "plants-drawn-from-memory", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "private-household-book", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "sixteenth-century-fake", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "souvenir-travel-piece", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "traced-press-copy-rtl-original", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "trade-prestige-good", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "working-notebook", "r": "contradicts", "why": "Account books repeat the line opener ('Item'); Voynich openers are about 51% once-only.", "scope": "leg"}

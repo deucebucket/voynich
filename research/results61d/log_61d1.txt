@@ -1,0 +1,190 @@
+{
+ "cleaning": {
+  "J1": {
+   "lines": 495,
+   "unknown": 0,
+   "fixed": [],
+   "dropped": 0,
+   "duplicates": 0
+  },
+  "J2": {
+   "lines": 495,
+   "unknown": 0,
+   "fixed": [],
+   "dropped": 0,
+   "duplicates": 0
+  },
+  "J3": {
+   "lines": 495,
+   "unknown": 0,
+   "fixed": [],
+   "dropped": 0,
+   "duplicates": 0
+  }
+ },
+ "majority_yes": {
+  "comp_d": {
+   "n": 60,
+   "rate": 0.7,
+   "k": 42
+  },
+  "comp_o": {
+   "n": 60,
+   "rate": 0.0,
+   "k": 0
+  },
+  "null": {
+   "n": 60,
+   "rate": 0.016666666666666666,
+   "k": 1
+  },
+  "fp": {
+   "n": 150,
+   "rate": 0.11333333333333333,
+   "k": 17
+  },
+  "kt": {
+   "n": 150,
+   "rate": 0.06,
+   "k": 9
+  },
+  "named": {
+   "n": 15,
+   "rate": 0.4666666666666667,
+   "k": 7
+  }
+ },
+ "controls": {
+  "PC1_d_composites": {
+   "rate": 0.7,
+   "need": ">= 0.80",
+   "pass": false
+  },
+  "NC1_o_composites": {
+   "rate": 0.0,
+   "need": "<= 0.20",
+   "pass": true
+  },
+  "NC2_null_letters": {
+   "rate": 0.016666666666666666,
+   "need": "<= 0.20",
+   "pass": true
+  },
+  "all_pass": false
+ },
+ "P1": {
+  "fp": 0.11333333333333333,
+  "kt": 0.06,
+  "D": 0.05333333333333333,
+  "p_one_sided": 0.0694930506949305,
+  "p_two_sided": 0.14558544145585442,
+  "null_mean": -0.000388,
+  "null_sd": 0.03236253853523306,
+  "z": 1.659985148410004,
+  "n_perm": 10000,
+  "seed": 61420,
+  "by_hand": {
+   "1": {
+    "fp_n": 75,
+    "fp": 0.06666666666666667,
+    "kt_n": 75,
+    "kt": 0.04
+   },
+   "2": {
+    "fp_n": 62,
+    "fp": 0.14516129032258066,
+    "kt_n": 62,
+    "kt": 0.08064516129032258
+   },
+   "3": {
+    "fp_n": 8,
+    "fp": 0.125,
+    "kt_n": 8,
+    "kt": 0.0
+   },
+   "5": {
+    "fp_n": 5,
+    "fp": 0.4,
+    "kt_n": 5,
+    "kt": 0.2
+   }
+  }
+ },
+ "verdict_rule": "not interpretable (controls failed)",
+ "S1_flat_vs_hook": {
+  "n_a": 33,
+  "yes_a": 5,
+  "rate_a": 0.15151515151515152,
+  "n_b": 11,
+  "yes_b": 2,
+  "rate_b": 0.18181818181818182,
+  "p": 1.0,
+  "p_holm": 1.0
+ },
+ "S2_f_vs_p": {
+  "n_a": 53,
+  "yes_a": 9,
+  "rate_a": 0.16981132075471697,
+  "n_b": 97,
+  "yes_b": 8,
+  "rate_b": 0.08247422680412371,
+  "p": 0.11535011809084521,
+  "p_holm": 0.23070023618169042
+ },
+ "S3_soft": {
+  "fp": 0.3222222222222222,
+  "kt": 0.13,
+  "D": 0.19222222222222218,
+  "p_one_sided": 9.999000099990002e-05,
+  "p_two_sided": 9.999000099990002e-05,
+  "z": 5.707301994937327
+ },
+ "S5_composites_by_kind": {
+  "comp_d_bar": {
+   "n": 30,
+   "rate": 0.7333333333333333,
+   "k": 22
+  },
+  "comp_d_hook": {
+   "n": 30,
+   "rate": 0.6666666666666666,
+   "k": 20
+  },
+  "comp_o_bar": {
+   "n": 30,
+   "rate": 0.0,
+   "k": 0
+  },
+  "comp_o_hook": {
+   "n": 30,
+   "rate": 0.0,
+   "k": 0
+  }
+ }
+}
+{
+ "n_items_all3": 495,
+ "fleiss_3way": 0.5774494798644075,
+ "fleiss_binary": 0.7171282455268071,
+ "cohen_binary": {
+  "J1-J2": 0.7177419354838709,
+  "J1-J3": 0.736148998212774,
+  "J2-J3": 0.7008547008547009
+ },
+ "fleiss_binary_real_only": 0.5119736692770408
+}
+{'name': 'f66r_m08', 'code': '4YL3', 'zl': None, 'votes': {'J1': 'yes', 'J2': 'yes', 'J3': 'yes'}, 'where': {'J1': 'upper right, crossed', 'J2': 'upper right, stacked loops', 'J3': 'upper right, twisted loops'}, 'Y': 1}
+{'name': 'f66r_m15', 'code': '49NK', 'zl': None, 'votes': {'J1': 'unsure', 'J2': 'yes', 'J3': 'unsure'}, 'where': {'J2': 'upper right, stacked loops crossed'}, 'Y': 0}
+{'name': 'f66r_m16', 'code': 'HN33', 'zl': None, 'votes': {'J1': 'unsure', 'J2': 'yes', 'J3': 'yes'}, 'where': {'J2': 'upper right, twisted loops', 'J3': 'upper right, stacked twisted loops'}, 'Y': 1}
+{'name': 'f57v_ring3_pos3_rep1', 'code': '44WV', 'zl': 'd', 'votes': {'J1': 'yes', 'J2': 'yes', 'J3': 'yes'}, 'where': {'J1': 'whole sign', 'J2': 'whole sign, blobby 8', 'J3': 'whole sign'}, 'Y': 1}
+{'name': 'f57v_ring3_pos3_rep2', 'code': '3NDJ', 'zl': 'd', 'votes': {'J1': 'yes', 'J2': 'yes', 'J3': 'yes'}, 'where': {'J1': 'whole sign, upper and lower loops', 'J2': 'whole sign, classic 8', 'J3': 'whole sign'}, 'Y': 1}
+{'name': 'f57v_ring3_pos3_rep3', 'code': 'HNHC', 'zl': 'd', 'votes': {'J1': 'yes', 'J2': 'yes', 'J3': 'yes'}, 'where': {'J1': 'whole sign', 'J2': 'whole sign, 8', 'J3': 'whole sign, angular stacked loops'}, 'Y': 1}
+{'name': 'f57v_ring3_pos8_rep1', 'code': 'NRJX', 'zl': 'm', 'votes': {'J1': 'no', 'J2': 'no', 'J3': 'no'}, 'where': {}, 'Y': 0}
+{'name': 'f57v_ring3_pos9_rep1', 'code': '9L4D', 'zl': 'f', 'votes': {'J1': 'unsure', 'J2': 'unsure', 'J3': 'no'}, 'where': {}, 'Y': 0}
+{'name': 'f57v_ring3_pos8_rep2', 'code': 'HCEK', 'zl': 'm', 'votes': {'J1': 'no', 'J2': 'no', 'J3': 'no'}, 'where': {}, 'Y': 0}
+{'name': 'f57v_ring3_pos9_rep2', 'code': 'YH7R', 'zl': 'f', 'votes': {'J1': 'no', 'J2': 'no', 'J3': 'no'}, 'where': {}, 'Y': 0}
+{'name': 'f57v_ring3_pos8_rep3', 'code': '4MHU', 'zl': 'm', 'votes': {'J1': 'no', 'J2': 'no', 'J3': 'no'}, 'where': {}, 'Y': 0}
+{'name': 'f57v_ring3_pos9_rep3', 'code': 'DJX9', 'zl': 'f', 'votes': {'J1': 'no', 'J2': 'no', 'J3': 'no'}, 'where': {}, 'Y': 0}
+{'name': 'f57v_ring3_pos3_rep4', 'code': 'F3J7', 'zl': 'd', 'votes': {'J1': 'unsure', 'J2': 'unsure', 'J3': 'unsure'}, 'where': {}, 'Y': 0}
+{'name': 'f57v_ring3_pos8_rep4', 'code': '73KT', 'zl': 'm', 'votes': {'J1': 'yes', 'J2': 'yes', 'J3': 'yes'}, 'where': {'J1': 'upper right, large 8', 'J2': 'right, large 8', 'J3': 'upper right, twisted loops'}, 'Y': 1}
+{'name': 'f57v_ring3_pos9_rep4', 'code': '7VAK', 'zl': 'f', 'votes': {'J1': 'yes', 'J2': 'yes', 'J3': 'unsure'}, 'where': {'J1': 'upper right, diagonal 8', 'J2': 'upper right, twisted stacked loops'}, 'Y': 1}

@@ -1,0 +1,67 @@
+{
+ "counts_raterA.json": "321ad64fefeed421df0892fe033e0ae1a3b3fe9efc2bfa41b359e932aefe2302",
+ "counts_raterB.json": "4a4e8628c88e4cd71651cd4ac3ba225b202f374b0d9ce964656d0f5cc22612f6"
+}
+A_vs_B
+   leaves {'n': 24, 'mean_a': 15.167, 'mean_b': 28.708, 'icc21_log1p': 0.71, 'qwk_cap10': 0.802, 'exact': 0.375, 'within1': 0.542, 'sd_log_ratio': 0.771, 'spearman': 0.807, 'label': 'moderate', 'pages': 24}
+   flowers {'n': 24, 'mean_a': 6.083, 'mean_b': 6.875, 'icc21_log1p': 0.964, 'qwk_cap10': 0.96, 'exact': 0.667, 'within1': 0.833, 'sd_log_ratio': 0.257, 'spearman': 0.961, 'label': 'good', 'pages': 24}
+   petals {'n': 24, 'mean_a': 2.708, 'mean_b': 3.375, 'icc21_log1p': 0.769, 'qwk_cap10': 0.78, 'exact': 0.792, 'within1': 0.792, 'sd_log_ratio': 0.76, 'spearman': 0.733, 'label': 'good', 'pages': 24}
+   roots {'n': 24, 'mean_a': 4.417, 'mean_b': 4.792, 'icc21_log1p': 0.932, 'qwk_cap10': 0.95, 'exact': 0.5, 'within1': 0.792, 'sd_log_ratio': 0.221, 'spearman': 0.937, 'label': 'good', 'pages': 24}
+   stems {'n': 24, 'mean_a': 2.292, 'mean_b': 2.25, 'icc21_log1p': 0.961, 'qwk_cap10': 0.973, 'exact': 0.833, 'within1': 0.917, 'sd_log_ratio': 0.156, 'spearman': 0.925, 'label': 'good', 'pages': 24}
+   knots {'n': 24, 'mean_a': 1.167, 'mean_b': 1.875, 'icc21_log1p': 0.729, 'qwk_cap10': 0.699, 'exact': 0.875, 'within1': 0.917, 'sd_log_ratio': 0.605, 'spearman': 0.765, 'label': 'moderate', 'pages': 24}
+   draw_share {'n': 24, 'mean_a': 0.658, 'mean_b': 0.673, 'icc21': 0.723, 'within_0.1': 0.875, 'spearman': 0.514, 'label': 'moderate', 'pages': 24}
+A_vs_round21
+   leaves {'n': 37, 'mean_a': 18.865, 'mean_b': 16.865, 'icc21_log1p': 0.63, 'qwk_cap10': 0.583, 'exact': 0.297, 'within1': 0.486, 'sd_log_ratio': 0.829, 'spearman': 0.633, 'label': 'moderate', 'pages': 37}
+   flowers {'n': 37, 'mean_a': 7.324, 'mean_b': 1.838, 'icc21_log1p': 0.092, 'qwk_cap10': 0.135, 'exact': 0.378, 'within1': 0.568, 'sd_log_ratio': 1.114, 'spearman': 0.187, 'label': 'poor', 'pages': 37}
+   knots {'n': 37, 'mean_a': 0.973, 'mean_b': 1.081, 'icc21_log1p': 0.971, 'qwk_cap10': 0.983, 'exact': 0.838, 'within1': 0.946, 'sd_log_ratio': 0.176, 'spearman': 0.869, 'label': 'good', 'pages': 37}
+A_vs_owner
+   leaves {'n': 10, 'mean_a': 11.9, 'mean_b': 11.3, 'icc21_log1p': 0.996, 'qwk_cap10': 0.992, 'exact': 0.5, 'within1': 0.9, 'sd_log_ratio': 0.087, 'spearman': 0.988, 'label': 'good', 'pages': 10}
+   flowers {'n': 11, 'mean_a': 2.909, 'mean_b': 2.909, 'icc21_log1p': 0.889, 'qwk_cap10': 0.806, 'exact': 0.727, 'within1': 0.818, 'sd_log_ratio': 0.332, 'spearman': 0.904, 'label': 'good', 'pages': 11}
+   petals {'n': 1, 'pages': 1}
+   roots {'n': 9, 'mean_a': 5.222, 'mean_b': 5.778, 'icc21_log1p': 0.961, 'qwk_cap10': 0.972, 'exact': 0.556, 'within1': 0.889, 'sd_log_ratio': 0.109, 'spearman': 0.979, 'label': 'good', 'pages': 9}
+   stems {'n': 0, 'pages': 0}
+   knots {'n': 6, 'mean_a': 0.0, 'mean_b': 1.0, 'icc21_log1p': 0.0, 'qwk_cap10': 0.0, 'exact': 0.667, 'within1': 0.667, 'sd_log_ratio': 0.718, 'spearman': nan, 'label': 'poor', 'pages': 6}
+{
+ "leaves": {
+  "mean": 15.605042016806722,
+  "median": 10.0,
+  "min": 0.0,
+  "max": 150.0,
+  "zeros": 2
+ },
+ "flowers": {
+  "mean": 5.7899159663865545,
+  "median": 3.0,
+  "min": 0.0,
+  "max": 46.0,
+  "zeros": 7
+ },
+ "petals": {
+  "mean": 4.6722689075630255,
+  "median": 0.0,
+  "min": 0.0,
+  "max": 30.0,
+  "zeros": 61
+ },
+ "roots": {
+  "mean": 5.932773109243698,
+  "median": 5.0,
+  "min": 0.0,
+  "max": 40.0,
+  "zeros": 1
+ },
+ "stems": {
+  "mean": 1.9663865546218486,
+  "median": 1.0,
+  "min": 1.0,
+  "max": 17.0,
+  "zeros": 0
+ },
+ "knots": {
+  "mean": 0.7899159663865546,
+  "median": 0.0,
+  "min": 0.0,
+  "max": 18.0,
+  "zeros": 96
+ }
+}

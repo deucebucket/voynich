@@ -1,0 +1,17 @@
+latin_bede                         n=34873 orig lift1=0.220 r1=0.938 r2=2.48 | best alt reverse_page lift1=0.216 D=-0.004 z=-2.268967745237709 | rank orig 1 winners []
+latin_caesar                       n=34873 orig lift1=0.323 r1=0.918 r2=2.63 | best alt reverse_page lift1=0.327 D=+0.004 z=2.234115718634827 | rank orig 2 winners []
+italian_dante                      n=34873 orig lift1=0.441 r1=0.908 r2=6.43 | best alt reverse_page lift1=0.441 D=+0.000 z=0.07777734821900963 | rank orig 2 winners []
+italian_prose                      n=34873 orig lift1=0.520 r1=0.895 r2=5.95 | best alt reverse_page lift1=0.521 D=+0.001 z=0.7278055584947929 | rank orig 2 winners []
+encrypted_latin_bede               n=34873 orig lift1=0.220 r1=0.938 r2=2.48 | best alt reverse_page lift1=0.216 D=-0.004 z=-2.268967745237709 | rank orig 1 winners []
+PC_step_page_k5                    n=34873 orig lift1=0.007 r1=0.998 r2=1.06 | best alt step_page_k5_write lift1=0.219 D=+0.212 z=22.986031281044717 | rank orig 14 winners ['step_page_k5_write']
+   expected step_page_k5_write pass True
+PC_step_paragraph_k7               n=34873 orig lift1=-0.000 r1=1.000 r2=1.01 | best alt step_paragraph_k7_write lift1=0.219 D=+0.220 z=23.17515922590634 | rank orig 123 winners ['step_paragraph_k7_write']
+   expected step_paragraph_k7_write pass True
+PC_step_line_k3                    n=34873 orig lift1=0.007 r1=0.998 r2=1.07 | best alt step_line_k3_write lift1=0.219 D=+0.212 z=24.391069759951755 | rank orig 72 winners ['step_line_k3_write', 'step_line_k4_read', 'step_line_k3_read', 'glyph_line_self_m_write', 'glyph_line_self_o_read']
+   expected step_line_k3_write pass True
+PC_glyph_line_self_e               n=34873 orig lift1=0.038 r1=0.989 r2=1.23 | best alt glyph_line_self_e_write lift1=0.220 D=+0.182 z=24.41907473314843 | rank orig 14 winners ['glyph_line_self_e_write', 'step_line_k7_write', 'step_line_k6_write', 'step_line_k8_write', 'step_line_k9_write', 'step_line_k10_write']
+   expected glyph_line_self_e_write pass False
+latin_bede_first_119_pages         n=18485 orig lift1=0.152 r1=0.948 r2=1.81 | best alt plant_green_count_page_rot lift1=0.153 D=+0.001 z=0.5939366455725656 | rank orig 4 winners []
+PC_plant_line_mod                  n=18485 orig lift1=0.017 r1=0.994 r2=1.10 | best alt plant_green_count_line_mod_write lift1=0.152 D=+0.134 z=13.017755836201248 | rank orig 20 winners ['plant_green_count_line_mod_write']
+   expected plant_green_count_line_mod_write pass True {'real': 0.15164415759618288, 'null_mean': 0.020610090990761786, 'null_sd': 0.0024107009532259244, 'z': 54.355172685386556, 'ratio': 7.357762644723668, 'null_max': 0.02918945539991613, 'null_min': 0.017026285162629495, 'p': 0.004975124378109453, 'n': 200}
+{'negatives': {'latin_bede': {'original_rank': 1, 'winners': [], 'ok': True}, 'latin_caesar': {'original_rank': 2, 'winners': [], 'ok': True}, 'italian_dante': {'original_rank': 2, 'winners': [], 'ok': True}, 'italian_prose': {'original_rank': 2, 'winners': [], 'ok': True}, 'encrypted_latin_bede': {'original_rank': 1, 'winners': [], 'ok': True}, 'latin_bede_first_119_pages_plant_keys': {'original_rank': 4, 'winners': [], 'ok': True}}, 'positives': {'PC_step_page_k5': True, 'PC_step_paragraph_k7': True, 'PC_step_line_k3': True, 'PC_glyph_line_self_e': False, 'PC_plant_line_mod': True}, 'gate_passed': True}

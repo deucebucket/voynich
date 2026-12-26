@@ -1,0 +1,17 @@
+id: "k46-h2-short-words"
+code: "K46"
+title: "Conditional glyph entropy h2 is about 2.6 together with words of about 4.1 units and type/token 0.25"
+strength: "consistent"
+kind: "finding"
+statement: "h2 2.6074 with mean word length about 4.1 units and type/token 0.25 (rounds 37, 54, 58 raw values). Grille settings reach h2 3.0-3.1; verbose encodings reach h2 only with words of 8-11 units; spacing that gives Voynich word length collapses the vocabulary, and spacing that keeps it leaves words 5-6 units long with h2 too high (round 58)."
+evidence:
+  - "scripts37/REPORT37_SIMULATORS.md"
+  - "scripts54/REPORT54_WORD_SOURCE.md"
+  - "scripts58/REPORT58_VERBOSE_SPACING.md"
+  - "review/REVIEW_37_68.md"
+caveats:
+  - "Overlaps K29 (low glyph-pair entropy and short words against Latin and Italian); this adds the joint three-value target."
+  - "Raw values only: the 'N of 23' counts are void as a ranking (Voynich scores 13 of 23 against itself)."
+cells:
+  - {"c": "verbose-cipher-naibbe", "r": "compatible", "why": "Only source reaching h2 2.70, hapax and Zipf; fails word length (11.2 vs 4.1) and type/token."}
+  - {"c": "rugg-table-grille", "r": "compatible", "why": "Reaches word length but h2 3.0-3.1 against 2.6."}

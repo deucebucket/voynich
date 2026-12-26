@@ -1,0 +1,7204 @@
+{
+ "clean": {
+  "per_script": {
+   "devanagari": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 0.13333333333333333,
+    "sd": 0.42687494916218993,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 0,
+     "abs_thr": 0.42376187443733215,
+     "search_inflation_median_ratio": 0.8971977824042372,
+     "twins": []
+    },
+    "random_transform_baseline": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "seeds": 10
+    }
+   },
+   "bengali": {
+    "n_letters": 32,
+    "flagged_small": false,
+    "mean_twins": 1.3,
+    "sd": 0.8621678104251708,
+    "full": {
+     "n_pairs": 496,
+     "n_twins": 1,
+     "abs_thr": 0.43537288904190063,
+     "search_inflation_median_ratio": 0.8363652964699912,
+     "twins": [
+      {
+       "a": "\u0999 U+0999",
+       "b": "\u09ab U+09AB",
+       "transform": "rot220",
+       "words": "rotated 220 deg ccw",
+       "ratio": 0.599,
+       "D_identity": 0.675,
+       "D_best": 0.404,
+       "nn_a": 0.413,
+       "nn_b": 0.439
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "seeds": 10
+    }
+   },
+   "tamil": {
+    "n_letters": 23,
+    "flagged_small": true,
+    "mean_twins": 5.0,
+    "sd": 0.0,
+    "full": {
+     "n_pairs": 253,
+     "n_twins": 5,
+     "abs_thr": 0.5330740809440613,
+     "search_inflation_median_ratio": 0.7898733388953852,
+     "twins": [
+      {
+       "a": "\u0ba3 U+0BA3",
+       "b": "\u0bb7 U+0BB7",
+       "transform": "mirror+rot340",
+       "words": "mirrored, then rotated 340 deg ccw",
+       "ratio": 0.601,
+       "D_identity": 0.767,
+       "D_best": 0.461,
+       "nn_a": 0.502,
+       "nn_b": 0.547
+      },
+      {
+       "a": "\u0baf U+0BAF",
+       "b": "\u0bb0 U+0BB0",
+       "transform": "mirror+rot275",
+       "words": "mirrored, then rotated 275 deg ccw",
+       "ratio": 0.392,
+       "D_identity": 0.702,
+       "D_best": 0.275,
+       "nn_a": 0.517,
+       "nn_b": 0.533
+      },
+      {
+       "a": "\u0bb2 U+0BB2",
+       "b": "\u0bb5 U+0BB5",
+       "transform": "mirror+rot185",
+       "words": "mirrored, then rotated 185 deg ccw",
+       "ratio": 0.601,
+       "D_identity": 0.199,
+       "D_best": 0.12,
+       "nn_a": 0.289,
+       "nn_b": 0.359
+      },
+      {
+       "a": "\u0bb3 U+0BB3",
+       "b": "\u0bb4 U+0BB4",
+       "transform": "mirror+rot255",
+       "words": "mirrored, then rotated 255 deg ccw",
+       "ratio": 0.525,
+       "D_identity": 0.652,
+       "D_best": 0.342,
+       "nn_a": 0.548,
+       "nn_b": 0.373
+      },
+      {
+       "a": "\u0bb8 U+0BB8",
+       "b": "\u0bb9 U+0BB9",
+       "transform": "rot185",
+       "words": "rotated 185 deg ccw",
+       "ratio": 0.484,
+       "D_identity": 0.456,
+       "D_best": 0.221,
+       "nn_a": 0.289,
+       "nn_b": 0.409
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.5,
+     "sd": 0.5,
+     "seeds": 10
+    }
+   },
+   "telugu": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 1.5,
+    "sd": 1.408308678285174,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 0,
+     "abs_thr": 0.42520636320114136,
+     "search_inflation_median_ratio": 0.8001449625071364,
+     "twins": []
+    },
+    "random_transform_baseline": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "seeds": 10
+    }
+   },
+   "kannada": {
+    "n_letters": 35,
+    "flagged_small": false,
+    "mean_twins": 7.866666666666666,
+    "sd": 2.348521993841138,
+    "full": {
+     "n_pairs": 595,
+     "n_twins": 11,
+     "abs_thr": 0.46852952241897583,
+     "search_inflation_median_ratio": 0.8396639619471233,
+     "twins": [
+      {
+       "a": "\u0c96 U+0C96",
+       "b": "\u0ca6 U+0CA6",
+       "transform": "mirror+rot90",
+       "words": "mirrored, then rotated 90 deg ccw",
+       "ratio": 0.699,
+       "D_identity": 0.415,
+       "D_best": 0.29,
+       "nn_a": 0.344,
+       "nn_b": 0.314
+      },
+      {
+       "a": "\u0c96 U+0C96",
+       "b": "\u0cb2 U+0CB2",
+       "transform": "mirror+rot175",
+       "words": "mirrored, then rotated 175 deg ccw",
+       "ratio": 0.593,
+       "D_identity": 0.424,
+       "D_best": 0.251,
+       "nn_a": 0.344,
+       "nn_b": 0.411
+      },
+      {
+       "a": "\u0c9d U+0C9D",
+       "b": "\u0c9f U+0C9F",
+       "transform": "rot330",
+       "words": "rotated 330 deg ccw",
+       "ratio": 0.664,
+       "D_identity": 0.698,
+       "D_best": 0.464,
+       "nn_a": 0.61,
+       "nn_b": 0.55
+      },
+      {
+       "a": "\u0c9d U+0C9D",
+       "b": "\u0ca4 U+0CA4",
+       "transform": "rot90",
+       "words": "rotated 90 deg ccw",
+       "ratio": 0.588,
+       "D_identity": 0.612,
+       "D_best": 0.36,
+       "nn_a": 0.61,
+       "nn_b": 0.389
+      },
+      {
+       "a": "\u0c9e U+0C9E",
+       "b": "\u0ca6 U+0CA6",
+       "transform": "mirror+rot270",
+       "words": "mirrored, then rotated 270 deg ccw",
+       "ratio": 0.55,
+       "D_identity": 0.433,
+       "D_best": 0.238,
+       "nn_a": 0.362,
+       "nn_b": 0.314
+      },
+      {
+       "a": "\u0c9e U+0C9E",
+       "b": "\u0cad U+0CAD",
+       "transform": "mirror+rot275",
+       "words": "mirrored, then rotated 275 deg ccw",
+       "ratio": 0.477,
+       "D_identity": 0.558,
+       "D_best": 0.266,
+       "nn_a": 0.362,
+       "nn_b": 0.346
+      },
+      {
+       "a": "\u0c9e U+0C9E",
+       "b": "\u0caf U+0CAF",
+       "transform": "mirror+rot175",
+       "words": "mirrored, then rotated 175 deg ccw",
+       "ratio": 0.469,
+       "D_identity": 0.362,
+       "D_best": 0.17,
+       "nn_a": 0.394,
+       "nn_b": 0.384
+      },
+      {
+       "a": "\u0ca6 U+0CA6",
+       "b": "\u0caf U+0CAF",
+       "transform": "mirror+rot230",
+       "words": "mirrored, then rotated 230 deg ccw",
+       "ratio": 0.574,
+       "D_identity": 0.541,
+       "D_best": 0.31,
+       "nn_a": 0.314,
+       "nn_b": 0.362
+      },
+      {
+       "a": "\u0ca8 U+0CA8",
+       "b": "\u0cae U+0CAE",
+       "transform": "rot270",
+       "words": "rotated 270 deg ccw",
+       "ratio": 0.68,
+       "D_identity": 0.464,
+       "D_best": 0.315,
+       "nn_a": 0.494,
+       "nn_b": 0.566
+      },
+      {
+       "a": "\u0caf U+0CAF",
+       "b": "\u0cb6 U+0CB6",
+       "transform": "rot75",
+       "words": "rotated 75 deg ccw",
+       "ratio": 0.42,
+       "D_identity": 0.487,
+       "D_best": 0.204,
+       "nn_a": 0.362,
+       "nn_b": 0.211
+      },
+      {
+       "a": "\u0cb3 U+0CB3",
+       "b": "\u0cb9 U+0CB9",
+       "transform": "mirror+rot295",
+       "words": "mirrored, then rotated 295 deg ccw",
+       "ratio": 0.699,
+       "D_identity": 0.387,
+       "D_best": 0.271,
+       "nn_a": 0.275,
+       "nn_b": 0.378
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.4,
+     "sd": 0.48989794855663565,
+     "seeds": 10
+    }
+   },
+   "gujarati": {
+    "n_letters": 34,
+    "flagged_small": false,
+    "mean_twins": 6.4,
+    "sd": 2.537715508089904,
+    "full": {
+     "n_pairs": 561,
+     "n_twins": 8,
+     "abs_thr": 0.4857690632343292,
+     "search_inflation_median_ratio": 0.824137859476076,
+     "twins": [
+      {
+       "a": "\u0a95 U+0A95",
+       "b": "\u0aac U+0AAC",
+       "transform": "mirror+rot285",
+       "words": "mirrored, then rotated 285 deg ccw",
+       "ratio": 0.568,
+       "D_identity": 0.514,
+       "D_best": 0.292,
+       "nn_a": 0.371,
+       "nn_b": 0.333
+      },
+      {
+       "a": "\u0a95 U+0A95",
+       "b": "\u0ab8 U+0AB8",
+       "transform": "mirror+rot35",
+       "words": "mirrored, then rotated 35 deg ccw",
+       "ratio": 0.496,
+       "D_identity": 0.737,
+       "D_best": 0.365,
+       "nn_a": 0.371,
+       "nn_b": 0.496
+      },
+      {
+       "a": "\u0a96 U+0A96",
+       "b": "\u0aa1 U+0AA1",
+       "transform": "rot120",
+       "words": "rotated 120 deg ccw",
+       "ratio": 0.434,
+       "D_identity": 0.731,
+       "D_best": 0.317,
+       "nn_a": 0.333,
+       "nn_b": 0.427
+      },
+      {
+       "a": "\u0a97 U+0A97",
+       "b": "\u0a99 U+0A99",
+       "transform": "rot125",
+       "words": "rotated 125 deg ccw",
+       "ratio": 0.607,
+       "D_identity": 0.555,
+       "D_best": 0.337,
+       "nn_a": 0.358,
+       "nn_b": 0.488
+      },
+      {
+       "a": "\u0a9d U+0A9D",
+       "b": "\u0aa1 U+0AA1",
+       "transform": "rot225",
+       "words": "rotated 225 deg ccw",
+       "ratio": 0.66,
+       "D_identity": 0.63,
+       "D_best": 0.416,
+       "nn_a": 0.448,
+       "nn_b": 0.427
+      },
+      {
+       "a": "\u0a9d U+0A9D",
+       "b": "\u0aac U+0AAC",
+       "transform": "mirror+rot185",
+       "words": "mirrored, then rotated 185 deg ccw",
+       "ratio": 0.69,
+       "D_identity": 0.451,
+       "D_best": 0.311,
+       "nn_a": 0.448,
+       "nn_b": 0.333
+      },
+      {
+       "a": "\u0aa1 U+0AA1",
+       "b": "\u0ab3 U+0AB3",
+       "transform": "rot245",
+       "words": "rotated 245 deg ccw",
+       "ratio": 0.453,
+       "D_identity": 0.805,
+       "D_best": 0.365,
+       "nn_a": 0.427,
+       "nn_b": 0.426
+      },
+      {
+       "a": "\u0aa1 U+0AA1",
+       "b": "\u0ab5 U+0AB5",
+       "transform": "rot220",
+       "words": "rotated 220 deg ccw",
+       "ratio": 0.668,
+       "D_identity": 0.505,
+       "D_best": 0.337,
+       "nn_a": 0.427,
+       "nn_b": 0.338
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.3,
+     "sd": 0.45825756949558394,
+     "seeds": 10
+    }
+   },
+   "gurmukhi": {
+    "n_letters": 33,
+    "flagged_small": false,
+    "mean_twins": 0.03333333333333333,
+    "sd": 0.17950549357115012,
+    "full": {
+     "n_pairs": 528,
+     "n_twins": 0,
+     "abs_thr": 0.3700859248638153,
+     "search_inflation_median_ratio": 0.9176594284307373,
+     "twins": []
+    },
+    "random_transform_baseline": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "seeds": 10
+    }
+   },
+   "sinhala": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 4.0,
+    "sd": 1.1832159566199232,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 5,
+     "abs_thr": 0.46181678771972656,
+     "search_inflation_median_ratio": 0.7773601486373878,
+     "twins": [
+      {
+       "a": "\u0da0 U+0DA0",
+       "b": "\u0db4 U+0DB4",
+       "transform": "rot285",
+       "words": "rotated 285 deg ccw",
+       "ratio": 0.625,
+       "D_identity": 0.321,
+       "D_best": 0.201,
+       "nn_a": 0.215,
+       "nn_b": 0.382
+      },
+      {
+       "a": "\u0da1 U+0DA1",
+       "b": "\u0da5 U+0DA5",
+       "transform": "mirror+rot190",
+       "words": "mirrored, then rotated 190 deg ccw",
+       "ratio": 0.639,
+       "D_identity": 0.511,
+       "D_best": 0.326,
+       "nn_a": 0.416,
+       "nn_b": 0.335
+      },
+      {
+       "a": "\u0da5 U+0DA5",
+       "b": "\u0dab U+0DAB",
+       "transform": "rot175",
+       "words": "rotated 175 deg ccw",
+       "ratio": 0.659,
+       "D_identity": 0.335,
+       "D_best": 0.221,
+       "nn_a": 0.481,
+       "nn_b": 0.366
+      },
+      {
+       "a": "\u0dac U+0DAC",
+       "b": "\u0dbd U+0DBD",
+       "transform": "rot255",
+       "words": "rotated 255 deg ccw",
+       "ratio": 0.657,
+       "D_identity": 0.329,
+       "D_best": 0.216,
+       "nn_a": 0.391,
+       "nn_b": 0.353
+      },
+      {
+       "a": "\u0db0 U+0DB0",
+       "b": "\u0dba U+0DBA",
+       "transform": "mirror+rot75",
+       "words": "mirrored, then rotated 75 deg ccw",
+       "ratio": 0.599,
+       "D_identity": 0.442,
+       "D_best": 0.265,
+       "nn_a": 0.317,
+       "nn_b": 0.297
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "seeds": 10
+    }
+   },
+   "thai": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 5.366666666666666,
+    "sd": 2.0733762053445313,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 7,
+     "abs_thr": 0.29595592617988586,
+     "search_inflation_median_ratio": 0.8176552153903323,
+     "twins": [
+      {
+       "a": "\u0e01 U+0E01",
+       "b": "\u0e1a U+0E1A",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.409,
+       "D_identity": 0.175,
+       "D_best": 0.071,
+       "nn_a": 0.131,
+       "nn_b": 0.086
+      },
+      {
+       "a": "\u0e07 U+0E07",
+       "b": "\u0e24 U+0E24",
+       "transform": "rot160",
+       "words": "rotated 160 deg ccw",
+       "ratio": 0.585,
+       "D_identity": 0.343,
+       "D_best": 0.201,
+       "nn_a": 0.325,
+       "nn_b": 0.219
+      },
+      {
+       "a": "\u0e14 U+0E14",
+       "b": "\u0e15 U+0E15",
+       "transform": "rot175",
+       "words": "rotated 175 deg ccw",
+       "ratio": 0.491,
+       "D_identity": 0.375,
+       "D_best": 0.184,
+       "nn_a": 0.325,
+       "nn_b": 0.218
+      },
+      {
+       "a": "\u0e17 U+0E17",
+       "b": "\u0e19 U+0E19",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.074,
+       "D_identity": 0.111,
+       "D_best": 0.008,
+       "nn_a": 0.115,
+       "nn_b": 0.026
+      },
+      {
+       "a": "\u0e17 U+0E17",
+       "b": "\u0e21 U+0E21",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.06,
+       "D_identity": 0.115,
+       "D_best": 0.007,
+       "nn_a": 0.111,
+       "nn_b": 0.026
+      },
+      {
+       "a": "\u0e19 U+0E19",
+       "b": "\u0e21 U+0E21",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.055,
+       "D_identity": 0.026,
+       "D_best": 0.001,
+       "nn_a": 0.086,
+       "nn_b": 0.091
+      },
+      {
+       "a": "\u0e1b U+0E1B",
+       "b": "\u0e24 U+0E24",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.374,
+       "D_identity": 0.219,
+       "D_best": 0.082,
+       "nn_a": 0.333,
+       "nn_b": 0.343
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.2,
+     "sd": 0.6000000000000001,
+     "seeds": 10
+    }
+   },
+   "lao": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 4.8,
+    "sd": 1.869046102516825,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 6,
+     "abs_thr": 0.3769274353981018,
+     "search_inflation_median_ratio": 0.817756733232551,
+     "twins": [
+      {
+       "a": "\u0e81 U+0E81",
+       "b": "\u0e99 U+0E99",
+       "transform": "mirror+rot170",
+       "words": "mirrored, then rotated 170 deg ccw",
+       "ratio": 0.579,
+       "D_identity": 0.32,
+       "D_best": 0.185,
+       "nn_a": 0.282,
+       "nn_b": 0.241
+      },
+      {
+       "a": "\u0e8a U+0E8A",
+       "b": "\u0e9b U+0E9B",
+       "transform": "mirror+rot185",
+       "words": "mirrored, then rotated 185 deg ccw",
+       "ratio": 0.636,
+       "D_identity": 0.389,
+       "D_best": 0.248,
+       "nn_a": 0.276,
+       "nn_b": 0.306
+      },
+      {
+       "a": "\u0e8c U+0E8C",
+       "b": "\u0e8e U+0E8E",
+       "transform": "mirror+rot90",
+       "words": "mirrored, then rotated 90 deg ccw",
+       "ratio": 0.387,
+       "D_identity": 0.484,
+       "D_best": 0.187,
+       "nn_a": 0.302,
+       "nn_b": 0.495
+      },
+      {
+       "a": "\u0e8e U+0E8E",
+       "b": "\u0e98 U+0E98",
+       "transform": "mirror+rot270",
+       "words": "mirrored, then rotated 270 deg ccw",
+       "ratio": 0.617,
+       "D_identity": 0.495,
+       "D_best": 0.305,
+       "nn_a": 0.484,
+       "nn_b": 0.362
+      },
+      {
+       "a": "\u0e96 U+0E96",
+       "b": "\u0ea2 U+0EA2",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.494,
+       "D_identity": 0.205,
+       "D_best": 0.101,
+       "nn_a": 0.168,
+       "nn_b": 0.301
+      },
+      {
+       "a": "\u0ea0 U+0EA0",
+       "b": "\u0ea9 U+0EA9",
+       "transform": "mirror+rot90",
+       "words": "mirrored, then rotated 90 deg ccw",
+       "ratio": 0.609,
+       "D_identity": 0.448,
+       "D_best": 0.273,
+       "nn_a": 0.305,
+       "nn_b": 0.323
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.1,
+     "sd": 0.30000000000000004,
+     "seeds": 10
+    }
+   },
+   "khmer": {
+    "n_letters": 35,
+    "flagged_small": false,
+    "mean_twins": 5.233333333333333,
+    "sd": 2.2163533613172386,
+    "full": {
+     "n_pairs": 595,
+     "n_twins": 6,
+     "abs_thr": 0.46715644001960754,
+     "search_inflation_median_ratio": 0.8180524468647816,
+     "twins": [
+      {
+       "a": "\u1780 U+1780",
+       "b": "\u1797 U+1797",
+       "transform": "mirror+rot5",
+       "words": "mirrored, then rotated 5 deg ccw",
+       "ratio": 0.67,
+       "D_identity": 0.235,
+       "D_best": 0.158,
+       "nn_a": 0.202,
+       "nn_b": 0.238
+      },
+      {
+       "a": "\u1783 U+1783",
+       "b": "\u1799 U+1799",
+       "transform": "mirror+rot355",
+       "words": "mirrored, then rotated 355 deg ccw",
+       "ratio": 0.572,
+       "D_identity": 0.277,
+       "D_best": 0.158,
+       "nn_a": 0.565,
+       "nn_b": 0.621
+      },
+      {
+       "a": "\u1787 U+1787",
+       "b": "\u17a0 U+17A0",
+       "transform": "rot90",
+       "words": "rotated 90 deg ccw",
+       "ratio": 0.343,
+       "D_identity": 0.51,
+       "D_best": 0.175,
+       "nn_a": 0.263,
+       "nn_b": 0.424
+      },
+      {
+       "a": "\u178c U+178C",
+       "b": "\u1793 U+1793",
+       "transform": "mirror+rot5",
+       "words": "mirrored, then rotated 5 deg ccw",
+       "ratio": 0.641,
+       "D_identity": 0.238,
+       "D_best": 0.153,
+       "nn_a": 0.235,
+       "nn_b": 0.337
+      },
+      {
+       "a": "\u178d U+178D",
+       "b": "\u1790 U+1790",
+       "transform": "mirror+rot105",
+       "words": "mirrored, then rotated 105 deg ccw",
+       "ratio": 0.507,
+       "D_identity": 0.729,
+       "D_best": 0.37,
+       "nn_a": 0.385,
+       "nn_b": 0.38
+      },
+      {
+       "a": "\u178d U+178D",
+       "b": "\u1798 U+1798",
+       "transform": "rot90",
+       "words": "rotated 90 deg ccw",
+       "ratio": 0.613,
+       "D_identity": 0.481,
+       "D_best": 0.295,
+       "nn_a": 0.385,
+       "nn_b": 0.297
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.2,
+     "sd": 0.4000000000000001,
+     "seeds": 10
+    }
+   },
+   "tibetan": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 5.8,
+    "sd": 1.5790292376436015,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 8,
+     "abs_thr": 0.4826990067958832,
+     "search_inflation_median_ratio": 0.8051746308840189,
+     "twins": [
+      {
+       "a": "\u0f49 U+0F49",
+       "b": "\u0f4a U+0F4A",
+       "transform": "mirror+rot5",
+       "words": "mirrored, then rotated 5 deg ccw",
+       "ratio": 0.579,
+       "D_identity": 0.345,
+       "D_best": 0.2,
+       "nn_a": 0.275,
+       "nn_b": 0.247
+      },
+      {
+       "a": "\u0f4a U+0F4A",
+       "b": "\u0f4f U+0F4F",
+       "transform": "mirror+rot10",
+       "words": "mirrored, then rotated 10 deg ccw",
+       "ratio": 0.588,
+       "D_identity": 0.247,
+       "D_best": 0.145,
+       "nn_a": 0.328,
+       "nn_b": 0.311
+      },
+      {
+       "a": "\u0f4a U+0F4A",
+       "b": "\u0f51 U+0F51",
+       "transform": "mirror+rot20",
+       "words": "mirrored, then rotated 20 deg ccw",
+       "ratio": 0.55,
+       "D_identity": 0.393,
+       "D_best": 0.216,
+       "nn_a": 0.247,
+       "nn_b": 0.222
+      },
+      {
+       "a": "\u0f4c U+0F4C",
+       "b": "\u0f51 U+0F51",
+       "transform": "mirror+rot5",
+       "words": "mirrored, then rotated 5 deg ccw",
+       "ratio": 0.304,
+       "D_identity": 0.476,
+       "D_best": 0.144,
+       "nn_a": 0.328,
+       "nn_b": 0.222
+      },
+      {
+       "a": "\u0f4e U+0F4E",
+       "b": "\u0f53 U+0F53",
+       "transform": "mirror+rot355",
+       "words": "mirrored, then rotated 355 deg ccw",
+       "ratio": 0.303,
+       "D_identity": 0.276,
+       "D_best": 0.084,
+       "nn_a": 0.275,
+       "nn_b": 0.258
+      },
+      {
+       "a": "\u0f54 U+0F54",
+       "b": "\u0f5f U+0F5F",
+       "transform": "rot125",
+       "words": "rotated 125 deg ccw",
+       "ratio": 0.678,
+       "D_identity": 0.517,
+       "D_best": 0.35,
+       "nn_a": 0.459,
+       "nn_b": 0.43
+      },
+      {
+       "a": "\u0f55 U+0F55",
+       "b": "\u0f58 U+0F58",
+       "transform": "mirror+rot330",
+       "words": "mirrored, then rotated 330 deg ccw",
+       "ratio": 0.516,
+       "D_identity": 0.508,
+       "D_best": 0.262,
+       "nn_a": 0.347,
+       "nn_b": 0.412
+      },
+      {
+       "a": "\u0f5f U+0F5F",
+       "b": "\u0f61 U+0F61",
+       "transform": "rot80",
+       "words": "rotated 80 deg ccw",
+       "ratio": 0.515,
+       "D_identity": 0.465,
+       "D_best": 0.24,
+       "nn_a": 0.43,
+       "nn_b": 0.347
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.1,
+     "sd": 0.30000000000000004,
+     "seeds": 10
+    }
+   },
+   "myanmar": {
+    "n_letters": 34,
+    "flagged_small": false,
+    "mean_twins": 8.9,
+    "sd": 2.0223748416156684,
+    "full": {
+     "n_pairs": 561,
+     "n_twins": 12,
+     "abs_thr": 0.4527401328086853,
+     "search_inflation_median_ratio": 0.7914109229637629,
+     "twins": [
+      {
+       "a": "\u1000 U+1000",
+       "b": "\u101a U+101A",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.609,
+       "D_identity": 0.152,
+       "D_best": 0.092,
+       "nn_a": 0.316,
+       "nn_b": 0.274
+      },
+      {
+       "a": "\u1001 U+1001",
+       "b": "\u1007 U+1007",
+       "transform": "rot190",
+       "words": "rotated 190 deg ccw",
+       "ratio": 0.479,
+       "D_identity": 0.438,
+       "D_best": 0.21,
+       "nn_a": 0.219,
+       "nn_b": 0.414
+      },
+      {
+       "a": "\u1001 U+1001",
+       "b": "\u1016 U+1016",
+       "transform": "mirror+rot85",
+       "words": "mirrored, then rotated 85 deg ccw",
+       "ratio": 0.613,
+       "D_identity": 0.219,
+       "D_best": 0.134,
+       "nn_a": 0.398,
+       "nn_b": 0.359
+      },
+      {
+       "a": "\u1002 U+1002",
+       "b": "\u1004 U+1004",
+       "transform": "mirror+rot85",
+       "words": "mirrored, then rotated 85 deg ccw",
+       "ratio": 0.414,
+       "D_identity": 0.253,
+       "D_best": 0.105,
+       "nn_a": 0.147,
+       "nn_b": 0.259
+      },
+      {
+       "a": "\u1002 U+1002",
+       "b": "\u1015 U+1015",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.032,
+       "D_identity": 0.147,
+       "D_best": 0.005,
+       "nn_a": 0.253,
+       "nn_b": 0.244
+      },
+      {
+       "a": "\u1004 U+1004",
+       "b": "\u100e U+100E",
+       "transform": "rot85",
+       "words": "rotated 85 deg ccw",
+       "ratio": 0.569,
+       "D_identity": 0.259,
+       "D_best": 0.147,
+       "nn_a": 0.253,
+       "nn_b": 0.244
+      },
+      {
+       "a": "\u1004 U+1004",
+       "b": "\u1012 U+1012",
+       "transform": "mirror+rot350",
+       "words": "mirrored, then rotated 350 deg ccw",
+       "ratio": 0.637,
+       "D_identity": 0.374,
+       "D_best": 0.238,
+       "nn_a": 0.253,
+       "nn_b": 0.355
+      },
+      {
+       "a": "\u1004 U+1004",
+       "b": "\u1015 U+1015",
+       "transform": "mirror+rot265",
+       "words": "mirrored, then rotated 265 deg ccw",
+       "ratio": 0.272,
+       "D_identity": 0.273,
+       "D_best": 0.074,
+       "nn_a": 0.253,
+       "nn_b": 0.147
+      },
+      {
+       "a": "\u1005 U+1005",
+       "b": "\u1013 U+1013",
+       "transform": "mirror+rot290",
+       "words": "mirrored, then rotated 290 deg ccw",
+       "ratio": 0.383,
+       "D_identity": 0.267,
+       "D_best": 0.102,
+       "nn_a": 0.453,
+       "nn_b": 0.364
+      },
+      {
+       "a": "\u1006 U+1006",
+       "b": "\u1008 U+1008",
+       "transform": "rot115",
+       "words": "rotated 115 deg ccw",
+       "ratio": 0.387,
+       "D_identity": 0.623,
+       "D_best": 0.241,
+       "nn_a": 0.29,
+       "nn_b": 0.528
+      },
+      {
+       "a": "\u100c U+100C",
+       "b": "\u100d U+100D",
+       "transform": "rot190",
+       "words": "rotated 190 deg ccw",
+       "ratio": 0.595,
+       "D_identity": 0.407,
+       "D_best": 0.242,
+       "nn_a": 0.328,
+       "nn_b": 0.454
+      },
+      {
+       "a": "\u1014 U+1014",
+       "b": "\u101b U+101B",
+       "transform": "mirror+rot30",
+       "words": "mirrored, then rotated 30 deg ccw",
+       "ratio": 0.549,
+       "D_identity": 0.461,
+       "D_best": 0.253,
+       "nn_a": 0.612,
+       "nn_b": 0.452
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.8,
+     "sd": 0.6,
+     "seeds": 10
+    }
+   },
+   "ethiopic": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 6.633333333333334,
+    "sd": 1.9405039437103846,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 10,
+     "abs_thr": 0.47746726870536804,
+     "search_inflation_median_ratio": 0.7799491049427532,
+     "twins": [
+      {
+       "a": "\u1200 U+1200",
+       "b": "\u1205 U+1205",
+       "transform": "rot25",
+       "words": "rotated 25 deg ccw",
+       "ratio": 0.666,
+       "D_identity": 0.39,
+       "D_best": 0.26,
+       "nn_a": 0.487,
+       "nn_b": 0.478
+      },
+      {
+       "a": "\u1201 U+1201",
+       "b": "\u1223 U+1223",
+       "transform": "rot155",
+       "words": "rotated 155 deg ccw",
+       "ratio": 0.654,
+       "D_identity": 0.582,
+       "D_best": 0.381,
+       "nn_a": 0.435,
+       "nn_b": 0.396
+      },
+      {
+       "a": "\u1202 U+1202",
+       "b": "\u120f U+120F",
+       "transform": "rot190",
+       "words": "rotated 190 deg ccw",
+       "ratio": 0.554,
+       "D_identity": 0.486,
+       "D_best": 0.269,
+       "nn_a": 0.552,
+       "nn_b": 0.519
+      },
+      {
+       "a": "\u1204 U+1204",
+       "b": "\u1206 U+1206",
+       "transform": "rot145",
+       "words": "rotated 145 deg ccw",
+       "ratio": 0.651,
+       "D_identity": 0.653,
+       "D_best": 0.425,
+       "nn_a": 0.43,
+       "nn_b": 0.572
+      },
+      {
+       "a": "\u1206 U+1206",
+       "b": "\u120c U+120C",
+       "transform": "mirror+rot185",
+       "words": "mirrored, then rotated 185 deg ccw",
+       "ratio": 0.45,
+       "D_identity": 0.617,
+       "D_best": 0.278,
+       "nn_a": 0.572,
+       "nn_b": 0.328
+      },
+      {
+       "a": "\u1207 U+1207",
+       "b": "\u1214 U+1214",
+       "transform": "mirror+rot185",
+       "words": "mirrored, then rotated 185 deg ccw",
+       "ratio": 0.55,
+       "D_identity": 0.452,
+       "D_best": 0.249,
+       "nn_a": 0.299,
+       "nn_b": 0.367
+      },
+      {
+       "a": "\u1213 U+1213",
+       "b": "\u1216 U+1216",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.131,
+       "D_identity": 0.036,
+       "D_best": 0.005,
+       "nn_a": 0.221,
+       "nn_b": 0.194
+      },
+      {
+       "a": "\u1214 U+1214",
+       "b": "\u1223 U+1223",
+       "transform": "mirror+rot90",
+       "words": "mirrored, then rotated 90 deg ccw",
+       "ratio": 0.684,
+       "D_identity": 0.53,
+       "D_best": 0.362,
+       "nn_a": 0.367,
+       "nn_b": 0.396
+      },
+      {
+       "a": "\u1219 U+1219",
+       "b": "\u121a U+121A",
+       "transform": "mirror+rot345",
+       "words": "mirrored, then rotated 345 deg ccw",
+       "ratio": 0.651,
+       "D_identity": 0.612,
+       "D_best": 0.398,
+       "nn_a": 0.545,
+       "nn_b": 0.527
+      },
+      {
+       "a": "\u1219 U+1219",
+       "b": "\u121f U+121F",
+       "transform": "rot300",
+       "words": "rotated 300 deg ccw",
+       "ratio": 0.414,
+       "D_identity": 0.707,
+       "D_best": 0.293,
+       "nn_a": 0.545,
+       "nn_b": 0.368
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.6,
+     "sd": 0.66332495807108,
+     "seeds": 10
+    }
+   },
+   "georgian": {
+    "n_letters": 33,
+    "flagged_small": false,
+    "mean_twins": 3.7666666666666666,
+    "sd": 0.8439325934114775,
+    "full": {
+     "n_pairs": 528,
+     "n_twins": 5,
+     "abs_thr": 0.40177565813064575,
+     "search_inflation_median_ratio": 0.8309657913889241,
+     "twins": [
+      {
+       "a": "\u10d0 U+10D0",
+       "b": "\u10d8 U+10D8",
+       "transform": "rot160",
+       "words": "rotated 160 deg ccw",
+       "ratio": 0.643,
+       "D_identity": 0.543,
+       "D_best": 0.349,
+       "nn_a": 0.355,
+       "nn_b": 0.433
+      },
+      {
+       "a": "\u10d2 U+10D2",
+       "b": "\u10d6 U+10D6",
+       "transform": "mirror+rot15",
+       "words": "mirrored, then rotated 15 deg ccw",
+       "ratio": 0.61,
+       "D_identity": 0.372,
+       "D_best": 0.227,
+       "nn_a": 0.275,
+       "nn_b": 0.442
+      },
+      {
+       "a": "\u10da U+10DA",
+       "b": "\u10e0 U+10E0",
+       "transform": "rot300",
+       "words": "rotated 300 deg ccw",
+       "ratio": 0.608,
+       "D_identity": 0.459,
+       "D_best": 0.279,
+       "nn_a": 0.493,
+       "nn_b": 0.441
+      },
+      {
+       "a": "\u10e8 U+10E8",
+       "b": "\u10ec U+10EC",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.105,
+       "D_identity": 0.137,
+       "D_best": 0.014,
+       "nn_a": 0.219,
+       "nn_b": 0.222
+      },
+      {
+       "a": "\u10eb U+10EB",
+       "b": "\u10ee U+10EE",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.0,
+       "D_identity": 0.08,
+       "D_best": 0.0,
+       "nn_a": 0.178,
+       "nn_b": 0.211
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "seeds": 10
+    }
+   },
+   "armenian": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 9.366666666666667,
+    "sd": 1.7603661235347856,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 13,
+     "abs_thr": 0.46757715940475464,
+     "search_inflation_median_ratio": 0.8343704507801362,
+     "twins": [
+      {
+       "a": "\u0531 U+0531",
+       "b": "\u054a U+054A",
+       "transform": "rot185",
+       "words": "rotated 185 deg ccw",
+       "ratio": 0.684,
+       "D_identity": 0.484,
+       "D_best": 0.331,
+       "nn_a": 0.36,
+       "nn_b": 0.384
+      },
+      {
+       "a": "\u0532 U+0532",
+       "b": "\u0535 U+0535",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.574,
+       "D_identity": 0.266,
+       "D_best": 0.153,
+       "nn_a": 0.271,
+       "nn_b": 0.257
+      },
+      {
+       "a": "\u0533 U+0533",
+       "b": "\u0554 U+0554",
+       "transform": "rot315",
+       "words": "rotated 315 deg ccw",
+       "ratio": 0.608,
+       "D_identity": 0.692,
+       "D_best": 0.421,
+       "nn_a": 0.436,
+       "nn_b": 0.48
+      },
+      {
+       "a": "\u0534 U+0534",
+       "b": "\u0540 U+0540",
+       "transform": "mirror+rot40",
+       "words": "mirrored, then rotated 40 deg ccw",
+       "ratio": 0.359,
+       "D_identity": 0.644,
+       "D_best": 0.231,
+       "nn_a": 0.315,
+       "nn_b": 0.372
+      },
+      {
+       "a": "\u0537 U+0537",
+       "b": "\u053f U+053F",
+       "transform": "mirror+rot240",
+       "words": "mirrored, then rotated 240 deg ccw",
+       "ratio": 0.561,
+       "D_identity": 0.559,
+       "D_best": 0.314,
+       "nn_a": 0.461,
+       "nn_b": 0.354
+      },
+      {
+       "a": "\u053b U+053B",
+       "b": "\u054e U+054E",
+       "transform": "mirror+rot240",
+       "words": "mirrored, then rotated 240 deg ccw",
+       "ratio": 0.542,
+       "D_identity": 0.642,
+       "D_best": 0.348,
+       "nn_a": 0.364,
+       "nn_b": 0.467
+      },
+      {
+       "a": "\u053d U+053D",
+       "b": "\u054a U+054A",
+       "transform": "rot170",
+       "words": "rotated 170 deg ccw",
+       "ratio": 0.671,
+       "D_identity": 0.384,
+       "D_best": 0.257,
+       "nn_a": 0.377,
+       "nn_b": 0.464
+      },
+      {
+       "a": "\u053e U+053E",
+       "b": "\u0551 U+0551",
+       "transform": "mirror+rot190",
+       "words": "mirrored, then rotated 190 deg ccw",
+       "ratio": 0.659,
+       "D_identity": 0.308,
+       "D_best": 0.203,
+       "nn_a": 0.326,
+       "nn_b": 0.228
+      },
+      {
+       "a": "\u0540 U+0540",
+       "b": "\u0550 U+0550",
+       "transform": "mirror+rot160",
+       "words": "mirrored, then rotated 160 deg ccw",
+       "ratio": 0.546,
+       "D_identity": 0.372,
+       "D_best": 0.203,
+       "nn_a": 0.451,
+       "nn_b": 0.243
+      },
+      {
+       "a": "\u0542 U+0542",
+       "b": "\u0546 U+0546",
+       "transform": "rot165",
+       "words": "rotated 165 deg ccw",
+       "ratio": 0.489,
+       "D_identity": 0.571,
+       "D_best": 0.279,
+       "nn_a": 0.315,
+       "nn_b": 0.354
+      },
+      {
+       "a": "\u0547 U+0547",
+       "b": "\u0549 U+0549",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.454,
+       "D_identity": 0.212,
+       "D_best": 0.096,
+       "nn_a": 0.304,
+       "nn_b": 0.352
+      },
+      {
+       "a": "\u0548 U+0548",
+       "b": "\u054d U+054D",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.013,
+       "D_identity": 0.129,
+       "D_best": 0.002,
+       "nn_a": 0.286,
+       "nn_b": 0.314
+      },
+      {
+       "a": "\u054e U+054E",
+       "b": "\u0552 U+0552",
+       "transform": "mirror+rot235",
+       "words": "mirrored, then rotated 235 deg ccw",
+       "ratio": 0.451,
+       "D_identity": 0.61,
+       "D_best": 0.275,
+       "nn_a": 0.467,
+       "nn_b": 0.398
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.5,
+     "sd": 0.6708203932499369,
+     "seeds": 10
+    }
+   },
+   "hebrew": {
+    "n_letters": 27,
+    "flagged_small": false,
+    "mean_twins": 1.0,
+    "sd": 0.0,
+    "full": {
+     "n_pairs": 351,
+     "n_twins": 1,
+     "abs_thr": 0.4550044536590576,
+     "search_inflation_median_ratio": 0.8391275107896099,
+     "twins": [
+      {
+       "a": "\u05d6 U+05D6",
+       "b": "\u05d9 U+05D9",
+       "transform": "mirror+rot20",
+       "words": "mirrored, then rotated 20 deg ccw",
+       "ratio": 0.567,
+       "D_identity": 0.53,
+       "D_best": 0.3,
+       "nn_a": 0.395,
+       "nn_b": 0.413
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.1,
+     "sd": 0.30000000000000004,
+     "seeds": 10
+    }
+   },
+   "arabic": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 6.7,
+    "sd": 1.7916472867168918,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 7,
+     "abs_thr": 0.6856470108032227,
+     "search_inflation_median_ratio": 0.7714239502135176,
+     "twins": [
+      {
+       "a": "\u0627 U+0627",
+       "b": "\u0640 U+0640",
+       "transform": "mirror+rot85",
+       "words": "mirrored, then rotated 85 deg ccw",
+       "ratio": 0.236,
+       "D_identity": 1.567,
+       "D_best": 0.37,
+       "nn_a": 0.989,
+       "nn_b": 1.12
+      },
+      {
+       "a": "\u0628 U+0628",
+       "b": "\u063a U+063A",
+       "transform": "rot285",
+       "words": "rotated 285 deg ccw",
+       "ratio": 0.363,
+       "D_identity": 0.933,
+       "D_best": 0.339,
+       "nn_a": 0.596,
+       "nn_b": 0.346
+      },
+      {
+       "a": "\u062a U+062A",
+       "b": "\u063c U+063C",
+       "transform": "rot50",
+       "words": "rotated 50 deg ccw",
+       "ratio": 0.394,
+       "D_identity": 0.779,
+       "D_best": 0.307,
+       "nn_a": 0.447,
+       "nn_b": 0.448
+      },
+      {
+       "a": "\u0633 U+0633",
+       "b": "\u0645 U+0645",
+       "transform": "mirror+rot270",
+       "words": "mirrored, then rotated 270 deg ccw",
+       "ratio": 0.363,
+       "D_identity": 0.83,
+       "D_best": 0.301,
+       "nn_a": 0.408,
+       "nn_b": 0.45
+      },
+      {
+       "a": "\u0635 U+0635",
+       "b": "\u0645 U+0645",
+       "transform": "rot245",
+       "words": "rotated 245 deg ccw",
+       "ratio": 0.424,
+       "D_identity": 0.92,
+       "D_best": 0.39,
+       "nn_a": 0.408,
+       "nn_b": 0.45
+      },
+      {
+       "a": "\u063c U+063C",
+       "b": "\u064a U+064A",
+       "transform": "mirror+rot160",
+       "words": "mirrored, then rotated 160 deg ccw",
+       "ratio": 0.59,
+       "D_identity": 0.716,
+       "D_best": 0.423,
+       "nn_a": 0.448,
+       "nn_b": 0.528
+      },
+      {
+       "a": "\u0644 U+0644",
+       "b": "\u0645 U+0645",
+       "transform": "rot190",
+       "words": "rotated 190 deg ccw",
+       "ratio": 0.476,
+       "D_identity": 0.489,
+       "D_best": 0.233,
+       "nn_a": 0.532,
+       "nn_b": 0.45
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.5,
+     "sd": 0.6708203932499369,
+     "seeds": 10
+    }
+   },
+   "syriac": {
+    "n_letters": 28,
+    "flagged_small": false,
+    "mean_twins": 11.7,
+    "sd": 1.5524174696260025,
+    "full": {
+     "n_pairs": 378,
+     "n_twins": 12,
+     "abs_thr": 0.6133054494857788,
+     "search_inflation_median_ratio": 0.7847947957359473,
+     "twins": [
+      {
+       "a": "\u0710 U+0710",
+       "b": "\u0712 U+0712",
+       "transform": "mirror+rot200",
+       "words": "mirrored, then rotated 200 deg ccw",
+       "ratio": 0.553,
+       "D_identity": 0.601,
+       "D_best": 0.332,
+       "nn_a": 0.388,
+       "nn_b": 0.342
+      },
+      {
+       "a": "\u0710 U+0710",
+       "b": "\u071b U+071B",
+       "transform": "mirror+rot320",
+       "words": "mirrored, then rotated 320 deg ccw",
+       "ratio": 0.437,
+       "D_identity": 0.767,
+       "D_best": 0.335,
+       "nn_a": 0.388,
+       "nn_b": 0.337
+      },
+      {
+       "a": "\u0710 U+0710",
+       "b": "\u0725 U+0725",
+       "transform": "rot160",
+       "words": "rotated 160 deg ccw",
+       "ratio": 0.465,
+       "D_identity": 0.659,
+       "D_best": 0.306,
+       "nn_a": 0.388,
+       "nn_b": 0.342
+      },
+      {
+       "a": "\u0712 U+0712",
+       "b": "\u071f U+071F",
+       "transform": "rot120",
+       "words": "rotated 120 deg ccw",
+       "ratio": 0.354,
+       "D_identity": 0.726,
+       "D_best": 0.257,
+       "nn_a": 0.342,
+       "nn_b": 0.464
+      },
+      {
+       "a": "\u0712 U+0712",
+       "b": "\u0728 U+0728",
+       "transform": "rot25",
+       "words": "rotated 25 deg ccw",
+       "ratio": 0.643,
+       "D_identity": 0.484,
+       "D_best": 0.311,
+       "nn_a": 0.342,
+       "nn_b": 0.339
+      },
+      {
+       "a": "\u0714 U+0714",
+       "b": "\u072a U+072A",
+       "transform": "rot330",
+       "words": "rotated 330 deg ccw",
+       "ratio": 0.487,
+       "D_identity": 0.613,
+       "D_best": 0.299,
+       "nn_a": 0.513,
+       "nn_b": 0.631
+      },
+      {
+       "a": "\u071a U+071A",
+       "b": "\u0720 U+0720",
+       "transform": "mirror+rot105",
+       "words": "mirrored, then rotated 105 deg ccw",
+       "ratio": 0.509,
+       "D_identity": 0.882,
+       "D_best": 0.449,
+       "nn_a": 0.466,
+       "nn_b": 0.633
+      },
+      {
+       "a": "\u071f U+071F",
+       "b": "\u0720 U+0720",
+       "transform": "mirror+rot260",
+       "words": "mirrored, then rotated 260 deg ccw",
+       "ratio": 0.409,
+       "D_identity": 1.071,
+       "D_best": 0.438,
+       "nn_a": 0.464,
+       "nn_b": 0.633
+      },
+      {
+       "a": "\u0721 U+0721",
+       "b": "\u072c U+072C",
+       "transform": "mirror+rot80",
+       "words": "mirrored, then rotated 80 deg ccw",
+       "ratio": 0.59,
+       "D_identity": 0.611,
+       "D_best": 0.36,
+       "nn_a": 0.436,
+       "nn_b": 0.419
+      },
+      {
+       "a": "\u0723 U+0723",
+       "b": "\u0724 U+0724",
+       "transform": "mirror+rot165",
+       "words": "mirrored, then rotated 165 deg ccw",
+       "ratio": 0.616,
+       "D_identity": 0.66,
+       "D_best": 0.407,
+       "nn_a": 0.688,
+       "nn_b": 0.674
+      },
+      {
+       "a": "\u0726 U+0726",
+       "b": "\u072c U+072C",
+       "transform": "rot255",
+       "words": "rotated 255 deg ccw",
+       "ratio": 0.454,
+       "D_identity": 0.509,
+       "D_best": 0.231,
+       "nn_a": 0.339,
+       "nn_b": 0.419
+      },
+      {
+       "a": "\u0728 U+0728",
+       "b": "\u072c U+072C",
+       "transform": "rot275",
+       "words": "rotated 275 deg ccw",
+       "ratio": 0.583,
+       "D_identity": 0.581,
+       "D_best": 0.339,
+       "nn_a": 0.339,
+       "nn_b": 0.419
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.4,
+     "sd": 0.4898979485566356,
+     "seeds": 10
+    }
+   },
+   "gothic": {
+    "n_letters": 27,
+    "flagged_small": false,
+    "mean_twins": 5.0,
+    "sd": 0.0,
+    "full": {
+     "n_pairs": 351,
+     "n_twins": 5,
+     "abs_thr": 0.49799883365631104,
+     "search_inflation_median_ratio": 0.8126670566713161,
+     "twins": [
+      {
+       "a": "\ud800\udf30 U+10330",
+       "b": "\ud800\udf33 U+10333",
+       "transform": "rot210",
+       "words": "rotated 210 deg ccw",
+       "ratio": 0.589,
+       "D_identity": 0.673,
+       "D_best": 0.397,
+       "nn_a": 0.428,
+       "nn_b": 0.518
+      },
+      {
+       "a": "\ud800\udf30 U+10330",
+       "b": "\ud800\udf3b U+1033B",
+       "transform": "mirror+rot25",
+       "words": "mirrored, then rotated 25 deg ccw",
+       "ratio": 0.665,
+       "D_identity": 0.501,
+       "D_best": 0.333,
+       "nn_a": 0.428,
+       "nn_b": 0.343
+      },
+      {
+       "a": "\ud800\udf35 U+10335",
+       "b": "\ud800\udf3f U+1033F",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.176,
+       "D_identity": 0.142,
+       "D_best": 0.025,
+       "nn_a": 0.223,
+       "nn_b": 0.108
+      },
+      {
+       "a": "\ud800\udf37 U+10337",
+       "b": "\ud800\udf41 U+10341",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.631,
+       "D_identity": 0.206,
+       "D_best": 0.13,
+       "nn_a": 0.343,
+       "nn_b": 0.412
+      },
+      {
+       "a": "\ud800\udf38 U+10338",
+       "b": "\ud800\udf47 U+10347",
+       "transform": "rot45",
+       "words": "rotated 45 deg ccw",
+       "ratio": 0.642,
+       "D_identity": 0.569,
+       "D_best": 0.365,
+       "nn_a": 0.445,
+       "nn_b": 0.5
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.1,
+     "sd": 0.30000000000000004,
+     "seeds": 10
+    }
+   },
+   "glagolitic": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 8.366666666666667,
+    "sd": 1.6428295373802142,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 13,
+     "abs_thr": 0.57118159532547,
+     "search_inflation_median_ratio": 0.7987501181626666,
+     "twins": [
+      {
+       "a": "\u2c02 U+2C02",
+       "b": "\u2c15 U+2C15",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.0,
+       "D_identity": 0.011,
+       "D_best": 0.0,
+       "nn_a": 0.221,
+       "nn_b": 0.215
+      },
+      {
+       "a": "\u2c03 U+2C03",
+       "b": "\u2c20 U+2C20",
+       "transform": "rot90",
+       "words": "rotated 90 deg ccw",
+       "ratio": 0.653,
+       "D_identity": 0.508,
+       "D_best": 0.332,
+       "nn_a": 0.334,
+       "nn_b": 0.456
+      },
+      {
+       "a": "\u2c09 U+2C09",
+       "b": "\u2c1d U+2C1D",
+       "transform": "mirror+rot195",
+       "words": "mirrored, then rotated 195 deg ccw",
+       "ratio": 0.697,
+       "D_identity": 0.568,
+       "D_best": 0.396,
+       "nn_a": 0.536,
+       "nn_b": 0.486
+      },
+      {
+       "a": "\u2c09 U+2C09",
+       "b": "\u2c21 U+2C21",
+       "transform": "rot310",
+       "words": "rotated 310 deg ccw",
+       "ratio": 0.66,
+       "D_identity": 0.68,
+       "D_best": 0.448,
+       "nn_a": 0.536,
+       "nn_b": 0.485
+      },
+      {
+       "a": "\u2c0a U+2C0A",
+       "b": "\u2c16 U+2C16",
+       "transform": "mirror+rot105",
+       "words": "mirrored, then rotated 105 deg ccw",
+       "ratio": 0.648,
+       "D_identity": 0.642,
+       "D_best": 0.416,
+       "nn_a": 0.491,
+       "nn_b": 0.442
+      },
+      {
+       "a": "\u2c0e U+2C0E",
+       "b": "\u2c1f U+2C1F",
+       "transform": "rot90",
+       "words": "rotated 90 deg ccw",
+       "ratio": 0.563,
+       "D_identity": 0.386,
+       "D_best": 0.217,
+       "nn_a": 0.287,
+       "nn_b": 0.221
+      },
+      {
+       "a": "\u2c0f U+2C0F",
+       "b": "\u2c1e U+2C1E",
+       "transform": "rot185",
+       "words": "rotated 185 deg ccw",
+       "ratio": 0.677,
+       "D_identity": 0.332,
+       "D_best": 0.225,
+       "nn_a": 0.372,
+       "nn_b": 0.426
+      },
+      {
+       "a": "\u2c10 U+2C10",
+       "b": "\u2c13 U+2C13",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.144,
+       "D_identity": 0.224,
+       "D_best": 0.032,
+       "nn_a": 0.605,
+       "nn_b": 0.616
+      },
+      {
+       "a": "\u2c12 U+2C12",
+       "b": "\u2c18 U+2C18",
+       "transform": "mirror+rot15",
+       "words": "mirrored, then rotated 15 deg ccw",
+       "ratio": 0.683,
+       "D_identity": 0.575,
+       "D_best": 0.393,
+       "nn_a": 0.398,
+       "nn_b": 0.435
+      },
+      {
+       "a": "\u2c14 U+2C14",
+       "b": "\u2c23 U+2C23",
+       "transform": "rot115",
+       "words": "rotated 115 deg ccw",
+       "ratio": 0.681,
+       "D_identity": 0.485,
+       "D_best": 0.33,
+       "nn_a": 0.588,
+       "nn_b": 0.502
+      },
+      {
+       "a": "\u2c17 U+2C17",
+       "b": "\u2c22 U+2C22",
+       "transform": "rot65",
+       "words": "rotated 65 deg ccw",
+       "ratio": 0.54,
+       "D_identity": 0.842,
+       "D_best": 0.454,
+       "nn_a": 0.53,
+       "nn_b": 0.828
+      },
+      {
+       "a": "\u2c1a U+2C1A",
+       "b": "\u2c1c U+2C1C",
+       "transform": "mirror+rot175",
+       "words": "mirrored, then rotated 175 deg ccw",
+       "ratio": 0.586,
+       "D_identity": 0.571,
+       "D_best": 0.335,
+       "nn_a": 0.417,
+       "nn_b": 0.398
+      },
+      {
+       "a": "\u2c1d U+2C1D",
+       "b": "\u2c21 U+2C21",
+       "transform": "mirror+rot60",
+       "words": "mirrored, then rotated 60 deg ccw",
+       "ratio": 0.447,
+       "D_identity": 0.94,
+       "D_best": 0.42,
+       "nn_a": 0.486,
+       "nn_b": 0.485
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.1,
+     "sd": 0.30000000000000004,
+     "seeds": 10
+    }
+   },
+   "coptic": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 4.233333333333333,
+    "sd": 1.3337499349161706,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 7,
+     "abs_thr": 0.515765905380249,
+     "search_inflation_median_ratio": 0.8386864952749824,
+     "twins": [
+      {
+       "a": "\u2c80 U+2C80",
+       "b": "\u2ca2 U+2CA2",
+       "transform": "rot150",
+       "words": "rotated 150 deg ccw",
+       "ratio": 0.576,
+       "D_identity": 0.423,
+       "D_best": 0.243,
+       "nn_a": 0.3,
+       "nn_b": 0.315
+      },
+      {
+       "a": "\u2c80 U+2C80",
+       "b": "\u2ca3 U+2CA3",
+       "transform": "rot155",
+       "words": "rotated 155 deg ccw",
+       "ratio": 0.453,
+       "D_identity": 0.611,
+       "D_best": 0.277,
+       "nn_a": 0.3,
+       "nn_b": 0.315
+      },
+      {
+       "a": "\u2c8a U+2C8A",
+       "b": "\u2c8c U+2C8C",
+       "transform": "mirror+rot175",
+       "words": "mirrored, then rotated 175 deg ccw",
+       "ratio": 0.541,
+       "D_identity": 0.494,
+       "D_best": 0.267,
+       "nn_a": 0.311,
+       "nn_b": 0.334
+      },
+      {
+       "a": "\u2c8a U+2C8A",
+       "b": "\u2c8d U+2C8D",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.69,
+       "D_identity": 0.311,
+       "D_best": 0.215,
+       "nn_a": 0.316,
+       "nn_b": 0.329
+      },
+      {
+       "a": "\u2c90 U+2C90",
+       "b": "\u2c91 U+2C91",
+       "transform": "mirror+rot175",
+       "words": "mirrored, then rotated 175 deg ccw",
+       "ratio": 0.281,
+       "D_identity": 0.418,
+       "D_best": 0.117,
+       "nn_a": 0.174,
+       "nn_b": 0.46
+      },
+      {
+       "a": "\u2c91 U+2C91",
+       "b": "\u2c9f U+2C9F",
+       "transform": "rot200",
+       "words": "rotated 200 deg ccw",
+       "ratio": 0.474,
+       "D_identity": 0.685,
+       "D_best": 0.325,
+       "nn_a": 0.418,
+       "nn_b": 0.404
+      },
+      {
+       "a": "\u2c9e U+2C9E",
+       "b": "\u2c9f U+2C9F",
+       "transform": "mirror+rot170",
+       "words": "mirrored, then rotated 170 deg ccw",
+       "ratio": 0.324,
+       "D_identity": 0.696,
+       "D_best": 0.226,
+       "nn_a": 0.447,
+       "nn_b": 0.404
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.5,
+     "sd": 0.806225774829855,
+     "seeds": 10
+    }
+   },
+   "cyrillic": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 6.5,
+    "sd": 1.7841898254763513,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 7,
+     "abs_thr": 0.5594477653503418,
+     "search_inflation_median_ratio": 0.8265113755660207,
+     "twins": [
+      {
+       "a": "\u0412 U+0412",
+       "b": "\u0432 U+0432",
+       "transform": "mirror+rot215",
+       "words": "mirrored, then rotated 215 deg ccw",
+       "ratio": 0.636,
+       "D_identity": 0.533,
+       "D_best": 0.339,
+       "nn_a": 0.538,
+       "nn_b": 0.653
+      },
+      {
+       "a": "\u0415 U+0415",
+       "b": "\u0417 U+0417",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.638,
+       "D_identity": 0.214,
+       "D_best": 0.137,
+       "nn_a": 0.368,
+       "nn_b": 0.203
+      },
+      {
+       "a": "\u041a U+041A",
+       "b": "\u0428 U+0428",
+       "transform": "mirror+rot260",
+       "words": "mirrored, then rotated 260 deg ccw",
+       "ratio": 0.618,
+       "D_identity": 0.62,
+       "D_best": 0.383,
+       "nn_a": 0.406,
+       "nn_b": 0.468
+      },
+      {
+       "a": "\u041c U+041C",
+       "b": "\u0428 U+0428",
+       "transform": "mirror+rot355",
+       "words": "mirrored, then rotated 355 deg ccw",
+       "ratio": 0.616,
+       "D_identity": 0.547,
+       "D_best": 0.337,
+       "nn_a": 0.435,
+       "nn_b": 0.468
+      },
+      {
+       "a": "\u0420 U+0420",
+       "b": "\u042c U+042C",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.247,
+       "D_identity": 0.211,
+       "D_best": 0.052,
+       "nn_a": 0.469,
+       "nn_b": 0.391
+      },
+      {
+       "a": "\u0423 U+0423",
+       "b": "\u0427 U+0427",
+       "transform": "rot35",
+       "words": "rotated 35 deg ccw",
+       "ratio": 0.6,
+       "D_identity": 0.621,
+       "D_best": 0.373,
+       "nn_a": 0.523,
+       "nn_b": 0.469
+      },
+      {
+       "a": "\u0423 U+0423",
+       "b": "\u0429 U+0429",
+       "transform": "mirror+rot290",
+       "words": "mirrored, then rotated 290 deg ccw",
+       "ratio": 0.666,
+       "D_identity": 0.701,
+       "D_best": 0.467,
+       "nn_a": 0.523,
+       "nn_b": 0.468
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "seeds": 10
+    }
+   },
+   "cherokee": {
+    "n_letters": 33,
+    "flagged_small": false,
+    "mean_twins": 16.6,
+    "sd": 2.4711670657134186,
+    "full": {
+     "n_pairs": 528,
+     "n_twins": 23,
+     "abs_thr": 0.5535193681716919,
+     "search_inflation_median_ratio": 0.8049397982905329,
+     "twins": [
+      {
+       "a": "\u13a0 U+13A0",
+       "b": "\u13ba U+13BA",
+       "transform": "mirror+rot80",
+       "words": "mirrored, then rotated 80 deg ccw",
+       "ratio": 0.559,
+       "D_identity": 0.858,
+       "D_best": 0.48,
+       "nn_a": 0.57,
+       "nn_b": 0.546
+      },
+      {
+       "a": "\u13a1 U+13A1",
+       "b": "\u13aa U+13AA",
+       "transform": "mirror+rot160",
+       "words": "mirrored, then rotated 160 deg ccw",
+       "ratio": 0.489,
+       "D_identity": 0.615,
+       "D_best": 0.301,
+       "nn_a": 0.407,
+       "nn_b": 0.519
+      },
+      {
+       "a": "\u13a4 U+13A4",
+       "b": "\u13af U+13AF",
+       "transform": "rot55",
+       "words": "rotated 55 deg ccw",
+       "ratio": 0.656,
+       "D_identity": 0.589,
+       "D_best": 0.386,
+       "nn_a": 0.456,
+       "nn_b": 0.407
+      },
+      {
+       "a": "\u13a4 U+13A4",
+       "b": "\u13b6 U+13B6",
+       "transform": "rot90",
+       "words": "rotated 90 deg ccw",
+       "ratio": 0.655,
+       "D_identity": 0.643,
+       "D_best": 0.421,
+       "nn_a": 0.456,
+       "nn_b": 0.426
+      },
+      {
+       "a": "\u13a7 U+13A7",
+       "b": "\u13ba U+13BA",
+       "transform": "mirror+rot280",
+       "words": "mirrored, then rotated 280 deg ccw",
+       "ratio": 0.588,
+       "D_identity": 0.566,
+       "D_best": 0.332,
+       "nn_a": 0.567,
+       "nn_b": 0.546
+      },
+      {
+       "a": "\u13a8 U+13A8",
+       "b": "\u13b8 U+13B8",
+       "transform": "rot200",
+       "words": "rotated 200 deg ccw",
+       "ratio": 0.517,
+       "D_identity": 0.648,
+       "D_best": 0.335,
+       "nn_a": 0.395,
+       "nn_b": 0.449
+      },
+      {
+       "a": "\u13aa U+13AA",
+       "b": "\u13b9 U+13B9",
+       "transform": "rot290",
+       "words": "rotated 290 deg ccw",
+       "ratio": 0.651,
+       "D_identity": 0.64,
+       "D_best": 0.417,
+       "nn_a": 0.519,
+       "nn_b": 0.461
+      },
+      {
+       "a": "\u13aa U+13AA",
+       "b": "\u13ba U+13BA",
+       "transform": "rot140",
+       "words": "rotated 140 deg ccw",
+       "ratio": 0.614,
+       "D_identity": 0.804,
+       "D_best": 0.493,
+       "nn_a": 0.519,
+       "nn_b": 0.546
+      },
+      {
+       "a": "\u13ab U+13AB",
+       "b": "\u13b1 U+13B1",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.492,
+       "D_identity": 0.497,
+       "D_best": 0.244,
+       "nn_a": 0.434,
+       "nn_b": 0.32
+      },
+      {
+       "a": "\u13ab U+13AB",
+       "b": "\u13b5 U+13B5",
+       "transform": "rot165",
+       "words": "rotated 165 deg ccw",
+       "ratio": 0.595,
+       "D_identity": 0.434,
+       "D_best": 0.258,
+       "nn_a": 0.497,
+       "nn_b": 0.323
+      },
+      {
+       "a": "\u13ac U+13AC",
+       "b": "\u13b3 U+13B3",
+       "transform": "rot100",
+       "words": "rotated 100 deg ccw",
+       "ratio": 0.613,
+       "D_identity": 0.476,
+       "D_best": 0.292,
+       "nn_a": 0.476,
+       "nn_b": 0.513
+      },
+      {
+       "a": "\u13ae U+13AE",
+       "b": "\u13b9 U+13B9",
+       "transform": "mirror+rot100",
+       "words": "mirrored, then rotated 100 deg ccw",
+       "ratio": 0.515,
+       "D_identity": 0.676,
+       "D_best": 0.348,
+       "nn_a": 0.355,
+       "nn_b": 0.461
+      },
+      {
+       "a": "\u13ae U+13AE",
+       "b": "\u13bf U+13BF",
+       "transform": "rot230",
+       "words": "rotated 230 deg ccw",
+       "ratio": 0.676,
+       "D_identity": 0.463,
+       "D_best": 0.313,
+       "nn_a": 0.355,
+       "nn_b": 0.452
+      },
+      {
+       "a": "\u13af U+13AF",
+       "b": "\u13b2 U+13B2",
+       "transform": "mirror+rot105",
+       "words": "mirrored, then rotated 105 deg ccw",
+       "ratio": 0.636,
+       "D_identity": 0.577,
+       "D_best": 0.367,
+       "nn_a": 0.407,
+       "nn_b": 0.535
+      },
+      {
+       "a": "\u13af U+13AF",
+       "b": "\u13b4 U+13B4",
+       "transform": "mirror+rot95",
+       "words": "mirrored, then rotated 95 deg ccw",
+       "ratio": 0.679,
+       "D_identity": 0.442,
+       "D_best": 0.3,
+       "nn_a": 0.407,
+       "nn_b": 0.456
+      },
+      {
+       "a": "\u13b0 U+13B0",
+       "b": "\u13b3 U+13B3",
+       "transform": "rot280",
+       "words": "rotated 280 deg ccw",
+       "ratio": 0.593,
+       "D_identity": 0.656,
+       "D_best": 0.389,
+       "nn_a": 0.476,
+       "nn_b": 0.476
+      },
+      {
+       "a": "\u13b2 U+13B2",
+       "b": "\u13b9 U+13B9",
+       "transform": "rot165",
+       "words": "rotated 165 deg ccw",
+       "ratio": 0.676,
+       "D_identity": 0.672,
+       "D_best": 0.454,
+       "nn_a": 0.535,
+       "nn_b": 0.461
+      },
+      {
+       "a": "\u13b3 U+13B3",
+       "b": "\u13b7 U+13B7",
+       "transform": "mirror+rot185",
+       "words": "mirrored, then rotated 185 deg ccw",
+       "ratio": 0.649,
+       "D_identity": 0.692,
+       "D_best": 0.449,
+       "nn_a": 0.476,
+       "nn_b": 0.667
+      },
+      {
+       "a": "\u13b3 U+13B3",
+       "b": "\u13b8 U+13B8",
+       "transform": "mirror+rot290",
+       "words": "mirrored, then rotated 290 deg ccw",
+       "ratio": 0.63,
+       "D_identity": 0.513,
+       "D_best": 0.324,
+       "nn_a": 0.476,
+       "nn_b": 0.449
+      },
+      {
+       "a": "\u13b7 U+13B7",
+       "b": "\u13bc U+13BC",
+       "transform": "mirror+rot40",
+       "words": "mirrored, then rotated 40 deg ccw",
+       "ratio": 0.465,
+       "D_identity": 0.91,
+       "D_best": 0.423,
+       "nn_a": 0.667,
+       "nn_b": 0.449
+      },
+      {
+       "a": "\u13b8 U+13B8",
+       "b": "\u13c0 U+13C0",
+       "transform": "rot145",
+       "words": "rotated 145 deg ccw",
+       "ratio": 0.632,
+       "D_identity": 0.583,
+       "D_best": 0.368,
+       "nn_a": 0.449,
+       "nn_b": 0.4
+      },
+      {
+       "a": "\u13bc U+13BC",
+       "b": "\u13c0 U+13C0",
+       "transform": "mirror+rot250",
+       "words": "mirrored, then rotated 250 deg ccw",
+       "ratio": 0.515,
+       "D_identity": 0.473,
+       "D_best": 0.244,
+       "nn_a": 0.449,
+       "nn_b": 0.4
+      },
+      {
+       "a": "\u13bd U+13BD",
+       "b": "\u13bf U+13BF",
+       "transform": "mirror+rot175",
+       "words": "mirrored, then rotated 175 deg ccw",
+       "ratio": 0.628,
+       "D_identity": 0.625,
+       "D_best": 0.393,
+       "nn_a": 0.395,
+       "nn_b": 0.452
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 1.0,
+     "sd": 1.4832396974191326,
+     "seeds": 10
+    }
+   },
+   "canadian": {
+    "n_letters": 32,
+    "flagged_small": false,
+    "mean_twins": 18.3,
+    "sd": 3.0566866593312,
+    "full": {
+     "n_pairs": 496,
+     "n_twins": 23,
+     "abs_thr": 0.6260502338409424,
+     "search_inflation_median_ratio": 0.7800458003819564,
+     "twins": [
+      {
+       "a": "\u1401 U+1401",
+       "b": "\u1403 U+1403",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.308,
+       "D_identity": 0.343,
+       "D_best": 0.106,
+       "nn_a": 0.689,
+       "nn_b": 0.513
+      },
+      {
+       "a": "\u1404 U+1404",
+       "b": "\u1406 U+1406",
+       "transform": "mirror+rot20",
+       "words": "mirrored, then rotated 20 deg ccw",
+       "ratio": 0.652,
+       "D_identity": 0.41,
+       "D_best": 0.268,
+       "nn_a": 0.289,
+       "nn_b": 0.369
+      },
+      {
+       "a": "\u1405 U+1405",
+       "b": "\u140a U+140A",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.375,
+       "D_identity": 0.796,
+       "D_best": 0.299,
+       "nn_a": 0.412,
+       "nn_b": 0.894
+      },
+      {
+       "a": "\u1406 U+1406",
+       "b": "\u140b U+140B",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.0,
+       "D_identity": 0.369,
+       "D_best": 0.0,
+       "nn_a": 0.41,
+       "nn_b": 0.402
+      },
+      {
+       "a": "\u1406 U+1406",
+       "b": "\u1413 U+1413",
+       "transform": "mirror+rot300",
+       "words": "mirrored, then rotated 300 deg ccw",
+       "ratio": 0.395,
+       "D_identity": 0.59,
+       "D_best": 0.233,
+       "nn_a": 0.369,
+       "nn_b": 0.395
+      },
+      {
+       "a": "\u1406 U+1406",
+       "b": "\u1417 U+1417",
+       "transform": "rot65",
+       "words": "rotated 65 deg ccw",
+       "ratio": 0.247,
+       "D_identity": 0.799,
+       "D_best": 0.197,
+       "nn_a": 0.369,
+       "nn_b": 0.553
+      },
+      {
+       "a": "\u140b U+140B",
+       "b": "\u1413 U+1413",
+       "transform": "rot300",
+       "words": "rotated 300 deg ccw",
+       "ratio": 0.299,
+       "D_identity": 0.753,
+       "D_best": 0.225,
+       "nn_a": 0.369,
+       "nn_b": 0.395
+      },
+      {
+       "a": "\u140b U+140B",
+       "b": "\u1417 U+1417",
+       "transform": "rot120",
+       "words": "rotated 120 deg ccw",
+       "ratio": 0.304,
+       "D_identity": 0.593,
+       "D_best": 0.18,
+       "nn_a": 0.369,
+       "nn_b": 0.553
+      },
+      {
+       "a": "\u140c U+140C",
+       "b": "\u140d U+140D",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.274,
+       "D_identity": 0.193,
+       "D_best": 0.053,
+       "nn_a": 0.444,
+       "nn_b": 0.356
+      },
+      {
+       "a": "\u140c U+140C",
+       "b": "\u140e U+140E",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.006,
+       "D_identity": 0.529,
+       "D_best": 0.003,
+       "nn_a": 0.193,
+       "nn_b": 0.18
+      },
+      {
+       "a": "\u140c U+140C",
+       "b": "\u140f U+140F",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.013,
+       "D_identity": 0.444,
+       "D_best": 0.006,
+       "nn_a": 0.193,
+       "nn_b": 0.18
+      },
+      {
+       "a": "\u140d U+140D",
+       "b": "\u140e U+140E",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.11,
+       "D_identity": 0.455,
+       "D_best": 0.05,
+       "nn_a": 0.193,
+       "nn_b": 0.18
+      },
+      {
+       "a": "\u140d U+140D",
+       "b": "\u140f U+140F",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.145,
+       "D_identity": 0.356,
+       "D_best": 0.052,
+       "nn_a": 0.193,
+       "nn_b": 0.18
+      },
+      {
+       "a": "\u140e U+140E",
+       "b": "\u140f U+140F",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.027,
+       "D_identity": 0.18,
+       "D_best": 0.005,
+       "nn_a": 0.455,
+       "nn_b": 0.356
+      },
+      {
+       "a": "\u1410 U+1410",
+       "b": "\u1411 U+1411",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.441,
+       "D_identity": 0.12,
+       "D_best": 0.053,
+       "nn_a": 0.37,
+       "nn_b": 0.395
+      },
+      {
+       "a": "\u1412 U+1412",
+       "b": "\u1418 U+1418",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.017,
+       "D_identity": 0.291,
+       "D_best": 0.005,
+       "nn_a": 0.395,
+       "nn_b": 0.515
+      },
+      {
+       "a": "\u1413 U+1413",
+       "b": "\u1417 U+1417",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.0,
+       "D_identity": 0.651,
+       "D_best": 0.0,
+       "nn_a": 0.395,
+       "nn_b": 0.553
+      },
+      {
+       "a": "\u1414 U+1414",
+       "b": "\u141a U+141A",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.134,
+       "D_identity": 0.262,
+       "D_best": 0.035,
+       "nn_a": 0.276,
+       "nn_b": 0.346
+      },
+      {
+       "a": "\u1415 U+1415",
+       "b": "\u1416 U+1416",
+       "transform": "mirror+rot300",
+       "words": "mirrored, then rotated 300 deg ccw",
+       "ratio": 0.672,
+       "D_identity": 0.66,
+       "D_best": 0.443,
+       "nn_a": 0.477,
+       "nn_b": 0.493
+      },
+      {
+       "a": "\u1415 U+1415",
+       "b": "\u1419 U+1419",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.227,
+       "D_identity": 0.509,
+       "D_best": 0.116,
+       "nn_a": 0.477,
+       "nn_b": 0.514
+      },
+      {
+       "a": "\u1415 U+1415",
+       "b": "\u141b U+141B",
+       "transform": "rot55",
+       "words": "rotated 55 deg ccw",
+       "ratio": 0.635,
+       "D_identity": 0.629,
+       "D_best": 0.399,
+       "nn_a": 0.477,
+       "nn_b": 0.493
+      },
+      {
+       "a": "\u1416 U+1416",
+       "b": "\u141b U+141B",
+       "transform": "mirror+rot355",
+       "words": "mirrored, then rotated 355 deg ccw",
+       "ratio": 0.363,
+       "D_identity": 0.493,
+       "D_best": 0.179,
+       "nn_a": 0.66,
+       "nn_b": 0.514
+      },
+      {
+       "a": "\u141f U+141F",
+       "b": "\u1420 U+1420",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.204,
+       "D_identity": 0.57,
+       "D_best": 0.116,
+       "nn_a": 0.924,
+       "nn_b": 0.879
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.9,
+     "sd": 0.7000000000000001,
+     "seeds": 10
+    }
+   },
+   "ogham": {
+    "n_letters": 21,
+    "flagged_small": true,
+    "mean_twins": 6.0,
+    "sd": 0.0,
+    "full": {
+     "n_pairs": 210,
+     "n_twins": 6,
+     "abs_thr": 0.6013479232788086,
+     "search_inflation_median_ratio": 0.6828483779943988,
+     "twins": [
+      {
+       "a": "\u1681 U+1681",
+       "b": "\u1686 U+1686",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.0,
+       "D_identity": 0.211,
+       "D_best": 0.0,
+       "nn_a": 0.544,
+       "nn_b": 0.55
+      },
+      {
+       "a": "\u1682 U+1682",
+       "b": "\u1687 U+1687",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.0,
+       "D_identity": 0.131,
+       "D_best": 0.0,
+       "nn_a": 0.615,
+       "nn_b": 0.625
+      },
+      {
+       "a": "\u1683 U+1683",
+       "b": "\u1688 U+1688",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.0,
+       "D_identity": 0.096,
+       "D_best": 0.0,
+       "nn_a": 0.578,
+       "nn_b": 0.563
+      },
+      {
+       "a": "\u1684 U+1684",
+       "b": "\u1689 U+1689",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.0,
+       "D_identity": 0.067,
+       "D_best": 0.0,
+       "nn_a": 0.447,
+       "nn_b": 0.446
+      },
+      {
+       "a": "\u1685 U+1685",
+       "b": "\u168a U+168A",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.0,
+       "D_identity": 0.054,
+       "D_best": 0.0,
+       "nn_a": 0.447,
+       "nn_b": 0.446
+      },
+      {
+       "a": "\u168d U+168D",
+       "b": "\u168e U+168E",
+       "transform": "rot115",
+       "words": "rotated 115 deg ccw",
+       "ratio": 0.588,
+       "D_identity": 0.911,
+       "D_best": 0.536,
+       "nn_a": 0.811,
+       "nn_b": 1.231
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.1,
+     "sd": 0.30000000000000004,
+     "seeds": 10
+    }
+   },
+   "egyptian": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 4.8,
+    "sd": 1.7397317800933187,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 6,
+     "abs_thr": 0.8340923190116882,
+     "search_inflation_median_ratio": 0.7810022422341416,
+     "twins": [
+      {
+       "a": "\ud80c\udc10 U+13010",
+       "b": "\ud80c\udc15 U+13015",
+       "transform": "rot90",
+       "words": "rotated 90 deg ccw",
+       "ratio": 0.687,
+       "D_identity": 0.866,
+       "D_best": 0.595,
+       "nn_a": 0.818,
+       "nn_b": 0.639
+      },
+      {
+       "a": "\ud80c\udc10 U+13010",
+       "b": "\ud80c\udc21 U+13021",
+       "transform": "mirror+rot270",
+       "words": "mirrored, then rotated 270 deg ccw",
+       "ratio": 0.665,
+       "D_identity": 1.005,
+       "D_best": 0.668,
+       "nn_a": 0.818,
+       "nn_b": 1.072
+      },
+      {
+       "a": "\ud80c\udc12 U+13012",
+       "b": "\ud80c\udc16 U+13016",
+       "transform": "rot240",
+       "words": "rotated 240 deg ccw",
+       "ratio": 0.483,
+       "D_identity": 1.086,
+       "D_best": 0.524,
+       "nn_a": 0.768,
+       "nn_b": 0.65
+      },
+      {
+       "a": "\ud80c\udc12 U+13012",
+       "b": "\ud80c\udc22 U+13022",
+       "transform": "rot270",
+       "words": "rotated 270 deg ccw",
+       "ratio": 0.272,
+       "D_identity": 0.875,
+       "D_best": 0.238,
+       "nn_a": 0.768,
+       "nn_b": 0.433
+      },
+      {
+       "a": "\ud80c\udc12 U+13012",
+       "b": "\ud80c\udc23 U+13023",
+       "transform": "mirror+rot90",
+       "words": "mirrored, then rotated 90 deg ccw",
+       "ratio": 0.47,
+       "D_identity": 0.768,
+       "D_best": 0.361,
+       "nn_a": 0.875,
+       "nn_b": 0.433
+      },
+      {
+       "a": "\ud80c\udc16 U+13016",
+       "b": "\ud80c\udc1f U+1301F",
+       "transform": "mirror+rot160",
+       "words": "mirrored, then rotated 160 deg ccw",
+       "ratio": 0.659,
+       "D_identity": 0.928,
+       "D_best": 0.612,
+       "nn_a": 0.65,
+       "nn_b": 0.631
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.7,
+     "sd": 0.7810249675906655,
+     "seeds": 10
+    }
+   },
+   "cuneiform": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 0.7333333333333333,
+    "sd": 0.7272474743090477,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 1,
+     "abs_thr": 0.471910297870636,
+     "search_inflation_median_ratio": 0.7988169957316142,
+     "twins": [
+      {
+       "a": "\ud808\udc22 U+12022",
+       "b": "\ud808\udc23 U+12023",
+       "transform": "rot195",
+       "words": "rotated 195 deg ccw",
+       "ratio": 0.599,
+       "D_identity": 0.349,
+       "D_best": 0.209,
+       "nn_a": 0.464,
+       "nn_b": 0.469
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "seeds": 10
+    }
+   },
+   "linearb": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 2.9,
+    "sd": 1.5989579940281942,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 4,
+     "abs_thr": 0.5798901319503784,
+     "search_inflation_median_ratio": 0.8357572050982085,
+     "twins": [
+      {
+       "a": "\ud800\udc0b U+1000B",
+       "b": "\ud800\udc0e U+1000E",
+       "transform": "mirror+rot250",
+       "words": "mirrored, then rotated 250 deg ccw",
+       "ratio": 0.556,
+       "D_identity": 0.617,
+       "D_best": 0.343,
+       "nn_a": 0.444,
+       "nn_b": 0.517
+      },
+      {
+       "a": "\ud800\udc0e U+1000E",
+       "b": "\ud800\udc1e U+1001E",
+       "transform": "rot130",
+       "words": "rotated 130 deg ccw",
+       "ratio": 0.57,
+       "D_identity": 0.796,
+       "D_best": 0.453,
+       "nn_a": 0.517,
+       "nn_b": 0.459
+      },
+      {
+       "a": "\ud800\udc0e U+1000E",
+       "b": "\ud800\udc22 U+10022",
+       "transform": "mirror+rot30",
+       "words": "mirrored, then rotated 30 deg ccw",
+       "ratio": 0.549,
+       "D_identity": 0.786,
+       "D_best": 0.432,
+       "nn_a": 0.517,
+       "nn_b": 0.524
+      },
+      {
+       "a": "\ud800\udc12 U+10012",
+       "b": "\ud800\udc22 U+10022",
+       "transform": "rot160",
+       "words": "rotated 160 deg ccw",
+       "ratio": 0.514,
+       "D_identity": 0.954,
+       "D_best": 0.49,
+       "nn_a": 0.502,
+       "nn_b": 0.524
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.3,
+     "sd": 0.45825756949558394,
+     "seeds": 10
+    }
+   },
+   "phoenician": {
+    "n_letters": 22,
+    "flagged_small": true,
+    "mean_twins": 14.0,
+    "sd": 0.0,
+    "full": {
+     "n_pairs": 231,
+     "n_twins": 14,
+     "abs_thr": 0.5348489284515381,
+     "search_inflation_median_ratio": 0.8388634480833533,
+     "twins": [
+      {
+       "a": "\ud802\udd01 U+10901",
+       "b": "\ud802\udd03 U+10903",
+       "transform": "rot40",
+       "words": "rotated 40 deg ccw",
+       "ratio": 0.516,
+       "D_identity": 0.581,
+       "D_best": 0.3,
+       "nn_a": 0.406,
+       "nn_b": 0.541
+      },
+      {
+       "a": "\ud802\udd01 U+10901",
+       "b": "\ud802\udd14 U+10914",
+       "transform": "mirror+rot60",
+       "words": "mirrored, then rotated 60 deg ccw",
+       "ratio": 0.61,
+       "D_identity": 0.619,
+       "D_best": 0.377,
+       "nn_a": 0.406,
+       "nn_b": 0.629
+      },
+      {
+       "a": "\ud802\udd02 U+10902",
+       "b": "\ud802\udd0b U+1090B",
+       "transform": "rot155",
+       "words": "rotated 155 deg ccw",
+       "ratio": 0.265,
+       "D_identity": 0.679,
+       "D_best": 0.18,
+       "nn_a": 0.349,
+       "nn_b": 0.335
+      },
+      {
+       "a": "\ud802\udd02 U+10902",
+       "b": "\ud802\udd0d U+1090D",
+       "transform": "rot335",
+       "words": "rotated 335 deg ccw",
+       "ratio": 0.435,
+       "D_identity": 0.523,
+       "D_best": 0.228,
+       "nn_a": 0.349,
+       "nn_b": 0.268
+      },
+      {
+       "a": "\ud802\udd02 U+10902",
+       "b": "\ud802\udd10 U+10910",
+       "transform": "rot335",
+       "words": "rotated 335 deg ccw",
+       "ratio": 0.362,
+       "D_identity": 0.349,
+       "D_best": 0.127,
+       "nn_a": 0.377,
+       "nn_b": 0.268
+      },
+      {
+       "a": "\ud802\udd03 U+10903",
+       "b": "\ud802\udd14 U+10914",
+       "transform": "rot215",
+       "words": "rotated 215 deg ccw",
+       "ratio": 0.695,
+       "D_identity": 0.719,
+       "D_best": 0.5,
+       "nn_a": 0.541,
+       "nn_b": 0.619
+      },
+      {
+       "a": "\ud802\udd04 U+10904",
+       "b": "\ud802\udd0a U+1090A",
+       "transform": "rot315",
+       "words": "rotated 315 deg ccw",
+       "ratio": 0.571,
+       "D_identity": 0.4,
+       "D_best": 0.228,
+       "nn_a": 0.466,
+       "nn_b": 0.471
+      },
+      {
+       "a": "\ud802\udd05 U+10905",
+       "b": "\ud802\udd0b U+1090B",
+       "transform": "rot145",
+       "words": "rotated 145 deg ccw",
+       "ratio": 0.5,
+       "D_identity": 0.59,
+       "D_best": 0.295,
+       "nn_a": 0.321,
+       "nn_b": 0.335
+      },
+      {
+       "a": "\ud802\udd06 U+10906",
+       "b": "\ud802\udd14 U+10914",
+       "transform": "mirror+rot260",
+       "words": "mirrored, then rotated 260 deg ccw",
+       "ratio": 0.52,
+       "D_identity": 0.837,
+       "D_best": 0.435,
+       "nn_a": 0.476,
+       "nn_b": 0.619
+      },
+      {
+       "a": "\ud802\udd09 U+10909",
+       "b": "\ud802\udd0a U+1090A",
+       "transform": "rot150",
+       "words": "rotated 150 deg ccw",
+       "ratio": 0.652,
+       "D_identity": 0.544,
+       "D_best": 0.355,
+       "nn_a": 0.53,
+       "nn_b": 0.4
+      },
+      {
+       "a": "\ud802\udd0b U+1090B",
+       "b": "\ud802\udd0d U+1090D",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.604,
+       "D_identity": 0.335,
+       "D_best": 0.203,
+       "nn_a": 0.474,
+       "nn_b": 0.268
+      },
+      {
+       "a": "\ud802\udd0b U+1090B",
+       "b": "\ud802\udd10 U+10910",
+       "transform": "rot195",
+       "words": "rotated 195 deg ccw",
+       "ratio": 0.315,
+       "D_identity": 0.474,
+       "D_best": 0.149,
+       "nn_a": 0.335,
+       "nn_b": 0.268
+      },
+      {
+       "a": "\ud802\udd0e U+1090E",
+       "b": "\ud802\udd14 U+10914",
+       "transform": "rot245",
+       "words": "rotated 245 deg ccw",
+       "ratio": 0.542,
+       "D_identity": 0.751,
+       "D_best": 0.407,
+       "nn_a": 0.535,
+       "nn_b": 0.619
+      },
+      {
+       "a": "\ud802\udd14 U+10914",
+       "b": "\ud802\udd15 U+10915",
+       "transform": "mirror+rot55",
+       "words": "mirrored, then rotated 55 deg ccw",
+       "ratio": 0.593,
+       "D_identity": 0.629,
+       "D_best": 0.373,
+       "nn_a": 0.619,
+       "nn_b": 0.476
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 1.2,
+     "sd": 0.8717797887081347,
+     "seeds": 10
+    }
+   },
+   "mongolian": {
+    "n_letters": 35,
+    "flagged_small": false,
+    "mean_twins": 6.466666666666667,
+    "sd": 2.565584187319181,
+    "full": {
+     "n_pairs": 595,
+     "n_twins": 6,
+     "abs_thr": 0.5040420293807983,
+     "search_inflation_median_ratio": 0.7990472702030569,
+     "twins": [
+      {
+       "a": "\u1820 U+1820",
+       "b": "\u1821 U+1821",
+       "transform": "mirror+rot160",
+       "words": "mirrored, then rotated 160 deg ccw",
+       "ratio": 0.692,
+       "D_identity": 0.42,
+       "D_best": 0.291,
+       "nn_a": 0.418,
+       "nn_b": 0.454
+      },
+      {
+       "a": "\u1821 U+1821",
+       "b": "\u1829 U+1829",
+       "transform": "rot90",
+       "words": "rotated 90 deg ccw",
+       "ratio": 0.658,
+       "D_identity": 0.488,
+       "D_best": 0.321,
+       "nn_a": 0.42,
+       "nn_b": 0.423
+      },
+      {
+       "a": "\u1821 U+1821",
+       "b": "\u182c U+182C",
+       "transform": "mirror+rot280",
+       "words": "mirrored, then rotated 280 deg ccw",
+       "ratio": 0.692,
+       "D_identity": 0.581,
+       "D_best": 0.402,
+       "nn_a": 0.42,
+       "nn_b": 0.466
+      },
+      {
+       "a": "\u1834 U+1834",
+       "b": "\u183d U+183D",
+       "transform": "mirror+rot350",
+       "words": "mirrored, then rotated 350 deg ccw",
+       "ratio": 0.553,
+       "D_identity": 0.618,
+       "D_best": 0.341,
+       "nn_a": 0.52,
+       "nn_b": 0.455
+      },
+      {
+       "a": "\u1839 U+1839",
+       "b": "\u1842 U+1842",
+       "transform": "rot115",
+       "words": "rotated 115 deg ccw",
+       "ratio": 0.419,
+       "D_identity": 0.839,
+       "D_best": 0.351,
+       "nn_a": 0.359,
+       "nn_b": 0.631
+      },
+      {
+       "a": "\u183f U+183F",
+       "b": "\u1840 U+1840",
+       "transform": "mirror+rot205",
+       "words": "mirrored, then rotated 205 deg ccw",
+       "ratio": 0.668,
+       "D_identity": 0.495,
+       "D_best": 0.33,
+       "nn_a": 0.398,
+       "nn_b": 0.504
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "seeds": 10
+    }
+   },
+   "katakana": {
+    "n_letters": 32,
+    "flagged_small": false,
+    "mean_twins": 2.466666666666667,
+    "sd": 0.9568466729604883,
+    "full": {
+     "n_pairs": 496,
+     "n_twins": 3,
+     "abs_thr": 0.5401411056518555,
+     "search_inflation_median_ratio": 0.9109821956901591,
+     "twins": [
+      {
+       "a": "\u30ab U+30AB",
+       "b": "\u30b1 U+30B1",
+       "transform": "rot155",
+       "words": "rotated 155 deg ccw",
+       "ratio": 0.585,
+       "D_identity": 0.472,
+       "D_best": 0.276,
+       "nn_a": 0.313,
+       "nn_b": 0.405
+      },
+      {
+       "a": "\u30b1 U+30B1",
+       "b": "\u30b9 U+30B9",
+       "transform": "rot290",
+       "words": "rotated 290 deg ccw",
+       "ratio": 0.624,
+       "D_identity": 0.505,
+       "D_best": 0.315,
+       "nn_a": 0.405,
+       "nn_b": 0.392
+      },
+      {
+       "a": "\u30bb U+30BB",
+       "b": "\u30bf U+30BF",
+       "transform": "rot280",
+       "words": "rotated 280 deg ccw",
+       "ratio": 0.546,
+       "D_identity": 0.527,
+       "D_best": 0.288,
+       "nn_a": 0.313,
+       "nn_b": 0.305
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.2,
+     "sd": 0.4000000000000001,
+     "seeds": 10
+    }
+   },
+   "hiragana": {
+    "n_letters": 32,
+    "flagged_small": false,
+    "mean_twins": 2.5,
+    "sd": 0.8465616732800196,
+    "full": {
+     "n_pairs": 496,
+     "n_twins": 3,
+     "abs_thr": 0.656194806098938,
+     "search_inflation_median_ratio": 0.8570001391717067,
+     "twins": [
+      {
+       "a": "\u3041 U+3041",
+       "b": "\u3042 U+3042",
+       "transform": "mirror+rot265",
+       "words": "mirrored, then rotated 265 deg ccw",
+       "ratio": 0.612,
+       "D_identity": 0.319,
+       "D_best": 0.195,
+       "nn_a": 0.823,
+       "nn_b": 1.009
+      },
+      {
+       "a": "\u304b U+304B",
+       "b": "\u3055 U+3055",
+       "transform": "rot240",
+       "words": "rotated 240 deg ccw",
+       "ratio": 0.671,
+       "D_identity": 0.542,
+       "D_best": 0.364,
+       "nn_a": 0.366,
+       "nn_b": 0.409
+      },
+      {
+       "a": "\u304f U+304F",
+       "b": "\u3057 U+3057",
+       "transform": "mirror+rot220",
+       "words": "mirrored, then rotated 220 deg ccw",
+       "ratio": 0.26,
+       "D_identity": 0.639,
+       "D_best": 0.166,
+       "nn_a": 0.922,
+       "nn_b": 0.793
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.3,
+     "sd": 0.45825756949558394,
+     "seeds": 10
+    }
+   },
+   "kharoshthi": {
+    "n_letters": 16,
+    "flagged_small": true,
+    "mean_twins": 10.0,
+    "sd": 0.0,
+    "full": {
+     "n_pairs": 120,
+     "n_twins": 10,
+     "abs_thr": 0.42319822311401367,
+     "search_inflation_median_ratio": 0.8191326032771706,
+     "twins": [
+      {
+       "a": "\ud802\ude00 U+10A00",
+       "b": "\ud802\ude17 U+10A17",
+       "transform": "rot330",
+       "words": "rotated 330 deg ccw",
+       "ratio": 0.556,
+       "D_identity": 0.496,
+       "D_best": 0.276,
+       "nn_a": 0.292,
+       "nn_b": 0.351
+      },
+      {
+       "a": "\ud802\ude00 U+10A00",
+       "b": "\ud802\ude19 U+10A19",
+       "transform": "mirror+rot330",
+       "words": "mirrored, then rotated 330 deg ccw",
+       "ratio": 0.524,
+       "D_identity": 0.53,
+       "D_best": 0.278,
+       "nn_a": 0.292,
+       "nn_b": 0.36
+      },
+      {
+       "a": "\ud802\ude10 U+10A10",
+       "b": "\ud802\ude1b U+10A1B",
+       "transform": "rot330",
+       "words": "rotated 330 deg ccw",
+       "ratio": 0.62,
+       "D_identity": 0.571,
+       "D_best": 0.354,
+       "nn_a": 0.57,
+       "nn_b": 0.425
+      },
+      {
+       "a": "\ud802\ude11 U+10A11",
+       "b": "\ud802\ude1f U+10A1F",
+       "transform": "rot185",
+       "words": "rotated 185 deg ccw",
+       "ratio": 0.539,
+       "D_identity": 0.372,
+       "D_best": 0.201,
+       "nn_a": 0.357,
+       "nn_b": 0.427
+      },
+      {
+       "a": "\ud802\ude15 U+10A15",
+       "b": "\ud802\ude19 U+10A19",
+       "transform": "mirror+rot330",
+       "words": "mirrored, then rotated 330 deg ccw",
+       "ratio": 0.554,
+       "D_identity": 0.52,
+       "D_best": 0.288,
+       "nn_a": 0.292,
+       "nn_b": 0.36
+      },
+      {
+       "a": "\ud802\ude15 U+10A15",
+       "b": "\ud802\ude20 U+10A20",
+       "transform": "mirror+rot335",
+       "words": "mirrored, then rotated 335 deg ccw",
+       "ratio": 0.538,
+       "D_identity": 0.428,
+       "D_best": 0.23,
+       "nn_a": 0.292,
+       "nn_b": 0.324
+      },
+      {
+       "a": "\ud802\ude17 U+10A17",
+       "b": "\ud802\ude19 U+10A19",
+       "transform": "mirror+rot300",
+       "words": "mirrored, then rotated 300 deg ccw",
+       "ratio": 0.518,
+       "D_identity": 0.461,
+       "D_best": 0.239,
+       "nn_a": 0.351,
+       "nn_b": 0.36
+      },
+      {
+       "a": "\ud802\ude17 U+10A17",
+       "b": "\ud802\ude1e U+10A1E",
+       "transform": "mirror+rot330",
+       "words": "mirrored, then rotated 330 deg ccw",
+       "ratio": 0.504,
+       "D_identity": 0.647,
+       "D_best": 0.326,
+       "nn_a": 0.351,
+       "nn_b": 0.569
+      },
+      {
+       "a": "\ud802\ude19 U+10A19",
+       "b": "\ud802\ude1c U+10A1C",
+       "transform": "mirror+rot345",
+       "words": "mirrored, then rotated 345 deg ccw",
+       "ratio": 0.584,
+       "D_identity": 0.51,
+       "D_best": 0.298,
+       "nn_a": 0.36,
+       "nn_b": 0.351
+      },
+      {
+       "a": "\ud802\ude19 U+10A19",
+       "b": "\ud802\ude1e U+10A1E",
+       "transform": "mirror+rot320",
+       "words": "mirrored, then rotated 320 deg ccw",
+       "ratio": 0.492,
+       "D_identity": 0.573,
+       "D_best": 0.282,
+       "nn_a": 0.36,
+       "nn_b": 0.569
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.3,
+     "sd": 0.45825756949558394,
+     "seeds": 10
+    }
+   },
+   "brahmi": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 6.466666666666667,
+    "sd": 2.390722810272148,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 9,
+     "abs_thr": 0.45311230421066284,
+     "search_inflation_median_ratio": 0.8666781850320167,
+     "twins": [
+      {
+       "a": "\ud804\udc0b U+1100B",
+       "b": "\ud804\udc13 U+11013",
+       "transform": "mirror+rot330",
+       "words": "mirrored, then rotated 330 deg ccw",
+       "ratio": 0.527,
+       "D_identity": 0.637,
+       "D_best": 0.336,
+       "nn_a": 0.619,
+       "nn_b": 0.611
+      },
+      {
+       "a": "\ud804\udc0d U+1100D",
+       "b": "\ud804\udc20 U+11020",
+       "transform": "rot190",
+       "words": "rotated 190 deg ccw",
+       "ratio": 0.52,
+       "D_identity": 0.334,
+       "D_best": 0.174,
+       "nn_a": 0.326,
+       "nn_b": 0.258
+      },
+      {
+       "a": "\ud804\udc0d U+1100D",
+       "b": "\ud804\udc28 U+11028",
+       "transform": "mirror+rot200",
+       "words": "mirrored, then rotated 200 deg ccw",
+       "ratio": 0.527,
+       "D_identity": 0.326,
+       "D_best": 0.171,
+       "nn_a": 0.334,
+       "nn_b": 0.246
+      },
+      {
+       "a": "\ud804\udc0e U+1100E",
+       "b": "\ud804\udc1a U+1101A",
+       "transform": "mirror+rot15",
+       "words": "mirrored, then rotated 15 deg ccw",
+       "ratio": 0.696,
+       "D_identity": 0.255,
+       "D_best": 0.177,
+       "nn_a": 0.328,
+       "nn_b": 0.303
+      },
+      {
+       "a": "\ud804\udc0e U+1100E",
+       "b": "\ud804\udc1c U+1101C",
+       "transform": "rot200",
+       "words": "rotated 200 deg ccw",
+       "ratio": 0.672,
+       "D_identity": 0.328,
+       "D_best": 0.22,
+       "nn_a": 0.255,
+       "nn_b": 0.407
+      },
+      {
+       "a": "\ud804\udc14 U+11014",
+       "b": "\ud804\udc16 U+11016",
+       "transform": "rot185",
+       "words": "rotated 185 deg ccw",
+       "ratio": 0.316,
+       "D_identity": 0.678,
+       "D_best": 0.214,
+       "nn_a": 0.356,
+       "nn_b": 0.249
+      },
+      {
+       "a": "\ud804\udc14 U+11014",
+       "b": "\ud804\udc27 U+11027",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.0,
+       "D_identity": 0.451,
+       "D_best": 0.0,
+       "nn_a": 0.356,
+       "nn_b": 0.179
+      },
+      {
+       "a": "\ud804\udc14 U+11014",
+       "b": "\ud804\udc28 U+11028",
+       "transform": "rot175",
+       "words": "rotated 175 deg ccw",
+       "ratio": 0.428,
+       "D_identity": 0.526,
+       "D_best": 0.225,
+       "nn_a": 0.356,
+       "nn_b": 0.246
+      },
+      {
+       "a": "\ud804\udc1b U+1101B",
+       "b": "\ud804\udc22 U+11022",
+       "transform": "rot190",
+       "words": "rotated 190 deg ccw",
+       "ratio": 0.69,
+       "D_identity": 0.507,
+       "D_best": 0.35,
+       "nn_a": 0.407,
+       "nn_b": 0.364
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.4,
+     "sd": 0.48989794855663565,
+     "seeds": 10
+    }
+   }
+  },
+  "null_values": [
+   0.13333333333333333,
+   1.3,
+   5.0,
+   1.5,
+   7.866666666666666,
+   6.4,
+   0.03333333333333333,
+   4.0,
+   5.366666666666666,
+   4.8,
+   5.233333333333333,
+   5.8,
+   8.9,
+   6.633333333333334,
+   3.7666666666666666,
+   9.366666666666667,
+   1.0,
+   6.7,
+   11.7,
+   5.0,
+   8.366666666666667,
+   4.233333333333333,
+   6.5,
+   16.6,
+   18.3,
+   6.0,
+   4.8,
+   0.7333333333333333,
+   2.9,
+   14.0,
+   6.466666666666667,
+   2.466666666666667,
+   2.5,
+   10.0,
+   6.466666666666667
+  ],
+  "null_mean": 6.023809523809524,
+  "null_sd": 4.222882273267579,
+  "p10": 1.12,
+  "p90": 11.020000000000001,
+  "voynich_core": 16,
+  "voynich_percentile": 0.9428571428571428,
+  "z": 2.362412643369453,
+  "ratio": 2.6561264817725005,
+  "verdict": "more twins than ordinary scripts",
+  "latin_lower_reference": {
+   "latin_lower_NotoSans-Regular": 15,
+   "latin_lower_NotoSerif-Regular": 9,
+   "latin_lower_LiberationSerif-Regular": 6,
+   "latin_lower_LiberationSans-Regular": 9,
+   "latin_lower_DroidSans": 6,
+   "latin_lower_STIXTwoText-Regular": 7
+  }
+ },
+ "fast_hand": {
+  "per_script": {
+   "devanagari": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 0.7,
+    "sd": 0.9363047936792093,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 0,
+     "abs_thr": 0.45037558674812317,
+     "search_inflation_median_ratio": 0.8941469405505544,
+     "twins": []
+    },
+    "random_transform_baseline": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "seeds": 10
+    }
+   },
+   "bengali": {
+    "n_letters": 32,
+    "flagged_small": false,
+    "mean_twins": 2.1666666666666665,
+    "sd": 0.819891591749923,
+    "full": {
+     "n_pairs": 496,
+     "n_twins": 3,
+     "abs_thr": 0.43097710609436035,
+     "search_inflation_median_ratio": 0.8659629204278735,
+     "twins": [
+      {
+       "a": "\u099b U+099B",
+       "b": "\u099e U+099E",
+       "transform": "mirror+rot290",
+       "words": "mirrored, then rotated 290 deg ccw",
+       "ratio": 0.548,
+       "D_identity": 0.564,
+       "D_best": 0.309,
+       "nn_a": 0.36,
+       "nn_b": 0.384
+      },
+      {
+       "a": "\u099f U+099F",
+       "b": "\u09ab U+09AB",
+       "transform": "mirror+rot265",
+       "words": "mirrored, then rotated 265 deg ccw",
+       "ratio": 0.597,
+       "D_identity": 0.575,
+       "D_best": 0.343,
+       "nn_a": 0.513,
+       "nn_b": 0.467
+      },
+      {
+       "a": "\u09a4 U+09A4",
+       "b": "\u09ad U+09AD",
+       "transform": "rot175",
+       "words": "rotated 175 deg ccw",
+       "ratio": 0.434,
+       "D_identity": 0.378,
+       "D_best": 0.164,
+       "nn_a": 0.594,
+       "nn_b": 0.511
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.1,
+     "sd": 0.30000000000000004,
+     "seeds": 10
+    }
+   },
+   "tamil": {
+    "n_letters": 23,
+    "flagged_small": true,
+    "mean_twins": 6.0,
+    "sd": 0.0,
+    "full": {
+     "n_pairs": 253,
+     "n_twins": 6,
+     "abs_thr": 0.5056790709495544,
+     "search_inflation_median_ratio": 0.8036894267328089,
+     "twins": [
+      {
+       "a": "\u0b95 U+0B95",
+       "b": "\u0ba4 U+0BA4",
+       "transform": "rot275",
+       "words": "rotated 275 deg ccw",
+       "ratio": 0.653,
+       "D_identity": 0.723,
+       "D_best": 0.472,
+       "nn_a": 0.574,
+       "nn_b": 0.481
+      },
+      {
+       "a": "\u0b9a U+0B9A",
+       "b": "\u0ba4 U+0BA4",
+       "transform": "mirror+rot280",
+       "words": "mirrored, then rotated 280 deg ccw",
+       "ratio": 0.656,
+       "D_identity": 0.481,
+       "D_best": 0.316,
+       "nn_a": 0.495,
+       "nn_b": 0.552
+      },
+      {
+       "a": "\u0ba4 U+0BA4",
+       "b": "\u0ba9 U+0BA9",
+       "transform": "mirror+rot60",
+       "words": "mirrored, then rotated 60 deg ccw",
+       "ratio": 0.43,
+       "D_identity": 0.685,
+       "D_best": 0.294,
+       "nn_a": 0.481,
+       "nn_b": 0.297
+      },
+      {
+       "a": "\u0ba4 U+0BA4",
+       "b": "\u0bb7 U+0BB7",
+       "transform": "mirror+rot75",
+       "words": "mirrored, then rotated 75 deg ccw",
+       "ratio": 0.652,
+       "D_identity": 0.615,
+       "D_best": 0.401,
+       "nn_a": 0.481,
+       "nn_b": 0.458
+      },
+      {
+       "a": "\u0baf U+0BAF",
+       "b": "\u0bb0 U+0BB0",
+       "transform": "mirror+rot270",
+       "words": "mirrored, then rotated 270 deg ccw",
+       "ratio": 0.409,
+       "D_identity": 0.711,
+       "D_best": 0.291,
+       "nn_a": 0.516,
+       "nn_b": 0.432
+      },
+      {
+       "a": "\u0bb3 U+0BB3",
+       "b": "\u0bb4 U+0BB4",
+       "transform": "mirror+rot255",
+       "words": "mirrored, then rotated 255 deg ccw",
+       "ratio": 0.562,
+       "D_identity": 0.77,
+       "D_best": 0.433,
+       "nn_a": 0.574,
+       "nn_b": 0.552
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.2,
+     "sd": 0.4000000000000001,
+     "seeds": 10
+    }
+   },
+   "telugu": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 6.9,
+    "sd": 2.2412793965352322,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 9,
+     "abs_thr": 0.5227235555648804,
+     "search_inflation_median_ratio": 0.8313957387671547,
+     "twins": [
+      {
+       "a": "\u0c1b U+0C1B",
+       "b": "\u0c1e U+0C1E",
+       "transform": "mirror+rot260",
+       "words": "mirrored, then rotated 260 deg ccw",
+       "ratio": 0.513,
+       "D_identity": 0.619,
+       "D_best": 0.318,
+       "nn_a": 0.366,
+       "nn_b": 0.405
+      },
+      {
+       "a": "\u0c1e U+0C1E",
+       "b": "\u0c2d U+0C2D",
+       "transform": "rot45",
+       "words": "rotated 45 deg ccw",
+       "ratio": 0.48,
+       "D_identity": 0.628,
+       "D_best": 0.302,
+       "nn_a": 0.405,
+       "nn_b": 0.327
+      },
+      {
+       "a": "\u0c1e U+0C1E",
+       "b": "\u0c2e U+0C2E",
+       "transform": "mirror+rot170",
+       "words": "mirrored, then rotated 170 deg ccw",
+       "ratio": 0.696,
+       "D_identity": 0.405,
+       "D_best": 0.282,
+       "nn_a": 0.55,
+       "nn_b": 0.356
+      },
+      {
+       "a": "\u0c1f U+0C1F",
+       "b": "\u0c35 U+0C35",
+       "transform": "rot100",
+       "words": "rotated 100 deg ccw",
+       "ratio": 0.674,
+       "D_identity": 0.387,
+       "D_best": 0.261,
+       "nn_a": 0.287,
+       "nn_b": 0.373
+      },
+      {
+       "a": "\u0c27 U+0C27",
+       "b": "\u0c2e U+0C2E",
+       "transform": "mirror+rot85",
+       "words": "mirrored, then rotated 85 deg ccw",
+       "ratio": 0.603,
+       "D_identity": 0.5,
+       "D_best": 0.301,
+       "nn_a": 0.327,
+       "nn_b": 0.356
+      },
+      {
+       "a": "\u0c27 U+0C27",
+       "b": "\u0c35 U+0C35",
+       "transform": "mirror+rot315",
+       "words": "mirrored, then rotated 315 deg ccw",
+       "ratio": 0.686,
+       "D_identity": 0.45,
+       "D_best": 0.309,
+       "nn_a": 0.327,
+       "nn_b": 0.373
+      },
+      {
+       "a": "\u0c2d U+0C2D",
+       "b": "\u0c2e U+0C2E",
+       "transform": "mirror+rot240",
+       "words": "mirrored, then rotated 240 deg ccw",
+       "ratio": 0.547,
+       "D_identity": 0.547,
+       "D_best": 0.299,
+       "nn_a": 0.327,
+       "nn_b": 0.356
+      },
+      {
+       "a": "\u0c2e U+0C2E",
+       "b": "\u0c35 U+0C35",
+       "transform": "mirror+rot225",
+       "words": "mirrored, then rotated 225 deg ccw",
+       "ratio": 0.671,
+       "D_identity": 0.503,
+       "D_best": 0.338,
+       "nn_a": 0.356,
+       "nn_b": 0.373
+      },
+      {
+       "a": "\u0c32 U+0C32",
+       "b": "\u0c35 U+0C35",
+       "transform": "mirror+rot80",
+       "words": "mirrored, then rotated 80 deg ccw",
+       "ratio": 0.558,
+       "D_identity": 0.453,
+       "D_best": 0.253,
+       "nn_a": 0.287,
+       "nn_b": 0.373
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.3,
+     "sd": 0.45825756949558394,
+     "seeds": 10
+    }
+   },
+   "kannada": {
+    "n_letters": 35,
+    "flagged_small": false,
+    "mean_twins": 4.233333333333333,
+    "sd": 2.6793448618811446,
+    "full": {
+     "n_pairs": 595,
+     "n_twins": 5,
+     "abs_thr": 0.4881184697151184,
+     "search_inflation_median_ratio": 0.8733593347379712,
+     "twins": [
+      {
+       "a": "\u0c95 U+0C95",
+       "b": "\u0c9d U+0C9D",
+       "transform": "rot265",
+       "words": "rotated 265 deg ccw",
+       "ratio": 0.451,
+       "D_identity": 0.907,
+       "D_best": 0.409,
+       "nn_a": 0.43,
+       "nn_b": 0.47
+      },
+      {
+       "a": "\u0c95 U+0C95",
+       "b": "\u0c9e U+0C9E",
+       "transform": "mirror+rot270",
+       "words": "mirrored, then rotated 270 deg ccw",
+       "ratio": 0.391,
+       "D_identity": 0.575,
+       "D_best": 0.225,
+       "nn_a": 0.43,
+       "nn_b": 0.337
+      },
+      {
+       "a": "\u0c95 U+0C95",
+       "b": "\u0caf U+0CAF",
+       "transform": "rot280",
+       "words": "rotated 280 deg ccw",
+       "ratio": 0.411,
+       "D_identity": 0.692,
+       "D_best": 0.284,
+       "nn_a": 0.43,
+       "nn_b": 0.498
+      },
+      {
+       "a": "\u0c99 U+0C99",
+       "b": "\u0ca0 U+0CA0",
+       "transform": "rot205",
+       "words": "rotated 205 deg ccw",
+       "ratio": 0.581,
+       "D_identity": 0.784,
+       "D_best": 0.456,
+       "nn_a": 0.51,
+       "nn_b": 0.496
+      },
+      {
+       "a": "\u0c9e U+0C9E",
+       "b": "\u0caf U+0CAF",
+       "transform": "mirror+rot175",
+       "words": "mirrored, then rotated 175 deg ccw",
+       "ratio": 0.526,
+       "D_identity": 0.498,
+       "D_best": 0.262,
+       "nn_a": 0.337,
+       "nn_b": 0.505
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.5,
+     "sd": 0.9219544457292888,
+     "seeds": 10
+    }
+   },
+   "gujarati": {
+    "n_letters": 34,
+    "flagged_small": false,
+    "mean_twins": 4.766666666666667,
+    "sd": 1.62651638650078,
+    "full": {
+     "n_pairs": 561,
+     "n_twins": 6,
+     "abs_thr": 0.48325347900390625,
+     "search_inflation_median_ratio": 0.8665049916655133,
+     "twins": [
+      {
+       "a": "\u0a95 U+0A95",
+       "b": "\u0aa7 U+0AA7",
+       "transform": "mirror+rot185",
+       "words": "mirrored, then rotated 185 deg ccw",
+       "ratio": 0.698,
+       "D_identity": 0.337,
+       "D_best": 0.235,
+       "nn_a": 0.394,
+       "nn_b": 0.254
+      },
+      {
+       "a": "\u0a96 U+0A96",
+       "b": "\u0aa1 U+0AA1",
+       "transform": "rot130",
+       "words": "rotated 130 deg ccw",
+       "ratio": 0.457,
+       "D_identity": 0.745,
+       "D_best": 0.341,
+       "nn_a": 0.465,
+       "nn_b": 0.397
+      },
+      {
+       "a": "\u0a9e U+0A9E",
+       "b": "\u0aa6 U+0AA6",
+       "transform": "rot150",
+       "words": "rotated 150 deg ccw",
+       "ratio": 0.519,
+       "D_identity": 0.634,
+       "D_best": 0.329,
+       "nn_a": 0.347,
+       "nn_b": 0.336
+      },
+      {
+       "a": "\u0aa1 U+0AA1",
+       "b": "\u0ab3 U+0AB3",
+       "transform": "rot245",
+       "words": "rotated 245 deg ccw",
+       "ratio": 0.546,
+       "D_identity": 0.701,
+       "D_best": 0.382,
+       "nn_a": 0.397,
+       "nn_b": 0.413
+      },
+      {
+       "a": "\u0aa4 U+0AA4",
+       "b": "\u0ab3 U+0AB3",
+       "transform": "mirror+rot85",
+       "words": "mirrored, then rotated 85 deg ccw",
+       "ratio": 0.659,
+       "D_identity": 0.498,
+       "D_best": 0.328,
+       "nn_a": 0.351,
+       "nn_b": 0.413
+      },
+      {
+       "a": "\u0aa6 U+0AA6",
+       "b": "\u0aad U+0AAD",
+       "transform": "mirror+rot90",
+       "words": "mirrored, then rotated 90 deg ccw",
+       "ratio": 0.552,
+       "D_identity": 0.602,
+       "D_best": 0.332,
+       "nn_a": 0.336,
+       "nn_b": 0.347
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "seeds": 10
+    }
+   },
+   "gurmukhi": {
+    "n_letters": 33,
+    "flagged_small": false,
+    "mean_twins": 1.9333333333333333,
+    "sd": 1.0306416555826872,
+    "full": {
+     "n_pairs": 528,
+     "n_twins": 3,
+     "abs_thr": 0.3768482506275177,
+     "search_inflation_median_ratio": 0.8978465541575832,
+     "twins": [
+      {
+       "a": "\u0a18 U+0A18",
+       "b": "\u0a26 U+0A26",
+       "transform": "mirror+rot265",
+       "words": "mirrored, then rotated 265 deg ccw",
+       "ratio": 0.653,
+       "D_identity": 0.402,
+       "D_best": 0.262,
+       "nn_a": 0.276,
+       "nn_b": 0.266
+      },
+      {
+       "a": "\u0a21 U+0A21",
+       "b": "\u0a38 U+0A38",
+       "transform": "mirror+rot160",
+       "words": "mirrored, then rotated 160 deg ccw",
+       "ratio": 0.65,
+       "D_identity": 0.484,
+       "D_best": 0.314,
+       "nn_a": 0.348,
+       "nn_b": 0.357
+      },
+      {
+       "a": "\u0a32 U+0A32",
+       "b": "\u0a38 U+0A38",
+       "transform": "mirror+rot160",
+       "words": "mirrored, then rotated 160 deg ccw",
+       "ratio": 0.696,
+       "D_identity": 0.475,
+       "D_best": 0.331,
+       "nn_a": 0.348,
+       "nn_b": 0.357
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.2,
+     "sd": 0.4000000000000001,
+     "seeds": 10
+    }
+   },
+   "sinhala": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 3.966666666666667,
+    "sd": 1.6224124698183942,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 5,
+     "abs_thr": 0.49377167224884033,
+     "search_inflation_median_ratio": 0.8239029853163625,
+     "twins": [
+      {
+       "a": "\u0da1 U+0DA1",
+       "b": "\u0dab U+0DAB",
+       "transform": "rot135",
+       "words": "rotated 135 deg ccw",
+       "ratio": 0.504,
+       "D_identity": 0.576,
+       "D_best": 0.29,
+       "nn_a": 0.349,
+       "nn_b": 0.383
+      },
+      {
+       "a": "\u0da7 U+0DA7",
+       "b": "\u0da9 U+0DA9",
+       "transform": "rot45",
+       "words": "rotated 45 deg ccw",
+       "ratio": 0.523,
+       "D_identity": 0.644,
+       "D_best": 0.337,
+       "nn_a": 0.361,
+       "nn_b": 0.357
+      },
+      {
+       "a": "\u0dac U+0DAC",
+       "b": "\u0dbd U+0DBD",
+       "transform": "mirror+rot70",
+       "words": "mirrored, then rotated 70 deg ccw",
+       "ratio": 0.441,
+       "D_identity": 0.562,
+       "D_best": 0.248,
+       "nn_a": 0.35,
+       "nn_b": 0.357
+      },
+      {
+       "a": "\u0db0 U+0DB0",
+       "b": "\u0dba U+0DBA",
+       "transform": "rot115",
+       "words": "rotated 115 deg ccw",
+       "ratio": 0.679,
+       "D_identity": 0.341,
+       "D_best": 0.231,
+       "nn_a": 0.35,
+       "nn_b": 0.33
+      },
+      {
+       "a": "\u0db3 U+0DB3",
+       "b": "\u0dba U+0DBA",
+       "transform": "mirror+rot90",
+       "words": "mirrored, then rotated 90 deg ccw",
+       "ratio": 0.636,
+       "D_identity": 0.485,
+       "D_best": 0.309,
+       "nn_a": 0.41,
+       "nn_b": 0.33
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.4,
+     "sd": 0.48989794855663565,
+     "seeds": 10
+    }
+   },
+   "thai": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 4.7,
+    "sd": 1.3453624047073711,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 7,
+     "abs_thr": 0.29551875591278076,
+     "search_inflation_median_ratio": 0.8197223012007141,
+     "twins": [
+      {
+       "a": "\u0e09 U+0E09",
+       "b": "\u0e16 U+0E16",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.657,
+       "D_identity": 0.227,
+       "D_best": 0.149,
+       "nn_a": 0.169,
+       "nn_b": 0.153
+      },
+      {
+       "a": "\u0e0e U+0E0E",
+       "b": "\u0e0f U+0E0F",
+       "transform": "mirror+rot165",
+       "words": "mirrored, then rotated 165 deg ccw",
+       "ratio": 0.586,
+       "D_identity": 0.426,
+       "D_best": 0.25,
+       "nn_a": 0.268,
+       "nn_b": 0.388
+      },
+      {
+       "a": "\u0e12 U+0E12",
+       "b": "\u0e18 U+0E18",
+       "transform": "mirror+rot260",
+       "words": "mirrored, then rotated 260 deg ccw",
+       "ratio": 0.354,
+       "D_identity": 0.726,
+       "D_best": 0.257,
+       "nn_a": 0.443,
+       "nn_b": 0.427
+      },
+      {
+       "a": "\u0e17 U+0E17",
+       "b": "\u0e19 U+0E19",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.092,
+       "D_identity": 0.116,
+       "D_best": 0.011,
+       "nn_a": 0.122,
+       "nn_b": 0.032
+      },
+      {
+       "a": "\u0e17 U+0E17",
+       "b": "\u0e21 U+0E21",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.045,
+       "D_identity": 0.122,
+       "D_best": 0.006,
+       "nn_a": 0.116,
+       "nn_b": 0.032
+      },
+      {
+       "a": "\u0e19 U+0E19",
+       "b": "\u0e21 U+0E21",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.232,
+       "D_identity": 0.032,
+       "D_best": 0.007,
+       "nn_a": 0.116,
+       "nn_b": 0.122
+      },
+      {
+       "a": "\u0e1b U+0E1B",
+       "b": "\u0e24 U+0E24",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.567,
+       "D_identity": 0.235,
+       "D_best": 0.133,
+       "nn_a": 0.39,
+       "nn_b": 0.367
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.1,
+     "sd": 0.30000000000000004,
+     "seeds": 10
+    }
+   },
+   "lao": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 6.266666666666667,
+    "sd": 2.7071920672329273,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 9,
+     "abs_thr": 0.371009886264801,
+     "search_inflation_median_ratio": 0.8353496710092716,
+     "twins": [
+      {
+       "a": "\u0e81 U+0E81",
+       "b": "\u0e99 U+0E99",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.559,
+       "D_identity": 0.259,
+       "D_best": 0.145,
+       "nn_a": 0.197,
+       "nn_b": 0.146
+      },
+      {
+       "a": "\u0e81 U+0E81",
+       "b": "\u0ea1 U+0EA1",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.46,
+       "D_identity": 0.197,
+       "D_best": 0.091,
+       "nn_a": 0.243,
+       "nn_b": 0.146
+      },
+      {
+       "a": "\u0e82 U+0E82",
+       "b": "\u0ea3 U+0EA3",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.538,
+       "D_identity": 0.178,
+       "D_best": 0.095,
+       "nn_a": 0.404,
+       "nn_b": 0.348
+      },
+      {
+       "a": "\u0e8a U+0E8A",
+       "b": "\u0ea2 U+0EA2",
+       "transform": "mirror+rot185",
+       "words": "mirrored, then rotated 185 deg ccw",
+       "ratio": 0.527,
+       "D_identity": 0.358,
+       "D_best": 0.188,
+       "nn_a": 0.234,
+       "nn_b": 0.298
+      },
+      {
+       "a": "\u0e8c U+0E8C",
+       "b": "\u0e8e U+0E8E",
+       "transform": "mirror+rot100",
+       "words": "mirrored, then rotated 100 deg ccw",
+       "ratio": 0.408,
+       "D_identity": 0.752,
+       "D_best": 0.307,
+       "nn_a": 0.309,
+       "nn_b": 0.51
+      },
+      {
+       "a": "\u0e8c U+0E8C",
+       "b": "\u0ea2 U+0EA2",
+       "transform": "mirror+rot190",
+       "words": "mirrored, then rotated 190 deg ccw",
+       "ratio": 0.469,
+       "D_identity": 0.369,
+       "D_best": 0.173,
+       "nn_a": 0.309,
+       "nn_b": 0.298
+      },
+      {
+       "a": "\u0e8d U+0E8D",
+       "b": "\u0e8e U+0E8E",
+       "transform": "mirror+rot85",
+       "words": "mirrored, then rotated 85 deg ccw",
+       "ratio": 0.486,
+       "D_identity": 0.59,
+       "D_best": 0.287,
+       "nn_a": 0.293,
+       "nn_b": 0.51
+      },
+      {
+       "a": "\u0e8e U+0E8E",
+       "b": "\u0ea2 U+0EA2",
+       "transform": "rot275",
+       "words": "rotated 275 deg ccw",
+       "ratio": 0.416,
+       "D_identity": 0.712,
+       "D_best": 0.296,
+       "nn_a": 0.51,
+       "nn_b": 0.298
+      },
+      {
+       "a": "\u0ea8 U+0EA8",
+       "b": "\u0ea9 U+0EA9",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.695,
+       "D_identity": 0.339,
+       "D_best": 0.236,
+       "nn_a": 0.501,
+       "nn_b": 0.346
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.1,
+     "sd": 0.30000000000000004,
+     "seeds": 10
+    }
+   },
+   "khmer": {
+    "n_letters": 35,
+    "flagged_small": false,
+    "mean_twins": 6.566666666666666,
+    "sd": 2.472290885438488,
+    "full": {
+     "n_pairs": 595,
+     "n_twins": 7,
+     "abs_thr": 0.509958803653717,
+     "search_inflation_median_ratio": 0.8289113002905074,
+     "twins": [
+      {
+       "a": "\u1783 U+1783",
+       "b": "\u1799 U+1799",
+       "transform": "mirror+rot10",
+       "words": "mirrored, then rotated 10 deg ccw",
+       "ratio": 0.588,
+       "D_identity": 0.286,
+       "D_best": 0.168,
+       "nn_a": 0.49,
+       "nn_b": 0.561
+      },
+      {
+       "a": "\u1787 U+1787",
+       "b": "\u179e U+179E",
+       "transform": "mirror+rot15",
+       "words": "mirrored, then rotated 15 deg ccw",
+       "ratio": 0.688,
+       "D_identity": 0.457,
+       "D_best": 0.315,
+       "nn_a": 0.325,
+       "nn_b": 0.372
+      },
+      {
+       "a": "\u1787 U+1787",
+       "b": "\u17a0 U+17A0",
+       "transform": "rot270",
+       "words": "rotated 270 deg ccw",
+       "ratio": 0.421,
+       "D_identity": 0.542,
+       "D_best": 0.228,
+       "nn_a": 0.325,
+       "nn_b": 0.586
+      },
+      {
+       "a": "\u178c U+178C",
+       "b": "\u1793 U+1793",
+       "transform": "mirror+rot5",
+       "words": "mirrored, then rotated 5 deg ccw",
+       "ratio": 0.478,
+       "D_identity": 0.317,
+       "D_best": 0.151,
+       "nn_a": 0.455,
+       "nn_b": 0.362
+      },
+      {
+       "a": "\u178e U+178E",
+       "b": "\u1795 U+1795",
+       "transform": "mirror+rot90",
+       "words": "mirrored, then rotated 90 deg ccw",
+       "ratio": 0.515,
+       "D_identity": 0.576,
+       "D_best": 0.297,
+       "nn_a": 0.469,
+       "nn_b": 0.314
+      },
+      {
+       "a": "\u178e U+178E",
+       "b": "\u179a U+179A",
+       "transform": "mirror+rot280",
+       "words": "mirrored, then rotated 280 deg ccw",
+       "ratio": 0.423,
+       "D_identity": 1.052,
+       "D_best": 0.445,
+       "nn_a": 0.469,
+       "nn_b": 0.701
+      },
+      {
+       "a": "\u1790 U+1790",
+       "b": "\u1798 U+1798",
+       "transform": "mirror+rot15",
+       "words": "mirrored, then rotated 15 deg ccw",
+       "ratio": 0.662,
+       "D_identity": 0.438,
+       "D_best": 0.29,
+       "nn_a": 0.307,
+       "nn_b": 0.314
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.4,
+     "sd": 0.66332495807108,
+     "seeds": 10
+    }
+   },
+   "tibetan": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 6.7,
+    "sd": 2.297099620536007,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 9,
+     "abs_thr": 0.4928131103515625,
+     "search_inflation_median_ratio": 0.8267967813638624,
+     "twins": [
+      {
+       "a": "\u0f49 U+0F49",
+       "b": "\u0f4a U+0F4A",
+       "transform": "mirror+rot10",
+       "words": "mirrored, then rotated 10 deg ccw",
+       "ratio": 0.615,
+       "D_identity": 0.352,
+       "D_best": 0.217,
+       "nn_a": 0.368,
+       "nn_b": 0.294
+      },
+      {
+       "a": "\u0f4a U+0F4A",
+       "b": "\u0f4f U+0F4F",
+       "transform": "mirror+rot5",
+       "words": "mirrored, then rotated 5 deg ccw",
+       "ratio": 0.571,
+       "D_identity": 0.294,
+       "D_best": 0.168,
+       "nn_a": 0.352,
+       "nn_b": 0.368
+      },
+      {
+       "a": "\u0f4a U+0F4A",
+       "b": "\u0f51 U+0F51",
+       "transform": "mirror+rot20",
+       "words": "mirrored, then rotated 20 deg ccw",
+       "ratio": 0.618,
+       "D_identity": 0.404,
+       "D_best": 0.25,
+       "nn_a": 0.294,
+       "nn_b": 0.272
+      },
+      {
+       "a": "\u0f4c U+0F4C",
+       "b": "\u0f51 U+0F51",
+       "transform": "mirror+rot5",
+       "words": "mirrored, then rotated 5 deg ccw",
+       "ratio": 0.276,
+       "D_identity": 0.53,
+       "D_best": 0.146,
+       "nn_a": 0.374,
+       "nn_b": 0.272
+      },
+      {
+       "a": "\u0f4e U+0F4E",
+       "b": "\u0f53 U+0F53",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.417,
+       "D_identity": 0.318,
+       "D_best": 0.132,
+       "nn_a": 0.35,
+       "nn_b": 0.255
+      },
+      {
+       "a": "\u0f4e U+0F4E",
+       "b": "\u0f5e U+0F5E",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.589,
+       "D_identity": 0.35,
+       "D_best": 0.206,
+       "nn_a": 0.318,
+       "nn_b": 0.255
+      },
+      {
+       "a": "\u0f4f U+0F4F",
+       "b": "\u0f51 U+0F51",
+       "transform": "rot25",
+       "words": "rotated 25 deg ccw",
+       "ratio": 0.677,
+       "D_identity": 0.383,
+       "D_best": 0.259,
+       "nn_a": 0.294,
+       "nn_b": 0.272
+      },
+      {
+       "a": "\u0f56 U+0F56",
+       "b": "\u0f58 U+0F58",
+       "transform": "rot275",
+       "words": "rotated 275 deg ccw",
+       "ratio": 0.679,
+       "D_identity": 0.542,
+       "D_best": 0.368,
+       "nn_a": 0.504,
+       "nn_b": 0.447
+      },
+      {
+       "a": "\u0f56 U+0F56",
+       "b": "\u0f59 U+0F59",
+       "transform": "rot120",
+       "words": "rotated 120 deg ccw",
+       "ratio": 0.599,
+       "D_identity": 0.559,
+       "D_best": 0.335,
+       "nn_a": 0.504,
+       "nn_b": 0.401
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.1,
+     "sd": 0.30000000000000004,
+     "seeds": 10
+    }
+   },
+   "myanmar": {
+    "n_letters": 34,
+    "flagged_small": false,
+    "mean_twins": 8.366666666666667,
+    "sd": 2.3019315560826064,
+    "full": {
+     "n_pairs": 561,
+     "n_twins": 11,
+     "abs_thr": 0.4928669035434723,
+     "search_inflation_median_ratio": 0.8060764337604407,
+     "twins": [
+      {
+       "a": "\u1001 U+1001",
+       "b": "\u1016 U+1016",
+       "transform": "mirror+rot90",
+       "words": "mirrored, then rotated 90 deg ccw",
+       "ratio": 0.678,
+       "D_identity": 0.171,
+       "D_best": 0.116,
+       "nn_a": 0.409,
+       "nn_b": 0.382
+      },
+      {
+       "a": "\u1002 U+1002",
+       "b": "\u1004 U+1004",
+       "transform": "rot85",
+       "words": "rotated 85 deg ccw",
+       "ratio": 0.461,
+       "D_identity": 0.291,
+       "D_best": 0.134,
+       "nn_a": 0.149,
+       "nn_b": 0.31
+      },
+      {
+       "a": "\u1002 U+1002",
+       "b": "\u1015 U+1015",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.034,
+       "D_identity": 0.149,
+       "D_best": 0.005,
+       "nn_a": 0.291,
+       "nn_b": 0.235
+      },
+      {
+       "a": "\u1003 U+1003",
+       "b": "\u100c U+100C",
+       "transform": "rot95",
+       "words": "rotated 95 deg ccw",
+       "ratio": 0.259,
+       "D_identity": 1.024,
+       "D_best": 0.265,
+       "nn_a": 0.317,
+       "nn_b": 0.32
+      },
+      {
+       "a": "\u1003 U+1003",
+       "b": "\u100d U+100D",
+       "transform": "rot95",
+       "words": "rotated 95 deg ccw",
+       "ratio": 0.325,
+       "D_identity": 0.944,
+       "D_best": 0.307,
+       "nn_a": 0.317,
+       "nn_b": 0.32
+      },
+      {
+       "a": "\u1003 U+1003",
+       "b": "\u1020 U+1020",
+       "transform": "mirror+rot270",
+       "words": "mirrored, then rotated 270 deg ccw",
+       "ratio": 0.275,
+       "D_identity": 0.922,
+       "D_best": 0.253,
+       "nn_a": 0.317,
+       "nn_b": 0.268
+      },
+      {
+       "a": "\u1004 U+1004",
+       "b": "\u100e U+100E",
+       "transform": "mirror+rot260",
+       "words": "mirrored, then rotated 260 deg ccw",
+       "ratio": 0.455,
+       "D_identity": 0.357,
+       "D_best": 0.162,
+       "nn_a": 0.291,
+       "nn_b": 0.235
+      },
+      {
+       "a": "\u1004 U+1004",
+       "b": "\u1015 U+1015",
+       "transform": "mirror+rot260",
+       "words": "mirrored, then rotated 260 deg ccw",
+       "ratio": 0.454,
+       "D_identity": 0.31,
+       "D_best": 0.14,
+       "nn_a": 0.291,
+       "nn_b": 0.149
+      },
+      {
+       "a": "\u1005 U+1005",
+       "b": "\u1013 U+1013",
+       "transform": "rot105",
+       "words": "rotated 105 deg ccw",
+       "ratio": 0.311,
+       "D_identity": 0.234,
+       "D_best": 0.073,
+       "nn_a": 0.494,
+       "nn_b": 0.36
+      },
+      {
+       "a": "\u100c U+100C",
+       "b": "\u100d U+100D",
+       "transform": "mirror+rot5",
+       "words": "mirrored, then rotated 5 deg ccw",
+       "ratio": 0.605,
+       "D_identity": 0.32,
+       "D_best": 0.194,
+       "nn_a": 0.457,
+       "nn_b": 0.526
+      },
+      {
+       "a": "\u1014 U+1014",
+       "b": "\u101b U+101B",
+       "transform": "mirror+rot25",
+       "words": "mirrored, then rotated 25 deg ccw",
+       "ratio": 0.606,
+       "D_identity": 0.35,
+       "D_best": 0.212,
+       "nn_a": 0.443,
+       "nn_b": 0.477
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 1.2,
+     "sd": 0.8717797887081347,
+     "seeds": 10
+    }
+   },
+   "ethiopic": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 8.633333333333333,
+    "sd": 2.359142970562733,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 13,
+     "abs_thr": 0.4883517920970917,
+     "search_inflation_median_ratio": 0.8035802013313117,
+     "twins": [
+      {
+       "a": "\u1200 U+1200",
+       "b": "\u1205 U+1205",
+       "transform": "mirror+rot25",
+       "words": "mirrored, then rotated 25 deg ccw",
+       "ratio": 0.62,
+       "D_identity": 0.387,
+       "D_best": 0.24,
+       "nn_a": 0.449,
+       "nn_b": 0.455
+      },
+      {
+       "a": "\u1201 U+1201",
+       "b": "\u1223 U+1223",
+       "transform": "mirror+rot185",
+       "words": "mirrored, then rotated 185 deg ccw",
+       "ratio": 0.688,
+       "D_identity": 0.516,
+       "D_best": 0.355,
+       "nn_a": 0.42,
+       "nn_b": 0.372
+      },
+      {
+       "a": "\u1202 U+1202",
+       "b": "\u120f U+120F",
+       "transform": "mirror+rot210",
+       "words": "mirrored, then rotated 210 deg ccw",
+       "ratio": 0.541,
+       "D_identity": 0.645,
+       "D_best": 0.349,
+       "nn_a": 0.558,
+       "nn_b": 0.368
+      },
+      {
+       "a": "\u1202 U+1202",
+       "b": "\u1221 U+1221",
+       "transform": "rot110",
+       "words": "rotated 110 deg ccw",
+       "ratio": 0.527,
+       "D_identity": 0.843,
+       "D_best": 0.444,
+       "nn_a": 0.558,
+       "nn_b": 0.451
+      },
+      {
+       "a": "\u1203 U+1203",
+       "b": "\u120b U+120B",
+       "transform": "rot45",
+       "words": "rotated 45 deg ccw",
+       "ratio": 0.672,
+       "D_identity": 0.361,
+       "D_best": 0.243,
+       "nn_a": 0.508,
+       "nn_b": 0.281
+      },
+      {
+       "a": "\u1204 U+1204",
+       "b": "\u120c U+120C",
+       "transform": "rot25",
+       "words": "rotated 25 deg ccw",
+       "ratio": 0.662,
+       "D_identity": 0.534,
+       "D_best": 0.354,
+       "nn_a": 0.455,
+       "nn_b": 0.537
+      },
+      {
+       "a": "\u1206 U+1206",
+       "b": "\u120c U+120C",
+       "transform": "mirror+rot170",
+       "words": "mirrored, then rotated 170 deg ccw",
+       "ratio": 0.513,
+       "D_identity": 0.671,
+       "D_best": 0.344,
+       "nn_a": 0.462,
+       "nn_b": 0.534
+      },
+      {
+       "a": "\u1207 U+1207",
+       "b": "\u1214 U+1214",
+       "transform": "mirror+rot175",
+       "words": "mirrored, then rotated 175 deg ccw",
+       "ratio": 0.465,
+       "D_identity": 0.496,
+       "D_best": 0.231,
+       "nn_a": 0.327,
+       "nn_b": 0.359
+      },
+      {
+       "a": "\u1209 U+1209",
+       "b": "\u1223 U+1223",
+       "transform": "rot195",
+       "words": "rotated 195 deg ccw",
+       "ratio": 0.591,
+       "D_identity": 0.448,
+       "D_best": 0.265,
+       "nn_a": 0.346,
+       "nn_b": 0.372
+      },
+      {
+       "a": "\u120a U+120A",
+       "b": "\u120b U+120B",
+       "transform": "rot330",
+       "words": "rotated 330 deg ccw",
+       "ratio": 0.651,
+       "D_identity": 0.402,
+       "D_best": 0.262,
+       "nn_a": 0.322,
+       "nn_b": 0.281
+      },
+      {
+       "a": "\u120e U+120E",
+       "b": "\u1214 U+1214",
+       "transform": "rot335",
+       "words": "rotated 335 deg ccw",
+       "ratio": 0.679,
+       "D_identity": 0.359,
+       "D_best": 0.244,
+       "nn_a": 0.327,
+       "nn_b": 0.444
+      },
+      {
+       "a": "\u1213 U+1213",
+       "b": "\u1216 U+1216",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.0,
+       "D_identity": 0.031,
+       "D_best": 0.0,
+       "nn_a": 0.232,
+       "nn_b": 0.232
+      },
+      {
+       "a": "\u1215 U+1215",
+       "b": "\u1223 U+1223",
+       "transform": "rot190",
+       "words": "rotated 190 deg ccw",
+       "ratio": 0.612,
+       "D_identity": 0.372,
+       "D_best": 0.228,
+       "nn_a": 0.232,
+       "nn_b": 0.375
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.4,
+     "sd": 0.66332495807108,
+     "seeds": 10
+    }
+   },
+   "georgian": {
+    "n_letters": 33,
+    "flagged_small": false,
+    "mean_twins": 5.866666666666666,
+    "sd": 1.1469767022723503,
+    "full": {
+     "n_pairs": 528,
+     "n_twins": 8,
+     "abs_thr": 0.41559016704559326,
+     "search_inflation_median_ratio": 0.8435090627043147,
+     "twins": [
+      {
+       "a": "\u10d1 U+10D1",
+       "b": "\u10d2 U+10D2",
+       "transform": "mirror+rot350",
+       "words": "mirrored, then rotated 350 deg ccw",
+       "ratio": 0.541,
+       "D_identity": 0.326,
+       "D_best": 0.176,
+       "nn_a": 0.325,
+       "nn_b": 0.266
+      },
+      {
+       "a": "\u10d3 U+10D3",
+       "b": "\u10e4 U+10E4",
+       "transform": "mirror+rot130",
+       "words": "mirrored, then rotated 130 deg ccw",
+       "ratio": 0.588,
+       "D_identity": 0.613,
+       "D_best": 0.36,
+       "nn_a": 0.623,
+       "nn_b": 0.579
+      },
+      {
+       "a": "\u10d4 U+10D4",
+       "b": "\u10d5 U+10D5",
+       "transform": "mirror+rot175",
+       "words": "mirrored, then rotated 175 deg ccw",
+       "ratio": 0.587,
+       "D_identity": 0.234,
+       "D_best": 0.137,
+       "nn_a": 0.216,
+       "nn_b": 0.157
+      },
+      {
+       "a": "\u10d8 U+10D8",
+       "b": "\u10e2 U+10E2",
+       "transform": "rot210",
+       "words": "rotated 210 deg ccw",
+       "ratio": 0.639,
+       "D_identity": 0.576,
+       "D_best": 0.368,
+       "nn_a": 0.413,
+       "nn_b": 0.423
+      },
+      {
+       "a": "\u10d9 U+10D9",
+       "b": "\u10e1 U+10E1",
+       "transform": "mirror+rot5",
+       "words": "mirrored, then rotated 5 deg ccw",
+       "ratio": 0.54,
+       "D_identity": 0.298,
+       "D_best": 0.161,
+       "nn_a": 0.304,
+       "nn_b": 0.329
+      },
+      {
+       "a": "\u10da U+10DA",
+       "b": "\u10e0 U+10E0",
+       "transform": "rot300",
+       "words": "rotated 300 deg ccw",
+       "ratio": 0.629,
+       "D_identity": 0.476,
+       "D_best": 0.299,
+       "nn_a": 0.563,
+       "nn_b": 0.466
+      },
+      {
+       "a": "\u10e8 U+10E8",
+       "b": "\u10ec U+10EC",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.095,
+       "D_identity": 0.091,
+       "D_best": 0.009,
+       "nn_a": 0.138,
+       "nn_b": 0.201
+      },
+      {
+       "a": "\u10eb U+10EB",
+       "b": "\u10ee U+10EE",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.0,
+       "D_identity": 0.076,
+       "D_best": 0.0,
+       "nn_a": 0.228,
+       "nn_b": 0.259
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.1,
+     "sd": 0.30000000000000004,
+     "seeds": 10
+    }
+   },
+   "armenian": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 7.4,
+    "sd": 2.615339366124404,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 8,
+     "abs_thr": 0.4790929853916168,
+     "search_inflation_median_ratio": 0.8203941837808101,
+     "twins": [
+      {
+       "a": "\u0532 U+0532",
+       "b": "\u0535 U+0535",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.633,
+       "D_identity": 0.336,
+       "D_best": 0.213,
+       "nn_a": 0.309,
+       "nn_b": 0.242
+      },
+      {
+       "a": "\u0533 U+0533",
+       "b": "\u053a U+053A",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.304,
+       "D_identity": 0.319,
+       "D_best": 0.097,
+       "nn_a": 0.396,
+       "nn_b": 0.444
+      },
+      {
+       "a": "\u0535 U+0535",
+       "b": "\u0547 U+0547",
+       "transform": "mirror+rot5",
+       "words": "mirrored, then rotated 5 deg ccw",
+       "ratio": 0.56,
+       "D_identity": 0.371,
+       "D_best": 0.208,
+       "nn_a": 0.242,
+       "nn_b": 0.399
+      },
+      {
+       "a": "\u0537 U+0537",
+       "b": "\u053f U+053F",
+       "transform": "mirror+rot240",
+       "words": "mirrored, then rotated 240 deg ccw",
+       "ratio": 0.539,
+       "D_identity": 0.546,
+       "D_best": 0.295,
+       "nn_a": 0.384,
+       "nn_b": 0.312
+      },
+      {
+       "a": "\u053b U+053B",
+       "b": "\u054e U+054E",
+       "transform": "rot195",
+       "words": "rotated 195 deg ccw",
+       "ratio": 0.47,
+       "D_identity": 0.638,
+       "D_best": 0.3,
+       "nn_a": 0.438,
+       "nn_b": 0.348
+      },
+      {
+       "a": "\u0540 U+0540",
+       "b": "\u0550 U+0550",
+       "transform": "mirror+rot155",
+       "words": "mirrored, then rotated 155 deg ccw",
+       "ratio": 0.43,
+       "D_identity": 0.578,
+       "D_best": 0.249,
+       "nn_a": 0.406,
+       "nn_b": 0.417
+      },
+      {
+       "a": "\u0548 U+0548",
+       "b": "\u054d U+054D",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.014,
+       "D_identity": 0.134,
+       "D_best": 0.002,
+       "nn_a": 0.337,
+       "nn_b": 0.304
+      },
+      {
+       "a": "\u054e U+054E",
+       "b": "\u0552 U+0552",
+       "transform": "mirror+rot235",
+       "words": "mirrored, then rotated 235 deg ccw",
+       "ratio": 0.527,
+       "D_identity": 0.554,
+       "D_best": 0.292,
+       "nn_a": 0.348,
+       "nn_b": 0.39
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.2,
+     "sd": 0.4000000000000001,
+     "seeds": 10
+    }
+   },
+   "hebrew": {
+    "n_letters": 27,
+    "flagged_small": false,
+    "mean_twins": 4.0,
+    "sd": 0.0,
+    "full": {
+     "n_pairs": 351,
+     "n_twins": 4,
+     "abs_thr": 0.4678364098072052,
+     "search_inflation_median_ratio": 0.8236648886865172,
+     "twins": [
+      {
+       "a": "\u05d6 U+05D6",
+       "b": "\u05d9 U+05D9",
+       "transform": "mirror+rot15",
+       "words": "mirrored, then rotated 15 deg ccw",
+       "ratio": 0.533,
+       "D_identity": 0.532,
+       "D_best": 0.284,
+       "nn_a": 0.387,
+       "nn_b": 0.413
+      },
+      {
+       "a": "\u05dd U+05DD",
+       "b": "\u05e1 U+05E1",
+       "transform": "rot170",
+       "words": "rotated 170 deg ccw",
+       "ratio": 0.656,
+       "D_identity": 0.506,
+       "D_best": 0.332,
+       "nn_a": 0.528,
+       "nn_b": 0.611
+      },
+      {
+       "a": "\u05de U+05DE",
+       "b": "\u05e4 U+05E4",
+       "transform": "mirror+rot205",
+       "words": "mirrored, then rotated 205 deg ccw",
+       "ratio": 0.693,
+       "D_identity": 0.566,
+       "D_best": 0.392,
+       "nn_a": 0.529,
+       "nn_b": 0.458
+      },
+      {
+       "a": "\u05de U+05DE",
+       "b": "\u05e9 U+05E9",
+       "transform": "rot265",
+       "words": "rotated 265 deg ccw",
+       "ratio": 0.683,
+       "D_identity": 0.529,
+       "D_best": 0.361,
+       "nn_a": 0.529,
+       "nn_b": 0.588
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.1,
+     "sd": 0.30000000000000004,
+     "seeds": 10
+    }
+   },
+   "arabic": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 5.033333333333333,
+    "sd": 2.401157128460267,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 5,
+     "abs_thr": 0.7003740072250366,
+     "search_inflation_median_ratio": 0.7912602268222281,
+     "twins": [
+      {
+       "a": "\u0627 U+0627",
+       "b": "\u0640 U+0640",
+       "transform": "mirror+rot85",
+       "words": "mirrored, then rotated 85 deg ccw",
+       "ratio": 0.259,
+       "D_identity": 1.568,
+       "D_best": 0.406,
+       "nn_a": 0.904,
+       "nn_b": 1.071
+      },
+      {
+       "a": "\u062f U+062F",
+       "b": "\u0649 U+0649",
+       "transform": "rot335",
+       "words": "rotated 335 deg ccw",
+       "ratio": 0.605,
+       "D_identity": 0.486,
+       "D_best": 0.294,
+       "nn_a": 0.412,
+       "nn_b": 0.592
+      },
+      {
+       "a": "\u0633 U+0633",
+       "b": "\u0645 U+0645",
+       "transform": "mirror+rot270",
+       "words": "mirrored, then rotated 270 deg ccw",
+       "ratio": 0.37,
+       "D_identity": 0.868,
+       "D_best": 0.321,
+       "nn_a": 0.348,
+       "nn_b": 0.396
+      },
+      {
+       "a": "\u0635 U+0635",
+       "b": "\u0645 U+0645",
+       "transform": "mirror+rot265",
+       "words": "mirrored, then rotated 265 deg ccw",
+       "ratio": 0.377,
+       "D_identity": 0.902,
+       "D_best": 0.34,
+       "nn_a": 0.348,
+       "nn_b": 0.396
+      },
+      {
+       "a": "\u0644 U+0644",
+       "b": "\u0645 U+0645",
+       "transform": "rot185",
+       "words": "rotated 185 deg ccw",
+       "ratio": 0.471,
+       "D_identity": 0.396,
+       "D_best": 0.186,
+       "nn_a": 0.49,
+       "nn_b": 0.508
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.6,
+     "sd": 0.48989794855663565,
+     "seeds": 10
+    }
+   },
+   "syriac": {
+    "n_letters": 28,
+    "flagged_small": false,
+    "mean_twins": 12.233333333333333,
+    "sd": 1.1742609969205693,
+    "full": {
+     "n_pairs": 378,
+     "n_twins": 13,
+     "abs_thr": 0.6185347437858582,
+     "search_inflation_median_ratio": 0.8094980793799316,
+     "twins": [
+      {
+       "a": "\u0712 U+0712",
+       "b": "\u071b U+071B",
+       "transform": "mirror+rot135",
+       "words": "mirrored, then rotated 135 deg ccw",
+       "ratio": 0.504,
+       "D_identity": 0.617,
+       "D_best": 0.31,
+       "nn_a": 0.411,
+       "nn_b": 0.341
+      },
+      {
+       "a": "\u0712 U+0712",
+       "b": "\u071f U+071F",
+       "transform": "rot130",
+       "words": "rotated 130 deg ccw",
+       "ratio": 0.388,
+       "D_identity": 0.691,
+       "D_best": 0.268,
+       "nn_a": 0.411,
+       "nn_b": 0.474
+      },
+      {
+       "a": "\u0712 U+0712",
+       "b": "\u0720 U+0720",
+       "transform": "mirror+rot115",
+       "words": "mirrored, then rotated 115 deg ccw",
+       "ratio": 0.396,
+       "D_identity": 0.837,
+       "D_best": 0.332,
+       "nn_a": 0.411,
+       "nn_b": 0.598
+      },
+      {
+       "a": "\u0713 U+0713",
+       "b": "\u071d U+071D",
+       "transform": "rot300",
+       "words": "rotated 300 deg ccw",
+       "ratio": 0.456,
+       "D_identity": 1.116,
+       "D_best": 0.509,
+       "nn_a": 0.568,
+       "nn_b": 0.635
+      },
+      {
+       "a": "\u0713 U+0713",
+       "b": "\u0720 U+0720",
+       "transform": "mirror+rot230",
+       "words": "mirrored, then rotated 230 deg ccw",
+       "ratio": 0.549,
+       "D_identity": 0.908,
+       "D_best": 0.498,
+       "nn_a": 0.568,
+       "nn_b": 0.598
+      },
+      {
+       "a": "\u0713 U+0713",
+       "b": "\u072b U+072B",
+       "transform": "mirror+rot345",
+       "words": "mirrored, then rotated 345 deg ccw",
+       "ratio": 0.645,
+       "D_identity": 0.623,
+       "D_best": 0.402,
+       "nn_a": 0.568,
+       "nn_b": 0.412
+      },
+      {
+       "a": "\u0716 U+0716",
+       "b": "\u071d U+071D",
+       "transform": "rot315",
+       "words": "rotated 315 deg ccw",
+       "ratio": 0.345,
+       "D_identity": 0.956,
+       "D_best": 0.329,
+       "nn_a": 0.395,
+       "nn_b": 0.635
+      },
+      {
+       "a": "\u0716 U+0716",
+       "b": "\u0720 U+0720",
+       "transform": "mirror+rot200",
+       "words": "mirrored, then rotated 200 deg ccw",
+       "ratio": 0.566,
+       "D_identity": 0.666,
+       "D_best": 0.377,
+       "nn_a": 0.395,
+       "nn_b": 0.598
+      },
+      {
+       "a": "\u0719 U+0719",
+       "b": "\u0722 U+0722",
+       "transform": "mirror+rot85",
+       "words": "mirrored, then rotated 85 deg ccw",
+       "ratio": 0.22,
+       "D_identity": 1.264,
+       "D_best": 0.278,
+       "nn_a": 0.635,
+       "nn_b": 0.647
+      },
+      {
+       "a": "\u071d U+071D",
+       "b": "\u0722 U+0722",
+       "transform": "rot270",
+       "words": "rotated 270 deg ccw",
+       "ratio": 0.35,
+       "D_identity": 1.258,
+       "D_best": 0.441,
+       "nn_a": 0.635,
+       "nn_b": 0.647
+      },
+      {
+       "a": "\u071f U+071F",
+       "b": "\u0720 U+0720",
+       "transform": "rot280",
+       "words": "rotated 280 deg ccw",
+       "ratio": 0.477,
+       "D_identity": 0.909,
+       "D_best": 0.434,
+       "nn_a": 0.474,
+       "nn_b": 0.598
+      },
+      {
+       "a": "\u071f U+071F",
+       "b": "\u0728 U+0728",
+       "transform": "rot250",
+       "words": "rotated 250 deg ccw",
+       "ratio": 0.62,
+       "D_identity": 0.474,
+       "D_best": 0.294,
+       "nn_a": 0.558,
+       "nn_b": 0.337
+      },
+      {
+       "a": "\u0726 U+0726",
+       "b": "\u072c U+072C",
+       "transform": "rot260",
+       "words": "rotated 260 deg ccw",
+       "ratio": 0.515,
+       "D_identity": 0.457,
+       "D_best": 0.235,
+       "nn_a": 0.337,
+       "nn_b": 0.341
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.9,
+     "sd": 0.9433981132056605,
+     "seeds": 10
+    }
+   },
+   "gothic": {
+    "n_letters": 27,
+    "flagged_small": false,
+    "mean_twins": 4.0,
+    "sd": 0.0,
+    "full": {
+     "n_pairs": 351,
+     "n_twins": 4,
+     "abs_thr": 0.5003190636634827,
+     "search_inflation_median_ratio": 0.8467878967612302,
+     "twins": [
+      {
+       "a": "\ud800\udf30 U+10330",
+       "b": "\ud800\udf33 U+10333",
+       "transform": "rot215",
+       "words": "rotated 215 deg ccw",
+       "ratio": 0.605,
+       "D_identity": 0.601,
+       "D_best": 0.364,
+       "nn_a": 0.458,
+       "nn_b": 0.505
+      },
+      {
+       "a": "\ud800\udf35 U+10335",
+       "b": "\ud800\udf3f U+1033F",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.179,
+       "D_identity": 0.139,
+       "D_best": 0.025,
+       "nn_a": 0.221,
+       "nn_b": 0.109
+      },
+      {
+       "a": "\ud800\udf36 U+10336",
+       "b": "\ud800\udf3c U+1033C",
+       "transform": "rot95",
+       "words": "rotated 95 deg ccw",
+       "ratio": 0.61,
+       "D_identity": 0.532,
+       "D_best": 0.325,
+       "nn_a": 0.374,
+       "nn_b": 0.377
+      },
+      {
+       "a": "\ud800\udf37 U+10337",
+       "b": "\ud800\udf41 U+10341",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.612,
+       "D_identity": 0.203,
+       "D_best": 0.124,
+       "nn_a": 0.452,
+       "nn_b": 0.409
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.1,
+     "sd": 0.30000000000000004,
+     "seeds": 10
+    }
+   },
+   "glagolitic": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 6.966666666666667,
+    "sd": 2.213343373471204,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 10,
+     "abs_thr": 0.5681828260421753,
+     "search_inflation_median_ratio": 0.821281059900683,
+     "twins": [
+      {
+       "a": "\u2c02 U+2C02",
+       "b": "\u2c15 U+2C15",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.0,
+       "D_identity": 0.061,
+       "D_best": 0.0,
+       "nn_a": 0.233,
+       "nn_b": 0.177
+      },
+      {
+       "a": "\u2c03 U+2C03",
+       "b": "\u2c1a U+2C1A",
+       "transform": "rot90",
+       "words": "rotated 90 deg ccw",
+       "ratio": 0.68,
+       "D_identity": 0.408,
+       "D_best": 0.277,
+       "nn_a": 0.439,
+       "nn_b": 0.413
+      },
+      {
+       "a": "\u2c03 U+2C03",
+       "b": "\u2c20 U+2C20",
+       "transform": "rot95",
+       "words": "rotated 95 deg ccw",
+       "ratio": 0.529,
+       "D_identity": 0.516,
+       "D_best": 0.273,
+       "nn_a": 0.408,
+       "nn_b": 0.345
+      },
+      {
+       "a": "\u2c03 U+2C03",
+       "b": "\u2c23 U+2C23",
+       "transform": "rot270",
+       "words": "rotated 270 deg ccw",
+       "ratio": 0.63,
+       "D_identity": 0.487,
+       "D_best": 0.307,
+       "nn_a": 0.408,
+       "nn_b": 0.405
+      },
+      {
+       "a": "\u2c09 U+2C09",
+       "b": "\u2c1d U+2C1D",
+       "transform": "mirror+rot15",
+       "words": "mirrored, then rotated 15 deg ccw",
+       "ratio": 0.686,
+       "D_identity": 0.567,
+       "D_best": 0.389,
+       "nn_a": 0.554,
+       "nn_b": 0.588
+      },
+      {
+       "a": "\u2c0a U+2C0A",
+       "b": "\u2c1f U+2C1F",
+       "transform": "rot280",
+       "words": "rotated 280 deg ccw",
+       "ratio": 0.562,
+       "D_identity": 0.566,
+       "D_best": 0.318,
+       "nn_a": 0.503,
+       "nn_b": 0.345
+      },
+      {
+       "a": "\u2c10 U+2C10",
+       "b": "\u2c13 U+2C13",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.207,
+       "D_identity": 0.266,
+       "D_best": 0.055,
+       "nn_a": 0.637,
+       "nn_b": 0.576
+      },
+      {
+       "a": "\u2c14 U+2C14",
+       "b": "\u2c23 U+2C23",
+       "transform": "mirror+rot335",
+       "words": "mirrored, then rotated 335 deg ccw",
+       "ratio": 0.685,
+       "D_identity": 0.565,
+       "D_best": 0.388,
+       "nn_a": 0.486,
+       "nn_b": 0.405
+      },
+      {
+       "a": "\u2c16 U+2C16",
+       "b": "\u2c19 U+2C19",
+       "transform": "rot140",
+       "words": "rotated 140 deg ccw",
+       "ratio": 0.389,
+       "D_identity": 1.035,
+       "D_best": 0.403,
+       "nn_a": 0.749,
+       "nn_b": 0.489
+      },
+      {
+       "a": "\u2c17 U+2C17",
+       "b": "\u2c23 U+2C23",
+       "transform": "mirror+rot335",
+       "words": "mirrored, then rotated 335 deg ccw",
+       "ratio": 0.487,
+       "D_identity": 0.799,
+       "D_best": 0.389,
+       "nn_a": 0.567,
+       "nn_b": 0.405
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.1,
+     "sd": 0.30000000000000004,
+     "seeds": 10
+    }
+   },
+   "coptic": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 1.3,
+    "sd": 0.8621678104251707,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 1,
+     "abs_thr": 0.5006258487701416,
+     "search_inflation_median_ratio": 0.8841736563364326,
+     "twins": [
+      {
+       "a": "\u2c9e U+2C9E",
+       "b": "\u2c9f U+2C9F",
+       "transform": "rot150",
+       "words": "rotated 150 deg ccw",
+       "ratio": 0.292,
+       "D_identity": 0.515,
+       "D_best": 0.15,
+       "nn_a": 0.353,
+       "nn_b": 0.483
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.1,
+     "sd": 0.30000000000000004,
+     "seeds": 10
+    }
+   },
+   "cyrillic": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 4.7,
+    "sd": 1.5524174696260022,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 6,
+     "abs_thr": 0.566925585269928,
+     "search_inflation_median_ratio": 0.8383789144168168,
+     "twins": [
+      {
+       "a": "\u0415 U+0415",
+       "b": "\u0417 U+0417",
+       "transform": "mirror+rot355",
+       "words": "mirrored, then rotated 355 deg ccw",
+       "ratio": 0.592,
+       "D_identity": 0.327,
+       "D_best": 0.193,
+       "nn_a": 0.396,
+       "nn_b": 0.475
+      },
+      {
+       "a": "\u0417 U+0417",
+       "b": "\u0421 U+0421",
+       "transform": "mirror+rot350",
+       "words": "mirrored, then rotated 350 deg ccw",
+       "ratio": 0.619,
+       "D_identity": 0.498,
+       "D_best": 0.308,
+       "nn_a": 0.327,
+       "nn_b": 0.396
+      },
+      {
+       "a": "\u041a U+041A",
+       "b": "\u0428 U+0428",
+       "transform": "mirror+rot260",
+       "words": "mirrored, then rotated 260 deg ccw",
+       "ratio": 0.622,
+       "D_identity": 0.625,
+       "D_best": 0.389,
+       "nn_a": 0.414,
+       "nn_b": 0.515
+      },
+      {
+       "a": "\u0420 U+0420",
+       "b": "\u042a U+042A",
+       "transform": "rot235",
+       "words": "rotated 235 deg ccw",
+       "ratio": 0.443,
+       "D_identity": 0.524,
+       "D_best": 0.232,
+       "nn_a": 0.265,
+       "nn_b": 0.341
+      },
+      {
+       "a": "\u0420 U+0420",
+       "b": "\u042c U+042C",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.126,
+       "D_identity": 0.265,
+       "D_best": 0.033,
+       "nn_a": 0.524,
+       "nn_b": 0.341
+      },
+      {
+       "a": "\u042a U+042A",
+       "b": "\u042c U+042C",
+       "transform": "mirror+rot60",
+       "words": "mirrored, then rotated 60 deg ccw",
+       "ratio": 0.619,
+       "D_identity": 0.341,
+       "D_best": 0.211,
+       "nn_a": 0.524,
+       "nn_b": 0.265
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "seeds": 10
+    }
+   },
+   "cherokee": {
+    "n_letters": 33,
+    "flagged_small": false,
+    "mean_twins": 11.833333333333334,
+    "sd": 2.5830645021412497,
+    "full": {
+     "n_pairs": 528,
+     "n_twins": 17,
+     "abs_thr": 0.559812605381012,
+     "search_inflation_median_ratio": 0.8400140678688556,
+     "twins": [
+      {
+       "a": "\u13a1 U+13A1",
+       "b": "\u13ad U+13AD",
+       "transform": "rot70",
+       "words": "rotated 70 deg ccw",
+       "ratio": 0.508,
+       "D_identity": 0.482,
+       "D_best": 0.245,
+       "nn_a": 0.334,
+       "nn_b": 0.372
+      },
+      {
+       "a": "\u13a4 U+13A4",
+       "b": "\u13a7 U+13A7",
+       "transform": "mirror+rot70",
+       "words": "mirrored, then rotated 70 deg ccw",
+       "ratio": 0.626,
+       "D_identity": 0.678,
+       "D_best": 0.424,
+       "nn_a": 0.44,
+       "nn_b": 0.43
+      },
+      {
+       "a": "\u13a4 U+13A4",
+       "b": "\u13af U+13AF",
+       "transform": "rot215",
+       "words": "rotated 215 deg ccw",
+       "ratio": 0.641,
+       "D_identity": 0.592,
+       "D_best": 0.379,
+       "nn_a": 0.44,
+       "nn_b": 0.447
+      },
+      {
+       "a": "\u13a7 U+13A7",
+       "b": "\u13ba U+13BA",
+       "transform": "rot270",
+       "words": "rotated 270 deg ccw",
+       "ratio": 0.684,
+       "D_identity": 0.43,
+       "D_best": 0.294,
+       "nn_a": 0.466,
+       "nn_b": 0.537
+      },
+      {
+       "a": "\u13a8 U+13A8",
+       "b": "\u13b0 U+13B0",
+       "transform": "mirror+rot175",
+       "words": "mirrored, then rotated 175 deg ccw",
+       "ratio": 0.688,
+       "D_identity": 0.553,
+       "D_best": 0.38,
+       "nn_a": 0.476,
+       "nn_b": 0.469
+      },
+      {
+       "a": "\u13a8 U+13A8",
+       "b": "\u13b8 U+13B8",
+       "transform": "rot185",
+       "words": "rotated 185 deg ccw",
+       "ratio": 0.451,
+       "D_identity": 0.713,
+       "D_best": 0.321,
+       "nn_a": 0.476,
+       "nn_b": 0.45
+      },
+      {
+       "a": "\u13a8 U+13A8",
+       "b": "\u13bc U+13BC",
+       "transform": "rot75",
+       "words": "rotated 75 deg ccw",
+       "ratio": 0.571,
+       "D_identity": 0.741,
+       "D_best": 0.423,
+       "nn_a": 0.476,
+       "nn_b": 0.446
+      },
+      {
+       "a": "\u13ab U+13AB",
+       "b": "\u13b1 U+13B1",
+       "transform": "rot175",
+       "words": "rotated 175 deg ccw",
+       "ratio": 0.51,
+       "D_identity": 0.72,
+       "D_best": 0.367,
+       "nn_a": 0.596,
+       "nn_b": 0.469
+      },
+      {
+       "a": "\u13ab U+13AB",
+       "b": "\u13b5 U+13B5",
+       "transform": "rot165",
+       "words": "rotated 165 deg ccw",
+       "ratio": 0.578,
+       "D_identity": 0.596,
+       "D_best": 0.344,
+       "nn_a": 0.63,
+       "nn_b": 0.363
+      },
+      {
+       "a": "\u13ac U+13AC",
+       "b": "\u13b3 U+13B3",
+       "transform": "rot100",
+       "words": "rotated 100 deg ccw",
+       "ratio": 0.504,
+       "D_identity": 0.677,
+       "D_best": 0.342,
+       "nn_a": 0.448,
+       "nn_b": 0.626
+      },
+      {
+       "a": "\u13af U+13AF",
+       "b": "\u13b4 U+13B4",
+       "transform": "rot175",
+       "words": "rotated 175 deg ccw",
+       "ratio": 0.623,
+       "D_identity": 0.497,
+       "D_best": 0.31,
+       "nn_a": 0.447,
+       "nn_b": 0.44
+      },
+      {
+       "a": "\u13af U+13AF",
+       "b": "\u13b9 U+13B9",
+       "transform": "mirror+rot75",
+       "words": "mirrored, then rotated 75 deg ccw",
+       "ratio": 0.677,
+       "D_identity": 0.506,
+       "D_best": 0.342,
+       "nn_a": 0.447,
+       "nn_b": 0.551
+      },
+      {
+       "a": "\u13b0 U+13B0",
+       "b": "\u13b3 U+13B3",
+       "transform": "mirror+rot105",
+       "words": "mirrored, then rotated 105 deg ccw",
+       "ratio": 0.513,
+       "D_identity": 0.908,
+       "D_best": 0.466,
+       "nn_a": 0.469,
+       "nn_b": 0.626
+      },
+      {
+       "a": "\u13b0 U+13B0",
+       "b": "\u13b8 U+13B8",
+       "transform": "mirror+rot235",
+       "words": "mirrored, then rotated 235 deg ccw",
+       "ratio": 0.578,
+       "D_identity": 0.657,
+       "D_best": 0.38,
+       "nn_a": 0.469,
+       "nn_b": 0.45
+      },
+      {
+       "a": "\u13b2 U+13B2",
+       "b": "\u13b9 U+13B9",
+       "transform": "mirror+rot175",
+       "words": "mirrored, then rotated 175 deg ccw",
+       "ratio": 0.688,
+       "D_identity": 0.573,
+       "D_best": 0.394,
+       "nn_a": 0.447,
+       "nn_b": 0.506
+      },
+      {
+       "a": "\u13b3 U+13B3",
+       "b": "\u13b8 U+13B8",
+       "transform": "mirror+rot150",
+       "words": "mirrored, then rotated 150 deg ccw",
+       "ratio": 0.639,
+       "D_identity": 0.626,
+       "D_best": 0.4,
+       "nn_a": 0.677,
+       "nn_b": 0.45
+      },
+      {
+       "a": "\u13b8 U+13B8",
+       "b": "\u13bc U+13BC",
+       "transform": "rot265",
+       "words": "rotated 265 deg ccw",
+       "ratio": 0.693,
+       "D_identity": 0.45,
+       "D_best": 0.312,
+       "nn_a": 0.475,
+       "nn_b": 0.446
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.2,
+     "sd": 0.4000000000000001,
+     "seeds": 10
+    }
+   },
+   "canadian": {
+    "n_letters": 32,
+    "flagged_small": false,
+    "mean_twins": 17.4,
+    "sd": 2.2,
+    "full": {
+     "n_pairs": 496,
+     "n_twins": 22,
+     "abs_thr": 0.5860109925270081,
+     "search_inflation_median_ratio": 0.8361978688077586,
+     "twins": [
+      {
+       "a": "\u1401 U+1401",
+       "b": "\u1403 U+1403",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.27,
+       "D_identity": 0.399,
+       "D_best": 0.108,
+       "nn_a": 0.608,
+       "nn_b": 0.362
+      },
+      {
+       "a": "\u1401 U+1401",
+       "b": "\u1405 U+1405",
+       "transform": "mirror+rot210",
+       "words": "mirrored, then rotated 210 deg ccw",
+       "ratio": 0.52,
+       "D_identity": 0.69,
+       "D_best": 0.359,
+       "nn_a": 0.399,
+       "nn_b": 0.444
+      },
+      {
+       "a": "\u1404 U+1404",
+       "b": "\u1406 U+1406",
+       "transform": "mirror+rot20",
+       "words": "mirrored, then rotated 20 deg ccw",
+       "ratio": 0.504,
+       "D_identity": 0.493,
+       "D_best": 0.248,
+       "nn_a": 0.292,
+       "nn_b": 0.272
+      },
+      {
+       "a": "\u1404 U+1404",
+       "b": "\u1413 U+1413",
+       "transform": "rot265",
+       "words": "rotated 265 deg ccw",
+       "ratio": 0.509,
+       "D_identity": 0.499,
+       "D_best": 0.254,
+       "nn_a": 0.292,
+       "nn_b": 0.392
+      },
+      {
+       "a": "\u1404 U+1404",
+       "b": "\u1417 U+1417",
+       "transform": "mirror+rot95",
+       "words": "mirrored, then rotated 95 deg ccw",
+       "ratio": 0.465,
+       "D_identity": 0.593,
+       "D_best": 0.276,
+       "nn_a": 0.292,
+       "nn_b": 0.431
+      },
+      {
+       "a": "\u1405 U+1405",
+       "b": "\u140a U+140A",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.511,
+       "D_identity": 0.664,
+       "D_best": 0.34,
+       "nn_a": 0.444,
+       "nn_b": 0.69
+      },
+      {
+       "a": "\u1405 U+1405",
+       "b": "\u141e U+141E",
+       "transform": "mirror+rot30",
+       "words": "mirrored, then rotated 30 deg ccw",
+       "ratio": 0.457,
+       "D_identity": 0.755,
+       "D_best": 0.345,
+       "nn_a": 0.444,
+       "nn_b": 0.362
+      },
+      {
+       "a": "\u1406 U+1406",
+       "b": "\u140b U+140B",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.0,
+       "D_identity": 0.272,
+       "D_best": 0.0,
+       "nn_a": 0.493,
+       "nn_b": 0.475
+      },
+      {
+       "a": "\u1406 U+1406",
+       "b": "\u1417 U+1417",
+       "transform": "rot55",
+       "words": "rotated 55 deg ccw",
+       "ratio": 0.36,
+       "D_identity": 0.655,
+       "D_best": 0.236,
+       "nn_a": 0.272,
+       "nn_b": 0.431
+      },
+      {
+       "a": "\u140b U+140B",
+       "b": "\u1413 U+1413",
+       "transform": "rot305",
+       "words": "rotated 305 deg ccw",
+       "ratio": 0.336,
+       "D_identity": 0.732,
+       "D_best": 0.246,
+       "nn_a": 0.272,
+       "nn_b": 0.392
+      },
+      {
+       "a": "\u140b U+140B",
+       "b": "\u1417 U+1417",
+       "transform": "mirror+rot55",
+       "words": "mirrored, then rotated 55 deg ccw",
+       "ratio": 0.426,
+       "D_identity": 0.475,
+       "D_best": 0.202,
+       "nn_a": 0.272,
+       "nn_b": 0.431
+      },
+      {
+       "a": "\u140c U+140C",
+       "b": "\u140d U+140D",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.429,
+       "D_identity": 0.239,
+       "D_best": 0.102,
+       "nn_a": 0.408,
+       "nn_b": 0.459
+      },
+      {
+       "a": "\u140c U+140C",
+       "b": "\u140e U+140E",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.003,
+       "D_identity": 0.408,
+       "D_best": 0.001,
+       "nn_a": 0.239,
+       "nn_b": 0.269
+      },
+      {
+       "a": "\u140c U+140C",
+       "b": "\u140f U+140F",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.284,
+       "D_identity": 0.514,
+       "D_best": 0.146,
+       "nn_a": 0.239,
+       "nn_b": 0.269
+      },
+      {
+       "a": "\u140d U+140D",
+       "b": "\u140e U+140E",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.182,
+       "D_identity": 0.559,
+       "D_best": 0.102,
+       "nn_a": 0.239,
+       "nn_b": 0.269
+      },
+      {
+       "a": "\u140d U+140D",
+       "b": "\u140f U+140F",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.113,
+       "D_identity": 0.459,
+       "D_best": 0.052,
+       "nn_a": 0.239,
+       "nn_b": 0.269
+      },
+      {
+       "a": "\u140e U+140E",
+       "b": "\u140f U+140F",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.366,
+       "D_identity": 0.269,
+       "D_best": 0.099,
+       "nn_a": 0.408,
+       "nn_b": 0.459
+      },
+      {
+       "a": "\u1412 U+1412",
+       "b": "\u1418 U+1418",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.0,
+       "D_identity": 0.284,
+       "D_best": 0.0,
+       "nn_a": 0.392,
+       "nn_b": 0.431
+      },
+      {
+       "a": "\u1413 U+1413",
+       "b": "\u1417 U+1417",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.0,
+       "D_identity": 0.555,
+       "D_best": 0.0,
+       "nn_a": 0.392,
+       "nn_b": 0.431
+      },
+      {
+       "a": "\u1414 U+1414",
+       "b": "\u141a U+141A",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.375,
+       "D_identity": 0.301,
+       "D_best": 0.113,
+       "nn_a": 0.324,
+       "nn_b": 0.354
+      },
+      {
+       "a": "\u1415 U+1415",
+       "b": "\u1419 U+1419",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.143,
+       "D_identity": 0.34,
+       "D_best": 0.049,
+       "nn_a": 0.519,
+       "nn_b": 0.33
+      },
+      {
+       "a": "\u141f U+141F",
+       "b": "\u1420 U+1420",
+       "transform": "mirror+rot0",
+       "words": "mirrored left-right",
+       "ratio": 0.192,
+       "D_identity": 0.578,
+       "D_best": 0.111,
+       "nn_a": 0.932,
+       "nn_b": 0.816
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 1.0,
+     "sd": 0.8944271909999159,
+     "seeds": 10
+    }
+   },
+   "ogham": {
+    "n_letters": 21,
+    "flagged_small": true,
+    "mean_twins": 5.0,
+    "sd": 0.0,
+    "full": {
+     "n_pairs": 210,
+     "n_twins": 5,
+     "abs_thr": 0.5472984313964844,
+     "search_inflation_median_ratio": 0.7284550674314034,
+     "twins": [
+      {
+       "a": "\u1681 U+1681",
+       "b": "\u1686 U+1686",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.0,
+       "D_identity": 0.211,
+       "D_best": 0.0,
+       "nn_a": 0.735,
+       "nn_b": 0.741
+      },
+      {
+       "a": "\u1682 U+1682",
+       "b": "\u1687 U+1687",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.0,
+       "D_identity": 0.132,
+       "D_best": 0.0,
+       "nn_a": 0.556,
+       "nn_b": 0.571
+      },
+      {
+       "a": "\u1683 U+1683",
+       "b": "\u1688 U+1688",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.0,
+       "D_identity": 0.094,
+       "D_best": 0.0,
+       "nn_a": 0.754,
+       "nn_b": 0.753
+      },
+      {
+       "a": "\u1684 U+1684",
+       "b": "\u1689 U+1689",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.0,
+       "D_identity": 0.067,
+       "D_best": 0.0,
+       "nn_a": 0.447,
+       "nn_b": 0.446
+      },
+      {
+       "a": "\u1685 U+1685",
+       "b": "\u168a U+168A",
+       "transform": "mirror+rot180",
+       "words": "mirrored top-bottom",
+       "ratio": 0.0,
+       "D_identity": 0.054,
+       "D_best": 0.0,
+       "nn_a": 0.447,
+       "nn_b": 0.446
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "seeds": 10
+    }
+   },
+   "egyptian": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 22.966666666666665,
+    "sd": 4.453338323350497,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 34,
+     "abs_thr": 1.0534676313400269,
+     "search_inflation_median_ratio": 0.8510918254110622,
+     "twins": [
+      {
+       "a": "\ud80c\udc01 U+13001",
+       "b": "\ud80c\udc05 U+13005",
+       "transform": "rot170",
+       "words": "rotated 170 deg ccw",
+       "ratio": 0.626,
+       "D_identity": 0.603,
+       "D_best": 0.378,
+       "nn_a": 0.646,
+       "nn_b": 0.596
+      },
+      {
+       "a": "\ud80c\udc03 U+13003",
+       "b": "\ud80c\udc0a U+1300A",
+       "transform": "mirror+rot270",
+       "words": "mirrored, then rotated 270 deg ccw",
+       "ratio": 0.161,
+       "D_identity": 1.777,
+       "D_best": 0.287,
+       "nn_a": 0.504,
+       "nn_b": 0.402
+      },
+      {
+       "a": "\ud80c\udc03 U+13003",
+       "b": "\ud80c\udc0b U+1300B",
+       "transform": "mirror+rot90",
+       "words": "mirrored, then rotated 90 deg ccw",
+       "ratio": 0.2,
+       "D_identity": 1.401,
+       "D_best": 0.28,
+       "nn_a": 0.504,
+       "nn_b": 0.402
+      },
+      {
+       "a": "\ud80c\udc03 U+13003",
+       "b": "\ud80c\udc0c U+1300C",
+       "transform": "mirror+rot150",
+       "words": "mirrored, then rotated 150 deg ccw",
+       "ratio": 0.59,
+       "D_identity": 0.674,
+       "D_best": 0.397,
+       "nn_a": 0.504,
+       "nn_b": 0.889
+      },
+      {
+       "a": "\ud80c\udc03 U+13003",
+       "b": "\ud80c\udc19 U+13019",
+       "transform": "rot155",
+       "words": "rotated 155 deg ccw",
+       "ratio": 0.385,
+       "D_identity": 0.981,
+       "D_best": 0.377,
+       "nn_a": 0.504,
+       "nn_b": 0.64
+      },
+      {
+       "a": "\ud80c\udc03 U+13003",
+       "b": "\ud80c\udc1d U+1301D",
+       "transform": "mirror+rot105",
+       "words": "mirrored, then rotated 105 deg ccw",
+       "ratio": 0.289,
+       "D_identity": 1.683,
+       "D_best": 0.486,
+       "nn_a": 0.504,
+       "nn_b": 0.705
+      },
+      {
+       "a": "\ud80c\udc04 U+13004",
+       "b": "\ud80c\udc19 U+13019",
+       "transform": "rot150",
+       "words": "rotated 150 deg ccw",
+       "ratio": 0.154,
+       "D_identity": 0.741,
+       "D_best": 0.114,
+       "nn_a": 0.258,
+       "nn_b": 0.64
+      },
+      {
+       "a": "\ud80c\udc06 U+13006",
+       "b": "\ud80c\udc12 U+13012",
+       "transform": "mirror+rot100",
+       "words": "mirrored, then rotated 100 deg ccw",
+       "ratio": 0.397,
+       "D_identity": 1.538,
+       "D_best": 0.611,
+       "nn_a": 0.658,
+       "nn_b": 1.254
+      },
+      {
+       "a": "\ud80c\udc06 U+13006",
+       "b": "\ud80c\udc14 U+13014",
+       "transform": "mirror+rot355",
+       "words": "mirrored, then rotated 355 deg ccw",
+       "ratio": 0.576,
+       "D_identity": 0.749,
+       "D_best": 0.431,
+       "nn_a": 0.658,
+       "nn_b": 0.654
+      },
+      {
+       "a": "\ud80c\udc07 U+13007",
+       "b": "\ud80c\udc0d U+1300D",
+       "transform": "mirror+rot280",
+       "words": "mirrored, then rotated 280 deg ccw",
+       "ratio": 0.605,
+       "D_identity": 0.948,
+       "D_best": 0.573,
+       "nn_a": 0.759,
+       "nn_b": 0.994
+      },
+      {
+       "a": "\ud80c\udc07 U+13007",
+       "b": "\ud80c\udc18 U+13018",
+       "transform": "mirror+rot55",
+       "words": "mirrored, then rotated 55 deg ccw",
+       "ratio": 0.474,
+       "D_identity": 1.168,
+       "D_best": 0.554,
+       "nn_a": 0.759,
+       "nn_b": 0.865
+      },
+      {
+       "a": "\ud80c\udc08 U+13008",
+       "b": "\ud80c\udc0d U+1300D",
+       "transform": "rot140",
+       "words": "rotated 140 deg ccw",
+       "ratio": 0.301,
+       "D_identity": 1.204,
+       "D_best": 0.362,
+       "nn_a": 0.636,
+       "nn_b": 0.948
+      },
+      {
+       "a": "\ud80c\udc08 U+13008",
+       "b": "\ud80c\udc15 U+13015",
+       "transform": "mirror+rot280",
+       "words": "mirrored, then rotated 280 deg ccw",
+       "ratio": 0.211,
+       "D_identity": 2.062,
+       "D_best": 0.435,
+       "nn_a": 0.636,
+       "nn_b": 0.482
+      },
+      {
+       "a": "\ud80c\udc08 U+13008",
+       "b": "\ud80c\udc18 U+13018",
+       "transform": "mirror+rot90",
+       "words": "mirrored, then rotated 90 deg ccw",
+       "ratio": 0.244,
+       "D_identity": 1.876,
+       "D_best": 0.457,
+       "nn_a": 0.636,
+       "nn_b": 0.865
+      },
+      {
+       "a": "\ud80c\udc0a U+1300A",
+       "b": "\ud80c\udc0b U+1300B",
+       "transform": "mirror+rot210",
+       "words": "mirrored, then rotated 210 deg ccw",
+       "ratio": 0.638,
+       "D_identity": 0.402,
+       "D_best": 0.256,
+       "nn_a": 0.482,
+       "nn_b": 0.64
+      },
+      {
+       "a": "\ud80c\udc0a U+1300A",
+       "b": "\ud80c\udc0c U+1300C",
+       "transform": "rot50",
+       "words": "rotated 50 deg ccw",
+       "ratio": 0.227,
+       "D_identity": 1.679,
+       "D_best": 0.381,
+       "nn_a": 0.402,
+       "nn_b": 0.674
+      },
+      {
+       "a": "\ud80c\udc0a U+1300A",
+       "b": "\ud80c\udc15 U+13015",
+       "transform": "mirror+rot35",
+       "words": "mirrored, then rotated 35 deg ccw",
+       "ratio": 0.652,
+       "D_identity": 0.482,
+       "D_best": 0.314,
+       "nn_a": 0.402,
+       "nn_b": 0.64
+      },
+      {
+       "a": "\ud80c\udc0a U+1300A",
+       "b": "\ud80c\udc1a U+1301A",
+       "transform": "mirror+rot75",
+       "words": "mirrored, then rotated 75 deg ccw",
+       "ratio": 0.23,
+       "D_identity": 1.726,
+       "D_best": 0.398,
+       "nn_a": 0.402,
+       "nn_b": 0.899
+      },
+      {
+       "a": "\ud80c\udc0b U+1300B",
+       "b": "\ud80c\udc0c U+1300C",
+       "transform": "rot50",
+       "words": "rotated 50 deg ccw",
+       "ratio": 0.275,
+       "D_identity": 1.34,
+       "D_best": 0.369,
+       "nn_a": 0.402,
+       "nn_b": 0.674
+      },
+      {
+       "a": "\ud80c\udc0b U+1300B",
+       "b": "\ud80c\udc22 U+13022",
+       "transform": "rot85",
+       "words": "rotated 85 deg ccw",
+       "ratio": 0.026,
+       "D_identity": 3.369,
+       "D_best": 0.088,
+       "nn_a": 0.402,
+       "nn_b": 2.08
+      },
+      {
+       "a": "\ud80c\udc0c U+1300C",
+       "b": "\ud80c\udc15 U+13015",
+       "transform": "rot320",
+       "words": "rotated 320 deg ccw",
+       "ratio": 0.292,
+       "D_identity": 1.625,
+       "D_best": 0.475,
+       "nn_a": 0.674,
+       "nn_b": 0.482
+      },
+      {
+       "a": "\ud80c\udc0c U+1300C",
+       "b": "\ud80c\udc20 U+13020",
+       "transform": "rot25",
+       "words": "rotated 25 deg ccw",
+       "ratio": 0.434,
+       "D_identity": 1.172,
+       "D_best": 0.509,
+       "nn_a": 0.674,
+       "nn_b": 0.644
+      },
+      {
+       "a": "\ud80c\udc0d U+1300D",
+       "b": "\ud80c\udc17 U+13017",
+       "transform": "rot210",
+       "words": "rotated 210 deg ccw",
+       "ratio": 0.525,
+       "D_identity": 1.06,
+       "D_best": 0.556,
+       "nn_a": 0.948,
+       "nn_b": 0.728
+      },
+      {
+       "a": "\ud80c\udc0d U+1300D",
+       "b": "\ud80c\udc18 U+13018",
+       "transform": "rot130",
+       "words": "rotated 130 deg ccw",
+       "ratio": 0.461,
+       "D_identity": 1.28,
+       "D_best": 0.591,
+       "nn_a": 0.948,
+       "nn_b": 0.865
+      },
+      {
+       "a": "\ud80c\udc0d U+1300D",
+       "b": "\ud80c\udc1a U+1301A",
+       "transform": "rot210",
+       "words": "rotated 210 deg ccw",
+       "ratio": 0.645,
+       "D_identity": 1.178,
+       "D_best": 0.759,
+       "nn_a": 0.948,
+       "nn_b": 0.899
+      },
+      {
+       "a": "\ud80c\udc0e U+1300E",
+       "b": "\ud80c\udc17 U+13017",
+       "transform": "rot75",
+       "words": "rotated 75 deg ccw",
+       "ratio": 0.258,
+       "D_identity": 1.489,
+       "D_best": 0.384,
+       "nn_a": 0.445,
+       "nn_b": 0.728
+      },
+      {
+       "a": "\ud80c\udc12 U+13012",
+       "b": "\ud80c\udc16 U+13016",
+       "transform": "rot265",
+       "words": "rotated 265 deg ccw",
+       "ratio": 0.433,
+       "D_identity": 1.502,
+       "D_best": 0.651,
+       "nn_a": 1.254,
+       "nn_b": 0.654
+      },
+      {
+       "a": "\ud80c\udc14 U+13014",
+       "b": "\ud80c\udc17 U+13017",
+       "transform": "rot265",
+       "words": "rotated 265 deg ccw",
+       "ratio": 0.35,
+       "D_identity": 1.501,
+       "D_best": 0.525,
+       "nn_a": 0.654,
+       "nn_b": 0.728
+      },
+      {
+       "a": "\ud80c\udc15 U+13015",
+       "b": "\ud80c\udc1a U+1301A",
+       "transform": "mirror+rot85",
+       "words": "mirrored, then rotated 85 deg ccw",
+       "ratio": 0.297,
+       "D_identity": 1.492,
+       "D_best": 0.443,
+       "nn_a": 0.482,
+       "nn_b": 0.899
+      },
+      {
+       "a": "\ud80c\udc15 U+13015",
+       "b": "\ud80c\udc20 U+13020",
+       "transform": "rot250",
+       "words": "rotated 250 deg ccw",
+       "ratio": 0.081,
+       "D_identity": 2.433,
+       "D_best": 0.197,
+       "nn_a": 0.482,
+       "nn_b": 0.644
+      },
+      {
+       "a": "\ud80c\udc17 U+13017",
+       "b": "\ud80c\udc18 U+13018",
+       "transform": "rot105",
+       "words": "rotated 105 deg ccw",
+       "ratio": 0.347,
+       "D_identity": 2.071,
+       "D_best": 0.719,
+       "nn_a": 0.728,
+       "nn_b": 0.865
+      },
+      {
+       "a": "\ud80c\udc18 U+13018",
+       "b": "\ud80c\udc1a U+1301A",
+       "transform": "mirror+rot245",
+       "words": "mirrored, then rotated 245 deg ccw",
+       "ratio": 0.372,
+       "D_identity": 2.302,
+       "D_best": 0.856,
+       "nn_a": 0.865,
+       "nn_b": 0.899
+      },
+      {
+       "a": "\ud80c\udc19 U+13019",
+       "b": "\ud80c\udc1d U+1301D",
+       "transform": "mirror+rot250",
+       "words": "mirrored, then rotated 250 deg ccw",
+       "ratio": 0.258,
+       "D_identity": 1.193,
+       "D_best": 0.307,
+       "nn_a": 0.64,
+       "nn_b": 0.705
+      },
+      {
+       "a": "\ud80c\udc19 U+13019",
+       "b": "\ud80c\udc23 U+13023",
+       "transform": "mirror+rot325",
+       "words": "mirrored, then rotated 325 deg ccw",
+       "ratio": 0.281,
+       "D_identity": 0.64,
+       "D_best": 0.18,
+       "nn_a": 0.741,
+       "nn_b": 0.258
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 1.5,
+     "sd": 0.5,
+     "seeds": 10
+    }
+   },
+   "cuneiform": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 4.266666666666667,
+    "sd": 6.956691423051302,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 1,
+     "abs_thr": 0.08355052024126053,
+     "search_inflation_median_ratio": 0.895665453591201,
+     "twins": [
+      {
+       "a": "\ud808\udc16 U+12016",
+       "b": "\ud808\udc18 U+12018",
+       "transform": "rot145",
+       "words": "rotated 145 deg ccw",
+       "ratio": 0.043,
+       "D_identity": 1.459,
+       "D_best": 0.063,
+       "nn_a": 1.005,
+       "nn_b": 1.13
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "seeds": 10
+    }
+   },
+   "linearb": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 2.8666666666666667,
+    "sd": 1.8926759422104522,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 4,
+     "abs_thr": 0.628882884979248,
+     "search_inflation_median_ratio": 0.8611309323252447,
+     "twins": [
+      {
+       "a": "\ud800\udc05 U+10005",
+       "b": "\ud800\udc08 U+10008",
+       "transform": "mirror+rot340",
+       "words": "mirrored, then rotated 340 deg ccw",
+       "ratio": 0.697,
+       "D_identity": 0.763,
+       "D_best": 0.532,
+       "nn_a": 0.535,
+       "nn_b": 0.579
+      },
+      {
+       "a": "\ud800\udc08 U+10008",
+       "b": "\ud800\udc0d U+1000D",
+       "transform": "mirror+rot355",
+       "words": "mirrored, then rotated 355 deg ccw",
+       "ratio": 0.599,
+       "D_identity": 0.698,
+       "D_best": 0.418,
+       "nn_a": 0.579,
+       "nn_b": 0.419
+      },
+      {
+       "a": "\ud800\udc0e U+1000E",
+       "b": "\ud800\udc22 U+10022",
+       "transform": "mirror+rot215",
+       "words": "mirrored, then rotated 215 deg ccw",
+       "ratio": 0.602,
+       "D_identity": 0.718,
+       "D_best": 0.433,
+       "nn_a": 0.577,
+       "nn_b": 0.511
+      },
+      {
+       "a": "\ud800\udc18 U+10018",
+       "b": "\ud800\udc22 U+10022",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.605,
+       "D_identity": 0.556,
+       "D_best": 0.336,
+       "nn_a": 0.404,
+       "nn_b": 0.511
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.1,
+     "sd": 0.30000000000000004,
+     "seeds": 10
+    }
+   },
+   "phoenician": {
+    "n_letters": 22,
+    "flagged_small": true,
+    "mean_twins": 9.0,
+    "sd": 0.0,
+    "full": {
+     "n_pairs": 231,
+     "n_twins": 9,
+     "abs_thr": 0.5100489854812622,
+     "search_inflation_median_ratio": 0.8770433487660935,
+     "twins": [
+      {
+       "a": "\ud802\udd01 U+10901",
+       "b": "\ud802\udd14 U+10914",
+       "transform": "mirror+rot60",
+       "words": "mirrored, then rotated 60 deg ccw",
+       "ratio": 0.541,
+       "D_identity": 0.745,
+       "D_best": 0.403,
+       "nn_a": 0.442,
+       "nn_b": 0.727
+      },
+      {
+       "a": "\ud802\udd02 U+10902",
+       "b": "\ud802\udd0b U+1090B",
+       "transform": "rot145",
+       "words": "rotated 145 deg ccw",
+       "ratio": 0.135,
+       "D_identity": 0.529,
+       "D_best": 0.071,
+       "nn_a": 0.256,
+       "nn_b": 0.374
+      },
+      {
+       "a": "\ud802\udd02 U+10902",
+       "b": "\ud802\udd0d U+1090D",
+       "transform": "rot335",
+       "words": "rotated 335 deg ccw",
+       "ratio": 0.462,
+       "D_identity": 0.43,
+       "D_best": 0.199,
+       "nn_a": 0.256,
+       "nn_b": 0.275
+      },
+      {
+       "a": "\ud802\udd02 U+10902",
+       "b": "\ud802\udd10 U+10910",
+       "transform": "rot335",
+       "words": "rotated 335 deg ccw",
+       "ratio": 0.628,
+       "D_identity": 0.256,
+       "D_best": 0.161,
+       "nn_a": 0.327,
+       "nn_b": 0.275
+      },
+      {
+       "a": "\ud802\udd05 U+10905",
+       "b": "\ud802\udd0b U+1090B",
+       "transform": "rot165",
+       "words": "rotated 165 deg ccw",
+       "ratio": 0.601,
+       "D_identity": 0.51,
+       "D_best": 0.307,
+       "nn_a": 0.325,
+       "nn_b": 0.374
+      },
+      {
+       "a": "\ud802\udd0b U+1090B",
+       "b": "\ud802\udd0d U+1090D",
+       "transform": "rot190",
+       "words": "rotated 190 deg ccw",
+       "ratio": 0.589,
+       "D_identity": 0.374,
+       "D_best": 0.22,
+       "nn_a": 0.416,
+       "nn_b": 0.275
+      },
+      {
+       "a": "\ud802\udd0b U+1090B",
+       "b": "\ud802\udd10 U+10910",
+       "transform": "rot195",
+       "words": "rotated 195 deg ccw",
+       "ratio": 0.314,
+       "D_identity": 0.416,
+       "D_best": 0.131,
+       "nn_a": 0.374,
+       "nn_b": 0.256
+      },
+      {
+       "a": "\ud802\udd0e U+1090E",
+       "b": "\ud802\udd14 U+10914",
+       "transform": "mirror+rot255",
+       "words": "mirrored, then rotated 255 deg ccw",
+       "ratio": 0.496,
+       "D_identity": 0.836,
+       "D_best": 0.415,
+       "nn_a": 0.512,
+       "nn_b": 0.727
+      },
+      {
+       "a": "\ud802\udd14 U+10914",
+       "b": "\ud802\udd15 U+10915",
+       "transform": "mirror+rot65",
+       "words": "mirrored, then rotated 65 deg ccw",
+       "ratio": 0.531,
+       "D_identity": 0.727,
+       "D_best": 0.386,
+       "nn_a": 0.745,
+       "nn_b": 0.415
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.5,
+     "sd": 0.5,
+     "seeds": 10
+    }
+   },
+   "mongolian": {
+    "n_letters": 35,
+    "flagged_small": false,
+    "mean_twins": 6.066666666666666,
+    "sd": 2.5289435651187544,
+    "full": {
+     "n_pairs": 595,
+     "n_twins": 6,
+     "abs_thr": 0.5109298825263977,
+     "search_inflation_median_ratio": 0.8699958477783735,
+     "twins": [
+      {
+       "a": "\u1820 U+1820",
+       "b": "\u1829 U+1829",
+       "transform": "mirror+rot260",
+       "words": "mirrored, then rotated 260 deg ccw",
+       "ratio": 0.667,
+       "D_identity": 0.539,
+       "D_best": 0.36,
+       "nn_a": 0.438,
+       "nn_b": 0.415
+      },
+      {
+       "a": "\u1820 U+1820",
+       "b": "\u1838 U+1838",
+       "transform": "mirror+rot270",
+       "words": "mirrored, then rotated 270 deg ccw",
+       "ratio": 0.579,
+       "D_identity": 0.47,
+       "D_best": 0.272,
+       "nn_a": 0.438,
+       "nn_b": 0.322
+      },
+      {
+       "a": "\u1821 U+1821",
+       "b": "\u1829 U+1829",
+       "transform": "rot90",
+       "words": "rotated 90 deg ccw",
+       "ratio": 0.647,
+       "D_identity": 0.526,
+       "D_best": 0.341,
+       "nn_a": 0.433,
+       "nn_b": 0.415
+      },
+      {
+       "a": "\u1821 U+1821",
+       "b": "\u1834 U+1834",
+       "transform": "mirror+rot335",
+       "words": "mirrored, then rotated 335 deg ccw",
+       "ratio": 0.545,
+       "D_identity": 0.786,
+       "D_best": 0.428,
+       "nn_a": 0.433,
+       "nn_b": 0.612
+      },
+      {
+       "a": "\u182a U+182A",
+       "b": "\u1833 U+1833",
+       "transform": "mirror+rot340",
+       "words": "mirrored, then rotated 340 deg ccw",
+       "ratio": 0.667,
+       "D_identity": 0.455,
+       "D_best": 0.303,
+       "nn_a": 0.536,
+       "nn_b": 0.579
+      },
+      {
+       "a": "\u1832 U+1832",
+       "b": "\u1839 U+1839",
+       "transform": "rot300",
+       "words": "rotated 300 deg ccw",
+       "ratio": 0.678,
+       "D_identity": 0.51,
+       "D_best": 0.346,
+       "nn_a": 0.434,
+       "nn_b": 0.361
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "seeds": 10
+    }
+   },
+   "katakana": {
+    "n_letters": 32,
+    "flagged_small": false,
+    "mean_twins": 0.23333333333333334,
+    "sd": 0.42295258468165065,
+    "full": {
+     "n_pairs": 496,
+     "n_twins": 0,
+     "abs_thr": 0.5283926725387573,
+     "search_inflation_median_ratio": 0.9278020766953523,
+     "twins": []
+    },
+    "random_transform_baseline": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "seeds": 10
+    }
+   },
+   "hiragana": {
+    "n_letters": 32,
+    "flagged_small": false,
+    "mean_twins": 2.3666666666666667,
+    "sd": 0.8749603165604458,
+    "full": {
+     "n_pairs": 496,
+     "n_twins": 3,
+     "abs_thr": 0.6344090104103088,
+     "search_inflation_median_ratio": 0.9069438816099435,
+     "twins": [
+      {
+       "a": "\u304e U+304E",
+       "b": "\u305e U+305E",
+       "transform": "mirror+rot10",
+       "words": "mirrored, then rotated 10 deg ccw",
+       "ratio": 0.604,
+       "D_identity": 0.441,
+       "D_best": 0.267,
+       "nn_a": 0.291,
+       "nn_b": 0.423
+      },
+      {
+       "a": "\u304f U+304F",
+       "b": "\u3057 U+3057",
+       "transform": "mirror+rot220",
+       "words": "mirrored, then rotated 220 deg ccw",
+       "ratio": 0.231,
+       "D_identity": 0.631,
+       "D_best": 0.146,
+       "nn_a": 0.706,
+       "nn_b": 0.773
+      },
+      {
+       "a": "\u3050 U+3050",
+       "b": "\u3058 U+3058",
+       "transform": "mirror+rot155",
+       "words": "mirrored, then rotated 155 deg ccw",
+       "ratio": 0.664,
+       "D_identity": 0.611,
+       "D_best": 0.405,
+       "nn_a": 0.73,
+       "nn_b": 0.6
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.3,
+     "sd": 0.45825756949558394,
+     "seeds": 10
+    }
+   },
+   "kharoshthi": {
+    "n_letters": 16,
+    "flagged_small": true,
+    "mean_twins": 5.0,
+    "sd": 0.0,
+    "full": {
+     "n_pairs": 120,
+     "n_twins": 5,
+     "abs_thr": 0.3783358335494995,
+     "search_inflation_median_ratio": 0.8626127661207161,
+     "twins": [
+      {
+       "a": "\ud802\ude00 U+10A00",
+       "b": "\ud802\ude19 U+10A19",
+       "transform": "mirror+rot345",
+       "words": "mirrored, then rotated 345 deg ccw",
+       "ratio": 0.54,
+       "D_identity": 0.568,
+       "D_best": 0.307,
+       "nn_a": 0.343,
+       "nn_b": 0.323
+      },
+      {
+       "a": "\ud802\ude11 U+10A11",
+       "b": "\ud802\ude1f U+10A1F",
+       "transform": "rot175",
+       "words": "rotated 175 deg ccw",
+       "ratio": 0.628,
+       "D_identity": 0.376,
+       "D_best": 0.236,
+       "nn_a": 0.407,
+       "nn_b": 0.389
+      },
+      {
+       "a": "\ud802\ude15 U+10A15",
+       "b": "\ud802\ude19 U+10A19",
+       "transform": "mirror+rot330",
+       "words": "mirrored, then rotated 330 deg ccw",
+       "ratio": 0.631,
+       "D_identity": 0.463,
+       "D_best": 0.292,
+       "nn_a": 0.324,
+       "nn_b": 0.323
+      },
+      {
+       "a": "\ud802\ude17 U+10A17",
+       "b": "\ud802\ude19 U+10A19",
+       "transform": "mirror+rot300",
+       "words": "mirrored, then rotated 300 deg ccw",
+       "ratio": 0.661,
+       "D_identity": 0.331,
+       "D_best": 0.219,
+       "nn_a": 0.282,
+       "nn_b": 0.323
+      },
+      {
+       "a": "\ud802\ude19 U+10A19",
+       "b": "\ud802\ude1c U+10A1C",
+       "transform": "mirror+rot345",
+       "words": "mirrored, then rotated 345 deg ccw",
+       "ratio": 0.556,
+       "D_identity": 0.564,
+       "D_best": 0.313,
+       "nn_a": 0.323,
+       "nn_b": 0.353
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.1,
+     "sd": 0.30000000000000004,
+     "seeds": 10
+    }
+   },
+   "brahmi": {
+    "n_letters": 36,
+    "flagged_small": false,
+    "mean_twins": 4.966666666666667,
+    "sd": 2.2432615144521653,
+    "full": {
+     "n_pairs": 630,
+     "n_twins": 5,
+     "abs_thr": 0.4559991657733917,
+     "search_inflation_median_ratio": 0.9023459098339518,
+     "twins": [
+      {
+       "a": "\ud804\udc0b U+1100B",
+       "b": "\ud804\udc13 U+11013",
+       "transform": "mirror+rot325",
+       "words": "mirrored, then rotated 325 deg ccw",
+       "ratio": 0.475,
+       "D_identity": 0.619,
+       "D_best": 0.294,
+       "nn_a": 0.519,
+       "nn_b": 0.41
+      },
+      {
+       "a": "\ud804\udc0e U+1100E",
+       "b": "\ud804\udc1a U+1101A",
+       "transform": "rot165",
+       "words": "rotated 165 deg ccw",
+       "ratio": 0.592,
+       "D_identity": 0.263,
+       "D_best": 0.156,
+       "nn_a": 0.349,
+       "nn_b": 0.376
+      },
+      {
+       "a": "\ud804\udc0e U+1100E",
+       "b": "\ud804\udc1c U+1101C",
+       "transform": "rot205",
+       "words": "rotated 205 deg ccw",
+       "ratio": 0.678,
+       "D_identity": 0.349,
+       "D_best": 0.237,
+       "nn_a": 0.263,
+       "nn_b": 0.366
+      },
+      {
+       "a": "\ud804\udc14 U+11014",
+       "b": "\ud804\udc27 U+11027",
+       "transform": "rot180",
+       "words": "rotated 180 deg ccw",
+       "ratio": 0.002,
+       "D_identity": 0.393,
+       "D_best": 0.001,
+       "nn_a": 0.475,
+       "nn_b": 0.157
+      },
+      {
+       "a": "\ud804\udc1b U+1101B",
+       "b": "\ud804\udc22 U+11022",
+       "transform": "mirror+rot170",
+       "words": "mirrored, then rotated 170 deg ccw",
+       "ratio": 0.568,
+       "D_identity": 0.478,
+       "D_best": 0.271,
+       "nn_a": 0.342,
+       "nn_b": 0.325
+      }
+     ]
+    },
+    "random_transform_baseline": {
+     "mean": 0.5,
+     "sd": 0.5,
+     "seeds": 10
+    }
+   }
+  },
+  "null_values": [
+   0.7,
+   2.1666666666666665,
+   6.0,
+   6.9,
+   4.233333333333333,
+   4.766666666666667,
+   1.9333333333333333,
+   3.966666666666667,
+   4.7,
+   6.266666666666667,
+   6.566666666666666,
+   6.7,
+   8.366666666666667,
+   8.633333333333333,
+   5.866666666666666,
+   7.4,
+   4.0,
+   5.033333333333333,
+   12.233333333333333,
+   4.0,
+   6.966666666666667,
+   1.3,
+   4.7,
+   11.833333333333334,
+   17.4,
+   5.0,
+   22.966666666666665,
+   4.266666666666667,
+   2.8666666666666667,
+   9.0,
+   6.066666666666666,
+   0.23333333333333334,
+   2.3666666666666667,
+   5.0,
+   4.966666666666667
+  ],
+  "null_mean": 6.153333333333333,
+  "null_sd": 4.410637933919195,
+  "p10": 2.026666666666667,
+  "p90": 10.700000000000005,
+  "voynich_core": 8,
+  "voynich_percentile": 0.8,
+  "z": 0.418684710446653,
+  "ratio": 1.3001083421505784,
+  "verdict": "about as many as an ordinary script",
+  "latin_lower_reference": {
+   "latin_lower_NotoSans-Regular": 11,
+   "latin_lower_NotoSerif-Regular": 6,
+   "latin_lower_LiberationSerif-Regular": 4,
+   "latin_lower_LiberationSans-Regular": 11,
+   "latin_lower_DroidSans": 6,
+   "latin_lower_STIXTwoText-Regular": 6
+  }
+ },
+ "extended_pooled_clean": {
+  "n": 80,
+  "counts": [
+   27,
+   40,
+   23,
+   32,
+   34,
+   15,
+   13,
+   39,
+   16,
+   28,
+   90,
+   14,
+   33,
+   32,
+   24,
+   17,
+   10,
+   18,
+   27,
+   32,
+   31,
+   20,
+   17,
+   13,
+   15,
+   33,
+   13,
+   42,
+   15,
+   17
+  ],
+  "mean": 26.0,
+  "sd": 14.99333185119305,
+  "voynich_extended": 62,
+  "percentile": 0.9666666666666667,
+  "z": 2.4010673781447944,
+  "note": "secondary: pooled letters of randomly drawn null scripts (not one writing system)"
+ }
+}

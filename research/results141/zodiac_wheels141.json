@@ -1,0 +1,216 @@
+{
+  "generated_at": "2026-11-24 10:38:54",
+  "arm1_recurring_label_degree_alignment": {
+    "n_panels": 12,
+    "n_panel_pairs_with_ge2_shared": 21,
+    "n_shared_label_links": 54,
+    "rotation_invariant_R": {
+      "obs": 0.5908,
+      "null_mean": 0.5602,
+      "null_sd": 0.0574,
+      "z": 0.53,
+      "p_ge": 0.2999
+    },
+    "fixed_start_mean_cos": {
+      "obs": -0.0419,
+      "null_mean": 0.0059,
+      "null_sd": 0.0854,
+      "z": -0.56,
+      "p_ge": 0.6981
+    }
+  },
+  "arm2_container_seasonal_progression": {
+    "panels": [
+      {
+        "folio": "f70v2",
+        "sign": "Pisces",
+        "order": 1,
+        "sheet": "0127-70v-part.jpg",
+        "n_rings": 2,
+        "in_container": 1,
+        "figure_style": "bust-up in patterned barrels/tubs"
+      },
+      {
+        "folio": "f70v1",
+        "sign": "Aries(1)",
+        "order": 2,
+        "sheet": "0128-70v-part-2.jpg",
+        "n_rings": 1,
+        "in_container": 1,
+        "figure_style": "bust-up in patterned barrels/tubs (15 figs)"
+      },
+      {
+        "folio": "f71r",
+        "sign": "Aries(2)",
+        "order": 3,
+        "sheet": "0129-f71r.jpg",
+        "n_rings": 1,
+        "in_container": 1,
+        "figure_style": "bust-up in painted blue/red/green tubs (15 figs)"
+      },
+      {
+        "folio": "f71v",
+        "sign": "Taurus(1)",
+        "order": 4,
+        "sheet": "0130-71v-and-72r.jpg",
+        "n_rings": 1,
+        "in_container": 1,
+        "figure_style": "bust-up clothed in striped red/green tubs (15 figs)"
+      },
+      {
+        "folio": "f72r1",
+        "sign": "Taurus(2)",
+        "order": 5,
+        "sheet": "0130-71v-and-72r.jpg",
+        "n_rings": 1,
+        "in_container": 1,
+        "figure_style": "bust-up in unpainted outline tubs (15 figs; SAME SHEET as f72r2)"
+      },
+      {
+        "folio": "f72r2",
+        "sign": "Gemini",
+        "order": 6,
+        "sheet": "0130-71v-and-72r.jpg",
+        "n_rings": 2,
+        "in_container": 0,
+        "figure_style": "full-body standing nude figures (30 figs; SAME SHEET as f72r1)"
+      },
+      {
+        "folio": "f72r3",
+        "sign": "Cancer",
+        "order": 7,
+        "sheet": "0130-71v-and-72r.jpg",
+        "n_rings": 2,
+        "in_container": 0,
+        "figure_style": "full-body standing nude figures (30 figs)"
+      },
+      {
+        "folio": "f72v3",
+        "sign": "Leo",
+        "order": 8,
+        "sheet": "0131-72v-part.jpg",
+        "n_rings": 2,
+        "in_container": 0,
+        "figure_style": "full-body standing nude figures (30 figs)"
+      },
+      {
+        "folio": "f72v2",
+        "sign": "Virgo",
+        "order": 9,
+        "sheet": "0131-72v-part.jpg",
+        "n_rings": 2,
+        "in_container": 0,
+        "figure_style": "full-body standing nude figures (30 figs)"
+      },
+      {
+        "folio": "f72v1",
+        "sign": "Libra",
+        "order": 10,
+        "sheet": "0132-72v-part-2.jpg",
+        "n_rings": 2,
+        "in_container": 0,
+        "figure_style": "full-body standing nude figures (30 figs; 3 inner green stars)"
+      },
+      {
+        "folio": "f73r",
+        "sign": "Scorpius",
+        "order": 11,
+        "sheet": "0133-f73r.jpg",
+        "n_rings": 2,
+        "in_container": 0,
+        "figure_style": "full-body standing nude figures (30 figs)"
+      },
+      {
+        "folio": "f73v",
+        "sign": "Sagittarius",
+        "order": 12,
+        "sheet": "0134-f73v.jpg",
+        "n_rings": 2,
+        "in_container": 0,
+        "figure_style": "full-body standing nude figures (30 figs)"
+      }
+    ],
+    "n_in_container": 5,
+    "n_nude_standing": 7,
+    "spearman_rho_vs_sign_order": -0.8569,
+    "exact_p_12_panels_one_sided": 0.001263,
+    "exact_p_12_panels_two_sided": 0.002525,
+    "exact_p_10_distinct_signs_one_sided": 0.008333,
+    "transition_boundary": "f72r1 (Dark Taurus, 100% tubs) -> f72r2 (Gemini, 0% tubs), occurring SIDE-BY-SIDE on the SAME physical foldout sheet 0130-71v-and-72r.jpg"
+  },
+  "arm3_star_paint_structure": {
+    "per_wheel": {
+      "f72r2": {
+        "n_yellow_hubs": 9,
+        "n_inner": 3,
+        "n_outer": 6,
+        "rayleigh_R": 0.6322,
+        "p_angular_cluster": 0.02299
+      },
+      "f72r3": {
+        "n_yellow_hubs": 14,
+        "n_inner": 8,
+        "n_outer": 6,
+        "rayleigh_R": 0.4962,
+        "p_angular_cluster": 0.02499
+      },
+      "f72v3": {
+        "n_yellow_hubs": 12,
+        "n_inner": 3,
+        "n_outer": 9,
+        "rayleigh_R": 0.3107,
+        "p_angular_cluster": 0.32634
+      },
+      "f72v2": {
+        "n_yellow_hubs": 1,
+        "n_inner": 0,
+        "n_outer": 1,
+        "rayleigh_R": 1.0,
+        "p_angular_cluster": 1.0
+      },
+      "f72v1": {
+        "n_yellow_hubs": 0,
+        "n_inner": 0,
+        "n_outer": 0,
+        "rayleigh_R": 0.0,
+        "p_angular_cluster": 1.0
+      },
+      "f73r": {
+        "n_yellow_hubs": 7,
+        "n_inner": 2,
+        "n_outer": 5,
+        "rayleigh_R": 0.5153,
+        "p_angular_cluster": 0.15992
+      },
+      "f73v": {
+        "n_yellow_hubs": 8,
+        "n_inner": 3,
+        "n_outer": 5,
+        "rayleigh_R": 0.1168,
+        "p_angular_cluster": 0.89355
+      }
+    },
+    "pooled_inner_vs_outer": {
+      "n_inner": 19,
+      "n_outer": 32,
+      "inner_share": 0.3725,
+      "expected_share_10_of_30": 0.3333,
+      "p_binom_two_sided": 0.55469
+    },
+    "between_sign_heterogeneity": {
+      "counts": {
+        "f72r2": 9,
+        "f72r3": 14,
+        "f72v3": 12,
+        "f72v2": 1,
+        "f72v1": 0,
+        "f73r": 7,
+        "f73v": 8
+      },
+      "chi2": 22.431,
+      "p": 0.001011
+    },
+    "green_stars_visual_note": "Direct visual audit confirms 3 genuine green/teal-painted inner-ring stars on f72v1 (Libra, matching the blue-green central scale pans) and 0 on f73r/f73v (where green blobs on f73v are verso bleed-through from f73r Scorpius)."
+  },
+  "elapsed_sec": 10.45
+}

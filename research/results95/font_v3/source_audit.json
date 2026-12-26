@@ -1,0 +1,875 @@
+{
+ "method": "Round 95 / font v3, step 8: audit of the candidate sources (the real crops shown next to each master) and of the\ncrops the masters were built from, by ink ownership and an ink check.\n\nProject owner's observation (f43v line 10): the ink belongs to the line above; it is written low, not cut too high.\n\n  audit   For every source of every candidate in the published vote pack (results95/font_v3/vote_pack.json as it was\n          published, saved first to results95/work/vote_pack_before_audit.json):\n            ownership  the traced strokes inside the source's box (round-96 stroke traces; 'origin' for strokes crossing\n                       two lines, else 'line') vote for the line the ink belongs to (common95.ink_owner);\n            ink check  the source crop, registered to the candidate's glyph shape: share of the shape's centre line the\n                       crop covers (within 3 px) and IoU after the best shift.\n          Cause per bad source:\n            'intrusion'   the ink belongs to the line above / below (written low / high), |owner - label| = 1;\n            'box error'   the ink belongs to a line further away, or the crop is a fragment (coverage < 0.5);\n            'wrong glyph' the ink is the labelled line's but the crop is another glyph (coverage >= 0.5, IoU < 0.3).\n          Masters: 951 now excludes misowned crops (ownership share >= 0.6 for another line) from the clean pool and was\n          re-run; a master whose shape changed (aligned IoU with the earlier master < 0.995) is listed as rebuilt, and\n          its candidates (every family, plus glyphs derived from it) are republished as version + 1 (955 reads\n          source_audit.json).  Regression case: f43v line 10 (p, para_t: line-9 ink; y: line 10).",
+ "n_candidates": 178,
+ "n_sources": 534,
+ "causes": {
+  "ok": 515,
+  "intrusion": 17,
+  "wrong glyph": 2
+ },
+ "candidates_with_bad_sources": 16,
+ "regression_f43v_line10": [
+  {
+   "candidate": "v3:VoynichWorkshop:p",
+   "folio": "f43v",
+   "line": "f43v:10",
+   "bbox": [
+    1769,
+    935,
+    1806,
+    985
+   ],
+   "owner": "9",
+   "owner_share": 0.857,
+   "coverage": 0.942,
+   "iou": 0.55,
+   "cause": "intrusion (ink of the line 9, written low)"
+  },
+  {
+   "candidate": "v3:VoynichWorkshop:y",
+   "folio": "f43v",
+   "line": "f43v:10",
+   "bbox": [
+    1425,
+    975,
+    1450,
+    1013
+   ],
+   "owner": "10",
+   "owner_share": 1.0,
+   "coverage": 1.0,
+   "iou": 0.688,
+   "cause": null
+  },
+  {
+   "candidate": "v3:VoynichWorkshop:para_t",
+   "folio": "f43v",
+   "line": "f43v:10",
+   "bbox": [
+    835,
+    935,
+    845,
+    994
+   ],
+   "owner": "9",
+   "owner_share": 1.0,
+   "coverage": null,
+   "iou": null,
+   "cause": "intrusion (ink of the line 9, written low)"
+  },
+  {
+   "candidate": "v3:VoynichWorkshop-Hand2:p",
+   "folio": "f43v",
+   "line": "f43v:10",
+   "bbox": [
+    1769,
+    935,
+    1806,
+    985
+   ],
+   "owner": "9",
+   "owner_share": 0.857,
+   "coverage": 0.946,
+   "iou": 0.529,
+   "cause": "intrusion (ink of the line 9, written low)"
+  },
+  {
+   "candidate": "v3:VoynichWorkshop-Hand2:y",
+   "folio": "f43v",
+   "line": "f43v:10",
+   "bbox": [
+    1425,
+    975,
+    1450,
+    1013
+   ],
+   "owner": "10",
+   "owner_share": 1.0,
+   "coverage": 1.0,
+   "iou": 0.67,
+   "cause": null
+  }
+ ],
+ "masters": {
+  "a": {
+   "misowned_in_clean_pool_before": 99,
+   "misowned_all": 140,
+   "checked": 524,
+   "iou_unified_before_after": 0.9806,
+   "iou_hands_before_after": {
+    "1": 0.9774,
+    "2": 0.9691,
+    "3": 0.9734,
+    "5": 0.9631
+   },
+   "rebuilt": true
+  },
+  "d": {
+   "misowned_in_clean_pool_before": 138,
+   "misowned_all": 188,
+   "checked": 594,
+   "iou_unified_before_after": 0.9822,
+   "iou_hands_before_after": {
+    "1": 0.9445,
+    "2": 0.9767,
+    "3": 0.9488,
+    "5": 0.9164
+   },
+   "rebuilt": true
+  },
+  "e": {
+   "misowned_in_clean_pool_before": 114,
+   "misowned_all": 191,
+   "checked": 575,
+   "iou_unified_before_after": 0.991,
+   "iou_hands_before_after": {
+    "1": 0.8496,
+    "2": 0.9706,
+    "3": 0.8935,
+    "5": 0.9474
+   },
+   "rebuilt": true
+  },
+  "f": {
+   "misowned_in_clean_pool_before": 18,
+   "misowned_all": 18,
+   "checked": 39,
+   "iou_unified_before_after": 0.7803,
+   "iou_hands_before_after": {
+    "2": 0.7471
+   },
+   "rebuilt": true
+  },
+  "f_flatbar": {
+   "misowned_in_clean_pool_before": 3,
+   "misowned_all": 3,
+   "checked": 14,
+   "iou_unified_before_after": 0.8254,
+   "iou_hands_before_after": {},
+   "rebuilt": true
+  },
+  "g": {
+   "misowned_in_clean_pool_before": 2,
+   "misowned_all": 7,
+   "checked": 29,
+   "iou_unified_before_after": 0.7263,
+   "iou_hands_before_after": {
+    "1": 0.7069
+   },
+   "rebuilt": true
+  },
+  "i": {
+   "misowned_in_clean_pool_before": 55,
+   "misowned_all": 105,
+   "checked": 356,
+   "iou_unified_before_after": 0.9259,
+   "iou_hands_before_after": {
+    "1": 0.9413,
+    "2": 0.9321,
+    "3": 0.9516,
+    "5": 0.8899
+   },
+   "rebuilt": true
+  },
+  "k": {
+   "misowned_in_clean_pool_before": 387,
+   "misowned_all": 388,
+   "checked": 512,
+   "iou_unified_before_after": 0.867,
+   "iou_hands_before_after": {
+    "1": 0.7826,
+    "2": 0.7402,
+    "3": 0.7781,
+    "5": "own master gained / lost"
+   },
+   "rebuilt": true
+  },
+  "l": {
+   "misowned_in_clean_pool_before": 172,
+   "misowned_all": 226,
+   "checked": 529,
+   "iou_unified_before_after": 0.9705,
+   "iou_hands_before_after": {
+    "1": 0.9675,
+    "2": 0.9475,
+    "3": 0.9743,
+    "5": 0.9337
+   },
+   "rebuilt": true
+  },
+  "lig_ch": {
+   "misowned_in_clean_pool_before": 111,
+   "misowned_all": 166,
+   "checked": 537,
+   "iou_unified_before_after": 0.8606,
+   "iou_hands_before_after": {
+    "1": 0.8848,
+    "2": 0.9574,
+    "3": 0.8155,
+    "5": 0.9026
+   },
+   "rebuilt": true
+  },
+  "lig_ckh": {
+   "misowned_in_clean_pool_before": 78,
+   "misowned_all": 101,
+   "checked": 171,
+   "iou_unified_before_after": 0.7987,
+   "iou_hands_before_after": {
+    "1": 0.7796,
+    "2": 0.769
+   },
+   "rebuilt": true
+  },
+  "lig_cph": {
+   "misowned_in_clean_pool_before": 20,
+   "misowned_all": 26,
+   "checked": 47,
+   "iou_unified_before_after": 0.638,
+   "iou_hands_before_after": {
+    "1": 0.5982
+   },
+   "rebuilt": true
+  },
+  "lig_cth": {
+   "misowned_in_clean_pool_before": 74,
+   "misowned_all": 106,
+   "checked": 206,
+   "iou_unified_before_after": 0.7651,
+   "iou_hands_before_after": {
+    "1": 0.8094,
+    "2": "own master gained / lost"
+   },
+   "rebuilt": true
+  },
+  "lig_sh": {
+   "misowned_in_clean_pool_before": 127,
+   "misowned_all": 167,
+   "checked": 396,
+   "iou_unified_before_after": 0.9285,
+   "iou_hands_before_after": {
+    "1": 0.8318,
+    "2": 0.8932,
+    "3": 0.7542,
+    "5": 0.4877
+   },
+   "rebuilt": true
+  },
+  "m": {
+   "misowned_in_clean_pool_before": 24,
+   "misowned_all": 56,
+   "checked": 161,
+   "iou_unified_before_after": 0.9234,
+   "iou_hands_before_after": {
+    "1": 0.8988,
+    "2": 0.8398,
+    "3": 0.818,
+    "5": "own master gained / lost"
+   },
+   "rebuilt": true
+  },
+  "n": {
+   "misowned_in_clean_pool_before": 56,
+   "misowned_all": 94,
+   "checked": 450,
+   "iou_unified_before_after": 0.9808,
+   "iou_hands_before_after": {
+    "1": 0.9079,
+    "2": 0.9528,
+    "3": 0.9514,
+    "5": 0.8658
+   },
+   "rebuilt": true
+  },
+  "o": {
+   "misowned_in_clean_pool_before": 115,
+   "misowned_all": 165,
+   "checked": 582,
+   "iou_unified_before_after": 0.9889,
+   "iou_hands_before_after": {
+    "1": 0.9815,
+    "2": 0.9469,
+    "3": 0.9642,
+    "5": 0.9737
+   },
+   "rebuilt": true
+  },
+  "p": {
+   "misowned_in_clean_pool_before": 80,
+   "misowned_all": 80,
+   "checked": 133,
+   "iou_unified_before_after": 0.7913,
+   "iou_hands_before_after": {
+    "1": 0.7088,
+    "2": 0.7503,
+    "3": "own master gained / lost"
+   },
+   "rebuilt": true
+  },
+  "p_hook": {
+   "misowned_in_clean_pool_before": 17,
+   "misowned_all": 17,
+   "checked": 42,
+   "iou_unified_before_after": 0.7658,
+   "iou_hands_before_after": {},
+   "rebuilt": true
+  },
+  "para_p": {
+   "misowned_in_clean_pool_before": 15,
+   "misowned_all": 15,
+   "checked": 31,
+   "iou_unified_before_after": 0.6796,
+   "iou_hands_before_after": {},
+   "rebuilt": true
+  },
+  "q": {
+   "misowned_in_clean_pool_before": 143,
+   "misowned_all": 298,
+   "checked": 455,
+   "iou_unified_before_after": 0.7817,
+   "iou_hands_before_after": {
+    "1": 0.7453,
+    "2": 0.7619,
+    "3": 0.7231,
+    "5": "own master gained / lost"
+   },
+   "rebuilt": true
+  },
+  "r": {
+   "misowned_in_clean_pool_before": 75,
+   "misowned_all": 122,
+   "checked": 480,
+   "iou_unified_before_after": 0.9388,
+   "iou_hands_before_after": {
+    "1": 0.9381,
+    "2": 0.9259,
+    "3": 0.9519,
+    "5": 0.7968
+   },
+   "rebuilt": true
+  },
+  "s": {
+   "misowned_in_clean_pool_before": 106,
+   "misowned_all": 147,
+   "checked": 339,
+   "iou_unified_before_after": 0.8059,
+   "iou_hands_before_after": {
+    "1": 0.8668,
+    "2": 0.78,
+    "3": 0.8044
+   },
+   "rebuilt": true
+  },
+  "t": {
+   "misowned_in_clean_pool_before": 393,
+   "misowned_all": 394,
+   "checked": 484,
+   "iou_unified_before_after": 0.8223,
+   "iou_hands_before_after": {
+    "1": 0.784,
+    "2": 0.765,
+    "3": 0.8424,
+    "5": "own master gained / lost"
+   },
+   "rebuilt": true
+  },
+  "t_hook": {
+   "misowned_in_clean_pool_before": 108,
+   "misowned_all": 108,
+   "checked": 154,
+   "iou_unified_before_after": 0.6342,
+   "iou_hands_before_after": {},
+   "rebuilt": true
+  },
+  "y": {
+   "misowned_in_clean_pool_before": 119,
+   "misowned_all": 205,
+   "checked": 616,
+   "iou_unified_before_after": 0.9643,
+   "iou_hands_before_after": {
+    "1": 0.8768,
+    "2": 0.9256,
+    "3": 0.8482,
+    "5": 0.8799
+   },
+   "rebuilt": true
+  }
+ },
+ "rebuilt_glyphs": [
+  "a",
+  "d",
+  "e",
+  "f",
+  "f_flatbar",
+  "g",
+  "i",
+  "k",
+  "l",
+  "lig_ch",
+  "lig_ckh",
+  "lig_cph",
+  "lig_cth",
+  "lig_sh",
+  "m",
+  "n",
+  "o",
+  "p",
+  "p_hook",
+  "para_p",
+  "q",
+  "r",
+  "s",
+  "t",
+  "t_hook",
+  "y"
+ ],
+ "rebuilt_with_derived": [
+  "a",
+  "at150",
+  "c",
+  "d",
+  "e",
+  "f",
+  "f57v_l_over_d",
+  "f_flatbar",
+  "g",
+  "h",
+  "i",
+  "k",
+  "l",
+  "lig_ch",
+  "lig_ckh",
+  "lig_cph",
+  "lig_cth",
+  "lig_sh",
+  "m",
+  "n",
+  "o",
+  "p",
+  "p_hook",
+  "para_p",
+  "q",
+  "r",
+  "s",
+  "t",
+  "t_hook",
+  "y"
+ ],
+ "bad_sources": [
+  {
+   "candidate": "v3:VoynichWorkshop:p",
+   "folio": "f43v",
+   "line": "f43v:10",
+   "bbox": [
+    1769,
+    935,
+    1806,
+    985
+   ],
+   "owner": "9",
+   "owner_share": 0.857,
+   "coverage": 0.942,
+   "iou": 0.55,
+   "cause": "intrusion (ink of the line 9, written low)"
+  },
+  {
+   "candidate": "v3:VoynichWorkshop:s",
+   "folio": "f32r",
+   "line": "f32r:11",
+   "bbox": [
+    596,
+    1347,
+    625,
+    1388
+   ],
+   "owner": "10",
+   "owner_share": 1.0,
+   "coverage": 1.0,
+   "iou": 0.505,
+   "cause": "intrusion (ink of the line 10, written low)"
+  },
+  {
+   "candidate": "v3:VoynichWorkshop:f_flatbar",
+   "folio": "f39r",
+   "line": "f39r:15",
+   "bbox": [
+    1615,
+    1320,
+    1703,
+    1385
+   ],
+   "owner": "14",
+   "owner_share": 0.727,
+   "coverage": 0.878,
+   "iou": 0.393,
+   "cause": "intrusion (ink of the line 14, written low)"
+  },
+  {
+   "candidate": "v3:VoynichWorkshop:para_t",
+   "folio": "f37v",
+   "line": "f37v:14",
+   "bbox": [
+    877,
+    1706,
+    925,
+    1758
+   ],
+   "owner": "13",
+   "owner_share": 1.0,
+   "coverage": null,
+   "iou": null,
+   "cause": "intrusion (ink of the line 13, written low)"
+  },
+  {
+   "candidate": "v3:VoynichWorkshop:para_t",
+   "folio": "f43v",
+   "line": "f43v:10",
+   "bbox": [
+    835,
+    935,
+    845,
+    994
+   ],
+   "owner": "9",
+   "owner_share": 1.0,
+   "coverage": null,
+   "iou": null,
+   "cause": "intrusion (ink of the line 9, written low)"
+  },
+  {
+   "candidate": "v3:VoynichWorkshop-Hand1:n",
+   "folio": "f49r",
+   "line": "f49r:12",
+   "bbox": [
+    955,
+    2008,
+    978,
+    2035
+   ],
+   "owner": "11",
+   "owner_share": 1.0,
+   "coverage": 0.954,
+   "iou": 0.53,
+   "cause": "intrusion (ink of the line 11, written low)"
+  },
+  {
+   "candidate": "v3:VoynichWorkshop-Hand1:q",
+   "folio": "f93r",
+   "line": "f93r:4",
+   "bbox": [
+    701,
+    659,
+    724,
+    694
+   ],
+   "owner": "4",
+   "owner_share": 1.0,
+   "coverage": 0.527,
+   "iou": 0.245,
+   "cause": "wrong glyph (IoU 0.24 with the glyph)"
+  },
+  {
+   "candidate": "v3:VoynichWorkshop-Hand1:s",
+   "folio": "f32r",
+   "line": "f32r:11",
+   "bbox": [
+    596,
+    1347,
+    625,
+    1388
+   ],
+   "owner": "10",
+   "owner_share": 1.0,
+   "coverage": 1.0,
+   "iou": 0.657,
+   "cause": "intrusion (ink of the line 10, written low)"
+  },
+  {
+   "candidate": "v3:VoynichWorkshop-Hand1:t",
+   "folio": "f22v",
+   "line": "f22v:3",
+   "bbox": [
+    2229,
+    649,
+    2293,
+    714
+   ],
+   "owner": "2",
+   "owner_share": 1.0,
+   "coverage": 0.949,
+   "iou": 0.584,
+   "cause": "intrusion (ink of the line 2, written low)"
+  },
+  {
+   "candidate": "v3:VoynichWorkshop-Hand1:y",
+   "folio": "f22v",
+   "line": "f22v:3",
+   "bbox": [
+    1464,
+    679,
+    1491,
+    721
+   ],
+   "owner": "2",
+   "owner_share": 1.0,
+   "coverage": 1.0,
+   "iou": 0.684,
+   "cause": "intrusion (ink of the line 2, written low)"
+  },
+  {
+   "candidate": "v3:VoynichWorkshop-Hand2:a",
+   "folio": "f79r",
+   "line": "f79r:4",
+   "bbox": [
+    856,
+    533,
+    878,
+    549
+   ],
+   "owner": "3",
+   "owner_share": 1.0,
+   "coverage": 1.0,
+   "iou": 0.753,
+   "cause": "intrusion (ink of the line 3, written low)"
+  },
+  {
+   "candidate": "v3:VoynichWorkshop-Hand2:p",
+   "folio": "f43v",
+   "line": "f43v:10",
+   "bbox": [
+    1769,
+    935,
+    1806,
+    985
+   ],
+   "owner": "9",
+   "owner_share": 0.857,
+   "coverage": 0.946,
+   "iou": 0.529,
+   "cause": "intrusion (ink of the line 9, written low)"
+  },
+  {
+   "candidate": "v3:VoynichWorkshop-Hand2:p",
+   "folio": "f26r",
+   "line": "f26r:7",
+   "bbox": [
+    1628,
+    942,
+    1689,
+    1006
+   ],
+   "owner": "6",
+   "owner_share": 0.917,
+   "coverage": 0.997,
+   "iou": 0.648,
+   "cause": "intrusion (ink of the line 6, written low)"
+  },
+  {
+   "candidate": "v3:VoynichWorkshop-Hand2:p",
+   "folio": "f50r",
+   "line": "f50r:8",
+   "bbox": [
+    1797,
+    882,
+    1860,
+    952
+   ],
+   "owner": "7",
+   "owner_share": 0.632,
+   "coverage": 0.796,
+   "iou": 0.43,
+   "cause": "intrusion (ink of the line 7, written low)"
+  },
+  {
+   "candidate": "v3:VoynichWorkshop-Hand3:e",
+   "folio": "f112v",
+   "line": "f112v:9",
+   "bbox": [
+    2137,
+    821,
+    2154,
+    839
+   ],
+   "owner": "10",
+   "owner_share": 1.0,
+   "coverage": 1.0,
+   "iou": 0.628,
+   "cause": "intrusion (ink of the line 10, written high)"
+  },
+  {
+   "candidate": "v3:VoynichWorkshop-Hand3:p",
+   "folio": "f115v",
+   "line": "f115v:13",
+   "bbox": [
+    1226,
+    963,
+    1336,
+    1027
+   ],
+   "owner": "13",
+   "owner_share": 1.0,
+   "coverage": 0.756,
+   "iou": 0.269,
+   "cause": "wrong glyph (IoU 0.27 with the glyph)"
+  },
+  {
+   "candidate": "v3:VoynichWorkshop-Hand5:m",
+   "folio": "f48v",
+   "line": "f48v:9",
+   "bbox": [
+    2268,
+    1228,
+    2298,
+    1264
+   ],
+   "owner": "10",
+   "owner_share": 1.0,
+   "coverage": 0.725,
+   "iou": 0.192,
+   "cause": "intrusion (ink of the line 10, written high)"
+  },
+  {
+   "candidate": "v3:VoynichWorkshop-Hand5:q",
+   "folio": "f57r",
+   "line": "f57r:8",
+   "bbox": [
+    1919,
+    814,
+    1969,
+    839
+   ],
+   "owner": "9",
+   "owner_share": 1.0,
+   "coverage": 0.634,
+   "iou": 0.315,
+   "cause": "intrusion (ink of the line 9, written high)"
+  },
+  {
+   "candidate": "v3:VoynichWorkshop-Hand5:lig_ch",
+   "folio": "f57r",
+   "line": "f57r:1",
+   "bbox": [
+    580,
+    385,
+    635,
+    408
+   ],
+   "owner": "2",
+   "owner_share": 1.0,
+   "coverage": 1.0,
+   "iou": 0.571,
+   "cause": "intrusion (ink of the line 2, written high)"
+  }
+ ],
+ "references": {
+  "before": {
+   "zero": 16,
+   "under3": 90
+  },
+  "after": {
+   "zero": 15,
+   "under3": 82
+  },
+  "no_clean_occurrence": [
+   "v3:VoynichWorkshop-Hand1:f57v_l_over_d",
+   "v3:VoynichWorkshop-Hand2:f57v_l_over_d",
+   "v3:VoynichWorkshop-Hand3:f57v_l_over_d",
+   "v3:VoynichWorkshop-Hand5:f57v_l_over_d",
+   "v3:VoynichWorkshop:at136",
+   "v3:VoynichWorkshop:at169",
+   "v3:VoynichWorkshop:at171",
+   "v3:VoynichWorkshop:at180",
+   "v3:VoynichWorkshop:at196",
+   "v3:VoynichWorkshop:at201",
+   "v3:VoynichWorkshop:at216",
+   "v3:VoynichWorkshop:f57v_l_over_d",
+   "v3:VoynichWorkshop:p_mixed",
+   "v3:VoynichWorkshop:plume",
+   "v3:VoynichWorkshop:v"
+  ],
+  "under3_after": [
+   "v3:VoynichWorkshop-Hand1:f57v_l_over_d",
+   "v3:VoynichWorkshop-Hand2:f57v_l_over_d",
+   "v3:VoynichWorkshop-Hand3:f57v_l_over_d",
+   "v3:VoynichWorkshop-Hand5:f57v_l_over_d",
+   "v3:VoynichWorkshop:at130",
+   "v3:VoynichWorkshop:at131",
+   "v3:VoynichWorkshop:at132",
+   "v3:VoynichWorkshop:at133",
+   "v3:VoynichWorkshop:at134",
+   "v3:VoynichWorkshop:at135",
+   "v3:VoynichWorkshop:at136",
+   "v3:VoynichWorkshop:at137",
+   "v3:VoynichWorkshop:at138",
+   "v3:VoynichWorkshop:at139",
+   "v3:VoynichWorkshop:at145",
+   "v3:VoynichWorkshop:at146",
+   "v3:VoynichWorkshop:at147",
+   "v3:VoynichWorkshop:at148",
+   "v3:VoynichWorkshop:at149",
+   "v3:VoynichWorkshop:at151",
+   "v3:VoynichWorkshop:at153",
+   "v3:VoynichWorkshop:at155",
+   "v3:VoynichWorkshop:at156",
+   "v3:VoynichWorkshop:at159",
+   "v3:VoynichWorkshop:at161",
+   "v3:VoynichWorkshop:at162",
+   "v3:VoynichWorkshop:at163",
+   "v3:VoynichWorkshop:at164",
+   "v3:VoynichWorkshop:at165",
+   "v3:VoynichWorkshop:at167",
+   "v3:VoynichWorkshop:at168",
+   "v3:VoynichWorkshop:at169",
+   "v3:VoynichWorkshop:at171",
+   "v3:VoynichWorkshop:at174",
+   "v3:VoynichWorkshop:at175",
+   "v3:VoynichWorkshop:at176",
+   "v3:VoynichWorkshop:at177",
+   "v3:VoynichWorkshop:at178",
+   "v3:VoynichWorkshop:at179",
+   "v3:VoynichWorkshop:at180",
+   "v3:VoynichWorkshop:at181",
+   "v3:VoynichWorkshop:at182",
+   "v3:VoynichWorkshop:at183",
+   "v3:VoynichWorkshop:at184",
+   "v3:VoynichWorkshop:at186",
+   "v3:VoynichWorkshop:at187",
+   "v3:VoynichWorkshop:at188",
+   "v3:VoynichWorkshop:at189",
+   "v3:VoynichWorkshop:at190",
+   "v3:VoynichWorkshop:at193",
+   "v3:VoynichWorkshop:at194",
+   "v3:VoynichWorkshop:at195",
+   "v3:VoynichWorkshop:at196",
+   "v3:VoynichWorkshop:at197",
+   "v3:VoynichWorkshop:at199",
+   "v3:VoynichWorkshop:at200",
+   "v3:VoynichWorkshop:at201",
+   "v3:VoynichWorkshop:at203",
+   "v3:VoynichWorkshop:at204",
+   "v3:VoynichWorkshop:at207",
+   "v3:VoynichWorkshop:at208",
+   "v3:VoynichWorkshop:at209",
+   "v3:VoynichWorkshop:at210",
+   "v3:VoynichWorkshop:at216",
+   "v3:VoynichWorkshop:at231",
+   "v3:VoynichWorkshop:at232",
+   "v3:VoynichWorkshop:at233",
+   "v3:VoynichWorkshop:at234",
+   "v3:VoynichWorkshop:at241",
+   "v3:VoynichWorkshop:at242",
+   "v3:VoynichWorkshop:at244",
+   "v3:VoynichWorkshop:at245",
+   "v3:VoynichWorkshop:at246",
+   "v3:VoynichWorkshop:at252",
+   "v3:VoynichWorkshop:at253",
+   "v3:VoynichWorkshop:at254",
+   "v3:VoynichWorkshop:b",
+   "v3:VoynichWorkshop:f57v_l_over_d",
+   "v3:VoynichWorkshop:j",
+   "v3:VoynichWorkshop:p_mixed",
+   "v3:VoynichWorkshop:plume",
+   "v3:VoynichWorkshop:v"
+  ]
+ }
+}

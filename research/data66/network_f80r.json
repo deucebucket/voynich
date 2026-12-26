@@ -1,0 +1,568 @@
+{
+ "page": "f80r",
+ "image": "0145-f80r.jpg",
+ "by": "pass1-B",
+ "nodes": [
+  {
+   "id": "N1",
+   "type": "outlet",
+   "point": [
+    0.79,
+    0.142
+   ],
+   "note": "top end of long winding pipe, just under the feet of the two upper-right figures; nothing drawn issuing"
+  },
+  {
+   "id": "N2",
+   "type": "outlet",
+   "point": [
+    0.79,
+    0.385
+   ],
+   "note": "tilted tube: pipe enters its ring at top, stream pours from its open mouth into the pool"
+  },
+  {
+   "id": "N3",
+   "type": "pool",
+   "box": [
+    0.045,
+    0.38,
+    0.845,
+    0.512
+   ],
+   "outline": [
+    [
+     0.047,
+     0.455
+    ],
+    [
+     0.052,
+     0.485
+    ],
+    [
+     0.107,
+     0.507
+    ],
+    [
+     0.2,
+     0.51
+    ],
+    [
+     0.35,
+     0.505
+    ],
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.6,
+     0.492
+    ],
+    [
+     0.725,
+     0.5
+    ],
+    [
+     0.775,
+     0.512
+    ],
+    [
+     0.82,
+     0.508
+    ],
+    [
+     0.835,
+     0.495
+    ],
+    [
+     0.84,
+     0.45
+    ],
+    [
+     0.825,
+     0.43
+    ],
+    [
+     0.775,
+     0.418
+    ],
+    [
+     0.7,
+     0.414
+    ],
+    [
+     0.65,
+     0.44
+    ],
+    [
+     0.6,
+     0.468
+    ],
+    [
+     0.4,
+     0.472
+    ],
+    [
+     0.24,
+     0.474
+    ],
+    [
+     0.151,
+     0.482
+    ],
+    [
+     0.1,
+     0.46
+    ]
+   ],
+   "note": "long blue pool across the page; left part top edge approximate"
+  },
+  {
+   "id": "N4",
+   "type": "vessel",
+   "box": [
+    0.471,
+    0.091,
+    0.525,
+    0.119
+   ],
+   "note": "small tub with comb-like base in top row; figure stands in it; no pipe"
+  },
+  {
+   "id": "N5",
+   "type": "vessel",
+   "box": [
+    0.762,
+    0.675,
+    0.82,
+    0.74
+   ],
+   "note": "goblet-shaped tub holding standing figure"
+  },
+  {
+   "id": "N6",
+   "type": "outlet",
+   "point": [
+    0.7925,
+    0.749
+   ],
+   "note": "ring at foot of goblet N5; lines/drops below"
+  },
+  {
+   "id": "N7",
+   "type": "vessel",
+   "box": [
+    0.057,
+    0.668,
+    0.14,
+    0.725
+   ],
+   "note": "goblet-shaped tub at lower left holding figure"
+  },
+  {
+   "id": "N8",
+   "type": "outlet",
+   "point": [
+    0.099,
+    0.727
+   ],
+   "note": "ring at foot of goblet N7; lines/drops below"
+  },
+  {
+   "id": "N9",
+   "type": "vessel",
+   "box": [
+    0.086,
+    0.456,
+    0.149,
+    0.507
+   ],
+   "note": "barrel standing at left end of pool N3 holding one figure"
+  }
+ ],
+ "edges": [
+  {
+   "a": "N1",
+   "b": "N2",
+   "pa": [
+    0.79,
+    0.146
+   ],
+   "pb": [
+    0.802,
+    0.36
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N1"
+  },
+  {
+   "a": "N2",
+   "b": "N3",
+   "pa": [
+    0.775,
+    0.4
+   ],
+   "pb": [
+    0.74,
+    0.425
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N2"
+  },
+  {
+   "a": "N3",
+   "b": "N5",
+   "pa": [
+    0.812,
+    0.515
+   ],
+   "pb": [
+    0.775,
+    0.68
+   ],
+   "kind": "stream",
+   "rule": "gravity",
+   "from": "N3"
+  },
+  {
+   "a": "N5",
+   "b": "N6",
+   "pa": [
+    0.79,
+    0.718
+   ],
+   "pb": [
+    0.7925,
+    0.747
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N5"
+  },
+  {
+   "a": "N7",
+   "b": "N8",
+   "pa": [
+    0.1,
+    0.703
+   ],
+   "pb": [
+    0.099,
+    0.728
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N7"
+  }
+ ],
+ "figures": [
+  {
+   "id": "F1",
+   "box": [
+    0.05,
+    0.04,
+    0.094,
+    0.13
+   ],
+   "head": [
+    0.074,
+    0.059
+   ],
+   "body": [
+    0.077,
+    0.093
+   ],
+   "node": "none",
+   "note": "top row, standing, at left edge next to binding"
+  },
+  {
+   "id": "F2",
+   "box": [
+    0.1,
+    0.045,
+    0.18,
+    0.13
+   ],
+   "head": [
+    0.121,
+    0.0565
+   ],
+   "body": [
+    0.13,
+    0.095
+   ],
+   "node": "none",
+   "note": "top row, standing"
+  },
+  {
+   "id": "F3",
+   "box": [
+    0.204,
+    0.049,
+    0.253,
+    0.131
+   ],
+   "head": [
+    0.233,
+    0.063
+   ],
+   "body": [
+    0.235,
+    0.095
+   ],
+   "node": "none",
+   "note": "top row, standing"
+  },
+  {
+   "id": "F4",
+   "box": [
+    0.285,
+    0.044,
+    0.361,
+    0.126
+   ],
+   "head": [
+    0.32,
+    0.063
+   ],
+   "body": [
+    0.325,
+    0.095
+   ],
+   "node": "none",
+   "note": "top row, standing"
+  },
+  {
+   "id": "F5",
+   "box": [
+    0.393,
+    0.049,
+    0.462,
+    0.128
+   ],
+   "head": [
+    0.405,
+    0.06
+   ],
+   "body": [
+    0.415,
+    0.095
+   ],
+   "node": "none",
+   "note": "top row, standing"
+  },
+  {
+   "id": "F6",
+   "box": [
+    0.47,
+    0.035,
+    0.54,
+    0.12
+   ],
+   "head": [
+    0.512,
+    0.05
+   ],
+   "body": [
+    0.5,
+    0.08
+   ],
+   "node": "N4",
+   "note": "top row, standing in small tub"
+  },
+  {
+   "id": "F7",
+   "box": [
+    0.55,
+    0.065,
+    0.597,
+    0.134
+   ],
+   "head": [
+    0.572,
+    0.078
+   ],
+   "body": [
+    0.58,
+    0.105
+   ],
+   "node": "none",
+   "note": "top row"
+  },
+  {
+   "id": "F8",
+   "box": [
+    0.625,
+    0.079,
+    0.688,
+    0.128
+   ],
+   "head": [
+    0.646,
+    0.091
+   ],
+   "body": [
+    0.655,
+    0.11
+   ],
+   "node": "none",
+   "note": "top row"
+  },
+  {
+   "id": "F9",
+   "box": [
+    0.731,
+    0.043,
+    0.81,
+    0.143
+   ],
+   "head": [
+    0.7438,
+    0.058
+   ],
+   "body": [
+    0.764,
+    0.095
+   ],
+   "node": "none",
+   "note": "top row right; overlaps F10; a second face-like mark beside her head, counted as one figure"
+  },
+  {
+   "id": "F10",
+   "box": [
+    0.785,
+    0.032,
+    0.845,
+    0.114
+   ],
+   "head": [
+    0.801,
+    0.044
+   ],
+   "body": [
+    0.8225,
+    0.086
+   ],
+   "node": "none",
+   "note": "top row right, leaning toward F9"
+  },
+  {
+   "id": "F11",
+   "box": [
+    0.047,
+    0.393,
+    0.11,
+    0.485
+   ],
+   "head": [
+    0.071,
+    0.403
+   ],
+   "body": [
+    0.0685,
+    0.435
+   ],
+   "node": "N3",
+   "note": "standing at left end of pool"
+  },
+  {
+   "id": "F12",
+   "box": [
+    0.086,
+    0.406,
+    0.149,
+    0.507
+   ],
+   "head": [
+    0.13,
+    0.4175
+   ],
+   "body": [
+    0.126,
+    0.445
+   ],
+   "node": "N9",
+   "note": "in barrel at left end of pool"
+  },
+  {
+   "id": "F13",
+   "box": [
+    0.683,
+    0.392,
+    0.775,
+    0.491
+   ],
+   "head": [
+    0.7175,
+    0.405
+   ],
+   "body": [
+    0.74,
+    0.45
+   ],
+   "node": "N3",
+   "note": "right end of pool, standing"
+  },
+  {
+   "id": "F14",
+   "box": [
+    0.785,
+    0.412,
+    0.84,
+    0.508
+   ],
+   "head": [
+    0.8025,
+    0.4274
+   ],
+   "body": [
+    0.82,
+    0.46
+   ],
+   "node": "N3",
+   "note": "right end of pool, seated/hunched, stream from N2 falls near"
+  },
+  {
+   "id": "F15",
+   "box": [
+    0.765,
+    0.6,
+    0.835,
+    0.685
+   ],
+   "head": [
+    0.7988,
+    0.606
+   ],
+   "body": [
+    0.795,
+    0.64
+   ],
+   "node": "N5",
+   "note": "standing in goblet tub"
+  },
+  {
+   "id": "F16",
+   "box": [
+    0.057,
+    0.61,
+    0.18,
+    0.7
+   ],
+   "head": [
+    0.105,
+    0.627
+   ],
+   "body": [
+    0.105,
+    0.662
+   ],
+   "node": "N7",
+   "note": "in goblet tub, one arm stretched right"
+  }
+ ],
+ "notes": "Top row: ten standing figures on a ground line (no water); only F6 stands in a small tub. Long pipe from just below the two right figures winds down the right margin to a tilted tube whose stream pours into the long pool; a stream/pipe leaves the pool's lower right to goblet tub N5 (figure), whose foot ring N6 has drops below. Separate goblet tub N7 at lower left with figure and foot ring N8, not joined by any pipe. Pool figures F11-F14 (F12 in a barrel). Left gutter strip is the facing page."
+}

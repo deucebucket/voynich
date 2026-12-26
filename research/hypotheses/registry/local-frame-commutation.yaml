@@ -1,0 +1,33 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "local-frame-commutation"
+title: "Words are swappable inside local frames (slot classes, templated sentences, shared cadence with a Latin line)"
+family: "language"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #30 (from REPORT4.md)"
+issues: [30, 37]
+predictions:
+  - "Local frames (A _ B, A B _) repeat more than within-line and within-page shuffles, on headings-stripped controls with a templated positive control"
+simulator: null
+positive_controls:
+  - "Planned: templated positive control (none was run in round 4)"
+nulls:
+  - "Auditor: 1,738 +- 28 (page shuffle), 1,877 +- 26 (within-line shuffle) local frames"
+gates:
+  G1:
+    status: "stated"
+    evidence: "#30 states local-frame commutation with 100+ shuffles on headings-stripped controls."
+  G2:
+    status: "blind"
+    evidence: "audit/AUDIT_ROUNDS_4-6.md, Round 4 items 1 and 4: the zero-slot-class test had no power (real Italian also fails it; it detected boilerplate, not grammar) and no templated positive control was run; the cadence test had no population."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #30."
+  G4:
+    status: "untested"
+    evidence: "Not judged. The auditor's looser frame count (Voynich 2,007 vs 1,738 +- 28 page shuffle, +9.6 sd; vs 1,877 +- 26 within-line, +5 sd) is an indicative lead only, with arbitrary control blocks."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #30."
+verdict: "Round 4's 'zero slot classes' and 'cadence below null' are withdrawn (no power). The auditor's looser frame test finds a weak signal in Voynich; a powered rerun with a templated control is still open (#30)."

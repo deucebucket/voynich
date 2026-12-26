@@ -1,0 +1,105 @@
+{
+ "pages": {
+  "0001-03": {
+   "source": "detected",
+   "n_lines": 12,
+   "theta": 0.008726646259971648,
+   "pitch": 72.0,
+   "glyph_h": 36.0
+  },
+  "0002-04": {
+   "source": "detected",
+   "n_lines": 13,
+   "theta": -0.017453292519943295,
+   "pitch": 74.0,
+   "glyph_h": 35.0
+  },
+  "0003-05": {
+   "source": "detected",
+   "n_lines": 2,
+   "theta": -0.02181661564992912,
+   "pitch": 82.0,
+   "glyph_h": 32.0
+  }
+ },
+ "n_candidates_pass1": 541,
+ "n_glyphs": 744,
+ "k": 12,
+ "stability": {
+  "5": {
+   "ari": 0.5634352975066074,
+   "sd": 0.16235700257065924
+  },
+  "8": {
+   "ari": 0.49559933501761283,
+   "sd": 0.1410811496004282
+  },
+  "10": {
+   "ari": 0.5173201992196148,
+   "sd": 0.1333473265378515
+  },
+  "12": {
+   "ari": 0.5563917074056995,
+   "sd": 0.14052525251545442
+  },
+  "15": {
+   "ari": 0.5257899452762328,
+   "sd": 0.09168774485784514
+  },
+  "20": {
+   "ari": 0.517602151290893,
+   "sd": 0.0638656668460236
+  },
+  "25": {
+   "ari": 0.5006855713266474,
+   "sd": 0.06695074241319268
+  }
+ },
+ "hdbscan": {
+  "n_clusters": 24,
+  "noise_share": 0.5349462365591398,
+  "min_cluster_size": 5,
+  "n": 744
+ },
+ "resegment": [
+  {
+   "n_in": 541,
+   "n_out": 798,
+   "n_cut": 256,
+   "n_cut_compound": 252,
+   "n_with_cuts": 294,
+   "min_count": 4,
+   "n_known_shapes": 20,
+   "n_compound_shapes": 12,
+   "share_atoms_known": 0.9741219963031423
+  },
+  {
+   "n_in": 541,
+   "n_out": 744,
+   "n_cut": 170,
+   "n_cut_compound": 0,
+   "n_with_cuts": 294,
+   "min_count": 4,
+   "n_known_shapes": 7,
+   "n_compound_shapes": 0,
+   "share_atoms_known": 0.35489833641404805
+  }
+ ],
+ "class_sizes": [
+  252,
+  175,
+  65,
+  53,
+  51,
+  45,
+  43,
+  28,
+  15,
+  8,
+  6,
+  3
+ ],
+ "singleton_or_tiny_classes": 1,
+ "mean_conf": 0.32147252559661865,
+ "note": "no reference transcription exists; nothing here is an agreement figure"
+}

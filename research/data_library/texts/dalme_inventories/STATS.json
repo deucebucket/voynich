@@ -1,0 +1,20 @@
+{
+ "name": "dalme_inventories",
+ "title": "DALME public records: household and shop inventories, estate records, tariffs (transcriptions)",
+ "source_url": "https://dalme.org/api/public/sources/ (catalogue); https://data.dalme.org/transcriptions/ (folio transcriptions)",
+ "licence": "DALME data: Open Data Commons Attribution License v1.0 (https://dalme.org/about/open-access/); documentation CC BY-SA 4.0",
+ "language": "Latin, Italian, Catalan, Occitan/Old Provencal, French, Hebrew etc.",
+ "date_range": "13th-16th c. (records dated <= 1460 fetched; per-record dates in records.json)",
+ "tokens": 808328,
+ "documents": 682,
+ "line_status": "PRESERVED: transcription kept line-by-line (newline per manuscript line; TEI-like inline tags for abbreviations/deletions/hands)",
+ "word_spacing": "transcription with expanded abbreviations marked up; manuscript word-division",
+ "formats": "txt per record (records/<id>.txt) + records.json metadata for all public records",
+ "size_bytes": 7814353,
+ "notes": "827 public records catalogued; 682 with fetched transcriptions (3536 transcribed folios). Records dated after 1460 were not fetched.",
+ "needs": "t2_inventory,t2_table,c_merchant",
+ "genre": "inventories, estate and guardianship records, price lists/tariffs, sales",
+ "transcription_source": "DALME project editors (see credit lines)",
+ "access_method": "REST (public JSON API)",
+ "fetched_on": "2026-11-28"
+}

@@ -1,0 +1,247 @@
+{
+ "note": "EXPLORATORY, not preregistered",
+ "observed": {
+  "A1_headwear": {
+   "pooled_slopes": {
+    "F": 1.0399387240403033,
+    "df1": 49.0,
+    "df2": 141.0,
+    "p": 0.4188120880974051,
+    "n": 211
+   },
+   "page_slopes": {
+    "F": 1.3388057289727366,
+    "df1": 29.0,
+    "df2": 130.0,
+    "p": 0.137226643412413,
+    "n": 211
+   }
+  },
+  "A3_holds": {
+   "pooled_slopes": {
+    "F": 4.12291264642414,
+    "df1": 46.0,
+    "df2": 93.0,
+    "p": 3.4284234377937307e-09,
+    "n": 160
+   },
+   "page_slopes": {
+    "F": 4.236512842241264,
+    "df1": 25.0,
+    "df2": 83.0,
+    "p": 3.524525994358029e-07,
+    "n": 160
+   }
+  },
+  "A4_items": {
+   "pooled_slopes": {
+    "F": 2.2667693627506034,
+    "df1": 49.0,
+    "df2": 141.0,
+    "p": 0.0001011277209587784,
+    "n": 211
+   },
+   "page_slopes": {
+    "F": 2.447521073711378,
+    "df1": 29.0,
+    "df2": 130.0,
+    "p": 0.000326515398942735,
+    "n": 211
+   }
+  },
+  "A5_hue": {
+   "pooled_slopes": {
+    "F": 47.08662549792376,
+    "df1": 45.0,
+    "df2": 132.0,
+    "p": 2.1347732011648174e-62,
+    "n": 198
+   },
+   "page_slopes": {
+    "F": 20.056892428498685,
+    "df1": 26.0,
+    "df2": 121.0,
+    "p": 1.955373236181537e-32,
+    "n": 198
+   }
+  },
+  "A6_darkness": {
+   "pooled_slopes": {
+    "F": 11.783035099327092,
+    "df1": 45.0,
+    "df2": 132.0,
+    "p": 8.19919688469643e-29,
+    "n": 198
+   },
+   "page_slopes": {
+    "F": 16.02448642564477,
+    "df1": 26.0,
+    "df2": 121.0,
+    "p": 5.444681952034975e-28,
+    "n": 198
+   }
+  },
+  "A7_chroma": {
+   "pooled_slopes": {
+    "F": 9.385421697548729,
+    "df1": 45.0,
+    "df2": 132.0,
+    "p": 3.606404953113627e-24,
+    "n": 198
+   },
+   "page_slopes": {
+    "F": 8.364780932083333,
+    "df1": 26.0,
+    "df2": 121.0,
+    "p": 8.730267605063329e-17,
+    "n": 198
+   }
+  },
+  "A8_size": {
+   "pooled_slopes": {
+    "F": 3.2802904814484197,
+    "df1": 50.0,
+    "df2": 144.0,
+    "p": 1.6496252464267088e-08,
+    "n": 215
+   },
+   "page_slopes": {
+    "F": 5.503889970453244,
+    "df1": 30.0,
+    "df2": 133.0,
+    "p": 2.4823946691442682e-12,
+    "n": 215
+   }
+  },
+  "A9_posture": {
+   "pooled_slopes": {
+    "F": 3.887321129982775,
+    "df1": 50.0,
+    "df2": 144.0,
+    "p": 1.1051711273231668e-10,
+    "n": 215
+   },
+   "page_slopes": {
+    "F": 4.0539813587074445,
+    "df1": 30.0,
+    "df2": 133.0,
+    "p": 1.2035129625944063e-08,
+    "n": 215
+   }
+  }
+ },
+ "calibration": {
+  "A1_headwear": {
+   "entry": {
+    "pooled_slopes": 0.68,
+    "page_slopes": 0.245
+   },
+   "flow": {
+    "pooled_slopes": 0.165,
+    "page_slopes": 0.025
+   },
+   "height": {
+    "pooled_slopes": 0.045,
+    "page_slopes": 0.055
+   }
+  },
+  "A3_holds": {
+   "entry": {
+    "pooled_slopes": 0.37,
+    "page_slopes": 0.22
+   },
+   "flow": {
+    "pooled_slopes": 0.04,
+    "page_slopes": 0.02
+   },
+   "height": {
+    "pooled_slopes": 0.035,
+    "page_slopes": 0.02
+   }
+  },
+  "A4_items": {
+   "entry": {
+    "pooled_slopes": 0.735,
+    "page_slopes": 0.38
+   },
+   "flow": {
+    "pooled_slopes": 0.215,
+    "page_slopes": 0.055
+   },
+   "height": {
+    "pooled_slopes": 0.085,
+    "page_slopes": 0.055
+   }
+  },
+  "A5_hue": {
+   "entry": {
+    "pooled_slopes": 0.94,
+    "page_slopes": 0.58
+   },
+   "flow": {
+    "pooled_slopes": 0.365,
+    "page_slopes": 0.055
+   },
+   "height": {
+    "pooled_slopes": 0.06,
+    "page_slopes": 0.04
+   }
+  },
+  "A6_darkness": {
+   "entry": {
+    "pooled_slopes": 0.915,
+    "page_slopes": 0.535
+   },
+   "flow": {
+    "pooled_slopes": 0.33,
+    "page_slopes": 0.02
+   },
+   "height": {
+    "pooled_slopes": 0.065,
+    "page_slopes": 0.025
+   }
+  },
+  "A7_chroma": {
+   "entry": {
+    "pooled_slopes": 0.915,
+    "page_slopes": 0.53
+   },
+   "flow": {
+    "pooled_slopes": 0.365,
+    "page_slopes": 0.055
+   },
+   "height": {
+    "pooled_slopes": 0.07,
+    "page_slopes": 0.045
+   }
+  },
+  "A8_size": {
+   "entry": {
+    "pooled_slopes": 0.925,
+    "page_slopes": 0.53
+   },
+   "flow": {
+    "pooled_slopes": 0.38,
+    "page_slopes": 0.05
+   },
+   "height": {
+    "pooled_slopes": 0.075,
+    "page_slopes": 0.08
+   }
+  },
+  "A9_posture": {
+   "entry": {
+    "pooled_slopes": 0.945,
+    "page_slopes": 0.59
+   },
+   "flow": {
+    "pooled_slopes": 0.27,
+    "page_slopes": 0.03
+   },
+   "height": {
+    "pooled_slopes": 0.06,
+    "page_slopes": 0.055
+   }
+  }
+ }
+}

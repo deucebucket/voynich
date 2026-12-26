@@ -1,0 +1,31 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "text-describes-its-picture"
+title: "The text on a page is about its picture (page text tracks page picture content)"
+family: "other"
+owner_words: null
+owner_sources: "issues #105, #106, #143 (the project owner); review #298"
+issues: [105, 106, 143]
+predictions:
+  - "Page text similarity tracks page picture similarity beyond hand, Currier language and order"
+simulator: null
+positive_controls:
+  - "Cruydeboeck herbal control (failed, 40% vs 80%); simulated plant vocabulary (100%)."
+nulls:
+  - "Within hand x Currier, partialling quire, bifolium, length, order; 10,000 permutations."
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts48/ preregistration."
+  G2:
+    status: "blind"
+    evidence: "Round 48 (scripts48/REPORT48_TEXT_PICTURE.md; review #298 grade sound with caveats): the Mantel arm is uninformative by rule: the real-herbal positive control (Cruydeboeck) failed (40% vs 80%) and the picture metric is 'validated' on 4 pairs by an OR rule while the 28-link test fails (0.77, p 0.028 on 4 herbal pairs)."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "untested"
+    evidence: "Mantel arm not judged (partial Mantel r -0.003, p 0.65, 118 herbal pages). The copied-plants arm R1 (label of a pharma fragment found on the matched herbal page 0 of 20, null 0.60) is one of the few informative picture nulls."
+  G5:
+    status: "untested"
+    evidence: "No test run."
+verdict: "Mantel arm blind, not rejected (review #298). Drop the Mantel bullet from the H-independent summary; identity validation needs V1, or V2 with at least 10 pairs. Test #297 (label to herbal page at glyph-fragment level)."

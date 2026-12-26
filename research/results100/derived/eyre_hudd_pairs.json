@@ -1,0 +1,1038 @@
+{
+  "round": "100A_eyre_1392_hudd_139_pairs",
+  "date": "2026-11-23",
+  "issue": "#482",
+  "eyre_sheets_scoring": {
+    "blind_agreement": {
+      "bar_curled": {
+        "n_blind": 98,
+        "pass1_counts": {
+          "no": 86,
+          "yes": 10,
+          "maybe": 2
+        },
+        "pass2_counts": {
+          "no": 91,
+          "yes": 3,
+          "maybe": 4
+        },
+        "raw_agreement_3way": 0.8469,
+        "kappa_3way": 0.1552,
+        "raw_agreement_strict_yes": 0.9082,
+        "kappa_strict_yes": 0.2735,
+        "raw_agreement_yes_or_maybe": 0.8469,
+        "kappa_yes_or_maybe": 0.1322
+      },
+      "four": {
+        "n_blind": 98,
+        "pass1_counts": {
+          "no": 93,
+          "yes": 5
+        },
+        "pass2_counts": {
+          "no": 93,
+          "yes": 3,
+          "maybe": 2
+        },
+        "raw_agreement_3way": 0.9694,
+        "kappa_3way": 0.6872,
+        "raw_agreement_strict_yes": 0.9796,
+        "kappa_strict_yes": 0.7401,
+        "raw_agreement_yes_or_maybe": 0.9796,
+        "kappa_yes_or_maybe": 0.7892
+      },
+      "spiral2": {
+        "n_blind": 98,
+        "pass1_counts": {
+          "maybe": 42,
+          "no": 46,
+          "yes": 10
+        },
+        "pass2_counts": {
+          "no": 74,
+          "maybe": 20,
+          "yes": 4
+        },
+        "raw_agreement_3way": 0.6224,
+        "kappa_3way": 0.3184,
+        "raw_agreement_strict_yes": 0.898,
+        "kappa_strict_yes": 0.2415,
+        "raw_agreement_yes_or_maybe": 0.6735,
+        "kappa_yes_or_maybe": 0.3667
+      }
+    },
+    "frequencies_by_period": {
+      "pre1450": {
+        "n": 241,
+        "bar_curled": {
+          "yes": 24,
+          "maybe": 10,
+          "no": 207,
+          "share_yes": 0.0996,
+          "share_yes_or_maybe": 0.1411
+        },
+        "four": {
+          "yes": 10,
+          "maybe": 3,
+          "no": 228,
+          "share_yes": 0.0415,
+          "share_yes_or_maybe": 0.0539
+        },
+        "spiral2": {
+          "yes": 10,
+          "maybe": 99,
+          "no": 132,
+          "share_yes": 0.0415,
+          "share_yes_or_maybe": 0.4523
+        }
+      },
+      "later_ge_1450": {
+        "n": 193,
+        "bar_curled": {
+          "yes": 24,
+          "maybe": 6,
+          "no": 163,
+          "share_yes": 0.1244,
+          "share_yes_or_maybe": 0.1554
+        },
+        "four": {
+          "yes": 16,
+          "maybe": 3,
+          "no": 174,
+          "share_yes": 0.0829,
+          "share_yes_or_maybe": 0.0984
+        },
+        "spiral2": {
+          "yes": 33,
+          "maybe": 75,
+          "no": 85,
+          "share_yes": 0.171,
+          "share_yes_or_maybe": 0.5596
+        }
+      },
+      "undated": {
+        "n": 54,
+        "bar_curled": {
+          "yes": 0,
+          "maybe": 0,
+          "no": 54,
+          "share_yes": 0.0,
+          "share_yes_or_maybe": 0.0
+        },
+        "four": {
+          "yes": 0,
+          "maybe": 0,
+          "no": 54,
+          "share_yes": 0.0,
+          "share_yes_or_maybe": 0.0
+        },
+        "spiral2": {
+          "yes": 0,
+          "maybe": 0,
+          "no": 54,
+          "share_yes": 0.0,
+          "share_yes_or_maybe": 0.0
+        }
+      },
+      "cohort_1392": {
+        "n": 12,
+        "bar_curled": {
+          "yes": 2,
+          "maybe": 0,
+          "no": 10,
+          "share_yes": 0.1667,
+          "share_yes_or_maybe": 0.1667
+        },
+        "four": {
+          "yes": 1,
+          "maybe": 0,
+          "no": 11,
+          "share_yes": 0.0833,
+          "share_yes_or_maybe": 0.0833
+        },
+        "spiral2": {
+          "yes": 0,
+          "maybe": 7,
+          "no": 5,
+          "share_yes": 0.0,
+          "share_yes_or_maybe": 0.5833
+        }
+      },
+      "all_488": {
+        "n": 488,
+        "bar_curled": {
+          "yes": 48,
+          "maybe": 16,
+          "no": 424,
+          "share_yes": 0.0984,
+          "share_yes_or_maybe": 0.1311
+        },
+        "four": {
+          "yes": 26,
+          "maybe": 6,
+          "no": 456,
+          "share_yes": 0.0533,
+          "share_yes_or_maybe": 0.0656
+        },
+        "spiral2": {
+          "yes": 43,
+          "maybe": 174,
+          "no": 271,
+          "share_yes": 0.0881,
+          "share_yes_or_maybe": 0.4447
+        }
+      }
+    },
+    "pre1450_vs_later_fisher": {
+      "bar_curled_strict_yes": {
+        "pre1450": "24/241 (10.0%)",
+        "later_ge_1450": "24/193 (12.4%)",
+        "fisher_p": 0.44364
+      },
+      "bar_curled_yes_or_maybe": {
+        "pre1450": "34/241 (14.1%)",
+        "later_ge_1450": "30/193 (15.5%)",
+        "fisher_p": 0.68501
+      },
+      "four_strict_yes": {
+        "pre1450": "10/241 (4.1%)",
+        "later_ge_1450": "16/193 (8.3%)",
+        "fisher_p": 0.1019
+      },
+      "four_yes_or_maybe": {
+        "pre1450": "13/241 (5.4%)",
+        "later_ge_1450": "19/193 (9.8%)",
+        "fisher_p": 0.09606
+      },
+      "spiral2_strict_yes": {
+        "pre1450": "10/241 (4.1%)",
+        "later_ge_1450": "33/193 (17.1%)",
+        "fisher_p": 1e-05
+      },
+      "spiral2_yes_or_maybe": {
+        "pre1450": "109/241 (45.2%)",
+        "later_ge_1450": "108/193 (56.0%)",
+        "fisher_p": 0.03345
+      }
+    },
+    "bristol_1392_cohort": [
+      {
+        "hudd_no": "126",
+        "owner": "Henry Plom",
+        "tokens": [
+          "sh:-",
+          "init:-",
+          "od:-",
+          "od:-",
+          "od:-"
+        ],
+        "pass1": {
+          "bar_curled": "no",
+          "four": "no",
+          "spiral2": "maybe"
+        },
+        "in_pass2": false,
+        "pass2": null
+      },
+      {
+        "hudd_no": "128",
+        "owner": null,
+        "tokens": [
+          "sh:-",
+          "bs:TC",
+          "str:UR",
+          "os:MC",
+          "init:-"
+        ],
+        "pass1": {
+          "bar_curled": "no",
+          "four": "no",
+          "spiral2": "maybe"
+        },
+        "in_pass2": true,
+        "pass2": {
+          "bar_curled": "no",
+          "four": "no",
+          "spiral2": "no"
+        }
+      },
+      {
+        "hudd_no": "130",
+        "owner": "Richard Spicer",
+        "tokens": [
+          "sh:-",
+          "ct:TC",
+          "str:UR",
+          "init:-"
+        ],
+        "pass1": {
+          "bar_curled": "no",
+          "four": "no",
+          "spiral2": "maybe"
+        },
+        "in_pass2": true,
+        "pass2": {
+          "bar_curled": "no",
+          "four": "no",
+          "spiral2": "no"
+        }
+      },
+      {
+        "hudd_no": "135",
+        "owner": "John atte Haye",
+        "tokens": [
+          "sh:-",
+          "heart:-",
+          "star:-"
+        ],
+        "pass1": {
+          "bar_curled": "no",
+          "four": "no",
+          "spiral2": "maybe"
+        },
+        "in_pass2": false,
+        "pass2": null
+      },
+      {
+        "hudd_no": "137",
+        "owner": "John Inhyne",
+        "tokens": [
+          "op:-",
+          "bd:-",
+          "bd:-",
+          "init:-",
+          "init:-"
+        ],
+        "pass1": {
+          "bar_curled": "no",
+          "four": "no",
+          "spiral2": "no"
+        },
+        "in_pass2": false,
+        "pass2": null
+      },
+      {
+        "hudd_no": "138",
+        "owner": "IONANNIS . PRENTYS",
+        "tokens": [
+          "sh:-",
+          "ct:TC",
+          "str:UR",
+          "pict:FC",
+          "lp:FL",
+          "lp:FR"
+        ],
+        "pass1": {
+          "bar_curled": "no",
+          "four": "no",
+          "spiral2": "maybe"
+        },
+        "in_pass2": false,
+        "pass2": null
+      },
+      {
+        "hudd_no": "139",
+        "owner": "Thomas Eyre",
+        "tokens": [
+          "ct:TC",
+          "ox:UC",
+          "bh:MC",
+          "lp:FC"
+        ],
+        "pass1": {
+          "bar_curled": "yes",
+          "four": "no",
+          "spiral2": "maybe"
+        },
+        "in_pass2": false,
+        "pass2": null
+      },
+      {
+        "hudd_no": "140",
+        "owner": "William Bekeswell",
+        "tokens": [
+          "bs:TC",
+          "str:UR",
+          "init:-",
+          "bs:MC",
+          "init:-"
+        ],
+        "pass1": {
+          "bar_curled": "no",
+          "four": "no",
+          "spiral2": "no"
+        },
+        "in_pass2": false,
+        "pass2": null
+      },
+      {
+        "hudd_no": "142",
+        "owner": null,
+        "tokens": [
+          "four:TC",
+          "bs:UC",
+          "init:-",
+          "P_jupiter:-"
+        ],
+        "pass1": {
+          "bar_curled": "no",
+          "four": "yes",
+          "spiral2": "no"
+        },
+        "in_pass2": false,
+        "pass2": null
+      },
+      {
+        "hudd_no": "143",
+        "owner": null,
+        "tokens": [
+          "sh:-",
+          "ct:TC",
+          "str:UR",
+          "bs:MC"
+        ],
+        "pass1": {
+          "bar_curled": "no",
+          "four": "no",
+          "spiral2": "maybe"
+        },
+        "in_pass2": false,
+        "pass2": null
+      },
+      {
+        "hudd_no": "144",
+        "owner": "Edward Pounset",
+        "tokens": [
+          "ct:TC",
+          "bc:FC",
+          "xf:FL",
+          "xf:FR"
+        ],
+        "pass1": {
+          "bar_curled": "yes",
+          "four": "no",
+          "spiral2": "no"
+        },
+        "in_pass2": false,
+        "pass2": null
+      },
+      {
+        "hudd_no": "455",
+        "owner": null,
+        "tokens": [
+          "pict:-"
+        ],
+        "pass1": {
+          "bar_curled": "no",
+          "four": "no",
+          "spiral2": "no"
+        },
+        "in_pass2": true,
+        "pass2": {
+          "bar_curled": "no",
+          "four": "no",
+          "spiral2": "no"
+        }
+      }
+    ]
+  },
+  "eyre_hudd139_named_pairs": {
+    "r100_112rule_pair_tests": {
+      "hudd139_whole__lig_ckh": {
+        "description": "Hudd #139 (Thomas Eyre, 1392) whole mark vs Voynich v2 master ckh",
+        "source": "hudd139_whole",
+        "query": "lig_ckh",
+        "identity_D": 0.8532,
+        "rot180_none_D": 0.8702,
+        "mirTB_none_D": 0.8732,
+        "best_rule": "transpose|none",
+        "best_D": 0.6461,
+        "top5": [
+          [
+            "transpose|none",
+            0.6461
+          ],
+          [
+            "transpose|close_bowl",
+            0.6482
+          ],
+          [
+            "rot90|straighten",
+            0.6529
+          ],
+          [
+            "rot90|close_bowl",
+            0.6713
+          ],
+          [
+            "transpose|drop_short",
+            0.6718
+          ]
+        ],
+        "null_letters": {
+          "n": 116,
+          "decile": 9,
+          "mean": 0.6825,
+          "sd": 0.1581,
+          "z": -0.23,
+          "p_raw": 0.4359,
+          "p_holm_7": 1.0
+        },
+        "rank_among_sampled_hudd_marks": 10,
+        "n_sampled_hudd_marks": 80
+      },
+      "hudd139_whole__lig_cth": {
+        "description": "Hudd #139 (Thomas Eyre, 1392) whole mark vs Voynich v2 master cth",
+        "source": "hudd139_whole",
+        "query": "lig_cth",
+        "identity_D": 1.0259,
+        "rot180_none_D": 0.9988,
+        "mirTB_none_D": 0.986,
+        "best_rule": "transpose|add_cross",
+        "best_D": 0.7141,
+        "top5": [
+          [
+            "transpose|add_cross",
+            0.7141
+          ],
+          [
+            "rot90|add_cross",
+            0.7863
+          ],
+          [
+            "antitranspose|add_cross",
+            0.7878
+          ],
+          [
+            "transpose|add_plume",
+            0.794
+          ],
+          [
+            "rot270|add_cross",
+            0.7953
+          ]
+        ],
+        "null_letters": {
+          "n": 116,
+          "decile": 9,
+          "mean": 0.5707,
+          "sd": 0.1273,
+          "z": 1.127,
+          "p_raw": 0.89744,
+          "p_holm_7": 1.0
+        },
+        "rank_among_sampled_hudd_marks": 18,
+        "n_sampled_hudd_marks": 80
+      },
+      "hudd139_whole__lig_ch": {
+        "description": "Hudd #139 (Thomas Eyre, 1392) whole mark vs Voynich v2 master ch",
+        "source": "hudd139_whole",
+        "query": "lig_ch",
+        "identity_D": 1.3824,
+        "rot180_none_D": 1.4225,
+        "mirTB_none_D": 1.3485,
+        "best_rule": "antitranspose|add_fork",
+        "best_D": 0.9804,
+        "top5": [
+          [
+            "antitranspose|add_fork",
+            0.9804
+          ],
+          [
+            "rot180|drop_long",
+            0.9877
+          ],
+          [
+            "antitranspose|curl",
+            1.0223
+          ],
+          [
+            "id|drop_long",
+            1.0272
+          ],
+          [
+            "mirLR|drop_long",
+            1.0353
+          ]
+        ],
+        "null_letters": {
+          "n": 116,
+          "decile": 9,
+          "mean": 0.8894,
+          "sd": 0.1838,
+          "z": 0.495,
+          "p_raw": 0.73504,
+          "p_holm_7": 1.0
+        },
+        "rank_among_sampled_hudd_marks": 16,
+        "n_sampled_hudd_marks": 80
+      },
+      "hudd139_bar_hand__lig_ch": {
+        "description": "Hudd #139 hand-cropped curled crossbar vs Voynich v2 master ch",
+        "source": "hudd139_bar_hand",
+        "query": "lig_ch",
+        "identity_D": 0.7235,
+        "rot180_none_D": 0.7224,
+        "mirTB_none_D": 0.5925,
+        "best_rule": "mirTB|add_fork",
+        "best_D": 0.4708,
+        "top5": [
+          [
+            "mirTB|add_fork",
+            0.4708
+          ],
+          [
+            "mirTB|add_loop",
+            0.4821
+          ],
+          [
+            "mirLR|add_fork",
+            0.4873
+          ],
+          [
+            "rot180|add_loop",
+            0.494
+          ],
+          [
+            "mirLR|add_loop",
+            0.5173
+          ]
+        ],
+        "null_letters": {
+          "n": 123,
+          "decile": 1,
+          "mean": 0.5683,
+          "sd": 0.2333,
+          "z": -0.418,
+          "p_raw": 0.35484,
+          "p_holm_7": 1.0
+        },
+        "rank_among_sampled_hudd_marks": 3,
+        "n_sampled_hudd_marks": 80
+      },
+      "hudd139_bar_auto__lig_ch": {
+        "description": "Hudd #139 automatic curled crossbar (bh:MC) vs Voynich v2 master ch",
+        "source": "hudd139_bar_auto",
+        "query": "lig_ch",
+        "identity_D": 0.7658,
+        "rot180_none_D": 0.7075,
+        "mirTB_none_D": 0.7189,
+        "best_rule": "mirLR|add_tail",
+        "best_D": 0.5343,
+        "top5": [
+          [
+            "mirLR|add_tail",
+            0.5343
+          ],
+          [
+            "mirLR|drop_long",
+            0.5355
+          ],
+          [
+            "rot180|add_plume",
+            0.591
+          ],
+          [
+            "id|drop_long",
+            0.5945
+          ],
+          [
+            "mirTB|add_tail",
+            0.5956
+          ]
+        ],
+        "null_letters": {
+          "n": 121,
+          "decile": 0,
+          "mean": 0.5337,
+          "sd": 0.1899,
+          "z": 0.003,
+          "p_raw": 0.59016,
+          "p_holm_7": 1.0
+        },
+        "rank_among_sampled_hudd_marks": 3,
+        "n_sampled_hudd_marks": 80
+      },
+      "hudd139_bar_auto__lig_sh": {
+        "description": "Hudd #139 automatic curled crossbar (bh:MC) vs Voynich v2 master sh",
+        "source": "hudd139_bar_auto",
+        "query": "lig_sh",
+        "identity_D": 1.4626,
+        "rot180_none_D": 1.3523,
+        "mirTB_none_D": 1.473,
+        "best_rule": "rot90|add_tail",
+        "best_D": 1.0153,
+        "top5": [
+          [
+            "rot90|add_tail",
+            1.0153
+          ],
+          [
+            "antitranspose|add_tail",
+            1.0276
+          ],
+          [
+            "transpose|add_plume",
+            1.1179
+          ],
+          [
+            "antitranspose|add_plume",
+            1.1215
+          ],
+          [
+            "rot90|add_plume",
+            1.1384
+          ]
+        ],
+        "null_letters": {
+          "n": 121,
+          "decile": 0,
+          "mean": 0.8493,
+          "sd": 0.2088,
+          "z": 0.795,
+          "p_raw": 0.84426,
+          "p_holm_7": 1.0
+        },
+        "rank_among_sampled_hudd_marks": 50,
+        "n_sampled_hudd_marks": 80
+      },
+      "hudd139_whole__s": {
+        "description": "Hudd #139 (Thomas Eyre, 1392) whole mark vs Voynich v2 master s",
+        "source": "hudd139_whole",
+        "query": "s",
+        "identity_D": 1.1449,
+        "rot180_none_D": 1.1701,
+        "mirTB_none_D": 1.1268,
+        "best_rule": "rot270|drop_long",
+        "best_D": 0.9153,
+        "top5": [
+          [
+            "rot270|drop_long",
+            0.9153
+          ],
+          [
+            "antitranspose|drop_long",
+            0.9244
+          ],
+          [
+            "rot90|drop_long",
+            0.9791
+          ],
+          [
+            "rot180|add_fork",
+            1.0046
+          ],
+          [
+            "transpose|drop_long",
+            1.0049
+          ]
+        ],
+        "null_letters": {
+          "n": 116,
+          "decile": 9,
+          "mean": 0.9002,
+          "sd": 0.2061,
+          "z": 0.073,
+          "p_raw": 0.5641,
+          "p_holm_7": 1.0
+        },
+        "rank_among_sampled_hudd_marks": 13,
+        "n_sampled_hudd_marks": 80
+      }
+    },
+    "round30_pair_eyre139_summary": {
+      "meta": {
+        "exploratory": true,
+        "preregistered": false,
+        "method": "round-45 shape+structure metric (scripts45/451_shape_test.py code), 8 orientations, 488 Hudd marks, null = 37 scripts' letters (830)",
+        "calibration": "metric constants from v1 glyphs x Latin/Greek letters, as round 45; the same constants are used for the clean and the fast-hand run",
+        "fast_hand": "4x upsample of the 48-grid normalised mask, closing, Zhang-Suen skeleton, spurs < 8% of height pruned, one pen width; applied to all 488 marks, all null letters, and the queries",
+        "at165_masks": {
+          "with_diagonal_box": [
+            1306,
+            2649,
+            1374,
+            2776
+          ],
+          "without_diagonal_box": [
+            1306,
+            2701,
+            1363,
+            2776
+          ],
+          "note": "'with': keeps the long diagonal from the line above (box margin top 48 px) and is cut only from the next line; 'without': the diagonal erased above y=2697 and a 7-px strip erased along its line inside the glyph body (ownership uncertain there)"
+        },
+        "eyre_note": "Hudd 139's svg carries a small separate plate-number label; 'label_removed' drops components < 8% of the mark's largest; the curled bar is rows 148-220, cols 120-385 of a 400-px render (the staff stub through the bar stays in)"
+      },
+      "clean": {
+        "lig_ch": {
+          "best_mark": "hudd.454",
+          "best_D": 0.6373791098594666,
+          "p_query": 0.556390977443609,
+          "n_matched_null": 132,
+          "targets": {
+            "hudd.139": {
+              "D": 1.6372181177139282,
+              "rank_of_488": 128,
+              "best_orientation": 5,
+              "p_pair": 0.9626955475330926,
+              "percentile_of_null_best": 1.0
+            }
+          }
+        },
+        "lig_cth": {
+          "best_mark": "hudd.319",
+          "best_D": 0.37158113718032837,
+          "p_query": 0.11627906976744186,
+          "n_matched_null": 128,
+          "targets": {
+            "hudd.139": {
+              "D": 0.9500159025192261,
+              "rank_of_488": 94,
+              "best_orientation": 3,
+              "p_pair": 0.07220216606498195,
+              "percentile_of_null_best": 0.9927710843373494
+            }
+          }
+        },
+        "lig_ckh": {
+          "best_mark": "hudd.317",
+          "best_D": 0.41871485114097595,
+          "p_query": 0.24210526315789474,
+          "n_matched_null": 94,
+          "targets": {
+            "hudd.139": {
+              "D": 0.995715320110321,
+              "rank_of_488": 71,
+              "best_orientation": 5,
+              "p_pair": 0.0950661853188929,
+              "percentile_of_null_best": 0.9963855421686747
+            }
+          }
+        },
+        "eyre139_label_removed": {
+          "lig_ch": {
+            "D": 0.8711841702461243,
+            "rank_among_488_marks_plus_it": 9,
+            "p_pair": 0.5258724428399518
+          },
+          "lig_cth": {
+            "D": 0.7903754711151123,
+            "rank_among_488_marks_plus_it": 52,
+            "p_pair": 0.35980746089049337
+          },
+          "lig_ckh": {
+            "D": 0.5262013673782349,
+            "rank_among_488_marks_plus_it": 6,
+            "p_pair": 0.0421179302045728
+          }
+        },
+        "eyre139_curled_bar_part": {
+          "lig_ch": {
+            "D": 0.7762975096702576,
+            "rank_among_488_marks_plus_it": 5,
+            "p_pair": 0.09747292418772563
+          },
+          "lig_cth": {
+            "D": 1.3022801876068115,
+            "rank_among_488_marks_plus_it": 256,
+            "p_pair": 0.779783393501805
+          },
+          "lig_ckh": {
+            "D": 1.169288992881775,
+            "rank_among_488_marks_plus_it": 133,
+            "p_pair": 0.6137184115523465
+          }
+        },
+        "positive_control_warped_rot90_query": {
+          "hudd.93": {
+            "D": 0.22244973480701447,
+            "rank_of_488": 1,
+            "best_orientation": 1,
+            "p_pair": 0.0012033694344163659,
+            "percentile_of_null_best": 0.0012048192771084338
+          },
+          "hudd.139": {
+            "D": 0.28339362144470215,
+            "rank_of_488": 3,
+            "best_orientation": 1,
+            "p_pair": 0.0012033694344163659,
+            "percentile_of_null_best": 0.012048192771084338
+          }
+        }
+      },
+      "fast_hand": {
+        "lig_ch": {
+          "best_mark": "hudd.215",
+          "best_D": 0.5645319819450378,
+          "p_query": 0.6474820143884892,
+          "n_matched_null": 138,
+          "targets": {
+            "hudd.139": {
+              "D": 1.4341554641723633,
+              "rank_of_488": 168,
+              "best_orientation": 5,
+              "p_pair": 0.9530685920577617,
+              "percentile_of_null_best": 1.0
+            }
+          }
+        },
+        "lig_cth": {
+          "best_mark": "hudd.247",
+          "best_D": 0.24559545516967773,
+          "p_query": 0.027586206896551724,
+          "n_matched_null": 144,
+          "targets": {
+            "hudd.139": {
+              "D": 1.0154213905334473,
+              "rank_of_488": 198,
+              "best_orientation": 2,
+              "p_pair": 0.5475330926594465,
+              "percentile_of_null_best": 0.9987951807228915
+            }
+          }
+        },
+        "lig_ckh": {
+          "best_mark": "hudd.91",
+          "best_D": 0.4102635085582733,
+          "p_query": 0.5714285714285714,
+          "n_matched_null": 97,
+          "targets": {
+            "hudd.139": {
+              "D": 0.9507312774658203,
+              "rank_of_488": 104,
+              "best_orientation": 2,
+              "p_pair": 0.44765342960288806,
+              "percentile_of_null_best": 0.9987951807228915
+            }
+          }
+        },
+        "eyre139_label_removed": {
+          "lig_ch": {
+            "D": 1.2258812189102173,
+            "rank_among_488_marks_plus_it": 97,
+            "p_pair": 0.8748495788206979
+          },
+          "lig_cth": {
+            "D": 0.518248438835144,
+            "rank_among_488_marks_plus_it": 14,
+            "p_pair": 0.09265944645006016
+          },
+          "lig_ckh": {
+            "D": 0.5112160444259644,
+            "rank_among_488_marks_plus_it": 6,
+            "p_pair": 0.08784596871239471
+          }
+        },
+        "eyre139_curled_bar_part": {
+          "lig_ch": {
+            "D": 0.6365770101547241,
+            "rank_among_488_marks_plus_it": 4,
+            "p_pair": 0.056558363417569195
+          },
+          "lig_cth": {
+            "D": 1.4460748434066772,
+            "rank_among_488_marks_plus_it": 387,
+            "p_pair": 0.9133574007220217
+          },
+          "lig_ckh": {
+            "D": 1.304389238357544,
+            "rank_among_488_marks_plus_it": 306,
+            "p_pair": 0.8351383874849578
+          }
+        },
+        "positive_control_warped_rot90_query": {
+          "hudd.93": {
+            "D": 0.1783018708229065,
+            "rank_of_488": 1,
+            "best_orientation": 1,
+            "p_pair": 0.0012033694344163659,
+            "percentile_of_null_best": 0.0012048192771084338
+          },
+          "hudd.139": {
+            "D": 0.17211531102657318,
+            "rank_of_488": 1,
+            "best_orientation": 1,
+            "p_pair": 0.0012033694344163659,
+            "percentile_of_null_best": 0.0012048192771084338
+          }
+        }
+      }
+    },
+    "round57b_curled_bar_family_summary": {
+      "meta": {
+        "prereg": "scripts57/PREREG57B_CURLED_BAR_LIGCH.md",
+        "n_parts": 231,
+        "missing_tokens": 16,
+        "iou_139_auto_vs_hand": 0.7127904353710806,
+        "counts": {
+          "bh": 27,
+          "bc": 33,
+          "bs": 171
+        },
+        "n_null_letters": 830,
+        "nperm": 10000,
+        "negative_query_letters": [
+          "null:syriac:0x71f",
+          "null:gurmukhi:0xa32",
+          "null:gurmukhi:0xa25",
+          "null:syriac:0x71e",
+          "null:ethiopic:0x1206"
+        ]
+      },
+      "holm": {
+        "clean_a": {
+          "p": 9.999000099990002e-05,
+          "p_holm": 0.00039996000399960006
+        },
+        "clean_b": {
+          "p": 0.0015998400159984002,
+          "p_holm": 0.0047995200479952005
+        },
+        "fast_hand_a": {
+          "p": 0.0017998200179982,
+          "p_holm": 0.0047995200479952005
+        },
+        "fast_hand_b": {
+          "p": 0.08449155084491551,
+          "p_holm": 0.08449155084491551
+        }
+      },
+      "clean_hudd139_bar": {
+        "D": 1.05368173122406,
+        "rank_in_curled": 50,
+        "of_curled": 60,
+        "rank_in_all_bars": 180,
+        "of_all": 231,
+        "null_letter_share_closer": 0.6650602409638554
+      },
+      "fast_hand_hudd139_bar": {
+        "D": 0.518136739730835,
+        "rank_in_curled": 14,
+        "of_curled": 60,
+        "rank_in_all_bars": 27,
+        "of_all": 231,
+        "null_letter_share_closer": 0.08072289156626505
+      },
+      "clean_a_curled_vs_straight": {
+        "median_curled": 0.7073556184768677,
+        "median_straight": 0.8937516808509827,
+        "diff": -0.186396062374115,
+        "null_mean": 0.0037478475511074066,
+        "null_sd": 0.03858003632663698,
+        "z": -4.92855704736443,
+        "p": 9.999000099990002e-05
+      },
+      "clean_b_curled_vs_null": {
+        "mean_score": 0.3973836300921379,
+        "null_mean": 0.5055049040829769,
+        "null_sd": 0.037319832910282194,
+        "z": -2.897153217453176,
+        "p": 0.0015998400159984002
+      },
+      "negative_query_false_positives_clean_a": 1,
+      "negative_query_false_positives_fast_a": 1
+    }
+  },
+  "elapsed_sec": 257.74
+}

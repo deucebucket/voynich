@@ -1,0 +1,203 @@
+{
+ "voynich": {
+  "B_S5a": {
+   "obs": 0.6761133603238867,
+   "null_mean": 0.47718123569207005,
+   "null_sd": 0.01985094714578438,
+   "z": 10.021291335414322,
+   "ratio": 1.4168900823254282,
+   "p": 0.0005,
+   "n_perm": 1999,
+   "p_holm": 0.002,
+   "holm_sig": true
+  },
+  "B_S5b": {
+   "obs": 0.05668016194331984,
+   "null_mean": 0.08327375563625268,
+   "null_sd": 0.008001193773131925,
+   "z": -3.3237032431628326,
+   "ratio": 0.6806485610052695,
+   "p": 0.002,
+   "n_perm": 1999,
+   "p_holm": 0.004,
+   "holm_sig": true
+  },
+  "B_S4": {
+   "obs": 0.7415185783521809,
+   "null_mean": 0.8048062803615055,
+   "null_sd": 0.014589030213388036,
+   "z": -4.3380335144721816,
+   "ratio": 0.9213628129481087,
+   "p": 1.0,
+   "n_perm": 1999,
+   "p_holm": 1.0,
+   "holm_sig": false
+  },
+  "B_S3": {
+   "obs": -0.7419743312957626,
+   "null_mean": -0.933535408380274,
+   "null_sd": 0.02566752333980291,
+   "z": 7.463169490429783,
+   "ratio": 0.7948004163903344,
+   "p": 0.0005,
+   "n_perm": 1999,
+   "p_holm": 0.002,
+   "holm_sig": true
+  },
+  "n_comparisons": 4,
+  "text_controls": {
+   "latin": {
+    "B_S5a": {
+     "obs": 0.6167341430499326,
+     "null_mean": 0.6271302531551144,
+     "null_sd": 0.022450685154303134,
+     "z": -0.46306426880647755,
+     "ratio": 0.9834227258964487,
+     "p": 0.655,
+     "n_perm": 199
+    },
+    "B_S5b": {
+     "obs": 0.11201079622132254,
+     "null_mean": 0.0963047355536115,
+     "null_sd": 0.010368558080344719,
+     "z": 1.51477771026662,
+     "ratio": 1.163087106541793,
+     "p": 0.155,
+     "n_perm": 199
+    }
+   },
+   "italian": {
+    "B_S5a": {
+     "obs": 0.4601889338731444,
+     "null_mean": 0.42904129283394027,
+     "null_sd": 0.01949732991805397,
+     "z": 1.5975336710265295,
+     "ratio": 1.072598236019347,
+     "p": 0.125,
+     "n_perm": 199
+    },
+    "B_S5b": {
+     "obs": 0.1592442645074224,
+     "null_mean": 0.16279779464122232,
+     "null_sd": 0.01327684188735436,
+     "z": -0.2676487499022267,
+     "ratio": 0.9781721236357577,
+     "p": 0.84,
+     "n_perm": 199
+    }
+   },
+   "subst_latin": {
+    "B_S5a": {
+     "obs": 0.6167341430499326,
+     "null_mean": 0.6266758895693041,
+     "null_sd": 0.020140469038367966,
+     "z": -0.493620406775647,
+     "ratio": 0.9841357443539048,
+     "p": 0.605,
+     "n_perm": 199
+    },
+    "B_S5b": {
+     "obs": 0.11201079622132254,
+     "null_mean": 0.09594531361259738,
+     "null_sd": 0.009254473077559047,
+     "z": 1.7359694575893216,
+     "ratio": 1.1674441617189713,
+     "p": 0.11,
+     "n_perm": 199
+    }
+   },
+   "timm": {
+    "B_S5a": {
+     "obs": 0.7813765182186235,
+     "null_mean": 0.7827735167063388,
+     "null_sd": 0.01609370039008204,
+     "z": -0.08680405710647869,
+     "ratio": 0.9982153222382978,
+     "p": 0.935,
+     "n_perm": 199
+    },
+    "B_S5b": {
+     "obs": 0.0728744939271255,
+     "null_mean": 0.06343458181596241,
+     "null_sd": 0.005796605362776339,
+     "z": 1.6285242000055273,
+     "ratio": 1.148813341885824,
+     "p": 0.095,
+     "n_perm": 199
+    }
+   },
+   "shuffled_voynich": {
+    "B_S5a": {
+     "obs": 0.4817813765182186,
+     "null_mean": 0.47809221546328134,
+     "null_sd": 0.02141898346322564,
+     "z": 0.17223791508458897,
+     "ratio": 1.007716421509525,
+     "p": 0.89,
+     "n_perm": 199
+    },
+    "B_S5b": {
+     "obs": 0.06882591093117409,
+     "null_mean": 0.08365037061149201,
+     "null_sd": 0.00808406609792757,
+     "z": -1.833787539678618,
+     "ratio": 0.8227807053100932,
+     "p": 0.07,
+     "n_perm": 199
+    }
+   }
+  },
+  "amount_direction_hits": false,
+  "shuffled_control_quiet": true,
+  "verdict": "no amount-like signature in opener words: openers repeat LESS than words of their own page (the opposite of an amount list)"
+ },
+ "gates": {
+  "G2_pos": {
+   "ROM": true,
+   "ARA": true,
+   "ABBR": true,
+   "MIX": true
+  },
+  "G2_neg": true,
+  "shuffled_quiet": true
+ },
+ "families_detectable": [
+  "ROM",
+  "ARA",
+  "ABBR"
+ ],
+ "families_not_detectable": [],
+ "verdict_T2": "no amount-like signature in opener words: openers repeat LESS than words of their own page (the opposite of an amount list)",
+ "round93_28_family": {
+  "B_S5a": {
+   "obs": 0.6761133603238867,
+   "z": 9.949355799075066,
+   "p": 0.0005,
+   "p_holm": 0.014,
+   "holm_sig": true
+  },
+  "B_S5b": {
+   "obs": 0.05668016194331984,
+   "z": -3.270555125543889,
+   "p": 0.0015,
+   "p_holm": 0.036000000000000004,
+   "holm_sig": true
+  },
+  "B_S4": {
+   "obs": 0.7415185783521809,
+   "z": -4.224908720055137,
+   "p": 1.0,
+   "p_holm": 1.0,
+   "holm_sig": false
+  },
+  "B_S3": {
+   "obs": -0.7419743312957626,
+   "z": 7.576926875402717,
+   "p": 0.0005,
+   "p_holm": 0.014,
+   "holm_sig": true
+  }
+ },
+ "round93_verdict": "no amount-like signature in opener words: openers repeat LESS than words of their own page (the opposite of an amount list)",
+ "seconds": 5515.701426029205
+}

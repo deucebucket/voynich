@@ -1,0 +1,977 @@
+{
+  "certified_cells_evaluated": [
+    "U1+S1",
+    "U1+S2",
+    "U2+S1",
+    "U2+S3",
+    "U3+S1",
+    "U3+S3"
+  ],
+  "voynich": {
+    "U1+S1": {
+      "H1_odd_even": {
+        "obs": {
+          "dh_role": 0.0396,
+          "ofc": 0.6593,
+          "n_ofc_sents": 1868,
+          "ari_split": 0.0321,
+          "nmi_split": 0.1005,
+          "n_shared": 242,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.0053,
+          "ofc_mean": 0.5009,
+          "ari_mean": 0.0223,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 12.48,
+          "ofc": 26.01,
+          "ari": 0.79,
+          "gold": 0.0
+        }
+      },
+      "H2_herbal_to_other": {
+        "obs": {
+          "dh_role": 0.03135,
+          "ofc": 0.6161,
+          "n_ofc_sents": 2068,
+          "ari_split": 0.0513,
+          "nmi_split": 0.1445,
+          "n_shared": 170,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.0075,
+          "ofc_mean": 0.4995,
+          "ari_mean": 0.0086,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 3.88,
+          "ofc": 19.29,
+          "ari": 3.71,
+          "gold": 0.0
+        }
+      },
+      "H3_A_to_B": {
+        "obs": {
+          "dh_role": 0.01831,
+          "ofc": 0.5871,
+          "n_ofc_sents": 2346,
+          "ari_split": 0.0526,
+          "nmi_split": 0.1471,
+          "n_shared": 144,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.015,
+          "ofc_mean": 0.5028,
+          "ari_mean": 0.003,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 1.03,
+          "ofc": 15.66,
+          "ari": 4.41,
+          "gold": 0.0
+        }
+      },
+      "H4_hand2_to_hand3": {
+        "obs": {
+          "dh_role": 0.06496,
+          "ofc": 0.7193,
+          "n_ofc_sents": 1159,
+          "ari_split": 0.0431,
+          "nmi_split": 0.1079,
+          "n_shared": 210,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.0047,
+          "ofc_mean": 0.5003,
+          "ari_mean": 0.0031,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 22.89,
+          "ofc": 25.37,
+          "ari": 3.78,
+          "gold": 0.0
+        }
+      }
+    },
+    "U1+S2": {
+      "H1_odd_even": {
+        "obs": {
+          "dh_role": 0.03718,
+          "ofc": 0.7938,
+          "n_ofc_sents": 363,
+          "ari_split": 0.0648,
+          "nmi_split": 0.1222,
+          "n_shared": 242,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.0033,
+          "ofc_mean": 0.4967,
+          "ari_mean": 0.0246,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 13.75,
+          "ofc": 17.33,
+          "ari": 3.3,
+          "gold": 0.0
+        }
+      },
+      "H2_herbal_to_other": {
+        "obs": {
+          "dh_role": 0.03495,
+          "ofc": 0.7405,
+          "n_ofc_sents": 423,
+          "ari_split": 0.0253,
+          "nmi_split": 0.1045,
+          "n_shared": 170,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.0041,
+          "ofc_mean": 0.501,
+          "ari_mean": 0.0101,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 4.56,
+          "ofc": 18.71,
+          "ari": 1.22,
+          "gold": 0.0
+        }
+      },
+      "H3_A_to_B": {
+        "obs": {
+          "dh_role": 0.03012,
+          "ofc": 0.7584,
+          "n_ofc_sents": 480,
+          "ari_split": 0.0495,
+          "nmi_split": 0.1282,
+          "n_shared": 144,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.0047,
+          "ofc_mean": 0.503,
+          "ari_mean": 0.0014,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 6.89,
+          "ofc": 17.01,
+          "ari": 4.97,
+          "gold": 0.0
+        }
+      },
+      "H4_hand2_to_hand3": {
+        "obs": {
+          "dh_role": 0.06093,
+          "ofc": 0.8291,
+          "n_ofc_sents": 294,
+          "ari_split": 0.0109,
+          "nmi_split": 0.0845,
+          "n_shared": 209,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": -0.0014,
+          "ofc_mean": 0.4972,
+          "ari_mean": 0.0091,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 28.7,
+          "ofc": 18.05,
+          "ari": 0.15,
+          "gold": 0.0
+        }
+      }
+    },
+    "U2+S1": {
+      "H1_odd_even": {
+        "obs": {
+          "dh_role": 0.52743,
+          "ofc": 0.9993,
+          "n_ofc_sents": 1975,
+          "ari_split": 0.3882,
+          "nmi_split": 0.7243,
+          "n_shared": 19,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.0013,
+          "ofc_mean": 0.5008,
+          "ari_mean": 0.048,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 627.23,
+          "ofc": 86.6,
+          "ari": 3.62,
+          "gold": 0.0
+        },
+        "word_preserving_null": {
+          "dh_mean": 0.6274,
+          "ofc_mean": 0.999,
+          "z_fit": -1.69,
+          "z_ofc": 0.8
+        }
+      },
+      "H2_herbal_to_other": {
+        "obs": {
+          "dh_role": 0.48846,
+          "ofc": 0.9991,
+          "n_ofc_sents": 2133,
+          "ari_split": 0.1407,
+          "nmi_split": 0.6201,
+          "n_shared": 19,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.0009,
+          "ofc_mean": 0.4975,
+          "ari_mean": 0.0441,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 386.43,
+          "ofc": 79.71,
+          "ari": 1.01,
+          "gold": 0.0
+        },
+        "word_preserving_null": {
+          "dh_mean": 0.6362,
+          "ofc_mean": 0.9995,
+          "z_fit": -1.64,
+          "z_ofc": -1.85
+        }
+      },
+      "H3_A_to_B": {
+        "obs": {
+          "dh_role": 0.35887,
+          "ofc": 0.9992,
+          "n_ofc_sents": 2478,
+          "ari_split": 0.2552,
+          "nmi_split": 0.6899,
+          "n_shared": 19,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.0007,
+          "ofc_mean": 0.5003,
+          "ari_mean": 0.0309,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 321.11,
+          "ofc": 75.67,
+          "ari": 2.63,
+          "gold": 0.0
+        },
+        "word_preserving_null": {
+          "dh_mean": 0.5226,
+          "ofc_mean": 0.9994,
+          "z_fit": -2.73,
+          "z_ofc": -1.26
+        }
+      },
+      "H4_hand2_to_hand3": {
+        "obs": {
+          "dh_role": 0.572,
+          "ofc": 0.9997,
+          "n_ofc_sents": 1186,
+          "ari_split": 0.3636,
+          "nmi_split": 0.7604,
+          "n_shared": 19,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.0006,
+          "ofc_mean": 0.4997,
+          "ari_mean": 0.027,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 604.7,
+          "ofc": 64.65,
+          "ari": 4.13,
+          "gold": 0.0
+        },
+        "word_preserving_null": {
+          "dh_mean": 0.5771,
+          "ofc_mean": 0.9995,
+          "z_fit": -0.05,
+          "z_ofc": 0.62
+        }
+      }
+    },
+    "U2+S3": {
+      "H1_odd_even": {
+        "obs": {
+          "dh_role": 0.74344,
+          "ofc": 0.9505,
+          "n_ofc_sents": 2498,
+          "ari_split": 0.8137,
+          "nmi_split": 0.9093,
+          "n_shared": 19,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.1041,
+          "ofc_mean": 0.4986,
+          "ari_mean": 0.1683,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 29.29,
+          "ofc": 88.13,
+          "ari": 6.29,
+          "gold": 0.0
+        }
+      },
+      "H2_herbal_to_other": {
+        "obs": {
+          "dh_role": 0.49764,
+          "ofc": 0.955,
+          "n_ofc_sents": 2500,
+          "ari_split": 0.7879,
+          "nmi_split": 0.9042,
+          "n_shared": 19,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.0539,
+          "ofc_mean": 0.5012,
+          "ari_mean": 0.1381,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 33.86,
+          "ofc": 83.14,
+          "ari": 5.77,
+          "gold": 0.0
+        }
+      },
+      "H3_A_to_B": {
+        "obs": {
+          "dh_role": 0.309,
+          "ofc": 0.9479,
+          "n_ofc_sents": 2500,
+          "ari_split": 0.6449,
+          "nmi_split": 0.8431,
+          "n_shared": 19,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.0332,
+          "ofc_mean": 0.4993,
+          "ari_mean": 0.1104,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 10.74,
+          "ofc": 80.11,
+          "ari": 3.6,
+          "gold": 0.0
+        }
+      },
+      "H4_hand2_to_hand3": {
+        "obs": {
+          "dh_role": 0.81324,
+          "ofc": 0.9472,
+          "n_ofc_sents": 2499,
+          "ari_split": 0.4708,
+          "nmi_split": 0.8084,
+          "n_shared": 18,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.1154,
+          "ofc_mean": 0.4995,
+          "ari_mean": 0.2163,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 52.41,
+          "ofc": 77.39,
+          "ari": 1.74,
+          "gold": 0.0
+        }
+      }
+    },
+    "U3+S1": {
+      "H1_odd_even": {
+        "obs": {
+          "dh_role": 1.07725,
+          "ofc": 0.9992,
+          "n_ofc_sents": 1961,
+          "ari_split": 0.6879,
+          "nmi_split": 0.8206,
+          "n_shared": 166,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.0015,
+          "ofc_mean": 0.4997,
+          "ari_mean": 0.1258,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 454.39,
+          "ofc": 81.72,
+          "ari": 13.25,
+          "gold": 0.0
+        },
+        "word_preserving_null": {
+          "dh_mean": 1.138,
+          "ofc_mean": 0.9994,
+          "z_fit": -1.24,
+          "z_ofc": -0.93
+        }
+      },
+      "H2_herbal_to_other": {
+        "obs": {
+          "dh_role": 1.22117,
+          "ofc": 1.0,
+          "n_ofc_sents": 2119,
+          "ari_split": 0.6575,
+          "nmi_split": 0.7341,
+          "n_shared": 132,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": -0.0013,
+          "ofc_mean": 0.4977,
+          "ari_mean": 0.1193,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 417.1,
+          "ofc": 81.55,
+          "ari": 14.05,
+          "gold": 0.0
+        },
+        "word_preserving_null": {
+          "dh_mean": 1.2199,
+          "ofc_mean": 0.9999,
+          "z_fit": 0.02,
+          "z_ofc": 1.63
+        }
+      },
+      "H3_A_to_B": {
+        "obs": {
+          "dh_role": 1.07093,
+          "ofc": 0.9999,
+          "n_ofc_sents": 2463,
+          "ari_split": 0.6461,
+          "nmi_split": 0.7655,
+          "n_shared": 126,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": -0.0031,
+          "ofc_mean": 0.5017,
+          "ari_mean": 0.1149,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 539.1,
+          "ofc": 76.45,
+          "ari": 14.4,
+          "gold": 0.0
+        },
+        "word_preserving_null": {
+          "dh_mean": 1.1557,
+          "ofc_mean": 0.9998,
+          "z_fit": -5.13,
+          "z_ofc": 1.22
+        }
+      },
+      "H4_hand2_to_hand3": {
+        "obs": {
+          "dh_role": 1.06213,
+          "ofc": 0.9998,
+          "n_ofc_sents": 1185,
+          "ari_split": 0.7529,
+          "nmi_split": 0.8175,
+          "n_shared": 138,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": -0.0028,
+          "ofc_mean": 0.5006,
+          "ari_mean": 0.1306,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 980.08,
+          "ofc": 68.74,
+          "ari": 17.23,
+          "gold": 0.0
+        },
+        "word_preserving_null": {
+          "dh_mean": 1.1398,
+          "ofc_mean": 0.9999,
+          "z_fit": -73.24,
+          "z_ofc": -2.41
+        }
+      }
+    },
+    "U3+S3": {
+      "H1_odd_even": {
+        "obs": {
+          "dh_role": 1.10163,
+          "ofc": 0.857,
+          "n_ofc_sents": 2500,
+          "ari_split": 0.4926,
+          "nmi_split": 0.7147,
+          "n_shared": 159,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.1473,
+          "ofc_mean": 0.5007,
+          "ari_mean": 0.7251,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 363.64,
+          "ofc": 85.21,
+          "ari": -2.35,
+          "gold": 0.0
+        }
+      },
+      "H2_herbal_to_other": {
+        "obs": {
+          "dh_role": 1.26968,
+          "ofc": 0.8926,
+          "n_ofc_sents": 2500,
+          "ari_split": 0.5324,
+          "nmi_split": 0.666,
+          "n_shared": 127,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.2212,
+          "ofc_mean": 0.4997,
+          "ari_mean": 0.5546,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 38.67,
+          "ofc": 70.3,
+          "ari": -0.31,
+          "gold": 0.0
+        }
+      },
+      "H3_A_to_B": {
+        "obs": {
+          "dh_role": 1.37776,
+          "ofc": 0.9117,
+          "n_ofc_sents": 2500,
+          "ari_split": 0.4917,
+          "nmi_split": 0.6898,
+          "n_shared": 118,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.1432,
+          "ofc_mean": 0.5006,
+          "ari_mean": 0.493,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 53.99,
+          "ofc": 82.51,
+          "ari": -0.02,
+          "gold": 0.0
+        }
+      },
+      "H4_hand2_to_hand3": {
+        "obs": {
+          "dh_role": 1.27619,
+          "ofc": 0.8891,
+          "n_ofc_sents": 2500,
+          "ari_split": 0.5364,
+          "nmi_split": 0.7141,
+          "n_shared": 123,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.1502,
+          "ofc_mean": 0.4994,
+          "ari_mean": 0.7045,
+          "gold_mean": 0.0
+        },
+        "z_unit": {
+          "fit": 49.22,
+          "ofc": 65.8,
+          "ari": -1.5,
+          "gold": 0.0
+        }
+      }
+    },
+    "U2_atomic+S3": {
+      "H1_odd_even": {
+        "obs": {
+          "dh_role": 0.78496,
+          "ofc": 0.934,
+          "n_ofc_sents": 2498,
+          "ari_split": 0.7209,
+          "nmi_split": 0.861,
+          "n_shared": 26,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.1104,
+          "ofc_mean": 0.4987,
+          "ari_mean": 0.1449
+        },
+        "z_unit": {
+          "fit": 43.19,
+          "ofc": 66.39,
+          "ari": 6.12
+        }
+      },
+      "H2_herbal_to_other": {
+        "obs": {
+          "dh_role": 0.52126,
+          "ofc": 0.9152,
+          "n_ofc_sents": 2498,
+          "ari_split": 0.6078,
+          "nmi_split": 0.8601,
+          "n_shared": 24,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.046,
+          "ofc_mean": 0.499,
+          "ari_mean": 0.0985
+        },
+        "z_unit": {
+          "fit": 40.3,
+          "ofc": 74.79,
+          "ari": 6.07
+        }
+      },
+      "H3_A_to_B": {
+        "obs": {
+          "dh_role": 0.52169,
+          "ofc": 0.8792,
+          "n_ofc_sents": 2493,
+          "ari_split": 0.64,
+          "nmi_split": 0.8141,
+          "n_shared": 26,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.032,
+          "ofc_mean": 0.5017,
+          "ari_mean": 0.0848
+        },
+        "z_unit": {
+          "fit": 15.01,
+          "ofc": 55.68,
+          "ari": 6.29
+        }
+      },
+      "H4_hand2_to_hand3": {
+        "obs": {
+          "dh_role": 0.83808,
+          "ofc": 0.9328,
+          "n_ofc_sents": 2500,
+          "ari_split": 0.6105,
+          "nmi_split": 0.8354,
+          "n_shared": 23,
+          "nmi_gold": 0.0,
+          "ari_gold": 0.0
+        },
+        "null_unit": {
+          "dh_mean": 0.1079,
+          "ofc_mean": 0.4984,
+          "ari_mean": 0.1969
+        },
+        "z_unit": {
+          "fit": 45.04,
+          "ofc": 69.46,
+          "ari": 5.28
+        }
+      }
+    }
+  },
+  "hb_block_ref_U1S1": {
+    "italian_isdt": {
+      "obs": {
+        "dh_role": 0.07325,
+        "ofc": 0.7346,
+        "n_ofc_sents": 1995,
+        "ari_split": 0.1056,
+        "nmi_split": 0.2245,
+        "n_shared": 178,
+        "nmi_gold": 0.0,
+        "ari_gold": 0.0
+      },
+      "null_unit": {
+        "dh_mean": -0.0031,
+        "ofc_mean": 0.5001,
+        "ari_mean": 0.037,
+        "gold_mean": 0.0
+      },
+      "z_unit": {
+        "fit": 48.25,
+        "ofc": 30.29,
+        "ari": 3.91,
+        "gold": 0.0
+      }
+    },
+    "english_ewt": {
+      "obs": {
+        "dh_role": 0.1296,
+        "ofc": 0.7905,
+        "n_ofc_sents": 1993,
+        "ari_split": 0.1653,
+        "nmi_split": 0.289,
+        "n_shared": 165,
+        "nmi_gold": 0.0,
+        "ari_gold": 0.0
+      },
+      "null_unit": {
+        "dh_mean": -0.0032,
+        "ofc_mean": 0.5011,
+        "ari_mean": 0.0212,
+        "gold_mean": 0.0
+      },
+      "z_unit": {
+        "fit": 73.14,
+        "ofc": 46.54,
+        "ari": 8.94,
+        "gold": 0.0
+      }
+    },
+    "latin_proiel": {
+      "obs": {
+        "dh_role": 0.05404,
+        "ofc": 0.6929,
+        "n_ofc_sents": 1993,
+        "ari_split": 0.1489,
+        "nmi_split": 0.2795,
+        "n_shared": 219,
+        "nmi_gold": 0.0,
+        "ari_gold": 0.0
+      },
+      "null_unit": {
+        "dh_mean": -0.0043,
+        "ofc_mean": 0.5003,
+        "ari_mean": 0.0019,
+        "gold_mean": 0.0
+      },
+      "z_unit": {
+        "fit": 28.45,
+        "ofc": 24.3,
+        "ari": 14.96,
+        "gold": 0.0
+      }
+    }
+  },
+  "induced_roles_H1": {
+    "U1_S1": {
+      "R0 (n=25)": [
+        "chedy(266)",
+        "shedy(229)",
+        "chey(173)",
+        "shey(139)",
+        "cheey(84)",
+        "sheey(65)",
+        "sheol(51)",
+        "chcthy(50)",
+        "shckhy(40)",
+        "cheedy(28)"
+      ],
+      "R1 (n=77)": [
+        "qokeedy(166)",
+        "qokeey(157)",
+        "qokedy(139)",
+        "dal(104)",
+        "otedy(86)",
+        "okeey(86)",
+        "qoky(72)",
+        "chckhy(72)",
+        "lchedy(65)",
+        "okedy(58)"
+      ],
+      "R2 (n=38)": [
+        "ol(252)",
+        "y(135)",
+        "al(115)",
+        "l(92)",
+        "o(72)",
+        "sho(66)",
+        "cho(43)",
+        "sheedy(35)",
+        "keedy(34)",
+        "odaiin(32)"
+      ],
+      "R3 (n=35)": [
+        "daiin(393)",
+        "chor(111)",
+        "shor(44)",
+        "qokchy(34)",
+        "dor(33)",
+        "sor(31)",
+        "d(30)",
+        "cheo(30)",
+        "otol(27)",
+        "otchy(27)"
+      ],
+      "R4 (n=40)": [
+        "chol(212)",
+        "dy(131)",
+        "cheol(89)",
+        "shol(85)",
+        "chy(83)",
+        "chdy(78)",
+        "okal(62)",
+        "oty(56)",
+        "otaiin(56)",
+        "cthy(55)"
+      ],
+      "R5 (n=30)": [
+        "aiin(250)",
+        "or(202)",
+        "ar(177)",
+        "s(166)",
+        "okaiin(96)",
+        "otar(76)",
+        "okar(65)",
+        "otal(63)",
+        "ain(62)",
+        "saiin(61)"
+      ],
+      "R6 (n=55)": [
+        "qokain(137)",
+        "dar(137)",
+        "qokaiin(134)",
+        "dain(108)",
+        "qokal(84)",
+        "qokar(75)",
+        "okain(72)",
+        "r(68)",
+        "qol(58)",
+        "okeedy(54)"
+      ]
+    },
+    "U2_raw_S3": {
+      "R0 (n=4)": [
+        "k(5114)",
+        "t(3164)",
+        "p(775)",
+        "f(213)"
+      ],
+      "R1 (n=3)": [
+        "l(4283)",
+        "r(2966)",
+        "m(433)"
+      ],
+      "R2 (n=2)": [
+        "n(2922)",
+        "g(48)"
+      ],
+      "R3 (n=2)": [
+        "c(6523)",
+        "s(3178)"
+      ],
+      "R4 (n=3)": [
+        "o(10934)",
+        "a(6218)",
+        "i(5595)"
+      ],
+      "R5 (n=2)": [
+        "h(8770)",
+        "q(2656)"
+      ],
+      "R6 (n=3)": [
+        "e(9469)",
+        "y(8168)",
+        "d(6024)"
+      ]
+    },
+    "U2_atomic_S3": {
+      "R0 (n=2)": [
+        "ch(5243)",
+        "sh(2068)"
+      ],
+      "R1 (n=3)": [
+        "qo(2504)",
+        "q(66)",
+        "c(59)"
+      ],
+      "R2 (n=4)": [
+        "o(8219)",
+        "y(7950)",
+        "a(6213)",
+        "h(98)"
+      ],
+      "R3 (n=3)": [
+        "e(9461)",
+        "d(6012)",
+        "s(961)"
+      ],
+      "R4 (n=6)": [
+        "i(5595)",
+        "l(4203)",
+        "r(2950)",
+        "n(2922)",
+        "m(433)",
+        "g(48)"
+      ],
+      "R5 (n=4)": [
+        "k(4670)",
+        "t(2693)",
+        "p(658)",
+        "f(179)"
+      ],
+      "R6 (n=4)": [
+        "ckh(419)",
+        "cth(394)",
+        "cph(108)",
+        "cfh(30)"
+      ]
+    }
+  }
+}

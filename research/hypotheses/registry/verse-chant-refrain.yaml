@@ -1,0 +1,37 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "verse-chant-refrain"
+title: "The text is a chant, limerick or verse meant to be repeated ('quoth the raven, nevermore'): refrain, rhyme and metre signatures"
+family: "genre"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #100"
+  - "scripts19/REPORT19_TEXT_STRUCTURE.md"
+  - "scripts20/REPORT20_GENRE_CONTROLS.md"
+issues: [100]
+predictions:
+  - "Refrain: line-final words (or whole lines) recur in clustered lines beyond a line-order shuffle (R ratio above 1.3 at z >= 3 under the pre-registered rule)"
+  - "Rhyme: matching line endings above within-page line shuffles (real Dante verse gives 64.8% against 3.0% at gap 2)"
+  - "Repeated lines or phrases of the kind the chant controls show"
+simulator: null
+positive_controls:
+  - "Planted refrain R ratio 2.66 (z +57.6), all 3 refrain words flagged; enrichment without clustering (sed at 6% of line ends) flagged but not called a refrain (scripts19/REPORT19_TEXT_STRUCTURE.md); natural litany R ratio 1.7 to 2.0 at z about +27 (scripts20/REPORT20_GENRE_CONTROLS.md); Dante real verse lines rhyme probe 64.8% vs 3.0% (issue #100)"
+nulls:
+  - "Line-order shuffle, 100 seeds per text; within-page shuffles for the rhyme probe (30 seeds)"
+gates:
+  G1:
+    status: "stated"
+    evidence: "results19/criteria.json written before any Voynich number (scripts19/REPORT19_TEXT_STRUCTURE.md); the rhyme probe is in issue #100, not in a report."
+  G2:
+    status: "detectable"
+    evidence: "scripts19/REPORT19_TEXT_STRUCTURE.md Test 2 controls all pass (planted refrain, enrichment-only, template); scripts20/REPORT20_GENRE_CONTROLS.md: litanies are detected as refrains on natural lines (R 1.72 and 2.01, z +26.6 and +27.7)."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "rejected"
+    evidence: "scripts19/REPORT19_TEXT_STRUCTURE.md Test 2: refrain R 35 against 30.48 (ratio 1.15, z +1.0), no_refrain; line-initial words R ratio 0.53 (z -2.6). scripts20/REPORT20_GENRE_CONTROLS.md: Voynich has 0 identical consecutive lines and cross-line repeats depleted (6 against 28.9, z -3.9), while the litany controls have 462 to 469 identical consecutive lines. Issue #100 probe (single run, not in a report): adjacent-line rhyme 9.8% against 9.7% null (z +0.2), 0 of 4,044 duplicate lines. Round 162 (scripts162/REPORT162_PROPOSAL_U_RUNON_VERSE_REAL_LAYOUT.md): RUNON_VERSE_FALSIFIED on real Menota run-on verse with original line breaks (all 3 primary metrics separate Voynich in Currier A and B, p_holm 0.0006), which closes the layout-forced-verse loophole noted by Round 106 T3. Round 163 (scripts163/REPORT163_PROPOSAL_V_CHANT_VOLPIANO_PERIOD_LANGUAGES.md): CHANT_MUSIC_FALSIFIED on pre-1450 chant texts and melodies."
+  G5:
+    status: "untested"
+    evidence: "Not run on a second transliteration; charms are too small to test (1,186 tokens)."
+verdict: "No refrain of the kind the litany and hymn controls show (no clustering of line-final words, no identical consecutive lines) and no adjacent-line rhyme in the probe. Narrow: metre, ABBA and stanza-level rhyme and limerick shape are not tested, a verse whose lines are layout-forced would hide these signatures, and the charm text is too small to judge. Round 50 (scripts50/REPORT50_VERSE_REFRAIN.md; review #298 grade sound with caveats): six control-gated measures, Voynich passes none. The null is far from every threshold, but the A1 thresholds were set from the control runs, so 'all six pass their gates' is by construction; rhyme and meter are lost when Dante is laid out as prose, so only the refrain tests can exclude verse copied as prose. Narrow rejection stands. Round 80 (#324, secondary reading, gate inconclusive): no rhyme-slot or length periodicity at powered sizes (RHY NM -0.4, PER_2 -2.2 vs +19 to +93 in Tang, Dante and Kieu), adding to round 50's narrow rejection; verse broken across manuscript lines remains untested. Rounds 162 and 163 (scripts162/REPORT162_PROPOSAL_U_RUNON_VERSE_REAL_LAYOUT.md, scripts163/REPORT163_PROPOSAL_V_CHANT_VOLPIANO_PERIOD_LANGUAGES.md): real run-on verse and pre-1450 chant are each falsified against Voynich."

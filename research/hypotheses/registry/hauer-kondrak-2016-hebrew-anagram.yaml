@@ -1,0 +1,31 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "hauer-kondrak-2016-hebrew-anagram"
+title: "Hauer & Kondrak 2016: Hebrew written with letters anagrammed inside words (their proposal)"
+family: "cipher"
+owner_words: null
+owner_sources: null
+issues: []
+predictions:
+  - "The minimum alphagram distance is exceptionally low (expected / minimum above 4) because letters were reordered"
+simulator: null
+positive_controls:
+  - "Bede with every word sorted: minimum 0.00"
+nulls:
+  - "Glyphs shuffled inside words (ratio 1.03); Bede 1.35, Dante 1.49"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts114/PREREG114_RESEARCHER_ALPHABETS.md H3; ledger/sources/hauer_kondrak_2016/paper.txt section 5.3"
+  G2:
+    status: "detectable"
+    evidence: "Alphagrammed Bede minimum 0.00; shuffled-in-word Voynich ratio 1.03."
+  G3:
+    status: "not-separable"
+    evidence: "scripts114/REPORT114_RESEARCHER_ALPHABETS.md H3: two generators that never anagram give the same ratio as Voynich: Timm & Schinner 3.24, Naibbe ciphertext 3.73, vs Voynich 3.38 (Currier alphabet, their alphabet) and 3.38-3.81 over six carvings."
+  G4:
+    status: "untested"
+    evidence: "Their ratio above 4 is not replicated: 3.38 +- 0.03 over 30 samples of 10,000 tokens (minimum 1.086 vs their 0.996). Their Hebrew identification and reading are untestable here."
+  G5:
+    status: "untested"
+    evidence: "Not run."
+verdict: "The measurement replicates in kind (very rigid within-word order, ratio about 3.4 against 1.35-1.49 for languages) but not their threshold, and non-anagram slot generators produce it too, so it is not evidence of anagramming. Shown as their proposal."

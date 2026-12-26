@@ -1,0 +1,37 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "gallows-cistercian-nubs"
+title: "Nubs on the legs of gallows are Cistercian-like numeral marks (position on the leg = value)"
+family: "concept-notation"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #181"
+  - "scripts33/REPORT33_GALLOWS_NUBS.md"
+issues: [181]
+predictions:
+  - "T1: nub height on the leg is non-random"
+  - "T2: nub presence changes the word's context distribution"
+  - "T3: composition against Cistercian controls"
+  - "Nubs are detectable by a skeleton-spur detector at precision >= 0.8 and recall >= 0.7 on eye labels (validation gate)"
+simulator: null
+positive_controls:
+  - "Planned: Cistercian renderings and a random-blob negative; not run (validation gate failed)"
+nulls:
+  - "Planned; not run"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts33/PREREG33_GALLOWS_NUBS.md (PR #196)."
+  G2:
+    status: "blind"
+    evidence: "scripts33/REPORT33_GALLOWS_NUBS.md: the detector found none of the 5 eye nubs (tuning precision 0.00, recall 0.00; held-out half has no eye nub); required 0.8 and 0.7. The round stopped by its own rule."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "untested"
+    evidence: "Not run after the validation stop."
+  G5:
+    status: "untested"
+    evidence: "Not run."
+verdict: "Blind: the nub detector failed validation, so T1 to T3 and the Cistercian controls were not run. Descriptive only: by eye nubs are rare (5 of 212 readable crops, 4 of them on k, all on the left of the left leg). Higher-resolution scans are needed for an automatic measurement. No value is assigned to any glyph. Related later results (they do not revive the nub detector): Round 133 (scripts133/REPORT133_GALLOWS_ADDITIVE.md) finds gallows are not a single additive stroke (p - f does not register onto t - k, IoU 0.123-0.236 vs null 0.218 +- 0.055), and Round 166 (scripts166/REPORT166_PROPOSAL_Y_CIPHER_GLYPH_SHAPES.md) finds Cistercian numerals farther from the gallows than every null alphabet."

@@ -1,0 +1,144 @@
+{
+  "@context" : "http://iiif.io/api/presentation/2/context.json",
+  "@type" : "sc:Manifest",
+  "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~994300~304957/manifest",
+  "label" : "Binding of manuscript",
+  "attribution" : "Medieval Collection",
+  "service" : {
+    "@context" : "http://iiif.io/api/search/1/context.json",
+    "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/services/Man4MedievalVC~4~4~994300~304957/search",
+    "profile" : "http://iiif.io/api/search/1/search"
+  },
+  "sequences" : [ {
+    "@type" : "sc:Sequence",
+    "canvases" : [ {
+      "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~994300~304957/canvas/c1",
+      "@type" : "sc:Canvas",
+      "label" : "Binding of manuscript",
+      "description" : "",
+      "metadata" : [ {
+        "label" : "Image Number",
+        "value" : "JRL18083130"
+      }, {
+        "label" : "Reference Number",
+        "value" : "Latin MS 49"
+      }, {
+        "label" : "Image Title",
+        "value" : "Binding of manuscript"
+      }, {
+        "label" : "Parent Work Title",
+        "value" : "Johannes Cassianus"
+      }, {
+        "label" : "Alternative Parent Work Title",
+        "value" : "Works of Johannes Cassianus"
+      }, {
+        "label" : "Date Created",
+        "value" : "15th century"
+      }, {
+        "label" : "Description",
+        "value" : "Spine of fifteenth century Latin manuscript of the works of Johannes Cassianus. Bound in modern blue morocco with gold tooling."
+      }, {
+        "label" : "Page",
+        "value" : "Spine"
+      }, {
+        "label" : "Language Code",
+        "value" : "lat"
+      }, {
+        "label" : "Language",
+        "value" : "Latin"
+      }, {
+        "label" : "Subject",
+        "value" : "Bookbinding"
+      }, {
+        "label" : "Category of Material",
+        "value" : "Manuscripts"
+      }, {
+        "label" : "Sub-Category",
+        "value" : "Codex"
+      }, {
+        "label" : "Sub-Category",
+        "value" : "Bindings"
+      }, {
+        "label" : "Technique Used",
+        "value" : "Gold tooling"
+      }, {
+        "label" : "Support",
+        "value" : "Leather"
+      }, {
+        "label" : "Creation Site",
+        "value" : "Italy"
+      }, {
+        "label" : "Item Height",
+        "value" : "295 mm"
+      }, {
+        "label" : "Item Width",
+        "value" : "225 mm"
+      }, {
+        "label" : "Current Repository",
+        "value" : "The University of Manchester Library, U.K."
+      }, {
+        "label" : "Provenance",
+        "value" : "Lindsay family Earls of Crawford and Balcarres, former owner"
+      }, {
+        "label" : "Rights Holder - Image",
+        "value" : "The University of Manchester Library"
+      }, {
+        "label" : "Rights holder - Work",
+        "value" : "The University of Manchester Library"
+      }, {
+        "label" : "References",
+        "value" : "James, M.R., A Descriptive Catalogue of the Latin Manuscripts in the John Rylands Library at Manchester (Manchester, 1921), reprinted with an introduction and additional notes and corrections by F. Taylor (Munich, 1980)"
+      }, {
+        "label" : "Date Captured (yyyy-mm-dd)",
+        "value" : "2018-08-01"
+      }, {
+        "label" : "Image Creation Technique",
+        "value" : "Digital capture by The University of Manchester Library"
+      }, {
+        "label" : "Academic Project Lead",
+        "value" : "David Matthews"
+      }, {
+        "label" : "Date Image Added (yyyy-mm)",
+        "value" : "2018-08"
+      }, {
+        "label" : "Educational Notes",
+        "value" : "MA Medieval and Early Modern Studies"
+      }, {
+        "label" : "Metadata Language",
+        "value" : "eng-GB"
+      }, {
+        "label" : "Collection Code",
+        "value" : "Medieval"
+      } ],
+      "thumbnail" : {
+        "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~994300~304957/full/!96,96/0/default.jpg",
+        "format" : "image/jpeg"
+      },
+      "images" : [ {
+        "@type" : "oa:Annotation",
+        "motivation" : "sc:painting",
+        "resource" : {
+          "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~994300~304957/full/!1024,1024/0/default.jpg",
+          "@type" : "dctypes:Image",
+          "service" : {
+            "@context" : "http://iiif.io/api/image/2/context.json",
+            "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~994300~304957",
+            "profile" : "http://iiif.io/api/image/2/level1.json",
+            "protocol" : "http://iiif.io/api/image"
+          },
+          "format" : "image/jpeg",
+          "width" : 1318,
+          "height" : 6500
+        },
+        "on" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~994300~304957/canvas/c1"
+      } ],
+      "width" : 1318,
+      "height" : 6500
+    } ]
+  } ],
+  "logo" : {
+    "@id" : "https://luna.manchester.ac.uk/luna/images/LUNAIIIF80.png",
+    "format" : "image/png"
+  },
+  "related" : "https://luna.manchester.ac.uk/luna/servlet/detail/Man4MedievalVC~4~4~994300~304957"
+}

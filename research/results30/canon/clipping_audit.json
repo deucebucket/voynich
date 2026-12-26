@@ -1,0 +1,2065 @@
+{
+ "rule": "image-box glyphs: the pipeline keeps components centred in the box, inside box+pad; clipped = the glyph's own component (same threshold) reaches past that window, or crosses the box edge and runs on >= 4 px; ring crops: ink on the crop edge; gallows / aligned crops are not fixed boxes.",
+ "summary": {
+  "n_single_crop": 59,
+  "n_image_box": 41,
+  "n_clipped": 24,
+  "clipped": [
+   "v",
+   "at131",
+   "at132",
+   "at134",
+   "at135",
+   "at136",
+   "at137",
+   "at138",
+   "at145",
+   "at148",
+   "at152",
+   "at156",
+   "at161",
+   "at162",
+   "at166",
+   "at176",
+   "at180",
+   "at186",
+   "at194",
+   "at200",
+   "at203",
+   "at244",
+   "at245",
+   "at246"
+  ]
+ },
+ "glyphs": {
+  "f": {
+   "kind": "r22-aligned",
+   "clipped": false,
+   "note": "line-geometry / gallows crop: not a fixed box; component-whole (gallows) or aligned cell with margin; checked on the sheet by eye, not box-clipped",
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r22-aligned"
+  },
+  "g": {
+   "kind": "r22-aligned",
+   "clipped": false,
+   "note": "line-geometry / gallows crop: not a fixed box; component-whole (gallows) or aligned cell with margin; checked on the sheet by eye, not box-clipped",
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r22-aligned"
+  },
+  "p": {
+   "kind": "r22-aligned",
+   "clipped": false,
+   "note": "line-geometry / gallows crop: not a fixed box; component-whole (gallows) or aligned cell with margin; checked on the sheet by eye, not box-clipped",
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r22-aligned"
+  },
+  "s": {
+   "kind": "r22-aligned",
+   "clipped": false,
+   "note": "line-geometry / gallows crop: not a fixed box; component-whole (gallows) or aligned cell with margin; checked on the sheet by eye, not box-clipped",
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r22-aligned"
+  },
+  "v": {
+   "kind": "ring",
+   "key": "f57v.3|r3|10",
+   "ink_px_on_crop_edge": 6,
+   "clipped": true,
+   "note": "round-26 ring crop (rotated, masked); cannot be expanded here, flagged only",
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r26-ring"
+  },
+  "x": {
+   "kind": "ring",
+   "key": "f57v.3|r4|5",
+   "ink_px_on_crop_edge": 0,
+   "clipped": false,
+   "note": "round-26 ring crop (rotated, masked); cannot be expanded here, flagged only",
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r26-ring"
+  },
+  "lig_cph": {
+   "kind": "r22-aligned",
+   "clipped": false,
+   "note": "line-geometry / gallows crop: not a fixed box; component-whole (gallows) or aligned cell with margin; checked on the sheet by eye, not box-clipped",
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r22-aligned"
+  },
+  "lig_cfh": {
+   "kind": "r22-aligned",
+   "clipped": false,
+   "note": "line-geometry / gallows crop: not a fixed box; component-whole (gallows) or aligned cell with margin; checked on the sheet by eye, not box-clipped",
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r22-aligned"
+  },
+  "at131": {
+   "kind": "image",
+   "img": "0011-f5r.jpg",
+   "box": [
+    1758,
+    712,
+    1815,
+    755
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 8,
+    "right": 0,
+    "top": 0,
+    "bottom": 7
+   },
+   "own_ink_beyond_box_px": {
+    "left": 5,
+    "right": 0,
+    "top": 0,
+    "bottom": 20
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 8
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 78,
+    "right": 0,
+    "top": 23,
+    "bottom": 9
+   },
+   "own_bbox_area_over_box_area": 1.04,
+   "clipped": true,
+   "possible_faint_tail": true,
+   "clipped_by_window": true,
+   "sides_crossing_box": [
+    "left",
+    "bottom"
+   ],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at132": {
+   "kind": "image",
+   "img": "0060-f30v.jpg",
+   "box": [
+    728,
+    560,
+    797,
+    645
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 12,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 5,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 78,
+    "top": 78,
+    "bottom": 0
+   },
+   "own_bbox_area_over_box_area": 0.78,
+   "clipped": true,
+   "possible_faint_tail": true,
+   "clipped_by_window": false,
+   "sides_crossing_box": [
+    "right"
+   ],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v1 single pick (kept)",
+   "exemplar_src": "r35-box"
+  },
+  "at134": {
+   "kind": "image",
+   "img": "0019-f9r.jpg",
+   "box": [
+    1185,
+    955,
+    1262,
+    1058
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 7,
+    "top": 0,
+    "bottom": 19
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 22,
+    "top": 0,
+    "bottom": 3
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 10,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 78,
+    "top": 21,
+    "bottom": 36
+   },
+   "own_bbox_area_over_box_area": 0.48,
+   "clipped": true,
+   "possible_faint_tail": true,
+   "clipped_by_window": true,
+   "sides_crossing_box": [
+    "right",
+    "bottom"
+   ],
+   "touches_big_window_edge": false,
+   "status": "poor",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "v1-pick"
+  },
+  "at135": {
+   "kind": "image",
+   "img": "0021-f10r.jpg",
+   "box": [
+    448,
+    1375,
+    470,
+    1430
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 14,
+    "right": 14,
+    "top": 0,
+    "bottom": 6
+   },
+   "own_ink_beyond_box_px": {
+    "left": 5,
+    "right": 26,
+    "top": 0,
+    "bottom": 9
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 14,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 44,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_bbox_area_over_box_area": 2.58,
+   "clipped": true,
+   "possible_faint_tail": true,
+   "clipped_by_window": true,
+   "sides_crossing_box": [
+    "left",
+    "right",
+    "bottom"
+   ],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "v1-pick"
+  },
+  "at136": {
+   "kind": "image",
+   "img": "0091-f46r.jpg",
+   "box": [
+    1982,
+    1114,
+    2013,
+    1150
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 3,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 6,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 58,
+    "top": 29,
+    "bottom": 16
+   },
+   "own_bbox_area_over_box_area": 0.82,
+   "clipped": true,
+   "possible_faint_tail": true,
+   "clipped_by_window": false,
+   "sides_crossing_box": [
+    "right"
+   ],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at137": {
+   "kind": "image",
+   "img": "0027-f14r.jpg",
+   "box": [
+    643,
+    2418,
+    692,
+    2495
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 0,
+    "top": 4,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 0,
+    "top": 18,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 6,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 48,
+    "right": 21,
+    "top": 78,
+    "bottom": 0
+   },
+   "own_bbox_area_over_box_area": 0.25,
+   "clipped": true,
+   "possible_faint_tail": true,
+   "clipped_by_window": true,
+   "sides_crossing_box": [
+    "top"
+   ],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at138": {
+   "kind": "image",
+   "img": "0030-f15v.jpg",
+   "box": [
+    868,
+    745,
+    898,
+    805
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 0,
+    "top": 9,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 9,
+    "top": 11,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 4,
+    "right": 34,
+    "top": 2,
+    "bottom": 0
+   },
+   "own_bbox_area_over_box_area": 1.32,
+   "clipped": true,
+   "possible_faint_tail": true,
+   "clipped_by_window": false,
+   "sides_crossing_box": [
+    "top"
+   ],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "v1-pick"
+  },
+  "at140": {
+   "kind": "image",
+   "img": "0098-f49v.jpg",
+   "box": [
+    865,
+    925,
+    925,
+    1005
+   ],
+   "pipeline_pad": 30,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 60,
+    "right": 60,
+    "top": 0,
+    "bottom": 60
+   },
+   "own_bbox_area_over_box_area": 0.14,
+   "clipped": false,
+   "possible_faint_tail": true,
+   "clipped_by_window": false,
+   "sides_crossing_box": [],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "v1-pick"
+  },
+  "at145": {
+   "kind": "image",
+   "img": "0187-f105r.jpg",
+   "box": [
+    2360,
+    1553,
+    2404,
+    1602
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 4,
+    "right": 8,
+    "top": 0,
+    "bottom": 2
+   },
+   "own_ink_beyond_box_px": {
+    "left": 1,
+    "right": 13,
+    "top": 0,
+    "bottom": 11
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 1,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 6,
+    "right": 66,
+    "top": 30,
+    "bottom": 78
+   },
+   "own_bbox_area_over_box_area": 1.51,
+   "clipped": true,
+   "possible_faint_tail": true,
+   "clipped_by_window": false,
+   "sides_crossing_box": [
+    "left",
+    "right"
+   ],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at147": {
+   "kind": "image",
+   "img": "0050-f25v.jpg",
+   "box": [
+    1916,
+    760,
+    1972,
+    842
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_bbox_area_over_box_area": 0.51,
+   "clipped": false,
+   "possible_faint_tail": false,
+   "clipped_by_window": false,
+   "sides_crossing_box": [],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at148": {
+   "kind": "image",
+   "img": "0053-f27r.jpg",
+   "box": [
+    1140,
+    850,
+    1268,
+    930
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 15,
+    "right": 0,
+    "top": 48,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 25,
+    "right": 0,
+    "top": 27,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 13,
+    "right": 0,
+    "top": 15,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 17,
+    "right": 0,
+    "top": 19,
+    "bottom": 0
+   },
+   "own_bbox_area_over_box_area": 1.5,
+   "clipped": true,
+   "possible_faint_tail": true,
+   "clipped_by_window": true,
+   "sides_crossing_box": [
+    "left",
+    "top"
+   ],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at152": {
+   "kind": "image",
+   "img": "0071-f36r.jpg",
+   "box": [
+    1003,
+    640,
+    1050,
+    690
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 11,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 16,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 4,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 5,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_bbox_area_over_box_area": 1.27,
+   "clipped": true,
+   "possible_faint_tail": true,
+   "clipped_by_window": true,
+   "sides_crossing_box": [
+    "right"
+   ],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "v1-pick"
+  },
+  "at153": {
+   "kind": "image",
+   "img": "0076-f38v.jpg",
+   "box": [
+    1572,
+    2783,
+    1648,
+    2822
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 78,
+    "top": 0,
+    "bottom": 56
+   },
+   "own_bbox_area_over_box_area": 0.56,
+   "clipped": false,
+   "possible_faint_tail": true,
+   "clipped_by_window": false,
+   "sides_crossing_box": [],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at154": {
+   "kind": "image",
+   "img": "0033-f17r.jpg",
+   "box": [
+    488,
+    798,
+    528,
+    858
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 78,
+    "right": 78,
+    "top": 5,
+    "bottom": 34
+   },
+   "own_bbox_area_over_box_area": 0.49,
+   "clipped": false,
+   "possible_faint_tail": true,
+   "clipped_by_window": false,
+   "sides_crossing_box": [],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at155": {
+   "kind": "image",
+   "img": "0083-f42r.jpg",
+   "box": [
+    425,
+    582,
+    515,
+    664
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 18,
+    "bottom": 0
+   },
+   "own_bbox_area_over_box_area": 0.77,
+   "clipped": false,
+   "possible_faint_tail": true,
+   "clipped_by_window": false,
+   "sides_crossing_box": [],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at156": {
+   "kind": "image",
+   "img": "0084-f42v.jpg",
+   "box": [
+    893,
+    412,
+    952,
+    715
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 9,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 14,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 2,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 78,
+    "right": 78,
+    "top": 78,
+    "bottom": 78
+   },
+   "own_bbox_area_over_box_area": 0.98,
+   "clipped": true,
+   "possible_faint_tail": true,
+   "clipped_by_window": true,
+   "sides_crossing_box": [
+    "right"
+   ],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at161": {
+   "kind": "image",
+   "img": "0093-f47r.jpg",
+   "box": [
+    1766,
+    1362,
+    1864,
+    1468
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 25,
+    "right": 15,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 7,
+    "right": 11,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 2,
+    "right": 42,
+    "top": 16,
+    "bottom": 0
+   },
+   "own_bbox_area_over_box_area": 1.05,
+   "clipped": true,
+   "possible_faint_tail": true,
+   "clipped_by_window": false,
+   "sides_crossing_box": [
+    "left",
+    "right"
+   ],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at162": {
+   "kind": "image",
+   "img": "0203-f115r.jpg",
+   "box": [
+    1630,
+    1522,
+    1710,
+    1614
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 17,
+    "top": 1,
+    "bottom": 3
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 32,
+    "top": 6,
+    "bottom": 8
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 20,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 23,
+    "top": 20,
+    "bottom": 11
+   },
+   "own_bbox_area_over_box_area": 1.45,
+   "clipped": true,
+   "possible_faint_tail": true,
+   "clipped_by_window": true,
+   "sides_crossing_box": [
+    "right",
+    "bottom"
+   ],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at163": {
+   "kind": "image",
+   "img": "0009-f4r.jpg",
+   "box": [
+    1525,
+    515,
+    1600,
+    580
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 78,
+    "top": 29,
+    "bottom": 78
+   },
+   "own_bbox_area_over_box_area": 0.51,
+   "clipped": false,
+   "possible_faint_tail": true,
+   "clipped_by_window": false,
+   "sides_crossing_box": [],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at164": {
+   "kind": "image",
+   "img": "0098-f49v.jpg",
+   "box": [
+    800,
+    1790,
+    860,
+    1870
+   ],
+   "pipeline_pad": 30,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 60,
+    "right": 60,
+    "top": 60,
+    "bottom": 60
+   },
+   "own_bbox_area_over_box_area": 0.42,
+   "clipped": false,
+   "possible_faint_tail": true,
+   "clipped_by_window": false,
+   "sides_crossing_box": [],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "v1-pick"
+  },
+  "at165": {
+   "kind": "image",
+   "img": "0107-f54r.jpg",
+   "box": [
+    1306,
+    2698,
+    1376,
+    2768
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 42,
+    "bottom": 35
+   },
+   "own_bbox_area_over_box_area": 0.7,
+   "clipped": false,
+   "possible_faint_tail": true,
+   "clipped_by_window": false,
+   "sides_crossing_box": [],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at166": {
+   "kind": "image",
+   "img": "0109-f55r.jpg",
+   "box": [
+    968,
+    774,
+    1008,
+    822
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 2,
+    "right": 0,
+    "top": 0,
+    "bottom": 20
+   },
+   "own_ink_beyond_box_px": {
+    "left": 18,
+    "right": 0,
+    "top": 0,
+    "bottom": 8
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 6,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 7,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_bbox_area_over_box_area": 1.18,
+   "clipped": true,
+   "possible_faint_tail": true,
+   "clipped_by_window": true,
+   "sides_crossing_box": [
+    "bottom"
+   ],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at169": {
+   "kind": "ring",
+   "key": "f57v.3|r1|9",
+   "ink_px_on_crop_edge": 0,
+   "clipped": false,
+   "note": "round-26 ring crop (rotated, masked); cannot be expanded here, flagged only",
+   "status": "poor",
+   "method": "v1 single pick (kept)",
+   "exemplar_src": "r26-ring"
+  },
+  "at170": {
+   "kind": "ring",
+   "key": "f57v.3|r1|13",
+   "ink_px_on_crop_edge": 0,
+   "clipped": false,
+   "note": "round-26 ring crop (rotated, masked); cannot be expanded here, flagged only",
+   "status": "poor",
+   "method": "v1 single pick (kept)",
+   "exemplar_src": "r26-ring"
+  },
+  "at171": {
+   "kind": "ring",
+   "key": "f57v.3|r3|14",
+   "ink_px_on_crop_edge": 5,
+   "clipped": false,
+   "note": "round-26 ring crop (rotated, masked); cannot be expanded here, flagged only",
+   "status": "fair",
+   "method": "v1 single pick (kept)",
+   "exemplar_src": "r26-ring"
+  },
+  "at172": {
+   "kind": "ring",
+   "key": "f57v.3|r1|17",
+   "ink_px_on_crop_edge": 0,
+   "clipped": false,
+   "note": "round-26 ring crop (rotated, masked); cannot be expanded here, flagged only",
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "v1-pick"
+  },
+  "at174": {
+   "kind": "image",
+   "img": "0137-f76r.jpg",
+   "box": [
+    553,
+    2588,
+    625,
+    2640
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_bbox_area_over_box_area": 0.68,
+   "clipped": false,
+   "possible_faint_tail": false,
+   "clipped_by_window": false,
+   "sides_crossing_box": [],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at176": {
+   "kind": "image",
+   "img": "0052-f26v.jpg",
+   "box": [
+    1725,
+    595,
+    1800,
+    690
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 17,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 36,
+    "top": 25,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 24,
+    "top": 13,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 62,
+    "top": 72,
+    "bottom": 0
+   },
+   "own_bbox_area_over_box_area": 1.37,
+   "clipped": true,
+   "possible_faint_tail": true,
+   "clipped_by_window": true,
+   "sides_crossing_box": [
+    "right"
+   ],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "v1-pick"
+  },
+  "at180": {
+   "kind": "image",
+   "img": "0160-f87v.jpg",
+   "box": [
+    782,
+    385,
+    860,
+    522
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 18,
+    "right": 5,
+    "top": 2,
+    "bottom": 6
+   },
+   "own_ink_beyond_box_px": {
+    "left": 7,
+    "right": 13,
+    "top": 10,
+    "bottom": 18
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 1,
+    "top": 0,
+    "bottom": 6
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 19,
+    "right": 78,
+    "top": 0,
+    "bottom": 24
+   },
+   "own_bbox_area_over_box_area": 1.51,
+   "clipped": true,
+   "possible_faint_tail": true,
+   "clipped_by_window": true,
+   "sides_crossing_box": [
+    "left",
+    "right",
+    "bottom"
+   ],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "v1-pick"
+  },
+  "at181": {
+   "kind": "image",
+   "img": "0166-90v-part.jpg",
+   "box": [
+    1890,
+    2415,
+    1982,
+    2505
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 37
+   },
+   "own_bbox_area_over_box_area": 0.57,
+   "clipped": false,
+   "possible_faint_tail": true,
+   "clipped_by_window": false,
+   "sides_crossing_box": [],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at185": {
+   "kind": "image",
+   "img": "0197-f112r.jpg",
+   "box": [
+    1027,
+    204,
+    1072,
+    240
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_bbox_area_over_box_area": 0.64,
+   "clipped": false,
+   "possible_faint_tail": false,
+   "clipped_by_window": false,
+   "sides_crossing_box": [],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at186": {
+   "kind": "image",
+   "img": "0199-f113r.jpg",
+   "box": [
+    328,
+    145,
+    376,
+    250
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 7,
+    "top": 0,
+    "bottom": 4
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 7,
+    "top": 0,
+    "bottom": 13
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 1
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 25,
+    "right": 0,
+    "top": 0,
+    "bottom": 2
+   },
+   "own_bbox_area_over_box_area": 1.2,
+   "clipped": true,
+   "possible_faint_tail": true,
+   "clipped_by_window": false,
+   "sides_crossing_box": [
+    "right",
+    "bottom"
+   ],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at188": {
+   "kind": "image",
+   "img": "0201-f114r.jpg",
+   "box": [
+    1798,
+    138,
+    1862,
+    215
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 21
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 2
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 25,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_bbox_area_over_box_area": 0.89,
+   "clipped": false,
+   "possible_faint_tail": true,
+   "clipped_by_window": false,
+   "sides_crossing_box": [
+    "bottom"
+   ],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at189": {
+   "kind": "image",
+   "img": "0202-f114v.jpg",
+   "box": [
+    2248,
+    1320,
+    2298,
+    1370
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_bbox_area_over_box_area": 0.42,
+   "clipped": false,
+   "possible_faint_tail": false,
+   "clipped_by_window": false,
+   "sides_crossing_box": [],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at191": {
+   "kind": "image",
+   "img": "0083-f42r.jpg",
+   "box": [
+    1346,
+    2410,
+    1492,
+    2506
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_bbox_area_over_box_area": 0.7,
+   "clipped": false,
+   "possible_faint_tail": false,
+   "clipped_by_window": false,
+   "sides_crossing_box": [],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at194": {
+   "kind": "image",
+   "img": "0110-f55v.jpg",
+   "box": [
+    2035,
+    2535,
+    2082,
+    2605
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 36,
+    "right": 15,
+    "top": 19,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 4,
+    "right": 19,
+    "top": 13,
+    "bottom": 1
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 7,
+    "top": 1,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 34,
+    "top": 1,
+    "bottom": 52
+   },
+   "own_bbox_area_over_box_area": 1.79,
+   "clipped": true,
+   "possible_faint_tail": true,
+   "clipped_by_window": true,
+   "sides_crossing_box": [
+    "left",
+    "right",
+    "top"
+   ],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "v1-pick"
+  },
+  "at196": {
+   "kind": "image",
+   "img": "0083-f42r.jpg",
+   "box": [
+    955,
+    645,
+    1050,
+    705
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 1,
+    "bottom": 0
+   },
+   "own_bbox_area_over_box_area": 0.36,
+   "clipped": false,
+   "possible_faint_tail": false,
+   "clipped_by_window": false,
+   "sides_crossing_box": [],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v1 single pick (kept)",
+   "exemplar_src": "r35-box"
+  },
+  "at200": {
+   "kind": "image",
+   "img": "0040-f20v.jpg",
+   "box": [
+    1205,
+    1375,
+    1290,
+    1445
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 9,
+    "right": 12,
+    "top": 18,
+    "bottom": 48
+   },
+   "own_ink_beyond_box_px": {
+    "left": 19,
+    "right": 9,
+    "top": 2,
+    "bottom": 5
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 7,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 78,
+    "right": 28,
+    "top": 78,
+    "bottom": 0
+   },
+   "own_bbox_area_over_box_area": 1.46,
+   "clipped": true,
+   "possible_faint_tail": true,
+   "clipped_by_window": true,
+   "sides_crossing_box": [
+    "left",
+    "right",
+    "top",
+    "bottom"
+   ],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at203": {
+   "kind": "image",
+   "img": "0043-f22r.jpg",
+   "box": [
+    1745,
+    1680,
+    1782,
+    1724
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 15,
+    "right": 3,
+    "top": 16,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 4,
+    "right": 1,
+    "top": 6,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 78,
+    "right": 78,
+    "top": 78,
+    "bottom": 8
+   },
+   "own_bbox_area_over_box_area": 1.08,
+   "clipped": true,
+   "possible_faint_tail": true,
+   "clipped_by_window": false,
+   "sides_crossing_box": [
+    "left",
+    "right",
+    "top"
+   ],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at204": {
+   "kind": "image",
+   "img": "0126-69v-and-70r.jpg",
+   "box": [
+    1530,
+    835,
+    1568,
+    878
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_bbox_area_over_box_area": 0.55,
+   "clipped": false,
+   "possible_faint_tail": false,
+   "clipped_by_window": false,
+   "sides_crossing_box": [],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at208": {
+   "kind": "image",
+   "img": "0186-f104v.jpg",
+   "box": [
+    2400,
+    1627,
+    2447,
+    1690
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 30,
+    "bottom": 0
+   },
+   "own_bbox_area_over_box_area": 0.29,
+   "clipped": false,
+   "possible_faint_tail": true,
+   "clipped_by_window": false,
+   "sides_crossing_box": [],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at243": {
+   "kind": "image",
+   "img": "0098-f49v.jpg",
+   "box": [
+    775,
+    2025,
+    830,
+    2100
+   ],
+   "pipeline_pad": 30,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 60,
+    "right": 60,
+    "top": 60,
+    "bottom": 60
+   },
+   "own_bbox_area_over_box_area": 0.45,
+   "clipped": false,
+   "possible_faint_tail": true,
+   "clipped_by_window": false,
+   "sides_crossing_box": [],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "v1-pick"
+  },
+  "at244": {
+   "kind": "image",
+   "img": "0040-f20v.jpg",
+   "box": [
+    1918,
+    1278,
+    1972,
+    1348
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 19,
+    "right": 0,
+    "top": 0,
+    "bottom": 4
+   },
+   "own_ink_beyond_box_px": {
+    "left": 11,
+    "right": 0,
+    "top": 0,
+    "bottom": 5
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 69,
+    "right": 78,
+    "top": 78,
+    "bottom": 58
+   },
+   "own_bbox_area_over_box_area": 0.83,
+   "clipped": true,
+   "possible_faint_tail": true,
+   "clipped_by_window": false,
+   "sides_crossing_box": [
+    "left",
+    "bottom"
+   ],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "at245": {
+   "kind": "image",
+   "img": "0084-f42v.jpg",
+   "box": [
+    1860,
+    720,
+    1900,
+    805
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 14,
+    "right": 18,
+    "top": 7,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 8,
+    "right": 14,
+    "top": 9,
+    "bottom": 0
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 2,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 15,
+    "right": 10,
+    "top": 1,
+    "bottom": 0
+   },
+   "own_bbox_area_over_box_area": 1.46,
+   "clipped": true,
+   "possible_faint_tail": true,
+   "clipped_by_window": true,
+   "sides_crossing_box": [
+    "left",
+    "right",
+    "top"
+   ],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "v1-pick"
+  },
+  "at246": {
+   "kind": "image",
+   "img": "0182-102v-part-2.jpg",
+   "box": [
+    1946,
+    1672,
+    2014,
+    1750
+   ],
+   "pipeline_pad": 12,
+   "box_edge_crossing_px": {
+    "left": 0,
+    "right": 14,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_ink_beyond_box_px": {
+    "left": 0,
+    "right": 38,
+    "top": 0,
+    "bottom": 1
+   },
+   "own_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 26,
+    "top": 0,
+    "bottom": 0
+   },
+   "faint_ink_beyond_pipeline_window_px": {
+    "left": 0,
+    "right": 78,
+    "top": 0,
+    "bottom": 0
+   },
+   "own_bbox_area_over_box_area": 1.27,
+   "clipped": true,
+   "possible_faint_tail": true,
+   "clipped_by_window": true,
+   "sides_crossing_box": [
+    "right"
+   ],
+   "touches_big_window_edge": false,
+   "status": "fair",
+   "method": "v2 best exemplar (single crop)",
+   "exemplar_src": "r35-box"
+  },
+  "p_flatbar": {
+   "kind": "r28-feature",
+   "clipped": false,
+   "note": "line-geometry / gallows crop: not a fixed box; component-whole (gallows) or aligned cell with margin; checked on the sheet by eye, not box-clipped",
+   "status": "fair",
+   "method": "v1 single pick (kept)",
+   "exemplar_src": "r28-feature"
+  },
+  "p_hook": {
+   "kind": "r28-feature",
+   "clipped": false,
+   "note": "line-geometry / gallows crop: not a fixed box; component-whole (gallows) or aligned cell with margin; checked on the sheet by eye, not box-clipped",
+   "status": "fair",
+   "method": "v1 single pick (kept)",
+   "exemplar_src": "r28-feature"
+  },
+  "f_flatbar": {
+   "kind": "r28-eye",
+   "clipped": false,
+   "note": "line-geometry / gallows crop: not a fixed box; component-whole (gallows) or aligned cell with margin; checked on the sheet by eye, not box-clipped",
+   "status": "fair",
+   "method": "v1 single pick (kept)",
+   "exemplar_src": "r28-eye"
+  },
+  "f_hook": {
+   "kind": "aligned",
+   "clipped": false,
+   "note": "line-geometry / gallows crop: not a fixed box; component-whole (gallows) or aligned cell with margin; checked on the sheet by eye, not box-clipped",
+   "status": "fair",
+   "method": "v1 single pick (kept)",
+   "exemplar_src": "v1-pick"
+  },
+  "t_flatbar": {
+   "kind": "r28-feature",
+   "clipped": false,
+   "note": "line-geometry / gallows crop: not a fixed box; component-whole (gallows) or aligned cell with margin; checked on the sheet by eye, not box-clipped",
+   "status": "fair",
+   "method": "v1 single pick (kept)",
+   "exemplar_src": "r28-feature"
+  },
+  "t_hook": {
+   "kind": "r28-feature",
+   "clipped": false,
+   "note": "line-geometry / gallows crop: not a fixed box; component-whole (gallows) or aligned cell with margin; checked on the sheet by eye, not box-clipped",
+   "status": "poor",
+   "method": "v1 single pick (kept)",
+   "exemplar_src": "r28-feature"
+  }
+ }
+}

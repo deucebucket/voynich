@@ -1,0 +1,53 @@
+T1 {'stat_same_minus_diff': -0.021846056360912913, 'p': 0.6676332366763323, 'same_pairs': 40, 'diff_pairs': 126, 'units': 83, 'null_mean': -0.010331196259552318, 'shuffle30': {'mean': -0.013394999628899486, 'sd': 0.018276917622747187, 'z': -0.46238960564637904, 'ratio': 1.6309113076629294}}
+L1 {'stat_same_minus_diff': -0.010589007794826716, 'p': 0.24117588241175883, 'same_pairs': 250, 'diff_pairs': 249, 'units': 84, 'null_mean': -0.02173772349132487, 'shuffle30': {'mean': -0.029089383082466003, 'sd': 0.012469951544194375, 'z': 1.4835964054930504, 'ratio': 0.36401623797960075}}
+M1 {'stat_partial_spearman': -0.014160151361248057, 'p': 0.501949805019498, 'plain_spearman': -0.017412442736810998, 'groups': 21, 'pairs': 201, 'null_mean': -0.0004627409072246426, 'null_sd': 0.1639174074389474, 'shuffle30': {'mean': 0.028777583082132584, 'sd': 0.18309368631142545, 'z': -0.23451237073433281}}
+ctl T1 {'planted_detection': 0.62, 'shuffled_false_positive': 0.065, 'runs': 200, 'null_draws_per_run': 500}
+ctl L1 {'planted_detection': 0.035, 'shuffled_false_positive': 0.045, 'runs': 200, 'null_draws_per_run': 500}
+ctl M1 {'planted_detection': 0.0, 'shuffled_false_positive': 0.045, 'runs': 200, 'null_draws_per_run': 500}
+{
+ "p": {
+  "C1 A1_headwear": 0.6048395160483951,
+  "C2 A2_headwear_type": 0.3731626837316268,
+  "C3 A3_holds": 0.028197180281971802,
+  "C4 A4_items": 0.1171882811718828,
+  "C5 A5_hue": 9.999000099990002e-05,
+  "C6 A6_darkness": 9.999000099990002e-05,
+  "C7 A7_chroma": 0.00019998000199980003,
+  "C8 A8_size": 0.1426857314268573,
+  "C9 A9_posture": 0.00029997000299970003,
+  "G1 A1_headwear": 0.5473452654734526,
+  "G2 A3_holds": 0.020597940205979402,
+  "G3 A4_items": 0.1292870712928707,
+  "G4 A5_hue": 9.999000099990002e-05,
+  "G5 A6_darkness": 9.999000099990002e-05,
+  "G6 A7_chroma": 0.009599040095990401,
+  "G7 A8_size": 0.12718728127187282,
+  "G8 A9_posture": 0.00039996000399960006,
+  "T1": 0.6676332366763323,
+  "L1": 0.24117588241175883,
+  "M1": 0.501949805019498
+ },
+ "holm": {
+  "C5 A5_hue": 0.001999800019998,
+  "C6 A6_darkness": 0.001999800019998,
+  "G4 A5_hue": 0.001999800019998,
+  "G5 A6_darkness": 0.001999800019998,
+  "C7 A7_chroma": 0.0031996800319968005,
+  "C9 A9_posture": 0.0044995500449955,
+  "G8 A9_posture": 0.005599440055994401,
+  "G6 A7_chroma": 0.12478752124787522,
+  "G2 A3_holds": 0.24717528247175283,
+  "C3 A3_holds": 0.31016898310168983,
+  "C4 A4_items": 1.0,
+  "G7 A8_size": 1.0,
+  "G3 A4_items": 1.0,
+  "C8 A8_size": 1.0,
+  "L1": 1.0,
+  "C2 A2_headwear_type": 1.0,
+  "M1": 1.0,
+  "G1 A1_headwear": 1.0,
+  "C1 A1_headwear": 1.0,
+  "T1": 1.0
+ }
+}
+{'A1_headwear': 'undecided', 'A3_holds': 'undecided', 'A4_items': 'undecided', 'A5_hue': 'group-as-entry', 'A6_darkness': 'undecided', 'A7_chroma': 'undecided', 'A8_size': 'undecided', 'A9_posture': 'undecided'}

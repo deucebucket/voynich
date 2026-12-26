@@ -1,0 +1,1090 @@
+{
+ "n_panels": 56,
+ "n_label_tokens": 1023,
+ "n_types": 747,
+ "panels_by_section": {
+  "zodiac": 20,
+  "biological": 12,
+  "pharmaceutical": 15,
+  "other": 9
+ },
+ "observed": {
+  "J_P_ZB": 0.062146892655367235,
+  "V_P_ZB": 0.5053191489361702,
+  "J_P_Z": 0.058544303797468354,
+  "J_P_B": 0.059006211180124224,
+  "J_P_O": 0.02158273381294964,
+  "J_Z_B": 0.06261859582542695,
+  "J_Z_O": 0.024439918533604887,
+  "J_B_O": 0.06060606060606061,
+  "V_P_O": 0.23591549295774647,
+  "D_P_ZB_minus_O": 0.0405641588424176,
+  "VD_P_ZB_minus_O": 0.26940365597842375,
+  "n_P": 225,
+  "n_Z": 444,
+  "n_B": 116,
+  "n_O": 59,
+  "shared_P_ZB": 44,
+  "shared_P_Z": 37,
+  "shared_P_B": 19,
+  "shared_P_O": 6,
+  "variant_only_P_in_ZB": 92,
+  "variant_only_P_in_O": 22
+ },
+ "primary": {
+  "J_P_ZB": {
+   "obs": 0.062146892655367235,
+   "null_mean": 0.0800540880914057,
+   "null_sd": 0.010640251056847329,
+   "p_ge": 0.943552822358882,
+   "z": -1.6829673792813968
+  },
+  "V_P_ZB": {
+   "obs": 0.5053191489361702,
+   "null_mean": 0.5695906013566977,
+   "null_sd": 0.03256628772565196,
+   "p_ge": 0.9605519724013799,
+   "z": -1.9735578387677826
+  },
+  "D_P_ZB_minus_O": {
+   "obs": 0.0405641588424176,
+   "null_mean": 0.019260375925747628,
+   "null_sd": 0.01808828549480989,
+   "p_ge": 0.12224388780560971,
+   "z": 1.1777668437831053
+  }
+ },
+ "all": {
+  "J_P_ZB": {
+   "obs": 0.062146892655367235,
+   "null_mean": 0.0800540880914057,
+   "null_sd": 0.010640251056847329,
+   "p_ge": 0.943552822358882,
+   "z": -1.6829673792813968
+  },
+  "V_P_ZB": {
+   "obs": 0.5053191489361702,
+   "null_mean": 0.5695906013566977,
+   "null_sd": 0.03256628772565196,
+   "p_ge": 0.9605519724013799,
+   "z": -1.9735578387677826
+  },
+  "J_P_Z": {
+   "obs": 0.058544303797468354,
+   "null_mean": 0.07785661168663412,
+   "null_sd": 0.011445003027685762,
+   "p_ge": 0.9500024998750063,
+   "z": -1.6874008545431385
+  },
+  "J_P_B": {
+   "obs": 0.059006211180124224,
+   "null_mean": 0.06860588632843237,
+   "null_sd": 0.013666520619796044,
+   "p_ge": 0.7566621668916554,
+   "z": -0.702422761094214
+  },
+  "J_P_O": {
+   "obs": 0.02158273381294964,
+   "null_mean": 0.06079371216565808,
+   "null_sd": 0.015045164855342673,
+   "p_ge": 0.9962501874906254,
+   "z": -2.606217926471192
+  },
+  "J_Z_B": {
+   "obs": 0.06261859582542695,
+   "null_mean": 0.07178586833393859,
+   "null_sd": 0.012770894186670434,
+   "p_ge": 0.7675116244187791,
+   "z": -0.7178254219724051
+  },
+  "J_Z_O": {
+   "obs": 0.024439918533604887,
+   "null_mean": 0.0622219662793828,
+   "null_sd": 0.014322311622098785,
+   "p_ge": 0.9957502124893756,
+   "z": -2.637985315686166
+  },
+  "J_B_O": {
+   "obs": 0.06060606060606061,
+   "null_mean": 0.058349735352104054,
+   "null_sd": 0.01560123677900773,
+   "p_ge": 0.44767761611919404,
+   "z": 0.14462476827430476
+  },
+  "V_P_O": {
+   "obs": 0.23591549295774647,
+   "null_mean": 0.49517842347102614,
+   "null_sd": 0.05372466884582342,
+   "p_ge": 1.0,
+   "z": -4.825770657745708
+  },
+  "D_P_ZB_minus_O": {
+   "obs": 0.0405641588424176,
+   "null_mean": 0.019260375925747628,
+   "null_sd": 0.01808828549480989,
+   "p_ge": 0.12224388780560971,
+   "z": 1.1777668437831053
+  },
+  "VD_P_ZB_minus_O": {
+   "obs": 0.26940365597842375,
+   "null_mean": 0.0744121778856716,
+   "null_sd": 0.0649600192378342,
+   "p_ge": 0.005549722513874306,
+   "z": 3.0017152146898476
+  },
+  "n_P": {
+   "obs": 225,
+   "null_mean": 233.73825,
+   "null_sd": 34.61198688921688,
+   "p_ge": 0.5943702814859257,
+   "z": -0.25246311423752255
+  },
+  "n_Z": {
+   "obs": 444,
+   "null_mean": 303.8241,
+   "null_sd": 35.95040584992106,
+   "p_ge": 4.999750012499375e-05,
+   "z": 3.8991465238300727
+  },
+  "n_B": {
+   "obs": 116,
+   "null_mean": 190.81815,
+   "null_sd": 33.08782586977481,
+   "p_ge": 0.992450377481126,
+   "z": -2.2611987349808063
+  },
+  "n_O": {
+   "obs": 59,
+   "null_mean": 145.3299,
+   "null_sd": 30.80775100305268,
+   "p_ge": 0.9994500274986251,
+   "z": -2.8022136374526574
+  },
+  "shared_P_ZB": {
+   "obs": 44,
+   "null_mean": 51.54645,
+   "null_sd": 7.25327325392783,
+   "p_ge": 0.8642567871606419,
+   "z": -1.0404199229518076
+  },
+  "shared_P_Z": {
+   "obs": 37,
+   "null_mean": 38.89345,
+   "null_sd": 6.64456955812268,
+   "p_ge": 0.6431678416079196,
+   "z": -0.28496202552132904
+  },
+  "shared_P_B": {
+   "obs": 19,
+   "null_mean": 27.3662,
+   "null_sd": 6.431350221631821,
+   "p_ge": 0.9164541772911354,
+   "z": -1.300846589237252
+  },
+  "shared_P_O": {
+   "obs": 6,
+   "null_mean": 21.8474,
+   "null_sd": 6.2392675582141175,
+   "p_ge": 0.9989000549972501,
+   "z": -2.539945570876599
+  },
+  "variant_only_P_in_ZB": {
+   "obs": 92,
+   "null_mean": 104.18365,
+   "null_sd": 17.94170053000538,
+   "p_ge": 0.7552122393880306,
+   "z": -0.6790688530122482
+  },
+  "variant_only_P_in_O": {
+   "obs": 22,
+   "null_mean": 84.80355,
+   "null_sd": 15.856141657380364,
+   "p_ge": 1.0,
+   "z": -3.9608343162579907
+  }
+ },
+ "token_resplit_J_P_ZB": {
+  "obs": 0.062146892655367235,
+  "null_mean": 0.07690762711864406,
+  "null_sd": 0.006344999341545361,
+  "p_ge": 0.9916016796640672
+ },
+ "shared_P_Z": {
+  "am": {
+   "P": 1,
+   "Z": 5
+  },
+  "arom": {
+   "P": 1,
+   "Z": 1
+  },
+  "ches": {
+   "P": 1,
+   "Z": 1
+  },
+  "chol": {
+   "P": 1,
+   "Z": 1
+  },
+  "dan": {
+   "P": 1,
+   "Z": 1
+  },
+  "dar": {
+   "P": 1,
+   "Z": 2
+  },
+  "dy": {
+   "P": 1,
+   "Z": 4
+  },
+  "okaiin": {
+   "P": 2,
+   "Z": 2
+  },
+  "okain": {
+   "P": 1,
+   "Z": 1
+  },
+  "okam": {
+   "P": 1,
+   "Z": 2
+  },
+  "okar": {
+   "P": 1,
+   "Z": 2
+  },
+  "okary": {
+   "P": 1,
+   "Z": 2
+  },
+  "okeeos": {
+   "P": 1,
+   "Z": 1
+  },
+  "okeody": {
+   "P": 2,
+   "Z": 3
+  },
+  "okeoly": {
+   "P": 1,
+   "Z": 2
+  },
+  "okeos": {
+   "P": 1,
+   "Z": 2
+  },
+  "okody": {
+   "P": 1,
+   "Z": 1
+  },
+  "okol": {
+   "P": 4,
+   "Z": 2
+  },
+  "okos": {
+   "P": 1,
+   "Z": 1
+  },
+  "oky": {
+   "P": 2,
+   "Z": 5
+  },
+  "olaiin": {
+   "P": 1,
+   "Z": 1
+  },
+  "os": {
+   "P": 1,
+   "Z": 1
+  },
+  "otair": {
+   "P": 1,
+   "Z": 1
+  },
+  "otal": {
+   "P": 1,
+   "Z": 5
+  },
+  "otalam": {
+   "P": 1,
+   "Z": 2
+  },
+  "otaldy": {
+   "P": 2,
+   "Z": 1
+  },
+  "otaly": {
+   "P": 2,
+   "Z": 6
+  },
+  "otar": {
+   "P": 1,
+   "Z": 5
+  },
+  "otear": {
+   "P": 1,
+   "Z": 1
+  },
+  "otol": {
+   "P": 1,
+   "Z": 1
+  },
+  "otoly": {
+   "P": 1,
+   "Z": 1
+  },
+  "otor": {
+   "P": 1,
+   "Z": 1
+  },
+  "sary": {
+   "P": 1,
+   "Z": 1
+  },
+  "sheol": {
+   "P": 1,
+   "Z": 1
+  },
+  "y": {
+   "P": 1,
+   "Z": 3
+  },
+  "ykchdy": {
+   "P": 1,
+   "Z": 1
+  },
+  "ytal": {
+   "P": 1,
+   "Z": 1
+  }
+ },
+ "shared_P_B": {
+  "dar": {
+   "P": 1,
+   "B": 1
+  },
+  "darary": {
+   "P": 1,
+   "B": 1
+  },
+  "dary": {
+   "P": 1,
+   "B": 1
+  },
+  "dchdy": {
+   "P": 1,
+   "B": 1
+  },
+  "okaiin": {
+   "P": 2,
+   "B": 1
+  },
+  "okain": {
+   "P": 1,
+   "B": 2
+  },
+  "okar": {
+   "P": 1,
+   "B": 1
+  },
+  "okary": {
+   "P": 1,
+   "B": 1
+  },
+  "okol": {
+   "P": 4,
+   "B": 1
+  },
+  "okolo": {
+   "P": 1,
+   "B": 1
+  },
+  "okor": {
+   "P": 1,
+   "B": 1
+  },
+  "olaiin": {
+   "P": 1,
+   "B": 1
+  },
+  "olky": {
+   "P": 1,
+   "B": 1
+  },
+  "otal": {
+   "P": 1,
+   "B": 1
+  },
+  "otaly": {
+   "P": 2,
+   "B": 1
+  },
+  "otol": {
+   "P": 1,
+   "B": 2
+  },
+  "otoly": {
+   "P": 1,
+   "B": 2
+  },
+  "r": {
+   "P": 1,
+   "B": 2
+  },
+  "y": {
+   "P": 1,
+   "B": 1
+  }
+ },
+ "shared_P_O": {
+  "dam": {
+   "P": 1,
+   "O": 1
+  },
+  "dary": {
+   "P": 1,
+   "O": 1
+  },
+  "doly": {
+   "P": 1,
+   "O": 1
+  },
+  "oror": {
+   "P": 1,
+   "O": 1
+  },
+  "r": {
+   "P": 1,
+   "O": 2
+  },
+  "y": {
+   "P": 1,
+   "O": 9
+  }
+ },
+ "shared_P_Z_and_B": [
+  "dar",
+  "okaiin",
+  "okain",
+  "okar",
+  "okary",
+  "okol",
+  "olaiin",
+  "otal",
+  "otaly",
+  "otol",
+  "otoly",
+  "y"
+ ],
+ "specific_words": {
+  "okeos": {
+   "label_by_section": {
+    "zodiac": 2,
+    "pharmaceutical": 1
+   },
+   "label_panels": [
+    "f102v2",
+    "f73r",
+    "f73v"
+   ],
+   "running_text_tokens": 4,
+   "running_text_folios": [
+    "f31v",
+    "f40v",
+    "f68v",
+    "f89v"
+   ]
+  },
+  "otory": {
+   "label_by_section": {
+    "pharmaceutical": 2
+   },
+   "label_panels": [
+    "f102v2",
+    "f89v2"
+   ],
+   "running_text_tokens": 1,
+   "running_text_folios": [
+    "f79r"
+   ]
+  },
+  "okody": {
+   "label_by_section": {
+    "zodiac": 1,
+    "pharmaceutical": 1
+   },
+   "label_panels": [
+    "f102v2",
+    "f70v2"
+   ],
+   "running_text_tokens": 5,
+   "running_text_folios": [
+    "f101v",
+    "f102r",
+    "f102v",
+    "f39v",
+    "f6v"
+   ]
+  },
+  "otaly": {
+   "label_by_section": {
+    "zodiac": 6,
+    "biological": 1,
+    "pharmaceutical": 2
+   },
+   "label_panels": [
+    "f70v1",
+    "f70v2",
+    "f72v3",
+    "f73r",
+    "f84r",
+    "f88r",
+    "f99v"
+   ],
+   "running_text_tokens": 9,
+   "running_text_folios": [
+    "f103v",
+    "f105r",
+    "f58r",
+    "f58v",
+    "f78v",
+    "f80r",
+    "f82v",
+    "f94r"
+   ]
+  },
+  "okor": {
+   "label_by_section": {
+    "biological": 1,
+    "pharmaceutical": 1
+   },
+   "label_panels": [
+    "f82r",
+    "f99r"
+   ],
+   "running_text_tokens": 29,
+   "running_text_folios": [
+    "f100v",
+    "f101r",
+    "f101v",
+    "f102r",
+    "f108r",
+    "f115v",
+    "f14r",
+    "f15r",
+    "f17r",
+    "f31v",
+    "f32r",
+    "f34r",
+    "f3v",
+    "f42v",
+    "f51v",
+    "f54r",
+    "f58v",
+    "f67v",
+    "f6v",
+    "f76v"
+   ]
+  },
+  "darary": {
+   "label_by_section": {
+    "biological": 1,
+    "pharmaceutical": 1
+   },
+   "label_panels": [
+    "f82r",
+    "f99v"
+   ],
+   "running_text_tokens": 0,
+   "running_text_folios": []
+  },
+  "sachy": {
+   "label_by_section": {
+    "pharmaceutical": 1
+   },
+   "label_panels": [
+    "f102v2"
+   ],
+   "running_text_tokens": 0,
+   "running_text_folios": []
+  }
+ },
+ "variant_only_examples_P_in_ZB": [
+  [
+   "ain",
+   [
+    "aim",
+    "air"
+   ]
+  ],
+  [
+   "aloly",
+   [
+    "alaly",
+    "alody",
+    "loly"
+   ]
+  ],
+  [
+   "aro",
+   [
+    "ar",
+    "arom",
+    "ary"
+   ]
+  ],
+  [
+   "arody",
+   [
+    "alody"
+   ]
+  ],
+  [
+   "arol",
+   [
+    "aral",
+    "archol",
+    "arom",
+    "darol"
+   ]
+  ],
+  [
+   "cheocthy",
+   [
+    "cheosy"
+   ]
+  ],
+  [
+   "cheody",
+   [
+    "cheoldy",
+    "cheosy"
+   ]
+  ],
+  [
+   "cheosdy",
+   [
+    "cheoldy",
+    "cheosy"
+   ]
+  ],
+  [
+   "cheotchy",
+   [
+    "cheosy"
+   ]
+  ],
+  [
+   "cheys",
+   [
+    "ches",
+    "chey"
+   ]
+  ],
+  [
+   "chody",
+   [
+    "chdy",
+    "chockhy",
+    "ody"
+   ]
+  ],
+  [
+   "chokam",
+   [
+    "cholam",
+    "okam"
+   ]
+  ],
+  [
+   "choky",
+   [
+    "chky",
+    "chockhy",
+    "oky"
+   ]
+  ],
+  [
+   "chols",
+   [
+    "chol",
+    "ols"
+   ]
+  ],
+  [
+   "chor",
+   [
+    "char",
+    "cho",
+    "chol",
+    "chop"
+   ]
+  ],
+  [
+   "chos",
+   [
+    "ches",
+    "cho",
+    "chol",
+    "chop"
+   ]
+  ],
+  [
+   "chtchy",
+   [
+    "chdy",
+    "chey",
+    "chky",
+    "chy"
+   ]
+  ],
+  [
+   "ctharal",
+   [
+    "aral",
+    "saral"
+   ]
+  ],
+  [
+   "dalsy",
+   [
+    "daldy"
+   ]
+  ],
+  [
+   "dam",
+   [
+    "am",
+    "dal",
+    "dan",
+    "dar"
+   ]
+  ],
+  [
+   "darar",
+   [
+    "arar",
+    "darary"
+   ]
+  ],
+  [
+   "dokor",
+   [
+    "okor"
+   ]
+  ],
+  [
+   "doly",
+   [
+    "dly",
+    "loly",
+    "oly"
+   ]
+  ],
+  [
+   "oaro",
+   [
+    "doaro"
+   ]
+  ],
+  [
+   "odor",
+   [
+    "okor",
+    "olor",
+    "opor",
+    "otor"
+   ]
+  ],
+  [
+   "odory",
+   [
+    "ochory",
+    "orory"
+   ]
+  ],
+  [
+   "oekey",
+   [
+    "oeey",
+    "okey"
+   ]
+  ],
+  [
+   "okalyd",
+   [
+    "okaly"
+   ]
+  ],
+  [
+   "okaramy",
+   [
+    "okaram"
+   ]
+  ],
+  [
+   "okcheor",
+   [
+    "okchor",
+    "okeor"
+   ]
+  ],
+  [
+   "okchshy",
+   [
+    "okchdy",
+    "okchy",
+    "okshy"
+   ]
+  ],
+  [
+   "okechy",
+   [
+    "okchy",
+    "okedy",
+    "okeey",
+    "okey"
+   ]
+  ],
+  [
+   "okeodor",
+   [
+    "okedor"
+   ]
+  ],
+  [
+   "okockhy",
+   [
+    "okody",
+    "okoly"
+   ]
+  ],
+  [
+   "okolaly",
+   [
+    "okoaly",
+    "okodaly"
+   ]
+  ],
+  [
+   "okolky",
+   [
+    "okolchy",
+    "okoldy",
+    "okolshy",
+    "okoly"
+   ]
+  ],
+  [
+   "okols",
+   [
+    "okol",
+    "okolo",
+    "okoly",
+    "okos"
+   ]
+  ],
+  [
+   "oldam",
+   [
+    "okldam"
+   ]
+  ],
+  [
+   "oldar",
+   [
+    "olkar"
+   ]
+  ],
+  [
+   "oldy",
+   [
+    "aldy",
+    "ody",
+    "olchdy",
+    "olky"
+   ]
+  ],
+  [
+   "olkor",
+   [
+    "okor",
+    "olkar",
+    "olkol",
+    "olor"
+   ]
+  ],
+  [
+   "olsy",
+   [
+    "olky",
+    "ols",
+    "olshy",
+    "oly"
+   ]
+  ],
+  [
+   "oparal",
+   [
+    "okaral",
+    "opalal"
+   ]
+  ],
+  [
+   "opcheedey",
+   [
+    "oeedey"
+   ]
+  ],
+  [
+   "opcheor",
+   [
+    "ofcheor",
+    "okeor"
+   ]
+  ],
+  [
+   "opchor",
+   [
+    "okor",
+    "olor",
+    "opor",
+    "otor"
+   ]
+  ],
+  [
+   "opchosam",
+   [
+    "ockhosam"
+   ]
+  ],
+  [
+   "opchy",
+   [
+    "ockhy",
+    "octhy",
+    "ody",
+    "oky"
+   ]
+  ],
+  [
+   "opol",
+   [
+    "ochol",
+    "ockhol",
+    "okol",
+    "olol"
+   ]
+  ],
+  [
+   "orald",
+   [
+    "otald"
+   ]
+  ],
+  [
+   "oram",
+   [
+    "aram",
+    "ocham",
+    "okam",
+    "oran"
+   ]
+  ],
+  [
+   "orar",
+   [
+    "arar",
+    "ofar",
+    "okar",
+    "oran"
+   ]
+  ],
+  [
+   "oraram",
+   [
+    "okaram",
+    "orara"
+   ]
+  ],
+  [
+   "oraro",
+   [
+    "orara",
+    "orary"
+   ]
+  ],
+  [
+   "orol",
+   [
+    "ochol",
+    "ockhol",
+    "okol",
+    "olol"
+   ]
+  ],
+  [
+   "oror",
+   [
+    "okor",
+    "olor",
+    "opor",
+    "orory"
+   ]
+  ],
+  [
+   "osain",
+   [
+    "okain",
+    "otain"
+   ]
+  ],
+  [
+   "osal",
+   [
+    "odal",
+    "okal",
+    "opal",
+    "osar"
+   ]
+  ],
+  [
+   "osary",
+   [
+    "okary",
+    "orary",
+    "osar",
+    "otary"
+   ]
+  ],
+  [
+   "otalsy",
+   [
+    "olalsy",
+    "otalchy",
+    "otaldy",
+    "otalshy"
+   ]
+  ]
+ ],
+ "controls": {
+  "n_rep": 200,
+  "n_perm": 1000,
+  "planted_15pct_reject_0.01": {
+   "J_P_ZB": 0.0,
+   "V_P_ZB": 0.0,
+   "D_P_ZB_minus_O": 0.765
+  },
+  "planted_5pct_reject_0.01": {
+   "J_P_ZB": 0.0,
+   "V_P_ZB": 0.0,
+   "D_P_ZB_minus_O": 0.005
+  },
+  "negative_shuffled_assignment_reject_0.01": {
+   "J_P_ZB": 0.01,
+   "V_P_ZB": 0.01,
+   "D_P_ZB_minus_O": 0.005
+  }
+ }
+}

@@ -1,0 +1,44 @@
+id: "k09-genres-repeat-across-lines"
+code: "K09"
+title: "Tested genres that repeat do so across lines; Voynich repeats within lines"
+strength: "consistent"
+kind: "rejection"
+statement: "Litany (natural lines): 3 same-line doubles but cross-line repeats 370 vs 176.7 (z +21.6) and 469 identical consecutive lines. Voynich: same-line doubling above chance, cross-line repeats depleted (6 vs 28.9, z -3.9), 0 identical consecutive lines. No tested genre (litany, hymns, psalms; charms underpowered) shows doubling above chance, a line-final class and no refrain together."
+evidence:
+  - "scripts20/REPORT20_GENRE_CONTROLS.md"
+  - "results20/genre_tests.json"
+  - "results20/crossline.json"
+  - "results20/summary_tables.md"
+caveats:
+  - "Charms (1,186 tokens) are too small; no Old English or Nahuatl song text was obtained."
+  - "Hymns doubling is an English lullaby artifact; the litany is Latin, the charms are mostly Old High German."
+  - "No natural positive control for doubling exists in the set."
+cells:
+  - {"c": "altered-state-imagery", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "astral-herbal-behenian", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "bathhouse-brothel-register", "r": "contradicts", "why": "A register repeats across lines; Voynich repeats within lines.", "scope": "leg"}
+  - {"c": "closed-group-secret-text", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "copying-drift-composite-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "diplomatic-or-war-item", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "fifteenth-century-hoax", "r": "silent", "why": "No signatures stated; the statistical side is judged through the generator contenders."}
+  - {"c": "first-person-diary", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "ghost-text-contamination", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "gift-dowry-heirloom-circulation", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "instruction-book", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "lost-settlement-relic", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "magnified-views-drawn-as-plants", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "medical-astro-balneological-manual", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "mirror-master-press-copy", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "modern-forgery-voynich-1912", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "nomina-sacra-opening-marks", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "paradise-sacred-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "persecution-driven-secrecy", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "pigment-degradation-alien-plants", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "plants-drawn-from-memory", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "private-household-book", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "sixteenth-century-fake", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "souvenir-travel-piece", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "traced-press-copy-rtl-original", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "trade-prestige-good", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "verse-chant-refrain", "r": "contradicts", "why": "Chant-type controls repeat across lines; Voynich repeats within lines and has no identical consecutive lines."}
+  - {"c": "working-notebook", "r": "contradicts", "why": "Tested genres that repeat do so across lines; the contender's list-genre leg is untested against real notes.", "scope": "leg"}

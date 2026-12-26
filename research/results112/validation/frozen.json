@@ -1,0 +1,67 @@
+{
+ "code_hash": "ec4b1499cd63b6e5",
+ "params": {
+  "INTRUSION": {
+   "tau": 0.15,
+   "s": 0.1,
+   "min_share": 0.05
+  },
+  "MERGED": {
+   "tau": 0.25,
+   "s": 0.1,
+   "min_side": 0.05
+  },
+  "FRAGMENT": {
+   "tau": 0.55,
+   "s": 0.1,
+   "floor": 0.15,
+   "tall_above": 0.0
+  },
+  "DRAWING": {
+   "tau": 0.5,
+   "s": 0.15,
+   "paint_share": 0.15
+  },
+  "SPLIT": {
+   "tau": 0.25,
+   "s": 0.08,
+   "min_cluster": 0.3,
+   "width_ratio": 0.6
+  },
+  "DAMAGED": {
+   "tau": 0.45,
+   "s": 0.08
+  },
+  "AMBIGUOUS": {
+   "post": 0.5,
+   "s": 0.05,
+   "line_cer": 0.5,
+   "weak_margin": 0.05
+  },
+  "MIN_MED_N": 20
+ },
+ "table_sha256_16": "417983dfd0d1bd6f",
+ "seed": 112112,
+ "quota": {
+  "CLEAN": 80,
+  "INTRUSION": 40,
+  "MERGED": 40,
+  "FRAGMENT": 40,
+  "DRAWING": 40,
+  "SPLIT": 40,
+  "DAMAGED": 40,
+  "AMBIGUOUS": 40
+ },
+ "available": {
+  "CLEAN": 37566,
+  "INTRUSION": 14322,
+  "MERGED": 39508,
+  "FRAGMENT": 5038,
+  "DRAWING": 1156,
+  "SPLIT": 1686,
+  "DAMAGED": 231,
+  "AMBIGUOUS": 26958
+ },
+ "shortfall": {},
+ "n": 360
+}

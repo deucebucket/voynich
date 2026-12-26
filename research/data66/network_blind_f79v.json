@@ -1,0 +1,551 @@
+{
+ "page": "f79v",
+ "image": "0144-f79v.jpg",
+ "by": "blind-2",
+ "nodes": [
+  {
+   "id": "N1",
+   "type": "source",
+   "box": [
+    0.235,
+    0.045,
+    0.385,
+    0.082
+   ],
+   "note": "cloud/dome with scalloped lower edge, rain lines fall from it"
+  },
+  {
+   "id": "N2",
+   "type": "vessel",
+   "box": [
+    0.21,
+    0.085,
+    0.29,
+    0.165
+   ],
+   "note": "cone/funnel under the canopy, no figure"
+  },
+  {
+   "id": "N3",
+   "type": "junction",
+   "point": [
+    0.245,
+    0.175
+   ],
+   "note": "cylinder: funnel stem enters top, pipe leaves right to tub N4, open bottom emits stream"
+  },
+  {
+   "id": "N4",
+   "type": "vessel",
+   "box": [
+    0.295,
+    0.135,
+    0.345,
+    0.16
+   ],
+   "note": "small tub holding F1"
+  },
+  {
+   "id": "N5",
+   "type": "outlet",
+   "point": [
+    0.245,
+    0.205
+   ],
+   "note": "open bottom of cylinder, stream and dots fall"
+  },
+  {
+   "id": "N6",
+   "type": "pool",
+   "box": [
+    0.2,
+    0.235,
+    0.385,
+    0.31
+   ],
+   "outline": [
+    [
+     0.205,
+     0.255
+    ],
+    [
+     0.23,
+     0.24
+    ],
+    [
+     0.29,
+     0.245
+    ],
+    [
+     0.35,
+     0.24
+    ],
+    [
+     0.385,
+     0.265
+    ],
+    [
+     0.35,
+     0.285
+    ],
+    [
+     0.29,
+     0.3
+    ],
+    [
+     0.24,
+     0.31
+    ],
+    [
+     0.205,
+     0.3
+    ]
+   ],
+   "note": "tub/stream shape in which F2 lies; its left side runs down as a tube"
+  },
+  {
+   "id": "N7",
+   "type": "junction",
+   "point": [
+    0.215,
+    0.372
+   ],
+   "note": "ring on the tube below N6"
+  },
+  {
+   "id": "N8",
+   "type": "pool",
+   "box": [
+    0.205,
+    0.483,
+    0.25,
+    0.503
+   ],
+   "outline": [
+    [
+     0.205,
+     0.49
+    ],
+    [
+     0.22,
+     0.484
+    ],
+    [
+     0.24,
+     0.484
+    ],
+    [
+     0.25,
+     0.49
+    ],
+    [
+     0.245,
+     0.5
+    ],
+    [
+     0.225,
+     0.503
+    ],
+    [
+     0.208,
+     0.5
+    ]
+   ],
+   "note": "small blue painted pool at end of falling stream"
+  },
+  {
+   "id": "N9",
+   "type": "vessel",
+   "box": [
+    0.255,
+    0.535,
+    0.355,
+    0.562
+   ],
+   "note": "tub holding F3"
+  },
+  {
+   "id": "N10",
+   "type": "junction",
+   "point": [
+    0.265,
+    0.6
+   ],
+   "note": "upper ring of column"
+  },
+  {
+   "id": "N11",
+   "type": "junction",
+   "point": [
+    0.265,
+    0.63
+   ],
+   "note": "second ring, blue stream enters from N10"
+  },
+  {
+   "id": "N12",
+   "type": "vessel",
+   "box": [
+    0.235,
+    0.675,
+    0.29,
+    0.752
+   ],
+   "note": "empty bulb/bottle with three round nozzles, no figure"
+  },
+  {
+   "id": "N13",
+   "type": "outlet",
+   "point": [
+    0.265,
+    0.755
+   ],
+   "note": "bottom spout of bulb, stream falls to green pool"
+  },
+  {
+   "id": "N14",
+   "type": "pool",
+   "box": [
+    0.245,
+    0.795,
+    0.925,
+    0.935
+   ],
+   "outline": [
+    [
+     0.25,
+     0.82
+    ],
+    [
+     0.3,
+     0.795
+    ],
+    [
+     0.4,
+     0.83
+    ],
+    [
+     0.55,
+     0.835
+    ],
+    [
+     0.7,
+     0.82
+    ],
+    [
+     0.85,
+     0.81
+    ],
+    [
+     0.92,
+     0.85
+    ],
+    [
+     0.915,
+     0.89
+    ],
+    [
+     0.78,
+     0.92
+    ],
+    [
+     0.65,
+     0.935
+    ],
+    [
+     0.5,
+     0.9
+    ],
+    [
+     0.35,
+     0.915
+    ],
+    [
+     0.27,
+     0.9
+    ]
+   ],
+   "note": "large green painted pool; contains F4 and several animals (not recorded)"
+  }
+ ],
+ "edges": [
+  {
+   "a": "N1",
+   "b": "N2",
+   "pa": [
+    0.25,
+    0.082
+   ],
+   "pb": [
+    0.25,
+    0.1
+   ],
+   "kind": "stream",
+   "rule": "source",
+   "from": "N1",
+   "note": "rain lines fall from canopy into funnel"
+  },
+  {
+   "a": "N2",
+   "b": "N3",
+   "pa": [
+    0.245,
+    0.145
+   ],
+   "pb": [
+    0.245,
+    0.172
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N2"
+  },
+  {
+   "a": "N3",
+   "b": "N4",
+   "pa": [
+    0.268,
+    0.168
+   ],
+   "pb": [
+    0.3,
+    0.155
+   ],
+   "kind": "pipe",
+   "rule": "none",
+   "from": null,
+   "note": "pipe from cylinder right side runs right and up to tub rim"
+  },
+  {
+   "a": "N3",
+   "b": "N5",
+   "pa": [
+    0.245,
+    0.178
+   ],
+   "pb": [
+    0.245,
+    0.205
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N3"
+  },
+  {
+   "a": "N5",
+   "b": "N6",
+   "pa": [
+    0.245,
+    0.205
+   ],
+   "pb": [
+    0.24,
+    0.24
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N5",
+   "note": "stream and dots fall"
+  },
+  {
+   "a": "N6",
+   "b": "N7",
+   "pa": [
+    0.215,
+    0.31
+   ],
+   "pb": [
+    0.215,
+    0.372
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N6"
+  },
+  {
+   "a": "N7",
+   "b": "N8",
+   "pa": [
+    0.222,
+    0.38
+   ],
+   "pb": [
+    0.225,
+    0.485
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N7",
+   "note": "blue/wavy stream falls from tube end"
+  },
+  {
+   "a": "N9",
+   "b": "N10",
+   "pa": [
+    0.33,
+    0.565
+   ],
+   "pb": [
+    0.265,
+    0.6
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N9",
+   "note": "tube leaves tub, curls down-left"
+  },
+  {
+   "a": "N8",
+   "b": "N10",
+   "pa": [
+    0.23,
+    0.503
+   ],
+   "pb": [
+    0.255,
+    0.6
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N8",
+   "note": "faint tube; weak"
+  },
+  {
+   "a": "N10",
+   "b": "N11",
+   "pa": [
+    0.265,
+    0.605
+   ],
+   "pb": [
+    0.265,
+    0.63
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N10"
+  },
+  {
+   "a": "N11",
+   "b": "N12",
+   "pa": [
+    0.268,
+    0.635
+   ],
+   "pb": [
+    0.268,
+    0.68
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N11"
+  },
+  {
+   "a": "N12",
+   "b": "N13",
+   "pa": [
+    0.265,
+    0.745
+   ],
+   "pb": [
+    0.265,
+    0.755
+   ],
+   "kind": "pipe",
+   "rule": "none",
+   "from": null
+  },
+  {
+   "a": "N13",
+   "b": "N14",
+   "pa": [
+    0.265,
+    0.757
+   ],
+   "pb": [
+    0.265,
+    0.8
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N13"
+  }
+ ],
+ "figures": [
+  {
+   "id": "F1",
+   "box": [
+    0.255,
+    0.07,
+    0.385,
+    0.158
+   ],
+   "head": [
+    0.312,
+    0.09
+   ],
+   "body": [
+    0.31,
+    0.12
+   ],
+   "node": "N4",
+   "note": "arm extended right"
+  },
+  {
+   "id": "F2",
+   "box": [
+    0.21,
+    0.235,
+    0.375,
+    0.305
+   ],
+   "head": [
+    0.225,
+    0.248
+   ],
+   "body": [
+    0.28,
+    0.265
+   ],
+   "node": "N6",
+   "note": "lying"
+  },
+  {
+   "id": "F3",
+   "box": [
+    0.255,
+    0.465,
+    0.36,
+    0.56
+   ],
+   "head": [
+    0.285,
+    0.485
+   ],
+   "body": [
+    0.31,
+    0.52
+   ],
+   "node": "N9"
+  },
+  {
+   "id": "F4",
+   "box": [
+    0.29,
+    0.77,
+    0.375,
+    0.88
+   ],
+   "head": [
+    0.335,
+    0.785
+   ],
+   "body": [
+    0.34,
+    0.83
+   ],
+   "node": "N14"
+  }
+ ],
+ "notes": "Figures in the left gutter strip (x<0.17, y 0.21-0.31 and 0.55) and at right edge (x>0.95) belong to other leaves and were not recorded. Green pool also holds animals (not human, not recorded). Ring/tube chain below N8 partly faint."
+}

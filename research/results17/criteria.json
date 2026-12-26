@@ -1,0 +1,53 @@
+{
+ "issue": 96,
+ "prediction_verbatim": "[project hypothesis, see Research Questions in the ledger]",
+ "population": "paragraph-initial lines on mapped pages whose first words pass the prefix check (seg_ok, n_valid >= 2), whose first word contains a gallows, and whose top stroke was traced",
+ "extended": "length (leg to rightmost ink of the top structure) >= 1.0 line heights",
+ "hit": "right endpoint x within the ink extent of the NEXT word's first written symbol, +- 6 px (full Yale resolution; about 0.08 line heights, two pen widths)",
+ "null_a": "endpoint uniform between (leg + the shortest length observed in the population) and the right end of the line",
+ "null_b": "lengths, in line heights, swapped between paragraphs and re-applied from each paragraph's own leg",
+ "n_perm": 10000,
+ "verdict": {
+  "deciding_set": "the extended strokes if there are at least 15 of them, otherwise all traced strokes; both are reported",
+  "PASS": "hit rate above BOTH nulls, one-sided p < 0.01 each",
+  "FAIL": "hit rate not above both nulls at one-sided p < 0.05",
+  "INCONCLUSIVE": "anything between"
+ },
+ "positive_control": {
+  "endpoint": "synthetic strokes found in >= 80% of trials, and >= 80% of the found endpoints within 6 px of the truth",
+  "span_test": "a synthetic set aligned to the next word's first glyph passes the verdict rule (p < 0.01, both nulls); a synthetic set with random endpoints does not (p > 0.05 on null b)",
+  "core": "synthetic overlines ending exactly at the core/ending boundary: the glyph-resolution span ends at that boundary in >= 70% of found strokes",
+  "crossing": "synthetic strokes through a chosen glyph class are classified 'crossed' in >= 70% of trials, and strokes clear above are called crossed in <= 10%"
+ },
+ "length_model": "content is credited only if its grouped (by page) cross-validated MAE is at least 10% below the style model's, with a paired bootstrap 95% interval for the difference excluding zero",
+ "scope_marker": {
+  "boundary": "span ends at a word gap or just before one of ['aiin', 'ain', 'dy', 'ol', 'or', 'ar', 'y'] more often than endpoints redrawn uniformly at glyph resolution within the same span range; p < 0.01",
+  "recurrence": "share of spanned glyph sequences that recur in another paragraph's span, against equal-length segments from the same lines; p < 0.01",
+  "composition": "ending-glyph share of spanned vs unspanned parts of the same words, against the same redraw null; p < 0.01",
+  "hooks": "hooked ends at such boundaries, same null; glyph classes just outside the hook against the glyphs available in the span range; p < 0.01"
+ },
+ "crossing": "glyph-type concentration of crossings against a null that keeps every stroke and shuffles the glyphs under it within the line; p < 0.01. Built-in construction bars (standard for the glyph type on its page) are not counted as crossings.",
+ "elongation": "ascender height relative to the page median of its glyph type; paragraph-start and first-line effects are reported with free space above as a covariate",
+ "small_counts": "any test with fewer than 20 cases is reported descriptively, without a verdict",
+ "constants": {
+  "TOL_PX": 6,
+  "EXTENDED_MIN": 1.0,
+  "MIN_N_SUBSET": 15,
+  "N_PERM": 10000,
+  "ALPHA": 0.01,
+  "WORD_GAP": 0.19,
+  "WORD_GAPS_ALT": [
+   0.22,
+   0.16,
+   0.25,
+   0.13
+  ],
+  "PREFIX_K": 3,
+  "PREFIX_FIT": 1.5,
+  "HOOK_DROP": 0.18,
+  "HOOK_RISE": 0.15,
+  "CROSS_TOUCH_PX": 2,
+  "CROSS_ABOVE_PX": 4
+ },
+ "written": "2026-11-18T05:25:09"
+}

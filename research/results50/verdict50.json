@@ -1,0 +1,500 @@
+{
+ "cal_M3a_density_prose_max": 0.0010088374157620759,
+ "cal_M3b_coverage_prose_max": 0.024918991770137355,
+ "written": {
+  "detect": {
+   "M1": {
+    "voynich": false,
+    "dante_nat": true,
+    "hymns_nat": true,
+    "psalms_nat": false,
+    "litany_nat": true,
+    "sim_resp": true,
+    "sim_melisma": false,
+    "dante_pseudo": true,
+    "dante_width": true,
+    "hymns_pseudo": false,
+    "hymns_width": false,
+    "psalms_pseudo": false,
+    "psalms_width": false,
+    "litany_pseudo": false,
+    "litany_width": false,
+    "bede_pseudo": false,
+    "bede_width": false,
+    "bede_nat": true,
+    "italian_prose": false,
+    "enc_bede": false,
+    "timm": true,
+    "voy_shuf": false
+   },
+   "M2": {
+    "voynich": false,
+    "dante_nat": false,
+    "hymns_nat": false,
+    "psalms_nat": false,
+    "litany_nat": false,
+    "sim_resp": false,
+    "sim_melisma": false,
+    "dante_pseudo": false,
+    "dante_width": false,
+    "hymns_pseudo": false,
+    "hymns_width": false,
+    "psalms_pseudo": false,
+    "psalms_width": false,
+    "litany_pseudo": false,
+    "litany_width": false,
+    "bede_pseudo": false,
+    "bede_width": false,
+    "bede_nat": false,
+    "italian_prose": false,
+    "enc_bede": false,
+    "timm": false,
+    "voy_shuf": false
+   },
+   "M3a": {
+    "voynich": false,
+    "dante_nat": true,
+    "hymns_nat": true,
+    "psalms_nat": true,
+    "litany_nat": true,
+    "sim_resp": true,
+    "sim_melisma": true,
+    "dante_pseudo": true,
+    "dante_width": false,
+    "hymns_pseudo": true,
+    "hymns_width": true,
+    "psalms_pseudo": true,
+    "psalms_width": true,
+    "litany_pseudo": true,
+    "litany_width": true,
+    "bede_pseudo": true,
+    "bede_width": true,
+    "bede_nat": true,
+    "italian_prose": true,
+    "enc_bede": true,
+    "timm": true,
+    "voy_shuf": false
+   },
+   "M3b": {
+    "voynich": true,
+    "dante_nat": true,
+    "hymns_nat": true,
+    "psalms_nat": true,
+    "litany_nat": true,
+    "sim_resp": true,
+    "sim_melisma": true,
+    "dante_pseudo": true,
+    "dante_width": true,
+    "hymns_pseudo": true,
+    "hymns_width": true,
+    "psalms_pseudo": true,
+    "psalms_width": true,
+    "litany_pseudo": true,
+    "litany_width": true,
+    "bede_pseudo": true,
+    "bede_width": true,
+    "bede_nat": true,
+    "italian_prose": true,
+    "enc_bede": true,
+    "timm": true,
+    "voy_shuf": false
+   },
+   "M4": {
+    "voynich": false,
+    "dante_nat": false,
+    "hymns_nat": false,
+    "psalms_nat": false,
+    "litany_nat": false,
+    "sim_resp": false,
+    "sim_melisma": true,
+    "dante_pseudo": false,
+    "dante_width": false,
+    "hymns_pseudo": false,
+    "hymns_width": false,
+    "psalms_pseudo": false,
+    "psalms_width": false,
+    "litany_pseudo": false,
+    "litany_width": false,
+    "bede_pseudo": false,
+    "bede_width": false,
+    "bede_nat": true,
+    "italian_prose": false,
+    "enc_bede": false,
+    "timm": false,
+    "voy_shuf": false
+   },
+   "M5": {
+    "voynich": false,
+    "dante_nat": false,
+    "hymns_nat": false,
+    "psalms_nat": false,
+    "litany_nat": true,
+    "sim_resp": true,
+    "sim_melisma": false,
+    "dante_pseudo": false,
+    "dante_width": false,
+    "hymns_pseudo": false,
+    "hymns_width": false,
+    "psalms_pseudo": false,
+    "psalms_width": false,
+    "litany_pseudo": false,
+    "litany_width": false,
+    "bede_pseudo": false,
+    "bede_width": false,
+    "bede_nat": false,
+    "italian_prose": false,
+    "enc_bede": false,
+    "timm": false,
+    "voy_shuf": false
+   }
+  },
+  "gate": {
+   "M1": false,
+   "M2": false,
+   "M3a": false,
+   "M3b": false,
+   "M4": false,
+   "M5": true
+  },
+  "gate_reasons": {
+   "M1": {
+    "positive_failed": [],
+    "negative_detected": [
+     "bede_nat",
+     "timm"
+    ]
+   },
+   "M2": {
+    "positive_failed": [
+     "dante_nat",
+     "hymns_nat"
+    ],
+    "negative_detected": []
+   },
+   "M3a": {
+    "positive_failed": [],
+    "negative_detected": [
+     "bede_pseudo",
+     "bede_width",
+     "bede_nat",
+     "italian_prose",
+     "enc_bede",
+     "timm"
+    ]
+   },
+   "M3b": {
+    "positive_failed": [],
+    "negative_detected": [
+     "bede_pseudo",
+     "bede_width",
+     "bede_nat",
+     "italian_prose",
+     "enc_bede",
+     "timm"
+    ]
+   },
+   "M4": {
+    "positive_failed": [],
+    "negative_detected": [
+     "bede_nat"
+    ]
+   },
+   "M5": {
+    "positive_failed": [],
+    "negative_detected": []
+   }
+  },
+  "voynich_p": {
+   "M1": 0.09070071042808184,
+   "M2": 0.9999999999999999,
+   "M3a": 0.016162325624686898,
+   "M3b": 1.4754085303622517e-15,
+   "M4": 0.9647906353649158,
+   "M5": 0.931807878802037
+  },
+  "voynich_p_holm6": {
+   "M1": 0.36280284171232735,
+   "M2": 1.0,
+   "M3a": 0.08081162812343448,
+   "M3b": 8.852451182173511e-15,
+   "M4": 1.0,
+   "M5": 1.0
+  },
+  "voynich_detect": {
+   "M1": false,
+   "M2": false,
+   "M3a": false,
+   "M3b": true,
+   "M4": false,
+   "M5": false
+  },
+  "voynich_pass": {
+   "M1": false,
+   "M2": false,
+   "M3a": false,
+   "M3b": false,
+   "M4": false,
+   "M5": false
+  },
+  "layout": {
+   "M1": {
+    "dante_nat": true,
+    "dante_pseudo": true,
+    "dante_width": true
+   },
+   "M2": {
+    "dante_nat": false,
+    "dante_pseudo": false,
+    "dante_width": false
+   },
+   "M3a": {
+    "litany_nat": true,
+    "litany_pseudo": true,
+    "litany_width": true
+   },
+   "M3b": {
+    "litany_nat": true,
+    "litany_pseudo": true,
+    "litany_width": true
+   }
+  },
+  "verdict": "no verse, chant or refrain signature on informative measures"
+ },
+ "A1": {
+  "detect": {
+   "M1": {
+    "voynich": false,
+    "dante_nat": true,
+    "hymns_nat": true,
+    "psalms_nat": false,
+    "litany_nat": true,
+    "sim_resp": false,
+    "sim_melisma": false,
+    "dante_pseudo": false,
+    "dante_width": false,
+    "hymns_pseudo": false,
+    "hymns_width": false,
+    "psalms_pseudo": false,
+    "psalms_width": false,
+    "litany_pseudo": false,
+    "litany_width": false,
+    "bede_pseudo": false,
+    "bede_width": false,
+    "bede_nat": false,
+    "italian_prose": false,
+    "enc_bede": false,
+    "timm": false,
+    "voy_shuf": false
+   },
+   "M2": {
+    "voynich": false,
+    "dante_nat": true,
+    "hymns_nat": false,
+    "psalms_nat": false,
+    "litany_nat": false,
+    "sim_resp": false,
+    "sim_melisma": false,
+    "dante_pseudo": false,
+    "dante_width": false,
+    "hymns_pseudo": false,
+    "hymns_width": false,
+    "psalms_pseudo": false,
+    "psalms_width": false,
+    "litany_pseudo": false,
+    "litany_width": false,
+    "bede_pseudo": false,
+    "bede_width": false,
+    "bede_nat": false,
+    "italian_prose": false,
+    "enc_bede": false,
+    "timm": false,
+    "voy_shuf": false
+   },
+   "M3a": {
+    "voynich": false,
+    "dante_nat": false,
+    "hymns_nat": false,
+    "psalms_nat": true,
+    "litany_nat": true,
+    "sim_resp": true,
+    "sim_melisma": false,
+    "dante_pseudo": false,
+    "dante_width": false,
+    "hymns_pseudo": false,
+    "hymns_width": false,
+    "psalms_pseudo": false,
+    "psalms_width": false,
+    "litany_pseudo": true,
+    "litany_width": true,
+    "bede_pseudo": false,
+    "bede_width": false,
+    "bede_nat": false,
+    "italian_prose": false,
+    "enc_bede": false,
+    "timm": false,
+    "voy_shuf": false
+   },
+   "M3b": {
+    "voynich": false,
+    "dante_nat": false,
+    "hymns_nat": false,
+    "psalms_nat": true,
+    "litany_nat": true,
+    "sim_resp": false,
+    "sim_melisma": false,
+    "dante_pseudo": false,
+    "dante_width": false,
+    "hymns_pseudo": false,
+    "hymns_width": false,
+    "psalms_pseudo": false,
+    "psalms_width": false,
+    "litany_pseudo": true,
+    "litany_width": true,
+    "bede_pseudo": false,
+    "bede_width": false,
+    "bede_nat": false,
+    "italian_prose": false,
+    "enc_bede": false,
+    "timm": false,
+    "voy_shuf": false
+   },
+   "M4": {
+    "voynich": false,
+    "dante_nat": false,
+    "hymns_nat": false,
+    "psalms_nat": false,
+    "litany_nat": false,
+    "sim_resp": false,
+    "sim_melisma": true,
+    "dante_pseudo": false,
+    "dante_width": false,
+    "hymns_pseudo": false,
+    "hymns_width": false,
+    "psalms_pseudo": false,
+    "psalms_width": false,
+    "litany_pseudo": false,
+    "litany_width": false,
+    "bede_pseudo": false,
+    "bede_width": false,
+    "bede_nat": false,
+    "italian_prose": false,
+    "enc_bede": false,
+    "timm": false,
+    "voy_shuf": false
+   },
+   "M5": {
+    "voynich": false,
+    "dante_nat": false,
+    "hymns_nat": false,
+    "psalms_nat": false,
+    "litany_nat": true,
+    "sim_resp": true,
+    "sim_melisma": false,
+    "dante_pseudo": false,
+    "dante_width": false,
+    "hymns_pseudo": false,
+    "hymns_width": false,
+    "psalms_pseudo": false,
+    "psalms_width": false,
+    "litany_pseudo": false,
+    "litany_width": false,
+    "bede_pseudo": false,
+    "bede_width": false,
+    "bede_nat": false,
+    "italian_prose": false,
+    "enc_bede": false,
+    "timm": false,
+    "voy_shuf": false
+   }
+  },
+  "gate": {
+   "M1": true,
+   "M2": true,
+   "M3a": true,
+   "M3b": true,
+   "M4": true,
+   "M5": true
+  },
+  "gate_reasons": {
+   "M1": {
+    "positive_failed": [],
+    "negative_detected": []
+   },
+   "M2": {
+    "positive_failed": [],
+    "negative_detected": []
+   },
+   "M3a": {
+    "positive_failed": [],
+    "negative_detected": []
+   },
+   "M3b": {
+    "positive_failed": [],
+    "negative_detected": []
+   },
+   "M4": {
+    "positive_failed": [],
+    "negative_detected": []
+   },
+   "M5": {
+    "positive_failed": [],
+    "negative_detected": []
+   }
+  },
+  "voynich_p": {
+   "M1": 1.0,
+   "M2": 1.0771406837043486e-84,
+   "M3a": 0.04193727991725216,
+   "M3b": 1.4754085303622517e-15,
+   "M4": 0.9647906353649158,
+   "M5": 0.931807878802037
+  },
+  "voynich_p_holm6": {
+   "M1": 1.0,
+   "M2": 6.462844102226091e-84,
+   "M3a": 0.16774911966900863,
+   "M3b": 7.37704265181126e-15,
+   "M4": 1.0,
+   "M5": 1.0
+  },
+  "voynich_detect": {
+   "M1": false,
+   "M2": false,
+   "M3a": false,
+   "M3b": false,
+   "M4": false,
+   "M5": false
+  },
+  "voynich_pass": {
+   "M1": false,
+   "M2": false,
+   "M3a": false,
+   "M3b": false,
+   "M4": false,
+   "M5": false
+  },
+  "layout": {
+   "M1": {
+    "dante_nat": true,
+    "dante_pseudo": false,
+    "dante_width": false
+   },
+   "M2": {
+    "dante_nat": true,
+    "dante_pseudo": false,
+    "dante_width": false
+   },
+   "M3a": {
+    "litany_nat": true,
+    "litany_pseudo": true,
+    "litany_width": true
+   },
+   "M3b": {
+    "litany_nat": true,
+    "litany_pseudo": true,
+    "litany_width": true
+   }
+  },
+  "verdict": "no verse, chant or refrain signature on informative measures"
+ }
+}

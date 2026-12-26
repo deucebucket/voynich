@@ -1,0 +1,45 @@
+{
+ "sets": [
+  {
+   "id": "r102-kmeans",
+   "name": "Round 102 shape clusters (k-means, k=25)",
+   "kind": "cluster",
+   "verdict": "gate A failed: groups shown for eye only",
+   "n_groups": 25,
+   "source": "scripts102/REPORT102_GLYPH_GROUPS.md"
+  },
+  {
+   "id": "r102-eva-split",
+   "name": "Round 102 within-letter 2-splits",
+   "kind": "eva_letter",
+   "verdict": "gate A failed: groups shown for eye only",
+   "n_groups": 40,
+   "source": "scripts102/REPORT102_GLYPH_GROUPS.md"
+  },
+  {
+   "id": "r102-outliers",
+   "name": "Round 102 shape outliers (far from every group)",
+   "kind": "cluster",
+   "verdict": "gate A failed: groups shown for eye only",
+   "n_groups": 22,
+   "source": "scripts102/REPORT102_GLYPH_GROUPS.md"
+  },
+  {
+   "id": "r102-behaviour",
+   "name": "Round 102 A2: units grouped by behaviour in the text (average linkage)",
+   "kind": "inventory",
+   "verdict": "gate A2 failed: exploratory only",
+   "n_groups": 4,
+   "source": "scripts102/REPORT102_GLYPH_GROUPS.md"
+  },
+  {
+   "id": "r102-split-gallows",
+   "name": "Split stretched bench gallows: legs + interior (round 102 addendum)",
+   "kind": "split_gallows",
+   "verdict": "exploratory",
+   "n_groups": 10,
+   "source": "scripts102/REPORT102_GLYPH_GROUPS.md"
+  }
+ ],
+ "note": "Round 102 glyph groups; structural groups, not readings."
+}

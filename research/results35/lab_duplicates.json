@@ -1,0 +1,990 @@
+{
+ "note": "Symbol Lab Voynich set (results30/glyphs, traced glyphs only): closest pairs; eye verdicts from results35/eye_lab.json. scripts35/355_lab_duplicates.py",
+ "n_glyphs": 55,
+ "glyphs": [
+  "a",
+  "c",
+  "d",
+  "e",
+  "f",
+  "g",
+  "h",
+  "i",
+  "k",
+  "l",
+  "m",
+  "n",
+  "o",
+  "p",
+  "q",
+  "r",
+  "s",
+  "t",
+  "v",
+  "x",
+  "y",
+  "plume",
+  "lig_ch",
+  "lig_sh",
+  "lig_cth",
+  "lig_ckh",
+  "lig_cph",
+  "lig_cfh",
+  "@134",
+  "@135",
+  "@138",
+  "@140",
+  "@148",
+  "@150",
+  "@152",
+  "@164",
+  "@169",
+  "@170",
+  "@171",
+  "@172",
+  "@176",
+  "@180",
+  "@192",
+  "@194",
+  "@196",
+  "@243",
+  "@245",
+  "p_flatbar",
+  "p_hook",
+  "f_flatbar",
+  "f_hook",
+  "t_flatbar",
+  "t_hook",
+  "p_mixed",
+  "f57v_l_over_d"
+ ],
+ "closest_pairs": [
+  {
+   "rank": 0,
+   "a": "lig_cth",
+   "b": "lig_ckh",
+   "dist": 0.0,
+   "chamfer": 1.52,
+   "status": [
+    "good",
+    "good"
+   ],
+   "provenance": [
+    "aligned main-text crops, results22 + corpus 10b (289 available)",
+    "aligned main-text crops, results22 + corpus 10b (171 available)"
+   ],
+   "eye": "duplicate"
+  },
+  {
+   "rank": 1,
+   "a": "p",
+   "b": "p_mixed",
+   "dist": 0.002,
+   "chamfer": 2.97,
+   "status": [
+    "fair",
+    "fair"
+   ],
+   "provenance": [
+    "round-28 gallows crops: 27 eye-labelled + 0 by the round-28 feature + 1 f66r margin",
+    "aligned main-text crops, results22 + corpus 10b (139 available)"
+   ],
+   "eye": "variant"
+  },
+  {
+   "rank": 2,
+   "a": "t",
+   "b": "@196",
+   "dist": 0.002,
+   "chamfer": 3.17,
+   "status": [
+    "good",
+    "fair"
+   ],
+   "provenance": [
+    "aligned main-text crops, results22 + corpus 10b (1200 available)",
+    "page image 0069-f35r.jpg box [1225, 740, 1270, 815] (f35r.1 c@196;hy); line found by an automatic line detector + the ZL line text, glyph boxed by eye"
+   ],
+   "eye": "duplicate (Lab @196 mis-traced; a t)"
+  },
+  {
+   "rank": 3,
+   "a": "p_flatbar",
+   "b": "p_hook",
+   "dist": 0.002,
+   "chamfer": 2.87,
+   "status": [
+    "fair",
+    "fair"
+   ],
+   "provenance": [
+    "one of 12 candidate crops, picked by eye (results30/work/candidates/p_flatbar.png #0)",
+    "one of 12 candidate crops, picked by eye (results30/work/candidates/p_hook.png #6)"
+   ],
+   "eye": "variant"
+  },
+  {
+   "rank": 4,
+   "a": "lig_ch",
+   "b": "@150",
+   "dist": 0.002,
+   "chamfer": 2.28,
+   "status": [
+    "good",
+    "fair"
+   ],
+   "provenance": [
+    "aligned main-text crops, results22 + corpus 10b (2600 available)",
+    "page image 0063-f32r.jpg box [775, 1415, 825, 1455] (f32r.12); line found by an automatic line detector + the ZL line text, glyph boxed by eye"
+   ],
+   "eye": "near-duplicate"
+  },
+  {
+   "rank": 5,
+   "a": "t",
+   "b": "t_hook",
+   "dist": 0.003,
+   "chamfer": 3.27,
+   "status": [
+    "good",
+    "poor"
+   ],
+   "provenance": [
+    "aligned main-text crops, results22 + corpus 10b (1200 available)",
+    "one of 12 candidate crops, picked by eye (results30/work/candidates/t_hook.png #6)"
+   ],
+   "eye": "variant"
+  },
+  {
+   "rank": 6,
+   "a": "p_hook",
+   "b": "f_hook",
+   "dist": 0.006,
+   "chamfer": 3.55,
+   "status": [
+    "fair",
+    "fair"
+   ],
+   "provenance": [
+    "one of 12 candidate crops, picked by eye (results30/work/candidates/p_hook.png #6)",
+    "one of 11 candidate crops, picked by eye (results30/work/candidates/f_hook.png #0)"
+   ],
+   "eye": "variant (p and f differ in loop count, close at this size)"
+  },
+  {
+   "rank": 7,
+   "a": "p",
+   "b": "t",
+   "dist": 0.006,
+   "chamfer": 3.24,
+   "status": [
+    "fair",
+    "good"
+   ],
+   "provenance": [
+    "round-28 gallows crops: 27 eye-labelled + 0 by the round-28 feature + 1 f66r margin",
+    "aligned main-text crops, results22 + corpus 10b (1200 available)"
+   ],
+   "eye": "different (one stem vs two)"
+  },
+  {
+   "rank": 8,
+   "a": "p",
+   "b": "@245",
+   "dist": 0.006,
+   "chamfer": 3.47,
+   "status": [
+    "fair",
+    "fair"
+   ],
+   "provenance": [
+    "round-28 gallows crops: 27 eye-labelled + 0 by the round-28 feature + 1 f66r margin",
+    "page image 0084-f42v.jpg box [1860, 720, 1900, 805] (f42v.2 c@245;hy); line found by an automatic line detector + the ZL line text, glyph boxed by eye"
+   ],
+   "eye": "different"
+  },
+  {
+   "rank": 9,
+   "a": "p",
+   "b": "f_flatbar",
+   "dist": 0.008,
+   "chamfer": 3.66,
+   "status": [
+    "fair",
+    "fair"
+   ],
+   "provenance": [
+    "round-28 gallows crops: 27 eye-labelled + 0 by the round-28 feature + 1 f66r margin",
+    "one of 12 candidate crops, picked by eye (results30/work/candidates/f_flatbar.png #2)"
+   ],
+   "eye": "different"
+  },
+  {
+   "rank": 10,
+   "a": "lig_cph",
+   "b": "p_hook",
+   "dist": 0.009,
+   "chamfer": 4.02,
+   "status": [
+    "fair",
+    "fair"
+   ],
+   "provenance": [
+    "one of 12 candidate crops, picked by eye (results30/work/candidates/cph.png #7)",
+    "one of 12 candidate crops, picked by eye (results30/work/candidates/p_hook.png #6)"
+   ],
+   "eye": "different (bench vs free gallows)"
+  },
+  {
+   "rank": 11,
+   "a": "p_flatbar",
+   "b": "f_flatbar",
+   "dist": 0.009,
+   "chamfer": 3.76,
+   "status": [
+    "fair",
+    "fair"
+   ],
+   "provenance": [
+    "one of 12 candidate crops, picked by eye (results30/work/candidates/p_flatbar.png #0)",
+    "one of 12 candidate crops, picked by eye (results30/work/candidates/f_flatbar.png #2)"
+   ],
+   "eye": "different (p two loops, f one)"
+  },
+  {
+   "rank": 12,
+   "a": "@164",
+   "b": "@245",
+   "dist": 0.011,
+   "chamfer": 3.98,
+   "status": [
+    "fair",
+    "fair"
+   ],
+   "provenance": [
+    "one of 1 candidate crops, picked by eye (results30/work/candidates/at164.png #0)",
+    "page image 0084-f42v.jpg box [1860, 720, 1900, 805] (f42v.2 c@245;hy); line found by an automatic line detector + the ZL line text, glyph boxed by eye"
+   ],
+   "eye": "different"
+  },
+  {
+   "rank": 13,
+   "a": "f",
+   "b": "f_hook",
+   "dist": 0.012,
+   "chamfer": 4.42,
+   "status": [
+    "fair",
+    "fair"
+   ],
+   "provenance": [
+    "one of 12 candidate crops, picked by eye (results30/work/candidates/f.png #7)",
+    "one of 11 candidate crops, picked by eye (results30/work/candidates/f_hook.png #0)"
+   ],
+   "eye": "variant"
+  },
+  {
+   "rank": 14,
+   "a": "p_hook",
+   "b": "f_flatbar",
+   "dist": 0.013,
+   "chamfer": 3.55,
+   "status": [
+    "fair",
+    "fair"
+   ],
+   "provenance": [
+    "one of 12 candidate crops, picked by eye (results30/work/candidates/p_hook.png #6)",
+    "one of 12 candidate crops, picked by eye (results30/work/candidates/f_flatbar.png #2)"
+   ],
+   "eye": "different"
+  },
+  {
+   "rank": 15,
+   "a": "@164",
+   "b": "@243",
+   "dist": 0.013,
+   "chamfer": 3.43,
+   "status": [
+    "fair",
+    "fair"
+   ],
+   "provenance": [
+    "one of 1 candidate crops, picked by eye (results30/work/candidates/at164.png #0)",
+    "page image 0039-f20r.jpg box [1930, 915, 1970, 980] (f20r.5 line-final); line found by an automatic line detector + the ZL line text, glyph boxed by eye"
+   ],
+   "eye": "different (closed loop vs open 2-shape)"
+  },
+  {
+   "rank": 16,
+   "a": "@134",
+   "b": "@176",
+   "dist": 0.013,
+   "chamfer": 4.04,
+   "status": [
+    "poor",
+    "fair"
+   ],
+   "provenance": [
+    "page image 0019-f9r.jpg box [1185, 955, 1262, 1058] (f9r.6 c@134;h: drawn inside its c...h bench); line found by an automatic line detector + the ZL line text, glyph boxed by eye",
+    "page image 0052-f26v.jpg box [1725, 595, 1800, 690] (f26v.3 c@176;hdy: inside its bench); line found by an automatic line detector + the ZL line text, glyph boxed by eye"
+   ],
+   "eye": "different (both bench pieces with a stem; @134 two stems, @176 one stem with a top loop)"
+  },
+  {
+   "rank": 17,
+   "a": "p_flatbar",
+   "b": "f_hook",
+   "dist": 0.014,
+   "chamfer": 4.08,
+   "status": [
+    "fair",
+    "fair"
+   ],
+   "provenance": [
+    "one of 12 candidate crops, picked by eye (results30/work/candidates/p_flatbar.png #0)",
+    "one of 11 candidate crops, picked by eye (results30/work/candidates/f_hook.png #0)"
+   ],
+   "eye": "different"
+  },
+  {
+   "rank": 18,
+   "a": "@196",
+   "b": "t_hook",
+   "dist": 0.014,
+   "chamfer": 4.53,
+   "status": [
+    "fair",
+    "poor"
+   ],
+   "provenance": [
+    "page image 0069-f35r.jpg box [1225, 740, 1270, 815] (f35r.1 c@196;hy); line found by an automatic line detector + the ZL line text, glyph boxed by eye",
+    "one of 12 candidate crops, picked by eye (results30/work/candidates/t_hook.png #6)"
+   ],
+   "eye": "duplicate (Lab @196 mis-traced; a t)"
+  },
+  {
+   "rank": 19,
+   "a": "@245",
+   "b": "p_mixed",
+   "dist": 0.016,
+   "chamfer": 3.49,
+   "status": [
+    "fair",
+    "fair"
+   ],
+   "provenance": [
+    "page image 0084-f42v.jpg box [1860, 720, 1900, 805] (f42v.2 c@245;hy); line found by an automatic line detector + the ZL line text, glyph boxed by eye",
+    "aligned main-text crops, results22 + corpus 10b (139 available)"
+   ],
+   "eye": "different"
+  },
+  {
+   "rank": 20,
+   "a": "t",
+   "b": "@245",
+   "dist": 0.017,
+   "chamfer": 3.8,
+   "status": [
+    "good",
+    "fair"
+   ],
+   "provenance": [
+    "aligned main-text crops, results22 + corpus 10b (1200 available)",
+    "page image 0084-f42v.jpg box [1860, 720, 1900, 805] (f42v.2 c@245;hy); line found by an automatic line detector + the ZL line text, glyph boxed by eye"
+   ],
+   "eye": "different"
+  },
+  {
+   "rank": 21,
+   "a": "k",
+   "b": "t_flatbar",
+   "dist": 0.018,
+   "chamfer": 4.87,
+   "status": [
+    "good",
+    "fair"
+   ],
+   "provenance": [
+    "aligned main-text crops, results22 + corpus 10b (1650 available)",
+    "one of 12 candidate crops, picked by eye (results30/work/candidates/t_flatbar.png #0)"
+   ],
+   "eye": "different"
+  },
+  {
+   "rank": 22,
+   "a": "t",
+   "b": "p_mixed",
+   "dist": 0.021,
+   "chamfer": 4.03,
+   "status": [
+    "good",
+    "fair"
+   ],
+   "provenance": [
+    "aligned main-text crops, results22 + corpus 10b (1200 available)",
+    "aligned main-text crops, results22 + corpus 10b (139 available)"
+   ],
+   "eye": "different"
+  },
+  {
+   "rank": 23,
+   "a": "f_flatbar",
+   "b": "f_hook",
+   "dist": 0.022,
+   "chamfer": 4.23,
+   "status": [
+    "fair",
+    "fair"
+   ],
+   "provenance": [
+    "one of 12 candidate crops, picked by eye (results30/work/candidates/f_flatbar.png #2)",
+    "one of 11 candidate crops, picked by eye (results30/work/candidates/f_hook.png #0)"
+   ],
+   "eye": "variant"
+  },
+  {
+   "rank": 24,
+   "a": "lig_cph",
+   "b": "lig_cfh",
+   "dist": 0.024,
+   "chamfer": 4.95,
+   "status": [
+    "fair",
+    "fair"
+   ],
+   "provenance": [
+    "one of 12 candidate crops, picked by eye (results30/work/candidates/cph.png #7)",
+    "one of 12 candidate crops, picked by eye (results30/work/candidates/cfh.png #6)"
+   ],
+   "eye": "different (cfh one loop)"
+  },
+  {
+   "rank": 25,
+   "a": "t_hook",
+   "b": "p_mixed",
+   "dist": 0.025,
+   "chamfer": 4.96,
+   "status": [
+    "poor",
+    "fair"
+   ],
+   "provenance": [
+    "one of 12 candidate crops, picked by eye (results30/work/candidates/t_hook.png #6)",
+    "aligned main-text crops, results22 + corpus 10b (139 available)"
+   ],
+   "eye": "different"
+  },
+  {
+   "rank": 26,
+   "a": "c",
+   "b": "o",
+   "dist": 0.026,
+   "chamfer": 4.83,
+   "status": [
+    "derived",
+    "good"
+   ],
+   "provenance": [
+    "derived: left half of the ch prototype",
+    "aligned main-text crops, results22 + corpus 10b (3731 available)"
+   ],
+   "eye": "different"
+  },
+  {
+   "rank": 27,
+   "a": "lig_cph",
+   "b": "@148",
+   "dist": 0.027,
+   "chamfer": 5.15,
+   "status": [
+    "fair",
+    "fair"
+   ],
+   "provenance": [
+    "one of 12 candidate crops, picked by eye (results30/work/candidates/cph.png #7)",
+    "page image 0053-f27r.jpg box [1125, 822, 1275, 912] (f27r.5 c@148;har: inside its bench); line found by an automatic line detector + the ZL line text, glyph boxed by eye"
+   ],
+   "eye": "near-duplicate"
+  },
+  {
+   "rank": 28,
+   "a": "p",
+   "b": "p_hook",
+   "dist": 0.028,
+   "chamfer": 5.21,
+   "status": [
+    "fair",
+    "fair"
+   ],
+   "provenance": [
+    "round-28 gallows crops: 27 eye-labelled + 0 by the round-28 feature + 1 f66r margin",
+    "one of 12 candidate crops, picked by eye (results30/work/candidates/p_hook.png #6)"
+   ],
+   "eye": "variant"
+  },
+  {
+   "rank": 29,
+   "a": "@164",
+   "b": "f57v_l_over_d",
+   "dist": 0.028,
+   "chamfer": 5.12,
+   "status": [
+    "fair",
+    "composite"
+   ],
+   "provenance": [
+    "one of 1 candidate crops, picked by eye (results30/work/candidates/at164.png #0)",
+    "built from parts: the f57v ring 'l' placed over the 'd' prototype"
+   ],
+   "eye": "different"
+  }
+ ],
+ "duplicates": [
+  {
+   "a": "lig_cth",
+   "b": "lig_ckh",
+   "verdict": "duplicate",
+   "why": "both are median prototypes; the median blurred the inner loop so the cth and ckh glyphs are the same two-stem bench gallows"
+  },
+  {
+   "a": "@196",
+   "b": "t",
+   "verdict": "duplicate",
+   "why": "the Lab @196 is a free-standing two-stem gallows like t / t_hook, not a bench; ZL writes @196 only inside a bench {c@196;h}. Its round-30 source box (0069-f35r.jpg y 740-815) is the t of 'taiin' on f35r.3 (checked by eye: line 3 'dchaiin.cthey.qotchey.taiin.cthory', two lines below the {c@196;h} of f35r.1 at y about 600-650), so the Lab @196 is an ordinary t traced from the wrong line"
+  },
+  {
+   "a": "@150",
+   "b": "lig_ch",
+   "verdict": "near-duplicate",
+   "why": "@150 is a ch bench with a small extra tick at the right end; RF1b reads the two @150 spots as cl and ch"
+  },
+  {
+   "a": "@148",
+   "b": "lig_cph",
+   "verdict": "near-duplicate",
+   "why": "@148 is a bench gallows with a two-loop top like cph, broken by the crop; RF1b reads one @148 spot as cph"
+  }
+ ],
+ "eye_notes": "Eye check of results35/work/lab_pairs.png (30 closest traced pairs). 'duplicate' = the two Lab glyphs are drawn the same, so the Lab cannot tell them apart; 'variant' = deliberate round-28 gallows variant of the same letter (expected to be close); 'different' = close by the metric but visibly different.",
+ "round30_trace_check": [
+  {
+   "code": "@134",
+   "in_lab": true,
+   "r30_img": "0019-f9r.jpg",
+   "r30_box": [
+    1185,
+    955,
+    1262,
+    1058
+   ],
+   "locus": "f9r.6",
+   "r35_id": "f9r.6#1",
+   "r35_box": [
+    1235,
+    945,
+    1325,
+    1062
+   ],
+   "r35_conf": "medium",
+   "overlap_of_r30_box": 0.35,
+   "verdict": "same spot"
+  },
+  {
+   "code": "@135",
+   "in_lab": true,
+   "r30_img": "0021-f10r.jpg",
+   "r30_box": [
+    448,
+    1375,
+    470,
+    1430
+   ],
+   "locus": "f10r.12",
+   "r35_id": "f10r.12#1",
+   "r35_box": [
+    438,
+    1382,
+    482,
+    1432
+   ],
+   "r35_conf": "medium",
+   "overlap_of_r30_box": 0.87,
+   "verdict": "same spot"
+  },
+  {
+   "code": "@138",
+   "in_lab": true,
+   "r30_img": "0030-f15v.jpg",
+   "r30_box": [
+    868,
+    745,
+    898,
+    805
+   ],
+   "locus": "f15v.2",
+   "r35_id": "f15v.2#1",
+   "r35_box": [
+    863,
+    733,
+    910,
+    797
+   ],
+   "r35_conf": "high",
+   "overlap_of_r30_box": 0.87,
+   "verdict": "same spot"
+  },
+  {
+   "code": "@140",
+   "in_lab": true,
+   "r30_img": "0098-f49v.jpg",
+   "r30_box": [
+    865,
+    925,
+    925,
+    1005
+   ],
+   "locus": "f49v.11",
+   "r35_id": "f49v.11#1",
+   "r35_box": [
+    876,
+    938,
+    914,
+    982
+   ],
+   "r35_conf": "medium",
+   "overlap_of_r30_box": 0.35,
+   "verdict": "same spot"
+  },
+  {
+   "code": "@146",
+   "in_lab": false,
+   "r30_img": "0048-f24v.jpg",
+   "r30_box": [
+    2290,
+    465,
+    2332,
+    535
+   ],
+   "locus": "f24v.1",
+   "r35_id": "f24v.1#1",
+   "r35_box": [
+    2288,
+    436,
+    2348,
+    565
+   ],
+   "r35_conf": "medium",
+   "overlap_of_r30_box": 1.0,
+   "verdict": "same spot"
+  },
+  {
+   "code": "@148",
+   "in_lab": true,
+   "r30_img": "0053-f27r.jpg",
+   "r30_box": [
+    1125,
+    822,
+    1275,
+    912
+   ],
+   "locus": "f27r.5",
+   "r35_id": "f27r.5#1",
+   "r35_box": [
+    1140,
+    850,
+    1268,
+    930
+   ],
+   "r35_conf": "medium",
+   "overlap_of_r30_box": 0.59,
+   "verdict": "same spot"
+  },
+  {
+   "code": "@150",
+   "in_lab": true,
+   "r30_img": "0063-f32r.jpg",
+   "r30_box": [
+    775,
+    1415,
+    825,
+    1455
+   ],
+   "locus": "f32r.12",
+   "r35_id": "f32r.12#1",
+   "r35_box": [
+    772,
+    1418,
+    822,
+    1456
+   ],
+   "r35_conf": "medium",
+   "overlap_of_r30_box": 0.87,
+   "verdict": "same spot"
+  },
+  {
+   "code": "@152",
+   "in_lab": true,
+   "r30_img": "0071-f36r.jpg",
+   "r30_box": [
+    1003,
+    640,
+    1050,
+    690
+   ],
+   "locus": "f36r.3",
+   "r35_id": "f36r.3#1",
+   "r35_box": [
+    1018,
+    640,
+    1090,
+    695
+   ],
+   "r35_conf": "high",
+   "overlap_of_r30_box": 0.68,
+   "verdict": "same spot"
+  },
+  {
+   "code": "@164",
+   "in_lab": true,
+   "r30_img": "0098-f49v.jpg",
+   "r30_box": [
+    800,
+    1790,
+    860,
+    1870
+   ],
+   "locus": "f49v.29",
+   "r35_id": "f49v.29#1",
+   "r35_box": [
+    816,
+    1802,
+    856,
+    1846
+   ],
+   "r35_conf": "medium",
+   "overlap_of_r30_box": 0.37,
+   "verdict": "same spot"
+  },
+  {
+   "code": "@168",
+   "in_lab": false,
+   "r30_img": "0111-f56r.jpg",
+   "r30_box": [
+    662,
+    475,
+    702,
+    545
+   ],
+   "locus": "f56r.1",
+   "r35_id": "f56r.1#2",
+   "r35_box": [
+    688,
+    396,
+    748,
+    550
+   ],
+   "r35_conf": "high",
+   "overlap_of_r30_box": 0.35,
+   "verdict": "same spot"
+  },
+  {
+   "code": "@176",
+   "in_lab": true,
+   "r30_img": "0052-f26v.jpg",
+   "r30_box": [
+    1725,
+    595,
+    1800,
+    690
+   ],
+   "locus": "f26v.3",
+   "r35_id": "f26v.3#1",
+   "r35_box": [
+    1738,
+    596,
+    1835,
+    695
+   ],
+   "r35_conf": "medium",
+   "overlap_of_r30_box": 0.82,
+   "verdict": "same spot"
+  },
+  {
+   "code": "@180",
+   "in_lab": true,
+   "r30_img": "0160-f87v.jpg",
+   "r30_box": [
+    782,
+    385,
+    860,
+    522
+   ],
+   "locus": "f87v.1",
+   "r35_id": "f87v.1#1",
+   "r35_box": [
+    765,
+    385,
+    1085,
+    542
+   ],
+   "r35_conf": "high",
+   "overlap_of_r30_box": 1.0,
+   "verdict": "same spot"
+  },
+  {
+   "code": "@190",
+   "in_lab": false,
+   "r30_img": "0087-f44r.jpg",
+   "r30_box": [
+    940,
+    815,
+    980,
+    880
+   ],
+   "locus": "f44r.6",
+   "r35_id": "f44r.6#1",
+   "r35_box": [
+    952,
+    838,
+    992,
+    900
+   ],
+   "r35_conf": "high",
+   "overlap_of_r30_box": 0.45,
+   "verdict": "same spot"
+  },
+  {
+   "code": "@192",
+   "in_lab": true,
+   "r30_img": "0098-f49v.jpg",
+   "r30_box": [
+    775,
+    2025,
+    830,
+    2100
+   ],
+   "locus": "f49v.35",
+   "r35_id": "f49v.35#1",
+   "r35_box": [
+    781,
+    2049,
+    821,
+    2103
+   ],
+   "r35_conf": "medium",
+   "overlap_of_r30_box": 0.49,
+   "verdict": "same spot"
+  },
+  {
+   "code": "@194",
+   "in_lab": true,
+   "r30_img": "0110-f55v.jpg",
+   "r30_box": [
+    2035,
+    2535,
+    2082,
+    2605
+   ],
+   "locus": "f55v.8",
+   "r35_id": "f55v.8#1",
+   "r35_box": [
+    2028,
+    2526,
+    2102,
+    2612
+   ],
+   "r35_conf": "high",
+   "overlap_of_r30_box": 1.0,
+   "verdict": "same spot"
+  },
+  {
+   "code": "@196",
+   "in_lab": true,
+   "r30_img": "0069-f35r.jpg",
+   "r30_box": [
+    1225,
+    740,
+    1270,
+    815
+   ],
+   "locus": "f35r.1",
+   "r35_id": "f35r.1#2",
+   "r35_box": [
+    878,
+    600,
+    962,
+    652
+   ],
+   "r35_conf": "medium",
+   "overlap_of_r30_box": 0.0,
+   "verdict": "different spot"
+  },
+  {
+   "code": "@243",
+   "in_lab": true,
+   "r30_img": "0039-f20r.jpg",
+   "r30_box": [
+    1930,
+    915,
+    1970,
+    980
+   ],
+   "locus": "f20r.5",
+   "r35_id": "f20r.5#1",
+   "r35_box": [
+    1943,
+    918,
+    1997,
+    992
+   ],
+   "r35_conf": "high",
+   "overlap_of_r30_box": 0.64,
+   "verdict": "same spot"
+  },
+  {
+   "code": "@244",
+   "in_lab": false,
+   "r30_img": "0040-f20v.jpg",
+   "r30_box": [
+    1925,
+    1300,
+    1965,
+    1360
+   ],
+   "locus": "f20v.9",
+   "r35_id": "f20v.9#1",
+   "r35_box": [
+    1918,
+    1278,
+    1972,
+    1348
+   ],
+   "r35_conf": "medium",
+   "overlap_of_r30_box": 0.8,
+   "verdict": "same spot"
+  },
+  {
+   "code": "@245",
+   "in_lab": true,
+   "r30_img": "0084-f42v.jpg",
+   "r30_box": [
+    1860,
+    720,
+    1900,
+    805
+   ],
+   "locus": "f42v.2",
+   "r35_id": "f42v.2#1",
+   "r35_box": [
+    1815,
+    712,
+    1925,
+    808
+   ],
+   "r35_conf": "medium",
+   "overlap_of_r30_box": 1.0,
+   "verdict": "same spot"
+  }
+ ]
+}

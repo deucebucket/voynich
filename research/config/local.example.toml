@@ -1,0 +1,29 @@
+# Copy to config/local.toml (git-ignored) and edit.  Every key is optional; an environment variable
+# VOYNICH_<KEY> (upper case) overrides the file.  Code never hard-codes these values.
+# Read by voyconfig.py (research scripts) and tools/*.
+
+# Checkout that holds the git-ignored inputs.  Default: the main checkout when running in a linked git
+# worktree, otherwise this checkout.
+# main_root = "$HOME/path/to/voynich"
+
+# External data
+# images_dir  = "$HOME/path/to/voynich/library/manuscripts/voynich/source"   # manuscript page images
+# sources_dir = "$HOME/path/to/voynich/ledger/sources"                        # third-party transliterations
+# scratch_dir = "$HOME/path/to/scratch"                                       # disposable intermediates
+# r108_root     = "$HOME/path/to/r108/worktree"                               # rounds 115/116 read a round 108 tree
+# textura_svg_dir = "$HOME/path/to/data45/gothic_textura_fonts/svg"          # rounds ae3..ae6 glyph references
+
+# Workshop (dashboard) agent API
+# workshop_url        = "http://HOST:PORT"
+# workshop_token_file = "$HOME/path/to/workshop-sync.token"
+
+# Cloud storage remotes (rclone)
+# gdrive_remote         = "REMOTE:"
+# gdrive_dossier_remote = "REMOTE:Folder Name"
+
+# Local inference gateways
+# router_url = "http://HOST:PORT"
+# bonsai_url = "http://HOST:PORT/v1/chat/completions"
+
+# Public GitHub repo used when rendering ledger links
+# public_repo_url = "https://github.com/OWNER/REPO"

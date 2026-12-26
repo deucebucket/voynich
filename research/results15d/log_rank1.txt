@@ -1,0 +1,27 @@
+CONTROLS comp-fail 9 same-lang pass True ident [0.390625, 0.625] {'fused': {'n': 54, 'parent_top3_rate': 0.12962962962962962, 'both_parents_nearer_rate': 0.2037037037037037}, 'matrix': {'n': 36, 'parent_top3_rate': 0.5555555555555556, 'both_parents_nearer_rate': 0.7222222222222222}, 'seg': {'n': 32, 'parent_top3_rate': 0.34375, 'both_parents_nearer_rate': 0.84375}, 'word': {'n': 32, 'parent_top3_rate': 0.4375, 'both_parents_nearer_rate': 0.40625}}
+tau 1.209 n under 29 n improvement 39 n under 15b line 10
+0.954 0.79 chinese_classical+quechua_huallaga_ot|fused30           mark_edge parents 1.09 1.58 rank 2
+0.960 0.79 chinese_classical+nahuatl_huasteca_central_ot|fused30   mark_edge parents 1.09 1.18 rank 2
+0.993 0.82 chinese_classical+quechua_huallaga_ot|fused30           none      parents 1.61 1.70 rank 2
+1.027 0.85 chinese_classical+nahuatl_huasteca_central_ot|fused30   none      parents 1.61 1.68 rank 2
+1.032 0.85 chinese_classical+latin_caesar|fused30                  mark_edge parents 1.09 1.69 rank 2
+1.055 0.87 latin_caesar+nahuatl_huasteca_central_ot|fused30        alpha     parents 1.05 1.67 rank 3
+1.070 0.89 latin_caesar+nahuatl_axolotl|fused30                    alpha     parents 1.05 1.58 rank 3
+1.074 0.89 chinese_classical+greek_herodotus|fused30               mark_edge parents 1.09 1.57 rank 3
+1.078 0.89 chinese_classical+latin_caesar|fused30                  none      parents 1.61 1.75 rank 3
+1.083 0.90 latin_caesar+nahuatl_huasteca_central_ot|word70         alpha     parents 1.05 1.67 rank 3
+1.110 0.92 latin_caesar+quechua_wikipedia|fused30                  alpha     parents 1.05 2.08 rank 5
+1.120 0.93 chinese_classical+nahuatl_huasteca_central_ot|word70    mark_edge parents 1.09 1.18 rank 5
+1.121 0.93 chinese_classical+greek_herodotus|fused30               none      parents 1.61 1.70 rank 5
+1.124 0.93 latin_caesar+nahuatl_huasteca_central_ot|word50         alpha     parents 1.05 1.67 rank 5
+1.124 0.93 latin_caesar+nahuatl_axolotl|word70                     alpha     parents 1.05 1.58 rank 5
+1.128 0.93 chinese_classical+quechua_huallaga_ot|fused100          none      parents 1.61 1.70 rank 5
+1.133 0.94 chinese_classical+nahuatl_huasteca_central_ot|seg70     mark_edge parents 1.09 1.18 rank 5
+1.135 0.94 latin_caesar+chinese_classical|word70                   alpha     parents 1.05 1.66 rank 5
+1.144 0.95 chinese_classical+quechua_huallaga_ot|seg70             mark_edge parents 1.09 1.58 rank 5
+1.158 0.96 chinese_classical+quechua_huallaga_ot|fused50           none      parents 1.61 1.70 rank 5
+1.159 0.96 chinese_classical+quechua_huallaga_ot|word70            mark_edge parents 1.09 1.58 rank 6
+1.159 0.96 latin_caesar+quechua_wikipedia|word70                   alpha     parents 1.05 2.08 rank 6
+1.159 0.96 chinese_classical+latin_caesar|seg70                    mark_edge parents 1.09 1.69 rank 6
+1.160 0.96 chinese_classical+quechua_huallaga_ot|word70            none      parents 1.61 1.70 rank 6
+1.167 0.97 latin_caesar+quechua_huallaga_ot|fused30                alpha     parents 1.05 1.94 rank 7

@@ -1,0 +1,33 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "vadugwi-stage1-structure"
+title: "Voynich word types have behaviour-learned role structure like a language (VADUGWI stage 1; faithful round 2)"
+family: "language"
+owner_words: []
+owner_sources: null
+issues: [28, 49, 53]
+predictions:
+  - "On UD treebanks, learned roles agree with gold POS far above a frequency-only baseline"
+  - "Proximity decay (0.90^d form) is fitted per corpus against within-page and within-line shuffles, not the global null"
+  - "Nucleus position, operator side and role sequences differ from shuffles in known languages before Voynich is read"
+simulator: null
+positive_controls:
+  - "Planned: UD treebanks (data11/) with gold POS, blinded word IDs; frequency-only baseline"
+nulls:
+  - "Planned: within-page and within-line shuffles, 30+ seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "Issue #49 'What to do' and acceptance list (structure only, no meanings); #28 requires beating a frequency-only baseline."
+  G2:
+    status: "untested"
+    evidence: "Round 2's old bank evidence is withdrawn: log-frequency alone gives AUC 0.9986 (Latin) and 0.9945 (Italian), at or above the 8-feature score (audit/AUDIT_ROUNDS_1-3.md, Round 2 item 1). The faithful engine has no reported positive control."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #49."
+  G4:
+    status: "untested"
+    evidence: "No test run. Planned in issue #49."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #49."
+verdict: "Not yet tested. Round 2's bank result is withdrawn by the audit (function-word validation matched by frequency alone); the faithful structure engine is still to be built and validated on known languages first. Round 23 (#158) used the V8.6 structural layers on masked Latin, Italian and English: the placement fit works (forward operator z 6 to 12) but frame completeness never beats the shuffle (0 of 336 cells), so that use of the engine is blind (see sentence-frames-vadugwi-roles)."

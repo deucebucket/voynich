@@ -1,0 +1,54 @@
+{
+ "method": "contact sheet of all 41 image-box single-crop v2 glyphs judged by eye (foreign_strokes_audit.png: magenta frame = foreign-stroke case / suspect, orange = same-line neighbour ink in the box); the Hough screen was dropped as unreliable",
+ "n_scanned": 41,
+ "reference_cases": [
+  {
+   "name": "f54r.11 cho@165",
+   "glyph": "@165",
+   "status": "foreign stroke, FIXED",
+   "above": "ZL line 10 `...okol.oky<->ytchor...`: last glyph before the drawing gap, the y of 'oky'",
+   "evidence": {
+    "continuity": "one connected component with the y above at threshold 12 (strict 20: a ~4 px faint gap near y 2695); straight, collinear with the y's right stroke",
+    "geometry": "~75 px, 44 deg from vertical, from the y loop (~1346,2680) to a pen-landing blob (apex ~1308,2727), then a down-right flick (the lower arm of the '<')",
+    "width_darkness": "diagonal 4.6 px / 61; glyph's own strokes 3.8 px / 36-44; line-10 y 5.5 px / 51 (7.4 px / 62 on its loop)",
+    "verdict": "the diagonal and the '<' (both arms) belong to the glyph above; the glyph's own small left curl and base bar are kept"
+   },
+   "action": "erased along the stroke (v2_clipfix.AT165_FOREIGN); v2 svg / font / index regenerated"
+  },
+  {
+   "name": "f4r.11 word 1 `qotchoiin`, the two-legged gallows (EVA t), under f4r.10 `odal`",
+   "glyph": "t (v2 master)",
+   "status": "foreign stroke, no glyph change",
+   "above": "ZL f4r:10 `odal.shor...`: the last glyph of `odal` (the 'e'-like l); Owner's screenshot, page crop 0009-f4r.jpg x 600-640, y 1330-1380",
+   "evidence": {
+    "continuity": "at threshold 20 the 'e' glyph and its tail form one component down to y ~1376 and stop at the gallows' right loop (the gallows is a separate component); joined at 15",
+    "width_darkness": "tail 3.8 px / 28; gallows leg 5.7 px / 28; e loop 4.6 px / 39"
+   },
+   "transcriptions": "every transcription reads that gallows as an ordinary t / bench-less gallows: ZL `qotchoiin`, RF1b `qotchoiin`, FG `4OHTOM`, CD `4OPSOM`, GC/v101 `4ok1om`/`4ok1om` (k = GC's t); none treats it as a variant",
+   "glyph_crops": "v2 `t` is a registered median of the best 50 of 294 crops (exemplar f22v), v2 `k` the same of 291; one crop with an extra stroke cannot enter a median; per-crop ids are not stored, so f4r.11 membership cannot be listed; no v2 glyph uses an f4r.11 crop as its single exemplar (@163 is f4r.2)"
+  }
+ ],
+ "suspects_by_eye": {
+  "note": "own ink reaches into the next / previous line, but the stroke is probably the glyph's own (q-type or tall staff); ambiguous, left unchanged",
+  "glyphs": [
+   "at137",
+   "at145",
+   "at162",
+   "at180"
+  ]
+ },
+ "same_line_neighbour_ink": {
+  "note": "the box holds same-line neighbour letters (already noted in recrop_log for most); not an interline stroke, left unchanged",
+  "glyphs": [
+   "at131",
+   "at161",
+   "at162",
+   "at176",
+   "at200"
+  ]
+ },
+ "clear_foreign_fixed": [
+  "at165"
+ ],
+ "clear_foreign_not_found_elsewhere": true
+}

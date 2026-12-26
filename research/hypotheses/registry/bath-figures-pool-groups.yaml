@@ -1,0 +1,35 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "bath-figures-pool-groups"
+title: "Bath figures are separate groups of women, one entry per pool or tub, not stages of one flow"
+family: "content-structure"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #125"
+  - "scripts69/REPORT69_BATH_GROUPS.md"
+issues: [125, 36, 173]
+predictions:
+  - "Attributes of the figures cluster by pool group beyond what pipe hops plus page height explain"
+  - "Text beside different groups is more distinct than text beside one group"
+simulator: null
+positive_controls:
+  - "Round 69: planted group effects on the text side detected only 62% (T1), 3.5% (L1) and 0% (M1); blind group reader ARI 0.90 against a 0.6 gate"
+nulls:
+  - "Round 69: permutation of the right unit (pool groups); exploratory F test miscalibrated on flow data (11.5-41% false positives)"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts69/PREREG69_BATH_GROUPS.md (PR #286), merged before any round-69 number."
+  G2:
+    status: "partial"
+    evidence: "Group reader ARI 0.90 passes. Picture side: nulls permute the right unit. Text side (T1, L1, M1) uninformative: positive controls 62% / 3.5% / 0%. Review 2: sound with caveats; headline mildly overstated."
+  G3:
+    status: "untested"
+    evidence: "No confusion matrix against other readings of the pools."
+  G4:
+    status: "partial"
+    evidence: "Round 69 (scripts69/REPORT69_BATH_GROUPS.md): water colour (C5-C7 Holm <= 0.003) and posture (C9 Holm 0.0045) cluster by pool; headwear p 0.60, items 0.12, size 0.14, held 0.028 (Holm 0.31) do not. Review 2: water colour and box shape (posture) are both partly set by the enclosure (shared windows, box aspect); the attributes named by the owner do not cluster; the exploratory F test stays out of the reading. Text side untested."
+  G5:
+    status: "untested"
+    evidence: "One labelled set of 232 figures; the enclosure confound is unresolved."
+verdict: "Water colour and box shape cluster by pool, both partly set by the enclosure; the attributes the owner named (headwear, items, size, held) do not cluster; the text side is untested (positive controls failed). Pools are drawing units, not shown to be written entries. Report ARI 0.86 without singleton pages (review 2). Not certified."

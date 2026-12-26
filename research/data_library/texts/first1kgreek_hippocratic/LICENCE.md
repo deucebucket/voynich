@@ -1,0 +1,7 @@
+# Licence for First1KGreek: Hippocratic corpus (Littre ed.) and pseudo-Galen
+
+Stated licence: CC BY-SA 4.0 (Open Greek and Latin; see repo README/LICENSE)
+
+Source: https://github.com/OpenGreekAndLatin/First1KGreek
+
+First1KGreek TEI texts are distributed under CC BY-SA 4.0 by the Open Greek and Latin project; confirm in the upstream repository README before redistribution.

@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-11-24 08:36:47",
+  "PC_NUM_SLOT": {
+    "n_seeds": 20,
+    "null_mean": 0.09127,
+    "null_p99": 0.11219,
+    "mean_recall": 1.0,
+    "power_p01_and_recall": 1.0,
+    "pass": true
+  },
+  "NC_NUM_SHUF": {
+    "n_seeds": 30,
+    "fpr_p05": 0.1,
+    "pass": true
+  },
+  "PC_ZOD_NUM": {
+    "roman_wheels": {
+      "adj_edit": 0.3922,
+      "p_adj": 0.002,
+      "lag10_suf": 0.8,
+      "p_l10": 0.002
+    },
+    "positional_base10_wheels": {
+      "adj_edit": 0.3533,
+      "p_adj": 0.002,
+      "lag10_suf": 1.0,
+      "p_l10": 0.002
+    },
+    "pass": true
+  },
+  "NC_ZOD_SHUF": {
+    "n_seeds": 50,
+    "fpr_adj_edit": 0.04,
+    "fpr_lag10": 0.0,
+    "pass": true
+  },
+  "PC_QUIRE_SEQ": {
+    "n_seeds": 20,
+    "power_seq_mi_p01": 1.0,
+    "power_ledger_vocab_p01": 1.0,
+    "pass": true
+  },
+  "all_controls_pass": true,
+  "elapsed_sec": 28.1
+}

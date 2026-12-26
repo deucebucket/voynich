@@ -1,0 +1,36 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "weekday-moon-markers"
+title: "Weekday (period 7) or moon-phase markers: the c-type crescent runs or one word class cycle with the week or the moon"
+family: "concept-notation"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #170, #188"
+  - "scripts34/REPORT34_TIME_AND_VALUE.md (P5, P6; exploratory)"
+issues: [170, 188]
+predictions:
+  - "Crescent fraction and mean e-run length per line or paragraph show periodicity at periods 6-40 (moon near 29.5)"
+  - "One word class peaks at period 7 (weekday marker), strict or with skipped days"
+simulator: null
+positive_controls:
+  - "Planted moon piece found at period 29; planted week found (peak7 z +62); planted gapped weeks found (P6b)"
+nulls:
+  - "3-line block shuffle (P5); peak7 against shuffle (P6); Timm passes lag-7 agreement through drift, so exclusivity and transition parts are uninformative"
+gates:
+  G1:
+    status: "unstated"
+    evidence: "Added on the project owner's request after the round 34 preregistration; labelled exploratory in the report, no pass or fail fixed in advance."
+  G2:
+    status: "detectable"
+    evidence: "scripts34/REPORT34_TIME_AND_VALUE.md: planted moon and week are recovered."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "partial"
+    evidence: "scripts34/REPORT34_TIME_AND_VALUE.md P5: no periodicity at periods 6-40 under the 3-line block null. P6: no period-7 peak (z -1.9). P6b (gapped order, PR #205): exploratory. Exploratory runs only; many tests run. Round 138 (scripts138/REPORT138_NUMERALS_AND_SEQUENCES.md) Arm 3: zodiac 30-figure ring labels as incrementing day numbers 1..30 FALSIFIED (controls pass). Round 141 (scripts141/REPORT141_ZODIAC_WHEELS.md): recurring zodiac labels are not degree-locked (R 0.5908 vs 0.5602 +- 0.0574, p 0.300)."
+  G5:
+    status: "untested"
+    evidence: "Not run."
+verdict: "Exploratory runs find no moon-phase periodicity at periods 6-40 and no period-7 weekday structure in the series tested (the planted versions are found). Not a preregistered verdict. Stars pages have longer e-runs (1.43 against 1.28), confounded with section and scribe. Markers on another cycle, or not periodic in text order, are not tested. Round 39 (scripts39/REPORT39_WHEELS.md; review #298 grade sound with caveats): wheel counts and quadrant alignment are nulls, reported as nulls; verdict 5 ('each repeat covers a quarter and is centred on a figure', p 0.09) has one free parameter and is post hoc, 'not shown'. Family test quoted as p 0.014 to 0.036 depending on whether a hand-picked rosette is counted. No change to this contender's status."

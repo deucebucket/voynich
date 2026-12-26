@@ -1,0 +1,29 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "gibbs-2017-abbreviated-latin"
+title: "Gibbs 2017: idiosyncratically abbreviated Latin medical text (his proposal, TLS)"
+family: "shorthand-abbreviation"
+owner_words: null
+owner_sources: null
+issues: []
+predictions:
+  - "Each Voynich word abbreviates a Latin word"
+simulator: null
+positive_controls:
+nulls:
+gates:
+  G1:
+    status: "stated"
+    evidence: "Times Literary Supplement, 5 September 2017 (not retrieved; page refused automated fetch). Secondary: Wikipedia, 'claimed to have decoded the manuscript as idiosyncratically abbreviated Latin'."
+  G2:
+    status: "untested"
+    evidence: "Not run."
+  G3:
+    status: "untested"
+    evidence: "Not run."
+  G4:
+    status: "untested"
+    evidence: "No mapping published to test. Class evidence: latin-scribal-abbreviation (round 74: 0 of 12 abbreviation simulators reach Voynich's boundary F1, best 0.78; fails C1, C2, C4, C5, C7 as summarised on the scoreboard). Round 152 (scripts152/REPORT152_PROPOSAL_I_MEDIEVAL_SHORTHAND.md) tested real abbreviated 14th-15th century Latin (including medical treatises) as a direct Voynich model: 0 of 4 corpora pass, h2 rises to 4.00-4.48 vs 2.614. Class evidence only; still no published sign table to test."
+  G5:
+    status: "untested"
+    evidence: "Not run."
+verdict: "Not testable as published (no sign table). The abbreviation-of-running-Latin class fails several certified constraints (see latin-scribal-abbreviation). Shown as his proposal. Round 152 (scripts152/REPORT152_PROPOSAL_I_MEDIEVAL_SHORTHAND.md): authentic abbreviated medieval Latin, medical treatises included, is falsified as a direct model of the Voynich statistics (class evidence; his specific mapping is still untestable)."

@@ -1,0 +1,37 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "sentence-frames-vadugwi-roles"
+title: "Units given VADUGWI structural roles form sentence frames that hold across the book"
+family: "language"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #158"
+  - "scripts23/REPORT23_SENTENCE_FRAMES.md"
+issues: [158, 49]
+predictions:
+  - "Held-out predictive fit of role placement beats the within-line shuffle"
+  - "Frame completeness (an ENTITY-like and an ACTION-like unit matching a role-sequence structure) beats the shuffle"
+  - "Role assignments are stable between halves of the text (ARI z >= 3)"
+simulator: null
+positive_controls:
+  - "Masked Latin PROIEL, Italian ISDT and English EWT at the Voynich size, 30 seeds, 56 variants x 2 splits (27,360 runs)"
+nulls:
+  - "Units shuffled inside each sentence and re-fitted, 30 seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts23/PREREG23_SENTENCE_FRAMES.md and METHOD23.md, committed before any control was run."
+  G2:
+    status: "detectable"
+    evidence: "scripts23/REPORT23_SENTENCE_FRAMES.md: no variant passed on the known languages (0 of 112 cells). Placement fit beats the within-line shuffle (225 of 336 cells; forward operator on whole words z 6 to 12 in all three languages), but frame completeness never does (0 of 336, largest z 2.9) and stability reaches z >= 3 in only 23 of 336. Round 145 (scripts145/REPORT145_SENTENCE_FRAMES_23B.md, #158; repairs Round 23): Ward spectral clustering on directional PPMI-SVD vectors (K = 7) with order-sensitive frame completeness certifies 6 of 6 Voynich-applicable cells on masked UD Latin, Italian and English (OFC 0.69-0.99, z +22 to +108), against 0 of 112 in Round 23."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "partial"
+    evidence: "Voynich was not run (stop rule). Round 145 (scripts145/REPORT145_SENTENCE_FRAMES_23B.md): word-level frames (U1+S1, U1+S2) WEAK_LOCAL_LINE_ORDER_BELOW_PROSE: Voynich beats its own within-line shuffle (OFC 0.659, z +26.0, dH 0.0396 bits) but dH is 3.4-3.8x below Italian and English, cross-half role ARI 0.032, and Currier A to B transfer fails. Symbol-in-word roles (U2+S3) beat all 3 natural languages 2-3.3x (dH 0.74-0.84, OFC 0.93-0.96) and stop at word boundaries."
+  G5:
+    status: "untested"
+    evidence: "Not run."
+verdict: "Superseded by round 145 (appended below). Earlier text: blind: the method failed on masked Latin, Italian and English for every variant, so no Voynich number was computed. The placement part of the idea works on real language; the frame-completeness part never beats the shuffle, and roles are not stable. Nothing is claimed about Voynich in either direction. The full compatibility matrix of variants is in results23/compat_matrix.json. Round 145 (scripts145/REPORT145_SENTENCE_FRAMES_23B.md): the instrument is now certified. Word-level sentence frames are weak and below prose; symbol-in-word role order is strong and holds across sections, Currier A to B and hands. Structural statements only; no roles are read as meanings."

@@ -1,0 +1,1443 @@
+{
+ "n_family": 18,
+ "rows": [
+  {
+   "case": "N1",
+   "target": "tin_ore",
+   "query": "qo unit",
+   "set": "U",
+   "exploratory": false,
+   "available": true,
+   "target_keys": [
+    "U:u1F729"
+   ],
+   "clean_free": {
+    "d_obs": 0.8265,
+    "null_mean": 0.8789,
+    "null_sd": 0.1543,
+    "ratio": 0.94,
+    "p": 0.31434282858570717,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     32
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.1746,
+    "p_holm": 1.0
+   },
+   "clean_upright": {
+    "d_obs": 1.1505,
+    "null_mean": 1.0264,
+    "null_sd": 0.1527,
+    "ratio": 1.121,
+    "p": 0.8478802992518704,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     62
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.4816
+   },
+   "fast_free": {
+    "d_obs": 0.7988,
+    "null_mean": 0.8355,
+    "null_sd": 0.1529,
+    "ratio": 0.956,
+    "p": 0.4164588528678304,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     33
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.2193
+   },
+   "best_transform": "mirrored, then rotated 145 deg ccw",
+   "best_form": "U:u1F729",
+   "closer_than_null": false
+  },
+  {
+   "case": "N1",
+   "target": "tin_ore",
+   "query": "qo unit",
+   "set": "Dpre",
+   "exploratory": false,
+   "available": true,
+   "target_keys": [
+    "Dpre:m1_tin_ore"
+   ],
+   "clean_free": {
+    "d_obs": 0.8305,
+    "null_mean": 0.8219,
+    "null_sd": 0.1314,
+    "ratio": 1.011,
+    "p": 0.4207896051974013,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     25
+    ],
+    "set_size": 85,
+    "null_letters_closer_frac": 0.1842,
+    "p_holm": 1.0
+   },
+   "clean_upright": {
+    "d_obs": 1.0807,
+    "null_mean": 1.0357,
+    "null_sd": 0.1304,
+    "ratio": 1.043,
+    "p": 0.5910224438902744,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     37
+    ],
+    "set_size": 85,
+    "null_letters_closer_frac": 0.3482
+   },
+   "fast_free": {
+    "d_obs": 0.6064,
+    "null_mean": 0.7205,
+    "null_sd": 0.1469,
+    "ratio": 0.842,
+    "p": 0.18952618453865336,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     11
+    ],
+    "set_size": 85,
+    "null_letters_closer_frac": 0.036
+   },
+   "best_transform": "mirrored, then rotated 115 deg ccw",
+   "best_form": "Dpre:m1_tin_ore",
+   "closer_than_null": false
+  },
+  {
+   "case": "N1",
+   "target": "tin_ore",
+   "query": "qo unit",
+   "set": "Dlater",
+   "exploratory": false,
+   "available": false
+  },
+  {
+   "case": "N2",
+   "target": "tin",
+   "query": "q",
+   "set": "U",
+   "exploratory": false,
+   "available": true,
+   "target_keys": [
+    "U:u2643"
+   ],
+   "clean_free": {
+    "d_obs": 0.591,
+    "null_mean": 0.8331,
+    "null_sd": 0.2279,
+    "ratio": 0.709,
+    "p": 0.14942528735632185,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     27
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.336,
+    "p_holm": 1.0
+   },
+   "clean_upright": {
+    "d_obs": 0.8066,
+    "null_mean": 1.0777,
+    "null_sd": 0.2335,
+    "ratio": 0.748,
+    "p": 0.11221945137157108,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     27
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.3728
+   },
+   "fast_free": {
+    "d_obs": 0.6615,
+    "null_mean": 0.7283,
+    "null_sd": 0.1763,
+    "ratio": 0.908,
+    "p": 0.3790523690773067,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     51
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.593
+   },
+   "best_transform": "rotated 25 deg ccw",
+   "best_form": "U:u2643",
+   "closer_than_null": false
+  },
+  {
+   "case": "N2",
+   "target": "tin",
+   "query": "q",
+   "set": "Dpre",
+   "exploratory": false,
+   "available": true,
+   "target_keys": [
+    "Dpre:m1_hermes_tin",
+    "Dpre:m1_tin"
+   ],
+   "clean_free": {
+    "d_obs": 0.3685,
+    "null_mean": 0.3926,
+    "null_sd": 0.1632,
+    "ratio": 0.939,
+    "p": 0.5882058970514743,
+    "k": 2,
+    "n_queries": 1,
+    "rank_in_set": [
+     8
+    ],
+    "set_size": 85,
+    "null_letters_closer_frac": 0.0482,
+    "p_holm": 1.0
+   },
+   "clean_upright": {
+    "d_obs": 0.433,
+    "null_mean": 0.4819,
+    "null_sd": 0.2042,
+    "ratio": 0.899,
+    "p": 0.5685785536159601,
+    "k": 2,
+    "n_queries": 1,
+    "rank_in_set": [
+     3
+    ],
+    "set_size": 85,
+    "null_letters_closer_frac": 0.036
+   },
+   "fast_free": {
+    "d_obs": 0.4353,
+    "null_mean": 0.3917,
+    "null_sd": 0.1559,
+    "ratio": 1.111,
+    "p": 0.7306733167082294,
+    "k": 2,
+    "n_queries": 1,
+    "rank_in_set": [
+     18
+    ],
+    "set_size": 85,
+    "null_letters_closer_frac": 0.1316
+   },
+   "best_transform": "rotated 335 deg ccw",
+   "best_form": "Dpre:m1_tin",
+   "closer_than_null": false
+  },
+  {
+   "case": "N2",
+   "target": "tin",
+   "query": "q",
+   "set": "Dlater",
+   "exploratory": false,
+   "available": false
+  },
+  {
+   "case": "N2b",
+   "target": "jupiter_sign",
+   "query": "q",
+   "set": "U",
+   "exploratory": false,
+   "available": false
+  },
+  {
+   "case": "N2b",
+   "target": "jupiter_sign",
+   "query": "q",
+   "set": "Dpre",
+   "exploratory": false,
+   "available": true,
+   "target_keys": [
+    "Dpre:m1_jupiter"
+   ],
+   "clean_free": {
+    "d_obs": 1.1482,
+    "null_mean": 0.6293,
+    "null_sd": 0.2232,
+    "ratio": 1.825,
+    "p": 0.9690154922538731,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     79
+    ],
+    "set_size": 85,
+    "null_letters_closer_frac": 0.907,
+    "p_holm": 1.0
+   },
+   "clean_upright": {
+    "d_obs": 1.5908,
+    "null_mean": 0.9181,
+    "null_sd": 0.2566,
+    "ratio": 1.733,
+    "p": 0.970074812967581,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     81
+    ],
+    "set_size": 85,
+    "null_letters_closer_frac": 0.9342
+   },
+   "fast_free": {
+    "d_obs": 0.8705,
+    "null_mean": 0.6028,
+    "null_sd": 0.1681,
+    "ratio": 1.444,
+    "p": 0.9376558603491272,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     72
+    ],
+    "set_size": 85,
+    "null_letters_closer_frac": 0.8456
+   },
+   "best_transform": "mirrored, then rotated 115 deg ccw",
+   "best_form": "Dpre:m1_jupiter",
+   "closer_than_null": false
+  },
+  {
+   "case": "N2b",
+   "target": "jupiter_sign",
+   "query": "q",
+   "set": "Dlater",
+   "exploratory": false,
+   "available": true,
+   "target_keys": [
+    "Dlater:p5_jupiter_electrum"
+   ],
+   "clean_free": {
+    "d_obs": 1.0157,
+    "null_mean": 1.0762,
+    "null_sd": 0.5987,
+    "ratio": 0.944,
+    "p": 0.6446776611694153,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     17
+    ],
+    "set_size": 22,
+    "null_letters_closer_frac": 0.8561,
+    "p_holm": 1.0
+   },
+   "clean_upright": {
+    "d_obs": 1.4909,
+    "null_mean": 1.4141,
+    "null_sd": 0.5759,
+    "ratio": 1.054,
+    "p": 0.7456359102244389,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     17
+    ],
+    "set_size": 22,
+    "null_letters_closer_frac": 0.9175
+   },
+   "fast_free": {
+    "d_obs": 0.4962,
+    "null_mean": 0.8618,
+    "null_sd": 0.3295,
+    "ratio": 0.576,
+    "p": 0.059850374064837904,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     3
+    ],
+    "set_size": 22,
+    "null_letters_closer_frac": 0.2412
+   },
+   "best_transform": "rotated 55 deg ccw",
+   "best_form": "Dlater:p5_jupiter_electrum",
+   "closer_than_null": false
+  },
+  {
+   "case": "N3",
+   "target": "distill",
+   "query": "f57v ring-3 v (8 crops)",
+   "set": "U",
+   "exploratory": false,
+   "available": true,
+   "target_keys": [
+    "U:u1F760"
+   ],
+   "clean_free": {
+    "d_obs": 0.8501,
+    "null_mean": 0.8977,
+    "null_sd": 0.0966,
+    "ratio": 0.947,
+    "p": 0.2543728135932034,
+    "k": 1,
+    "n_queries": 8,
+    "rank_in_set": [
+     6,
+     12,
+     14,
+     3,
+     6,
+     1,
+     14,
+     4
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.1249,
+    "p_holm": 1.0
+   },
+   "clean_upright": {
+    "d_obs": 1.1885,
+    "null_mean": 1.1006,
+    "null_sd": 0.1076,
+    "ratio": 1.08,
+    "p": 0.8778054862842892,
+    "k": 1,
+    "n_queries": 8,
+    "rank_in_set": [
+     20,
+     63,
+     7,
+     41,
+     1,
+     25,
+     5,
+     28
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.3204
+   },
+   "fast_free": {
+    "d_obs": 0.7273,
+    "null_mean": 0.7667,
+    "null_sd": 0.1254,
+    "ratio": 0.949,
+    "p": 0.428927680798005,
+    "k": 1,
+    "n_queries": 8,
+    "rank_in_set": [
+     6,
+     2,
+     9,
+     5,
+     2,
+     3,
+     8,
+     2
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.1217
+   },
+   "best_transform": "mirrored, then rotated 285 deg ccw",
+   "best_form": "U:u1F760",
+   "closer_than_null": false
+  },
+  {
+   "case": "N3",
+   "target": "distill",
+   "query": "f57v ring-3 v (8 crops)",
+   "set": "Dpre",
+   "exploratory": false,
+   "available": false
+  },
+  {
+   "case": "N3",
+   "target": "distill",
+   "query": "f57v ring-3 v (8 crops)",
+   "set": "Dlater",
+   "exploratory": false,
+   "available": false
+  },
+  {
+   "case": "N4",
+   "target": "distill",
+   "query": "f1r red V (2)",
+   "set": "U",
+   "exploratory": false,
+   "available": true,
+   "target_keys": [
+    "U:u1F760"
+   ],
+   "clean_free": {
+    "d_obs": 0.7916,
+    "null_mean": 0.7234,
+    "null_sd": 0.1565,
+    "ratio": 1.094,
+    "p": 0.7156421789105447,
+    "k": 1,
+    "n_queries": 2,
+    "rank_in_set": [
+     30,
+     71
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.5386,
+    "p_holm": 1.0
+   },
+   "clean_upright": {
+    "d_obs": 0.8327,
+    "null_mean": 1.0679,
+    "null_sd": 0.1611,
+    "ratio": 0.78,
+    "p": 0.04987531172069826,
+    "k": 1,
+    "n_queries": 2,
+    "rank_in_set": [
+     9,
+     36
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.2298
+   },
+   "fast_free": {
+    "d_obs": 0.5969,
+    "null_mean": 0.6243,
+    "null_sd": 0.2451,
+    "ratio": 0.956,
+    "p": 0.5885286783042394,
+    "k": 1,
+    "n_queries": 2,
+    "rank_in_set": [
+     49,
+     18
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.3987
+   },
+   "best_transform": "mirrored, then rotated 175 deg ccw",
+   "best_form": "U:u1F760",
+   "closer_than_null": false
+  },
+  {
+   "case": "N4",
+   "target": "distill",
+   "query": "f1r red V (2)",
+   "set": "Dpre",
+   "exploratory": false,
+   "available": false
+  },
+  {
+   "case": "N4",
+   "target": "distill",
+   "query": "f1r red V (2)",
+   "set": "Dlater",
+   "exploratory": false,
+   "available": false
+  },
+  {
+   "case": "N5",
+   "target": "sublimate",
+   "query": "cth",
+   "set": "U",
+   "exploratory": false,
+   "available": true,
+   "target_keys": [
+    "U:u1F75E"
+   ],
+   "clean_free": {
+    "d_obs": 1.3049,
+    "null_mean": 0.9829,
+    "null_sd": 0.2463,
+    "ratio": 1.328,
+    "p": 0.9345327336331835,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     107
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.85,
+    "p_holm": 1.0
+   },
+   "clean_upright": {
+    "d_obs": 1.4693,
+    "null_mean": 1.2403,
+    "null_sd": 0.2437,
+    "ratio": 1.185,
+    "p": 0.8753117206982544,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     104
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.7789
+   },
+   "fast_free": {
+    "d_obs": 1.0199,
+    "null_mean": 0.8911,
+    "null_sd": 0.2141,
+    "ratio": 1.145,
+    "p": 0.7980049875311721,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     94
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.7053
+   },
+   "best_transform": "mirrored, then rotated 45 deg ccw",
+   "best_form": "U:u1F75E",
+   "closer_than_null": false
+  },
+  {
+   "case": "N5",
+   "target": "sublimate",
+   "query": "cth",
+   "set": "Dpre",
+   "exploratory": false,
+   "available": true,
+   "target_keys": [
+    "Dpre:m3_sublimed_vapours"
+   ],
+   "clean_free": {
+    "d_obs": 0.9643,
+    "null_mean": 0.7442,
+    "null_sd": 0.2101,
+    "ratio": 1.296,
+    "p": 0.8715642178910544,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     49
+    ],
+    "set_size": 85,
+    "null_letters_closer_frac": 0.4974,
+    "p_holm": 1.0
+   },
+   "clean_upright": {
+    "d_obs": 1.0657,
+    "null_mean": 0.9455,
+    "null_sd": 0.2311,
+    "ratio": 1.127,
+    "p": 0.7581047381546134,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     36
+    ],
+    "set_size": 85,
+    "null_letters_closer_frac": 0.3658
+   },
+   "fast_free": {
+    "d_obs": 1.088,
+    "null_mean": 0.7111,
+    "null_sd": 0.1849,
+    "ratio": 1.53,
+    "p": 0.9675810473815462,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     60
+    ],
+    "set_size": 85,
+    "null_letters_closer_frac": 0.7816
+   },
+   "best_transform": "mirrored, then rotated 210 deg ccw",
+   "best_form": "Dpre:m3_sublimed_vapours",
+   "closer_than_null": false
+  },
+  {
+   "case": "N5",
+   "target": "sublimate",
+   "query": "cth",
+   "set": "Dlater",
+   "exploratory": false,
+   "available": true,
+   "target_keys": [
+    "Dlater:p6_sublimed"
+   ],
+   "clean_free": {
+    "d_obs": 1.2996,
+    "null_mean": 1.044,
+    "null_sd": 0.2353,
+    "ratio": 1.245,
+    "p": 0.8510744627686156,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     17
+    ],
+    "set_size": 22,
+    "null_letters_closer_frac": 0.8447,
+    "p_holm": 1.0
+   },
+   "clean_upright": {
+    "d_obs": 1.4638,
+    "null_mean": 1.3047,
+    "null_sd": 0.2601,
+    "ratio": 1.122,
+    "p": 0.770573566084788,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     16
+    ],
+    "set_size": 22,
+    "null_letters_closer_frac": 0.7711
+   },
+   "fast_free": {
+    "d_obs": 1.1788,
+    "null_mean": 0.9736,
+    "null_sd": 0.2149,
+    "ratio": 1.211,
+    "p": 0.800498753117207,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     19
+    ],
+    "set_size": 22,
+    "null_letters_closer_frac": 0.8447
+   },
+   "best_transform": "mirrored, then rotated 60 deg ccw",
+   "best_form": "Dlater:p6_sublimed",
+   "closer_than_null": false
+  },
+  {
+   "case": "N6",
+   "target": "sublimate",
+   "query": "ckh",
+   "set": "U",
+   "exploratory": false,
+   "available": true,
+   "target_keys": [
+    "U:u1F75E"
+   ],
+   "clean_free": {
+    "d_obs": 0.7959,
+    "null_mean": 0.7598,
+    "null_sd": 0.2059,
+    "ratio": 1.047,
+    "p": 0.6591704147926037,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     71
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.5167,
+    "p_holm": 1.0
+   },
+   "clean_upright": {
+    "d_obs": 0.899,
+    "null_mean": 1.0038,
+    "null_sd": 0.2109,
+    "ratio": 0.896,
+    "p": 0.286783042394015,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     46
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.2789
+   },
+   "fast_free": {
+    "d_obs": 0.6049,
+    "null_mean": 0.8254,
+    "null_sd": 0.2038,
+    "ratio": 0.733,
+    "p": 0.04987531172069826,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     25
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.0886
+   },
+   "best_transform": "mirrored, then rotated 45 deg ccw",
+   "best_form": "U:u1F75E",
+   "closer_than_null": false
+  },
+  {
+   "case": "N6",
+   "target": "sublimate",
+   "query": "ckh",
+   "set": "Dpre",
+   "exploratory": false,
+   "available": true,
+   "target_keys": [
+    "Dpre:m3_sublimed_vapours"
+   ],
+   "clean_free": {
+    "d_obs": 0.83,
+    "null_mean": 0.6408,
+    "null_sd": 0.171,
+    "ratio": 1.295,
+    "p": 0.8650674662668666,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     47
+    ],
+    "set_size": 85,
+    "null_letters_closer_frac": 0.5711,
+    "p_holm": 1.0
+   },
+   "clean_upright": {
+    "d_obs": 0.8612,
+    "null_mean": 0.8678,
+    "null_sd": 0.2071,
+    "ratio": 0.992,
+    "p": 0.46633416458852867,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     17
+    ],
+    "set_size": 85,
+    "null_letters_closer_frac": 0.2219
+   },
+   "fast_free": {
+    "d_obs": 0.7103,
+    "null_mean": 0.714,
+    "null_sd": 0.179,
+    "ratio": 0.995,
+    "p": 0.5561097256857855,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     19
+    ],
+    "set_size": 85,
+    "null_letters_closer_frac": 0.2526
+   },
+   "best_transform": "mirrored, then rotated 210 deg ccw",
+   "best_form": "Dpre:m3_sublimed_vapours",
+   "closer_than_null": false
+  },
+  {
+   "case": "N6",
+   "target": "sublimate",
+   "query": "ckh",
+   "set": "Dlater",
+   "exploratory": false,
+   "available": true,
+   "target_keys": [
+    "Dlater:p6_sublimed"
+   ],
+   "clean_free": {
+    "d_obs": 1.2977,
+    "null_mean": 0.8643,
+    "null_sd": 0.191,
+    "ratio": 1.501,
+    "p": 0.9700149925037481,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     18
+    ],
+    "set_size": 22,
+    "null_letters_closer_frac": 0.9193,
+    "p_holm": 1.0
+   },
+   "clean_upright": {
+    "d_obs": 1.4732,
+    "null_mean": 1.2273,
+    "null_sd": 0.2162,
+    "ratio": 1.2,
+    "p": 0.8902743142144638,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     18
+    ],
+    "set_size": 22,
+    "null_letters_closer_frac": 0.8605
+   },
+   "fast_free": {
+    "d_obs": 1.1681,
+    "null_mean": 0.8672,
+    "null_sd": 0.1621,
+    "ratio": 1.347,
+    "p": 0.9675810473815462,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     17
+    ],
+    "set_size": 22,
+    "null_letters_closer_frac": 0.8789
+   },
+   "best_transform": "rotated 140 deg ccw",
+   "best_form": "Dlater:p6_sublimed",
+   "closer_than_null": false
+  },
+  {
+   "case": "N7",
+   "target": "precipitate",
+   "query": "cth",
+   "set": "U",
+   "exploratory": false,
+   "available": true,
+   "target_keys": [
+    "U:u1F75F"
+   ],
+   "clean_free": {
+    "d_obs": 1.2562,
+    "null_mean": 0.9921,
+    "null_sd": 0.2387,
+    "ratio": 1.266,
+    "p": 0.9290354822588706,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     105
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.8254,
+    "p_holm": 1.0
+   },
+   "clean_upright": {
+    "d_obs": 1.4391,
+    "null_mean": 1.2139,
+    "null_sd": 0.2363,
+    "ratio": 1.186,
+    "p": 0.8453865336658354,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     103
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.7456
+   },
+   "fast_free": {
+    "d_obs": 1.0725,
+    "null_mean": 0.8911,
+    "null_sd": 0.1838,
+    "ratio": 1.204,
+    "p": 0.8403990024937655,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     99
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.7623
+   },
+   "best_transform": "rotated 315 deg ccw",
+   "best_form": "U:u1F75F",
+   "closer_than_null": false
+  },
+  {
+   "case": "N7",
+   "target": "precipitate",
+   "query": "cth",
+   "set": "Dpre",
+   "exploratory": false,
+   "available": false
+  },
+  {
+   "case": "N7",
+   "target": "precipitate",
+   "query": "cth",
+   "set": "Dlater",
+   "exploratory": false,
+   "available": false
+  },
+  {
+   "case": "N8",
+   "target": "precipitate",
+   "query": "ckh",
+   "set": "U",
+   "exploratory": false,
+   "available": true,
+   "target_keys": [
+    "U:u1F75F"
+   ],
+   "clean_free": {
+    "d_obs": 0.7343,
+    "null_mean": 0.7554,
+    "null_sd": 0.2119,
+    "ratio": 0.972,
+    "p": 0.5487256371814093,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     58
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.414,
+    "p_holm": 1.0
+   },
+   "clean_upright": {
+    "d_obs": 0.8822,
+    "null_mean": 1.0062,
+    "null_sd": 0.2059,
+    "ratio": 0.877,
+    "p": 0.2942643391521197,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     43
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.2614
+   },
+   "fast_free": {
+    "d_obs": 0.6151,
+    "null_mean": 0.8287,
+    "null_sd": 0.1898,
+    "ratio": 0.742,
+    "p": 0.06982543640897755,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     28
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.1044
+   },
+   "best_transform": "mirrored, then rotated 50 deg ccw",
+   "best_form": "U:u1F75F",
+   "closer_than_null": false
+  },
+  {
+   "case": "N8",
+   "target": "precipitate",
+   "query": "ckh",
+   "set": "Dpre",
+   "exploratory": false,
+   "available": false
+  },
+  {
+   "case": "N8",
+   "target": "precipitate",
+   "query": "ckh",
+   "set": "Dlater",
+   "exploratory": false,
+   "available": false
+  },
+  {
+   "case": "N9",
+   "target": "dissolve",
+   "query": "hooked f (f_hook)",
+   "set": "U",
+   "exploratory": false,
+   "available": true,
+   "target_keys": [
+    "U:u1F761",
+    "U:u1F762"
+   ],
+   "clean_free": {
+    "d_obs": 0.6741,
+    "null_mean": 0.7029,
+    "null_sd": 0.115,
+    "ratio": 0.959,
+    "p": 0.41179410294852575,
+    "k": 2,
+    "n_queries": 1,
+    "rank_in_set": [
+     42
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.3307,
+    "p_holm": 1.0
+   },
+   "clean_upright": {
+    "d_obs": 0.6741,
+    "null_mean": 0.799,
+    "null_sd": 0.101,
+    "ratio": 0.844,
+    "p": 0.06982543640897755,
+    "k": 2,
+    "n_queries": 1,
+    "rank_in_set": [
+     25
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.1465
+   },
+   "fast_free": {
+    "d_obs": 0.6678,
+    "null_mean": 0.6359,
+    "null_sd": 0.1052,
+    "ratio": 1.05,
+    "p": 0.628428927680798,
+    "k": 2,
+    "n_queries": 1,
+    "rank_in_set": [
+     63
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.5175
+   },
+   "best_transform": "rotated 0 deg ccw",
+   "best_form": "U:u1F761",
+   "closer_than_null": false
+  },
+  {
+   "case": "N9",
+   "target": "dissolve",
+   "query": "hooked f (f_hook)",
+   "set": "Dpre",
+   "exploratory": false,
+   "available": false
+  },
+  {
+   "case": "N9",
+   "target": "dissolve",
+   "query": "hooked f (f_hook)",
+   "set": "Dlater",
+   "exploratory": false,
+   "available": false
+  },
+  {
+   "case": "N10",
+   "target": "retort",
+   "query": "d",
+   "set": "U",
+   "exploratory": false,
+   "available": true,
+   "target_keys": [
+    "U:u1F76D"
+   ],
+   "clean_free": {
+    "d_obs": 0.3222,
+    "null_mean": 0.6574,
+    "null_sd": 0.2247,
+    "ratio": 0.49,
+    "p": 0.005997001499250375,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     2
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.0026,
+    "p_holm": 0.10795
+   },
+   "clean_upright": {
+    "d_obs": 0.3222,
+    "null_mean": 0.7754,
+    "null_sd": 0.2652,
+    "ratio": 0.416,
+    "p": 0.012468827930174564,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     1
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.0018
+   },
+   "fast_free": {
+    "d_obs": 0.4606,
+    "null_mean": 0.6006,
+    "null_sd": 0.1468,
+    "ratio": 0.767,
+    "p": 0.13216957605985039,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     17
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.0518
+   },
+   "best_transform": "rotated 0 deg ccw",
+   "best_form": "U:u1F76D",
+   "closer_than_null": false
+  },
+  {
+   "case": "N10",
+   "target": "retort",
+   "query": "d",
+   "set": "Dpre",
+   "exploratory": false,
+   "available": false
+  },
+  {
+   "case": "N10",
+   "target": "retort",
+   "query": "d",
+   "set": "Dlater",
+   "exploratory": false,
+   "available": false
+  },
+  {
+   "case": "E1",
+   "target": "gum",
+   "query": "f30v.1 split opener, whole",
+   "set": "U",
+   "exploratory": true,
+   "available": true,
+   "target_keys": [
+    "U:u1F749"
+   ],
+   "clean_free": {
+    "d_obs": 1.3963,
+    "null_mean": 1.5846,
+    "null_sd": 0.3726,
+    "ratio": 0.881,
+    "p": 0.2673663168415792,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     33
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.1561
+   },
+   "clean_upright": {
+    "d_obs": 1.4338,
+    "null_mean": 1.7252,
+    "null_sd": 0.3333,
+    "ratio": 0.831,
+    "p": 0.13216957605985039,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     20
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.0886
+   },
+   "fast_free": {
+    "d_obs": 1.3399,
+    "null_mean": 1.4813,
+    "null_sd": 0.2686,
+    "ratio": 0.905,
+    "p": 0.29925187032418954,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     44
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.2912
+   },
+   "best_transform": "rotated 85 deg ccw",
+   "best_form": "U:u1F749"
+  },
+  {
+   "case": "E1",
+   "target": "gum",
+   "query": "f30v.1 split opener, whole",
+   "set": "Dpre",
+   "exploratory": true,
+   "available": false
+  },
+  {
+   "case": "E1",
+   "target": "gum",
+   "query": "f30v.1 split opener, whole",
+   "set": "Dlater",
+   "exploratory": true,
+   "available": false
+  },
+  {
+   "case": "E2",
+   "target": "gum",
+   "query": "usable split openers, whole (4)",
+   "set": "U",
+   "exploratory": true,
+   "available": true,
+   "target_keys": [
+    "U:u1F749"
+   ],
+   "clean_free": {
+    "d_obs": 1.8672,
+    "null_mean": 1.7998,
+    "null_sd": 0.3901,
+    "ratio": 1.037,
+    "p": 0.7276361819090454,
+    "k": 1,
+    "n_queries": 4,
+    "rank_in_set": [
+     33,
+     95,
+     111,
+     80
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.591
+   },
+   "clean_upright": {
+    "d_obs": 2.2533,
+    "null_mean": 2.3707,
+    "null_sd": 0.4022,
+    "ratio": 0.95,
+    "p": 0.3915211970074813,
+    "k": 1,
+    "n_queries": 4,
+    "rank_in_set": [
+     20,
+     88,
+     75,
+     31
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.3384
+   },
+   "fast_free": {
+    "d_obs": 1.5011,
+    "null_mean": 1.3036,
+    "null_sd": 0.2897,
+    "ratio": 1.152,
+    "p": 0.8229426433915212,
+    "k": 1,
+    "n_queries": 4,
+    "rank_in_set": [
+     44,
+     107,
+     113,
+     111
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.7868
+   },
+   "best_transform": "rotated 165 deg ccw",
+   "best_form": "U:u1F749"
+  },
+  {
+   "case": "E2",
+   "target": "gum",
+   "query": "usable split openers, whole (4)",
+   "set": "Dpre",
+   "exploratory": true,
+   "available": false
+  },
+  {
+   "case": "E2",
+   "target": "gum",
+   "query": "usable split openers, whole (4)",
+   "set": "Dlater",
+   "exploratory": true,
+   "available": false
+  },
+  {
+   "case": "E3",
+   "target": "gum",
+   "query": "@132 + s + @133 composite",
+   "set": "U",
+   "exploratory": true,
+   "available": true,
+   "target_keys": [
+    "U:u1F749"
+   ],
+   "clean_free": {
+    "d_obs": 2.5753,
+    "null_mean": 2.3721,
+    "null_sd": 0.4464,
+    "ratio": 1.086,
+    "p": 0.815592203898051,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     111
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.9412
+   },
+   "clean_upright": {
+    "d_obs": 3.8894,
+    "null_mean": 3.6688,
+    "null_sd": 0.5316,
+    "ratio": 1.06,
+    "p": 0.7805486284289277,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     109
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.9018
+   },
+   "fast_free": {
+    "d_obs": 2.1921,
+    "null_mean": 1.9905,
+    "null_sd": 0.3306,
+    "ratio": 1.101,
+    "p": 0.8154613466334164,
+    "k": 1,
+    "n_queries": 1,
+    "rank_in_set": [
+     108
+    ],
+    "set_size": 123,
+    "null_letters_closer_frac": 0.9596
+   },
+   "best_transform": "rotated 140 deg ccw",
+   "best_form": "U:u1F749"
+  },
+  {
+   "case": "E3",
+   "target": "gum",
+   "query": "@132 + s + @133 composite",
+   "set": "Dpre",
+   "exploratory": true,
+   "available": false
+  },
+  {
+   "case": "E3",
+   "target": "gum",
+   "query": "@132 + s + @133 composite",
+   "set": "Dlater",
+   "exploratory": true,
+   "available": false
+  }
+ ],
+ "split_partial_listed": [
+  {
+   "query": "split:f35r.1",
+   "quality": "partial (pale stems broken, blue wash noise)",
+   "D_gum_U": 5.4068,
+   "rank_in_U": 115,
+   "null_letters_closer_frac": 0.9684
+  },
+  {
+   "query": "split:f8r.14",
+   "quality": "partial (pale stems broken)",
+   "D_gum_U": 2.7727,
+   "rank_in_U": 113,
+   "null_letters_closer_frac": 0.9632
+  },
+  {
+   "query": "split:f8v.1",
+   "quality": "partial (pale stems broken)",
+   "D_gum_U": 4.9627,
+   "rank_in_U": 115,
+   "null_letters_closer_frac": 0.9675
+  },
+  {
+   "query": "split:f80r.34",
+   "quality": "partial (box holds the dark bar and bench line only)",
+   "D_gum_U": 3.2392,
+   "rank_in_U": 117,
+   "null_letters_closer_frac": 0.9763
+  },
+  {
+   "query": "split:f86v6.13",
+   "quality": "partial (neighbouring line inside box)",
+   "D_gum_U": 3.7024,
+   "rank_in_U": 115,
+   "null_letters_closer_frac": 0.9798
+  },
+  {
+   "query": "split:f95v1.1",
+   "quality": "partial (bench line broken)",
+   "D_gum_U": 2.5736,
+   "rank_in_U": 116,
+   "null_letters_closer_frac": 0.9684
+  }
+ ]
+}

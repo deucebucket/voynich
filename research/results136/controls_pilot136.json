@@ -1,0 +1,59 @@
+{
+  "generated_at": "2026-11-24 07:45:28",
+  "PC_ALPHA_ORDER": {
+    "pairs": {
+      "greek_upper|cyrillic": {
+        "sim_dp_obs": 9.4549,
+        "sim_dp_null_mean": 6.8348,
+        "p_sim_dp": 0.002,
+        "contig_obs": 0.3143,
+        "contig_null_mean": 0.3606,
+        "p_contig": 0.02196,
+        "pass": true
+      },
+      "latin_upper|greek_upper": {
+        "sim_dp_obs": 10.0671,
+        "sim_dp_null_mean": 7.3251,
+        "p_sim_dp": 0.002,
+        "contig_obs": 0.3105,
+        "contig_null_mean": 0.3597,
+        "p_contig": 0.01796,
+        "pass": true
+      },
+      "latin_upper|cyrillic": {
+        "sim_dp_obs": 7.8817,
+        "sim_dp_null_mean": 6.8166,
+        "p_sim_dp": 0.0499,
+        "contig_obs": 0.3184,
+        "contig_null_mean": 0.3559,
+        "p_contig": 0.02196,
+        "pass": false
+      }
+    },
+    "pass": true
+  },
+  "NC_ALPHA_SHUF": {
+    "n_seeds": 100,
+    "fpr_sim_dp": 0.07,
+    "pass": true
+  },
+  "PC_FREQ_ORDER": {
+    "obs_max_r": 0.9218,
+    "null_mean": 0.5937,
+    "p": 0.0005,
+    "pass": true
+  },
+  "PC_SUBSEQ": {
+    "n_seeds": 30,
+    "power_p01": 1.0,
+    "pass": true
+  },
+  "NC_SHUF_RING": {
+    "n_seeds": 50,
+    "fpr_adj_undir": 0.02,
+    "fpr_lcs_circ": 0.0,
+    "pass": true
+  },
+  "all_controls_pass": true,
+  "elapsed_sec": 37.64
+}

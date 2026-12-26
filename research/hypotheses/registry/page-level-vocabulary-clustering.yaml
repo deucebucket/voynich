@@ -1,0 +1,32 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "page-level-vocabulary-clustering"
+title: "Vocabulary clusters by page or section (topic structure), as in a text about different subjects"
+family: "other"
+owner_words: null
+owner_sources: null
+issues: [46, 48]
+predictions:
+  - "Top-50 MI excess exists under the global null but vanishes under the within-page null; section information exceeds the global shuffle"
+  - "Controls with planted page topics show the same signature; a flat control does not"
+simulator: null
+positive_controls:
+  - "Planned (#46): planted page-topic control. Retest 3 used IID words (0.003) and a recency-copy text (0.111) as controls, not a planted-topic control"
+nulls:
+  - "Global and within-page shuffles; all texts cut to 10,832 tokens"
+gates:
+  G1:
+    status: "stated"
+    evidence: "Issue #46 'What to do'; ledger/retests/keyword-section-information/retest_mz_information.py."
+  G2:
+    status: "untested"
+    evidence: "Planted-topic positive control not run."
+  G3:
+    status: "not-separable"
+    evidence: "ledger/retests/README.md retest 3: meaningless drifting-vocabulary texts score as high as languages (Timm and Schinner generator 0.456, recency-copy 0.111, Bede 0.184, Voynich 0.168) while a ciphered meaningful text scores 0.003; the statistic does not separate meaning from copy-drift text."
+  G4:
+    status: "consistent"
+    evidence: "ledger/retests/README.md retest 3: Voynich 0.168 bits/word above the global shuffle; REPORT10_FOUNDATION.md: top-50 MI excess about 0.016 bits to d=20 under the global null, gone by d=5 under the within-page null."
+  G5:
+    status: "partial"
+    evidence: "ledger/retests/README.md retest 3: holds inside Currier A (0.169) and B (0.202). Second transcription not shown for this retest."
+verdict: "Page-level vocabulary clustering is real and holds within Currier A and B, but it is not diagnostic: meaningless drifting-vocabulary texts score as high as languages. The inference of linguistic structure from it is refuted by the retest. Round 77 (#293; PR #317; review 2 sound with caveats): token-matched section windows against a bifolium-block null are BLIND on drift versus parameters (the method fails its parameter-like positive control: a planted 4-fold shift reaches only z -2.6 / -2.3); 0 of 155 and 0 of 104 tests pass Holm at N=1000 / 2000. 'No power at this number of bifolia; not evidence of drift.' Do not enter as rejected. Round 82 (#324): a smooth within-page drift accounts for the lag-1 sharing of exact words (DT_LEX -0.7) but not for the lag-1 excess of one-edit variants (DT_ED1 +3.5, DTW_ED1 +4.8; secondary reading)."

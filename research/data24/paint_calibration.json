@@ -1,0 +1,79 @@
+{
+ "chosen_chroma_min": 9.0,
+ "sweep": {
+  "6.0": {
+   "negatives_n": 25,
+   "negatives_mean_paint_share": 0.0277,
+   "negatives_max": 0.0725,
+   "positives_n": 12,
+   "positives_mean_paint_share": 0.159,
+   "positives_min": 0.07
+  },
+  "9.0": {
+   "negatives_n": 25,
+   "negatives_mean_paint_share": 0.0047,
+   "negatives_max": 0.0218,
+   "positives_n": 12,
+   "positives_mean_paint_share": 0.1234,
+   "positives_min": 0.0303
+  },
+  "12.0": {
+   "negatives_n": 25,
+   "negatives_mean_paint_share": 0.0012,
+   "negatives_max": 0.0112,
+   "positives_n": 12,
+   "positives_mean_paint_share": 0.1087,
+   "positives_min": 0.0184
+  },
+  "15.0": {
+   "negatives_n": 25,
+   "negatives_mean_paint_share": 0.0004,
+   "negatives_max": 0.0025,
+   "positives_n": 12,
+   "positives_mean_paint_share": 0.0927,
+   "positives_min": 0.0092
+  }
+ },
+ "negatives": [
+  "f103r",
+  "f103v",
+  "f104r",
+  "f104v",
+  "f105r",
+  "f105v",
+  "f106r",
+  "f106v",
+  "f107r",
+  "f107v",
+  "f108r",
+  "f108v",
+  "f111r",
+  "f111v",
+  "f112r",
+  "f112v",
+  "f113r",
+  "f113v",
+  "f114r",
+  "f114v",
+  "f115r",
+  "f115v",
+  "f116r",
+  "f58r",
+  "f58v"
+ ],
+ "positives": [
+  "f25v",
+  "f88r",
+  "f9v",
+  "f33r",
+  "f16r",
+  "f2v",
+  "f5v",
+  "f21r",
+  "f27r",
+  "f43r",
+  "f47r",
+  "f52r"
+ ],
+ "note": "Negatives still contain red-painted star marks, stains and red-ink text, so their paint share is an upper bound on false positives."
+}

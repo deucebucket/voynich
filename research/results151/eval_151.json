@@ -1,0 +1,3564 @@
+{
+  "round": "151_wave4_proposal_m_glyph_identity",
+  "controls_passed": true,
+  "arm1_glyph_identity": {
+    "FULL": {
+      "a<->o": {
+        "group": "primary",
+        "n_pairs": 59,
+        "obs_ppmi_cos": 0.0668,
+        "null_ppmi_cos": 0.0435,
+        "z_ppmi": 5.46,
+        "p_raw": 0.0005,
+        "p_holm": 0.003,
+        "internal_div": {
+          "n_a": 12887,
+          "n_b": 22400,
+          "pos_a_imf": [
+            0.141,
+            0.855,
+            0.005
+          ],
+          "pos_b_imf": [
+            0.321,
+            0.633,
+            0.045
+          ],
+          "jsd_pos": 0.0518,
+          "jsd_L": 0.3791,
+          "jsd_R": 0.5128,
+          "jsd_LR_mean": 0.446
+        },
+        "classification": "PARADIGM_SLOT_PARTNERS_DISTINCT_POS",
+        "top_examples": [
+          {
+            "a": "daiin",
+            "b": "doiin",
+            "freq_a": 817,
+            "freq_b": 12,
+            "ppmi_cos": 0.0633
+          },
+          {
+            "a": "al",
+            "b": "ol",
+            "freq_a": 216,
+            "freq_b": 532,
+            "ppmi_cos": 0.1604
+          },
+          {
+            "a": "ar",
+            "b": "or",
+            "freq_a": 331,
+            "freq_b": 366,
+            "ppmi_cos": 0.2241
+          },
+          {
+            "a": "aiin",
+            "b": "oiin",
+            "freq_a": 460,
+            "freq_b": 31,
+            "ppmi_cos": 0.1573
+          },
+          {
+            "a": "chal",
+            "b": "chol",
+            "freq_a": 47,
+            "freq_b": 379,
+            "ppmi_cos": 0.1098
+          }
+        ]
+      },
+      "o<->y": {
+        "group": "primary",
+        "n_pairs": 60,
+        "obs_ppmi_cos": 0.0786,
+        "null_ppmi_cos": 0.0403,
+        "z_ppmi": 9.16,
+        "p_raw": 0.0005,
+        "p_holm": 0.003,
+        "internal_div": {
+          "n_a": 22400,
+          "n_b": 16131,
+          "pos_a_imf": [
+            0.321,
+            0.633,
+            0.045
+          ],
+          "pos_b_imf": [
+            0.108,
+            0.026,
+            0.866
+          ],
+          "jsd_pos": 0.6167,
+          "jsd_L": 0.3221,
+          "jsd_R": 0.6265,
+          "jsd_LR_mean": 0.4743
+        },
+        "classification": "PARADIGM_SLOT_PARTNERS_DISTINCT_POS",
+        "top_examples": [
+          {
+            "a": "cheo",
+            "b": "chey",
+            "freq_a": 71,
+            "freq_b": 337,
+            "ppmi_cos": 0.1824
+          },
+          {
+            "a": "o",
+            "b": "y",
+            "freq_a": 147,
+            "freq_b": 258,
+            "ppmi_cos": 0.2151
+          },
+          {
+            "a": "qokeeo",
+            "b": "qokeey",
+            "freq_a": 18,
+            "freq_b": 303,
+            "ppmi_cos": 0.1129
+          },
+          {
+            "a": "sheo",
+            "b": "shey",
+            "freq_a": 43,
+            "freq_b": 269,
+            "ppmi_cos": 0.0825
+          },
+          {
+            "a": "do",
+            "b": "dy",
+            "freq_a": 14,
+            "freq_b": 246,
+            "ppmi_cos": 0.0938
+          }
+        ]
+      },
+      "a<->y": {
+        "group": "primary",
+        "n_pairs": 2,
+        "obs_ppmi_cos": 0.0,
+        "null_ppmi_cos": 0.0,
+        "z_ppmi": 0.0,
+        "p_raw": 1.0,
+        "p_holm": 1.0,
+        "internal_div": {
+          "n_a": 12887,
+          "n_b": 16131,
+          "pos_a_imf": [
+            0.141,
+            0.855,
+            0.005
+          ],
+          "pos_b_imf": [
+            0.108,
+            0.026,
+            0.866
+          ],
+          "jsd_pos": 0.7722,
+          "jsd_L": 0.1706,
+          "jsd_R": 0.9355,
+          "jsd_LR_mean": 0.5531
+        },
+        "classification": "DISTINCT_ORTHOGRAPHIC_UNITS",
+        "top_examples": []
+      },
+      "ch<->ee": {
+        "group": "primary",
+        "n_pairs": 29,
+        "obs_ppmi_cos": 0.0529,
+        "null_ppmi_cos": 0.0372,
+        "z_ppmi": 2.63,
+        "p_raw": 0.0085,
+        "p_holm": 0.017,
+        "internal_div": {
+          "n_a": 10163,
+          "n_b": 4313,
+          "pos_a_imf": [
+            0.554,
+            0.444,
+            0.002
+          ],
+          "pos_b_imf": [
+            0.012,
+            0.982,
+            0.005
+          ],
+          "jsd_pos": 0.316,
+          "jsd_L": 0.5674,
+          "jsd_R": 0.2596,
+          "jsd_LR_mean": 0.4135
+        },
+        "classification": "DISTINCT_ORTHOGRAPHIC_UNITS",
+        "top_examples": [
+          {
+            "a": "qokchy",
+            "b": "qokeey",
+            "freq_a": 67,
+            "freq_b": 303,
+            "ppmi_cos": 0.0686
+          },
+          {
+            "a": "qokchdy",
+            "b": "qokeedy",
+            "freq_a": 49,
+            "freq_b": 307,
+            "ppmi_cos": 0.1328
+          },
+          {
+            "a": "okchy",
+            "b": "okeey",
+            "freq_a": 24,
+            "freq_b": 159,
+            "ppmi_cos": 0.017
+          },
+          {
+            "a": "otchy",
+            "b": "oteey",
+            "freq_a": 42,
+            "freq_b": 108,
+            "ppmi_cos": 0.0441
+          },
+          {
+            "a": "okchdy",
+            "b": "okeedy",
+            "freq_a": 17,
+            "freq_b": 105,
+            "ppmi_cos": 0.0548
+          }
+        ]
+      },
+      "ch<->sh": {
+        "group": "primary",
+        "n_pairs": 67,
+        "obs_ppmi_cos": 0.0699,
+        "null_ppmi_cos": 0.0425,
+        "z_ppmi": 6.68,
+        "p_raw": 0.0005,
+        "p_holm": 0.003,
+        "internal_div": {
+          "n_a": 10163,
+          "n_b": 4260,
+          "pos_a_imf": [
+            0.554,
+            0.444,
+            0.002
+          ],
+          "pos_b_imf": [
+            0.718,
+            0.278,
+            0.004
+          ],
+          "jsd_pos": 0.0218,
+          "jsd_L": 0.037,
+          "jsd_R": 0.016,
+          "jsd_LR_mean": 0.0265
+        },
+        "classification": "TRUE_ALLOGRAPH_CANDIDATE",
+        "top_examples": [
+          {
+            "a": "chedy",
+            "b": "shedy",
+            "freq_a": 494,
+            "freq_b": 425,
+            "ppmi_cos": 0.3046
+          },
+          {
+            "a": "chey",
+            "b": "shey",
+            "freq_a": 337,
+            "freq_b": 269,
+            "ppmi_cos": 0.2154
+          },
+          {
+            "a": "chol",
+            "b": "shol",
+            "freq_a": 379,
+            "freq_b": 179,
+            "ppmi_cos": 0.1882
+          },
+          {
+            "a": "cheey",
+            "b": "sheey",
+            "freq_a": 176,
+            "freq_b": 144,
+            "ppmi_cos": 0.1434
+          },
+          {
+            "a": "chor",
+            "b": "shor",
+            "freq_a": 208,
+            "freq_b": 95,
+            "ppmi_cos": 0.1772
+          }
+        ]
+      },
+      "ir<->in": {
+        "group": "primary",
+        "n_pairs": 10,
+        "obs_ppmi_cos": 0.1021,
+        "null_ppmi_cos": 0.0494,
+        "z_ppmi": 5.38,
+        "p_raw": 0.0005,
+        "p_holm": 0.003,
+        "internal_div": {
+          "n_a": 647,
+          "n_b": 5697,
+          "pos_a_imf": [
+            0.0,
+            0.175,
+            0.825
+          ],
+          "pos_b_imf": [
+            0.0,
+            0.011,
+            0.989
+          ],
+          "jsd_pos": 0.0683,
+          "jsd_L": 0.1925,
+          "jsd_R": 0.0723,
+          "jsd_LR_mean": 0.1324
+        },
+        "classification": "PARADIGM_SLOT_PARTNERS_DISTINCT_POS",
+        "top_examples": [
+          {
+            "a": "daiir",
+            "b": "daiin",
+            "freq_a": 17,
+            "freq_b": 817,
+            "ppmi_cos": 0.0848
+          },
+          {
+            "a": "aiir",
+            "b": "aiin",
+            "freq_a": 22,
+            "freq_b": 460,
+            "ppmi_cos": 0.1559
+          },
+          {
+            "a": "dair",
+            "b": "dain",
+            "freq_a": 93,
+            "freq_b": 211,
+            "ppmi_cos": 0.1044
+          },
+          {
+            "a": "qokair",
+            "b": "qokain",
+            "freq_a": 21,
+            "freq_b": 279,
+            "ppmi_cos": 0.0607
+          },
+          {
+            "a": "air",
+            "b": "ain",
+            "freq_a": 64,
+            "freq_b": 111,
+            "ppmi_cos": 0.2057
+          }
+        ]
+      },
+      "in<->iin": {
+        "group": "benchmark_R140",
+        "n_pairs": 32,
+        "obs_ppmi_cos": 0.0958,
+        "null_ppmi_cos": 0.0454,
+        "z_ppmi": 8.44,
+        "p_raw": 0.0005,
+        "p_holm": 0.0045,
+        "internal_div": {
+          "n_a": 5697,
+          "n_b": 4023,
+          "pos_a_imf": [
+            0.0,
+            0.011,
+            0.989
+          ],
+          "pos_b_imf": [
+            0.0,
+            0.01,
+            0.99
+          ],
+          "jsd_pos": 0.0001,
+          "jsd_L": 0.3983,
+          "jsd_R": 0.0001,
+          "jsd_LR_mean": 0.1992
+        },
+        "classification": "PARADIGM_SLOT_PARTNERS_DISTINCT_POS",
+        "top_examples": [
+          {
+            "a": "dain",
+            "b": "daiin",
+            "freq_a": 211,
+            "freq_b": 817,
+            "ppmi_cos": 0.2008
+          },
+          {
+            "a": "daiin",
+            "b": "daiiin",
+            "freq_a": 817,
+            "freq_b": 20,
+            "ppmi_cos": 0.0706
+          },
+          {
+            "a": "ain",
+            "b": "aiin",
+            "freq_a": 111,
+            "freq_b": 460,
+            "ppmi_cos": 0.2255
+          },
+          {
+            "a": "qokain",
+            "b": "qokaiin",
+            "freq_a": 279,
+            "freq_b": 265,
+            "ppmi_cos": 0.3085
+          },
+          {
+            "a": "aiin",
+            "b": "aiiin",
+            "freq_a": 460,
+            "freq_b": 45,
+            "ppmi_cos": 0.2184
+          }
+        ]
+      },
+      "k<->t": {
+        "group": "benchmark_gallows",
+        "n_pairs": 99,
+        "obs_ppmi_cos": 0.0759,
+        "null_ppmi_cos": 0.0429,
+        "z_ppmi": 9.88,
+        "p_raw": 0.0005,
+        "p_holm": 0.0045,
+        "internal_div": {
+          "n_a": 10067,
+          "n_b": 6040,
+          "pos_a_imf": [
+            0.12,
+            0.873,
+            0.007
+          ],
+          "pos_b_imf": [
+            0.159,
+            0.831,
+            0.009
+          ],
+          "jsd_pos": 0.0025,
+          "jsd_L": 0.0378,
+          "jsd_R": 0.0243,
+          "jsd_LR_mean": 0.031
+        },
+        "classification": "TRUE_ALLOGRAPH_CANDIDATE",
+        "top_examples": [
+          {
+            "a": "qokeedy",
+            "b": "qoteedy",
+            "freq_a": 307,
+            "freq_b": 76,
+            "ppmi_cos": 0.2171
+          },
+          {
+            "a": "qokedy",
+            "b": "qotedy",
+            "freq_a": 276,
+            "freq_b": 87,
+            "ppmi_cos": 0.2278
+          },
+          {
+            "a": "okaiin",
+            "b": "otaiin",
+            "freq_a": 204,
+            "freq_b": 141,
+            "ppmi_cos": 0.1176
+          },
+          {
+            "a": "qokaiin",
+            "b": "qotaiin",
+            "freq_a": 265,
+            "freq_b": 79,
+            "ppmi_cos": 0.1398
+          },
+          {
+            "a": "qokeey",
+            "b": "qoteey",
+            "freq_a": 303,
+            "freq_b": 41,
+            "ppmi_cos": 0.1495
+          }
+        ]
+      },
+      "l<->r": {
+        "group": "benchmark_final",
+        "n_pairs": 79,
+        "obs_ppmi_cos": 0.0848,
+        "null_ppmi_cos": 0.0415,
+        "z_ppmi": 12.15,
+        "p_raw": 0.0005,
+        "p_holm": 0.0045,
+        "internal_div": {
+          "n_a": 9494,
+          "n_b": 6550,
+          "pos_a_imf": [
+            0.148,
+            0.297,
+            0.555
+          ],
+          "pos_b_imf": [
+            0.074,
+            0.156,
+            0.77
+          ],
+          "jsd_pos": 0.0377,
+          "jsd_L": 0.0744,
+          "jsd_R": 0.1156,
+          "jsd_LR_mean": 0.095
+        },
+        "classification": "TRUE_ALLOGRAPH_CANDIDATE",
+        "top_examples": [
+          {
+            "a": "ol",
+            "b": "or",
+            "freq_a": 532,
+            "freq_b": 366,
+            "ppmi_cos": 0.2037
+          },
+          {
+            "a": "chol",
+            "b": "chor",
+            "freq_a": 379,
+            "freq_b": 208,
+            "ppmi_cos": 0.2603
+          },
+          {
+            "a": "al",
+            "b": "ar",
+            "freq_a": 216,
+            "freq_b": 331,
+            "ppmi_cos": 0.2163
+          },
+          {
+            "a": "dal",
+            "b": "dar",
+            "freq_a": 214,
+            "freq_b": 286,
+            "ppmi_cos": 0.1243
+          },
+          {
+            "a": "qokal",
+            "b": "qokar",
+            "freq_a": 191,
+            "freq_b": 157,
+            "ppmi_cos": 0.1631
+          }
+        ]
+      }
+    },
+    "CURRIER_A": {
+      "a<->o": {
+        "group": "primary",
+        "n_pairs": 38,
+        "obs_ppmi_cos": 0.0415,
+        "null_ppmi_cos": 0.0297,
+        "z_ppmi": 2.45,
+        "p_raw": 0.01249,
+        "p_holm": 0.06245,
+        "internal_div": {
+          "n_a": 3456,
+          "n_b": 8461,
+          "pos_a_imf": [
+            0.082,
+            0.91,
+            0.008
+          ],
+          "pos_b_imf": [
+            0.223,
+            0.711,
+            0.066
+          ],
+          "jsd_pos": 0.0514,
+          "jsd_L": 0.3227,
+          "jsd_R": 0.4549,
+          "jsd_LR_mean": 0.3888
+        },
+        "classification": "DISTINCT_ORTHOGRAPHIC_UNITS",
+        "top_examples": [
+          {
+            "a": "daiin",
+            "b": "doiin",
+            "freq_a": 499,
+            "freq_b": 11,
+            "ppmi_cos": 0.0121
+          },
+          {
+            "a": "chal",
+            "b": "chol",
+            "freq_a": 14,
+            "freq_b": 275,
+            "ppmi_cos": 0.0293
+          },
+          {
+            "a": "char",
+            "b": "chor",
+            "freq_a": 33,
+            "freq_b": 177,
+            "ppmi_cos": 0.0626
+          },
+          {
+            "a": "ar",
+            "b": "or",
+            "freq_a": 53,
+            "freq_b": 104,
+            "ppmi_cos": 0.1379
+          },
+          {
+            "a": "dar",
+            "b": "dor",
+            "freq_a": 98,
+            "freq_b": 45,
+            "ppmi_cos": 0.1015
+          }
+        ]
+      },
+      "o<->y": {
+        "group": "primary",
+        "n_pairs": 41,
+        "obs_ppmi_cos": 0.0497,
+        "null_ppmi_cos": 0.0274,
+        "z_ppmi": 4.45,
+        "p_raw": 0.0005,
+        "p_holm": 0.003,
+        "internal_div": {
+          "n_a": 8461,
+          "n_b": 4389,
+          "pos_a_imf": [
+            0.223,
+            0.711,
+            0.066
+          ],
+          "pos_b_imf": [
+            0.161,
+            0.042,
+            0.797
+          ],
+          "jsd_pos": 0.5261,
+          "jsd_L": 0.1249,
+          "jsd_R": 0.5324,
+          "jsd_LR_mean": 0.3287
+        },
+        "classification": "PARADIGM_SLOT_PARTNERS_DISTINCT_POS",
+        "top_examples": [
+          {
+            "a": "cho",
+            "b": "chy",
+            "freq_a": 57,
+            "freq_b": 110,
+            "ppmi_cos": 0.0809
+          },
+          {
+            "a": "sho",
+            "b": "shy",
+            "freq_a": 103,
+            "freq_b": 63,
+            "ppmi_cos": 0.0514
+          },
+          {
+            "a": "o",
+            "b": "y",
+            "freq_a": 66,
+            "freq_b": 89,
+            "ppmi_cos": 0.1199
+          },
+          {
+            "a": "do",
+            "b": "dy",
+            "freq_a": 12,
+            "freq_b": 124,
+            "ppmi_cos": 0.0535
+          },
+          {
+            "a": "cheo",
+            "b": "chey",
+            "freq_a": 28,
+            "freq_b": 88,
+            "ppmi_cos": 0.0615
+          }
+        ]
+      },
+      "a<->y": {
+        "group": "primary",
+        "n_pairs": 1,
+        "obs_ppmi_cos": 0.0,
+        "null_ppmi_cos": 0.0,
+        "z_ppmi": 0.0,
+        "p_raw": 1.0,
+        "p_holm": 1.0,
+        "internal_div": {
+          "n_a": 3456,
+          "n_b": 4389,
+          "pos_a_imf": [
+            0.082,
+            0.91,
+            0.008
+          ],
+          "pos_b_imf": [
+            0.161,
+            0.042,
+            0.797
+          ],
+          "jsd_pos": 0.7298,
+          "jsd_L": 0.1308,
+          "jsd_R": 0.9144,
+          "jsd_LR_mean": 0.5226
+        },
+        "classification": "DISTINCT_ORTHOGRAPHIC_UNITS",
+        "top_examples": []
+      },
+      "ch<->ee": {
+        "group": "primary",
+        "n_pairs": 14,
+        "obs_ppmi_cos": 0.0322,
+        "null_ppmi_cos": 0.0251,
+        "z_ppmi": 0.81,
+        "p_raw": 0.2024,
+        "p_holm": 0.4048,
+        "internal_div": {
+          "n_a": 3850,
+          "n_b": 804,
+          "pos_a_imf": [
+            0.56,
+            0.437,
+            0.003
+          ],
+          "pos_b_imf": [
+            0.024,
+            0.974,
+            0.002
+          ],
+          "jsd_pos": 0.2948,
+          "jsd_L": 0.4833,
+          "jsd_R": 0.1346,
+          "jsd_LR_mean": 0.3089
+        },
+        "classification": "DISTINCT_ORTHOGRAPHIC_UNITS",
+        "top_examples": [
+          {
+            "a": "qokchy",
+            "b": "qokeey",
+            "freq_a": 41,
+            "freq_b": 40,
+            "ppmi_cos": 0.06
+          },
+          {
+            "a": "qotchy",
+            "b": "qoteey",
+            "freq_a": 49,
+            "freq_b": 9,
+            "ppmi_cos": 0.0398
+          },
+          {
+            "a": "kchy",
+            "b": "keey",
+            "freq_a": 30,
+            "freq_b": 22,
+            "ppmi_cos": 0.1091
+          },
+          {
+            "a": "okchy",
+            "b": "okeey",
+            "freq_a": 13,
+            "freq_b": 32,
+            "ppmi_cos": 0.0
+          },
+          {
+            "a": "otchy",
+            "b": "oteey",
+            "freq_a": 30,
+            "freq_b": 13,
+            "ppmi_cos": 0.011
+          }
+        ]
+      },
+      "ch<->sh": {
+        "group": "primary",
+        "n_pairs": 30,
+        "obs_ppmi_cos": 0.0427,
+        "null_ppmi_cos": 0.0299,
+        "z_ppmi": 2.25,
+        "p_raw": 0.01949,
+        "p_holm": 0.07796,
+        "internal_div": {
+          "n_a": 3850,
+          "n_b": 1351,
+          "pos_a_imf": [
+            0.56,
+            0.437,
+            0.003
+          ],
+          "pos_b_imf": [
+            0.737,
+            0.255,
+            0.007
+          ],
+          "jsd_pos": 0.0268,
+          "jsd_L": 0.0353,
+          "jsd_R": 0.0135,
+          "jsd_LR_mean": 0.0244
+        },
+        "classification": "SIMILAR_POS_WEAK_CONTEXT",
+        "top_examples": [
+          {
+            "a": "chol",
+            "b": "shol",
+            "freq_a": 275,
+            "freq_b": 117,
+            "ppmi_cos": 0.1034
+          },
+          {
+            "a": "chor",
+            "b": "shor",
+            "freq_a": 177,
+            "freq_b": 69,
+            "ppmi_cos": 0.0946
+          },
+          {
+            "a": "chy",
+            "b": "shy",
+            "freq_a": 110,
+            "freq_b": 63,
+            "ppmi_cos": 0.0988
+          },
+          {
+            "a": "cho",
+            "b": "sho",
+            "freq_a": 57,
+            "freq_b": 103,
+            "ppmi_cos": 0.0964
+          },
+          {
+            "a": "chey",
+            "b": "shey",
+            "freq_a": 88,
+            "freq_b": 59,
+            "ppmi_cos": 0.0575
+          }
+        ]
+      },
+      "ir<->in": {
+        "group": "primary",
+        "n_pairs": 5,
+        "obs_ppmi_cos": 0.0635,
+        "null_ppmi_cos": 0.0287,
+        "z_ppmi": 2.45,
+        "p_raw": 0.02499,
+        "p_holm": 0.07796,
+        "internal_div": {
+          "n_a": 163,
+          "n_b": 1711,
+          "pos_a_imf": [
+            0.0,
+            0.153,
+            0.847
+          ],
+          "pos_b_imf": [
+            0.0,
+            0.012,
+            0.988
+          ],
+          "jsd_pos": 0.0576,
+          "jsd_L": 0.2771,
+          "jsd_R": 0.0682,
+          "jsd_LR_mean": 0.1726
+        },
+        "classification": "DISTINCT_ORTHOGRAPHIC_UNITS",
+        "top_examples": [
+          {
+            "a": "daiir",
+            "b": "daiin",
+            "freq_a": 9,
+            "freq_b": 499,
+            "ppmi_cos": 0.0435
+          },
+          {
+            "a": "dair",
+            "b": "dain",
+            "freq_a": 46,
+            "freq_b": 99,
+            "ppmi_cos": 0.0756
+          },
+          {
+            "a": "okaiir",
+            "b": "okaiin",
+            "freq_a": 5,
+            "freq_b": 34,
+            "ppmi_cos": 0.0987
+          },
+          {
+            "a": "air",
+            "b": "ain",
+            "freq_a": 9,
+            "freq_b": 11,
+            "ppmi_cos": 0.0995
+          },
+          {
+            "a": "doiir",
+            "b": "doiin",
+            "freq_a": 5,
+            "freq_b": 11,
+            "ppmi_cos": 0.0
+          }
+        ]
+      },
+      "in<->iin": {
+        "group": "benchmark_R140",
+        "n_pairs": 6,
+        "obs_ppmi_cos": 0.0709,
+        "null_ppmi_cos": 0.0295,
+        "z_ppmi": 3.43,
+        "p_raw": 0.002,
+        "p_holm": 0.014,
+        "internal_div": {
+          "n_a": 1711,
+          "n_b": 1456,
+          "pos_a_imf": [
+            0.0,
+            0.012,
+            0.988
+          ],
+          "pos_b_imf": [
+            0.0,
+            0.01,
+            0.99
+          ],
+          "jsd_pos": 0.0,
+          "jsd_L": 0.597,
+          "jsd_R": 0.0003,
+          "jsd_LR_mean": 0.2986
+        },
+        "classification": "DISTINCT_ORTHOGRAPHIC_UNITS",
+        "top_examples": [
+          {
+            "a": "dain",
+            "b": "daiin",
+            "freq_a": 99,
+            "freq_b": 499,
+            "ppmi_cos": 0.1581
+          },
+          {
+            "a": "daiin",
+            "b": "daiiin",
+            "freq_a": 499,
+            "freq_b": 12,
+            "ppmi_cos": 0.0764
+          },
+          {
+            "a": "ain",
+            "b": "aiin",
+            "freq_a": 11,
+            "freq_b": 84,
+            "ppmi_cos": 0.0791
+          },
+          {
+            "a": "chain",
+            "b": "chaiin",
+            "freq_a": 11,
+            "freq_b": 38,
+            "ppmi_cos": 0.0757
+          },
+          {
+            "a": "okain",
+            "b": "okaiin",
+            "freq_a": 8,
+            "freq_b": 34,
+            "ppmi_cos": 0.0
+          }
+        ]
+      },
+      "k<->t": {
+        "group": "benchmark_gallows",
+        "n_pairs": 57,
+        "obs_ppmi_cos": 0.0398,
+        "null_ppmi_cos": 0.0269,
+        "z_ppmi": 3.07,
+        "p_raw": 0.0025,
+        "p_holm": 0.015,
+        "internal_div": {
+          "n_a": 2633,
+          "n_b": 2144,
+          "pos_a_imf": [
+            0.18,
+            0.811,
+            0.009
+          ],
+          "pos_b_imf": [
+            0.16,
+            0.827,
+            0.013
+          ],
+          "jsd_pos": 0.0007,
+          "jsd_L": 0.029,
+          "jsd_R": 0.05,
+          "jsd_LR_mean": 0.0395
+        },
+        "classification": "SIMILAR_POS_WEAK_CONTEXT",
+        "top_examples": [
+          {
+            "a": "ckhy",
+            "b": "cthy",
+            "freq_a": 27,
+            "freq_b": 94,
+            "ppmi_cos": 0.0514
+          },
+          {
+            "a": "qokchy",
+            "b": "qotchy",
+            "freq_a": 41,
+            "freq_b": 49,
+            "ppmi_cos": 0.1205
+          },
+          {
+            "a": "oky",
+            "b": "oty",
+            "freq_a": 42,
+            "freq_b": 42,
+            "ppmi_cos": 0.0158
+          },
+          {
+            "a": "okol",
+            "b": "otol",
+            "freq_a": 40,
+            "freq_b": 38,
+            "ppmi_cos": 0.0306
+          },
+          {
+            "a": "ckhol",
+            "b": "cthol",
+            "freq_a": 19,
+            "freq_b": 52,
+            "ppmi_cos": 0.0337
+          }
+        ]
+      },
+      "l<->r": {
+        "group": "benchmark_final",
+        "n_pairs": 50,
+        "obs_ppmi_cos": 0.0558,
+        "null_ppmi_cos": 0.0298,
+        "z_ppmi": 5.72,
+        "p_raw": 0.0005,
+        "p_holm": 0.0045,
+        "internal_div": {
+          "n_a": 2896,
+          "n_b": 2224,
+          "pos_a_imf": [
+            0.03,
+            0.264,
+            0.706
+          ],
+          "pos_b_imf": [
+            0.04,
+            0.142,
+            0.818
+          ],
+          "jsd_pos": 0.0168,
+          "jsd_L": 0.0385,
+          "jsd_R": 0.0496,
+          "jsd_LR_mean": 0.0441
+        },
+        "classification": "TRUE_ALLOGRAPH_CANDIDATE",
+        "top_examples": [
+          {
+            "a": "chol",
+            "b": "chor",
+            "freq_a": 275,
+            "freq_b": 177,
+            "ppmi_cos": 0.1142
+          },
+          {
+            "a": "ol",
+            "b": "or",
+            "freq_a": 106,
+            "freq_b": 104,
+            "ppmi_cos": 0.0995
+          },
+          {
+            "a": "shol",
+            "b": "shor",
+            "freq_a": 117,
+            "freq_b": 69,
+            "ppmi_cos": 0.1079
+          },
+          {
+            "a": "dal",
+            "b": "dar",
+            "freq_a": 80,
+            "freq_b": 98,
+            "ppmi_cos": 0.1022
+          },
+          {
+            "a": "cheol",
+            "b": "cheor",
+            "freq_a": 66,
+            "freq_b": 50,
+            "ppmi_cos": 0.075
+          }
+        ]
+      }
+    },
+    "CURRIER_B": {
+      "a<->o": {
+        "group": "primary",
+        "n_pairs": 60,
+        "obs_ppmi_cos": 0.0513,
+        "null_ppmi_cos": 0.0343,
+        "z_ppmi": 4.12,
+        "p_raw": 0.001,
+        "p_holm": 0.004,
+        "internal_div": {
+          "n_a": 9200,
+          "n_b": 13605,
+          "pos_a_imf": [
+            0.161,
+            0.836,
+            0.003
+          ],
+          "pos_b_imf": [
+            0.383,
+            0.584,
+            0.033
+          ],
+          "jsd_pos": 0.0596,
+          "jsd_L": 0.4343,
+          "jsd_R": 0.5616,
+          "jsd_LR_mean": 0.498
+        },
+        "classification": "PARADIGM_SLOT_PARTNERS_DISTINCT_POS",
+        "top_examples": [
+          {
+            "a": "al",
+            "b": "ol",
+            "freq_a": 185,
+            "freq_b": 424,
+            "ppmi_cos": 0.1345
+          },
+          {
+            "a": "ar",
+            "b": "or",
+            "freq_a": 265,
+            "freq_b": 259,
+            "ppmi_cos": 0.1822
+          },
+          {
+            "a": "aiin",
+            "b": "oiin",
+            "freq_a": 368,
+            "freq_b": 14,
+            "ppmi_cos": 0.095
+          },
+          {
+            "a": "qokal",
+            "b": "qokol",
+            "freq_a": 170,
+            "freq_b": 49,
+            "ppmi_cos": 0.0966
+          },
+          {
+            "a": "dar",
+            "b": "dor",
+            "freq_a": 184,
+            "freq_b": 21,
+            "ppmi_cos": 0.016
+          }
+        ]
+      },
+      "o<->y": {
+        "group": "primary",
+        "n_pairs": 46,
+        "obs_ppmi_cos": 0.0569,
+        "null_ppmi_cos": 0.035,
+        "z_ppmi": 4.66,
+        "p_raw": 0.0005,
+        "p_holm": 0.003,
+        "internal_div": {
+          "n_a": 13605,
+          "n_b": 11472,
+          "pos_a_imf": [
+            0.383,
+            0.584,
+            0.033
+          ],
+          "pos_b_imf": [
+            0.085,
+            0.019,
+            0.895
+          ],
+          "jsd_pos": 0.6752,
+          "jsd_L": 0.4509,
+          "jsd_R": 0.6888,
+          "jsd_LR_mean": 0.5698
+        },
+        "classification": "PARADIGM_SLOT_PARTNERS_DISTINCT_POS",
+        "top_examples": [
+          {
+            "a": "cheo",
+            "b": "chey",
+            "freq_a": 42,
+            "freq_b": 247,
+            "ppmi_cos": 0.1826
+          },
+          {
+            "a": "qokeeo",
+            "b": "qokeey",
+            "freq_a": 14,
+            "freq_b": 262,
+            "ppmi_cos": 0.0778
+          },
+          {
+            "a": "o",
+            "b": "y",
+            "freq_a": 78,
+            "freq_b": 164,
+            "ppmi_cos": 0.1542
+          },
+          {
+            "a": "sheo",
+            "b": "shey",
+            "freq_a": 22,
+            "freq_b": 201,
+            "ppmi_cos": 0.031
+          },
+          {
+            "a": "okaiin",
+            "b": "ykaiin",
+            "freq_a": 168,
+            "freq_b": 35,
+            "ppmi_cos": 0.0539
+          }
+        ]
+      },
+      "a<->y": {
+        "group": "primary",
+        "n_pairs": 2,
+        "obs_ppmi_cos": 0.0,
+        "null_ppmi_cos": 0.0,
+        "z_ppmi": 0.0,
+        "p_raw": 1.0,
+        "p_holm": 1.0,
+        "internal_div": {
+          "n_a": 9200,
+          "n_b": 11472,
+          "pos_a_imf": [
+            0.161,
+            0.836,
+            0.003
+          ],
+          "pos_b_imf": [
+            0.085,
+            0.019,
+            0.895
+          ],
+          "jsd_pos": 0.8021,
+          "jsd_L": 0.2486,
+          "jsd_R": 0.9427,
+          "jsd_LR_mean": 0.5956
+        },
+        "classification": "DISTINCT_ORTHOGRAPHIC_UNITS",
+        "top_examples": []
+      },
+      "ch<->ee": {
+        "group": "primary",
+        "n_pairs": 24,
+        "obs_ppmi_cos": 0.056,
+        "null_ppmi_cos": 0.0329,
+        "z_ppmi": 3.58,
+        "p_raw": 0.001,
+        "p_holm": 0.004,
+        "internal_div": {
+          "n_a": 6166,
+          "n_b": 3440,
+          "pos_a_imf": [
+            0.55,
+            0.449,
+            0.001
+          ],
+          "pos_b_imf": [
+            0.01,
+            0.984,
+            0.006
+          ],
+          "jsd_pos": 0.3193,
+          "jsd_L": 0.6255,
+          "jsd_R": 0.3324,
+          "jsd_LR_mean": 0.479
+        },
+        "classification": "PARADIGM_SLOT_PARTNERS_DISTINCT_POS",
+        "top_examples": [
+          {
+            "a": "chedy",
+            "b": "eeedy",
+            "freq_a": 492,
+            "freq_b": 6,
+            "ppmi_cos": 0.0471
+          },
+          {
+            "a": "qokchdy",
+            "b": "qokeedy",
+            "freq_a": 49,
+            "freq_b": 307,
+            "ppmi_cos": 0.0917
+          },
+          {
+            "a": "qokchy",
+            "b": "qokeey",
+            "freq_a": 26,
+            "freq_b": 262,
+            "ppmi_cos": 0.0465
+          },
+          {
+            "a": "okchy",
+            "b": "okeey",
+            "freq_a": 11,
+            "freq_b": 123,
+            "ppmi_cos": 0.0176
+          },
+          {
+            "a": "okchdy",
+            "b": "okeedy",
+            "freq_a": 17,
+            "freq_b": 103,
+            "ppmi_cos": 0.04
+          }
+        ]
+      },
+      "ch<->sh": {
+        "group": "primary",
+        "n_pairs": 69,
+        "obs_ppmi_cos": 0.0548,
+        "null_ppmi_cos": 0.0337,
+        "z_ppmi": 5.41,
+        "p_raw": 0.0005,
+        "p_holm": 0.003,
+        "internal_div": {
+          "n_a": 6166,
+          "n_b": 2836,
+          "pos_a_imf": [
+            0.55,
+            0.449,
+            0.001
+          ],
+          "pos_b_imf": [
+            0.707,
+            0.291,
+            0.002
+          ],
+          "jsd_pos": 0.0194,
+          "jsd_L": 0.0406,
+          "jsd_R": 0.0155,
+          "jsd_LR_mean": 0.028
+        },
+        "classification": "TRUE_ALLOGRAPH_CANDIDATE",
+        "top_examples": [
+          {
+            "a": "chedy",
+            "b": "shedy",
+            "freq_a": 492,
+            "freq_b": 422,
+            "ppmi_cos": 0.2108
+          },
+          {
+            "a": "chey",
+            "b": "shey",
+            "freq_a": 247,
+            "freq_b": 201,
+            "ppmi_cos": 0.1607
+          },
+          {
+            "a": "cheey",
+            "b": "sheey",
+            "freq_a": 134,
+            "freq_b": 98,
+            "ppmi_cos": 0.1058
+          },
+          {
+            "a": "chckhy",
+            "b": "shckhy",
+            "freq_a": 121,
+            "freq_b": 54,
+            "ppmi_cos": 0.0845
+          },
+          {
+            "a": "chdy",
+            "b": "shdy",
+            "freq_a": 128,
+            "freq_b": 40,
+            "ppmi_cos": 0.0671
+          }
+        ]
+      },
+      "ir<->in": {
+        "group": "primary",
+        "n_pairs": 10,
+        "obs_ppmi_cos": 0.0908,
+        "null_ppmi_cos": 0.0448,
+        "z_ppmi": 4.95,
+        "p_raw": 0.001,
+        "p_holm": 0.004,
+        "internal_div": {
+          "n_a": 468,
+          "n_b": 3921,
+          "pos_a_imf": [
+            0.0,
+            0.186,
+            0.814
+          ],
+          "pos_b_imf": [
+            0.0,
+            0.011,
+            0.989
+          ],
+          "jsd_pos": 0.0745,
+          "jsd_L": 0.1646,
+          "jsd_R": 0.0792,
+          "jsd_LR_mean": 0.1219
+        },
+        "classification": "PARADIGM_SLOT_PARTNERS_DISTINCT_POS",
+        "top_examples": [
+          {
+            "a": "aiir",
+            "b": "aiin",
+            "freq_a": 20,
+            "freq_b": 368,
+            "ppmi_cos": 0.1788
+          },
+          {
+            "a": "daiir",
+            "b": "daiin",
+            "freq_a": 7,
+            "freq_b": 306,
+            "ppmi_cos": 0.0416
+          },
+          {
+            "a": "qokair",
+            "b": "qokain",
+            "freq_a": 14,
+            "freq_b": 275,
+            "ppmi_cos": 0.0617
+          },
+          {
+            "a": "dair",
+            "b": "dain",
+            "freq_a": 45,
+            "freq_b": 111,
+            "ppmi_cos": 0.0609
+          },
+          {
+            "a": "air",
+            "b": "ain",
+            "freq_a": 51,
+            "freq_b": 97,
+            "ppmi_cos": 0.1872
+          }
+        ]
+      },
+      "in<->iin": {
+        "group": "benchmark_R140",
+        "n_pairs": 34,
+        "obs_ppmi_cos": 0.0829,
+        "null_ppmi_cos": 0.041,
+        "z_ppmi": 7.28,
+        "p_raw": 0.0005,
+        "p_holm": 0.0045,
+        "internal_div": {
+          "n_a": 3921,
+          "n_b": 2514,
+          "pos_a_imf": [
+            0.0,
+            0.011,
+            0.989
+          ],
+          "pos_b_imf": [
+            0.0,
+            0.01,
+            0.99
+          ],
+          "jsd_pos": 0.0001,
+          "jsd_L": 0.3233,
+          "jsd_R": 0.0001,
+          "jsd_LR_mean": 0.1617
+        },
+        "classification": "PARADIGM_SLOT_PARTNERS_DISTINCT_POS",
+        "top_examples": [
+          {
+            "a": "qokain",
+            "b": "qokaiin",
+            "freq_a": 275,
+            "freq_b": 243,
+            "ppmi_cos": 0.2692
+          },
+          {
+            "a": "ain",
+            "b": "aiin",
+            "freq_a": 97,
+            "freq_b": 368,
+            "ppmi_cos": 0.2575
+          },
+          {
+            "a": "dain",
+            "b": "daiin",
+            "freq_a": 111,
+            "freq_b": 306,
+            "ppmi_cos": 0.1423
+          },
+          {
+            "a": "aiin",
+            "b": "aiiin",
+            "freq_a": 368,
+            "freq_b": 40,
+            "ppmi_cos": 0.1688
+          },
+          {
+            "a": "daiin",
+            "b": "daiiin",
+            "freq_a": 306,
+            "freq_b": 8,
+            "ppmi_cos": 0.0407
+          }
+        ]
+      },
+      "k<->t": {
+        "group": "benchmark_gallows",
+        "n_pairs": 91,
+        "obs_ppmi_cos": 0.0607,
+        "null_ppmi_cos": 0.0362,
+        "z_ppmi": 7.33,
+        "p_raw": 0.0005,
+        "p_holm": 0.0045,
+        "internal_div": {
+          "n_a": 7310,
+          "n_b": 3797,
+          "pos_a_imf": [
+            0.098,
+            0.895,
+            0.007
+          ],
+          "pos_b_imf": [
+            0.158,
+            0.835,
+            0.007
+          ],
+          "jsd_pos": 0.0058,
+          "jsd_L": 0.0428,
+          "jsd_R": 0.0131,
+          "jsd_LR_mean": 0.028
+        },
+        "classification": "TRUE_ALLOGRAPH_CANDIDATE",
+        "top_examples": [
+          {
+            "a": "qokeedy",
+            "b": "qoteedy",
+            "freq_a": 307,
+            "freq_b": 76,
+            "ppmi_cos": 0.1408
+          },
+          {
+            "a": "qokedy",
+            "b": "qotedy",
+            "freq_a": 275,
+            "freq_b": 87,
+            "ppmi_cos": 0.2059
+          },
+          {
+            "a": "qokain",
+            "b": "qotain",
+            "freq_a": 275,
+            "freq_b": 58,
+            "ppmi_cos": 0.1763
+          },
+          {
+            "a": "qokaiin",
+            "b": "qotaiin",
+            "freq_a": 243,
+            "freq_b": 66,
+            "ppmi_cos": 0.1224
+          },
+          {
+            "a": "qokeey",
+            "b": "qoteey",
+            "freq_a": 262,
+            "freq_b": 32,
+            "ppmi_cos": 0.1211
+          }
+        ]
+      },
+      "l<->r": {
+        "group": "benchmark_final",
+        "n_pairs": 81,
+        "obs_ppmi_cos": 0.0552,
+        "null_ppmi_cos": 0.0332,
+        "z_ppmi": 6.17,
+        "p_raw": 0.0005,
+        "p_holm": 0.0045,
+        "internal_div": {
+          "n_a": 6455,
+          "n_b": 4232,
+          "pos_a_imf": [
+            0.205,
+            0.311,
+            0.485
+          ],
+          "pos_b_imf": [
+            0.093,
+            0.163,
+            0.744
+          ],
+          "jsd_pos": 0.0523,
+          "jsd_L": 0.1044,
+          "jsd_R": 0.1523,
+          "jsd_LR_mean": 0.1284
+        },
+        "classification": "PARADIGM_SLOT_PARTNERS_DISTINCT_POS",
+        "top_examples": [
+          {
+            "a": "ol",
+            "b": "or",
+            "freq_a": 424,
+            "freq_b": 259,
+            "ppmi_cos": 0.1759
+          },
+          {
+            "a": "al",
+            "b": "ar",
+            "freq_a": 185,
+            "freq_b": 265,
+            "ppmi_cos": 0.1899
+          },
+          {
+            "a": "dal",
+            "b": "dar",
+            "freq_a": 128,
+            "freq_b": 184,
+            "ppmi_cos": 0.1163
+          },
+          {
+            "a": "qokal",
+            "b": "qokar",
+            "freq_a": 170,
+            "freq_b": 141,
+            "ppmi_cos": 0.1388
+          },
+          {
+            "a": "l",
+            "b": "r",
+            "freq_a": 137,
+            "freq_b": 83,
+            "ppmi_cos": 0.0892
+          }
+        ]
+      }
+    }
+  },
+  "arm2_rare_singletons": {
+    "n_targets_ge3": 20,
+    "summary_counts_ge3": {
+      "GENUINE_DISTINCT_SIGN": 11,
+      "FLOURISHED_HEAD_VARIANT": 2,
+      "STANDARD_GLYPH_VARIANT": 7
+    },
+    "at165_anchor_check": {
+      "svg": "at165.svg",
+      "classification": "STANDARD_GLYPH_VARIANT",
+      "D_reg_nearest": "f",
+      "D_reg_TI": 0.936,
+      "D_reg_inside": true,
+      "D_reg_top3": [
+        [
+          "f",
+          0.936
+        ],
+        [
+          "g",
+          1.03
+        ],
+        [
+          "k",
+          1.113
+        ]
+      ],
+      "D_head_nearest": "f",
+      "D_head_TI": 0.976,
+      "D_head_inside": true,
+      "D_head_top3": [
+        [
+          "f",
+          0.976
+        ],
+        [
+          "t",
+          1.01
+        ],
+        [
+          "p",
+          1.148
+        ]
+      ],
+      "v3_master_top3": [
+        [
+          "q",
+          0.208
+        ],
+        [
+          "m",
+          0.2314
+        ],
+        [
+          "f",
+          0.2407
+        ]
+      ],
+      "context": {
+        "n_occ": 1,
+        "pos_counts": {
+          "fin": 1
+        },
+        "top_pages": [
+          [
+            "f54r",
+            1
+          ]
+        ],
+        "sections": {
+          "herbal": 1
+        },
+        "hands": {
+          "1": 1
+        },
+        "in_f57v_or_f66r": 0,
+        "sample_words": [
+          "cho@165;"
+        ]
+      }
+    },
+    "by_code": {
+      "@133;": {
+        "svg": "at133.svg",
+        "classification": "GENUINE_DISTINCT_SIGN",
+        "D_reg_nearest": "n",
+        "D_reg_TI": 1.684,
+        "D_reg_inside": false,
+        "D_reg_top3": [
+          [
+            "g",
+            1.313
+          ],
+          [
+            "k",
+            1.621
+          ],
+          [
+            "t",
+            1.621
+          ]
+        ],
+        "D_head_nearest": "lig_sh",
+        "D_head_TI": 1.756,
+        "D_head_inside": false,
+        "D_head_top3": [
+          [
+            "e",
+            1.549
+          ],
+          [
+            "g",
+            1.651
+          ],
+          [
+            "t",
+            1.656
+          ]
+        ],
+        "v3_master_top3": [
+          [
+            "lig_cph",
+            0.395
+          ],
+          [
+            "lig_sh",
+            0.4006
+          ],
+          [
+            "m",
+            0.415
+          ]
+        ],
+        "context": {
+          "n_occ": 11,
+          "pos_counts": {
+            "med": 11
+          },
+          "top_pages": [
+            [
+              "f30v",
+              1
+            ],
+            [
+              "f68r2",
+              1
+            ],
+            [
+              "f80r",
+              1
+            ],
+            [
+              "fRos",
+              1
+            ]
+          ],
+          "sections": {
+            "herbal": 3,
+            "astronomical": 1,
+            "biological": 1,
+            "cosmological": 1,
+            "text_only": 1,
+            "pharmaceutical": 4
+          },
+          "hands": {
+            "1": 6,
+            "4": 2,
+            "2": 2,
+            "3": 1
+          },
+          "in_f57v_or_f66r": 0,
+          "sample_words": [
+            "c@132;hsc@133;hain",
+            "o@167;olchc@133;hy",
+            "c@132;hc@133;hey",
+            "o@213;olc@133;hy",
+            "c@132;holc@133;hy"
+          ]
+        }
+      },
+      "@132;": {
+        "svg": "at132.svg",
+        "classification": "GENUINE_DISTINCT_SIGN",
+        "D_reg_nearest": "p",
+        "D_reg_TI": 1.608,
+        "D_reg_inside": false,
+        "D_reg_top3": [
+          [
+            "g",
+            1.252
+          ],
+          [
+            "k",
+            1.492
+          ],
+          [
+            "m",
+            1.546
+          ]
+        ],
+        "D_head_nearest": "q",
+        "D_head_TI": 1.663,
+        "D_head_inside": false,
+        "D_head_top3": [
+          [
+            "t",
+            1.373
+          ],
+          [
+            "m",
+            1.399
+          ],
+          [
+            "g",
+            1.448
+          ]
+        ],
+        "v3_master_top3": [
+          [
+            "m",
+            0.2845
+          ],
+          [
+            "p",
+            0.3122
+          ],
+          [
+            "q",
+            0.3306
+          ]
+        ],
+        "context": {
+          "n_occ": 10,
+          "pos_counts": {
+            "med": 10
+          },
+          "top_pages": [
+            [
+              "f8r",
+              1
+            ],
+            [
+              "f30v",
+              1
+            ],
+            [
+              "f35r",
+              1
+            ],
+            [
+              "f80r",
+              1
+            ]
+          ],
+          "sections": {
+            "herbal": 4,
+            "biological": 1,
+            "text_only": 1,
+            "pharmaceutical": 4
+          },
+          "hands": {
+            "1": 7,
+            "2": 2,
+            "3": 1
+          },
+          "in_f57v_or_f66r": 0,
+          "sample_words": [
+            "c@132;ho",
+            "c@132;hsc@133;hain",
+            "c@132;hoo",
+            "c@132;hc@133;hey",
+            "c@132;holc@133;hy"
+          ]
+        }
+      },
+      "@172;": {
+        "svg": "at172.svg",
+        "classification": "GENUINE_DISTINCT_SIGN",
+        "D_reg_nearest": "t",
+        "D_reg_TI": 1.518,
+        "D_reg_inside": false,
+        "D_reg_top3": [
+          [
+            "g",
+            1.397
+          ],
+          [
+            "t",
+            1.518
+          ],
+          [
+            "k",
+            1.656
+          ]
+        ],
+        "D_head_nearest": "i",
+        "D_head_TI": 1.528,
+        "D_head_inside": false,
+        "D_head_top3": [
+          [
+            "e",
+            1.429
+          ],
+          [
+            "t",
+            1.49
+          ],
+          [
+            "i",
+            1.528
+          ]
+        ],
+        "v3_master_top3": [
+          [
+            "t",
+            0.3666
+          ],
+          [
+            "d",
+            0.4248
+          ],
+          [
+            "s",
+            0.4297
+          ]
+        ],
+        "context": {
+          "n_occ": 6,
+          "pos_counts": {
+            "solo": 6
+          },
+          "top_pages": [
+            [
+              "f57v",
+              5
+            ],
+            [
+              "f66r",
+              1
+            ]
+          ],
+          "sections": {
+            "cosmological": 5,
+            "text_only": 1
+          },
+          "hands": {
+            "1": 5,
+            "5": 1
+          },
+          "in_f57v_or_f66r": 6,
+          "sample_words": [
+            "@172;",
+            "@172;",
+            "@172;",
+            "@172;",
+            "@172;"
+          ]
+        }
+      },
+      "@175;": {
+        "svg": "at175.svg",
+        "classification": "FLOURISHED_HEAD_VARIANT",
+        "D_reg_nearest": "lig_ch",
+        "D_reg_TI": 1.663,
+        "D_reg_inside": false,
+        "D_reg_top3": [
+          [
+            "g",
+            1.436
+          ],
+          [
+            "e",
+            1.527
+          ],
+          [
+            "lig_cph",
+            1.62
+          ]
+        ],
+        "D_head_nearest": "lig_ch",
+        "D_head_TI": 1.086,
+        "D_head_inside": true,
+        "D_head_top3": [
+          [
+            "lig_ch",
+            1.086
+          ],
+          [
+            "e",
+            1.365
+          ],
+          [
+            "t",
+            1.468
+          ]
+        ],
+        "v3_master_top3": [
+          [
+            "lig_ch",
+            0.2937
+          ],
+          [
+            "a",
+            0.339
+          ],
+          [
+            "lig_cth",
+            0.414
+          ]
+        ],
+        "context": {
+          "n_occ": 6,
+          "pos_counts": {
+            "fin": 6
+          },
+          "top_pages": [
+            [
+              "f86v3",
+              2
+            ],
+            [
+              "f111r",
+              2
+            ],
+            [
+              "f76v",
+              1
+            ],
+            [
+              "f112v",
+              1
+            ]
+          ],
+          "sections": {
+            "biological": 1,
+            "cosmological": 2,
+            "stars": 3
+          },
+          "hands": {
+            "2": 3,
+            "3": 3
+          },
+          "in_f57v_or_f66r": 0,
+          "sample_words": [
+            "loiii@175;",
+            "cheokaii@175;",
+            "daiiraii@175;",
+            "kai@175;",
+            "ainai@175;"
+          ]
+        }
+      },
+      "@169;": {
+        "svg": "at169.svg",
+        "classification": "GENUINE_DISTINCT_SIGN",
+        "D_reg_nearest": "e",
+        "D_reg_TI": 1.439,
+        "D_reg_inside": false,
+        "D_reg_top3": [
+          [
+            "e",
+            1.439
+          ],
+          [
+            "g",
+            1.553
+          ],
+          [
+            "lig_sh",
+            1.69
+          ]
+        ],
+        "D_head_nearest": "e",
+        "D_head_TI": 1.2,
+        "D_head_inside": false,
+        "D_head_top3": [
+          [
+            "e",
+            1.2
+          ],
+          [
+            "a",
+            1.531
+          ],
+          [
+            "t",
+            1.709
+          ]
+        ],
+        "v3_master_top3": [
+          [
+            "a",
+            0.3434
+          ],
+          [
+            "lig_ch",
+            0.3792
+          ],
+          [
+            "lig_ckh",
+            0.4117
+          ]
+        ],
+        "context": {
+          "n_occ": 5,
+          "pos_counts": {
+            "init": 4,
+            "solo": 1
+          },
+          "top_pages": [
+            [
+              "f57v",
+              4
+            ],
+            [
+              "f66r",
+              1
+            ]
+          ],
+          "sections": {
+            "cosmological": 4,
+            "text_only": 1
+          },
+          "hands": {
+            "1": 4,
+            "5": 1
+          },
+          "in_f57v_or_f66r": 5,
+          "sample_words": [
+            "@169;v",
+            "@169;v",
+            "@169;v",
+            "@169;v",
+            "@169;"
+          ]
+        }
+      },
+      "@170;": {
+        "svg": "at170.svg",
+        "classification": "GENUINE_DISTINCT_SIGN",
+        "D_reg_nearest": "lig_ch",
+        "D_reg_TI": 2.572,
+        "D_reg_inside": false,
+        "D_reg_top3": [
+          [
+            "g",
+            1.803
+          ],
+          [
+            "e",
+            1.887
+          ],
+          [
+            "lig_sh",
+            2.011
+          ]
+        ],
+        "D_head_nearest": "a",
+        "D_head_TI": 1.821,
+        "D_head_inside": false,
+        "D_head_top3": [
+          [
+            "i",
+            1.633
+          ],
+          [
+            "e",
+            1.786
+          ],
+          [
+            "a",
+            1.821
+          ]
+        ],
+        "v3_master_top3": [
+          [
+            "q",
+            0.5041
+          ],
+          [
+            "lig_ch",
+            0.5071
+          ],
+          [
+            "t",
+            0.5554
+          ]
+        ],
+        "context": {
+          "n_occ": 5,
+          "pos_counts": {
+            "solo": 5
+          },
+          "top_pages": [
+            [
+              "f57v",
+              5
+            ]
+          ],
+          "sections": {
+            "cosmological": 5
+          },
+          "hands": {
+            "1": 5
+          },
+          "in_f57v_or_f66r": 5,
+          "sample_words": [
+            "@170;",
+            "@170;",
+            "@170;",
+            "@170;",
+            "@170;"
+          ]
+        }
+      },
+      "@171;": {
+        "svg": "at171.svg",
+        "classification": "GENUINE_DISTINCT_SIGN",
+        "D_reg_nearest": "lig_ckh",
+        "D_reg_TI": 1.847,
+        "D_reg_inside": false,
+        "D_reg_top3": [
+          [
+            "g",
+            1.458
+          ],
+          [
+            "t",
+            1.539
+          ],
+          [
+            "k",
+            1.558
+          ]
+        ],
+        "D_head_nearest": "lig_ckh",
+        "D_head_TI": 1.614,
+        "D_head_inside": false,
+        "D_head_top3": [
+          [
+            "k",
+            1.403
+          ],
+          [
+            "t",
+            1.428
+          ],
+          [
+            "e",
+            1.512
+          ]
+        ],
+        "v3_master_top3": [
+          [
+            "s",
+            0.4034
+          ],
+          [
+            "lig_cth",
+            0.4132
+          ],
+          [
+            "k",
+            0.4301
+          ]
+        ],
+        "context": {
+          "n_occ": 5,
+          "pos_counts": {
+            "solo": 5
+          },
+          "top_pages": [
+            [
+              "f57v",
+              5
+            ]
+          ],
+          "sections": {
+            "cosmological": 5
+          },
+          "hands": {
+            "1": 5
+          },
+          "in_f57v_or_f66r": 5,
+          "sample_words": [
+            "@171;",
+            "@171;",
+            "@171;",
+            "@171;",
+            "@171;"
+          ]
+        }
+      },
+      "@196;": {
+        "svg": "at196.svg",
+        "classification": "GENUINE_DISTINCT_SIGN",
+        "D_reg_nearest": "n",
+        "D_reg_TI": 1.684,
+        "D_reg_inside": false,
+        "D_reg_top3": [
+          [
+            "g",
+            1.313
+          ],
+          [
+            "k",
+            1.621
+          ],
+          [
+            "t",
+            1.621
+          ]
+        ],
+        "D_head_nearest": "lig_sh",
+        "D_head_TI": 1.756,
+        "D_head_inside": false,
+        "D_head_top3": [
+          [
+            "e",
+            1.549
+          ],
+          [
+            "g",
+            1.651
+          ],
+          [
+            "t",
+            1.656
+          ]
+        ],
+        "v3_master_top3": [
+          [
+            "lig_cph",
+            0.395
+          ],
+          [
+            "lig_sh",
+            0.4006
+          ],
+          [
+            "m",
+            0.415
+          ]
+        ],
+        "context": {
+          "n_occ": 5,
+          "pos_counts": {
+            "med": 5
+          },
+          "top_pages": [
+            [
+              "f8r",
+              1
+            ],
+            [
+              "f8v",
+              1
+            ],
+            [
+              "f35r",
+              1
+            ],
+            [
+              "f42r",
+              1
+            ]
+          ],
+          "sections": {
+            "herbal": 4,
+            "astronomical": 1
+          },
+          "hands": {
+            "1": 4,
+            "4": 1
+          },
+          "in_f57v_or_f66r": 0,
+          "sample_words": [
+            "c@196;hey",
+            "sooc@196;h",
+            "c@196;hy",
+            "cthaihc@196;hy",
+            "@167;oeeodc@196;hy"
+          ]
+        }
+      },
+      "@140;": {
+        "svg": "at140.svg",
+        "classification": "STANDARD_GLYPH_VARIANT",
+        "D_reg_nearest": "y",
+        "D_reg_TI": 1.279,
+        "D_reg_inside": true,
+        "D_reg_top3": [
+          [
+            "n",
+            1.059
+          ],
+          [
+            "g",
+            1.118
+          ],
+          [
+            "y",
+            1.279
+          ]
+        ],
+        "D_head_nearest": "y",
+        "D_head_TI": 1.593,
+        "D_head_inside": false,
+        "D_head_top3": [
+          [
+            "n",
+            1.336
+          ],
+          [
+            "e",
+            1.345
+          ],
+          [
+            "lig_ch",
+            1.437
+          ]
+        ],
+        "v3_master_top3": [
+          [
+            "y",
+            0.2951
+          ],
+          [
+            "m",
+            0.3275
+          ],
+          [
+            "n",
+            0.3497
+          ]
+        ],
+        "context": {
+          "n_occ": 4,
+          "pos_counts": {
+            "fin": 1,
+            "solo": 3
+          },
+          "top_pages": [
+            [
+              "f49v",
+              3
+            ],
+            [
+              "f18v",
+              1
+            ]
+          ],
+          "sections": {
+            "herbal": 4
+          },
+          "hands": {
+            "1": 4
+          },
+          "in_f57v_or_f66r": 0,
+          "sample_words": [
+            "shy@140;",
+            "@140;",
+            "@140;",
+            "@140;"
+          ]
+        }
+      },
+      "@162;": {
+        "svg": "at162.svg",
+        "classification": "STANDARD_GLYPH_VARIANT",
+        "D_reg_nearest": "lig_ckh",
+        "D_reg_TI": 1.017,
+        "D_reg_inside": true,
+        "D_reg_top3": [
+          [
+            "lig_ckh",
+            1.017
+          ],
+          [
+            "f",
+            1.142
+          ],
+          [
+            "g",
+            1.145
+          ]
+        ],
+        "D_head_nearest": "lig_ckh",
+        "D_head_TI": 0.916,
+        "D_head_inside": true,
+        "D_head_top3": [
+          [
+            "lig_ckh",
+            0.916
+          ],
+          [
+            "f",
+            1.037
+          ],
+          [
+            "t",
+            1.064
+          ]
+        ],
+        "v3_master_top3": [
+          [
+            "lig_cth",
+            0.2184
+          ],
+          [
+            "lig_ckh",
+            0.2307
+          ],
+          [
+            "f",
+            0.2344
+          ]
+        ],
+        "context": {
+          "n_occ": 4,
+          "pos_counts": {
+            "med": 4
+          },
+          "top_pages": [
+            [
+              "f22r",
+              1
+            ],
+            [
+              "f48r",
+              1
+            ],
+            [
+              "f70v2",
+              1
+            ],
+            [
+              "f115r",
+              1
+            ]
+          ],
+          "sections": {
+            "herbal": 2,
+            "zodiac": 1,
+            "stars": 1
+          },
+          "hands": {
+            "1": 1,
+            "5": 1,
+            "4": 1,
+            "None": 1
+          },
+          "in_f57v_or_f66r": 0,
+          "sample_words": [
+            "c'@162;@136;",
+            "c@162;hy",
+            "c@162;ho",
+            "y@162;hy"
+          ]
+        }
+      },
+      "@191;": {
+        "svg": "at191.svg",
+        "classification": "GENUINE_DISTINCT_SIGN",
+        "D_reg_nearest": "e",
+        "D_reg_TI": 1.316,
+        "D_reg_inside": false,
+        "D_reg_top3": [
+          [
+            "e",
+            1.316
+          ],
+          [
+            "k",
+            1.521
+          ],
+          [
+            "t",
+            1.57
+          ]
+        ],
+        "D_head_nearest": "e",
+        "D_head_TI": 1.072,
+        "D_head_inside": false,
+        "D_head_top3": [
+          [
+            "e",
+            1.072
+          ],
+          [
+            "k",
+            1.626
+          ],
+          [
+            "lig_ckh",
+            1.658
+          ]
+        ],
+        "v3_master_top3": [
+          [
+            "e",
+            0.3105
+          ],
+          [
+            "lig_cth",
+            0.402
+          ],
+          [
+            "lig_cph",
+            0.4712
+          ]
+        ],
+        "context": {
+          "n_occ": 4,
+          "pos_counts": {
+            "med": 4
+          },
+          "top_pages": [
+            [
+              "f58v",
+              2
+            ],
+            [
+              "f42r",
+              1
+            ],
+            [
+              "f47r",
+              1
+            ]
+          ],
+          "sections": {
+            "herbal": 2,
+            "stars": 2
+          },
+          "hands": {
+            "1": 2,
+            "3": 2
+          },
+          "in_f57v_or_f66r": 0,
+          "sample_words": [
+            "ck@191;hy",
+            "ck@191;hey",
+            "sho@246;k@191;@191;hy",
+            "sho@246;k@191;@191;hy"
+          ]
+        }
+      },
+      "@192;": {
+        "svg": "at192.svg",
+        "classification": "STANDARD_GLYPH_VARIANT",
+        "D_reg_nearest": "n",
+        "D_reg_TI": 0.761,
+        "D_reg_inside": true,
+        "D_reg_top3": [
+          [
+            "n",
+            0.761
+          ],
+          [
+            "g",
+            1.314
+          ],
+          [
+            "s",
+            1.428
+          ]
+        ],
+        "D_head_nearest": "n",
+        "D_head_TI": 0.776,
+        "D_head_inside": true,
+        "D_head_top3": [
+          [
+            "n",
+            0.776
+          ],
+          [
+            "s",
+            1.437
+          ],
+          [
+            "g",
+            1.496
+          ]
+        ],
+        "v3_master_top3": [
+          [
+            "n",
+            0.2314
+          ],
+          [
+            "o",
+            0.2536
+          ],
+          [
+            "r",
+            0.2986
+          ]
+        ],
+        "context": {
+          "n_occ": 4,
+          "pos_counts": {
+            "init": 1,
+            "solo": 2,
+            "med": 1
+          },
+          "top_pages": [
+            [
+              "f49v",
+              2
+            ],
+            [
+              "f1r",
+              1
+            ],
+            [
+              "f72r3",
+              1
+            ]
+          ],
+          "sections": {
+            "text_only": 1,
+            "herbal": 2,
+            "zodiac": 1
+          },
+          "hands": {
+            "1": 3,
+            "4": 1
+          },
+          "in_f57v_or_f66r": 0,
+          "sample_words": [
+            "@192;chy",
+            "@192;",
+            "@192;",
+            "oto@192;aiin"
+          ]
+        }
+      },
+      "@206;": {
+        "svg": "at206.svg",
+        "classification": "STANDARD_GLYPH_VARIANT",
+        "D_reg_nearest": "n",
+        "D_reg_TI": 0.761,
+        "D_reg_inside": true,
+        "D_reg_top3": [
+          [
+            "n",
+            0.761
+          ],
+          [
+            "g",
+            1.314
+          ],
+          [
+            "s",
+            1.428
+          ]
+        ],
+        "D_head_nearest": "n",
+        "D_head_TI": 0.776,
+        "D_head_inside": true,
+        "D_head_top3": [
+          [
+            "n",
+            0.776
+          ],
+          [
+            "s",
+            1.437
+          ],
+          [
+            "g",
+            1.496
+          ]
+        ],
+        "v3_master_top3": [
+          [
+            "n",
+            0.2314
+          ],
+          [
+            "o",
+            0.2536
+          ],
+          [
+            "r",
+            0.2986
+          ]
+        ],
+        "context": {
+          "n_occ": 4,
+          "pos_counts": {
+            "init": 3,
+            "solo": 1
+          },
+          "top_pages": [
+            [
+              "f104v",
+              2
+            ],
+            [
+              "f78r",
+              1
+            ],
+            [
+              "f113v",
+              1
+            ]
+          ],
+          "sections": {
+            "biological": 1,
+            "stars": 3
+          },
+          "hands": {
+            "2": 1,
+            "3": 3
+          },
+          "in_f57v_or_f66r": 0,
+          "sample_words": [
+            "@206;ol",
+            "@206;ar",
+            "@206;",
+            "@206;aiin"
+          ]
+        }
+      },
+      "@246;": {
+        "svg": "at246.svg",
+        "classification": "STANDARD_GLYPH_VARIANT",
+        "D_reg_nearest": "lig_ckh",
+        "D_reg_TI": 0.954,
+        "D_reg_inside": true,
+        "D_reg_top3": [
+          [
+            "lig_ckh",
+            0.954
+          ],
+          [
+            "lig_cth",
+            1.088
+          ],
+          [
+            "g",
+            1.182
+          ]
+        ],
+        "D_head_nearest": "lig_ckh",
+        "D_head_TI": 0.877,
+        "D_head_inside": true,
+        "D_head_top3": [
+          [
+            "lig_ckh",
+            0.877
+          ],
+          [
+            "lig_cth",
+            1.112
+          ],
+          [
+            "t",
+            1.186
+          ]
+        ],
+        "v3_master_top3": [
+          [
+            "lig_cth",
+            0.2119
+          ],
+          [
+            "lig_ckh",
+            0.2179
+          ],
+          [
+            "lig_cph",
+            0.3332
+          ]
+        ],
+        "context": {
+          "n_occ": 4,
+          "pos_counts": {
+            "med": 2,
+            "init": 2
+          },
+          "top_pages": [
+            [
+              "f18r",
+              1
+            ],
+            [
+              "f45r",
+              1
+            ],
+            [
+              "f58v",
+              1
+            ],
+            [
+              "f102v1",
+              1
+            ]
+          ],
+          "sections": {
+            "herbal": 2,
+            "stars": 1,
+            "pharmaceutical": 1
+          },
+          "hands": {
+            "1": 3,
+            "3": 1
+          },
+          "in_f57v_or_f66r": 0,
+          "sample_words": [
+            "c@139;h@246;key",
+            "@246;thhey",
+            "sho@246;k@191;@191;hy",
+            "@246;khey"
+          ]
+        }
+      },
+      "@138;": {
+        "svg": "at138.svg",
+        "classification": "GENUINE_DISTINCT_SIGN",
+        "D_reg_nearest": "s",
+        "D_reg_TI": 1.539,
+        "D_reg_inside": false,
+        "D_reg_top3": [
+          [
+            "g",
+            1.299
+          ],
+          [
+            "d",
+            1.485
+          ],
+          [
+            "s",
+            1.539
+          ]
+        ],
+        "D_head_nearest": "o",
+        "D_head_TI": 1.77,
+        "D_head_inside": false,
+        "D_head_top3": [
+          [
+            "a",
+            1.123
+          ],
+          [
+            "e",
+            1.263
+          ],
+          [
+            "lig_ch",
+            1.273
+          ]
+        ],
+        "v3_master_top3": [
+          [
+            "l",
+            0.285
+          ],
+          [
+            "r",
+            0.3495
+          ],
+          [
+            "d",
+            0.3731
+          ]
+        ],
+        "context": {
+          "n_occ": 3,
+          "pos_counts": {
+            "init": 2,
+            "fin": 1
+          },
+          "top_pages": [
+            [
+              "f15v",
+              1
+            ],
+            [
+              "f26r",
+              1
+            ],
+            [
+              "f101v",
+              1
+            ]
+          ],
+          "sections": {
+            "herbal": 2,
+            "pharmaceutical": 1
+          },
+          "hands": {
+            "1": 2,
+            "2": 1
+          },
+          "in_f57v_or_f66r": 0,
+          "sample_words": [
+            "@138;chor",
+            "@138;aiin",
+            "keeol@138;"
+          ]
+        }
+      },
+      "@152;": {
+        "svg": "at152.svg",
+        "classification": "FLOURISHED_HEAD_VARIANT",
+        "D_reg_nearest": "p",
+        "D_reg_TI": 1.411,
+        "D_reg_inside": false,
+        "D_reg_top3": [
+          [
+            "k",
+            1.29
+          ],
+          [
+            "g",
+            1.303
+          ],
+          [
+            "p",
+            1.411
+          ]
+        ],
+        "D_head_nearest": "d",
+        "D_head_TI": 1.21,
+        "D_head_inside": true,
+        "D_head_top3": [
+          [
+            "d",
+            1.21
+          ],
+          [
+            "k",
+            1.28
+          ],
+          [
+            "f",
+            1.399
+          ]
+        ],
+        "v3_master_top3": [
+          [
+            "lig_ckh",
+            0.3292
+          ],
+          [
+            "k",
+            0.3571
+          ],
+          [
+            "lig_ch",
+            0.3581
+          ]
+        ],
+        "context": {
+          "n_occ": 3,
+          "pos_counts": {
+            "init": 2,
+            "med": 1
+          },
+          "top_pages": [
+            [
+              "f11v",
+              1
+            ],
+            [
+              "f36r",
+              1
+            ],
+            [
+              "f82v",
+              1
+            ]
+          ],
+          "sections": {
+            "herbal": 2,
+            "biological": 1
+          },
+          "hands": {
+            "1": 2,
+            "2": 1
+          },
+          "in_f57v_or_f66r": 0,
+          "sample_words": [
+            "@152;ar",
+            "@152;aiin",
+            "l@152;l"
+          ]
+        }
+      },
+      "@167;": {
+        "svg": "at167.svg",
+        "classification": "GENUINE_DISTINCT_SIGN",
+        "D_reg_nearest": "o",
+        "D_reg_TI": 3.261,
+        "D_reg_inside": false,
+        "D_reg_top3": [
+          [
+            "g",
+            1.568
+          ],
+          [
+            "k",
+            1.851
+          ],
+          [
+            "lig_cph",
+            2.006
+          ]
+        ],
+        "D_head_nearest": "k",
+        "D_head_TI": 1.672,
+        "D_head_inside": false,
+        "D_head_top3": [
+          [
+            "k",
+            1.672
+          ],
+          [
+            "d",
+            1.818
+          ],
+          [
+            "t",
+            1.836
+          ]
+        ],
+        "v3_master_top3": [
+          [
+            "o",
+            0.4925
+          ],
+          [
+            "k",
+            0.5225
+          ],
+          [
+            "lig_cph",
+            0.5385
+          ]
+        ],
+        "context": {
+          "n_occ": 3,
+          "pos_counts": {
+            "med": 2,
+            "init": 1
+          },
+          "top_pages": [
+            [
+              "f56r",
+              1
+            ],
+            [
+              "f68r1",
+              1
+            ],
+            [
+              "f68r2",
+              1
+            ]
+          ],
+          "sections": {
+            "herbal": 1,
+            "astronomical": 2
+          },
+          "hands": {
+            "1": 1,
+            "4": 2
+          },
+          "in_f57v_or_f66r": 0,
+          "sample_words": [
+            "o@167;chal",
+            "@167;oeeodc@196;hy",
+            "o@167;olchc@133;hy"
+          ]
+        }
+      },
+      "@176;": {
+        "svg": "at176.svg",
+        "classification": "STANDARD_GLYPH_VARIANT",
+        "D_reg_nearest": "e",
+        "D_reg_TI": 1.021,
+        "D_reg_inside": true,
+        "D_reg_top3": [
+          [
+            "e",
+            1.021
+          ],
+          [
+            "k",
+            1.025
+          ],
+          [
+            "g",
+            1.218
+          ]
+        ],
+        "D_head_nearest": "k",
+        "D_head_TI": 0.942,
+        "D_head_inside": true,
+        "D_head_top3": [
+          [
+            "e",
+            0.931
+          ],
+          [
+            "k",
+            0.942
+          ],
+          [
+            "t",
+            1.183
+          ]
+        ],
+        "v3_master_top3": [
+          [
+            "e",
+            0.2585
+          ],
+          [
+            "f",
+            0.3223
+          ],
+          [
+            "l",
+            0.3226
+          ]
+        ],
+        "context": {
+          "n_occ": 3,
+          "pos_counts": {
+            "med": 1,
+            "init": 2
+          },
+          "top_pages": [
+            [
+              "f78r",
+              2
+            ],
+            [
+              "f26v",
+              1
+            ]
+          ],
+          "sections": {
+            "herbal": 1,
+            "biological": 2
+          },
+          "hands": {
+            "2": 3
+          },
+          "in_f57v_or_f66r": 0,
+          "sample_words": [
+            "c@176;hdy",
+            "@176;am",
+            "@176;orain"
+          ]
+        }
+      },
+      "@204;": {
+        "svg": "at204.svg",
+        "classification": "GENUINE_DISTINCT_SIGN",
+        "D_reg_nearest": "o",
+        "D_reg_TI": 1.626,
+        "D_reg_inside": false,
+        "D_reg_top3": [
+          [
+            "a",
+            1.291
+          ],
+          [
+            "e",
+            1.431
+          ],
+          [
+            "g",
+            1.432
+          ]
+        ],
+        "D_head_nearest": "o",
+        "D_head_TI": 2.031,
+        "D_head_inside": false,
+        "D_head_top3": [
+          [
+            "a",
+            1.271
+          ],
+          [
+            "e",
+            1.418
+          ],
+          [
+            "d",
+            1.757
+          ]
+        ],
+        "v3_master_top3": [
+          [
+            "o",
+            0.2547
+          ],
+          [
+            "a",
+            0.3101
+          ],
+          [
+            "y",
+            0.4175
+          ]
+        ],
+        "context": {
+          "n_occ": 3,
+          "pos_counts": {
+            "med": 2,
+            "fin": 1
+          },
+          "top_pages": [
+            [
+              "f69v",
+              2
+            ],
+            [
+              "f68r3",
+              1
+            ]
+          ],
+          "sections": {
+            "astronomical": 1,
+            "cosmological": 2
+          },
+          "hands": {
+            "4": 3
+          },
+          "in_f57v_or_f66r": 0,
+          "sample_words": [
+            "qoeeectc@204;g",
+            "c@204;teeo",
+            "ykac@204;"
+          ]
+        }
+      },
+      "@243;": {
+        "svg": "at243.svg",
+        "classification": "STANDARD_GLYPH_VARIANT",
+        "D_reg_nearest": "n",
+        "D_reg_TI": 0.761,
+        "D_reg_inside": true,
+        "D_reg_top3": [
+          [
+            "n",
+            0.761
+          ],
+          [
+            "g",
+            1.314
+          ],
+          [
+            "s",
+            1.428
+          ]
+        ],
+        "D_head_nearest": "n",
+        "D_head_TI": 0.776,
+        "D_head_inside": true,
+        "D_head_top3": [
+          [
+            "n",
+            0.776
+          ],
+          [
+            "s",
+            1.437
+          ],
+          [
+            "g",
+            1.496
+          ]
+        ],
+        "v3_master_top3": [
+          [
+            "n",
+            0.2314
+          ],
+          [
+            "o",
+            0.2536
+          ],
+          [
+            "r",
+            0.2986
+          ]
+        ],
+        "context": {
+          "n_occ": 3,
+          "pos_counts": {
+            "solo": 3
+          },
+          "top_pages": [
+            [
+              "f19r",
+              1
+            ],
+            [
+              "f20r",
+              1
+            ],
+            [
+              "f49v",
+              1
+            ]
+          ],
+          "sections": {
+            "herbal": 3
+          },
+          "hands": {
+            "1": 3
+          },
+          "in_f57v_or_f66r": 0,
+          "sample_words": [
+            "@243;",
+            "@243;",
+            "@243;"
+          ]
+        }
+      },
+      "@165;": {
+        "svg": "at165.svg",
+        "classification": "STANDARD_GLYPH_VARIANT",
+        "D_reg_nearest": "f",
+        "D_reg_TI": 0.936,
+        "D_reg_inside": true,
+        "D_reg_top3": [
+          [
+            "f",
+            0.936
+          ],
+          [
+            "g",
+            1.03
+          ],
+          [
+            "k",
+            1.113
+          ]
+        ],
+        "D_head_nearest": "f",
+        "D_head_TI": 0.976,
+        "D_head_inside": true,
+        "D_head_top3": [
+          [
+            "f",
+            0.976
+          ],
+          [
+            "t",
+            1.01
+          ],
+          [
+            "p",
+            1.148
+          ]
+        ],
+        "v3_master_top3": [
+          [
+            "q",
+            0.208
+          ],
+          [
+            "m",
+            0.2314
+          ],
+          [
+            "f",
+            0.2407
+          ]
+        ],
+        "context": {
+          "n_occ": 1,
+          "pos_counts": {
+            "fin": 1
+          },
+          "top_pages": [
+            [
+              "f54r",
+              1
+            ]
+          ],
+          "sections": {
+            "herbal": 1
+          },
+          "hands": {
+            "1": 1
+          },
+          "in_f57v_or_f66r": 0,
+          "sample_words": [
+            "cho@165;"
+          ]
+        }
+      }
+    }
+  },
+  "elapsed_sec": 42.89
+}

@@ -1,0 +1,137 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://iiif-collection.lib.uchicago.edu/object/ark:/61001/b2rb20452q8z.json",
+    "@type": "sc:Manifest",
+    "attribution": "The University of Chicago Library",
+    "description": "Fragment of one parchment leaf. Unidentified (letters and number like a calendar, table of contents?) text in Latin. 15th century?",
+    "label": "Fragment of one parchment leaf. Unidentified (letters and number like a calendar, table of contents?) text in Latin. 15th century?",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "metadata": [
+        {
+            "label": "Identifier",
+            "value": "https://iiif-collection.lib.uchicago.edu/object/ark:/61001/b2rb20452q8z.json"
+        },
+        {
+            "label": "Title",
+            "value": "Fragment of one parchment leaf. Unidentified (letters and number like a calendar, table of contents?) text in Latin. 15th century?"
+        },
+        {
+            "label": "Creator",
+            "value": "University of Chicago."
+        },
+        {
+            "label": "Title",
+            "value": "Wandel Fragment Ms. 94"
+        },
+        {
+            "label": "Attribution",
+            "value": "University of Chicago Library"
+        },
+        {
+            "label": "ARK Identifier",
+            "value": "ark:61001/b2rb20452q8z"
+        },
+        {
+            "label": "License",
+            "value": "<a href=\"https://creativecommons.org/licenses/by-nc/4.0/\">https://creativecommons.org/licenses/by-nc/4.0/</a>"
+        }
+    ],
+    "sequences": [
+        {
+            "@id": "https://iiif-collection.lib.uchicago.edu/object/ark:/61001/b2rb20452q8z.json#sequence",
+            "@type": "sc:Sequence",
+            "canvases": [
+                {
+                    "@id": "https://55c3800e-1c50-4a2d-b781-009843981f58",
+                    "@type": "sc:Canvas",
+                    "height": 2499,
+                    "images": [
+                        {
+                            "@id": "https://8d814916-3493-4b54-a1b0-b8ad4d5e9904",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://55c3800e-1c50-4a2d-b781-009843981f58",
+                            "resource": {
+                                "@id": "https://5eb682dd-26f1-440c-9ced-3c4033e5ee5f",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "height": 2499,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/level2.json",
+                                    "@id": "https://iiif-server.lib.uchicago.edu/ark%3A61001%2Fb2rb20452q8z%2F00000001",
+                                    "profile": "http://iiif.io/api/image/2/level1.json"
+                                },
+                                "width": 2110
+                            }
+                        }
+                    ],
+                    "label": "Image 001",
+                    "thumbnail": [
+                        {
+                            "@id": "https://iiif-server.lib.uchicago.edu/ark%3A61001%2Fb2rb20452q8z%2F00000001/full/200,/0/default.jpg",
+                            "@type": "dctypes:Image",
+                            "format": "image/jpeg",
+                            "height": 236,
+                            "service": [
+                                {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://iiif-server.lib.uchicago.edu/ark%3A61001%2Fb2rb20452q8z%2F00000001",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            ],
+                            "width": 200
+                        }
+                    ],
+                    "width": 2110
+                },
+                {
+                    "@id": "https://fd4c556e-ae28-4518-a351-3595db8d7363",
+                    "@type": "sc:Canvas",
+                    "height": 2689,
+                    "images": [
+                        {
+                            "@id": "https://bd52871b-d71d-468f-a209-fbabdb58c9c7",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://fd4c556e-ae28-4518-a351-3595db8d7363",
+                            "resource": {
+                                "@id": "https://dd44d8f7-d6a4-4846-bd0c-db692a03bbf2",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "height": 2499,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/level2.json",
+                                    "@id": "https://iiif-server.lib.uchicago.edu/ark%3A61001%2Fb2rb20452q8z%2F00000002",
+                                    "profile": "http://iiif.io/api/image/2/level1.json"
+                                },
+                                "width": 2110
+                            }
+                        }
+                    ],
+                    "label": "Image 002",
+                    "thumbnail": [
+                        {
+                            "@id": "https://iiif-server.lib.uchicago.edu/ark%3A61001%2Fb2rb20452q8z%2F00000002/full/200,/0/default.jpg",
+                            "@type": "dctypes:Image",
+                            "format": "image/jpeg",
+                            "height": 240,
+                            "service": [
+                                {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://iiif-server.lib.uchicago.edu/ark%3A61001%2Fb2rb20452q8z%2F00000002",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            ],
+                            "width": 200
+                        }
+                    ],
+                    "width": 2233
+                }
+            ],
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "viewingHint": "paged"
+        }
+    ],
+    "viewingDirection": "left-to-right"
+}

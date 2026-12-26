@@ -1,0 +1,167 @@
+{
+ "pinyin_bible_num": {
+  "group": "ISO",
+  "source": "christos-c/bible-corpus Chinese.xml (Chinese Union Version, CC0) + Unihan kMandarin (first reading)",
+  "form": "letters + final tone unit T1-T4",
+  "missing": {},
+  "n_words": 30000,
+  "n_units_types": 30,
+  "mean_len": 3.685,
+  "sample": "qiT3 chuT1 shenT2 chuangT4 zaoT4 tianT1 de de shiT4 kongT1 xuT1 hunT4 dunT4 yuanT1"
+ },
+ "pinyin_bible_marks": {
+  "group": "ISO",
+  "source": "christos-c/bible-corpus Chinese.xml (Chinese Union Version, CC0) + Unihan kMandarin",
+  "form": "tone-marked vowel as one letter",
+  "n_words": 30000,
+  "n_units_types": 49,
+  "mean_len": 2.761,
+  "sample": "qǐ chū shén chuàng zào tiān de de shì kōng xū hùn dùn yuān"
+ },
+ "pinyin_bible_plain": {
+  "group": "ISO",
+  "source": "christos-c/bible-corpus Chinese.xml (Chinese Union Version, CC0) + Unihan kMandarin",
+  "form": "no tone",
+  "n_words": 30000,
+  "n_units_types": 26,
+  "mean_len": 2.761,
+  "sample": "qi chu shen chuang zao tian de de shi kong xu hun dun yuan"
+ },
+ "jyutping_bible": {
+  "group": "ISO",
+  "source": "christos-c/bible-corpus Chinese.xml (Chinese Union Version, CC0) + Unihan kCantonese (Jyutping, first reading)",
+  "form": "letters + final tone unit T1-T6",
+  "note": "Cantonese readings of a Mandarin-register written text",
+  "n_words": 30000,
+  "n_units_types": 28,
+  "mean_len": 4.121,
+  "sample": "heiT2 coT1 sanT4 congT3 zouT6 tinT1 deiT6 deiT6 siT6 hungT1 heoiT1 wanT6 deonT6 jyunT1"
+ },
+ "pinyin_classical_num": {
+  "group": "ISO",
+  "source": "round 15 corpus chinese_classical (UD_Classical_Chinese-Kyoto, CC BY-SA 4.0)",
+  "form": "letters + final tone unit",
+  "n_words": 30000,
+  "n_units_types": 31,
+  "mean_len": 4.027,
+  "sample": "xueT2 erT2 pianT1 diT4 yiT1 ziT3 yueT1 xueT2 erT2 shiT2 xiT2 zhiT1 buT4 yiT4"
+ },
+ "viet_tone": {
+  "group": "ISO",
+  "source": "data15/raw/bible_vietnamese/Vietnamese.xml (christos-c/bible-corpus, CC0), from Genesis",
+  "form": "vowel-quality letters kept, tone as final unit",
+  "n_words": 30000,
+  "n_units_types": 35,
+  "mean_len": 3.729,
+  "sample": "ban đâuT` đưcT' chuaT' trơiT` dưngT. nên trơiT` đâtT' vaT? đâtT' laT` vô hinhT`"
+ },
+ "viet_marks": {
+  "group": "ISO",
+  "source": "data15/raw/bible_vietnamese/Vietnamese.xml (christos-c/bible-corpus, CC0), from Genesis",
+  "form": "orthography, precomposed letters",
+  "n_words": 30000,
+  "n_units_types": 87,
+  "mean_len": 3.095,
+  "sample": "ban đầu đức chúa trời dựng nên trời đất vả đất là vô hình"
+ },
+ "viet_plain": {
+  "group": "ISO",
+  "source": "data15/raw/bible_vietnamese/Vietnamese.xml (christos-c/bible-corpus, CC0), from Genesis",
+  "form": "all diacritics removed, đ->d",
+  "n_words": 30000,
+  "n_units_types": 22,
+  "mean_len": 3.095,
+  "sample": "ban dau duc chua troi dung nen troi dat va dat la vo hinh"
+ },
+ "burmese_rom": {
+  "group": "ISO",
+  "source": "christos-c/bible-corpus Burmese.xml (CC0)",
+  "form": "sylbreak regex (Ye Kyaw Thu) + round-79 MLC-like character table; tone units . and :",
+  "dropped_syllables": 2111,
+  "n_words": 30000,
+  "n_units_types": 22,
+  "mean_len": 3.25,
+  "sample": "a ca a u: bhu ra: sa hkang sany kaung: kang nhang. mre kri:"
+ },
+ "yoruba_tone": {
+  "group": "TON",
+  "source": "eBible.org yor (Biblica 2017, CC BY-SA 4.0), plain-text chapters from Genesis",
+  "form": "underdot letters kept, acute/grave as unit H/L after the vowel",
+  "n_words": 30000,
+  "n_units_types": 26,
+  "mean_len": 4.183,
+  "sample": "iLweH gẹnẹsisi niH iLbẹLrẹL ohun gbogbo ọlọHrun daH aLwọn ọLrun aLti ayeH ayeH siL"
+ },
+ "yoruba_plain": {
+  "group": "TON",
+  "source": "eBible.org yor (Biblica 2017, CC BY-SA 4.0), plain-text chapters from Genesis",
+  "form": "tone marks removed",
+  "n_words": 30000,
+  "n_units_types": 24,
+  "mean_len": 3.22,
+  "sample": "iwe gẹnẹsisi ni ibẹrẹ ohun gbogbo ọlọrun da awọn ọrun ati aye aye si"
+ },
+ "ewe": {
+  "group": "TON",
+  "source": "christos-c/bible-corpus Ewe-NT.xml (CC0)",
+  "form": "orthographic words, NFC letters",
+  "n_words": 30000,
+  "n_units_types": 41,
+  "mean_len": 3.589,
+  "sample": "yesu kristo enye abraham kple fia david ƒe dzidzimevi eƒe dzidzime lae nye esi"
+ },
+ "finnish": {
+  "group": "AGG",
+  "source": "christos-c/bible-corpus Finnish.xml (CC0)",
+  "form": "orthographic words, NFC letters",
+  "n_words": 30000,
+  "n_units_types": 23,
+  "mean_len": 5.877,
+  "sample": "alussa loi jumala taivaan ja maan ja maa oli autio ja tyhjä ja pimeys"
+ },
+ "turkish": {
+  "group": "AGG",
+  "source": "round 15 corpus turkish_bible (christos-c, CC0)",
+  "n_words": 30000,
+  "n_units_types": 32,
+  "mean_len": 6.117,
+  "sample": "isanın kral hirodes devrinde yahudiyenin beytlehem kentinde doğmasından sonra bazı yıldızbilimciler doğudan yeruşalime gelip"
+ },
+ "latin_bede": {
+  "group": "INF",
+  "source": "round 44 latin_bede (data10, Bede HE)",
+  "n_words": 30000,
+  "n_units_types": 24,
+  "mean_len": 6.115,
+  "sample": "brittania oceani insula cui quondam albion nomen fuit inter septentrionem et occidentem locata est"
+ },
+ "lines:tang_pinyin": {
+  "source": "chinese-poetry/chinese-poetry 全唐诗 poet.tang.1000-3999.json (MIT repo; Tang texts public domain) + Unihan kMandarin",
+  "form": "pinyin num; each poem a paragraph; a line = text between ，。！？；",
+  "n_lines": 29305
+ },
+ "lines:kieu_viet_tone": {
+  "source": "Nguyễn Du, Truyện Kiều, vi.wikisource (public domain text)",
+  "form": "viet_tone; each verse line a line; one paragraph per page",
+  "n_lines": 3254
+ },
+ "thai_rtgs": {
+  "group": "ISO",
+  "source": "christos-c/bible-corpus Thai.xml (CC0)",
+  "form": "PyThaiNLP 5.4.0 syllable_tokenize + romanize(royin) (RTGS, no tones)",
+  "dropped_empty_syllables": 665,
+  "n_words": 30000,
+  "n_units_types": 21,
+  "mean_len": 3.349,
+  "sample": "nai roem raek nan phra chao throng nenmit srang fa lae phaen din lok"
+ },
+ "japanese_mora": {
+  "group": "SYL",
+  "source": "christos-c/bible-corpus Japanese.xml (CC0)",
+  "form": "pykakasi kana readings, split by mora, each mora romanized (Hepburn) as one word",
+  "n_words": 30000,
+  "n_units_types": 23,
+  "mean_len": 1.898,
+  "sample": "ha ji me ni ka mi ha te n to chi to wo so"
+ }
+}

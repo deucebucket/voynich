@@ -1,0 +1,234 @@
+{
+  "seed": 12101,
+  "n_seeds": 30,
+  "n_perm_pilot": 400,
+  "elapsed_s": 108.41,
+  "junction_counts_qhl": {
+    "facing": 56,
+    "turns": 92,
+    "conj_nonadj": 94,
+    "next_seq": 148
+  },
+  "controls": {
+    "neg_page_shuffle": {
+      "facing": {
+        "power_or_fpr": 0.067,
+        "mean_ratio": 1.0006
+      },
+      "turns": {
+        "power_or_fpr": 0.167,
+        "mean_ratio": 1.0137
+      },
+      "conj_nonadj": {
+        "power_or_fpr": 0.067,
+        "mean_ratio": 1.0069
+      },
+      "next_seq": {
+        "power_or_fpr": 0.1,
+        "mean_ratio": 1.0079
+      },
+      "facing_bx": {
+        "power_or_fpr": 0.067,
+        "mean_ratio": 1.0092
+      },
+      "turns_bx": {
+        "power_or_fpr": 0.067,
+        "mean_ratio": 1.0313
+      },
+      "conj_bx": {
+        "power_or_fpr": 0.1,
+        "mean_ratio": 1.0249
+      }
+    },
+    "neg_line_indep": {
+      "facing": {
+        "power_or_fpr": 0.0,
+        "mean_ratio": 0.9835
+      },
+      "turns": {
+        "power_or_fpr": 0.033,
+        "mean_ratio": 0.9993
+      },
+      "conj_nonadj": {
+        "power_or_fpr": 0.167,
+        "mean_ratio": 1.0266
+      },
+      "next_seq": {
+        "power_or_fpr": 0.0,
+        "mean_ratio": 0.9934
+      },
+      "facing_bx": {
+        "power_or_fpr": 0.0,
+        "mean_ratio": 0.9785
+      },
+      "turns_bx": {
+        "power_or_fpr": 0.0,
+        "mean_ratio": 1.0109
+      },
+      "conj_bx": {
+        "power_or_fpr": 0.1,
+        "mean_ratio": 1.0428
+      }
+    },
+    "pos_seq_copy": {
+      "facing": {
+        "power_or_fpr": 1.0,
+        "mean_ratio": 1.3665
+      },
+      "turns": {
+        "power_or_fpr": 1.0,
+        "mean_ratio": 1.3706
+      },
+      "conj_nonadj": {
+        "power_or_fpr": 0.0,
+        "mean_ratio": 0.96
+      },
+      "next_seq": {
+        "power_or_fpr": 1.0,
+        "mean_ratio": 1.3681
+      },
+      "facing_bx": {
+        "power_or_fpr": 0.9,
+        "mean_ratio": 1.4142
+      },
+      "turns_bx": {
+        "power_or_fpr": 0.8,
+        "mean_ratio": 1.4075
+      },
+      "conj_bx": {
+        "power_or_fpr": 0.033,
+        "mean_ratio": 1.0008
+      }
+    },
+    "pos_sight_facing": {
+      "facing": {
+        "power_or_fpr": 1.0,
+        "mean_ratio": 1.4138
+      },
+      "turns": {
+        "power_or_fpr": 0.067,
+        "mean_ratio": 1.005
+      },
+      "conj_nonadj": {
+        "power_or_fpr": 0.067,
+        "mean_ratio": 1.0195
+      },
+      "next_seq": {
+        "power_or_fpr": 0.933,
+        "mean_ratio": 1.1648
+      },
+      "facing_bx": {
+        "power_or_fpr": 0.833,
+        "mean_ratio": 1.4448
+      },
+      "turns_bx": {
+        "power_or_fpr": 0.067,
+        "mean_ratio": 1.0296
+      },
+      "conj_bx": {
+        "power_or_fpr": 0.1,
+        "mean_ratio": 1.0209
+      }
+    },
+    "pos_state_turn": {
+      "facing": {
+        "power_or_fpr": 0.067,
+        "mean_ratio": 1.0011
+      },
+      "turns": {
+        "power_or_fpr": 1.0,
+        "mean_ratio": 1.3716
+      },
+      "conj_nonadj": {
+        "power_or_fpr": 0.0,
+        "mean_ratio": 0.9655
+      },
+      "next_seq": {
+        "power_or_fpr": 1.0,
+        "mean_ratio": 1.2258
+      },
+      "facing_bx": {
+        "power_or_fpr": 0.0,
+        "mean_ratio": 1.01
+      },
+      "turns_bx": {
+        "power_or_fpr": 0.867,
+        "mean_ratio": 1.3843
+      },
+      "conj_bx": {
+        "power_or_fpr": 0.033,
+        "mean_ratio": 1.006
+      }
+    },
+    "pos_conj_bif": {
+      "facing": {
+        "power_or_fpr": 0.067,
+        "mean_ratio": 0.9944
+      },
+      "turns": {
+        "power_or_fpr": 0.033,
+        "mean_ratio": 0.9943
+      },
+      "conj_nonadj": {
+        "power_or_fpr": 1.0,
+        "mean_ratio": 1.3797
+      },
+      "next_seq": {
+        "power_or_fpr": 0.033,
+        "mean_ratio": 0.9951
+      },
+      "facing_bx": {
+        "power_or_fpr": 0.033,
+        "mean_ratio": 1.0138
+      },
+      "turns_bx": {
+        "power_or_fpr": 0.067,
+        "mean_ratio": 1.0371
+      },
+      "conj_bx": {
+        "power_or_fpr": 0.933,
+        "mean_ratio": 1.4432
+      }
+    },
+    "pos_cross_drift": {
+      "facing": {
+        "power_or_fpr": 0.6,
+        "mean_ratio": 1.162
+      },
+      "turns": {
+        "power_or_fpr": 0.567,
+        "mean_ratio": 1.1332
+      },
+      "conj_nonadj": {
+        "power_or_fpr": 0.0,
+        "mean_ratio": 0.9193
+      },
+      "next_seq": {
+        "power_or_fpr": 0.967,
+        "mean_ratio": 1.1434
+      },
+      "facing_bx": {
+        "power_or_fpr": 0.167,
+        "mean_ratio": 1.0541
+      },
+      "turns_bx": {
+        "power_or_fpr": 0.067,
+        "mean_ratio": 0.9989
+      },
+      "conj_bx": {
+        "power_or_fpr": 0.1,
+        "mean_ratio": 1.0323
+      }
+    }
+  },
+  "gates": {
+    "neg_page_shuffle_ok": false,
+    "neg_line_indep_ok": false,
+    "pos_seq_copy_ok": true,
+    "pos_sight_facing_ok": true,
+    "pos_state_turn_ok": true,
+    "pos_conj_bif_ok": true,
+    "pos_drift_elevates_whole_not_bx": true
+  },
+  "all_gates_pass": false
+}

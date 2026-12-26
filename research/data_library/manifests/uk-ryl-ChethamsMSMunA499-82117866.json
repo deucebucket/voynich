@@ -1,0 +1,153 @@
+{
+  "@context" : "http://iiif.io/api/presentation/2/context.json",
+  "@type" : "sc:Manifest",
+  "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~508782~117866/manifest",
+  "label" : "Astrologica",
+  "attribution" : "Medieval Collection",
+  "service" : {
+    "@context" : "http://iiif.io/api/search/1/context.json",
+    "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/services/Man4MedievalVC~4~4~508782~117866/search",
+    "profile" : "http://iiif.io/api/search/1/search"
+  },
+  "sequences" : [ {
+    "@type" : "sc:Sequence",
+    "canvases" : [ {
+      "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~508782~117866/canvas/c1",
+      "@type" : "sc:Canvas",
+      "label" : "Astrologica",
+      "description" : "",
+      "metadata" : [ {
+        "label" : "Image Number",
+        "value" : "Chethams_A.4.99_014"
+      }, {
+        "label" : "Reference Number",
+        "value" : "Chetham's MS Mun.A.4.99"
+      }, {
+        "label" : "Image Title",
+        "value" : "Astrologica"
+      }, {
+        "label" : "Parent Work Title",
+        "value" : "Astrologica"
+      }, {
+        "label" : "Alternative Parent Work Title",
+        "value" : "Kalendrier des bergers"
+      }, {
+        "label" : "Alternative Parent Work Title",
+        "value" : "Shepherd's calendar"
+      }, {
+        "label" : "Date Created",
+        "value" : "15th century [mid]"
+      }, {
+        "label" : "Page",
+        "value" : "1v"
+      }, {
+        "label" : "Image Sequence Number",
+        "value" : "001v"
+      }, {
+        "label" : "Description",
+        "value" : "Astrological and astronomical work containing volvelles, tables, charts of eclipses and other astronomical phenomena; with calendars and weather forecasting advice correlated with medical and therapeutic information. Also includes the labours of the twelve months."
+      }, {
+        "label" : "Language Code",
+        "value" : "enm-GB"
+      }, {
+        "label" : "Language Code",
+        "value" : "lat-GB"
+      }, {
+        "label" : "Subject",
+        "value" : "Calendars"
+      }, {
+        "label" : "Subject",
+        "value" : "Astrology--History"
+      }, {
+        "label" : "Subject",
+        "value" : "Astronomy Charts, diagrams, etc."
+      }, {
+        "label" : "Category of Material",
+        "value" : "Manuscripts"
+      }, {
+        "label" : "Sub-Category",
+        "value" : "Codex"
+      }, {
+        "label" : "Technique Used",
+        "value" : "Drawing (image-making)"
+      }, {
+        "label" : "Technique Used",
+        "value" : "Handwriting"
+      }, {
+        "label" : "Medium",
+        "value" : "Ink"
+      }, {
+        "label" : "Support",
+        "value" : "Parchment"
+      }, {
+        "label" : "Time Period Covered",
+        "value" : "1200 - 1500 CE"
+      }, {
+        "label" : "Item Height",
+        "value" : "186 mm"
+      }, {
+        "label" : "Item Width",
+        "value" : "188 mm"
+      }, {
+        "label" : "Current Repository",
+        "value" : "Chetham's Library, Manchester, UK."
+      }, {
+        "label" : "Rights Holder - Image",
+        "value" : "Chetham's Library, Manchester, UK."
+      }, {
+        "label" : "Rights holder - Work",
+        "value" : "Chetham's Library, Manchester, UK."
+      }, {
+        "label" : "Bibliographic Citation",
+        "value" : "Radermacher, Annabel, 'Patterns in time: an examination of a 15th century manuscript from Chetham's Library', Manchester: University of Manchester, 1994 (Unpublished thesis)"
+      }, {
+        "label" : "Date Captured (yyyy-mm-dd)",
+        "value" : "2009-12-03"
+      }, {
+        "label" : "Multi Page Number",
+        "value" : "70"
+      }, {
+        "label" : "Image Creation Technique",
+        "value" : "Digital capture by The University of Manchester Library"
+      }, {
+        "label" : "Date Image Added (yyyy-mm)",
+        "value" : "2010-03"
+      }, {
+        "label" : "Metadata Language",
+        "value" : "eng-GB"
+      }, {
+        "label" : "Collection Code",
+        "value" : "Medieval"
+      } ],
+      "thumbnail" : {
+        "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~508782~117866/full/!96,96/0/default.jpg",
+        "format" : "image/jpeg"
+      },
+      "images" : [ {
+        "@type" : "oa:Annotation",
+        "motivation" : "sc:painting",
+        "resource" : {
+          "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~508782~117866/full/!1024,1024/0/default.jpg",
+          "@type" : "dctypes:Image",
+          "service" : {
+            "@context" : "http://iiif.io/api/image/2/context.json",
+            "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~508782~117866",
+            "profile" : "http://iiif.io/api/image/2/level1.json",
+            "protocol" : "http://iiif.io/api/image"
+          },
+          "format" : "image/jpeg",
+          "width" : 4784,
+          "height" : 4919
+        },
+        "on" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~508782~117866/canvas/c1"
+      } ],
+      "width" : 4784,
+      "height" : 4919
+    } ]
+  } ],
+  "logo" : {
+    "@id" : "https://luna.manchester.ac.uk/luna/images/LUNAIIIF80.png",
+    "format" : "image/png"
+  },
+  "related" : "https://luna.manchester.ac.uk/luna/servlet/detail/Man4MedievalVC~4~4~508782~117866"
+}

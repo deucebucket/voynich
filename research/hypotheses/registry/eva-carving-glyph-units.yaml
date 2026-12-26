@@ -1,0 +1,31 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "eva-carving-glyph-units"
+title: "EVA's carving (one EVA letter or bench = one unit) is a sound inventory: findings do not depend on it (widely used)"
+family: "other"
+owner_words: null
+owner_sources: null
+issues: []
+predictions:
+  - "Voynich h2 stays below every language control whatever alphabet carves the ink"
+simulator: null
+positive_controls:
+  - "Bede re-carved into minims moves h2 by 0.82 bits (method sees carving)"
+nulls:
+  - "Bede one-to-one relabelling (h2 unchanged)"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts114/PREREG114_RESEARCHER_ALPHABETS.md B3"
+  G2:
+    status: "detectable"
+    evidence: "Bede letters h2 3.47, written in minims 2.66, with ligature units 3.65; relabelled identical."
+  G3:
+    status: "untested"
+    evidence: "Not run."
+  G4:
+    status: "consistent"
+    evidence: "scripts114/REPORT114_RESEARCHER_ALPHABETS.md B3: Voynich h2 2.33-2.91 over nine carvings (EVA strokes 2.33, corpus-10b glyphs 2.61, Currier 2.66, FSG 2.59, Stolfi elements 2.73, v101 2.91), each below Bede's letters (3.47) and Dante's (3.38)."
+  G5:
+    status: "fragile"
+    evidence: "The preregistered strict rule fails: Bede written in minims has h2 2.66, which v101 (2.91), Stolfi elements (2.73) and Currier (2.660) do not beat. Like-for-like it holds (EVA strokes 2.33 < Bede minims 2.66; merged alphabets 2.59-2.91 < Bede letters 3.47)."
+verdict: "The low-h2 finding keeps its direction in every carving compared like with like, but its size depends on the carving: Latin written stroke by stroke, the way a scribe writes minims, reaches Voynich's EVA-glyph h2. Quote h2 with its carving."

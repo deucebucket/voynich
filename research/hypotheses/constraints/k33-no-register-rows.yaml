@@ -1,0 +1,19 @@
+id: "k33-no-register-rows"
+code: "K33"
+title: "No section has register-like rows (rows repeating with one or two fields changed), and labels do not recur on their own page"
+strength: "consistent"
+kind: "rejection"
+statement: "T4 is informative and fails everywhere: biological 0 of 12,628 same-page line pairs share 3 of 5 slot words (null 0.3; simulated register 1,139), all other sections 0. T3: biological labels occur in their page's text at 24.4% against 23.8% shuffled (p 0.48); no section passes."
+evidence:
+  - "scripts36/REPORT36_STRUCTURE_FINDER.md"
+  - "results36/t1_t2_t4.json"
+  - "results36/t3_labels.json"
+caveats:
+  - "Rules out a one-entry-per-line, fixed-slot layout only; entries that wrap lines or prose entries are not excluded."
+  - "T2 templates are uninformative (Timm, Bede and Italian beat the slot-marginal null)."
+  - "Corpus 10b; not run on a second transliteration."
+cells:
+  - {"c": "bathhouse-brothel-register", "r": "contradicts", "why": "Its own registered prediction (rows with changed fields) fails in every section."}
+  - {"c": "obstetric-casebook", "r": "contradicts", "why": "Its label-recurrence leg is not supported on the own-page test; other legs untouched.", "scope": "leg"}
+  - {"c": "time-value-log-4o-gallows", "r": "compatible", "why": "Its log has one entry per line; round 34 tests it separately."}
+  - {"c": "working-notebook", "r": "contradicts", "why": "The register-row leg fails; the note-genre controls and prose-note forms are untested.", "scope": "leg"}

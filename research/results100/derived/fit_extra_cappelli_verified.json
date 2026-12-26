@@ -1,0 +1,286 @@
+{
+ "set|cappelli_verified": {
+  "k": 24,
+  "n_subsets": 20,
+  "obs": [
+   198.5207095793555,
+   89.07555488123015,
+   461.9704655485619,
+   0.0,
+   8.482382292803667
+  ],
+  "null_mean": [
+   239.7277963073485,
+   117.89551090128188,
+   538.0827585348648,
+   0.09073075963489029,
+   1.2630533172939906
+  ],
+  "null_sd": [
+   2.0633872478221713,
+   1.243766936207123,
+   3.4310440812847394,
+   0.2827679206079129,
+   0.7569682319658054
+  ],
+  "z": [
+   -19.970602586361316,
+   -23.171508389479225,
+   -22.183420311994222,
+   -0.32086652233734597,
+   9.537162408023793
+  ],
+  "p": [
+   1.0,
+   1.0,
+   1.0,
+   0.7662337662337663,
+   0.000999000999000999
+  ],
+  "coherent": {
+   "devanagari": 226.4042568611163,
+   "bengali": 209.2822172710581,
+   "telugu": 198.64351467361627,
+   "kannada": 209.8722740951138,
+   "gujarati": 240.11625103406703,
+   "gurmukhi": 212.44942322086882,
+   "sinhala": 210.43135694732837,
+   "thai": 214.14301558380612,
+   "lao": 225.22580561473234,
+   "khmer": 210.0327055523081,
+   "tibetan": 236.15010612636374,
+   "myanmar": 224.56078241243813,
+   "ethiopic": 239.3187359905375,
+   "georgian": 243.89560209578394,
+   "armenian": 230.91866107195932,
+   "hebrew": 239.01564615398215,
+   "arabic": 217.9720028491598,
+   "syriac": 241.85664967765993,
+   "gothic": 234.24825065761374,
+   "cyrillic": 229.96750116310136,
+   "cherokee": 227.11905508686428,
+   "canadian": 138.5494642509557,
+   "katakana": 201.07508358829688,
+   "hiragana": 211.01285045625892,
+   "balinese": 212.51851467361627,
+   "javanese": 191.87862243961868,
+   "meetei": 231.14034050136374,
+   "nko": 240.99046286418465,
+   "olchiki": 227.4274502204913,
+   "oriya": 185.52168850174127,
+   "thaana": 245.96678827181313,
+   "yi": 150.13343801118134,
+   "hangul_jamo": 208.45024586521907,
+   "bopomofo": 237.47408073573874
+  },
+  "coherent_max": 245.96678827181313,
+  "above_all_coherent": false,
+  "coherent_rank": 31,
+  "n_coherent": 34,
+  "coherent_z": -0.8028101931942624,
+  "ratio": 0.8281088494420458,
+  "cols": [
+   "gain_l20",
+   "gain_l10",
+   "gain_l40",
+   "X_contribution",
+   "Y_contribution"
+  ],
+  "describe": {
+   "gain": 230.69894530768988,
+   "grammar": [
+    "id|none",
+    "rot180|drop_long"
+   ],
+   "rule_use": {
+    "rot180|drop_long": 19,
+    "id|none": 6
+   },
+   "n_explained": 25,
+   "pairs": [
+    {
+     "target": "voy|m",
+     "source": "cappelli_verified|pXXVI_08",
+     "rule": "id|none",
+     "D": 0.2274169921875,
+     "bits": 10.870267868041992
+    },
+    {
+     "target": "voy|f",
+     "source": "cappelli_verified|pXXXV_04",
+     "rule": "rot180|drop_long",
+     "D": 0.23193359375,
+     "bits": 10.960599899291992
+    },
+    {
+     "target": "voy|q",
+     "source": "cappelli_verified|pXXVI_01",
+     "rule": "rot180|drop_long",
+     "D": 0.299072265625,
+     "bits": 12.303373336791992
+    },
+    {
+     "target": "voy|l",
+     "source": "cappelli_verified|pXXVI_01",
+     "rule": "rot180|drop_long",
+     "D": 0.327880859375,
+     "bits": 12.879545211791992
+    },
+    {
+     "target": "voy|h",
+     "source": "cappelli_verified|pXXXII_06",
+     "rule": "rot180|drop_long",
+     "D": 0.328857421875,
+     "bits": 12.899076461791992
+    },
+    {
+     "target": "voy|sh",
+     "source": "cappelli_verified|pXXVI_02",
+     "rule": "rot180|drop_long",
+     "D": 0.331298828125,
+     "bits": 12.947904586791992
+    },
+    {
+     "target": "voy|s",
+     "source": "cappelli_verified|pXXXV_00",
+     "rule": "rot180|drop_long",
+     "D": 0.360595703125,
+     "bits": 13.533842086791992
+    },
+    {
+     "target": "voy|p",
+     "source": "cappelli_verified|pXXXIII_04",
+     "rule": "id|none",
+     "D": 0.366943359375,
+     "bits": 13.660795211791992
+    },
+    {
+     "target": "voy|g",
+     "source": "cappelli_verified|pXXXIV_03",
+     "rule": "rot180|drop_long",
+     "D": 0.384765625,
+     "bits": 14.017240524291992
+    },
+    {
+     "target": "voy|k",
+     "source": "cappelli_verified|pXXVI_08",
+     "rule": "rot180|drop_long",
+     "D": 0.388916015625,
+     "bits": 14.100248336791992
+    },
+    {
+     "target": "voy|e",
+     "source": "cappelli_verified|pXXXIV_02",
+     "rule": "rot180|drop_long",
+     "D": 0.4111328125,
+     "bits": 14.544584274291992
+    },
+    {
+     "target": "voy|x",
+     "source": "cappelli_verified|pXXVI_04",
+     "rule": "id|none",
+     "D": 0.4248046875,
+     "bits": 14.818021774291992
+    },
+    {
+     "target": "voy|r",
+     "source": "cappelli_verified|pXXXV_00",
+     "rule": "rot180|drop_long",
+     "D": 0.46826171875,
+     "bits": 15.687162399291992
+    },
+    {
+     "target": "voy|ch",
+     "source": "cappelli_verified|pXXVI_05",
+     "rule": "rot180|drop_long",
+     "D": 0.49267578125,
+     "bits": 16.175443649291992
+    },
+    {
+     "target": "voy|a",
+     "source": "cappelli_verified|pXXVI_00",
+     "rule": "rot180|drop_long",
+     "D": 0.501953125,
+     "bits": 16.360990524291992
+    },
+    {
+     "target": "voy|c",
+     "source": "cappelli_verified|pXXVI_05",
+     "rule": "rot180|drop_long",
+     "D": 0.5087890625,
+     "bits": 16.497709274291992
+    },
+    {
+     "target": "voy|d",
+     "source": "cappelli_verified|pXXXIII_06",
+     "rule": "id|none",
+     "D": 0.560546875,
+     "bits": 17.532865524291992
+    },
+    {
+     "target": "voy|cfh",
+     "source": "cappelli_verified|pXXXIII_01",
+     "rule": "id|none",
+     "D": 0.5712890625,
+     "bits": 17.747709274291992
+    },
+    {
+     "target": "voy|i",
+     "source": "cappelli_verified|pXXVI_00",
+     "rule": "id|none",
+     "D": 0.57568359375,
+     "bits": 17.835599899291992
+    },
+    {
+     "target": "voy|y",
+     "source": "cappelli_verified|pXXVI_04",
+     "rule": "rot180|drop_long",
+     "D": 0.599609375,
+     "bits": 18.314115524291992
+    },
+    {
+     "target": "voy|v",
+     "source": "cappelli_verified|pXXXII_06",
+     "rule": "rot180|drop_long",
+     "D": 0.6015625,
+     "bits": 18.353178024291992
+    },
+    {
+     "target": "voy|n",
+     "source": "cappelli_verified|pXXXIV_02",
+     "rule": "rot180|drop_long",
+     "D": 0.654296875,
+     "bits": 19.407865524291992
+    },
+    {
+     "target": "voy|t",
+     "source": "cappelli_verified|pXXVI_13",
+     "rule": "rot180|drop_long",
+     "D": 0.65966796875,
+     "bits": 19.515287399291992
+    },
+    {
+     "target": "voy|o",
+     "source": "cappelli_verified|pXXVI_12",
+     "rule": "rot180|drop_long",
+     "D": 0.70166015625,
+     "bits": 20.355131149291992
+    },
+    {
+     "target": "voy|ckh",
+     "source": "cappelli_verified|pXXVI_13",
+     "rule": "rot180|drop_long",
+     "D": 0.7431640625,
+     "bits": 21.185209274291992
+    }
+   ]
+  },
+  "scrambled": {
+   "scr1": 176.42708114052854,
+   "scr2": 158.8624818408683,
+   "scr3": 156.28757842592884,
+   "scr4": 161.7482767583266,
+   "scr5": 177.6565402989749
+  }
+ }
+}

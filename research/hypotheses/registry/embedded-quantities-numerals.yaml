@@ -1,0 +1,33 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "embedded-quantities-numerals"
+title: "Recipe-style quantities are written in the text: numerals and units (ounce, dram, 'of each') hidden among the words"
+family: "content-structure"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "conversation with the project owner"
+issues: [111]
+period_context:
+  - "Latin recipes: R (Recipe = 'take'), ingredient, quantity in Roman numerals with apothecary signs (scruple, dram, ounce, pound), 'ana' (of each). Numbers were usually Roman (i, ii, iii, iv); Arabic numerals were spreading in the 1400s."
+predictions:
+  - "A small closed set of tokens that occur right AFTER ingredient-like words and before paragraph ends, more in the recipe/star and pharmaceutical sections than in the herbal."
+  - "Candidate numeral tokens form ordered families (one-stroke differences, like i/ii/iii), with a small-number-heavy frequency profile."
+  - "A repeated recipe frame: paragraph-initial 'take'-like token, then alternating ingredient + quantity pairs."
+simulator: null
+positive_controls:
+  - "Latin recipe collections (e.g. an Antidotarium Nicolai text) with quantities, on the Voynich skeleton; and the same with numerals/units removed (negative control). The detector must find the planted quantity tokens."
+nulls:
+  - "Within-paragraph word shuffles"
+probe_2026_11_18:
+  - "Minim-run (i, ii, iii) share by section: run of 1 is 9.9% in stars vs 4.0% in herbal and pharma; run of 3+ is rare everywhere (0.4-1.0%). No number-like pattern on its own; needs the positional test."
+gates:
+  G1: {status: "stated", evidence: "Predictions above."}
+  G2:
+    status: "detectable"
+    evidence: "Round 62 (scripts62/REPORT62_DENOMINATIONS.md): controls pass, but the control is validated on standalone unit tokens at 3% of tokens, whereas the Voynich class is 66% of tokens with signs fused into words; no power shown for that case (review #298)."
+  G3: {status: "untested", evidence: "Not run."}
+  G4:
+    status: "rejected"
+    evidence: "Narrow: not supported as standalone unit words (round 62; review #298 grade sound with caveats). Fused signs untested; rerun with unit signs as pseudo-letters diluted to 20 / 40 / 66% of tokens specified in the review. Round 122 (scripts122/REPORT122_OPENER_CAPACITY.md): 'a number or a count' for paragraph openers FALSIFIED without any digit mapping (L_cat 3.334 bits, 0 held-out count links). Round 138 (scripts138/REPORT138_NUMERALS_AND_SEQUENCES.md, #170): controls pass first (PC-NUM-SLOT 100% power on planted Zipfian quantity words at 3% rate); NO_NUMERAL_CLASS in the closed-class slot search, daiin ruled out as a recipe quantity or tally, zodiac 1..30 day-number labels falsified. Fused signs inside words remain untested as such."
+  G5: {status: "untested", evidence: "Not run."}
+verdict: "Not supported in the forms tested (G4 rejected, narrow; fused signs untested). Round 27 catalogued 58 number systems (descriptive only). The gallows-as-values leg was tested in round 34 and not supported (see time-value-log-4o-gallows); the slot tests for quantity tokens named here are not run. Round 62 entered (Independent review #298 (review/REVIEW_37_68.md)): d / gallows denominations are not supported for standalone unit words; fused signs are untested. Rounds 122 and 138 (scripts122/REPORT122_OPENER_CAPACITY.md, scripts138/REPORT138_NUMERALS_AND_SEQUENCES.md): no hidden numeral system found (NO_HIDDEN_NUMERAL_SYSTEM_FOUND), opener capacity far below a count; one layout regularity (hyper-regular margin spacing on f76r/f75v)."

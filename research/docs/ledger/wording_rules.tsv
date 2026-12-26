@@ -1,0 +1,62 @@
+# Evidence-scoped wording rules for the public ledger (read by tools/ledger/wording.py).
+# Columns: regex (case-insensitive) <TAB> replacement <TAB> lint <TAB> caps
+# caps=yes: the rule also rewrites ALL-CAPS words (emphasis such as "decisively FALSIFIED"); without it an ALL-CAPS
+# match is left alone. Preregistered labels joined with underscores (ORDINAL_FALSIFIED) never match a word rule.
+# lint=yes: the phrase is banned outside negated disclaimers ("not a decipherment"); the test suite fails if it survives.
+# An empty replacement with lint=yes means "flag only": rewrite the cell by hand (curated) or fix the source text.
+# Rules run top to bottom; the first ones are the more specific phrases.
+\bconclusively (rejected|ruled out|excluded|refuted)\b	\1 under the tested controls	yes
+\bdefinitively (rejected|ruled out|excluded|refuted)\b	\1 under the tested controls	yes
+\bconclusively\s+		yes
+\bdefinitively\s+		yes
+\bconclusive\b	strong	yes
+\bdefinitive\b	firm	yes
+\bproves that\b	supports, under the stated controls, that	yes
+\bproves\b	supports	yes
+\bprove\b	support	yes
+\bproved\b	supported	yes
+\bproven\b	supported	yes
+\bproving\b	supporting	yes
+\bexistence proof\b	existence demonstration	yes
+\bproof\b(?!-)	evidence	yes
+\bestablishes\b	reports	yes
+\bestablished\b	reported	yes
+\bestablishing\b	reporting	yes
+\bestablish\b	report	yes
+\bsolves\b	matches	yes
+\bsolved\b	matched	yes
+\bsolve\b	match	yes
+\bclearly\s+		yes
+\bcertainly\s+		yes
+\bwith certainty\b	under the tested controls	yes
+\bconfirmed that\b	found that	yes
+\bconfirms that\b	reports that	yes
+\bconfirms\b	supports	yes
+\bconfirmed\b	supported	yes
+\bconfirming\b	supporting	yes
+\bconfirm\b	check	yes
+\bbreakthrough\b	result	yes
+\bcracked\b		yes
+\b(?:the|a|an|our)\s+(?:decipherment|translation|decoding)\s+(?:of|is|was|shows)\b		yes
+\b(?:deciphered|decoded|translated)\s+(?:the|as|into|to mean)\b		yes
+\bwe solved\b		yes
+# 2026-11-28 accuracy pass (release review items 18 and 19): emphasis, exclusivity, impossible p-values and
+# absence-of-evidence-as-exclusion wording.
+\bdecisively\s+		yes	yes
+\bdecisive\b	clear	yes	yes
+\bSOLE mechanism\b	only mechanism among those tested	yes	yes
+\bsole (cause|explanation|source)\b	only \1 among those tested	yes	yes
+\bp\s*[=:]\s*0\.0{3,}(?![0-9]*[1-9])	p at the resampling floor (printed as 0)	yes	yes
+\bdirectly falsified\b	not supported under the tested controls	yes	yes
+\bfalsified\b	rejected under the tested controls	yes	yes
+\bfalsifies\b	argues against	yes	yes
+\bCONFIRMED\b	supported	yes	yes
+\bruled out\b	not supported under the tested controls	yes	yes
+\brules out\b	argues against	yes	yes
+\brule out\b	argue against	yes	yes
+\bruling out\b	arguing against	yes	yes
+\bcertified\b	gate-passed	yes	yes
+\bcertifies\b	passes the gates for	yes	yes
+\bcertify\b	pass the gates for	yes	yes
+\bverified and replicated\b	checked within this project	yes	yes
+(?-i:\bREMOVED\b)	not supported for the simulated designs	yes	yes

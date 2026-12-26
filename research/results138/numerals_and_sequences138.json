@@ -1,0 +1,848 @@
+{
+  "generated_at": "2026-11-24 08:37:44",
+  "arm1_quantity_slot_clusters": {
+    "voynich_running_all": {
+      "n_tokens": 35070,
+      "obs": {
+        "score": 0.17663,
+        "cluster": [
+          "lkar",
+          "lor",
+          "s",
+          "r",
+          "ches",
+          "sar"
+        ],
+        "mean_cos": 0.3554,
+        "mean_top10": 0.497,
+        "intra_ratio": 0.2719,
+        "counts": [
+          31,
+          38,
+          313,
+          139,
+          32,
+          69
+        ]
+      },
+      "null_mean": 0.07592,
+      "null_sd": 0.00582,
+      "z": 17.31,
+      "p": 0.0099,
+      "top8_right_neighbors": [
+        [
+          "aiin",
+          100
+        ],
+        [
+          "ar",
+          29
+        ],
+        [
+          "ain",
+          27
+        ],
+        [
+          "ol",
+          21
+        ],
+        [
+          "al",
+          20
+        ],
+        [
+          "or",
+          18
+        ],
+        [
+          "y",
+          10
+        ],
+        [
+          "chol",
+          9
+        ]
+      ]
+    },
+    "voynich_stars_recipes": {
+      "n_tokens": 11643,
+      "obs": {
+        "score": 0.17723,
+        "cluster": [
+          "lor",
+          "s",
+          "r",
+          "sar",
+          "otar",
+          "lkar"
+        ],
+        "mean_cos": 0.279,
+        "mean_top10": 0.6353,
+        "intra_ratio": 0.2771,
+        "counts": [
+          20,
+          36,
+          41,
+          23,
+          63,
+          22
+        ]
+      },
+      "null_mean": 0.084,
+      "null_sd": 0.00814,
+      "z": 11.45,
+      "p": 0.0099,
+      "top8_right_neighbors": [
+        [
+          "aiin",
+          38
+        ],
+        [
+          "ain",
+          13
+        ],
+        [
+          "ar",
+          12
+        ],
+        [
+          "shey",
+          6
+        ],
+        [
+          "al",
+          6
+        ],
+        [
+          "air",
+          4
+        ],
+        [
+          "chedy",
+          4
+        ],
+        [
+          "ol",
+          4
+        ]
+      ]
+    },
+    "voynich_herbal_pharma": {
+      "n_tokens": 13889,
+      "obs": {
+        "score": 0.1142,
+        "cluster": [
+          "r",
+          "s",
+          "dar",
+          "kor",
+          "d",
+          "dor"
+        ],
+        "mean_cos": 0.2598,
+        "mean_top10": 0.4395,
+        "intra_ratio": 0.3811,
+        "counts": [
+          60,
+          233,
+          139,
+          21,
+          36,
+          51
+        ]
+      },
+      "null_mean": 0.09071,
+      "null_sd": 0.00878,
+      "z": 2.67,
+      "p": 0.0099,
+      "top8_right_neighbors": [
+        [
+          "aiin",
+          58
+        ],
+        [
+          "chol",
+          16
+        ],
+        [
+          "ar",
+          15
+        ],
+        [
+          "chey",
+          13
+        ],
+        [
+          "y",
+          13
+        ],
+        [
+          "or",
+          12
+        ],
+        [
+          "daiin",
+          9
+        ],
+        [
+          "chy",
+          8
+        ]
+      ]
+    },
+    "latin_bede_benchmark": {
+      "n_tokens": 34873,
+      "obs": {
+        "score": 0.20204,
+        "cluster": [
+          "gente",
+          "genti",
+          "prouinciam",
+          "gentem",
+          "regem",
+          "regi"
+        ],
+        "mean_cos": 0.3655,
+        "mean_top10": 0.5527,
+        "intra_ratio": 0.0,
+        "counts": [
+          28,
+          23,
+          18,
+          26,
+          25,
+          18
+        ]
+      },
+      "null_mean": 0.09444,
+      "null_sd": 0.00997,
+      "z": 10.79,
+      "p": 0.0099,
+      "top8_right_neighbors": [
+        [
+          "anglorum",
+          21
+        ],
+        [
+          "nordanhymbrorum",
+          7
+        ],
+        [
+          "orientalium",
+          5
+        ],
+        [
+          "de",
+          3
+        ],
+        [
+          "quam",
+          3
+        ],
+        [
+          "illius",
+          3
+        ],
+        [
+          "et",
+          3
+        ],
+        [
+          "merciorum",
+          3
+        ]
+      ]
+    }
+  },
+  "arm2_daiin_profile": {
+    "within_currier_section": {
+      "A": {
+        "n_pages": 111,
+        "sections": {
+          "herbal": {
+            "daiin": 386,
+            "tokens": 8029,
+            "pages": 95,
+            "per_1k": 48.08
+          },
+          "pharmaceutical": {
+            "daiin": 96,
+            "tokens": 2339,
+            "pages": 16,
+            "per_1k": 41.04
+          }
+        },
+        "chi2_obs": 1.927,
+        "p_page_perm": 0.34493
+      },
+      "B": {
+        "n_pages": 83,
+        "sections": {
+          "biological": {
+            "daiin": 81,
+            "tokens": 6259,
+            "pages": 19,
+            "per_1k": 12.94
+          },
+          "cosmological": {
+            "daiin": 9,
+            "tokens": 477,
+            "pages": 4,
+            "per_1k": 18.87
+          },
+          "herbal": {
+            "daiin": 73,
+            "tokens": 3476,
+            "pages": 32,
+            "per_1k": 21.0
+          },
+          "stars": {
+            "daiin": 120,
+            "tokens": 10890,
+            "pages": 23,
+            "per_1k": 11.02
+          },
+          "text_only": {
+            "daiin": 23,
+            "tokens": 2082,
+            "pages": 5,
+            "per_1k": 11.05
+          }
+        },
+        "chi2_obs": 21.875,
+        "p_page_perm": 0.02959
+      }
+    },
+    "istroke_family": {
+      "by_section": {
+        "astronomical": {
+          "dan": 0,
+          "dain": 1,
+          "daiin": 3,
+          "daiiin": 0,
+          "daiiiin": 0
+        },
+        "biological": {
+          "dan": 0,
+          "dain": 40,
+          "daiin": 81,
+          "daiiin": 2,
+          "daiiiin": 0
+        },
+        "cosmological": {
+          "dan": 0,
+          "dain": 0,
+          "daiin": 17,
+          "daiiin": 0,
+          "daiiiin": 0
+        },
+        "herbal": {
+          "dan": 15,
+          "dain": 92,
+          "daiin": 460,
+          "daiiin": 12,
+          "daiiiin": 0
+        },
+        "pharmaceutical": {
+          "dan": 0,
+          "dain": 12,
+          "daiin": 96,
+          "daiiin": 2,
+          "daiiiin": 0
+        },
+        "stars": {
+          "dan": 0,
+          "dain": 49,
+          "daiin": 129,
+          "daiiin": 3,
+          "daiiiin": 0
+        },
+        "text_only": {
+          "dan": 1,
+          "dain": 17,
+          "daiin": 30,
+          "daiiin": 1,
+          "daiiiin": 0
+        }
+      },
+      "by_hand": {
+        "1": {
+          "dan": 15,
+          "dain": 99,
+          "daiin": 489,
+          "daiiin": 12,
+          "daiiiin": 0
+        },
+        "2": {
+          "dan": 0,
+          "dain": 57,
+          "daiin": 160,
+          "daiiin": 5,
+          "daiiiin": 0
+        },
+        "3": {
+          "dan": 1,
+          "dain": 51,
+          "daiin": 133,
+          "daiiin": 3,
+          "daiiiin": 0
+        },
+        "4": {
+          "dan": 0,
+          "dain": 1,
+          "daiin": 12,
+          "daiiin": 0,
+          "daiiiin": 0
+        },
+        "5": {
+          "dan": 0,
+          "dain": 2,
+          "daiin": 16,
+          "daiiin": 0,
+          "daiiiin": 0
+        },
+        "?": {
+          "dan": 0,
+          "dain": 1,
+          "daiin": 6,
+          "daiiin": 0,
+          "daiiiin": 0
+        }
+      },
+      "daiin_gt_dain_in_all_sections": true,
+      "daiin_gt_dain_in_all_hands": true
+    },
+    "vs_119_blind_plant_counts": {
+      "flowers": {
+        "n": 119,
+        "count_rho": 0.0394,
+        "count_p": 0.6706,
+        "rate_rho": 0.0201,
+        "rate_p": 0.82839,
+        "count_p_holm": 1.0,
+        "rate_p_holm": 1.0
+      },
+      "knots": {
+        "n": 119,
+        "count_rho": -0.0282,
+        "count_p": 0.76089,
+        "rate_rho": 0.0318,
+        "rate_p": 0.73136,
+        "count_p_holm": 1.0,
+        "rate_p_holm": 1.0
+      },
+      "leaves": {
+        "n": 119,
+        "count_rho": 0.004,
+        "count_p": 0.9658,
+        "rate_rho": 0.0096,
+        "rate_p": 0.91735,
+        "count_p_holm": 1.0,
+        "rate_p_holm": 1.0
+      },
+      "petals": {
+        "n": 119,
+        "count_rho": 0.0257,
+        "count_p": 0.78184,
+        "rate_rho": -0.0145,
+        "rate_p": 0.87521,
+        "count_p_holm": 1.0,
+        "rate_p_holm": 1.0
+      },
+      "roots": {
+        "n": 119,
+        "count_rho": -0.1453,
+        "count_p": 0.1149,
+        "rate_rho": -0.2196,
+        "rate_p": 0.01642,
+        "count_p_holm": 0.68939,
+        "rate_p_holm": 0.09849
+      },
+      "stems": {
+        "n": 119,
+        "count_rho": -0.0656,
+        "count_p": 0.47875,
+        "rate_rho": -0.1084,
+        "rate_p": 0.24075,
+        "count_p_holm": 1.0,
+        "rate_p_holm": 1.0
+      }
+    }
+  },
+  "arm3_zodiac_day_numbers": {
+    "all_12_zodiac": {
+      "n_folios": 12,
+      "adj_edit": {
+        "obs": 0.6944,
+        "null_mean": 0.7102,
+        "z": -2.01,
+        "p_le": 0.02549
+      },
+      "lag10_suf": {
+        "obs": 0.0686,
+        "null_mean": 0.0821,
+        "z": -1.02,
+        "p_ge": 0.87906
+      },
+      "lag5_suf": {
+        "obs": 0.0571,
+        "null_mean": 0.083,
+        "z": -1.98,
+        "p_ge": 0.98301
+      }
+    },
+    "full_6_zodiac_30": {
+      "n_folios": 6,
+      "adj_edit": {
+        "obs": 0.6723,
+        "null_mean": 0.691,
+        "z": -1.76,
+        "p_le": 0.04498
+      },
+      "lag10_suf": {
+        "obs": 0.0856,
+        "null_mean": 0.0739,
+        "z": 0.68,
+        "p_ge": 0.28086
+      },
+      "lag5_suf": {
+        "obs": 0.0428,
+        "null_mean": 0.0737,
+        "z": -1.78,
+        "p_ge": 0.98101
+      }
+    },
+    "cross_folio_rot_full6": {
+      "obs": 0.1734,
+      "null_mean": 0.1751,
+      "z": -0.33,
+      "p_ge": 0.64471
+    }
+  },
+  "arm4_margin_sequences": {
+    "pairwise_lcs": {
+      "f49v|f66r_syms": {
+        "len_a": 26,
+        "len_b": 34,
+        "obs_lcs": 7,
+        "null_mean": 8.151,
+        "p_ge": 0.96741
+      },
+      "f49v|f75v": {
+        "len_a": 26,
+        "len_b": 6,
+        "obs_lcs": 3,
+        "null_mean": 2.49,
+        "p_ge": 0.4897
+      },
+      "f49v|f76r": {
+        "len_a": 26,
+        "len_b": 9,
+        "obs_lcs": 3,
+        "null_mean": 3.602,
+        "p_ge": 0.978
+      },
+      "f66r_syms|f75v": {
+        "len_a": 34,
+        "len_b": 6,
+        "obs_lcs": 3,
+        "null_mean": 3.781,
+        "p_ge": 1.0
+      },
+      "f66r_syms|f76r": {
+        "len_a": 34,
+        "len_b": 9,
+        "obs_lcs": 6,
+        "null_mean": 4.49,
+        "p_ge": 0.04579
+      },
+      "f75v|f76r": {
+        "len_a": 6,
+        "len_b": 9,
+        "obs_lcs": 4,
+        "null_mean": 3.321,
+        "p_ge": 0.35513
+      }
+    },
+    "f49v_line_alignment": {
+      "n_pairs": 26,
+      "mark_eq_line_first_glyph": {
+        "obs": 1,
+        "null_mean": 1.041,
+        "p": 0.68806
+      },
+      "mark_in_line_first_word": {
+        "obs": 8,
+        "null_mean": 6.993,
+        "p": 0.36213
+      },
+      "mark_first_char_mi": {
+        "obs": 1.8703,
+        "null_mean": 1.6548,
+        "p": 0.04539
+      }
+    },
+    "sparse_margin_alignment": {
+      "f76r": {
+        "n_paragraph_lines": 47,
+        "marked_line_positions": [
+          3,
+          5,
+          7,
+          10,
+          13,
+          16,
+          20,
+          23,
+          28
+        ],
+        "gaps": [
+          2,
+          2,
+          3,
+          3,
+          3,
+          4,
+          3,
+          5
+        ],
+        "gap_cv_obs": 0.2966,
+        "gap_cv_null_mean": 0.7433,
+        "p_more_regular": 0.0032,
+        "para_start_hits": 0,
+        "total_para_starts": 4,
+        "mark_first_word_pairs": [
+          [
+            "s",
+            "qokedy"
+          ],
+          [
+            "d",
+            "qoaiin"
+          ],
+          [
+            "q",
+            "qotedshedy"
+          ],
+          [
+            "s",
+            "chorshedy"
+          ],
+          [
+            "o",
+            "dcheedy"
+          ],
+          [
+            "l",
+            "sheedy"
+          ],
+          [
+            "k",
+            "soin"
+          ],
+          [
+            "r",
+            "cheo"
+          ],
+          [
+            "s",
+            "oteey"
+          ]
+        ]
+      },
+      "f75v": {
+        "n_paragraph_lines": 37,
+        "marked_line_positions": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "gaps": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gap_cv_obs": 0.0,
+        "gap_cv_null_mean": 0.6623,
+        "p_more_regular": 0.0002,
+        "para_start_hits": 0,
+        "total_para_starts": 5,
+        "mark_first_word_pairs": [
+          [
+            "s",
+            "sor"
+          ],
+          [
+            "l",
+            "dl"
+          ],
+          [
+            "l",
+            "qokchdy"
+          ],
+          [
+            "r",
+            "qokeed"
+          ],
+          [
+            "s",
+            "qokedy"
+          ]
+        ]
+      }
+    },
+    "f66r_15_words": [
+      {
+        "word": "rary",
+        "running_count": 2,
+        "sections": {
+          "stars": 2
+        }
+      },
+      {
+        "word": "rals",
+        "running_count": 0,
+        "sections": {}
+      },
+      {
+        "word": "qor",
+        "running_count": 21,
+        "sections": {
+          "herbal": 7,
+          "stars": 7,
+          "biological": 7
+        }
+      },
+      {
+        "word": "dary",
+        "running_count": 17,
+        "sections": {
+          "herbal": 8,
+          "text_only": 1,
+          "astronomical": 1,
+          "biological": 3,
+          "stars": 4
+        }
+      },
+      {
+        "word": "ykeol",
+        "running_count": 14,
+        "sections": {
+          "herbal": 4,
+          "stars": 4,
+          "cosmological": 2,
+          "pharmaceutical": 4
+        }
+      },
+      {
+        "word": "saly",
+        "running_count": 2,
+        "sections": {
+          "biological": 1,
+          "stars": 1
+        }
+      },
+      {
+        "word": "salf",
+        "running_count": 0,
+        "sections": {}
+      },
+      {
+        "word": "fary",
+        "running_count": 0,
+        "sections": {}
+      },
+      {
+        "word": "qotesy",
+        "running_count": 0,
+        "sections": {}
+      },
+      {
+        "word": "ykaly",
+        "running_count": 4,
+        "sections": {
+          "stars": 3,
+          "herbal": 1
+        }
+      },
+      {
+        "word": "doly",
+        "running_count": 3,
+        "sections": {
+          "herbal": 1,
+          "biological": 1,
+          "pharmaceutical": 1
+        }
+      },
+      {
+        "word": "saiin",
+        "running_count": 122,
+        "sections": {
+          "herbal": 37,
+          "stars": 37,
+          "astronomical": 1,
+          "biological": 30,
+          "text_only": 7,
+          "cosmological": 1,
+          "pharmaceutical": 9
+        }
+      },
+      {
+        "word": "qokal",
+        "running_count": 191,
+        "sections": {
+          "herbal": 13,
+          "stars": 51,
+          "text_only": 13,
+          "cosmological": 9,
+          "biological": 102,
+          "pharmaceutical": 3
+        }
+      },
+      {
+        "word": "qolsa",
+        "running_count": 0,
+        "sections": {}
+      },
+      {
+        "word": "raral",
+        "running_count": 0,
+        "sections": {}
+      }
+    ]
+  },
+  "arm5_paragraph_opener_sequence": {
+    "quire_order_mi": {
+      "lag_1": {
+        "obs_mi": 0.03567,
+        "null_mean": 0.03143,
+        "z": 0.53,
+        "p_ge": 0.27086
+      },
+      "lag_7": {
+        "obs_mi": 0.0376,
+        "null_mean": 0.03388,
+        "z": 0.42,
+        "p_ge": 0.31434
+      },
+      "lag_12": {
+        "obs_mi": 0.03554,
+        "null_mean": 0.03554,
+        "z": 0.0,
+        "p_ge": 0.46677
+      }
+    },
+    "ledger_vocab_coupling": {
+      "n_strata": 6,
+      "n_paragraphs": 687,
+      "obs_same_minus_diff_jaccard": -0.0008,
+      "null_mean": -0.00124,
+      "z": 0.46,
+      "p_ge": 0.31269
+    }
+  },
+  "elapsed_sec": 56.05
+}

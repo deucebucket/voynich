@@ -1,0 +1,8 @@
+{
+ "amendment": 4,
+ "date": "2026-11-18",
+ "made_before_any_voynich_number_for_test_3": true,
+ "what": "PC3a/PC3b 'every other property: no_effect' is restricted to the properties the synthetic operator does not touch by construction: prefix (first unit) and length. Derived properties (vowel/class share, once-only rate, pmi_lift) are reported but do not enter the pass rule.",
+ "why": "In a pilot of the synthetic construction (4 shuffle seeds, no Voynich data) replacing the last letter by 'x' also changes vowel share, makes words rarer (once-only) and lowers bigram predictability, so those properties legitimately respond, with the same decay or step shape as the ending. Requiring them to stay flat was a mistake in the criteria. Prefix and length stayed no_effect in the pilot.",
+ "also": "synth_para argument order bug fixed in the driver before any run (kind, seed). Thresholds unchanged."
+}

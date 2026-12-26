@@ -1,0 +1,39 @@
+{
+ "round": 166,
+ "rule": "rank-1 in F1, F2 and F3 and d >= 0.8 vs each (Addendum A)",
+ "rates": {
+  "PC_ROTATED_COPY": 1.0,
+  "PC_8_COPY": 1.0,
+  "PC_CROSSFONT": 0.9,
+  "PC_CURSIVE": 0.6,
+  "PC_PARTIAL": {
+   "0.5": 0.7,
+   "0.25": 0.16666666666666666
+  },
+  "NC_PAIRS": 0.0,
+  "NC_PAIRS_T2": 0.0
+ },
+ "gates": {
+  "PC_ROTATED_COPY": true,
+  "PC_CROSSFONT": true,
+  "NC_PAIRS": true,
+  "PC_8_COPY": true,
+  "PC_CURSIVE": false,
+  "NC_PAIRS_T2": true
+ },
+ "main_status": "PASS",
+ "gallows_T1_status": "PASS",
+ "gallows_T2_status": "NOT_INTERPRETABLE",
+ "nc_target_rate": {
+  "L": 0.0,
+  "P": 0.03225806451612903
+ },
+ "n_seeds": {
+  "PC_ROTATED_COPY": 30,
+  "PC_8_COPY": 30,
+  "PC_CROSSFONT": 30,
+  "NC_PAIRS": 60,
+  "NC_PAIRS_T2": 60,
+  "PC_CURSIVE": 30
+ }
+}

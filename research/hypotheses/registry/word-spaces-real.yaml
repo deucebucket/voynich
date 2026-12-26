@@ -1,0 +1,31 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "word-spaces-real"
+title: "The written word spaces are real divisions (widely assumed)"
+family: "layout-markup"
+owner_words: null
+owner_sources: null
+issues: []
+predictions:
+  - "Independent transcribers put the spaces in the same places far beyond chance"
+simulator: null
+positive_controls:
+  - "Bede with 2% boundary noise as a second transcriber: agreement 0.98"
+nulls:
+  - "ZL's spaces moved to random positions in the same line, 50 seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts114/PREREG114_RESEARCHER_ALPHABETS.md B4"
+  G2:
+    status: "detectable"
+    evidence: "Positive control agreement 0.981; random respacing at the null (z 1.7)."
+  G3:
+    status: "untested"
+    evidence: "Not run."
+  G4:
+    status: "consistent"
+    evidence: "scripts114/REPORT114_RESEARCHER_ALPHABETS.md B4: on lines with identical letters, Takahashi has a break at 0.996 of ZL's 16002 dot spaces (null 0.18, z 338); ZL's uncertain commas 0.65. Rounds 74 and 81: boundary F1 0.853-0.864 in five transliterations; spaces are in the ink."
+  G5:
+    status: "partial"
+    evidence: "Two pairings (ZL-IT, ZL-RF1b); RF1b is not independent of ZL (agreement 1.000). Selection: only lines whose letters agree exactly."
+verdict: "Consistent: transcribers agree on the dot spaces almost perfectly and the spaces are in the ink (round 81). The uncertain spaces (commas) are shared about 60% of the time. This says the gaps are on the page, not what a space means."

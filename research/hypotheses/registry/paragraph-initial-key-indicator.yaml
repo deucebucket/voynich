@@ -1,0 +1,34 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "paragraph-initial-key-indicator"
+title: "The paragraph-initial word is a per-paragraph cipher key, seed or indicator"
+family: "cipher"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #74"
+issues: [74]
+predictions:
+  - "Paragraphs with similar first-word features (first glyph, length, last glyph) have more similar body statistics than stratified permutations"
+  - "Key influence decays with distance from the paragraph start (autokey-like)"
+simulator: null
+positive_controls:
+  - "Per-paragraph monoalphabetic and Vigenere keys on Latin and Italian detected on all four languages (z +15 to +48 by 4+ of 10 statistics); decay detected with key on first 10 words; no-key controls clean (11 of 12 texts; one single-statistic z +4.5 false positive)"
+nulls:
+  - "First words permuted within section x Currier language x hand, within page, and freely (confound check); 30 seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts14/positional/criteria5.py: K1-K3 and PK written before any test-5 code ran."
+  G2:
+    status: "detectable"
+    evidence: "scripts14/REPORT14_RARE_WORDS.md Test 5 controls: keyed Latin/Italian detected on all four languages; confound control works."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #74."
+  G4:
+    status: "rejected"
+    evidence: "scripts14/REPORT14_RARE_WORDS.md Test 5: none of 10 statistics links the first word to its body (largest z +1.6 stratified); 86.7% of Voynich body tokens are types recurring in other paragraphs (unkeyed language 79-91%, keyed 16-50%). Round 91 (contender paragraph-opener-key, scripts91/REPORT91_OPENER_KEY.md) repeats this on corpus 10b with alphabet, null, reading-order and doubled-word keys: no opener-body link."
+  G5:
+    status: "untested"
+    evidence: "One transcription; schemes where the key is unrelated to the visible first word are outside the test (K3 only)."
+verdict: "No per-paragraph key-indicator effect linking the first word to its paragraph, and body vocabulary is shared across paragraphs as in unkeyed language. Schemes whose key is unrelated to the visible first word are not excluded."

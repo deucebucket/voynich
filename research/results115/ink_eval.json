@@ -1,0 +1,91 @@
+{
+ "T1": {
+  "ink_glyph": {
+   "cer": 0.16151014333829403,
+   "ci95": [
+    0.11905694592426436,
+    0.2175409852973178
+   ],
+   "edits": 2062,
+   "ref": 12767,
+   "lines": 385,
+   "pages": 27
+  },
+  "ink_space": {
+   "cer": 0.1606678794178794,
+   "ci95": [
+    0.11920254149587826,
+    0.2149401488411611
+   ],
+   "edits": 2473,
+   "ref": 15392,
+   "lines": 385,
+   "pages": 27
+  },
+  "reader_glyph": {
+   "cer": 0.16667972115610558,
+   "ci95": [
+    0.11996296823136421,
+    0.22844192339420397
+   ],
+   "edits": 2128,
+   "ref": 12767,
+   "lines": 385,
+   "pages": 27
+  },
+  "reader_space": {
+   "cer": 0.16703482328482328,
+   "ci95": [
+    0.12097321369573666,
+    0.2274219961438141
+   ],
+   "edits": 2571,
+   "ref": 15392,
+   "lines": 385,
+   "pages": 27
+  }
+ },
+ "template_accuracy": {
+  "n": 5000,
+  "top1": 0.776,
+  "top3": 0.9026,
+  "note": "clean-flagged instances, ZL unit as label, leave-page-out kNN"
+ },
+ "stats": {
+  "src_match": 121373,
+  "src_ink": 7599,
+  "zl_dropped": 2988,
+  "src_reader": 4794
+ },
+ "spots": {
+  "r": 2434,
+  "a1-excess": 2732,
+  "a1-edge": 2926,
+  "a2": 3670
+ },
+ "strong": 96,
+ "disagreements": 8891,
+ "disagreements_independent": 3115,
+ "controls": {
+  "shuffle_orphans": 3066,
+  "real_orphans": 2926,
+  "planted": 179,
+  "planted_found": 112,
+  "lines": 3462,
+  "orphan_rate_real": 0.8451761987290584,
+  "orphan_rate_shuffled": 0.8856152512998267,
+  "planted_recall": 0.6256983240223464
+ },
+ "thresholds": {
+  "T_INK": 0.2,
+  "T_HEIGHT": 0.2,
+  "T_NOINK": 0.08,
+  "T_KEEP": 0.2,
+  "CORE": [
+   -0.75,
+   0.45
+  ]
+ },
+ "lines": 3462,
+ "confirmed_labels": 0
+}

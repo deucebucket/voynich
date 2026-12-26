@@ -1,0 +1,534 @@
+{
+ "O1_control": {
+  "with_spaces": {
+   "cer": 0.056981436642453594,
+   "edits": 353,
+   "ref": 6195,
+   "ci95": [
+    0.0480783865542061,
+    0.068307898078658
+   ],
+   "n_pages": 19
+  },
+  "glyph_only": {
+   "cer": 0.04998169168802637,
+   "edits": 273,
+   "ref": 5462,
+   "ci95": [
+    0.04168819554848967,
+    0.06079731006277648
+   ],
+   "n_pages": 19
+  },
+  "n_lines": 209,
+  "pass_rule": "CER with spaces <= 0.15",
+  "examples": [
+   {
+    "hyp": "i maycan runapas runa macimpa",
+    "ref": "di maycan runapas runa macimpa"
+   },
+   {
+    "hyp": "a quecachan, yancachan, ymallan¬",
+    "ref": "a quecachan, yancachan, ymallan¬"
+   },
+   {
+    "hyp": "apas apapun. allim yachan, Cay¬",
+    "ref": "apas apapun, allim yachan. Cay¬"
+   },
+   {
+    "hyp": "lri Corregidorpas Alcaldepas caſ¬",
+    "ref": "ri Corregidorpas Alcaldepas caſ¬"
+   },
+   {
+    "hyp": "picta, maquimpi apaycachan, juſti¬",
+    "ref": "icta. maquimpi apaycachan, juſti¬"
+   },
+   {
+    "hyp": "lunacta caſtigancampac. Paycuna",
+    "ref": "unacta caſtigancampac. Paycuna"
+   },
+   {
+    "hyp": "nanaya chaſpa, manan̄iſpa yachaſ¬",
+    "ref": "nanaya chaſpa, manan̄iſpa yachaſ¬"
+   },
+   {
+    "hyp": "hiptinca chaypacmi, Hanac pacha.",
+    "ref": "hiptinca chaypaomi. Hanac pacha."
+   }
+  ],
+  "pass": true
+ },
+ "O2_voynich": {
+  "n_lines": 257,
+  "n_lines_rf": 257,
+  "vs_zl": {
+   "with_spaces": {
+    "cer": 0.18256772673733804,
+    "edits": 2015,
+    "ref": 11037,
+    "ci95": [
+     0.1320830953168329,
+     0.2552442628373287
+    ],
+    "n_pages": 18
+   },
+   "glyph_only": {
+    "cer": 0.18331336455723776,
+    "edits": 1683,
+    "ref": 9181,
+    "ci95": [
+     0.12847089102821532,
+     0.26029545181446767
+    ],
+    "n_pages": 18
+   }
+  },
+  "vs_zl_on_rf_lines": {
+   "with_spaces": {
+    "cer": 0.18256772673733804,
+    "edits": 2015,
+    "ref": 11037,
+    "ci95": [
+     0.1320830953168329,
+     0.2552442628373287
+    ],
+    "n_pages": 18
+   },
+   "glyph_only": {
+    "cer": 0.18331336455723776,
+    "edits": 1683,
+    "ref": 9181,
+    "ci95": [
+     0.12847089102821532,
+     0.26029545181446767
+    ],
+    "n_pages": 18
+   }
+  },
+  "vs_rf1b_raw": {
+   "with_spaces": {
+    "cer": 0.1965244290783368,
+    "edits": 2160,
+    "ref": 10991,
+    "ci95": [
+     0.14456406686193193,
+     0.2667459909170244
+    ],
+    "n_pages": 18
+   },
+   "glyph_only": {
+    "cer": 0.2013715032110591,
+    "edits": 1850,
+    "ref": 9187,
+    "ci95": [
+     0.14458052496948964,
+     0.2762309607234835
+    ],
+    "n_pages": 18
+   }
+  },
+  "vs_rf1b_folded": {
+   "with_spaces": {
+    "cer": 0.18587935583659357,
+    "edits": 2043,
+    "ref": 10991,
+    "ci95": [
+     0.134975839337564,
+     0.25938682219165365
+    ],
+    "n_pages": 18
+   },
+   "glyph_only": {
+    "cer": 0.18863611625122456,
+    "edits": 1733,
+    "ref": 9187,
+    "ci95": [
+     0.13288605903125877,
+     0.2650862704933116
+    ],
+    "n_pages": 18
+   }
+  },
+  "word_level": {
+   "model_vs_zl": {
+    "wer": 0.4245149077141505,
+    "word_acc": 0.5754850922858494,
+    "edits": 897,
+    "ref_words": 2113
+   },
+   "model_vs_zl_on_rf_lines": {
+    "wer": 0.4245149077141505,
+    "word_acc": 0.5754850922858494,
+    "edits": 897,
+    "ref_words": 2113
+   },
+   "rf1b_folded_vs_zl": {
+    "wer": 0.14907714150496923,
+    "word_acc": 0.8509228584950308,
+    "edits": 315,
+    "ref_words": 2113
+   }
+  },
+  "Y_rf1b_vs_zl": {
+   "raw": {
+    "with_spaces": {
+     "cer": 0.035698106369484464,
+     "edits": 394,
+     "ref": 11037,
+     "ci95": [
+      0.02713877830766271,
+      0.04240972826583947
+     ],
+     "n_pages": 18
+    },
+    "glyph_only": {
+     "cer": 0.03289402025923102,
+     "edits": 302,
+     "ref": 9181,
+     "ci95": [
+      0.02158206746375106,
+      0.041962447496100154
+     ],
+     "n_pages": 18
+    }
+   },
+   "folded": {
+    "with_spaces": {
+     "cer": 0.022832291383528134,
+     "edits": 252,
+     "ref": 11037,
+     "ci95": [
+      0.018106170852576625,
+      0.026859323174780122
+     ],
+     "n_pages": 18
+    },
+    "glyph_only": {
+     "cer": 0.01742729550157935,
+     "edits": 160,
+     "ref": 9181,
+     "ci95": [
+      0.010812280622893036,
+      0.02291017317460038
+     ],
+     "n_pages": 18
+    }
+   }
+  },
+  "per_stratum_vs_zl": {
+   "h1|herbal": {
+    "with_spaces": 0.1561030235162374,
+    "glyph_only": 0.15288696123610734,
+    "n_lines": 123,
+    "n_pages": 12
+   },
+   "h2|biological": {
+    "with_spaces": 0.15899795501022496,
+    "glyph_only": 0.15436654366543665,
+    "n_lines": 43,
+    "n_pages": 1
+   },
+   "h2|herbal": {
+    "with_spaces": 0.15246636771300448,
+    "glyph_only": 0.14771953710006808,
+    "n_lines": 35,
+    "n_pages": 3
+   },
+   "h3|stars": {
+    "with_spaces": 0.1613316261203585,
+    "glyph_only": 0.17036290322580644,
+    "n_lines": 45,
+    "n_pages": 1
+   },
+   "h5|herbal": {
+    "with_spaces": 0.7300613496932515,
+    "glyph_only": 0.7578692493946732,
+    "n_lines": 11,
+    "n_pages": 1
+   }
+  },
+  "train_pages_every_3rd_line_vs_zl": {
+   "with_spaces": 0.10905008298350093,
+   "n_lines": 284
+  },
+  "N2_eval_null": {
+   "seeds": 30,
+   "mean": 0.8190631512186283,
+   "sd": 0.006229994903568394,
+   "min": 0.801123493702999,
+   "z": -102.1662833330282,
+   "ratio": 0.22289823008849555,
+   "real_below_every_seed": true,
+   "glyph_only": {
+    "mean": 0.8605380677486113,
+    "sd": 0.005987702523523744,
+    "z": -113.10259661878275
+   }
+  },
+  "N1_training_nulls": {
+   "null0": {
+    "with_spaces": {
+     "cer": 0.6894989580501948,
+     "edits": 7610,
+     "ref": 11037,
+     "ci95": [
+      0.6734035088600255,
+      0.7038205454923243
+     ],
+     "n_pages": 18
+    },
+    "glyph_only": {
+     "cer": 0.752750245071343,
+     "edits": 6911,
+     "ref": 9181,
+     "ci95": [
+      0.7345011315617526,
+      0.7688151991742951
+     ],
+     "n_pages": 18
+    },
+    "mean_output_len": 25.470817120622566,
+    "examples": [
+     "qo  o oy choy choy o ay",
+     "qo  o oy choy choy choy o ay",
+     "qo  o oy choy choy choy choy o ay"
+    ]
+   },
+   "null1": {
+    "with_spaces": {
+     "cer": 0.7629790703995651,
+     "edits": 8421,
+     "ref": 11037,
+     "ci95": [
+      0.7472210160252102,
+      0.7745756781103262
+     ],
+     "n_pages": 18
+    },
+    "glyph_only": {
+     "cer": 0.8377083106415423,
+     "edits": 7691,
+     "ref": 9181,
+     "ci95": [
+      0.8242111691170659,
+      0.846397799514606
+     ],
+     "n_pages": 18
+    },
+    "mean_output_len": 15.424124513618677,
+    "examples": [
+     "yo y y oy y y ay",
+     "yy y oy y ay oay",
+     "y y y oy y oy ay"
+    ]
+   },
+   "null2": {
+    "with_spaces": {
+     "cer": 0.7652441786717405,
+     "edits": 8446,
+     "ref": 11037,
+     "ci95": [
+      0.7505449089695317,
+      0.7750216495348065
+     ],
+     "n_pages": 18
+    },
+    "glyph_only": {
+     "cer": 0.8402134843698943,
+     "edits": 7714,
+     "ref": 9181,
+     "ci95": [
+      0.8196422628051803,
+      0.852417843358444
+     ],
+     "n_pages": 18
+    },
+    "mean_output_len": 18.474708171206224,
+    "examples": [
+     "yo     y y choy choy y",
+     "yo     y y choy choy y y",
+     "yo     cho y cho y y"
+    ]
+   }
+  },
+  "N1_fail_as_required": true,
+  "reads_the_script": true
+ },
+ "O3_top_confusions": [
+  {
+   "zl": "<sp>",
+   "model": "<del>",
+   "n": 190,
+   "share_of_zl_unit": 0.10237068965517242
+  },
+  {
+   "zl": "o",
+   "model": "<del>",
+   "n": 101,
+   "share_of_zl_unit": 0.07611152976639035
+  },
+  {
+   "zl": "e",
+   "model": "<del>",
+   "n": 93,
+   "share_of_zl_unit": 0.093
+  },
+  {
+   "zl": "y",
+   "model": "<del>",
+   "n": 81,
+   "share_of_zl_unit": 0.08198380566801619
+  },
+  {
+   "zl": "a",
+   "model": "<del>",
+   "n": 74,
+   "share_of_zl_unit": 0.10407876230661041
+  },
+  {
+   "zl": "<ins>",
+   "model": "<sp>",
+   "n": 62,
+   "share_of_zl_unit": null
+  },
+  {
+   "zl": "i",
+   "model": "<del>",
+   "n": 61,
+   "share_of_zl_unit": 0.08714285714285715
+  },
+  {
+   "zl": "d",
+   "model": "<del>",
+   "n": 59,
+   "share_of_zl_unit": 0.08501440922190202
+  },
+  {
+   "zl": "ch",
+   "model": "<del>",
+   "n": 55,
+   "share_of_zl_unit": 0.08005822416302766
+  },
+  {
+   "zl": "l",
+   "model": "<del>",
+   "n": 50,
+   "share_of_zl_unit": 0.10040160642570281
+  },
+  {
+   "zl": "t",
+   "model": "<del>",
+   "n": 32,
+   "share_of_zl_unit": 0.09846153846153846
+  },
+  {
+   "zl": "k",
+   "model": "<del>",
+   "n": 32,
+   "share_of_zl_unit": 0.06412825651302605
+  },
+  {
+   "zl": "r",
+   "model": "<del>",
+   "n": 31,
+   "share_of_zl_unit": 0.09144542772861357
+  },
+  {
+   "zl": "sh",
+   "model": "<del>",
+   "n": 28,
+   "share_of_zl_unit": 0.09523809523809523
+  },
+  {
+   "zl": "o",
+   "model": "a",
+   "n": 27,
+   "share_of_zl_unit": 0.020346646571213264
+  },
+  {
+   "zl": "<ins>",
+   "model": "a",
+   "n": 26,
+   "share_of_zl_unit": null
+  },
+  {
+   "zl": "n",
+   "model": "<del>",
+   "n": 25,
+   "share_of_zl_unit": 0.06613756613756613
+  },
+  {
+   "zl": "<ins>",
+   "model": "y",
+   "n": 24,
+   "share_of_zl_unit": null
+  },
+  {
+   "zl": "<ins>",
+   "model": "i",
+   "n": 24,
+   "share_of_zl_unit": null
+  },
+  {
+   "zl": "q",
+   "model": "<del>",
+   "n": 23,
+   "share_of_zl_unit": 0.07931034482758621
+  }
+ ],
+ "O4_disagreements": {
+  "n_total": 662,
+  "n_class_a": 635,
+  "n_class_b": 27,
+  "n_conf_ge_0_9": 362,
+  "n_clean_context": 230,
+  "n_clean_conf_ge_0_9": 103
+ },
+ "O5_spaces": {
+  "n_dot": 1638,
+  "n_comma": 146,
+  "rate_dot": 0.9053724053724054,
+  "rate_comma": 0.5547945205479452,
+  "diff": 0.3505778848244602,
+  "diff_ci95": [
+   0.24276336269156798,
+   0.48269797991986463
+  ],
+  "H_sp_supported": true,
+  "posterior_median": {
+   "dot": 0.9993135929107666,
+   "comma": 0.7280315160751343
+  },
+  "posterior_mean": {
+   "dot": 0.9683632316589755,
+   "comma": 0.56486181623184
+  },
+  "posterior_mw": {
+   "U": 167649.0,
+   "p": 4.573522726209057e-51,
+   "n": [
+    1455,
+    128
+   ]
+  },
+  "gap_median_p": {
+   "dot": 0.22413793103448276,
+   "comma": 0.2063894523326572
+  },
+  "gap_mw": {
+   "U": 110072.5,
+   "p": 0.0006273362604597091,
+   "n": [
+    1455,
+    128
+   ]
+  },
+  "validity_spearman_post_vs_gap": {
+   "rho": 0.059499402948987354,
+   "p": 0.017907443237763603,
+   "n": 1583
+  },
+  "model_spaces_where_zl_has_none": 62,
+  "per_1000_zl_units": 5.617468514995017
+ }
+}

@@ -1,0 +1,34 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "marker-glyphs-as-nulls-or-splits"
+title: "Some glyphs (qo, n, y, gallows, line-initial glyphs) are split markers or nulls, not letters"
+family: "cipher"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "scripts12/REPORT12_SPACING.md"
+issues: [65, 40]
+predictions:
+  - "Stripping a named glyph class moves Voynich toward a language more than deleting the same number of random glyphs"
+  - "Splitting at the marker instead of at the spaces gives a language-like profile"
+simulator: null
+positive_controls:
+  - "Stripping the right named glyphs restores planted text exactly in every case; markers that replace spaces found 40 of 40 times by the split search"
+nulls:
+  - "Random deletion of the same number of glyphs (distance 3.29 to 3.36)"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts12/spacing/criteria.py: criteria C1 (strip test) and C2 (line-initial); #40 adds planted-null detection."
+  G2:
+    status: "detectable"
+    evidence: "scripts12/REPORT12_SPACING.md C1: named candidates are recovered exactly by stripping. Blind search is weak (finds minority-rate markers in only 5 of 20 Bede runs; false positives in 10 of 20), so only named candidates count."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #65."
+  G4:
+    status: "rejected"
+    evidence: "scripts12/REPORT12_SPACING.md: best subset (qo+n+y) moves distance to language 6.44 to 4.89, random deletion reaches 3.29 to 3.36, languages 0.98 or less; splitting at qo, n or y instead of spaces gives 7.9 to 15.9 (written spaces 6.44)."
+  G5:
+    status: "untested"
+    evidence: "One transcription and tokenizer. #40 (insert nulls into Bede at several rates and compare lift tables) not run."
+verdict: "Deleting qo, n, y or the other named glyph classes, or splitting at them instead of at the spaces, does not make Voynich look like a language. Blind search for minority-rate markers is weak, so unnamed marker schemes are not excluded."

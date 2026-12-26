@@ -1,0 +1,10 @@
+SELECT ?item ?itemLabel ?inc ?collLabel ?inv ?manifest ?genreLabel WHERE {
+  ?item wdt:P31/wdt:P279* wd:Q87167 .
+  ?item wdt:P571 ?inc .
+  FILTER(YEAR(?inc) >= 1350 && YEAR(?inc) <= 1450)
+  OPTIONAL { ?item wdt:P195 ?coll }
+  OPTIONAL { ?item wdt:P217 ?inv }
+  OPTIONAL { ?item wdt:P6108 ?manifest }
+  OPTIONAL { ?item wdt:P136 ?genre }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+} LIMIT 40000

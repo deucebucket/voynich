@@ -1,0 +1,15 @@
+id: "k32-bath-most-list-like"
+code: "K32"
+title: "By cadence features the biological (bath) section is the most repetitive and list-like unit, stars (hand 3) the most varied"
+strength: "exploratory"
+kind: "finding"
+statement: "Latin genre axes: biological scores list +2.25 and verse +1.35, stars list -1.87, hand 2 +1.32, hand 3 -1.99. A resemblance within the book, not a genre identification."
+evidence:
+  - "scripts36/REPORT36_STRUCTURE_FINDER.md"
+  - "results36/c_cadence.json"
+caveats:
+  - "The C1 'differs from the rest' test could not be gated: the litany positive control has one 2,000-word block."
+  - "Section and scribe are confounded."
+cells:
+  - {"c": "bathhouse-brothel-register", "r": "predicts", "why": "A register is list-like; the layout test itself fails (K33)."}
+  - {"c": "working-notebook", "r": "compatible", "why": "List-like notes are what the contender expects."}

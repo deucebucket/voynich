@@ -1,0 +1,45 @@
+reproduction gate: True
+latin_bede {'n_tokens': 34873, 'n_draws': 30, 'frac_rule_step_P': 0.0, 'frac_rule_step_W': 0.0, 'mean_step_P': 0.0012282638633812576, 'sd_step_P': 0.0160242143931502, 'mean_inline_P': 0.012632702737499217, 'mean_break_P': 0.01140443887411796, 'frac_inline_p_lt_05': 1.0}
+italian_dante {'n_tokens': 34873, 'n_draws': 30, 'frac_rule_step_P': 0.0, 'frac_rule_step_W': 0.0, 'mean_step_P': -0.0028015943537013695, 'sd_step_P': 0.018227020335232463, 'mean_inline_P': 0.06449350694647833, 'mean_break_P': 0.06729510130017971, 'frac_inline_p_lt_05': 1.0}
+encrypted_bede {'n_tokens': 34873, 'n_draws': 30, 'frac_rule_step_P': 0.0, 'frac_rule_step_W': 0.0, 'mean_step_P': 0.0012282638633812576, 'sd_step_P': 0.0160242143931502, 'mean_inline_P': 0.012632702737499217, 'mean_break_P': 0.01140443887411796, 'frac_inline_p_lt_05': 1.0}
+timm {'n_tokens': 35070, 'n_draws': 30, 'frac_rule_step_P': 0.0, 'frac_rule_step_W': 0.0, 'mean_step_P': -0.0035649754672874854, 'sd_step_P': 0.015152559335512406, 'mean_inline_P': 0.008458947179113918, 'mean_break_P': 0.012023922646401402, 'frac_inline_p_lt_05': 0.8333333333333334}
+shuffled_voynich {'n_tokens': 35070, 'n_draws': 30, 'frac_rule_step_P': 0.0, 'frac_rule_step_W': 0.0, 'mean_step_P': -0.0011662041220578197, 'sd_step_P': 0.01122359579475373, 'mean_inline_P': -0.0009810723052717221, 'mean_break_P': 0.0001851318167860975, 'frac_inline_p_lt_05': 0.0}
+latin_line_composed {'n_tokens': 34873, 'n_draws': 30, 'frac_rule_step_P': 0.0, 'frac_rule_step_W': 0.0, 'mean_step_P': 0.0035569186194907014, 'sd_step_P': 0.01372053399381514, 'mean_inline_P': 0.009742056990566676, 'mean_break_P': 0.006185138371075972, 'frac_inline_p_lt_05': 1.0}
+dante_line_composed {'n_tokens': 34873, 'n_draws': 30, 'frac_rule_step_P': 0.0, 'frac_rule_step_W': 0.0, 'mean_step_P': 0.01315509991783429, 'sd_step_P': 0.019082686080512785, 'mean_inline_P': 0.05021798134305953, 'mean_break_P': 0.03706288142522524, 'frac_inline_p_lt_05': 1.0}
+arm1 A null {'n': 40, 'fp_rate_P': 0.0, 'fp_rate_W': 0.025, 'mean_step_P': 0.007894927362966347, 'sd_step_P': 0.016321254323398465, 'mean_step_W': 0.0015292257551427623}
+  P a_A_observed {'target': 0.029, 'q': 0.309, 'saturated': False, 'n': 40, 'detect_P': 0.15, 'detect_W': 0.1, 'mean_step_P': 0.035, 'mean_step_W': 0.003, 'mean_inline_P_excess': 0.031}
+  P b_half_B {'target': 0.061, 'q': 0.438, 'saturated': False, 'n': 40, 'detect_P': 0.575, 'detect_W': 0.2, 'mean_step_P': 0.057, 'mean_step_W': 0.006, 'mean_inline_P_excess': 0.054}
+  P c_B_size {'target': 0.122, 'q': 0.668, 'saturated': False, 'n': 40, 'detect_P': 0.95, 'detect_W': 0.25, 'mean_step_P': 0.114, 'mean_step_W': 0.01, 'mean_inline_P_excess': 0.11}
+  P d_B_step {'target': 0.171, 'q': 0.828, 'saturated': False, 'n': 40, 'detect_P': 0.95, 'detect_W': 0.35, 'mean_step_P': 0.165, 'mean_step_W': 0.011, 'mean_inline_P_excess': 0.162}
+  W a_A_observed {'target': 0.017, 'q': 0.018, 'saturated': False, 'n': 40, 'detect_P': 0.0, 'detect_W': 0.7, 'mean_step_P': 0.002, 'mean_step_W': 0.019, 'mean_inline_P_excess': -0.001}
+  W b_half_B {'target': 0.009, 'q': 0.009, 'saturated': False, 'n': 40, 'detect_P': 0.0, 'detect_W': 0.3, 'mean_step_P': 0.002, 'mean_step_W': 0.01, 'mean_inline_P_excess': -0.001}
+  W c_B_size {'target': 0.017, 'q': 0.019, 'saturated': False, 'n': 40, 'detect_P': 0.0, 'detect_W': 0.7, 'mean_step_P': 0.002, 'mean_step_W': 0.02, 'mean_inline_P_excess': -0.001}
+  W d_2xB {'target': 0.034, 'q': 0.038, 'saturated': False, 'n': 40, 'detect_P': 0.0, 'detect_W': 0.975, 'mean_step_P': 0.003, 'mean_step_W': 0.039, 'mean_inline_P_excess': -0.0}
+arm2 A_h1 null {'n': 40, 'fp_rate_P': 0.0, 'fp_rate_W': 0.0, 'mean_step_P': 3.5136835092760416e-05, 'sd_step_P': 0.011154635713217656, 'mean_step_W': -9.324780911899467e-05}
+  P a_A_observed {'target': 0.029, 'q': 0.379, 'saturated': False, 'n': 40, 'detect_P': 0.225, 'detect_W': 0.125, 'mean_step_P': 0.027, 'mean_step_W': 0.005, 'mean_inline_P_excess': 0.027}
+  P b_half_B {'target': 0.061, 'q': 0.585, 'saturated': False, 'n': 40, 'detect_P': 0.95, 'detect_W': 0.15, 'mean_step_P': 0.057, 'mean_step_W': 0.007, 'mean_inline_P_excess': 0.057}
+  P c_B_size {'target': 0.122, 'q': 0.919, 'saturated': False, 'n': 40, 'detect_P': 0.975, 'detect_W': 0.725, 'mean_step_P': 0.119, 'mean_step_W': 0.014, 'mean_inline_P_excess': 0.119}
+  P d_B_step {'target': 0.171, 'q': 1.0, 'saturated': True, 'n': 40, 'detect_P': 0.975, 'detect_W': 0.675, 'mean_step_P': 0.138, 'mean_step_W': 0.014, 'mean_inline_P_excess': 0.138}
+  W a_A_observed {'target': 0.017, 'q': 0.019, 'saturated': False, 'n': 40, 'detect_P': 0.0, 'detect_W': 0.825, 'mean_step_P': -0.003, 'mean_step_W': 0.019, 'mean_inline_P_excess': 0.001}
+  W b_half_B {'target': 0.009, 'q': 0.009, 'saturated': False, 'n': 40, 'detect_P': 0.0, 'detect_W': 0.3, 'mean_step_P': -0.004, 'mean_step_W': 0.009, 'mean_inline_P_excess': -0.0}
+  W c_B_size {'target': 0.017, 'q': 0.02, 'saturated': False, 'n': 40, 'detect_P': 0.0, 'detect_W': 0.85, 'mean_step_P': -0.003, 'mean_step_W': 0.019, 'mean_inline_P_excess': 0.001}
+  W d_2xB {'target': 0.034, 'q': 0.038, 'saturated': False, 'n': 40, 'detect_P': 0.0, 'detect_W': 0.95, 'mean_step_P': -0.002, 'mean_step_W': 0.036, 'mean_inline_P_excess': 0.002}
+arm2 A_h3 null {'n': 40, 'fp_rate_P': 0.025, 'fp_rate_W': 0.0, 'mean_step_P': 0.008935612857353602, 'sd_step_P': 0.08336826959146047, 'mean_step_W': 0.001333937892377156}
+  P a_A_observed {'target': 0.029, 'q': 0.61, 'saturated': False, 'n': 40, 'detect_P': 0.05, 'detect_W': 0.075, 'mean_step_P': 0.034, 'mean_step_W': 0.005, 'mean_inline_P_excess': 0.037}
+  P b_half_B {'target': 0.061, 'q': 0.929, 'saturated': False, 'n': 40, 'detect_P': 0.25, 'detect_W': 0.0, 'mean_step_P': 0.082, 'mean_step_W': 0.005, 'mean_inline_P_excess': 0.085}
+  P c_B_size {'target': 0.122, 'q': 1.0, 'saturated': True, 'n': 40, 'detect_P': 0.3, 'detect_W': 0.075, 'mean_step_P': 0.095, 'mean_step_W': 0.01, 'mean_inline_P_excess': 0.098}
+  P d_B_step {'target': 0.171, 'q': 1.0, 'saturated': True, 'n': 40, 'detect_P': 0.3, 'detect_W': 0.075, 'mean_step_P': 0.095, 'mean_step_W': 0.01, 'mean_inline_P_excess': 0.098}
+  W a_A_observed {'target': 0.017, 'q': 0.02, 'saturated': False, 'n': 40, 'detect_P': 0.0, 'detect_W': 0.325, 'mean_step_P': -0.007, 'mean_step_W': 0.02, 'mean_inline_P_excess': 0.003}
+  W b_half_B {'target': 0.009, 'q': 0.009, 'saturated': False, 'n': 40, 'detect_P': 0.0, 'detect_W': 0.1, 'mean_step_P': -0.007, 'mean_step_W': 0.01, 'mean_inline_P_excess': 0.003}
+  W c_B_size {'target': 0.017, 'q': 0.021, 'saturated': False, 'n': 40, 'detect_P': 0.0, 'detect_W': 0.3, 'mean_step_P': -0.007, 'mean_step_W': 0.02, 'mean_inline_P_excess': 0.003}
+  W d_2xB {'target': 0.034, 'q': 0.039, 'saturated': False, 'n': 40, 'detect_P': 0.0, 'detect_W': 0.55, 'mean_step_P': -0.005, 'mean_step_W': 0.035, 'mean_inline_P_excess': 0.005}
+arm2 A_all null {'n': 40, 'fp_rate_P': 0.0, 'fp_rate_W': 0.0, 'mean_step_P': 0.0005704359342596093, 'sd_step_P': 0.013034946657320126, 'mean_step_W': -0.0020579645899780736}
+  P a_A_observed {'target': 0.029, 'q': 0.383, 'saturated': False, 'n': 40, 'detect_P': 0.2, 'detect_W': 0.125, 'mean_step_P': 0.026, 'mean_step_W': 0.004, 'mean_inline_P_excess': 0.027}
+  P b_half_B {'target': 0.061, 'q': 0.642, 'saturated': False, 'n': 40, 'detect_P': 0.875, 'detect_W': 0.225, 'mean_step_P': 0.063, 'mean_step_W': 0.007, 'mean_inline_P_excess': 0.064}
+  P c_B_size {'target': 0.122, 'q': 0.932, 'saturated': False, 'n': 40, 'detect_P': 0.9, 'detect_W': 0.625, 'mean_step_P': 0.118, 'mean_step_W': 0.013, 'mean_inline_P_excess': 0.119}
+  P d_B_step {'target': 0.171, 'q': 1.0, 'saturated': True, 'n': 40, 'detect_P': 0.9, 'detect_W': 0.675, 'mean_step_P': 0.134, 'mean_step_W': 0.014, 'mean_inline_P_excess': 0.136}
+  W a_A_observed {'target': 0.017, 'q': 0.023, 'saturated': False, 'n': 40, 'detect_P': 0.0, 'detect_W': 0.925, 'mean_step_P': 0.003, 'mean_step_W': 0.019, 'mean_inline_P_excess': 0.001}
+  W b_half_B {'target': 0.009, 'q': 0.013, 'saturated': False, 'n': 40, 'detect_P': 0.0, 'detect_W': 0.375, 'mean_step_P': 0.002, 'mean_step_W': 0.011, 'mean_inline_P_excess': 0.001}
+  W c_B_size {'target': 0.017, 'q': 0.023, 'saturated': False, 'n': 40, 'detect_P': 0.0, 'detect_W': 0.925, 'mean_step_P': 0.003, 'mean_step_W': 0.02, 'mean_inline_P_excess': 0.002}
+  W d_2xB {'target': 0.034, 'q': 0.042, 'saturated': False, 'n': 40, 'detect_P': 0.0, 'detect_W': 0.975, 'mean_step_P': 0.005, 'mean_step_W': 0.036, 'mean_inline_P_excess': 0.003}
+done 1169.9

@@ -1,0 +1,15 @@
+id: "k31-one-glyph-swaps-positional"
+code: "K31"
+title: "One-glyph swaps between word types are mostly positional, not free variation (i/ii is the free pair)"
+strength: "consistent"
+kind: "finding"
+statement: "Whole book: qo/o, ch/sh, k/t, a/o, y/o, d/s, l/r and n/r are positional (the two sides sit in different line slots or after different preceding glyphs); i/ii is free; p/f, cth/ckh and e/ee are undetermined. A planted free variant (o to l, 50%) is called free and a planted positional variant (line-initial i to e) is called positional."
+evidence:
+  - "scripts36/REPORT36_STRUCTURE_FINDER.md"
+  - "results36/a_substitution.json"
+caveats:
+  - "The twin (page-sharing) part of the test is not informative under its gate; only the free-versus-positional call is."
+  - "'Free' in the biological section also reflects little power (17 to 119 pairs)."
+  - "Corpus 10b tokenisation."
+cells:
+  - {"c": "homophonic-cipher", "r": "contradicts", "why": "Free-choice homophones predict free swaps of the interchanging glyph pairs; all pairs tested except i/ii are positional. Homophones keyed to position are not excluded.", "scope": "leg"}

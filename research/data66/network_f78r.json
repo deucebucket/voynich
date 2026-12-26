@@ -1,0 +1,653 @@
+{
+ "page": "f78r",
+ "image": "0141-f78r.jpg",
+ "by": "pass1-B",
+ "nodes": [
+  {
+   "id": "N1",
+   "type": "source",
+   "box": [
+    0.037,
+    0.038,
+    0.151,
+    0.122
+   ],
+   "note": "left scaled canopy"
+  },
+  {
+   "id": "N2",
+   "type": "junction",
+   "point": [
+    0.338,
+    0.103
+   ],
+   "note": "in-line tube 1"
+  },
+  {
+   "id": "N3",
+   "type": "junction",
+   "point": [
+    0.408,
+    0.104
+   ],
+   "note": "in-line tube 2"
+  },
+  {
+   "id": "N4",
+   "type": "junction",
+   "point": [
+    0.507,
+    0.112
+   ],
+   "note": "in-line tube 3"
+  },
+  {
+   "id": "N5",
+   "type": "junction",
+   "point": [
+    0.61,
+    0.14
+   ],
+   "note": "in-line tube 4"
+  },
+  {
+   "id": "N6",
+   "type": "source",
+   "box": [
+    0.715,
+    0.058,
+    0.843,
+    0.133
+   ],
+   "note": "right scaled canopy"
+  },
+  {
+   "id": "N7",
+   "type": "junction",
+   "point": [
+    0.697,
+    0.162
+   ],
+   "note": "in-line tube 5"
+  },
+  {
+   "id": "N8",
+   "type": "junction",
+   "point": [
+    0.672,
+    0.222
+   ],
+   "note": "merge tube where both pipes meet; stream issues from its base"
+  },
+  {
+   "id": "N9",
+   "type": "outlet",
+   "point": [
+    0.678,
+    0.305
+   ],
+   "note": "lower tube; stream issues from its base into pool N10"
+  },
+  {
+   "id": "N10",
+   "type": "pool",
+   "box": [
+    0.443,
+    0.335,
+    0.802,
+    0.525
+   ],
+   "outline": [
+    [
+     0.445,
+     0.43
+    ],
+    [
+     0.47,
+     0.37
+    ],
+    [
+     0.52,
+     0.34
+    ],
+    [
+     0.62,
+     0.337
+    ],
+    [
+     0.72,
+     0.345
+    ],
+    [
+     0.78,
+     0.37
+    ],
+    [
+     0.8,
+     0.42
+    ],
+    [
+     0.78,
+     0.47
+    ],
+    [
+     0.72,
+     0.51
+    ],
+    [
+     0.65,
+     0.524
+    ],
+    [
+     0.56,
+     0.522
+    ],
+    [
+     0.49,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "N11",
+   "type": "pool",
+   "box": [
+    0.43,
+    0.735,
+    0.78,
+    0.9
+   ],
+   "outline": [
+    [
+     0.431,
+     0.81
+    ],
+    [
+     0.45,
+     0.77
+    ],
+    [
+     0.5,
+     0.745
+    ],
+    [
+     0.58,
+     0.74
+    ],
+    [
+     0.66,
+     0.735
+    ],
+    [
+     0.72,
+     0.745
+    ],
+    [
+     0.765,
+     0.775
+    ],
+    [
+     0.777,
+     0.82
+    ],
+    [
+     0.75,
+     0.865
+    ],
+    [
+     0.7,
+     0.89
+    ],
+    [
+     0.6,
+     0.9
+    ],
+    [
+     0.5,
+     0.89
+    ],
+    [
+     0.45,
+     0.87
+    ]
+   ],
+   "note": "figures' heads/shoulders project above top rim"
+  },
+  {
+   "id": "N12",
+   "type": "source",
+   "box": [
+    0.626,
+    0.902,
+    0.643,
+    0.915
+   ],
+   "note": "small dome below page text with dashes beneath; no pipe"
+  }
+ ],
+ "edges": [
+  {
+   "a": "N1",
+   "b": "N2",
+   "pa": [
+    0.137,
+    0.098
+   ],
+   "pb": [
+    0.311,
+    0.1
+   ],
+   "kind": "pipe",
+   "rule": "source",
+   "from": "N1"
+  },
+  {
+   "a": "N2",
+   "b": "N3",
+   "pa": [
+    0.365,
+    0.102
+   ],
+   "pb": [
+    0.376,
+    0.103
+   ],
+   "kind": "pipe",
+   "rule": "none",
+   "from": null
+  },
+  {
+   "a": "N3",
+   "b": "N4",
+   "pa": [
+    0.444,
+    0.105
+   ],
+   "pb": [
+    0.478,
+    0.11
+   ],
+   "kind": "pipe",
+   "rule": "none",
+   "from": null
+  },
+  {
+   "a": "N4",
+   "b": "N5",
+   "pa": [
+    0.5375,
+    0.113
+   ],
+   "pb": [
+    0.58,
+    0.133
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N4"
+  },
+  {
+   "a": "N5",
+   "b": "N8",
+   "pa": [
+    0.64,
+    0.158
+   ],
+   "pb": [
+    0.665,
+    0.195
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N5"
+  },
+  {
+   "a": "N6",
+   "b": "N7",
+   "pa": [
+    0.729,
+    0.12
+   ],
+   "pb": [
+    0.713,
+    0.15
+   ],
+   "kind": "pipe",
+   "rule": "source",
+   "from": "N6"
+  },
+  {
+   "a": "N7",
+   "b": "N8",
+   "pa": [
+    0.7,
+    0.183
+   ],
+   "pb": [
+    0.678,
+    0.196
+   ],
+   "kind": "pipe",
+   "rule": "none",
+   "from": null
+  },
+  {
+   "a": "N8",
+   "b": "N9",
+   "pa": [
+    0.672,
+    0.258
+   ],
+   "pb": [
+    0.67,
+    0.28
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N8"
+  },
+  {
+   "a": "N9",
+   "b": "N10",
+   "pa": [
+    0.683,
+    0.333
+   ],
+   "pb": [
+    0.684,
+    0.352
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N9"
+  },
+  {
+   "a": "N10",
+   "b": "N11",
+   "pa": [
+    0.739,
+    0.497
+   ],
+   "pb": [
+    0.705,
+    0.745
+   ],
+   "kind": "stream",
+   "rule": "gravity",
+   "from": "N10"
+  }
+ ],
+ "figures": [
+  {
+   "id": "F1",
+   "box": [
+    0.465,
+    0.352,
+    0.56,
+    0.46
+   ],
+   "head": [
+    0.512,
+    0.37
+   ],
+   "body": [
+    0.51,
+    0.43
+   ],
+   "node": "N10"
+  },
+  {
+   "id": "F2",
+   "box": [
+    0.54,
+    0.352,
+    0.62,
+    0.45
+   ],
+   "head": [
+    0.567,
+    0.366
+   ],
+   "body": [
+    0.575,
+    0.42
+   ],
+   "node": "N10"
+  },
+  {
+   "id": "F3",
+   "box": [
+    0.6,
+    0.352,
+    0.69,
+    0.45
+   ],
+   "head": [
+    0.63,
+    0.368
+   ],
+   "body": [
+    0.65,
+    0.42
+   ],
+   "node": "N10"
+  },
+  {
+   "id": "F4",
+   "box": [
+    0.69,
+    0.365,
+    0.8,
+    0.47
+   ],
+   "head": [
+    0.722,
+    0.384
+   ],
+   "body": [
+    0.76,
+    0.44
+   ],
+   "node": "N10"
+  },
+  {
+   "id": "F5",
+   "box": [
+    0.52,
+    0.44,
+    0.64,
+    0.51
+   ],
+   "head": [
+    0.549,
+    0.453
+   ],
+   "body": [
+    0.6,
+    0.48
+   ],
+   "node": "N10"
+  },
+  {
+   "id": "F6",
+   "box": [
+    0.6,
+    0.435,
+    0.72,
+    0.505
+   ],
+   "head": [
+    0.624,
+    0.45
+   ],
+   "body": [
+    0.66,
+    0.48
+   ],
+   "node": "N10"
+  },
+  {
+   "id": "F7",
+   "box": [
+    0.47,
+    0.455,
+    0.58,
+    0.515
+   ],
+   "head": [
+    0.515,
+    0.47
+   ],
+   "body": [
+    0.54,
+    0.495
+   ],
+   "node": "N10"
+  },
+  {
+   "id": "F8",
+   "box": [
+    0.46,
+    0.708,
+    0.55,
+    0.79
+   ],
+   "head": [
+    0.507,
+    0.721
+   ],
+   "body": [
+    0.52,
+    0.76
+   ],
+   "node": "N11"
+  },
+  {
+   "id": "F9",
+   "box": [
+    0.54,
+    0.712,
+    0.62,
+    0.79
+   ],
+   "head": [
+    0.574,
+    0.724
+   ],
+   "body": [
+    0.585,
+    0.76
+   ],
+   "node": "N11"
+  },
+  {
+   "id": "F10",
+   "box": [
+    0.61,
+    0.712,
+    0.7,
+    0.8
+   ],
+   "head": [
+    0.64,
+    0.723
+   ],
+   "body": [
+    0.65,
+    0.77
+   ],
+   "node": "N11"
+  },
+  {
+   "id": "F11",
+   "box": [
+    0.69,
+    0.775,
+    0.78,
+    0.88
+   ],
+   "head": [
+    0.723,
+    0.787
+   ],
+   "body": [
+    0.74,
+    0.84
+   ],
+   "node": "N11"
+  },
+  {
+   "id": "F12",
+   "box": [
+    0.435,
+    0.785,
+    0.54,
+    0.88
+   ],
+   "head": [
+    0.477,
+    0.811
+   ],
+   "body": [
+    0.49,
+    0.85
+   ],
+   "node": "N11"
+  },
+  {
+   "id": "F13",
+   "box": [
+    0.5,
+    0.8,
+    0.6,
+    0.9
+   ],
+   "head": [
+    0.531,
+    0.817
+   ],
+   "body": [
+    0.55,
+    0.86
+   ],
+   "node": "N11"
+  },
+  {
+   "id": "F14",
+   "box": [
+    0.56,
+    0.8,
+    0.66,
+    0.89
+   ],
+   "head": [
+    0.589,
+    0.817
+   ],
+   "body": [
+    0.62,
+    0.86
+   ],
+   "node": "N11"
+  },
+  {
+   "id": "F15",
+   "box": [
+    0.65,
+    0.795,
+    0.74,
+    0.89
+   ],
+   "head": [
+    0.686,
+    0.808
+   ],
+   "body": [
+    0.7,
+    0.86
+   ],
+   "node": "N11"
+  }
+ ],
+ "notes": "Two scaled canopies feed a pipe chain of five in-line tubes that merge in one tube, which drops a stream through a second tube into the upper pool. A thin stream leaves the upper pool at its lower right and reaches the rim of the lower pool. Small dome N12 near the bottom has dashes below it, no pipe. Figure boxes approximate (bodies overlap)."
+}

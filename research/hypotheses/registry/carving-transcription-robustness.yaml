@@ -1,0 +1,34 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "carving-transcription-robustness"
+title: "The anomaly depends on how the glyph stream is carved and transcribed (transcribe it correctly first)"
+family: "other"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #34 (from REPORT8.md)"
+issues: [34, 36]
+predictions:
+  - "H2 versus word length, computed for Voynich AND controls under the same carving sweep (BPE or published alternatives), keeps the Voynich gap"
+  - "Joining the 2,748 uncertain spaces and using a second transliteration does not erase the anomaly"
+simulator: null
+positive_controls:
+  - "Planned: controls re-carved at the same time as Voynich (round 8 re-carved none)"
+nulls:
+  - "Planned: 30-seed own shuffles on lift-ratio metrics"
+gates:
+  G1:
+    status: "stated"
+    evidence: "#34 'What to do': carving sweep on Voynich and controls together; uncertain spaces; second transliteration."
+  G2:
+    status: "detectable"
+    evidence: "audit/AUDIT_ROUNDS_7-9.md, Round 8 part B: no control was re-carved; under BPE merging the like-for-like H2 gap shrinks from 1.1 to 0.04 bits (10-20 merges); neighbor diversity is carving-invariant by construction."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #34."
+  G4:
+    status: "untested"
+    evidence: "Not judged. Joining uncertain spaces moves the old neighbor metric 0.9722 to 1.000 (REPORT10_FOUNDATION.md); on the replacement metric joined text stays 20 sd from its shuffle (ratio 0.978)."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #34."
+verdict: "Round 8 part B is unreliable as a robustness claim (controls not re-carved; H2 is not carving-robust). Unjudged until the joint carving sweep is run (#34, #36). Round 74 (scripts74/REPORT74_BOUNDARY_CORES_CARVING.md, #34, #36): closed lines (K42) and the one-glyph boundary F1 (K43, 0.853-0.864) hold in all five transliterations (ZL3b, RF1b, v101, FSG, Currier partial) and six EVA carvings, and h2 moves 2.33-2.91 with the alphabet but stays at least 0.56 bits below Bede, so these two anomalies are not carving or transcriber artefacts. Round 81 (scripts81/REPORT81_INK_SPACES.md, #326): the word-end spaces behind K43 are in the ink, not a shared transcriber habit: image gaps separate transcribed spaces from word-internal junctions at AUC 0.98 (anchored), as well after final-class glyphs (0.97) as after others (0.96), and the one-glyph rule predicts ink boundaries at F1 0.77; the gap is graded (not cleanly bimodal), and transcriber disagreements fall on intermediate gaps. Round 114 (scripts114/REPORT114_RESEARCHER_ALPHABETS.md, B3): h2 over nine carvings including Currier, FSG, v101, Takahashi, RF1b and Stolfi's elements is 2.33-2.91; Latin written in minims reaches 2.66, so the low-h2 statement holds like-for-like but not against every carving of Latin (see eva-carving-glyph-units)."

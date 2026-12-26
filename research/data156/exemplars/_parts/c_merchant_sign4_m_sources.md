@@ -1,0 +1,16 @@
+# Lineage c (merchant "sign of four"), pass "m" - sources tried
+
+Result: 0 rows added, 0 verified. Gate (>=20 verified, >=5 documents, dated 1350-1450, real photographs) NOT met. See also c_merchant_sign4_sources.md (first pass; same conclusion).
+
+## Blocked / unusable (not bypassed)
+- The National Archives Discovery. API search (open, works) finds only 6 DL 25 seal records in 1350-1450 whose design reads "merchant's mark", none described as 4-shaped (inverted T in circle x2, IR+shield, letter p, shield+plant, unclassified). DL 25 records are flagged digitised, but images are served from /image/, which robots.txt disallows, and the details page returns an empty HTTP 202 challenge. Images are "by kind permission of the Chancellor and Council of the Duchy of Lancaster" (no open licence). Not fetched. Other hits (C 241, C 146, E 210, SC 8, C 1) are catalogue text with no image or no seal description; RYE/136/169-171 (1411-1415) mention "merchant's marks" on seals, held at East Sussex Record Office (no open images found).
+- Portable Antiquities Scheme: finds.org.uk record and search pages return a Cloudflare challenge (403), and the new /pas/recorded-find/search is JavaScript-driven. Not bypassed. Commons mirrors of PAS images carry no date in their description (dates live only on finds.org.uk), so a 1350-1450 date cannot be sourced from them. Several explicit "figure 4" merchant's-mark cloth seals exist on Commons (FindID 103403, 35605) but cloth seals are 16th-17th c. in general, and no date record could be obtained.
+- British Museum collection search: Cloudflare challenge (403).
+- Wikimedia Commons: category tree "Merchant marks" (England, Germany, France, Austria, Sign of Four), "House marks" searched via API. Contents are redrawn plates (Marque Marchand ville de ..., Norwich Merchant Marks, Whittington, Greville 1401 redrawn), 16th c. tomb photos (Tiverton 1579, Lechlade 1485, Cullompton 1529), or modern. The only in-window photograph-like items are the four Lubeck seal crops already in the manifest (verified=no, print-plate origin, no shelfmark).
+- Europeana API (api2demo): "Hausmarke" 199 hits (Badisches Landesmuseum Karlsruhe objects, Marburg Picture Index, 19th c. books), "merchant's mark" 344 hits (mostly "Mark" the name), "marque de marchand" 73 (noise). No dated medieval seal/charter photographs with 4-shaped marks found.
+- Datini archive (Prato), Archiv der Hansestadt Lubeck, Staatsarchiv Hamburg: no open image API reached; not retried (first pass: unreachable).
+- print_citations.csv: Homeyer 1870 entries (Lubeck seal collection 1354, 1394 Aalborg; Bergen aldermen 1388) point to redrawn plates (Taf. XIII), not photographs of originals; originals are in Lubeck/Danzig seal collections without open images.
+
+## Leads not reached
+- Durham Cathedral seals catalogue (about 45 merchant's-mark seals 1349-1439, 11 digitised) needs written permission for reuse; marks seen were cross/staff forms, not figure-4.
+- Archiv der Hansestadt Lubeck originals behind the Commons plates; Bergen/Danzig seal collections; Bury St Edmunds 1408 deed; Monasterium.net (JS search; no plain-HTTP path found); PAS FindIDs 103403 and 35605 if a dated record can be obtained via a permitted route.

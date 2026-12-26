@@ -1,0 +1,18 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "k34-no-weekday-moon-cycle"
+code: "K34"
+title: "No 7-step weekday structure and no moon-phase periodicity at periods 6 to 40 in the series tested"
+strength: "exploratory"
+kind: "rejection"
+statement: "Crescent fraction and mean e-run length show no periodicity at periods 6-40 under a 3-line block null (a planted moon piece is found at period 29); no period-7 peak (z -1.9; planted week z +62), strict or with skipped days."
+evidence:
+  - "scripts34/REPORT34_TIME_AND_VALUE.md"
+  - "results34/p5_moon.json"
+  - "results34/p6_weekday.json"
+  - "results34/p6b_gapped.json"
+caveats:
+  - "Added on the project owner's request after the preregistration: exploratory, many tests run."
+  - "Exclusivity and transition parts are uninformative (Timm passes them)."
+  - "Stars pages have longer e-runs (1.43 against 1.28), confounded with section and scribe."
+cells:
+  - {"c": "weekday-moon-markers", "r": "contradicts", "why": "Its own registered periodicities are not found at the series tested."}

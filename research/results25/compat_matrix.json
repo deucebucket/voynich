@@ -1,0 +1,119 @@
+{
+ "axes": {
+  "M": [
+   "M1",
+   "M2",
+   "M3",
+   "M4",
+   "X1_merge_dy_da",
+   "X2_replace_p_t_f_k"
+  ],
+  "U": [
+   "U1",
+   "U2",
+   "U3",
+   "U4"
+  ]
+ },
+ "legend": {
+  "compatible": "can run together",
+  "exclusive": "same axis (one muting mode per run)",
+  "not meaningful": "with U2 every glyph is its own word: a word-internal or word-edge rule has no content",
+  "same": "the same choice"
+ },
+ "units_from_round23": {
+  "U1": "EVA word",
+  "U2": "glyph as word",
+  "U3": "word parts",
+  "U4": "uncertain spaces joined (alt carving)"
+ },
+ "matrix": {
+  "M1": {
+   "M1": "same",
+   "M2": "exclusive",
+   "M3": "exclusive",
+   "M4": "exclusive",
+   "X1_merge_dy_da": "compatible",
+   "X2_replace_p_t_f_k": "compatible",
+   "U1": "compatible",
+   "U2": "compatible",
+   "U3": "compatible",
+   "U4": "compatible"
+  },
+  "M2": {
+   "M1": "exclusive",
+   "M2": "same",
+   "M3": "exclusive",
+   "M4": "exclusive",
+   "X1_merge_dy_da": "compatible",
+   "X2_replace_p_t_f_k": "compatible",
+   "U1": "compatible",
+   "U2": "compatible",
+   "U3": "compatible",
+   "U4": "compatible"
+  },
+  "M3": {
+   "M1": "exclusive",
+   "M2": "exclusive",
+   "M3": "same",
+   "M4": "exclusive",
+   "X1_merge_dy_da": "compatible",
+   "X2_replace_p_t_f_k": "compatible",
+   "U1": "compatible",
+   "U2": "not meaningful",
+   "U3": "compatible",
+   "U4": "compatible"
+  },
+  "M4": {
+   "M1": "exclusive",
+   "M2": "exclusive",
+   "M3": "exclusive",
+   "M4": "same",
+   "X1_merge_dy_da": "compatible",
+   "X2_replace_p_t_f_k": "compatible",
+   "U1": "compatible",
+   "U2": "not meaningful",
+   "U3": "compatible",
+   "U4": "compatible"
+  },
+  "X1_merge_dy_da": {
+   "M1": "compatible",
+   "M2": "compatible",
+   "M3": "compatible",
+   "M4": "compatible",
+   "X1_merge_dy_da": "same",
+   "X2_replace_p_t_f_k": "compatible",
+   "U1": "compatible",
+   "U2": "compatible",
+   "U3": "compatible",
+   "U4": "compatible"
+  },
+  "X2_replace_p_t_f_k": {
+   "M1": "compatible",
+   "M2": "compatible",
+   "M3": "compatible",
+   "M4": "compatible",
+   "X1_merge_dy_da": "compatible",
+   "X2_replace_p_t_f_k": "same",
+   "U1": "compatible",
+   "U2": "compatible",
+   "U3": "compatible",
+   "U4": "compatible"
+  }
+ },
+ "run_in_round25": {
+  "U1": [
+   "M1",
+   "M2",
+   "M3",
+   "M4",
+   "X1_merge_dy_da",
+   "X2_replace_p_t_f_k"
+  ],
+  "U2": [],
+  "U3": [],
+  "U4": []
+ },
+ "note": "Round 25 runs every mode on U1 only. Round 23 (#158) passed no variant on its controls, so no round-23 unit choice carries a certified frame score; U2-U4 are listed for completeness.",
+ "see_also": "results23/compat_matrix.json"
+}

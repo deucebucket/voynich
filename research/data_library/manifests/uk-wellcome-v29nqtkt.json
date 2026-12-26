@@ -1,0 +1,5531 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://iiif.wellcomecollection.org/presentation/v2/b20294992",
+  "@type": "sc:Manifest",
+  "label": "MS Arabic 54",
+  "metadata": [
+    {
+      "label": "Description",
+      "value": "A medical manuscript discussing various illnesses and their treatments."
+    },
+    {
+      "label": "Publication/creation",
+      "value": "15th century A.D."
+    },
+    {
+      "label": "Physical description",
+      "value": "Material: paper; Erased owners' stamps can be seen on fol. 56b. Rubrications and tables throughout the manuscript. Marginal notes can be seen in some folios.; leaf dimensions: diameter 200mm, length 300mm; written dimensions: diameter 175mm, length 240mm"
+    },
+    {
+      "label": "Acquisition note",
+      "value": "Acquired 12th March 1915 in Beirut, Lebanon. Accession number 36035."
+    },
+    {
+      "label": "Attribution",
+      "value": "Wellcome Collection"
+    },
+    {
+      "label": "Full conditions of use",
+      "value": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/mark/1.0/\">Creative Commons, Public Domain Mark</a>.<br/><br/>You can copy, modify, distribute and perform the work, even for commercial purposes, without asking permission.</span>"
+    }
+  ],
+  "description": "A medical manuscript discussing various illnesses and their treatments.",
+  "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0001.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0001.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+  "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "logo": "https://iiif.wellcomecollection.org/logos/wellcome-collection-black.png",
+  "related": {
+    "@id": "https://wellcomecollection.org/works/v29nqtkt",
+    "format": "text/html",
+    "label": "MS Arabic 54"
+  },
+  "seeAlso": {
+    "@id": "https://api.wellcomecollection.org/catalogue/v2/works/v29nqtkt",
+    "profile": "https://api.wellcomecollection.org/catalogue/v2/context.json",
+    "format": "application/json",
+    "label": "Wellcome Collection Catalogue API"
+  },
+  "service": [
+    {
+      "@context": "http://universalviewer.io/context.json",
+      "@id": "http://wellcomelibrary.org/service/trackingLabels/b20294992",
+      "profile": "http://universalviewer.io/tracking-extensions-profile",
+      "trackingLabel": "Format: Archive, Institution: n/a, Identifier: b20294992, Digicode: digarabic, Collection code: n/a"
+    },
+    {
+      "@context": "http://wellcomelibrary.org/ld/iiif-ext/0/context.json",
+      "@id": "https://wellcomelibrary.org/iiif/b20294992/access-control-hints-service",
+      "profile": "http://wellcomelibrary.org/ld/iiif-ext/access-control-hints",
+      "accessHint": "open"
+    }
+  ],
+  "sequences": [
+    {
+      "@id": "https://iiif.wellcomecollection.org/presentation/v2/b20294992/sequences/s0",
+      "@type": "sc:Sequence",
+      "label": "Sequence s0",
+      "rendering": {
+        "@id": "https://iiif.wellcomecollection.org/pdf/b20294992",
+        "label": "View as PDF",
+        "format": "application/pdf"
+      },
+      "canvases": [
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0001.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0001.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0001.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0001.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0001.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0001.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0001.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0002.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0002.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0002.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0002.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0002.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0002.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0002.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0003.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0003.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0003.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0003.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0003.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0003.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0003.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0004.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0004.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0004.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0004.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0004.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0004.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0004.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0005.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0005.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0005.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0005.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0005.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0005.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0005.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0006.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0006.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0006.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0006.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0006.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0006.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0006.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0007.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0007.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0007.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0007.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0007.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0007.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0007.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0008.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0008.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0008.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0008.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0008.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0008.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0008.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0009.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0009.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0009.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0009.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0009.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0009.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0009.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0010.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0010.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0010.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0010.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0010.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0010.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0010.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0011.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0011.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0011.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0011.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0011.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0011.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0011.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0012.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0012.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0012.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0012.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0012.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0012.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0012.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0013.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0013.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0013.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0013.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0013.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0013.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0013.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0014.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0014.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0014.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0014.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0014.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0014.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0014.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0015.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0015.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0015.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0015.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0015.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0015.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0015.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0016.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0016.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0016.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0016.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0016.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0016.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0016.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0017.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0017.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0017.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0017.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0017.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0017.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0017.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0018.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0018.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0018.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0018.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0018.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0018.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0018.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0019.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0019.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0019.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0019.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0019.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0019.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0019.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0020.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0020.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0020.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1002,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 315
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1002
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0020.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0020.jp2/full/1338,1002/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1002,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0020.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0020.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0021.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0021.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0021.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1002,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 315
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1002
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0021.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0021.jp2/full/1338,1002/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1002,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0021.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0021.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0022.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0022.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0022.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0022.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0022.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0022.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0022.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0023.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0023.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0023.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1002,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 315
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1002
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0023.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0023.jp2/full/1338,1002/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1002,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0023.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0023.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0024.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0024.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0024.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1002,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 315
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1002
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0024.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0024.jp2/full/1338,1002/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1002,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0024.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0024.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0025.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0025.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0025.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0025.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0025.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0025.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0025.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0026.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0026.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0026.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1002,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 315
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1002
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0026.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0026.jp2/full/1338,1002/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1002,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0026.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0026.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0027.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0027.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0027.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0027.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0027.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0027.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0027.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0028.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0028.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0028.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0028.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0028.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0028.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0028.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0029.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0029.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0029.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1002,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 315
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1002
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0029.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0029.jp2/full/1338,1002/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1002,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0029.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0029.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0030.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0030.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0030.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0030.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0030.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0030.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0030.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0031.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0031.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0031.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0031.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0031.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0031.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0031.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0032.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0032.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0032.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0032.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0032.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0032.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0032.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0033.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0033.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0033.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0033.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0033.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0033.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0033.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0034.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0034.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0034.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0034.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0034.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0034.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0034.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0035.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0035.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0035.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0035.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0035.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0035.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0035.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0036.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0036.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0036.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0036.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0036.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0036.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0036.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0037.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0037.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0037.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0037.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0037.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0037.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0037.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0038.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0038.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0038.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0038.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0038.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0038.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0038.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0039.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0039.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0039.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0039.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0039.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0039.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0039.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0040.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0040.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0040.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0040.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0040.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0040.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0040.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0041.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0041.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0041.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0041.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0041.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0041.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0041.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0042.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0042.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0042.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0042.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0042.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0042.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0042.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0043.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0043.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0043.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0043.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0043.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0043.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0043.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0044.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0044.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0044.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0044.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0044.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0044.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0044.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0045.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0045.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0045.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1002,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 315
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1002
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0045.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0045.jp2/full/1338,1002/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1002,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0045.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0045.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0046.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0046.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0046.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0046.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0046.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0046.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0046.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0047.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0047.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0047.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0047.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0047.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0047.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0047.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0048.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0048.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0048.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1002,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 315
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1002
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0048.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0048.jp2/full/1338,1002/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1002,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0048.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0048.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0049.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0049.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0049.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1002,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 315
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1002
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0049.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0049.jp2/full/1338,1002/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1002,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0049.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0049.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0050.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0050.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0050.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1002,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 315
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1002
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0050.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0050.jp2/full/1338,1002/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1002,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0050.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0050.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0051.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0051.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0051.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1002,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 315
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1002
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0051.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0051.jp2/full/1338,1002/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1002,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0051.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0051.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0052.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0052.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0052.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1002,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 315
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1002
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0052.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0052.jp2/full/1338,1002/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1002,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0052.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0052.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0053.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0053.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0053.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0053.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0053.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0053.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0053.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0054.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0054.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0054.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0054.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0054.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0054.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0054.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0055.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0055.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0055.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0055.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0055.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0055.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0055.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0056.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0056.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0056.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0056.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0056.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0056.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0056.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0057.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0057.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0057.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0057.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0057.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0057.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0057.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0058.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0058.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0058.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0058.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0058.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0058.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0058.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0059.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0059.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0059.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0059.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0059.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0059.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0059.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0060.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0060.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0060.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0060.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0060.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0060.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0060.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0061.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0061.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0061.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1002,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 315
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1002
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0061.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0061.jp2/full/1338,1002/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1002,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0061.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0061.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0062.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0062.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0062.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1002,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 315
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1002
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0062.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0062.jp2/full/1338,1002/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1002,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0062.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0062.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0063.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0063.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0063.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1002,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 315
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1002
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0063.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0063.jp2/full/1338,1002/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1002,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0063.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0063.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0064.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0064.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0064.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0064.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0064.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0064.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0064.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0065.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0065.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0065.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0065.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0065.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0065.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0065.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0066.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0066.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0066.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1002,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 315
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1002
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0066.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0066.jp2/full/1338,1002/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1002,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0066.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0066.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0067.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0067.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0067.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1002,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 315
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1002
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0067.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0067.jp2/full/1338,1002/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1002,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0067.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0067.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0068.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0068.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0068.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1002,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 315
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1002
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0068.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0068.jp2/full/1338,1002/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1002,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0068.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0068.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0069.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0069.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0069.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1002,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 315
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1002
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0069.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0069.jp2/full/1338,1002/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1002,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0069.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0069.jp2"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0070.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0070.jp2/full/100,75/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b20294992_WMS_Arabic_54_0070.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 1338,
+    "height": 1001,
+    "sizes": [
+      {
+        "width": 100,
+        "height": 75
+      },
+      {
+        "width": 200,
+        "height": 150
+      },
+      {
+        "width": 282,
+        "height": 211
+      },
+      {
+        "width": 400,
+        "height": 300
+      },
+      {
+        "width": 420,
+        "height": 314
+      },
+      {
+        "width": 880,
+        "height": 659
+      },
+      {
+        "width": 1024,
+        "height": 767
+      },
+      {
+        "width": 1338,
+        "height": 1001
+      }
+    ]
+  }
+},
+          "height": 4992,
+          "width": 6666,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0070.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0070.jp2/full/1338,1001/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1001,
+                "width": 1338,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b20294992_WMS_Arabic_54_0070.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 6666,
+                  "height": 4992
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0070.jp2"
+            }
+          ],
+          "within": ""
+        }
+      ]
+    }
+  ],
+  "structures": [
+    {
+      "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/ranges/LOG_0001",
+      "@type": "sc:Range",
+      "label": "Front Cover",
+      "canvases": [
+        "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0001.jp2"
+      ],
+      "within": ""
+    },
+    {
+      "@id": "https://iiif.wellcomecollection.org/presentation/b20294992/ranges/LOG_0002",
+      "@type": "sc:Range",
+      "label": "Back Cover",
+      "canvases": [
+        "https://iiif.wellcomecollection.org/presentation/b20294992/canvases/b20294992_WMS_Arabic_54_0064.jp2"
+      ],
+      "within": ""
+    }
+  ],
+  "within": ""
+}

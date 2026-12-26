@@ -1,0 +1,31 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "scramble-sorted-alphagram"
+title: "Letters inside each word are sorted under some key (alphagram / anagram assumption)"
+family: "cipher"
+owner_words: null
+owner_sources: null
+issues: [65, 43]
+predictions:
+  - "Sorted text has order consistency 1.000 and anagram share 0.000; Voynich shows the same"
+simulator: null
+positive_controls:
+  - "Alphabetical and random-key sorting of Bede detected exactly (order consistency 1.000, anagram share 0.000, H2 2.82-2.85)"
+nulls:
+  - "30 seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts12/spacing/criteria.py, B1 criterion; see also ledger/claims/hauer-kondrak-hebrew-anagram.md."
+  G2:
+    status: "detectable"
+    evidence: "scripts12/REPORT12_SPACING.md: sorting under any key is seen exactly through order consistency and anagram share."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #65."
+  G4:
+    status: "rejected"
+    evidence: "scripts12/REPORT12_SPACING.md: Voynich order consistency 0.869 and anagram share 0.313 vs sorted 1.000 / 0.000 and languages 0.63-0.66 / 0.05-0.14. Nearest miss in the joint fit: alphabetically sorted Bede at 2.60 spreads, 0 of 9 core statistics in the 95% band. Note: in the round 15b and 15c distance battery (scripts15b/REPORT15b_WORLD_LANGUAGES.md, scripts15c/REPORT15c_AMERICAS.md) sorted Bede (alphagram transform) is the nearest language+transform pair (D 0.93, 0.77 tau), with word length (6.1 vs 4.3 units) the main remaining gap; the two batteries disagree on how near it is, and this rejection stands as stated for the round 12 core statistics."
+  G5:
+    status: "untested"
+    evidence: "One transcription and tokenizer; order consistency depends on the EVA carving."
+verdict: "Strict full sorting of letters inside words (any key) is rejected as stated; it is the nearest miss in the joint fit. Partial or rule-governed ordering was not tested. Round 114 (scripts114/REPORT114_RESEARCHER_ALPHABETS.md, H3): Hauer & Kondrak's 'ratio above 4' is not replicated (3.38 in their Currier alphabet, 3.38-3.81 over six carvings) and non-anagram generators match it (see hauer-kondrak-2016-hebrew-anagram)."

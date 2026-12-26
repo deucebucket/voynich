@@ -1,0 +1,499 @@
+{
+ "frozen": {
+  "code_hash": "ec4b1499cd63b6e5",
+  "params": {
+   "INTRUSION": {
+    "tau": 0.15,
+    "s": 0.1,
+    "min_share": 0.05
+   },
+   "MERGED": {
+    "tau": 0.25,
+    "s": 0.1,
+    "min_side": 0.05
+   },
+   "FRAGMENT": {
+    "tau": 0.55,
+    "s": 0.1,
+    "floor": 0.15,
+    "tall_above": 0.0
+   },
+   "DRAWING": {
+    "tau": 0.5,
+    "s": 0.15,
+    "paint_share": 0.15
+   },
+   "SPLIT": {
+    "tau": 0.25,
+    "s": 0.08,
+    "min_cluster": 0.3,
+    "width_ratio": 0.6
+   },
+   "DAMAGED": {
+    "tau": 0.45,
+    "s": 0.08
+   },
+   "AMBIGUOUS": {
+    "post": 0.5,
+    "s": 0.05,
+    "line_cer": 0.5,
+    "weak_margin": 0.05
+   },
+   "MIN_MED_N": 20
+  },
+  "table_sha256_16": "417983dfd0d1bd6f",
+  "seed": 112112,
+  "quota": {
+   "CLEAN": 80,
+   "INTRUSION": 40,
+   "MERGED": 40,
+   "FRAGMENT": 40,
+   "DRAWING": 40,
+   "SPLIT": 40,
+   "DAMAGED": 40,
+   "AMBIGUOUS": 40
+  },
+  "available": {
+   "CLEAN": 37566,
+   "INTRUSION": 14322,
+   "MERGED": 39508,
+   "FRAGMENT": 5038,
+   "DRAWING": 1156,
+   "SPLIT": 1686,
+   "DAMAGED": 231,
+   "AMBIGUOUS": 26958
+  },
+  "shortfall": {},
+  "n": 360
+ },
+ "n_items": 360,
+ "n_adjudicated": 113,
+ "n_missing_adjudication": 0,
+ "kappa_primary": 0.7102,
+ "kappa_primary_ci": [
+  0.6562,
+  0.7606
+ ],
+ "kappa_by_class": {
+  "AMBIGUOUS": {
+   "kappa": 0.7764,
+   "ci": [
+    0.6781,
+    0.867
+   ],
+   "n_A": 57,
+   "n_B": 54
+  },
+  "INTRUSION": {
+   "kappa": 0.7528,
+   "ci": [
+    0.638,
+    0.8563
+   ],
+   "n_A": 38,
+   "n_B": 39
+  },
+  "DRAWING": {
+   "kappa": 0.8905,
+   "ci": [
+    0.7776,
+    0.9763
+   ],
+   "n_A": 24,
+   "n_B": 25
+  },
+  "SPLIT": {
+   "kappa": 0.8413,
+   "ci": [
+    0.6972,
+    0.9471
+   ],
+   "n_A": 22,
+   "n_B": 18
+  },
+  "DAMAGED": {
+   "kappa": 0.7414,
+   "ci": [
+    0.6203,
+    0.8403
+   ],
+   "n_A": 44,
+   "n_B": 39
+  },
+  "FRAGMENT": {
+   "kappa": 0.6221,
+   "ci": [
+    0.5129,
+    0.718
+   ],
+   "n_A": 63,
+   "n_B": 70
+  },
+  "MERGED": {
+   "kappa": 0.653,
+   "ci": [
+    0.556,
+    0.7376
+   ],
+   "n_A": 87,
+   "n_B": 77
+  },
+  "CLEAN": {
+   "kappa": 0.7133,
+   "ci": [
+    0.6128,
+    0.8028
+   ],
+   "n_A": 72,
+   "n_B": 66
+  }
+ },
+ "interpretable": true,
+ "classes": {
+  "AMBIGUOUS": {
+   "n_stratum": 40,
+   "precision": 0.875,
+   "precision_wilson": [
+    0.7389,
+    0.9454
+   ],
+   "precision_weighted": 0.25,
+   "recall": 0.6762,
+   "recall_ci": [
+    0.4742,
+    0.8478
+   ],
+   "n_true_in_sample": 58,
+   "target": "share of predicted AMBIGUOUS that are not a clean single glyph >= 0.50",
+   "passed": true,
+   "precision_v1": {
+    "n": 26,
+    "p": 0.8462
+   },
+   "precision_v2": {
+    "n": 14,
+    "p": 0.9286
+   }
+  },
+  "INTRUSION": {
+   "n_stratum": 40,
+   "precision": 0.375,
+   "precision_wilson": [
+    0.2422,
+    0.5297
+   ],
+   "precision_weighted": 0.3295,
+   "recall": 0.3956,
+   "recall_ci": [
+    0.25,
+    0.5813
+   ],
+   "n_true_in_sample": 43,
+   "target_precision": 0.6,
+   "target_recall": 0.6,
+   "passed": false,
+   "precision_v1": {
+    "n": 28,
+    "p": 0.3571
+   },
+   "precision_v2": {
+    "n": 12,
+    "p": 0.4167
+   }
+  },
+  "DRAWING": {
+   "n_stratum": 40,
+   "precision": 0.325,
+   "precision_wilson": [
+    0.2008,
+    0.4798
+   ],
+   "precision_weighted": 0.4192,
+   "recall": 0.2007,
+   "recall_ci": [
+    0.0465,
+    0.5224
+   ],
+   "n_true_in_sample": 25,
+   "target_precision": 0.6,
+   "target_recall": 0.5,
+   "passed": false,
+   "precision_v1": {
+    "n": 24,
+    "p": 0.3333
+   },
+   "precision_v2": {
+    "n": 16,
+    "p": 0.3125
+   }
+  },
+  "SPLIT": {
+   "n_stratum": 40,
+   "precision": 0.3,
+   "precision_wilson": [
+    0.1807,
+    0.4543
+   ],
+   "precision_weighted": 0.3953,
+   "recall": 0.4842,
+   "recall_ci": [
+    0.1747,
+    0.9717
+   ],
+   "n_true_in_sample": 20,
+   "target_precision": 0.4,
+   "target_recall": 0.3,
+   "passed": false,
+   "precision_v1": {
+    "n": 24,
+    "p": 0.25
+   },
+   "precision_v2": {
+    "n": 16,
+    "p": 0.375
+   }
+  },
+  "DAMAGED": {
+   "n_stratum": 40,
+   "precision": 0.075,
+   "precision_wilson": [
+    0.0258,
+    0.1986
+   ],
+   "precision_weighted": 0.028,
+   "recall": 0.0008,
+   "recall_ci": [
+    0.0,
+    0.002
+   ],
+   "n_true_in_sample": 46,
+   "target_precision": 0.5,
+   "target_recall": 0.4,
+   "passed": false,
+   "precision_v1": {
+    "n": 32,
+    "p": 0.0938
+   },
+   "precision_v2": {
+    "n": 8,
+    "p": 0.0
+   }
+  },
+  "FRAGMENT": {
+   "n_stratum": 40,
+   "precision": 0.65,
+   "precision_wilson": [
+    0.4951,
+    0.7787
+   ],
+   "precision_weighted": 0.4689,
+   "recall": 0.1463,
+   "recall_ci": [
+    0.1032,
+    0.2062
+   ],
+   "n_true_in_sample": 75,
+   "target_precision": 0.5,
+   "target_recall": 0.4,
+   "passed": false,
+   "precision_v1": {
+    "n": 23,
+    "p": 0.6522
+   },
+   "precision_v2": {
+    "n": 17,
+    "p": 0.6471
+   }
+  },
+  "MERGED": {
+   "n_stratum": 40,
+   "precision": 0.4,
+   "precision_wilson": [
+    0.2635,
+    0.554
+   ],
+   "precision_weighted": 0.3222,
+   "recall": 0.6454,
+   "recall_ci": [
+    0.5229,
+    0.7491
+   ],
+   "n_true_in_sample": 69,
+   "target_precision": 0.6,
+   "target_recall": 0.5,
+   "passed": false,
+   "precision_v1": {
+    "n": 23,
+    "p": 0.2174
+   },
+   "precision_v2": {
+    "n": 17,
+    "p": 0.6471
+   }
+  },
+  "CLEAN": {
+   "n_stratum": 80,
+   "precision": 0.4625,
+   "precision_wilson": [
+    0.3575,
+    0.571
+   ],
+   "precision_weighted": 0.4625,
+   "recall": 0.6131,
+   "recall_ci": [
+    0.4962,
+    0.7484
+   ],
+   "n_true_in_sample": 69,
+   "target_precision": 0.85,
+   "target_recall": 0.5,
+   "passed": false,
+   "precision_v1": {
+    "n": 54,
+    "p": 0.4259
+   },
+   "precision_v2": {
+    "n": 26,
+    "p": 0.5385
+   }
+  }
+ },
+ "N1_label_shuffle": {
+  "AMBIGUOUS": {
+   "shuffled_mean": 0.7925,
+   "shuffled_sd": 0.0696,
+   "observed": 0.875,
+   "z": 1.19,
+   "ratio": 1.104
+  },
+  "INTRUSION": {
+   "shuffled_mean": 0.1275,
+   "shuffled_sd": 0.0493,
+   "observed": 0.375,
+   "z": 5.02,
+   "ratio": 2.941
+  },
+  "DRAWING": {
+   "shuffled_mean": 0.06,
+   "shuffled_sd": 0.0307,
+   "observed": 0.325,
+   "z": 8.64,
+   "ratio": 5.417
+  },
+  "SPLIT": {
+   "shuffled_mean": 0.0533,
+   "shuffled_sd": 0.0334,
+   "observed": 0.3,
+   "z": 7.39,
+   "ratio": 5.625
+  },
+  "DAMAGED": {
+   "shuffled_mean": 0.1267,
+   "shuffled_sd": 0.0335,
+   "observed": 0.075,
+   "z": -1.54,
+   "ratio": 0.592
+  },
+  "FRAGMENT": {
+   "shuffled_mean": 0.1967,
+   "shuffled_sd": 0.0694,
+   "observed": 0.65,
+   "z": 6.53,
+   "ratio": 3.305
+  },
+  "MERGED": {
+   "shuffled_mean": 0.1908,
+   "shuffled_sd": 0.0572,
+   "observed": 0.4,
+   "z": 3.66,
+   "ratio": 2.096
+  },
+  "CLEAN": {
+   "shuffled_mean": 0.19,
+   "shuffled_sd": 0.0413,
+   "observed": 0.4625,
+   "z": 6.61,
+   "ratio": 2.434
+  }
+ },
+ "confusion_predicted_vs_truth": {
+  "CLEAN": {
+   "CLEAN": 37,
+   "AMBIGUOUS": 4,
+   "DAMAGED": 11,
+   "MERGED": 16,
+   "INTRUSION": 7,
+   "FRAGMENT": 5
+  },
+  "MERGED": {
+   "FRAGMENT": 7,
+   "MERGED": 14,
+   "DAMAGED": 9,
+   "INTRUSION": 4,
+   "CLEAN": 5,
+   "DRAWING": 1
+  },
+  "AMBIGUOUS": {
+   "AMBIGUOUS": 10,
+   "SPLIT": 3,
+   "DRAWING": 3,
+   "DAMAGED": 4,
+   "INTRUSION": 6,
+   "CLEAN": 5,
+   "FRAGMENT": 5,
+   "MERGED": 4
+  },
+  "SPLIT": {
+   "FRAGMENT": 9,
+   "MERGED": 4,
+   "CLEAN": 6,
+   "AMBIGUOUS": 5,
+   "SPLIT": 12,
+   "DAMAGED": 2,
+   "INTRUSION": 1,
+   "DRAWING": 1
+  },
+  "INTRUSION": {
+   "INTRUSION": 15,
+   "DAMAGED": 4,
+   "FRAGMENT": 5,
+   "SPLIT": 2,
+   "CLEAN": 5,
+   "AMBIGUOUS": 2,
+   "MERGED": 6,
+   "DRAWING": 1
+  },
+  "DAMAGED": {
+   "AMBIGUOUS": 28,
+   "FRAGMENT": 4,
+   "DRAWING": 1,
+   "CLEAN": 4,
+   "DAMAGED": 2,
+   "MERGED": 1
+  },
+  "FRAGMENT": {
+   "FRAGMENT": 26,
+   "CLEAN": 4,
+   "DAMAGED": 8,
+   "MERGED": 2
+  },
+  "DRAWING": {
+   "FRAGMENT": 4,
+   "AMBIGUOUS": 9,
+   "DRAWING": 8,
+   "MERGED": 6,
+   "INTRUSION": 10,
+   "CLEAN": 3
+  }
+ },
+ "truth_primary": {
+  "CLEAN": 69,
+  "FRAGMENT": 65,
+  "AMBIGUOUS": 58,
+  "INTRUSION": 43,
+  "DAMAGED": 40,
+  "SPLIT": 17,
+  "MERGED": 53,
+  "DRAWING": 15
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "verdict": "weak room component, class not space-driven (headline qualified)",
+ "certified": false,
+ "label": "not certified",
+ "controls_gate": {
+  "PC_Latin_txt": true,
+  "PC_Latin_img": true,
+  "NC_marker_txt": false,
+  "NC_marker_img": true,
+  "PC_plant_txt_OR1.5": true
+ },
+ "standard_controls": {
+  "latin_bede": true,
+  "italian_dante": true,
+  "encrypted_bede": true,
+  "timm": false,
+  "shuffled": true
+ },
+ "holm_primary": {
+  "H1": 0.004399120175964807,
+  "H2": 0.264747050589882
+ },
+ "significant": [
+  "H1"
+ ],
+ "significant_with_OR_ge_1.3": [
+  "H1"
+ ],
+ "space_model_reproduces_O2_and_O3": {
+  "S+": false,
+  "S~": false
+ },
+ "reflow_instrument_pass": true,
+ "H2_OR_ci95": [
+  0.9225755488299309,
+  1.1781564282388224
+ ]
+}

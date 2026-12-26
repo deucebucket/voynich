@@ -1,0 +1,123 @@
+{
+  "@context" : "http://iiif.io/api/presentation/2/context.json",
+  "@type" : "sc:Manifest",
+  "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~514363~117339/manifest",
+  "label" : "Lined folio",
+  "attribution" : "Medieval Collection",
+  "service" : {
+    "@context" : "http://iiif.io/api/search/1/context.json",
+    "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/services/Man4MedievalVC~4~4~514363~117339/search",
+    "profile" : "http://iiif.io/api/search/1/search"
+  },
+  "sequences" : [ {
+    "@type" : "sc:Sequence",
+    "canvases" : [ {
+      "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~514363~117339/canvas/c1",
+      "@type" : "sc:Canvas",
+      "label" : "Lined folio",
+      "description" : "",
+      "metadata" : [ {
+        "label" : "Image Number",
+        "value" : "Chethams_A.7.1_315"
+      }, {
+        "label" : "Reference Number",
+        "value" : "Chetham's MS Mun.A.7.1"
+      }, {
+        "label" : "Image Title",
+        "value" : "Lined folio"
+      }, {
+        "label" : "Parent Work Title",
+        "value" : "Mirror of the Life of Christ"
+      }, {
+        "label" : "Alternative Parent Work Title",
+        "value" : "Speculum vitae Christi"
+      }, {
+        "label" : "Date Created",
+        "value" : "15th century [mid]"
+      }, {
+        "label" : "Page",
+        "value" : "155r"
+      }, {
+        "label" : "Image Sequence Number",
+        "value" : "155r"
+      }, {
+        "label" : "Description",
+        "value" : "Lined folio."
+      }, {
+        "label" : "Category of Material",
+        "value" : "Manuscripts"
+      }, {
+        "label" : "Sub-Category",
+        "value" : "Codex"
+      }, {
+        "label" : "Medium",
+        "value" : "Ink"
+      }, {
+        "label" : "Support",
+        "value" : "Parchment"
+      }, {
+        "label" : "Item Height",
+        "value" : "347 mm"
+      }, {
+        "label" : "Item Width",
+        "value" : "265 mm"
+      }, {
+        "label" : "Current Repository",
+        "value" : "Chetham's Library, Manchester, UK."
+      }, {
+        "label" : "Rights Holder - Image",
+        "value" : "Chetham's Library, Manchester, UK."
+      }, {
+        "label" : "Rights holder - Work",
+        "value" : "Chetham's Library, Manchester, UK."
+      }, {
+        "label" : "Date Captured (yyyy-mm-dd)",
+        "value" : "2009-11-25"
+      }, {
+        "label" : "Multi Page Number",
+        "value" : "1575"
+      }, {
+        "label" : "Image Creation Technique",
+        "value" : "Digital capture by The University of Manchester Library"
+      }, {
+        "label" : "Date Image Added (yyyy-mm)",
+        "value" : "2010-04"
+      }, {
+        "label" : "Metadata Language",
+        "value" : "eng-GB"
+      }, {
+        "label" : "Collection Code",
+        "value" : "Medieval"
+      } ],
+      "thumbnail" : {
+        "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~514363~117339/full/!96,96/0/default.jpg",
+        "format" : "image/jpeg"
+      },
+      "images" : [ {
+        "@type" : "oa:Annotation",
+        "motivation" : "sc:painting",
+        "resource" : {
+          "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~514363~117339/full/!1024,1024/0/default.jpg",
+          "@type" : "dctypes:Image",
+          "service" : {
+            "@context" : "http://iiif.io/api/image/2/context.json",
+            "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~514363~117339",
+            "profile" : "http://iiif.io/api/image/2/level1.json",
+            "protocol" : "http://iiif.io/api/image"
+          },
+          "format" : "image/jpeg",
+          "width" : 4196,
+          "height" : 4966
+        },
+        "on" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~514363~117339/canvas/c1"
+      } ],
+      "width" : 4196,
+      "height" : 4966
+    } ]
+  } ],
+  "logo" : {
+    "@id" : "https://luna.manchester.ac.uk/luna/images/LUNAIIIF80.png",
+    "format" : "image/png"
+  },
+  "related" : "https://luna.manchester.ac.uk/luna/servlet/detail/Man4MedievalVC~4~4~514363~117339"
+}

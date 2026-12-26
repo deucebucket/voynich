@@ -1,0 +1,38 @@
+  20/397 done
+  40/397 done
+  60/397 done
+  80/397 done
+  100/397 done
+  120/397 done
+  140/397 done
+  160/397 done
+  180/397 done
+  200/397 done
+  220/397 done
+  240/397 done
+  260/397 done
+  280/397 done
+  300/397 done
+  320/397 done
+  340/397 done
+  360/397 done
+  380/397 done
+  397/397 done
+GATES {'PC_strong_all_slots': True, 'NC_line_page': True} weak-not-powered [] 1459s
+  PC pre_strong 30 {'OUTER(pre)': 30} rec 0.921
+  PC pre_weak 30 {'OUTER(pre)': 30} rec 0.921
+  PC core_strong 30 {'CORE': 30} rec 0.893
+  PC core_weak 30 {'CORE': 30} rec 0.894
+  PC suf_strong 30 {'OUTER(suf)': 30} rec 0.927
+  PC suf_weak 30 {'OUTER(suf)': 30} rec 0.929
+   nc_line {'NO_ORDER': 30} {'NO_ORDER': 30}
+   nc_page {'NO_ORDER': 30} {'NO_ORDER': 30}
+  STD latin_bede {'lag1': 'TIE(core,suf)', 'lag2': 'TIE(core,suf)'} A [0.0151, 0.0296, 0.0302] Tz [np.float64(67.4), np.float64(14.3)] diag_z {'pre': 14.3, 'core': 19.5, 'suf': 38.6}
+  STD italian_prose {'lag1': 'CORE', 'lag2': 'CORE'} A [0.0871, 0.1346, 0.0965] Tz [np.float64(216.7), np.float64(13.8)] diag_z {'pre': 71.6, 'core': 151.1, 'suf': 64.0}
+  STD italian_dante {'lag1': 'TIE(core,suf)', 'lag2': 'BALANCED'} A [0.0721, 0.0874, 0.086] Tz [np.float64(172.6), np.float64(11.2)] diag_z {'pre': 72.9, 'core': 68.6, 'suf': 101.5}
+  STD latin_caesar {'lag1': 'TIE(core,suf)', 'lag2': 'CORE'} A [0.0206, 0.0457, 0.0489] Tz [np.float64(96.0), np.float64(18.1)] diag_z {'pre': 14.0, 'core': 25.2, 'suf': 62.6}
+  STD encrypted_bede {'lag1': 'TIE(core,suf)', 'lag2': 'CORE'} A [0.0154, 0.0342, 0.0345] Tz [np.float64(68.1), np.float64(13.1)] diag_z {'pre': 14.4, 'core': 20.9, 'suf': 46.0}
+  STD gerard_1633 {'lag1': 'CORE', 'lag2': 'CORE'} A [0.0774, 0.1292, 0.0865] Tz [np.float64(183.3), np.float64(44.3)] diag_z {'pre': 59.3, 'core': 161.6, 'suf': 76.9}
+  STD timm {'lag1': 'NO_ORDER', 'lag2': 'NO_ORDER'} A [-0.002, -0.0053, -0.0008] Tz [np.float64(-2.7), np.float64(0.5)] diag_z {'pre': -0.9, 'core': -2.3, 'suf': -1.7}
+  hand powered {'1': True, '2': True, '3': True} edge1 {'pre': {'OUTER(pre)': 10}, 'core': {'CORE': 10}, 'suf': {'OUTER(suf)': 10}}
+  PC_ALL {'BALANCED': 6, 'MIXED': 3, 'CORE': 1} FACET {'OUTER(pre)': 10} WEAK {'OUTER(pre)': 10}

@@ -1,0 +1,150 @@
+{
+  "@context" : "http://iiif.io/api/presentation/2/context.json",
+  "@type" : "sc:Manifest",
+  "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~12791~100378/manifest",
+  "label" : "Cover binding",
+  "attribution" : "Medieval Collection",
+  "service" : {
+    "@context" : "http://iiif.io/api/search/1/context.json",
+    "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/services/Man4MedievalVC~4~4~12791~100378/search",
+    "profile" : "http://iiif.io/api/search/1/search"
+  },
+  "sequences" : [ {
+    "@type" : "sc:Sequence",
+    "canvases" : [ {
+      "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~12791~100378/canvas/c1",
+      "@type" : "sc:Canvas",
+      "label" : "Cover binding",
+      "description" : "",
+      "metadata" : [ {
+        "label" : "Image Number",
+        "value" : "JRL0902743dc"
+      }, {
+        "label" : "Reference Number",
+        "value" : "English MS 86"
+      }, {
+        "label" : "Link to Catalogue",
+        "value" : "<A href=https://www.librarysearch.manchester.ac.uk/primo-explore/fulldisplay?docid=44MAN_ELGAR_DSgb133abw&context=L&vid=MU_NUI&search_scope=BLENDED&tab=local&lang=en_US>UoM online catalogue.</a>"
+      }, {
+        "label" : "Image Title",
+        "value" : "Cover binding"
+      }, {
+        "label" : "Parent Work Title",
+        "value" : "Wycliffe Treatises"
+      }, {
+        "label" : "Creator Attribution",
+        "value" : "Wycliffe, John, -1384"
+      }, {
+        "label" : "Display Creator",
+        "value" : "Wycliffe, John, -1384"
+      }, {
+        "label" : "Date Created",
+        "value" : "15th century [early]"
+      }, {
+        "label" : "Page",
+        "value" : "Inner upper cover"
+      }, {
+        "label" : "Image Sequence Number",
+        "value" : "001b"
+      }, {
+        "label" : "Description",
+        "value" : "Inside upper cover: brown goatskin with some blind-tooling. Vellum pastedown with a book label identifying the codex as having once been part of the Earl of Ashburnham's library."
+      }, {
+        "label" : "Language Code",
+        "value" : "eng-GB"
+      }, {
+        "label" : "Subject",
+        "value" : "Bookbinding"
+      }, {
+        "label" : "Category of Material",
+        "value" : "Manuscripts"
+      }, {
+        "label" : "Sub-Category",
+        "value" : "Codex"
+      }, {
+        "label" : "Technique Used",
+        "value" : "Blind tooling"
+      }, {
+        "label" : "Support",
+        "value" : "Goatskin"
+      }, {
+        "label" : "Support",
+        "value" : "Vellum"
+      }, {
+        "label" : "Time Period Covered",
+        "value" : "19th Century CE"
+      }, {
+        "label" : "Places Covered",
+        "value" : "England"
+      }, {
+        "label" : "Item Height",
+        "value" : "158 mm"
+      }, {
+        "label" : "Item Width",
+        "value" : "108 mm"
+      }, {
+        "label" : "Current Repository",
+        "value" : "The University of Manchester Library, U.K."
+      }, {
+        "label" : "Provenance",
+        "value" : "<a href=\"http://archives.li.man.ac.uk/ead/search/?operation=full&recid=gb133abw\">Ashburnham Collection</a>"
+      }, {
+        "label" : "Rights Holder - Image",
+        "value" : "The University of Manchester Library"
+      }, {
+        "label" : "Rights holder - Work",
+        "value" : "The University of Manchester Library"
+      }, {
+        "label" : "Access Rights",
+        "value" : "<a rel=\"license\" href=\"http://creativecommons.org/licenses/by-nc-sa/4.0/\"><img alt=\"Creative Commons License\" style=\"border-width:0\" src=\"https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png\" /></a>"
+      }, {
+        "label" : "Date Captured (yyyy-mm-dd)",
+        "value" : "2008-10-22"
+      }, {
+        "label" : "Multi Page Number",
+        "value" : "10"
+      }, {
+        "label" : "Image Creation Technique",
+        "value" : "Digital capture by The University of Manchester Library"
+      }, {
+        "label" : "Date Image Added (yyyy-mm)",
+        "value" : "2009-02"
+      }, {
+        "label" : "Metadata Language",
+        "value" : "eng-GB"
+      }, {
+        "label" : "Collection Code",
+        "value" : "Medieval"
+      } ],
+      "thumbnail" : {
+        "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~12791~100378/full/!96,96/0/default.jpg",
+        "format" : "image/jpeg"
+      },
+      "images" : [ {
+        "@type" : "oa:Annotation",
+        "motivation" : "sc:painting",
+        "resource" : {
+          "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~12791~100378/full/!1024,1024/0/default.jpg",
+          "@type" : "dctypes:Image",
+          "service" : {
+            "@context" : "http://iiif.io/api/image/2/context.json",
+            "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~12791~100378",
+            "profile" : "http://iiif.io/api/image/2/level1.json",
+            "protocol" : "http://iiif.io/api/image"
+          },
+          "format" : "image/jpeg",
+          "width" : 5516,
+          "height" : 6392
+        },
+        "on" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~12791~100378/canvas/c1"
+      } ],
+      "width" : 5516,
+      "height" : 6392
+    } ]
+  } ],
+  "logo" : {
+    "@id" : "https://luna.manchester.ac.uk/luna/images/LUNAIIIF80.png",
+    "format" : "image/png"
+  },
+  "related" : "https://luna.manchester.ac.uk/luna/servlet/detail/Man4MedievalVC~4~4~12791~100378"
+}

@@ -1,0 +1,599 @@
+{
+  "generated_at": "2026-11-24 11:33:45",
+  "arm1_visual_architecture_and_topology": {
+    "grid": "3x3 (R1..R9 row-major top-left to bottom-right; R5 center is larger than outer 8)",
+    "rosettes": [
+      {
+        "id": "R1",
+        "pos": "top-left",
+        "symmetry_or_motif": "concentric blue/gold beaded oval + scalloped ring; 3-pipe SE diagonal nozzle pointing toward R5"
+      },
+      {
+        "id": "R2",
+        "pos": "top-center",
+        "symmetry_or_motif": "12-fold starburst: exact 12 blue rays alternating with 12 gold star-filled wedges + 12 outer arches"
+      },
+      {
+        "id": "R3",
+        "pos": "top-right",
+        "symmetry_or_motif": "starry field with TWO-TIER SWALLOW-TAIL (GHIBELLINE) MERLON CASTLE + central spire + blue portal at 9 o'clock; SW diagonal spout; T-O quadrant compass at outer TR corner"
+      },
+      {
+        "id": "R4",
+        "pos": "middle-left",
+        "symmetry_or_motif": "12-petal scalloped gold starburst ring"
+      },
+      {
+        "id": "R5",
+        "pos": "center",
+        "symmetry_or_motif": "largest central rosette: concentric beaded rings + inner cluster of blue/white domed towers/hills/fountains"
+      },
+      {
+        "id": "R6",
+        "pos": "middle-right",
+        "symmetry_or_motif": "concentric blue/green beaded circular field"
+      },
+      {
+        "id": "R7",
+        "pos": "bottom-left",
+        "symmetry_or_motif": "8-lobed green/blue beaded core + outer scalloped spokes; small circular mini-wheel at outer BL corner; NE scrolled loop"
+      },
+      {
+        "id": "R8",
+        "pos": "bottom-center",
+        "symmetry_or_motif": "8-fold starburst: exact 8 blue rays alternating with 8 gold star-filled wedges"
+      },
+      {
+        "id": "R9",
+        "pos": "bottom-right",
+        "symmetry_or_motif": "walled fortress with 12-13 parallel crenellated/tiled ramparts, blue X-roofed central keep + cupola, 4 projecting towers separating text blocks, outer arcaded wall, 2 starry lobes, smiling sun at BR corner"
+      }
+    ],
+    "causeways_grid_edges": [
+      "R1-R2 (broad scalloped bridge)",
+      "R2-R3 (broad scalloped bridge)",
+      "R1-R4 (curved channel)",
+      "R4-R7 (bridge with diamond center & 4 labels)",
+      "R2-R5 (narrow conical neck)",
+      "R5-R8 (narrow conical neck)",
+      "R3-R6 (broad scalloped causeway containing a 3-spired walled town)",
+      "R6-R9 (broad curved double causeway)",
+      "R7-R8 (broad scalloped bridge)",
+      "R8-R9 (broad scalloped bridge)"
+    ],
+    "castle_merlons_verified": true,
+    "castle_merlon_style": "Unmistakable V-notched swallow-tail (Ghibelline / merli a coda di rondine) battlements on R3 (9 o'clock wall), characteristic of 14th-15th c. Northern Italy and the South-Alpine corridor."
+  },
+  "arm2_zl_coding_and_register": {
+    "zl_locus_inventory_f85_f86_fRos": {
+      "f85r1": {
+        "@P0": 11,
+        "+P0": 314,
+        "+Pr": 5,
+        "*P0": 11,
+        "+Pc": 6
+      },
+      "f85r2": {
+        "@Cc": 48,
+        "@Pb": 19,
+        "+Pb": 89
+      },
+      "f86v3": {
+        "@Pb": 33,
+        "+Pb": 189,
+        "@P0": 7,
+        "+P0": 52
+      },
+      "f86v4": {
+        "@Cc": 142,
+        "@P0": 9,
+        "+P0": 36,
+        "+Pc": 4
+      },
+      "f86v5": {
+        "@P0": 13,
+        "+P0": 372,
+        "+Pr": 5
+      },
+      "f86v6": {
+        "@P0": 10,
+        "+P0": 480
+      },
+      "fRos": {
+        "@L0": 131,
+        "@Cc": 337,
+        "+L0": 24,
+        "@Pb": 13,
+        "+Pb": 21,
+        "/L0": 1,
+        "=Cc": 3,
+        "+Ca": 3,
+        "=L0": 1,
+        "*Pb": 5
+      }
+    },
+    "groups": {
+      "fRos_L_labels": {
+        "n_tokens": 157,
+        "n_types": 143,
+        "o_rate": 0.6178,
+        "ot_ok_rate": 0.293,
+        "qo_rate": 0.0064,
+        "jsd_to_labels": 0.01766,
+        "jsd_to_book_prose": 0.15846,
+        "jsd_to_foldout_prose": 0.12617,
+        "classification": "LABEL_REGISTER"
+      },
+      "fRos_C_rings": {
+        "n_tokens": 343,
+        "n_types": 217,
+        "o_rate": 0.6122,
+        "ot_ok_rate": 0.3061,
+        "qo_rate": 0.0175,
+        "jsd_to_labels": 0.01507,
+        "jsd_to_book_prose": 0.14551,
+        "jsd_to_foldout_prose": 0.1148,
+        "classification": "LABEL_REGISTER"
+      },
+      "fRos_P_boxes": {
+        "n_tokens": 39,
+        "n_types": 37,
+        "o_rate": 0.4872,
+        "ot_ok_rate": 0.2564,
+        "qo_rate": 0.1026,
+        "jsd_to_labels": 0.04409,
+        "jsd_to_book_prose": 0.06574,
+        "jsd_to_foldout_prose": 0.04518,
+        "classification": "LABEL_REGISTER"
+      },
+      "fRos_ALL": {
+        "n_tokens": 539,
+        "n_types": 362,
+        "o_rate": 0.6048,
+        "ot_ok_rate": 0.2987,
+        "qo_rate": 0.0204,
+        "jsd_to_labels": 0.01581,
+        "jsd_to_book_prose": 0.13998,
+        "jsd_to_foldout_prose": 0.1095,
+        "classification": "LABEL_REGISTER"
+      },
+      "ref_other_labels": {
+        "n_tokens": 961,
+        "n_types": 745,
+        "o_rate": 0.5515,
+        "ot_ok_rate": 0.3632,
+        "qo_rate": 0.0094,
+        "jsd_to_labels": 0.0,
+        "jsd_to_book_prose": 0.12938,
+        "jsd_to_foldout_prose": 0.11095,
+        "classification": "LABEL_REGISTER"
+      },
+      "ref_foldout_prose": {
+        "n_tokens": 1508,
+        "n_types": 689,
+        "o_rate": 0.2527,
+        "ot_ok_rate": 0.1127,
+        "qo_rate": 0.1399,
+        "jsd_to_labels": 0.11095,
+        "jsd_to_book_prose": 0.00387,
+        "jsd_to_foldout_prose": 0.0,
+        "classification": "PROSE_REGISTER"
+      },
+      "ref_book_prose": {
+        "n_tokens": 35031,
+        "n_types": 7200,
+        "o_rate": 0.205,
+        "ot_ok_rate": 0.1112,
+        "qo_rate": 0.1483,
+        "jsd_to_labels": 0.12938,
+        "jsd_to_book_prose": 0.0,
+        "jsd_to_foldout_prose": 0.00387,
+        "classification": "PROSE_REGISTER"
+      }
+    }
+  },
+  "arm3_vocabulary_recurrence": {
+    "n_fros_multi_types": 352,
+    "n_attested_in_running": 211,
+    "attested_rate": 0.5994,
+    "vs_other_label_sections": {
+      "zodiac": {
+        "n_target_types": 282,
+        "n_shared": 41,
+        "obs_idf": 100.94,
+        "null_mean": 111.25,
+        "z": -0.83,
+        "p_ge": 0.7961,
+        "p_holm": 1.0
+      },
+      "pharmaceutical": {
+        "n_target_types": 233,
+        "n_shared": 27,
+        "obs_idf": 57.86,
+        "null_mean": 85.49,
+        "z": -2.31,
+        "p_ge": 0.9915,
+        "p_holm": 1.0
+      },
+      "astronomical": {
+        "n_target_types": 137,
+        "n_shared": 25,
+        "obs_idf": 57.23,
+        "null_mean": 53.68,
+        "z": 0.34,
+        "p_ge": 0.35382,
+        "p_holm": 1.0
+      },
+      "biological": {
+        "n_target_types": 109,
+        "n_shared": 29,
+        "obs_idf": 57.13,
+        "null_mean": 45.52,
+        "z": 1.23,
+        "p_ge": 0.11894,
+        "p_holm": 0.5947
+      },
+      "cosmological": {
+        "n_target_types": 54,
+        "n_shared": 15,
+        "obs_idf": 27.77,
+        "null_mean": 23.41,
+        "z": 0.61,
+        "p_ge": 0.25637,
+        "p_holm": 1.0
+      }
+    },
+    "vs_running_prose_sections": {
+      "foldout_f85_f86_prose": {
+        "n_target_types": 689,
+        "n_shared": 93,
+        "share_of_fros_types": 0.2642,
+        "idf_overlap": 189.14
+      },
+      "herbal": {
+        "n_target_types": 3402,
+        "n_shared": 167,
+        "share_of_fros_types": 0.4744,
+        "idf_overlap": 448.48
+      },
+      "biological": {
+        "n_target_types": 1418,
+        "n_shared": 115,
+        "share_of_fros_types": 0.3267,
+        "idf_overlap": 256.22
+      },
+      "stars": {
+        "n_target_types": 3322,
+        "n_shared": 175,
+        "share_of_fros_types": 0.4972,
+        "idf_overlap": 481.77
+      },
+      "pharmaceutical": {
+        "n_target_types": 969,
+        "n_shared": 74,
+        "share_of_fros_types": 0.2102,
+        "idf_overlap": 145.19
+      },
+      "cosmological_other": {
+        "n_target_types": 402,
+        "n_shared": 62,
+        "share_of_fros_types": 0.1761,
+        "idf_overlap": 116.34
+      },
+      "text_only": {
+        "n_target_types": 965,
+        "n_shared": 105,
+        "share_of_fros_types": 0.2983,
+        "idf_overlap": 219.97
+      }
+    },
+    "rare_shared_words_run1_to_3": [
+      {
+        "word": "ais",
+        "run_count": 2,
+        "pages": [
+          "f104v"
+        ]
+      },
+      {
+        "word": "chefaiin",
+        "run_count": 1,
+        "pages": [
+          "f40v"
+        ]
+      },
+      {
+        "word": "chepar",
+        "run_count": 2,
+        "pages": [
+          "f106v",
+          "f66v"
+        ]
+      },
+      {
+        "word": "chepchey",
+        "run_count": 1,
+        "pages": [
+          "f58r"
+        ]
+      },
+      {
+        "word": "chkeedy",
+        "run_count": 2,
+        "pages": [
+          "f83r",
+          "f84v"
+        ]
+      },
+      {
+        "word": "daiiny",
+        "run_count": 3,
+        "pages": [
+          "f2r",
+          "f47r",
+          "f55v"
+        ]
+      },
+      {
+        "word": "daldal",
+        "run_count": 1,
+        "pages": [
+          "f89r1"
+        ]
+      },
+      {
+        "word": "daldar",
+        "run_count": 1,
+        "pages": [
+          "f43v"
+        ]
+      },
+      {
+        "word": "daral",
+        "run_count": 3,
+        "pages": [
+          "f20r",
+          "f43r",
+          "f79v"
+        ]
+      },
+      {
+        "word": "daraldy",
+        "run_count": 1,
+        "pages": [
+          "f84r"
+        ]
+      },
+      {
+        "word": "darchedy",
+        "run_count": 1,
+        "pages": [
+          "f103r"
+        ]
+      },
+      {
+        "word": "kaiir",
+        "run_count": 1,
+        "pages": [
+          "f46v"
+        ]
+      },
+      {
+        "word": "lodaiin",
+        "run_count": 3,
+        "pages": [
+          "f33v",
+          "f46v",
+          "f66r"
+        ]
+      },
+      {
+        "word": "oal",
+        "run_count": 2,
+        "pages": [
+          "f113r",
+          "f17v"
+        ]
+      },
+      {
+        "word": "octhey",
+        "run_count": 3,
+        "pages": [
+          "f48r",
+          "f86v5",
+          "f99r"
+        ]
+      },
+      {
+        "word": "odair",
+        "run_count": 1,
+        "pages": [
+          "f66r"
+        ]
+      },
+      {
+        "word": "odeey",
+        "run_count": 2,
+        "pages": [
+          "f105r",
+          "f42v"
+        ]
+      },
+      {
+        "word": "odl",
+        "run_count": 3,
+        "pages": [
+          "f104v",
+          "f106v",
+          "f11r"
+        ]
+      },
+      {
+        "word": "oedy",
+        "run_count": 2,
+        "pages": [
+          "f108r",
+          "f86v4"
+        ]
+      },
+      {
+        "word": "ofair",
+        "run_count": 1,
+        "pages": [
+          "f40v"
+        ]
+      },
+      {
+        "word": "ofchedaiin",
+        "run_count": 1,
+        "pages": [
+          "f114r"
+        ]
+      },
+      {
+        "word": "oir",
+        "run_count": 1,
+        "pages": [
+          "f14r"
+        ]
+      },
+      {
+        "word": "okady",
+        "run_count": 1,
+        "pages": [
+          "f95v2"
+        ]
+      },
+      {
+        "word": "okalol",
+        "run_count": 1,
+        "pages": [
+          "f80r"
+        ]
+      },
+      {
+        "word": "okas",
+        "run_count": 3,
+        "pages": [
+          "f115v",
+          "f40r",
+          "f46v"
+        ]
+      },
+      {
+        "word": "okdy",
+        "run_count": 1,
+        "pages": [
+          "f103r"
+        ]
+      },
+      {
+        "word": "oked",
+        "run_count": 2,
+        "pages": [
+          "f31v",
+          "f41r"
+        ]
+      },
+      {
+        "word": "okedaiin",
+        "run_count": 3,
+        "pages": [
+          "f106v",
+          "f108r",
+          "f114v"
+        ]
+      },
+      {
+        "word": "okeechy",
+        "run_count": 1,
+        "pages": [
+          "f112r"
+        ]
+      },
+      {
+        "word": "oko",
+        "run_count": 3,
+        "pages": [
+          "f113v",
+          "f13v",
+          "f90r1"
+        ]
+      },
+      {
+        "word": "okod",
+        "run_count": 2,
+        "pages": [
+          "f114r",
+          "f53r"
+        ]
+      },
+      {
+        "word": "okodar",
+        "run_count": 1,
+        "pages": [
+          "f1v"
+        ]
+      },
+      {
+        "word": "okos",
+        "run_count": 2,
+        "pages": [
+          "f13v",
+          "f58v"
+        ]
+      },
+      {
+        "word": "olaiiin",
+        "run_count": 1,
+        "pages": [
+          "f111r"
+        ]
+      },
+      {
+        "word": "opain",
+        "run_count": 1,
+        "pages": [
+          "f116r"
+        ]
+      },
+      {
+        "word": "opchd",
+        "run_count": 1,
+        "pages": [
+          "f41r"
+        ]
+      },
+      {
+        "word": "opchdain",
+        "run_count": 1,
+        "pages": [
+          "f115r"
+        ]
+      },
+      {
+        "word": "opchdar",
+        "run_count": 1,
+        "pages": [
+          "f112v"
+        ]
+      },
+      {
+        "word": "opchees",
+        "run_count": 1,
+        "pages": [
+          "f115v"
+        ]
+      },
+      {
+        "word": "opchody",
+        "run_count": 2,
+        "pages": [
+          "f106r",
+          "f93v"
+        ]
+      }
+    ]
+  },
+  "elapsed_sec": 0.68
+}

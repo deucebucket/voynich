@@ -1,0 +1,22 @@
+{
+ "note": "Post-gate diagnostics, run after the control gates failed. Not part of the preregistered gate. Same generator and seeds (160700 + 1000 + s, s = 0..29) as the control trials.",
+ "stroke_branch_check": {
+  "design": "Single-class textura a, 80 instances, seed 160700+1000; GMM k=3 on the frozen embedding; cluster labels cross-tabbed against the jitter stroke branch (dilate / erode / none).",
+  "ari_cluster_vs_branch": 0.18,
+  "conclusion": "The over-splitting is not explained by the categorical erode/dilate jitter branch."
+ },
+ "forced_k_check": {
+  "design": "Identical control sets and pipeline, GMM forced to the true k instead of BIC selection.",
+  "shape2_a_o_forced_k2": {
+   "ari_mean": 1.0,
+   "ari_min": 1.0,
+   "frac_seeds_ari_ge_0.80": 1.0
+  },
+  "shape3_a_o_m_forced_k3": {
+   "ari_mean": 0.967,
+   "ari_min": 0.465,
+   "frac_seeds_ari_ge_0.80": 0.93
+  },
+  "conclusion": "The D_reg representation separates the known classes. The failure sits in BIC k-selection, which over-splits: k=4 chosen in 16/30 two-shape trials, k>=2 in 22/30 single-class trials."
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "corpus": "10b voynich_running",
+ "n_tokens": 35070,
+ "freq_sh": 4265,
+ "freq_ch": 8015,
+ "sh_vs_ch": {
+  "initial": 0.015239158114291884,
+  "remainder": -0.07966803158497537,
+  "twin": 0.40341880341880343,
+  "nX": 4265,
+  "nY": 8015
+ },
+ "ch_vs_sh": {
+  "initial": -0.015239158114291884,
+  "remainder": 0.07966803158497537,
+  "twin": 0.24907456372289793,
+  "nX": 8015,
+  "nY": 4265
+ },
+ "null_pool": [
+  "a",
+  "y",
+  "s",
+  "k",
+  "l",
+  "r",
+  "t",
+  "i",
+  "n",
+  "o",
+  "e",
+  "d",
+  "qo"
+ ],
+ "n_null_pairs": 156,
+ "null_mean": {
+  "initial": 2.846725704167068e-18,
+  "remainder": 2.2773805633336544e-17,
+  "twin": 0.0687965241775612
+ },
+ "share_of_null_pairs_as_extreme": {
+  "initial_higher": 0.46794871794871795,
+  "remainder_shorter": 0.48717948717948717,
+  "twin_higher": 0.01282051282051282
+ },
+ "note": "exploratory; share = fraction of random glyph pairs at least as extreme in the 'marked form' direction"
+}

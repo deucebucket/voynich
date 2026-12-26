@@ -1,0 +1,9 @@
+{"procedure": "docs/stroketrace/V2_PLAN.md section 1 (held-out selection)",
+ "candidates": "tools/stroketrace/v2/heldout.py candidates (seed 20261122), 1879 line-anchored 240x90 windows from 157 eligible pages; sha256 in heldout.json",
+ "first_attempt_discarded": "an unanchored version (random windows anywhere on the page) produced mostly drawings/paint without script; it was replaced by line-anchored windows before any selection was made",
+ "sheets_reviewed": ["hand h / clean list, positions 0-5", "hand h / nonclean list (proxy condition != clean), positions 0-23 for every hand and 24-41 for hands 1-3", "hand 1 / drawings list 0-11", "hand 2 / faded list 0-6"],
+ "rejection_reasons_used": {"no script in window": "most rejections (drawing-only, paint-only, binding edge, gutter shadow, crease)",
+                            "condition not visibly present": "e.g. proxy 'faded' but script of normal darkness",
+                            "page quota": "a third window from a page that already had 2",
+                            "assigned to another condition": "e.g. hand-1 nonclean 5 (f17v) listed as paint by proxy but the script touches drawing berries -> drawings"},
+ "accepted": "data96v2/heldout.json (field picked_from gives the list and seeded position of each)"}

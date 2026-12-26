@@ -1,0 +1,35 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "mirror-master-press-copy"
+title: "MS 408 was written mirrored as a master, or is a pressed (contact-transfer) copy of a mirrored original"
+family: "physical-production"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #84"
+  - "scripts16/REPORT16b_MIRROR_COPY.md (final version of the idea)"
+issues: [84]
+predictions:
+  - "Shading (thick-stroke) axis of the main text is the mirror of the book's own Latin-script writing (f116v)"
+  - "Lines start flush at the right and strokes thin toward the left if mirror-written"
+simulator: null
+positive_controls:
+  - "Left-right mirrored copies of 24 pages: 24 of 24 classed as mirrored (median axis error 0.01 deg); mirrored and blurred: 23 of 24"
+nulls:
+  - "Mirror images of the same pages; f116v and its mirror (one page, 3 lines)"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts16/REPORT16b_MIRROR_COPY.md 'What was decided before running': decision rule fixed in scripts16/169_mirror_master.py; no separate criteria file was written for this issue."
+  G2:
+    status: "detectable"
+    evidence: "scripts16/REPORT16b_MIRROR_COPY.md: mirrored controls recognised 24/24 and 23/24 (blurred)."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #84."
+  G4:
+    status: "rejected"
+    evidence: "scripts16/REPORT16b_MIRROR_COPY.md: thick-stroke axis 134 deg (mirror would be 46 deg); left edge straighter than right on 84% of pages (z 11.8); strokes thin toward the right on 80%. Not a contact-transfer copy; margins and taper also point against a right-to-left mirror-written master."
+  G5:
+    status: "untested"
+    evidence: "Caveats in the report: no independent right-to-left script image, one Latin control page, edge sharpness, stroke layering and start-of-stroke pooling not run; pen angle cannot exclude a right-handed mirror writer."
+verdict: "The pages do not look like a pressed copy or a mirror-written master (axis, margins, taper), but pen angle alone cannot exclude a right-handed mirror writer and several planned image tests were not run. Narrow image-based result, one control page."

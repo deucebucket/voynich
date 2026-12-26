@@ -1,0 +1,581 @@
+{
+ "page": "f77r",
+ "image": "0139-f77r.jpg",
+ "by": "blind-2",
+ "nodes": [
+  {
+   "id": "N1",
+   "type": "vessel",
+   "box": [
+    0.104,
+    0.163,
+    0.152,
+    0.2
+   ],
+   "note": "tub of left figure; streams fall from its base"
+  },
+  {
+   "id": "N2",
+   "type": "vessel",
+   "box": [
+    0.775,
+    0.19,
+    0.835,
+    0.225
+   ],
+   "note": "tub of right figure; streams fall from its base"
+  },
+  {
+   "id": "N3",
+   "type": "outlet",
+   "point": [
+    0.167,
+    0.093
+   ],
+   "note": "left end of long top pipe, jar held by left figure; blue lines at her hands"
+  },
+  {
+   "id": "N4",
+   "type": "outlet",
+   "point": [
+    0.25,
+    0.097
+   ],
+   "note": "spout 1, drops below"
+  },
+  {
+   "id": "N5",
+   "type": "outlet",
+   "point": [
+    0.366,
+    0.093
+   ],
+   "note": "spout 2, blue stream then dotted drops down to text"
+  },
+  {
+   "id": "N6",
+   "type": "outlet",
+   "point": [
+    0.485,
+    0.083
+   ],
+   "note": "spout 3, no visible issue"
+  },
+  {
+   "id": "N7",
+   "type": "outlet",
+   "point": [
+    0.582,
+    0.095
+   ],
+   "note": "spout 4, stream falls into small basin N8"
+  },
+  {
+   "id": "N8",
+   "type": "vessel",
+   "box": [
+    0.565,
+    0.11,
+    0.605,
+    0.135
+   ],
+   "note": "small red/blue basin under spout 4, no figure"
+  },
+  {
+   "id": "N9",
+   "type": "outlet",
+   "point": [
+    0.686,
+    0.12
+   ],
+   "note": "spout 5, dotted stream down to y~0.18"
+  },
+  {
+   "id": "N10",
+   "type": "outlet",
+   "point": [
+    0.783,
+    0.143
+   ],
+   "note": "right end of top pipe, jar held by right figure"
+  },
+  {
+   "id": "N11",
+   "type": "pool",
+   "box": [
+    0.09,
+    0.405,
+    0.315,
+    0.545
+   ],
+   "outline": [
+    [
+     0.09,
+     0.43
+    ],
+    [
+     0.15,
+     0.405
+    ],
+    [
+     0.23,
+     0.405
+    ],
+    [
+     0.29,
+     0.415
+    ],
+    [
+     0.315,
+     0.46
+    ],
+    [
+     0.31,
+     0.5
+    ],
+    [
+     0.26,
+     0.535
+    ],
+    [
+     0.19,
+     0.545
+    ],
+    [
+     0.12,
+     0.535
+    ],
+    [
+     0.09,
+     0.5
+    ]
+   ],
+   "note": "large curved pipe/tub structure holding F3; funnel narrows downward to y~0.57"
+  },
+  {
+   "id": "N12",
+   "type": "outlet",
+   "point": [
+    0.31,
+    0.428
+   ],
+   "note": "jar-like spout, blue spray up and right"
+  },
+  {
+   "id": "N13",
+   "type": "outlet",
+   "point": [
+    0.317,
+    0.485
+   ],
+   "note": "open pipe end, spray to the right"
+  },
+  {
+   "id": "N14",
+   "type": "outlet",
+   "point": [
+    0.075,
+    0.583
+   ],
+   "note": "curled end of funnel below N11, next to F4"
+  },
+  {
+   "id": "N15",
+   "type": "vessel",
+   "box": [
+    0.09,
+    0.61,
+    0.2,
+    0.68
+   ],
+   "note": "tub with blue basin, F5 stands in/at it; column continues down"
+  },
+  {
+   "id": "N16",
+   "type": "pool",
+   "box": [
+    0.18,
+    0.655,
+    0.285,
+    0.745
+   ],
+   "outline": [
+    [
+     0.185,
+     0.69
+    ],
+    [
+     0.2,
+     0.665
+    ],
+    [
+     0.23,
+     0.655
+    ],
+    [
+     0.265,
+     0.66
+    ],
+    [
+     0.285,
+     0.69
+    ],
+    [
+     0.28,
+     0.72
+    ],
+    [
+     0.25,
+     0.74
+    ],
+    [
+     0.2,
+     0.74
+    ]
+   ],
+   "note": "scaly-textured pool"
+  },
+  {
+   "id": "N17",
+   "type": "outlet",
+   "point": [
+    0.23,
+    0.8
+   ],
+   "note": "drops fall beneath N16 to y~0.82"
+  },
+  {
+   "id": "N18",
+   "type": "outlet",
+   "point": [
+    0.1,
+    0.725
+   ],
+   "note": "streaks below N15 column"
+  }
+ ],
+ "edges": [
+  {
+   "a": "N1",
+   "b": "N11",
+   "pa": [
+    0.12,
+    0.2
+   ],
+   "pb": [
+    0.1,
+    0.425
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N1",
+   "note": "blue streams fall from tub base down the left margin to the N11 rim"
+  },
+  {
+   "a": "N3",
+   "b": "N4",
+   "pa": [
+    0.17,
+    0.095
+   ],
+   "pb": [
+    0.25,
+    0.095
+   ],
+   "kind": "pipe",
+   "rule": "none",
+   "from": null
+  },
+  {
+   "a": "N4",
+   "b": "N5",
+   "pa": [
+    0.25,
+    0.095
+   ],
+   "pb": [
+    0.366,
+    0.092
+   ],
+   "kind": "pipe",
+   "rule": "none",
+   "from": null
+  },
+  {
+   "a": "N5",
+   "b": "N6",
+   "pa": [
+    0.366,
+    0.092
+   ],
+   "pb": [
+    0.485,
+    0.083
+   ],
+   "kind": "pipe",
+   "rule": "none",
+   "from": null
+  },
+  {
+   "a": "N6",
+   "b": "N7",
+   "pa": [
+    0.485,
+    0.083
+   ],
+   "pb": [
+    0.582,
+    0.095
+   ],
+   "kind": "pipe",
+   "rule": "none",
+   "from": null
+  },
+  {
+   "a": "N7",
+   "b": "N9",
+   "pa": [
+    0.582,
+    0.095
+   ],
+   "pb": [
+    0.686,
+    0.12
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N7"
+  },
+  {
+   "a": "N9",
+   "b": "N10",
+   "pa": [
+    0.686,
+    0.12
+   ],
+   "pb": [
+    0.783,
+    0.143
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N9"
+  },
+  {
+   "a": "N7",
+   "b": "N8",
+   "pa": [
+    0.582,
+    0.1
+   ],
+   "pb": [
+    0.585,
+    0.115
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N7"
+  },
+  {
+   "a": "N10",
+   "b": "N2",
+   "pa": [
+    0.783,
+    0.145
+   ],
+   "pb": [
+    0.8,
+    0.19
+   ],
+   "kind": "stream",
+   "rule": "none",
+   "from": null,
+   "note": "weak: figure holds jar at pipe end above tub"
+  },
+  {
+   "a": "N11",
+   "b": "N12",
+   "pa": [
+    0.3,
+    0.43
+   ],
+   "pb": [
+    0.31,
+    0.428
+   ],
+   "kind": "pipe",
+   "rule": "cue",
+   "from": "N11"
+  },
+  {
+   "a": "N11",
+   "b": "N13",
+   "pa": [
+    0.305,
+    0.49
+   ],
+   "pb": [
+    0.317,
+    0.485
+   ],
+   "kind": "pipe",
+   "rule": "cue",
+   "from": "N11"
+  },
+  {
+   "a": "N11",
+   "b": "N14",
+   "pa": [
+    0.12,
+    0.56
+   ],
+   "pb": [
+    0.075,
+    0.583
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N11"
+  },
+  {
+   "a": "N15",
+   "b": "N16",
+   "pa": [
+    0.16,
+    0.685
+   ],
+   "pb": [
+    0.19,
+    0.71
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N15",
+   "note": "column from tub meets scaly pool rim; weak"
+  },
+  {
+   "a": "N16",
+   "b": "N17",
+   "pa": [
+    0.23,
+    0.74
+   ],
+   "pb": [
+    0.23,
+    0.8
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N16"
+  },
+  {
+   "a": "N15",
+   "b": "N18",
+   "pa": [
+    0.12,
+    0.68
+   ],
+   "pb": [
+    0.1,
+    0.725
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N15"
+  }
+ ],
+ "figures": [
+  {
+   "id": "F1",
+   "box": [
+    0.08,
+    0.085,
+    0.17,
+    0.18
+   ],
+   "head": [
+    0.128,
+    0.105
+   ],
+   "body": [
+    0.125,
+    0.14
+   ],
+   "node": "N1"
+  },
+  {
+   "id": "F2",
+   "box": [
+    0.78,
+    0.125,
+    0.855,
+    0.225
+   ],
+   "head": [
+    0.829,
+    0.142
+   ],
+   "body": [
+    0.83,
+    0.18
+   ],
+   "node": "N2"
+  },
+  {
+   "id": "F3",
+   "box": [
+    0.08,
+    0.41,
+    0.2,
+    0.51
+   ],
+   "head": [
+    0.15,
+    0.43
+   ],
+   "body": [
+    0.15,
+    0.47
+   ],
+   "node": "N11"
+  },
+  {
+   "id": "F4",
+   "box": [
+    0.03,
+    0.535,
+    0.09,
+    0.605
+   ],
+   "head": [
+    0.045,
+    0.55
+   ],
+   "body": [
+    0.06,
+    0.58
+   ],
+   "node": "none",
+   "note": "partial figure at left edge beside N14"
+  },
+  {
+   "id": "F5",
+   "box": [
+    0.065,
+    0.585,
+    0.17,
+    0.67
+   ],
+   "head": [
+    0.125,
+    0.598
+   ],
+   "body": [
+    0.12,
+    0.635
+   ],
+   "node": "N15"
+  }
+ ],
+ "notes": "Nothing drawn on left facing strip counted. Direction on top pipe mostly none (level). F4/F5 overlap; diagonal band with dots left of F5 taken as part of F5."
+}

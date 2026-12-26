@@ -1,0 +1,37 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "paragraph-opener-key"
+title: "The paragraph opener is a key that sets how its paragraph is encoded (alphabet, nulls, reading order, doubled word)"
+family: "cipher"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "round 91 brief (2026-11-21)"
+  - "scripts91/PREREG91_OPENER_KEY.md"
+issues: [99, 74]
+predictions:
+  - "Opener features (first glyph class, glyph content) predict the body glyph / edge profile beyond section, hand, Currier and page (T1a-c); paragraphs sharing an opener class are more alike (T2a-b); bodies keyed differently align by a glyph permutation (T3a)"
+  - "Opener glyphs are enriched or depleted in the body and deleting them makes the paragraph more like its neighbours (T5a-b, null insertion/deletion)"
+  - "The best per-paragraph reading order depends on the opener (T6); the opener predicts which word is doubled (T7a-b)"
+  - "Heading alternative: no opener-body link; opener echo measured (T4)"
+simulator: null
+positive_controls:
+  - "All on Latin (Bede) and Italian (Dante) on the Voynich skeleton: K-SUB-S T1a z +4228/+1470, T3a +297/+302; K-SUB-L T3b +187/+106, ISO -60/-56; K-ALB-S T1a +252/+191; K-NUL T5a +42/+31, T5b +49/+30; K-TRN-S T6 +108/+186; ECHO T4 +104/+105; HEAD classified heading in both; PC-DBL T7a +72/+72, T7b +120/+114; 25% keyed still detected"
+nulls:
+  - "Openers permuted within section x Currier x hand x page-first (N1), within bifolium (N2), within page (N3), 1999 each; within-page body-token shuffle for T3b/ISO, 1999 seeds. Negatives: plain Latin/Italian, substitution Latin, Timm, within-page shuffled Voynich, shuffled openers"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts91/PREREG91_OPENER_KEY.md (PR #356) and scripts91/PREREG91b_DOUBLES.md (PR #357), merged before any Voynich number."
+  G2:
+    status: "detectable"
+    evidence: "scripts91/REPORT91_OPENER_KEY.md 'Controls first': every keyed positive control passed in both languages and the heading control was classified as heading. Timm (local copying) fires T1a-c, T2a, T3a, T5a, T7a-b, so those tests are flagged biased."
+  G3:
+    status: "untested"
+    evidence: "No keyed simulator ranked against another."
+  G4:
+    status: "rejected"
+    evidence: "scripts91/REPORT91_OPENER_KEY.md: unbiased opener tests null on Voynich (T5b z -1.6, T6 -1.8, T2b -1.0; T3a +0.7); T1c +3.0 and T5a +7.8 Holm-significant but biased (Timm fires too) and T5b, which a null key must also move, goes the wrong way; T7a +1.8 (p 0.038, not Holm), T7b 2 matches; T3b +17.6 (ratio 1.19) matched by Timm (1.22), ISO plain-language-like (ratio 1.00); no echo (T4 +1.4)."
+  G5:
+    status: "untested"
+    evidence: "One transcription (ZL, corpus 10b); keys with no visible trace in the opener reachable only through T3b/ISO."
+verdict: "No key-like link from the visible opener to its paragraph's alphabet, nulls, reading order or doubled word, against passing keyed controls; openers do not echo their paragraph and are set apart (39% of opener types occur in bodies). The preregistered label 'per-paragraph encoding, not linked to the opener' rests on T3b, which the Timm copying generator matches, so it is not evidence for a per-paragraph alphabet. Keys with no visible trace in the opener are not excluded."

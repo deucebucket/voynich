@@ -1,0 +1,43 @@
+id: "k13-no-scramble-or-transform-fit"
+code: "K13"
+title: "No tested scrambling, sorting, respacing or marker transform of Latin or Italian reproduces Voynich"
+strength: "consistent"
+kind: "rejection"
+statement: "Random scrambling of letters inside or across words cannot give Voynich's low entropy and high within-word MI; strict full sorting is rejected as stated (order consistency 0.869 and anagram share 0.313 against sorted 1.000 and 0.000); none of 90 tested transforms or combinations lies inside the 95% bands of the core statistics; the nearest miss is alphabetically sorted Bede."
+evidence:
+  - "scripts12/REPORT12_SPACING.md"
+  - "scripts12/spacing/criteria.py"
+  - "results12/fit.json"
+  - "results12/grid_combos.json"
+caveats:
+  - "Other plaintext languages and partial or rule-governed orderings were not tried."
+  - "In the round 15b/15c distance battery sorted Bede is the nearest language+transform pair (0.77 tau); the batteries disagree on how near."
+cells:
+  - {"c": "altered-state-imagery", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "astral-herbal-behenian", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "closed-group-secret-text", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "copying-drift-composite-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "diplomatic-or-war-item", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "fifteenth-century-hoax", "r": "silent", "why": "No signatures stated; the statistical side is judged through the generator contenders."}
+  - {"c": "first-person-diary", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "ghost-text-contamination", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "gift-dowry-heirloom-circulation", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "instruction-book", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "lost-settlement-relic", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "magnified-views-drawn-as-plants", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "medical-astro-balneological-manual", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "mirror-master-press-copy", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "modern-forgery-voynich-1912", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "nomina-sacra-opening-marks", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "paradise-sacred-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "persecution-driven-secrecy", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "pigment-degradation-alien-plants", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "plants-drawn-from-memory", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "private-household-book", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "respace-scramble-marker-combos", "r": "contradicts", "why": "Predicts some transform or combination falls in a language's 95% bands; none of 90 does (G4 rejected)."}
+  - {"c": "scramble-random-within-words", "r": "contradicts", "why": "Predicts H2 and within-word MI stay in the scrambled-language band; they do not (G4 rejected)."}
+  - {"c": "scramble-sorted-alphagram", "r": "contradicts", "why": "Predicts order consistency 1.000 and anagram share 0.000; Voynich 0.869 and 0.313 (G4 rejected)."}
+  - {"c": "sixteenth-century-fake", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "souvenir-travel-piece", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "traced-press-copy-rtl-original", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "trade-prestige-good", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}

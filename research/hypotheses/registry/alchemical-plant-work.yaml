@@ -1,0 +1,33 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "alchemical-plant-work"
+title: "An alchemist's or experimenter's secret record of plant combination and preparation (grafting, compounding 'super-healers')"
+family: "genre"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "conversation with the project owner; issue #106"
+issues: [118, 106, 88]
+period_context:
+  - "Alchemical manuscripts often concealed substances with symbols and cover-names (Decknamen) and used private notations. Medieval 'marvelous grafting' literature existed (#88). Plant-based alchemical medicine (spagyrics) is mainly 16th c. (Paracelsus), later than the vellum."
+predictions:
+  - "Process vocabulary: a small set of recurring 'operation' tokens (take, grind, distil, mix) at recipe-like positions in the pharmaceutical/star sections."
+  - "Cover-names: label words for jars or parts reused across many different-looking parts (a name for a class or substance, not a species)."
+  - "Composite plants (#88 botanical-consistency violations) concentrated where combination is the topic."
+simulator: null
+positive_controls:
+  - "A period alchemical recipe text (Latin) with substances replaced by symbols, on the Voynich skeleton"
+nulls:
+  - "Plain herbal and pharmacopoeia texts"
+gates:
+  G1: {status: "stated", evidence: "Predictions above."}
+  G2: {status: "untested", evidence: "No control built."}
+  G3: {status: "untested", evidence: "Not run."}
+  G4:
+    status: "partial"
+    evidence: "scripts18/REPORT18_LABELS.md, one prediction only (cover-names reused across parts): label sharing across sections and pages is not above four nulls (biological-pharmaceutical overlap 19 words; 81 page pairs share two or more labels against a null mean of 101 within section, z -2.7). The check is on word identity; whether the sharing parts look different is not checked. Process-vocabulary and composite-plant predictions are not run."
+  G5: {status: "untested", evidence: "Not run."}
+verdict: "Untested as alchemical work. One leg is measured: labels do not recur across pages or sections beyond what the nulls give (see labels-recur-across-plants), so the cover-name prediction has no support; the process-vocabulary and composite-plant legs are not run."
+probe_2026_11_18_gallows_as_operations:
+  - "the project owner proposed: [project hypothesis, see Research Questions in the ledger]"
+  - "Gallows per 100 words by section: k 19-33, t 9-23 (one in 2-4 words everywhere), so they are too frequent to be operation signs. p 2.9-6.0, f 0.6-1.7, with no recipe enrichment (stars p 5.3, herbal 4.0, pharmaceutical 3.0). p/f as step headings fits their paragraph-initial role, but an operation reading predicts enrichment in recipe sections, which is not seen. Needs a 30-seed null and the corrected corpus (#103)."
+  - "Period note: planetary metal signs (sun = gold, moon = silver, etc.) were in medieval use; full process-symbol tables (calcination, sublimation...) are mostly 16th-17th c. Verify before relying on it."

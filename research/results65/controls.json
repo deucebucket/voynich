@@ -1,0 +1,37 @@
+{
+ "T1_scheme_fit": {
+  "positive": {
+   "HUB": 0.0,
+   "T-O": 0.68,
+   "CROSS": 0.81,
+   "SPHERES": 1.0,
+   "GRID": 1.0
+  },
+  "negative": {
+   "HUB": 0.0,
+   "T-O": 0.015,
+   "CROSS": 0.055,
+   "SPHERES": 0.265,
+   "GRID": 0.6
+  }
+ },
+ "T2_labels_positive": {
+  "1": 0.58,
+  "2": 0.965,
+  "3": 1.0
+ },
+ "T3_positive": {
+  "detect_qo": 0.985,
+  "detect_o": 1.0
+ },
+ "T3_negative_fp": {
+  "mean_units": 0.06,
+  "ttr": 0.045,
+  "o": 0.085,
+  "otok": 0.055,
+  "qo": 0.07,
+  "y_final": 0.04,
+  "top30": 0.055
+ },
+ "note": "collected from t1_schemes.json, t2_labels.json, t3_rings.json"
+}

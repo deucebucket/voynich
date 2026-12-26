@@ -1,0 +1,34 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "compounds-multiple-words-as-one"
+title: "Long Voynich words are several words written as one (compounding)"
+family: "language"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #67"
+  - "docs/ideas/2026-11-18-hybrid-compounds-phrases.md"
+issues: [67]
+predictions:
+  - "Long types split into attested words beyond a made-up-string null, with a real/null ratio above all four languages, plus bigram-attested splits above the within-line shuffle"
+simulator: null
+positive_controls:
+  - "Adjacent-word merges at 1%, 2%, 5%, 10% in Latin and Italian: 1% detected (5 to 20 null sd); rate estimate fails because real languages already split"
+nulls:
+  - "Made-up strings from one order-2 letter model (decisive null), glyph shuffles, within-line and within-page word shuffles; 30 seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "results13/prereg13.json; scripts13/REPORT13_HYBRID_COMPOUNDS_PHRASES.md #67 'Criteria (stated before the run)'."
+  G2:
+    status: "detectable"
+    evidence: "scripts13/REPORT13_HYBRID_COMPOUNDS_PHRASES.md, #67 positive control: detected at a 1% merge rate in the four languages; in Voynich the test has almost no specificity (flags 69% of all types of 4+ units)."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #67."
+  G4:
+    status: "rejected"
+    evidence: "scripts13/REPORT13_HYBRID_COMPOUNDS_PHRASES.md, #67: 48.8% of long types split, but so do 40.7% of made-up strings (real/null 1.20, below every language's 1.55 to 4.46); criterion 2 fails."
+  G5:
+    status: "untested"
+    evidence: "A small real bigram-attested excess (z +5.2 / +9.4) was handed to #65, not credited to compounding."
+verdict: "No compounding signal beyond the made-up-string null; the test cannot give a merge rate for Voynich because its words split whether or not they were merged. A small spacing-type excess was handed to #65."

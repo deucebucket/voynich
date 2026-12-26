@@ -1,0 +1,25 @@
+== neighbor diversity (median, mean, ntypes): real vs own within-page shuffle x5 ==
+voynich real (0.9722, 0.9404, 990) shuf medians [1.0, 1.0, 1.0, 1.0, 1.0] shuf means [0.9625, 0.9599, 0.9613, 0.9622, 0.9599]
+latin real (0.9, 0.8695, 1257) shuf medians [1.0, 1.0, 1.0, 1.0, 1.0] shuf means [0.9806, 0.981, 0.9815, 0.98, 0.9813]
+italian real (0.811, 0.7946, 914) shuf medians [0.9706, 0.9762, 1.0, 0.9737, 0.9677] shuf means [0.9415, 0.9432, 0.9427, 0.9413, 0.9407]
+generated real (1.0, 0.9702, 636) shuf medians [1.0, 1.0, 1.0, 1.0, 1.0] shuf means [0.9796, 0.976, 0.9749, 0.977, 0.9747]
+== repeated word-bigram token share: real vs shuffles ==
+voynich 0.2234 [0.1791, 0.1814, 0.1796, 0.1798, 0.1812]
+latin 0.2013 [0.0828, 0.0813, 0.0822, 0.0831, 0.0815]
+italian 0.3898 [0.2701, 0.2706, 0.272, 0.2711, 0.2726]
+== function word AUC: log_freq only ==
+latin AUC log_freq alone 0.9986 ranks by freq {'et': 1, 'in': 2, 'non': 8, 'est': 4, 'cum': 6, 'per': 17, 'ad': 3, 'de': 9}
+italian AUC log_freq alone 0.9945 ranks by freq {'e': 1, 'di': 6, 'che': 2, 'la': 4, 'il': 28, 'non': 8, 'per': 9, 'con': 18}
+== split-half ARI across 8 kmeans seeds ==
+voynich [0.151, 0.18, 0.181, 0.199, 0.178, 0.197, 0.206, 0.193] mean 0.186 sd 0.016
+latin [0.144, 0.141, 0.174, 0.167, 0.188, 0.136, 0.164, 0.133] mean 0.156 sd 0.019
+italian [0.307, 0.35, 0.316, 0.311, 0.333, 0.318, 0.356, 0.317] mean 0.326 sd 0.017
+generated [0.047, 0.045, 0.044, 0.041, 0.046, 0.043, 0.055, 0.047] mean 0.046 sd 0.004
+shuffled [0.105, 0.13, 0.109, 0.112, 0.111, 0.116, 0.107, 0.113] mean 0.113 sd 0.007
+== ARI for 6 fresh within-page shuffles of Voynich (kmeans seed 42, and mean over 4 seeds) ==
+shuffle 0 [0.074, 0.081, 0.077, 0.07] 0.076
+shuffle 1 [0.085, 0.085, 0.084, 0.084] 0.084
+shuffle 2 [0.146, 0.134, 0.135, 0.152] 0.142
+shuffle 3 [0.075, 0.072, 0.073, 0.078] 0.074
+shuffle 4 [0.088, 0.09, 0.095, 0.084] 0.089
+shuffle 5 [0.111, 0.113, 0.108, 0.096] 0.107

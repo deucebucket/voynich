@@ -1,0 +1,32 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "overwrite-superposition"
+title: "Two texts written over each other (pen and pencil layers; the receiver erases one layer)"
+family: "other"
+owner_words: []
+owner_sources: null
+issues: [35]
+predictions:
+  - "Superposition (same position) is detected by an unsupervised two-cluster mixture over word types, by Currier A/B and hand splits, and by retouched versus matched folios"
+  - "Retouched folios (f1r, f3v, f26v, f57v, f67r2, f71r, f72v1, f72v3, f73r) differ from matched folios (lead: one-edit rate 10.5% vs 4.57%, n = 1,160, label-heavy)"
+simulator: null
+positive_controls:
+  - "Planned: running, keyed and random interleaves, and Bede+Dante merged"
+nulls:
+  - "Planned: 30+ own-shuffle seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "#35 'What to do' list. Note: REPORT9.md has only a paraphrase of the project owner's idea, no verbatim quote, so owner_words is empty (wiki/Round-9.md also paraphrases)."
+  G2:
+    status: "blind"
+    evidence: "audit/AUDIT_ROUNDS_7-9.md, Round 9: round 9 tested interleaving, not overwriting; the auditor's A,B,A,B interleave on Bede+Dante is missed by the script (50/50 mixtures, H2 3.530/3.533); the detection criterion could not fire."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #35."
+  G4:
+    status: "untested"
+    evidence: "Not judged. Round 9's 'every split fails' is unreliable; Currier A/B was never split (H2 2.715 vs 2.430)."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #35."
+verdict: "Round 9 did not test overwriting and could not detect a Bede+Dante mixture; the hypothesis is untested. Currier A/B and the retouched-folio lead remain open (#35)."

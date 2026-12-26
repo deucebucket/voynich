@@ -1,0 +1,45 @@
+id: "k05-line-final-class"
+code: "K05"
+title: "A class of line-final endings (-m, -y, -ly) is enriched at line ends"
+strength: "consistent"
+kind: "finding"
+statement: "15 of 267 words with n >= 20 are enriched line-final: am 57 of 73 vs expected 8.7 (z +17.7), dam +14.7, oly +13.5, qokam +11.3, dy 87 of 245 vs 31.3 (z +10.8), otam +10.7; the set is a family of -m, -y and -ly endings. It is not a paragraph-end class (only olor). On the Voynich skeleton no genre control shows one."
+evidence:
+  - "scripts19/REPORT19_TEXT_STRUCTURE.md"
+  - "results19/lineend_voynich.json"
+  - "scripts20/REPORT20_GENRE_CONTROLS.md"
+caveats:
+  - "Three descriptions of one effect at different grain: this word-level family (-m, -y, -ly), round 37 M23 (the single most enriched final unit, ratio 27.8) and round 47 ('-m/-g'; -n not depleted, -r/-l depleted). See K45 for the certified open m/g class; write one definition before promoting a contender-level constraint (review #298)."
+  - "Natural-line psalms do show a line-final class (28 verse-final formula words), so the class itself is not unique to Voynich."
+  - "Lines may be layout-forced."
+cells:
+  - {"c": "altered-state-imagery", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "astral-herbal-behenian", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "closed-group-secret-text", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "copying-drift-composite-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "diplomatic-or-war-item", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "fifteenth-century-hoax", "r": "silent", "why": "No signatures stated; the statistical side is judged through the generator contenders."}
+  - {"c": "first-person-diary", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "ghost-text-contamination", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "gift-dowry-heirloom-circulation", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "instruction-book", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "lost-settlement-relic", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "magnified-views-drawn-as-plants", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "medical-astro-balneological-manual", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "mirror-master-press-copy", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "modern-forgery-voynich-1912", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "music-notation", "r": "compatible", "why": "Names line-end formula behaviour as a prediction; the class is not shown to be chant-like."}
+  - {"c": "nomina-sacra-opening-marks", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "paradise-sacred-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "persecution-driven-secrecy", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "pigment-degradation-alien-plants", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "plants-drawn-from-memory", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "private-household-book", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "punctuation-glyphs", "r": "compatible", "why": "Predicts attached word-edge glyphs with line-relative positions."}
+  - {"c": "rugg-table-grille", "r": "unknown", "why": "Critics argue a fixed table cannot give line-position effects (ledger note); not tested."}
+  - {"c": "sixteenth-century-fake", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "souvenir-travel-piece", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "traced-press-copy-rtl-original", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "trade-prestige-good", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "verse-chant-refrain", "r": "compatible", "why": "A line-final class could be a rhyme or formula ending; not shown to be."}
+  - {"c": "working-notebook", "r": "predicts", "why": "Amounts and units at line end would give a line-final class."}

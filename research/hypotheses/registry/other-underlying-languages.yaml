@@ -1,0 +1,34 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "other-underlying-languages"
+title: "The underlying language is something other than Latin or Italian (any language attested before about 1438), possibly with a transform on top"
+family: "language"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #76"
+issues: [43, 76]
+predictions:
+  - "The full lib10 battery ranks some language, or language+transform pair, nearest to Voynich with bootstrap uncertainty"
+  - "A held-out sample of each language ranks nearest to its own language"
+simulator: null
+positive_controls:
+  - "Planned (#76): held-out sample of each language ranked nearest to itself"
+nulls:
+  - "Planned: 30+ own-shuffle seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "results15b/criteria.json and results15c/criteria.json, written before any 10b or Americas Voynich number (scripts15b/REPORT15b_WORLD_LANGUAGES.md 'Pre-registration'; scripts15c/REPORT15c_AMERICAS.md 'Design'): bars top-1 0.90, top-3 0.97, Voynich nearest its own half, tau from the closest same-language pairs."
+  G2:
+    status: "detectable"
+    evidence: "scripts15b/REPORT15b_WORLD_LANGUAGES.md: interleaved-halves positive control PASS (top-1 1.000, top-3 1.000; bars 0.90 and 0.97; Voynich's other half nearest). scripts15c/REPORT15c_AMERICAS.md: the enlarged 101-corpus control PASS (top-1 0.970, top-3 1.000; misses are inside a language family). Both reports state the scope limit: it shows identification inside the pool, not that a true neighbour would be found if it were absent from the pool."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #76."
+  G4:
+    status: "partial"
+    evidence: "scripts15c/REPORT15c_AMERICAS.md: tau 1.209; nothing at or under tau among the 95 untransformed corpora (nearest Classical Chinese D 1.61 = 1.33 tau, Nahuatl Huasteca Central OT 1.39 tau, Herodotus and Quechua Huallaga OT 1.41 tau, Caesar 1.45, Bede 1.53). scripts15b/REPORT15b_WORLD_LANGUAGES.md: nothing under tau among the 35 languages (Chinese 1.32 tau, Greek NT 1.88). Language+transform pairs under tau exist (Bede+alphagram 0.77 tau, Caesar+alphagram, Chinese+edge markers, Ticuna and Secoya with edge markers) but the transform, not the language, drives them (edge markers lower D for every language). The untransformed form fails the pre-registered nearness line; the language-plus-transform form is not rejected. Round 163 (scripts163/REPORT163_PROPOSAL_V_CHANT_VOLPIANO_PERIOD_LANGUAGES.md): K15 holds for 5 period-matched pre-1450 corpora (D 7.59-7.90). Round 165 (scripts165/REPORT165_PROPOSAL_X_GLOBAL_NONLATIN_PRE1450.md): GLOBAL_K15_CERTIFIED, all 24 non-Latin pre-1450 representations (abjad, alphabet, abugida, logographic) separate from Voynich (mean D 7.55-8.43, p_holm about 0) and none closes (D < 5.5: p_holm 1.0); 7 of 7 gating controls pass."
+  G5:
+    status: "partial"
+    evidence: "The no-language-under-tau result holds in scripts15b/REPORT15b_WORLD_LANGUAGES.md (35 languages), scripts15c/REPORT15c_AMERICAS.md (95 corpora), the 20,000-token tier (Yagua, Greek Byzantine, Chinese first, nothing under tau) and with Bible-derived corpora removed (Chinese 1.50 nearest). Chinese's rank 1 is not robust: it depends on matching F1-F5 (15c leave-one-family-out) and is size-dependent. Not run: a second Voynich transliteration; Judeo-vernacular and Armeno-Kipchak corpora are not obtained."
+verdict: "Nearest is not near: no untransformed language in the 95-corpus pool is at or under tau (nearest Classical Chinese 1.33 tau, then Nahuatl, Quechua and Herodotus at about 1.4 tau), so no single pooled language matches Voynich as written, in a distance over eight feature families. Language-plus-transform pairs (sorted Bede, Chinese with edge markers) are under tau but the transform drives it, and the pool is mostly modern Bible and later-text proxies. Not a composition or decipherment claim; unpooled languages are not excluded. Round 44 (scripts44/REPORT44_LM_TRANSFER.md; review #298 grade sound with caveats): 'no language certified' follows, but the Nahuatl positive control is void (source nahuatl_nt and target nahuatl_guerrero_nt share 20,822 of 21,540 word 5-grams), so the closest-language ranking has one clean control, not two: blind for the closest language. Independently, the one-glyph word-boundary signal (boundary F1 0.86 from the previous glyph, against 0.00 for Dante and 0.26 for Bede) is the strongest quantitative fact in the range (K43). 44b (prereg and scripts only) is pending. Rounds 163 and 165: period-matched and 24 global non-Latin pre-1450 representations all stay far from Voynich on the R107_v2 scale (D 7.55-8.43); the axes h2, F1 and slot balance carry the separation."

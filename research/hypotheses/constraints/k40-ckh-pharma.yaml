@@ -1,0 +1,14 @@
+id: "k40-ckh-pharma"
+code: "K40"
+title: "ckh is enriched in pharmaceutical text"
+strength: "consistent"
+kind: "finding"
+statement: "ckh per 1000 paragraph words: pharmaceutical 45.7, herbal 26.2, biological 28.4, others 17-19 (cth peaks in herbal at 45.7; cph and cfh are low in pharmaceutical)."
+evidence:
+  - "scripts38/REPORT38_WEIGHT_SIGN.md"
+  - "results38/"
+caveats:
+  - "Round 38 T1 certifies the excess within Currier A and within hand 1 (ckh 45.7 vs 23.9-24.1 per 1,000; page permutation p 0.004-0.005). Review #298: that p assumes exchangeable pages and pharma pages are two contiguous runs; a contiguous-block null gives about 0.01-0.04 and 9 of 23 common units pass the same test, so the excess is real and non-specific (a ckh-for-cth trade with the bench total flat)."
+  - "Earlier citation was circular (the registry file itself); replaced by the round-38 report."
+cells:
+  - {"c": "ckh-pound-lead", "r": "predicts", "why": "A weight sign should peak in recipe text; ckh does in the pharmaceutical section."}

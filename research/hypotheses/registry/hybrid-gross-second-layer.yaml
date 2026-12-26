@@ -1,0 +1,35 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "hybrid-gross-second-layer"
+title: "Hybrid vocabulary: word types fall into strata with different letter models (a grossly different second layer, like a re-alphabetized or re-spelled layer)"
+family: "language"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #66"
+  - "docs/ideas/2026-11-18-hybrid-compounds-phrases.md"
+issues: [66]
+predictions:
+  - "Held-out excess gain of k=2 over k=1 (over an order-2 single-model null) has z > 4, exceeds every unmixed language, and is detected on at least one mixed control family"
+simulator: null
+positive_controls:
+  - "Bede with 10% of types re-spelled by a full alphabet permutation: excess 0.454, ARI 0.98 (detected)"
+  - "Bede with 30% re-spelled with 4 letters rotated: excess 0.327, ARI 0.72 (detected)"
+nulls:
+  - "Order-1 calibration null (gain 0.001 +- 0.008) and order-2 single-model null, 30 seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "results13/prereg13.json (criteria written before the full runs); criteria repeated in scripts13/REPORT13_HYBRID_COMPOUNDS_PHRASES.md section #66."
+  G2:
+    status: "detectable"
+    evidence: "scripts13/REPORT13_HYBRID_COMPOUNDS_PHRASES.md, #66 positive controls: a grossly different letter model at 10% of types and a 4-letter shift at 30% are detected."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #66."
+  G4:
+    status: "rejected"
+    evidence: "scripts13/REPORT13_HYBRID_COMPOUNDS_PHRASES.md, #66: Voynich excess 0.076 nats/type (z 5.0) but unmixed Caesar has 0.143; criterion 2 fails. 0.205 of the 0.281 raw gain is reproduced by one trigram model. Minor stratum is a glyph family (cth, ckh words). Round 15d (scripts15d/REPORT15d_HYBRIDS.md): of 453 synthetic mixture cells 29 are under tau, 22 beside a parent already under tau, and six of the other seven are reproduced by fusing Chinese with itself; the battery is not a mixture detector (its identification control FAILED)."
+  G5:
+    status: "untested"
+    evidence: "Currier A and B separately give excess 0.091 and 0.068 (z 3.5, 3.0), below the mark; no second transcription."
+verdict: "A second vocabulary layer as different as a re-alphabetized one is not supported; a single language produces as much gain. The method is blind to Latin/Italian-sized layers (see hybrid-latin-italian-like-layers)."

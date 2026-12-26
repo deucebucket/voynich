@@ -1,0 +1,76 @@
+{
+ "round": 21,
+ "title": "Plant part counts vs text structure (#143) and keyed reading order (#144)",
+ "written_before_any_voynich_number_in_this_round": true,
+ "note_on_prior_knowledge": "Known when this file was written: token counts of the 10b corpus views and sections (35,070 running tokens, 128 herbal pages, 76 brk flags), the registry verdict that column reading was rejected (reading-order-column, G4), and one image (f3v) with Owner's hand count of 15 (2 blue flower heads + 6 green leaves + 7 root segments). No page-level text-structure number, no count/structure correlation and no reordered-text score had been computed.",
+ "owner_words_verbatim": {
+  "143": "[project hypothesis, see Research Questions in the ledger]",
+  "144": "[project hypothesis, see Research Questions in the ledger]"
+ },
+ "global": {
+  "corpus": "lib10.load_corpus(name, version='10b'); Voynich = voynich_running; controls from data10: latin_bede, latin_caesar, italian_dante, italian_prose on the Voynich-matched pseudo skeleton, substitution-encrypted latin_bede (lib10.substitution_encrypt, seed 1), within-page token-shuffled Voynich (seed 20261117).",
+  "deviation": "data10 holds no Timm-style generated fake; none is used (stated in the report). Round 1-9 corpora are not used.",
+  "no_meanings": "no word, plant or count is assigned a meaning; nothing is called a decipherment; a candidate is 'not certified' unless it passes the stated rule",
+  "order_of_work": "criteria -> counter built and validated on images only (blind to text) -> positive/negative controls -> Voynich numbers",
+  "workers": "at most 4, CPU only",
+  "seeds": "fixed, listed in scripts"
+ },
+ "testA": {
+  "pages": "herbal-section pages of voynich_running that have their own single-folio image file NNNN-f<folio>.jpg in library/manuscripts/voynich/source (foldout panels f90r1.., f95r1.. are excluded because their image files hold several panels)",
+  "counter": {
+   "green": "HSV threshold for painted green (hue and saturation bounds fixed on a development set, saturation floor set to exclude show-through from the other side), morphological open, distance transform + watershed to split touching leaves, count components above an area threshold expressed as a fraction of the page area",
+   "flowers": "blue and red painted blobs counted the same way, separately; yellow is attempted only if it can be separated from the vellum colour, otherwise declared not countable",
+   "total": "green + flower blobs. Root segments (7 of Owner's 15 on f3v) are not counted automatically; this is a known gap",
+   "development_set": "f3v (Owner: 15 parts = 6 green leaves + 2 blue flower heads + 7 root segments) plus at most 6 other herbal pages used to set thresholds",
+   "validation": "10 or more held-out herbal pages chosen with random.Random(21).sample; I count leaves (green painted leaf units) and coloured flower/fruit units by eye on a low-resolution view BEFORE looking at the counter output for those pages; the hand counts are written to results21/hand_counts.json first",
+   "reliable_if": "on the held-out pages: Spearman(auto green count, hand leaf count) >= 0.80 AND median absolute relative error <= 0.25 AND at least half the pages within +-1 of the hand count",
+   "if_not_reliable": "Test A statistics are still computed but the test is reported as BLIND (not interpretable as evidence for or against a count-structure link, in particular exact-match rates mean nothing); the power of the test under the measured counter noise is reported from the positive control"
+  },
+  "text_features": "per page from voynich_running: n_lines, n_paragraphs, n_words, mean_words_per_line, words_first_line, words_first_paragraph, lines_first_paragraph, mean_words_per_paragraph",
+  "predictors": "green_count, flower_count, total_count (and green_area_fraction as a layout covariate only)",
+  "statistics": {
+   "spearman": "rho for each predictor x feature (3 x 8 = 24 comparisons)",
+   "exact_match": "share of pages where count == feature, for the integer features n_lines, n_paragraphs, n_words, words_first_line, words_first_paragraph, lines_first_paragraph (3 x 6 = 18 comparisons); also the +-1 match share",
+   "null": "1000 permutations of the count vector across pages (seed 2100); per-comparison permutation p (two-sided for rho, one-sided high for match rates)",
+   "multiple_comparisons": "family-wise p by the max-statistic over the same 1000 permutations (max |rho| over the 24; max standardized match rate over the 18+18), and Bonferroni reported next to it",
+   "layout_check": "for any comparison with family-wise p < 0.05, partial Spearman controlling for green_area_fraction and n_words is reported: a plant that takes more of the page leaves less room for text, which is layout and not a key"
+  },
+  "decision": {
+   "association_supported": "family-wise p < 0.05 for a Spearman comparison AND the counter is reliable",
+   "key_supported": "an exact-match rate with family-wise p < 0.05 AND match share >= 0.5 AND the counter is reliable (a count that sets a text quantity must equal it on most pages)",
+   "otherwise": "no count-structure link detected at the stated power (or BLIND if the counter is unreliable)"
+  },
+  "positive_control": "synthetic pages (same number of pages, counts resampled from the measured count distribution): n_lines = planted count + noise (noise sd 0, 1, 2, 4), other features independent; 200 replicates each; pass = family-wise detection rate >= 0.9 at noise sd <= 1 for both rho and (at sd 0) exact match. Second version: the planted count is observed through the counter's measured error (multiplicative log-normal with the validation sd) to give the real power.",
+  "negative_control": "synthetic pages with counts independent of all features: family-wise false-positive rate must be <= 0.10 over 200 replicates"
+ },
+ "testB": {
+  "stream": "per page word stream; adjacent pairs are used within a page only; brk flags are ignored for every order including the original (a reordering makes them meaningless; the original with brk respected is quoted once for reference)",
+  "orders": {
+   "original": "transcription order",
+   "reverse_words": "words reversed inside each line, lines in order",
+   "reverse_lines": "lines in reverse order, words in order",
+   "reverse_page": "whole page reversed",
+   "column": "word 1 of every line, then word 2 of every line, ...",
+   "boustrophedon_odd / boustrophedon_even": "every second line (0-based odd / even) reversed",
+   "step_k": "scope in {line, paragraph, page}, k = 2..12, direction in {read, write}: 'read' takes positions 0,k,2k,.. then 1,k+1,.. of the scope unit; 'write' is the inverse permutation (undoes a 'read' scramble). A unit with fewer than k+1 words is left unchanged. 66 orders",
+   "plant_key": "only on herbal pages with a Test A count c (green_count and total_count each): line_mod (per line k = c mod line length, step_k read and write; k<2 leaves the line unchanged), line_rot (each line read starting at word c mod length, wrapping), page_step (k = c if 2 <= c < page words else c mod page words; read and write), par_step (same per paragraph), page_rot (start at word c mod n), line_start (start at line c mod n_lines, wrapping)"
+  },
+  "score": "S1 = next-word conditional entropy H(W[i+1]|W[i]) (lib10.next_word_cond_entropy definition, within page); lift1 = within-page-shuffle mean - S1 (bits), ratio1 = S1 / shuffle mean. S2 = top-50 MI at distance 1 (lib10.word_mi, top_k=50); ratio2 = S2 / shuffle mean. Shuffle null: 100 within-page shuffles (a within-page shuffle has the same distribution under every within-page reordering, so one null serves all orders). The array implementation is asserted equal to the lib10 functions.",
+  "hidden_order_rule": {
+   "D": "D(o) = lift1(o) - lift1(original), and D2(o) = S2(o) - S2(original)",
+   "noise": "page-block bootstrap, 300 resamples, sd of D",
+   "wins": "an order 'beats the original' if D > 0 with z = D/sd_boot >= 3.5 (one-sided Bonferroni for about 80 orders) on S1, and D2 > 0",
+   "max_statistic_null": "for the best non-original order, its lift1 and S2 are compared with the distribution of the maximum over M random within-page orderings (M = number of orders searched), 100 repetitions; reported as real, null mean, sd, z. Since the original keeps structure a random ordering does not, the second max-statistic null is 'same number of random orderings that keep lines intact' (random line order + random per-line reversal), which is the fair null for orders that leave within-line adjacency alone.",
+   "plant_key_null": "each plant-key order is also compared with the same procedure run with the count vector permuted across pages (200 permutations): the page's own count must do better than another page's count (permutation p, family-wise over the plant-key orders by max-statistic)",
+   "transposition_supported": "an order wins by the rule above AND its lift1 is at least 1.5 x the original's lift1 (Owner's prediction is a sharp rise)",
+   "otherwise": "no searched order beats the original; candidates are 'not certified'"
+  },
+  "positive_controls": {
+   "PC_step": "latin_bede (pseudo skeleton) scrambled per page with step_k 'read' at (page, k=5), (paragraph, k=7), (line, k=3): the search must rank the matching 'write' order first on S1, recover lift1 to >= 0.95 of unscrambled Latin, and pass the wins rule",
+   "PC_plant": "latin_bede pages given the herbal count vector (fixed assignment), scrambled with plant line_mod 'read': the plant line_mod 'write' order must rank first among plant-key orders and beat the permuted-count null (p <= 0.01)",
+   "PC_own": "voynich_running scrambled with step_k 'read' (page, k=5): same recovery requirement (power at the Voynich's own level of word-order structure)"
+  },
+  "negative_controls": "unscrambled latin_bede, latin_caesar, italian_dante, italian_prose, encrypted latin: the original must have the highest lift1 or no order may pass the wins rule. Token-shuffled Voynich: no order may pass the wins rule and no order may exceed the max-statistic null (z < 3).",
+  "gate": "Voynich Test B numbers are quoted only if PC_step and the negative controls pass"
+ }
+}

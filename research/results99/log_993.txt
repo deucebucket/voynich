@@ -1,0 +1,113 @@
+{
+"U|masters": {
+"T": 0.35613,
+"null_mean": 0.35882,
+"null_sd": 0.0138,
+"z": -0.19473,
+"ratio": 0.99251,
+"p": 0.43078,
+"B": 2000,
+"nR": 123,
+"nN": 1140,
+"p_holm": 1.0,
+"closer_than_null": false
+},
+"Dpre|masters": {
+"T": 0.35012,
+"null_mean": 0.34325,
+"null_sd": 0.01153,
+"z": 0.59597,
+"ratio": 1.02001,
+"p": 0.71614,
+"B": 2000,
+"nR": 85,
+"nN": 1140,
+"p_holm": 1.0,
+"closer_than_null": false
+},
+"Dlater|masters": {
+"T": 0.47002,
+"null_mean": 0.44691,
+"null_sd": 0.02073,
+"z": 1.11435,
+"ratio": 1.0517,
+"p": 0.86957,
+"B": 2000,
+"nR": 22,
+"nN": 1140,
+"p_holm": 1.0,
+"closer_than_null": false
+},
+"U|ring": {
+"T": 0.5068,
+"null_mean": 0.5488,
+"null_sd": 0.03813,
+"z": -1.10142,
+"ratio": 0.92347,
+"p": 0.14043,
+"B": 2000,
+"nR": 123,
+"nN": 1140,
+"p_holm": 0.71064,
+"closer_than_null": false
+},
+"Dpre|ring": {
+"T": 0.51716,
+"null_mean": 0.50091,
+"null_sd": 0.0404,
+"z": 0.4023,
+"ratio": 1.03245,
+"p": 0.65167,
+"B": 2000,
+"nR": 85,
+"nN": 1140,
+"p_holm": 1.0,
+"closer_than_null": false
+},
+"Dlater|ring": {
+"T": 0.62809,
+"null_mean": 0.69162,
+"null_sd": 0.05485,
+"z": -1.15823,
+"ratio": 0.90814,
+"p": 0.11844,
+"B": 2000,
+"nR": 22,
+"nN": 1140,
+"p_holm": 0.71064,
+"closer_than_null": false
+}
+}
+{
+"U->U": true,
+"U->Dpre": null,
+"U->Dlater": null,
+"Dpre->U": null,
+"Dpre->Dpre": true,
+"Dpre->Dlater": null,
+"Dlater->U": null,
+"Dlater->Dpre": null,
+"Dlater->Dlater": true
+}
+PC2 0.001 PC3 0.4375 cal fpr 0.02857142857142857
+N1 tin_ore U qo unit 0.8265 0.94 0.31434282858570717 1.0 [32]
+N1 tin_ore Dpre qo unit 0.8305 1.011 0.4207896051974013 1.0 [25]
+N2 tin U q 0.591 0.709 0.14942528735632185 1.0 [27]
+N2 tin Dpre q 0.3685 0.939 0.5882058970514743 1.0 [8]
+N2b jupiter_sign Dpre q 1.1482 1.825 0.9690154922538731 1.0 [79]
+N2b jupiter_sign Dlater q 1.0157 0.944 0.6446776611694153 1.0 [17]
+N3 distill U f57v ring-3 v (8 crops) 0.8501 0.947 0.2543728135932034 1.0 [6, 12, 14, 3, 6, 1, 14, 4]
+N4 distill U f1r red V (2) 0.7916 1.094 0.7156421789105447 1.0 [30, 71]
+N5 sublimate U cth 1.3049 1.328 0.9345327336331835 1.0 [107]
+N5 sublimate Dpre cth 0.9643 1.296 0.8715642178910544 1.0 [49]
+N5 sublimate Dlater cth 1.2996 1.245 0.8510744627686156 1.0 [17]
+N6 sublimate U ckh 0.7959 1.047 0.6591704147926037 1.0 [71]
+N6 sublimate Dpre ckh 0.83 1.295 0.8650674662668666 1.0 [47]
+N6 sublimate Dlater ckh 1.2977 1.501 0.9700149925037481 1.0 [18]
+N7 precipitate U cth 1.2562 1.266 0.9290354822588706 1.0 [105]
+N8 precipitate U ckh 0.7343 0.972 0.5487256371814093 1.0 [58]
+N9 dissolve U hooked f (f_hook) 0.6741 0.959 0.41179410294852575 1.0 [42]
+N10 retort U d 0.3222 0.49 0.005997001499250375 0.10795 [2]
+E1 gum U f30v.1 split opener, whole 1.3963 0.881 0.2673663168415792 None [33]
+E2 gum U usable split openers, whole (4) 1.8672 1.037 0.7276361819090454 None [33, 95, 111, 80]
+E3 gum U @132 + s + @133 composite 2.5753 1.086 0.815592203898051 None [111]

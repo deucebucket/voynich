@@ -1,0 +1,37 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "respacing-written-spaces-unrelated"
+title: "Written spaces are unrelated to the units of the glyph stream (word boundaries re-cut at random): strong form"
+family: "cipher"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #65"
+  - "docs/ideas/2026-11-18-spacing-and-scramble.md"
+  - "scripts12/REPORT12_SPACING.md"
+issues: [65]
+predictions:
+  - "Voynich's across/within-space MI ratio lies inside the band of random respacings of Voynich itself"
+  - "A blind segmenter's boundary F1 against the written spaces falls in the random-respacing band"
+simulator: null
+positive_controls:
+  - "Segmenter valid on de-spaced Latin and Italian: F1 0.54 to 0.69, above the random-respacing 97.5th percentile"
+  - "13 respacing transforms visible (random, shifted, chunked, syllable, merged)"
+nulls:
+  - "30 random respacings of Voynich itself; 30 seeds, within-page/within-line shuffles"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts12/spacing/criteria.py: criteria A1 and A2 written before the tests (quoted in scripts12/REPORT12_SPACING.md)."
+  G2:
+    status: "detectable"
+    evidence: "scripts12/REPORT12_SPACING.md, positive controls and A2: segmenter F1 on de-spaced Latin/Italian meets the validity criterion; random, shifted and re-chunked spaces are all visible."
+  G3:
+    status: "untested"
+    evidence: "No confusion matrix against other contenders."
+  G4:
+    status: "rejected"
+    evidence: "scripts12/REPORT12_SPACING.md: boundary F1 0.67 to 0.69 for Voynich vs 0.59 to 0.69 for Latin/Italian and chance band 0.26; across/within MI ratio 0.137 vs 0.98 to 1.01 for 30 random respacings."
+  G5:
+    status: "untested"
+    evidence: "One transcription, one glyph tokenizer (R12 Deviations); not yet repeated on a second transliteration."
+verdict: "Rejected in the strong form: Voynich's written spaces are structurally related to the units of its glyph stream. Says nothing about what kind of units they are or about a minority of wrong spaces."

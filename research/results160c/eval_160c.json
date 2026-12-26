@@ -1,0 +1,86 @@
+{
+ "gate": {
+  "records_read": 808,
+  "raters": [
+   "owner"
+  ],
+  "pass1_labelled": 400,
+  "pass2_labelled": 400,
+  "both_passes": 400,
+  "coverage_min_frac": 1.0,
+  "agreement": 346,
+  "po": 0.865,
+  "pe": 0.4050125,
+  "kappa": 0.7731044769848106,
+  "confusion": {
+   "bar|bar": 107,
+   "bar|hook": 16,
+   "bar|not-pf": 3,
+   "hook|bar": 10,
+   "hook|hook": 199,
+   "none|hook": 1,
+   "not-pf|bar": 2,
+   "not-pf|hook": 7,
+   "not-pf|not-pf": 34,
+   "not-pf|unclear": 9,
+   "unclear|hook": 5,
+   "unclear|not-pf": 1,
+   "unclear|unclear": 6
+  },
+  "pass1_dist": {
+   "not-pf": 52,
+   "unclear": 12,
+   "hook": 209,
+   "bar": 126,
+   "none": 1
+  },
+  "pass2_dist": {
+   "unclear": 15,
+   "not-pf": 38,
+   "hook": 228,
+   "bar": 119
+  },
+  "coverage_ok": true,
+  "kappa_ok": true,
+  "met": true
+ },
+ "certified": {
+  "n": 306,
+  "dist": {
+   "HOOK": 199,
+   "BAR": 107
+  },
+  "excluded": {
+   "disagreement": 54,
+   "agreed_not-pf": 34,
+   "agreed_unclear": 6
+  }
+ },
+ "analysis_rows": 306,
+ "controls": {
+  "n_certified": 306,
+  "seeds": 30,
+  "perms_per_seed": 10000,
+  "pc_assoc": {
+   "calls": {
+    "H1_position": 19
+   },
+   "H1_call_rate": 0.6333333333333333
+  },
+  "nc_null": {
+   "calls": {
+    "H2_word_position": 1,
+    "H6_letter": 1
+   },
+   "per_test_call_rate": {
+    "H2_word_position": 0.03333333333333333,
+    "H6_letter": 0.03333333333333333
+   },
+   "any_call_rate": 0.03333333333333333
+  },
+  "pc_pass": false,
+  "nc_pass": true,
+  "pass": false
+ },
+ "verdict": "UNTESTABLE_INSTRUMENT"
+}

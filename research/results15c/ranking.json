@@ -1,0 +1,6560 @@
+{
+ "features": [
+  "h1",
+  "h2",
+  "h3",
+  "h2_order",
+  "h3_order",
+  "wl_mean",
+  "wl_sd",
+  "rigid_lift",
+  "pre_lift",
+  "suf_lift",
+  "nwce_ratio",
+  "mi1_excess",
+  "mi2_excess",
+  "mi35_excess",
+  "rep2_lift",
+  "rep3_lift",
+  "hap_li",
+  "hap_lf",
+  "ttr",
+  "hapax"
+ ],
+ "weights_F8_zero": true,
+ "positive_control": {
+  "n_corpora": 101,
+  "top1": 0.9702970297029703,
+  "top3": 1.0,
+  "top1_same_language": 0.9702970297029703,
+  "voynich_rank_own": 1,
+  "rows": {
+   "old_french": {
+    "rank_own": 1,
+    "nearest": [
+     "old_french",
+     "italian_dante",
+     "gothic"
+    ],
+    "d_own": 0.08235166736339784,
+    "d_nearest_other": 0.3875306904747196,
+    "rank_same_language": 1
+   },
+   "old_english": {
+    "rank_own": 1,
+    "nearest": [
+     "old_english",
+     "old_norse",
+     "italian_prose"
+    ],
+    "d_own": 0.11477992508011363,
+    "d_nearest_other": 0.36126414586972133,
+    "rank_same_language": 1
+   },
+   "old_norse": {
+    "rank_own": 1,
+    "nearest": [
+     "old_norse",
+     "old_english",
+     "czech_kralice"
+    ],
+    "d_own": 0.0768459297573446,
+    "d_nearest_other": 0.3818346732177609,
+    "rank_same_language": 1
+   },
+   "gothic": {
+    "rank_own": 1,
+    "nearest": [
+     "gothic",
+     "italian_prose",
+     "basque_1571"
+    ],
+    "d_own": 0.11546197073352951,
+    "d_nearest_other": 0.1966765694280816,
+    "rank_same_language": 1
+   },
+   "german_luther": {
+    "rank_own": 1,
+    "nearest": [
+     "german_luther",
+     "malay_indonesian",
+     "greek_nt"
+    ],
+    "d_own": 0.19906543100419355,
+    "d_nearest_other": 0.51229293687622,
+    "rank_same_language": 1
+   },
+   "ocs": {
+    "rank_own": 1,
+    "nearest": [
+     "ocs",
+     "old_east_slavic",
+     "uyghur_ud"
+    ],
+    "d_own": 0.08140354583056543,
+    "d_nearest_other": 0.4276437216875072,
+    "rank_same_language": 1
+   },
+   "old_east_slavic": {
+    "rank_own": 1,
+    "nearest": [
+     "old_east_slavic",
+     "ocs",
+     "uyghur_ud"
+    ],
+    "d_own": 0.12004969828962957,
+    "d_nearest_other": 0.3202943565193769,
+    "rank_same_language": 1
+   },
+   "czech_kralice": {
+    "rank_own": 1,
+    "nearest": [
+     "czech_kralice",
+     "armenian_classical",
+     "old_norse"
+    ],
+    "d_own": 0.13904376020517603,
+    "d_nearest_other": 0.44650493905090183,
+    "rank_same_language": 1
+   },
+   "hungarian_bible": {
+    "rank_own": 1,
+    "nearest": [
+     "hungarian_bible",
+     "coptic_bohairic",
+     "czech_kralice"
+    ],
+    "d_own": 0.24041360218369398,
+    "d_nearest_other": 0.3904312129885463,
+    "rank_same_language": 1
+   },
+   "basque_1571": {
+    "rank_own": 1,
+    "nearest": [
+     "basque_1571",
+     "gothic",
+     "greek_nt"
+    ],
+    "d_own": 0.1316569489496175,
+    "d_nearest_other": 0.3654448841252005,
+    "rank_same_language": 1
+   },
+   "romani_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "romani_nt",
+     "malay_indonesian",
+     "german_luther"
+    ],
+    "d_own": 0.10818414689805013,
+    "d_nearest_other": 0.43990604878246065,
+    "rank_same_language": 1
+   },
+   "hindi_bible": {
+    "rank_own": 1,
+    "nearest": [
+     "hindi_bible",
+     "guarani_mbya_ot",
+     "mam_nt"
+    ],
+    "d_own": 0.11157043551480247,
+    "d_nearest_other": 0.41439780935673537,
+    "rank_same_language": 1
+   },
+   "armenian_classical": {
+    "rank_own": 1,
+    "nearest": [
+     "armenian_classical",
+     "czech_kralice",
+     "mongolian_wiki"
+    ],
+    "d_own": 0.1566823359929757,
+    "d_nearest_other": 0.4625401848936859,
+    "rank_same_language": 1
+   },
+   "greek_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "greek_nt",
+     "greek_byzantine",
+     "gothic"
+    ],
+    "d_own": 0.1334911742154624,
+    "d_nearest_other": 0.251682386421751,
+    "rank_same_language": 1
+   },
+   "greek_byzantine": {
+    "rank_own": 1,
+    "nearest": [
+     "greek_byzantine",
+     "greek_nt",
+     "basque_1571"
+    ],
+    "d_own": 0.15032610900478427,
+    "d_nearest_other": 0.2667701165080377,
+    "rank_same_language": 1
+   },
+   "greek_herodotus": {
+    "rank_own": 1,
+    "nearest": [
+     "greek_herodotus",
+     "latin_caesar",
+     "gothic"
+    ],
+    "d_own": 0.0672085668565833,
+    "d_nearest_other": 0.28916323171070796,
+    "rank_same_language": 1
+   },
+   "hebrew_biblical": {
+    "rank_own": 1,
+    "nearest": [
+     "hebrew_biblical",
+     "tuyuca_nt",
+     "arabic_quran"
+    ],
+    "d_own": 0.20621183385802713,
+    "d_nearest_other": 0.5720702282864507,
+    "rank_same_language": 1
+   },
+   "arabic_quran": {
+    "rank_own": 1,
+    "nearest": [
+     "arabic_quran",
+     "quechua_huallaga_ot",
+     "yanesha_nt"
+    ],
+    "d_own": 0.08661023689034496,
+    "d_nearest_other": 0.5706720315429634,
+    "rank_same_language": 1
+   },
+   "syriac_peshitta": {
+    "rank_own": 1,
+    "nearest": [
+     "syriac_peshitta",
+     "persian_shahnameh",
+     "old_french"
+    ],
+    "d_own": 0.0803744042417381,
+    "d_nearest_other": 0.5048739005462192,
+    "rank_same_language": 1
+   },
+   "geez": {
+    "rank_own": 1,
+    "nearest": [
+     "geez",
+     "coptic_bohairic",
+     "turkish_bible"
+    ],
+    "d_own": 0.1608852708883039,
+    "d_nearest_other": 0.5189510677233669,
+    "rank_same_language": 1
+   },
+   "persian_shahnameh": {
+    "rank_own": 1,
+    "nearest": [
+     "persian_shahnameh",
+     "syriac_peshitta",
+     "old_french"
+    ],
+    "d_own": 0.05015182932484215,
+    "d_nearest_other": 0.5053574951204216,
+    "rank_same_language": 1
+   },
+   "turkish_bible": {
+    "rank_own": 1,
+    "nearest": [
+     "turkish_bible",
+     "mongolian_wiki",
+     "guarani_wikipedia"
+    ],
+    "d_own": 0.13430583186296993,
+    "d_nearest_other": 0.36729085136153633,
+    "rank_same_language": 1
+   },
+   "uyghur_ud": {
+    "rank_own": 1,
+    "nearest": [
+     "uyghur_ud",
+     "old_georgian",
+     "coptic_sahidic"
+    ],
+    "d_own": 0.14771903579813844,
+    "d_nearest_other": 0.48096216097098216,
+    "rank_same_language": 1
+   },
+   "mongolian_wiki": {
+    "rank_own": 1,
+    "nearest": [
+     "mongolian_wiki",
+     "turkish_bible",
+     "uyghur_ud"
+    ],
+    "d_own": 0.12447286442622853,
+    "d_nearest_other": 0.30228320156038635,
+    "rank_same_language": 1
+   },
+   "coptic_sahidic": {
+    "rank_own": 1,
+    "nearest": [
+     "coptic_sahidic",
+     "uyghur_ud",
+     "latin_bede"
+    ],
+    "d_own": 0.07615955223895535,
+    "d_nearest_other": 0.5101594625802822,
+    "rank_same_language": 1
+   },
+   "coptic_bohairic": {
+    "rank_own": 1,
+    "nearest": [
+     "coptic_bohairic",
+     "hungarian_bible",
+     "turkish_bible"
+    ],
+    "d_own": 0.07746919763911833,
+    "d_nearest_other": 0.32074510032834547,
+    "rank_same_language": 1
+   },
+   "old_georgian": {
+    "rank_own": 1,
+    "nearest": [
+     "old_georgian",
+     "latin_bede",
+     "uyghur_ud"
+    ],
+    "d_own": 0.12839137115393534,
+    "d_nearest_other": 0.5359258085263571,
+    "rank_same_language": 1
+   },
+   "chinese_classical": {
+    "rank_own": 1,
+    "nearest": [
+     "chinese_classical",
+     "vietnamese_bible",
+     "voynich"
+    ],
+    "d_own": 0.2734713595399266,
+    "d_nearest_other": 1.3958978727642184,
+    "rank_same_language": 1
+   },
+   "sanskrit_vedic": {
+    "rank_own": 2,
+    "nearest": [
+     "kabyle_nt",
+     "sanskrit_vedic",
+     "greek_nt"
+    ],
+    "d_own": 0.6069713322944498,
+    "d_nearest_other": 0.5621177924621868,
+    "rank_same_language": 2
+   },
+   "tibetan_classical": {
+    "rank_own": 1,
+    "nearest": [
+     "tibetan_classical",
+     "hindi_bible",
+     "mopan_maya_nt"
+    ],
+    "d_own": 0.20958449188711584,
+    "d_nearest_other": 0.6645117890310416,
+    "rank_same_language": 1
+   },
+   "akkadian": {
+    "rank_own": 1,
+    "nearest": [
+     "akkadian",
+     "ixil_nt",
+     "palikur_nt"
+    ],
+    "d_own": 0.3634296865535542,
+    "d_nearest_other": 1.2565448403434256,
+    "rank_same_language": 1
+   },
+   "korean_bible": {
+    "rank_own": 1,
+    "nearest": [
+     "korean_bible",
+     "tuyuca_nt",
+     "guarani_wikipedia"
+    ],
+    "d_own": 0.06181543867730729,
+    "d_nearest_other": 0.5368611097475037,
+    "rank_same_language": 1
+   },
+   "kannada_bible": {
+    "rank_own": 1,
+    "nearest": [
+     "kannada_bible",
+     "bora_nt",
+     "quechua_conchucos_nt"
+    ],
+    "d_own": 0.03668633261611441,
+    "d_nearest_other": 0.5283883200249068,
+    "rank_same_language": 1
+   },
+   "vietnamese_bible": {
+    "rank_own": 1,
+    "nearest": [
+     "vietnamese_bible",
+     "hindi_bible",
+     "chol_nt"
+    ],
+    "d_own": 0.11754895100929086,
+    "d_nearest_other": 0.9781861108941752,
+    "rank_same_language": 1
+   },
+   "malay_indonesian": {
+    "rank_own": 1,
+    "nearest": [
+     "malay_indonesian",
+     "chiquitano_nt",
+     "romani_nt"
+    ],
+    "d_own": 0.14466519671974415,
+    "d_nearest_other": 0.37944108962255363,
+    "rank_same_language": 1
+   },
+   "nahuatl_nt": {
+    "rank_own": 2,
+    "nearest": [
+     "nahuatl_guerrero_nt",
+     "nahuatl_nt",
+     "nahuatl_highland_puebla_nt"
+    ],
+    "d_own": 0.3249238524064264,
+    "d_nearest_other": 0.13400581717389873,
+    "rank_same_language": 2
+   },
+   "kabyle_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "kabyle_nt",
+     "greek_nt",
+     "old_english"
+    ],
+    "d_own": 0.13539264595713218,
+    "d_nearest_other": 0.3979004169097112,
+    "rank_same_language": 1
+   },
+   "latin_bede": {
+    "rank_own": 1,
+    "nearest": [
+     "latin_bede",
+     "latin_caesar",
+     "greek_herodotus"
+    ],
+    "d_own": 0.06475404021690542,
+    "d_nearest_other": 0.3806762211762355,
+    "rank_same_language": 1
+   },
+   "latin_caesar": {
+    "rank_own": 1,
+    "nearest": [
+     "latin_caesar",
+     "greek_herodotus",
+     "latin_bede"
+    ],
+    "d_own": 0.12738781549054803,
+    "d_nearest_other": 0.33940356601179233,
+    "rank_same_language": 1
+   },
+   "italian_dante": {
+    "rank_own": 1,
+    "nearest": [
+     "italian_dante",
+     "italian_prose",
+     "old_french"
+    ],
+    "d_own": 0.07273347917279688,
+    "d_nearest_other": 0.30912259930375213,
+    "rank_same_language": 1
+   },
+   "italian_prose": {
+    "rank_own": 1,
+    "nearest": [
+     "italian_prose",
+     "gothic",
+     "greek_byzantine"
+    ],
+    "d_own": 0.08705991778747707,
+    "d_nearest_other": 0.2779117796771669,
+    "rank_same_language": 1
+   },
+   "quechua_huallaga_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "quechua_huallaga_nt",
+     "quechua_cajamarca_nt",
+     "quechua_huallaga_ot"
+    ],
+    "d_own": 0.1808409083923109,
+    "d_nearest_other": 0.22208309017818087,
+    "rank_same_language": 1
+   },
+   "quechua_huallaga_ot": {
+    "rank_own": 1,
+    "nearest": [
+     "quechua_huallaga_ot",
+     "quechua_apurimac_nt",
+     "quechua_huallaga_nt"
+    ],
+    "d_own": 0.14841318848359383,
+    "d_nearest_other": 0.23335413363025131,
+    "rank_same_language": 1
+   },
+   "quechua_apurimac_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "quechua_apurimac_nt",
+     "quechua_huallaga_ot",
+     "quechua_huallaga_nt"
+    ],
+    "d_own": 0.07266758187139609,
+    "d_nearest_other": 0.2114437989253776,
+    "rank_same_language": 1
+   },
+   "quechua_south_bolivian_nt": {
+    "rank_own": 2,
+    "nearest": [
+     "quechua_cajamarca_nt",
+     "quechua_south_bolivian_nt",
+     "quechua_north_bolivian_nt"
+    ],
+    "d_own": 0.32482052371120085,
+    "d_nearest_other": 0.2731457940521693,
+    "rank_same_language": 2
+   },
+   "quechua_ancash_huaylas_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "quechua_ancash_huaylas_nt",
+     "quechua_conchucos_nt",
+     "quechua_huallaga_nt"
+    ],
+    "d_own": 0.07302060117051,
+    "d_nearest_other": 0.34336705101883097,
+    "rank_same_language": 1
+   },
+   "quechua_cajamarca_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "quechua_cajamarca_nt",
+     "quechua_huallaga_nt",
+     "quechua_huallaga_ot"
+    ],
+    "d_own": 0.07107884656310352,
+    "d_nearest_other": 0.2798155793176322,
+    "rank_same_language": 1
+   },
+   "quechua_north_bolivian_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "quechua_north_bolivian_nt",
+     "quechua_cajamarca_nt",
+     "quechua_huallaga_nt"
+    ],
+    "d_own": 0.2659883706543247,
+    "d_nearest_other": 0.31319445428923964,
+    "rank_same_language": 1
+   },
+   "quechua_conchucos_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "quechua_conchucos_nt",
+     "quechua_ancash_huaylas_nt",
+     "quechua_huallaga_nt"
+    ],
+    "d_own": 0.10896385428864257,
+    "d_nearest_other": 0.27140549969561933,
+    "rank_same_language": 1
+   },
+   "quechua_huaylla_wanca_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "quechua_huaylla_wanca_nt",
+     "quechua_ancash_huaylas_nt",
+     "quechua_north_bolivian_nt"
+    ],
+    "d_own": 0.17227721173533517,
+    "d_nearest_other": 0.35642581849652444,
+    "rank_same_language": 1
+   },
+   "quichua_pastaza_s_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "quichua_pastaza_s_nt",
+     "quechua_cajamarca_nt",
+     "quechua_apurimac_nt"
+    ],
+    "d_own": 0.07106685138390596,
+    "d_nearest_other": 0.4356850977182771,
+    "rank_same_language": 1
+   },
+   "quichua_pastaza_n_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "quichua_pastaza_n_nt",
+     "candoshi_nt",
+     "quechua_cajamarca_nt"
+    ],
+    "d_own": 0.07101282505872783,
+    "d_nearest_other": 0.38375851609764877,
+    "rank_same_language": 1
+   },
+   "guarani_mbya_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "guarani_mbya_nt",
+     "guarani_mbya_ot",
+     "kaqchikel_nt"
+    ],
+    "d_own": 0.09265314481368096,
+    "d_nearest_other": 0.23825840992506017,
+    "rank_same_language": 1
+   },
+   "guarani_mbya_ot": {
+    "rank_own": 1,
+    "nearest": [
+     "guarani_mbya_ot",
+     "guarani_mbya_nt",
+     "achi_nt"
+    ],
+    "d_own": 0.09819459618456998,
+    "d_nearest_other": 0.2700380153646703,
+    "rank_same_language": 1
+   },
+   "guarani_w_bolivian_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "guarani_w_bolivian_nt",
+     "guarani_e_bolivian_nt",
+     "guarani_mbya_ot"
+    ],
+    "d_own": 0.11051713046824797,
+    "d_nearest_other": 0.2039031534712101,
+    "rank_same_language": 1
+   },
+   "guarani_e_bolivian_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "guarani_e_bolivian_nt",
+     "guarani_w_bolivian_nt",
+     "guarani_mbya_ot"
+    ],
+    "d_own": 0.1061070713143569,
+    "d_nearest_other": 0.20462514762781064,
+    "rank_same_language": 1
+   },
+   "guajajara_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "guajajara_nt",
+     "guajajara_ot",
+     "guarani_e_bolivian_nt"
+    ],
+    "d_own": 0.08008969864068505,
+    "d_nearest_other": 0.2154000359301296,
+    "rank_same_language": 1
+   },
+   "guajajara_ot": {
+    "rank_own": 1,
+    "nearest": [
+     "guajajara_ot",
+     "guajajara_nt",
+     "guarani_e_bolivian_nt"
+    ],
+    "d_own": 0.0777752236230396,
+    "d_nearest_other": 0.2143692057953026,
+    "rank_same_language": 1
+   },
+   "mapudungun_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "mapudungun_nt",
+     "nahuatl_se_puebla_nt",
+     "yanesha_nt"
+    ],
+    "d_own": 0.06554646242068746,
+    "d_nearest_other": 0.4440527652959026,
+    "rank_same_language": 1
+   },
+   "shipibo_conibo_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "shipibo_conibo_nt",
+     "nahuatl_se_puebla_nt",
+     "achuar_nt"
+    ],
+    "d_own": 0.1807801313946254,
+    "d_nearest_other": 0.4752396165690679,
+    "rank_same_language": 1
+   },
+   "shuar_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "shuar_nt",
+     "aguaruna_nt",
+     "achuar_ot"
+    ],
+    "d_own": 0.05802948042131576,
+    "d_nearest_other": 0.30616123803468115,
+    "rank_same_language": 1
+   },
+   "aguaruna_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "aguaruna_nt",
+     "achuar_ot",
+     "aguaruna_ot"
+    ],
+    "d_own": 0.127044523144845,
+    "d_nearest_other": 0.30122399003472744,
+    "rank_same_language": 1
+   },
+   "aguaruna_ot": {
+    "rank_own": 1,
+    "nearest": [
+     "aguaruna_ot",
+     "achuar_nt",
+     "achuar_ot"
+    ],
+    "d_own": 0.15451637651555408,
+    "d_nearest_other": 0.3927829783987692,
+    "rank_same_language": 1
+   },
+   "achuar_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "achuar_nt",
+     "achuar_ot",
+     "aguaruna_ot"
+    ],
+    "d_own": 0.06554508512088139,
+    "d_nearest_other": 0.243897246178721,
+    "rank_same_language": 1
+   },
+   "achuar_ot": {
+    "rank_own": 1,
+    "nearest": [
+     "achuar_ot",
+     "achuar_nt",
+     "aguaruna_nt"
+    ],
+    "d_own": 0.0739891594246302,
+    "d_nearest_other": 0.23081887637921533,
+    "rank_same_language": 1
+   },
+   "ashaninka_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "ashaninka_nt",
+     "quechua_south_bolivian_nt",
+     "quechua_north_bolivian_nt"
+    ],
+    "d_own": 0.06954526163528352,
+    "d_nearest_other": 0.6513285986928139,
+    "rank_same_language": 1
+   },
+   "yine_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "yine_nt",
+     "quechua_cajamarca_nt",
+     "nahuatl_guerrero_nt"
+    ],
+    "d_own": 0.1871576603561894,
+    "d_nearest_other": 0.6599184469574246,
+    "rank_same_language": 1
+   },
+   "yanesha_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "yanesha_nt",
+     "nahuatl_se_puebla_nt",
+     "nahuatl_zacatlan_nt"
+    ],
+    "d_own": 0.10148677453836327,
+    "d_nearest_other": 0.35054469788748843,
+    "rank_same_language": 1
+   },
+   "ticuna_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "ticuna_nt",
+     "nahuatl_nt",
+     "nahuatl_huasteca_central_ot"
+    ],
+    "d_own": 0.1657633715977203,
+    "d_nearest_other": 0.7156531824742922,
+    "rank_same_language": 1
+   },
+   "chiquitano_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "chiquitano_nt",
+     "malay_indonesian",
+     "shipibo_conibo_nt"
+    ],
+    "d_own": 0.09302561915200941,
+    "d_nearest_other": 0.416297908568147,
+    "rank_same_language": 1
+   },
+   "ese_ejja_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "ese_ejja_nt",
+     "paumari_nt",
+     "guarani_e_bolivian_nt"
+    ],
+    "d_own": 0.23771795160097006,
+    "d_nearest_other": 0.6518926114466116,
+    "rank_same_language": 1
+   },
+   "bora_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "bora_nt",
+     "kannada_bible",
+     "tuyuca_nt"
+    ],
+    "d_own": 0.2442570397065262,
+    "d_nearest_other": 0.49110516690056816,
+    "rank_same_language": 1
+   },
+   "candoshi_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "candoshi_nt",
+     "quichua_pastaza_n_nt",
+     "quechua_cajamarca_nt"
+    ],
+    "d_own": 0.15563190210810518,
+    "d_nearest_other": 0.4052399467272615,
+    "rank_same_language": 1
+   },
+   "tuyuca_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "tuyuca_nt",
+     "bora_nt",
+     "hebrew_biblical"
+    ],
+    "d_own": 0.07674976183134477,
+    "d_nearest_other": 0.4371104750954248,
+    "rank_same_language": 1
+   },
+   "secoya_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "secoya_nt",
+     "tsafiki_nt",
+     "tuyuca_nt"
+    ],
+    "d_own": 0.10025110322864464,
+    "d_nearest_other": 0.619327907816731,
+    "rank_same_language": 1
+   },
+   "paumari_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "paumari_nt",
+     "chiquitano_nt",
+     "quechua_huallaga_ot"
+    ],
+    "d_own": 0.0923856160601347,
+    "d_nearest_other": 0.5583736581501717,
+    "rank_same_language": 1
+   },
+   "yagua_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "yagua_nt",
+     "quechua_cajamarca_nt",
+     "yanesha_nt"
+    ],
+    "d_own": 0.3051021891985168,
+    "d_nearest_other": 0.4812323868849303,
+    "rank_same_language": 1
+   },
+   "tsafiki_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "tsafiki_nt",
+     "chiquitano_nt",
+     "cubeo_nt"
+    ],
+    "d_own": 0.05727769407256977,
+    "d_nearest_other": 0.5310113028730253,
+    "rank_same_language": 1
+   },
+   "cubeo_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "cubeo_nt",
+     "tsafiki_nt",
+     "yanesha_nt"
+    ],
+    "d_own": 0.11726595937018361,
+    "d_nearest_other": 0.5691302704023197,
+    "rank_same_language": 1
+   },
+   "palikur_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "palikur_nt",
+     "romani_nt",
+     "guajajara_ot"
+    ],
+    "d_own": 0.17359002142031962,
+    "d_nearest_other": 0.5171111995433421,
+    "rank_same_language": 1
+   },
+   "nahuatl_highland_puebla_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "nahuatl_highland_puebla_nt",
+     "nahuatl_nt",
+     "nahuatl_guerrero_nt"
+    ],
+    "d_own": 0.12949058663845736,
+    "d_nearest_other": 0.4231976660594498,
+    "rank_same_language": 1
+   },
+   "nahuatl_guerrero_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "nahuatl_guerrero_nt",
+     "nahuatl_huasteca_central_nt",
+     "nahuatl_highland_puebla_nt"
+    ],
+    "d_own": 0.0959930743999839,
+    "d_nearest_other": 0.34844247698230746,
+    "rank_same_language": 1
+   },
+   "nahuatl_huasteca_central_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "nahuatl_huasteca_central_nt",
+     "nahuatl_huasteca_oriental_nt",
+     "nahuatl_huasteca_central_ot"
+    ],
+    "d_own": 0.1231099367288783,
+    "d_nearest_other": 0.23835608065040556,
+    "rank_same_language": 1
+   },
+   "nahuatl_huasteca_central_ot": {
+    "rank_own": 1,
+    "nearest": [
+     "nahuatl_huasteca_central_ot",
+     "nahuatl_huasteca_central_nt",
+     "nahuatl_highland_puebla_nt"
+    ],
+    "d_own": 0.18793631068449895,
+    "d_nearest_other": 0.35482186728954485,
+    "rank_same_language": 1
+   },
+   "nahuatl_huasteca_oriental_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "nahuatl_huasteca_oriental_nt",
+     "nahuatl_huasteca_central_nt",
+     "nahuatl_guerrero_nt"
+    ],
+    "d_own": 0.13964131138858105,
+    "d_nearest_other": 0.15778665583024534,
+    "rank_same_language": 1
+   },
+   "nahuatl_zacatlan_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "nahuatl_zacatlan_nt",
+     "nahuatl_se_puebla_nt",
+     "yanesha_nt"
+    ],
+    "d_own": 0.23725807127674617,
+    "d_nearest_other": 0.27978688165901633,
+    "rank_same_language": 1
+   },
+   "nahuatl_se_puebla_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "nahuatl_se_puebla_nt",
+     "nahuatl_zacatlan_nt",
+     "shipibo_conibo_nt"
+    ],
+    "d_own": 0.15973433275903023,
+    "d_nearest_other": 0.39218429715193204,
+    "rank_same_language": 1
+   },
+   "kaqchikel_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "kaqchikel_nt",
+     "kiche_nt",
+     "qeqchi_nt"
+    ],
+    "d_own": 0.1570385069542241,
+    "d_nearest_other": 0.36501925404239155,
+    "rank_same_language": 1
+   },
+   "kiche_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "kiche_nt",
+     "qeqchi_nt",
+     "kaqchikel_nt"
+    ],
+    "d_own": 0.07361960279029346,
+    "d_nearest_other": 0.3143023499684792,
+    "rank_same_language": 1
+   },
+   "mam_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "mam_nt",
+     "achi_nt",
+     "qeqchi_nt"
+    ],
+    "d_own": 0.12297243040342892,
+    "d_nearest_other": 0.3005291224911151,
+    "rank_same_language": 1
+   },
+   "qeqchi_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "qeqchi_nt",
+     "tzotzil_nt",
+     "chol_nt"
+    ],
+    "d_own": 0.13548962192131292,
+    "d_nearest_other": 0.3722062442666827,
+    "rank_same_language": 1
+   },
+   "chol_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "chol_nt",
+     "qeqchi_nt",
+     "mopan_maya_nt"
+    ],
+    "d_own": 0.12988717458220275,
+    "d_nearest_other": 0.4633870500471953,
+    "rank_same_language": 1
+   },
+   "tzotzil_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "tzotzil_nt",
+     "qeqchi_nt",
+     "kiche_nt"
+    ],
+    "d_own": 0.11690790117857523,
+    "d_nearest_other": 0.43492074699796446,
+    "rank_same_language": 1
+   },
+   "mopan_maya_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "mopan_maya_nt",
+     "chol_nt",
+     "ixil_nt"
+    ],
+    "d_own": 0.1411406681252545,
+    "d_nearest_other": 0.43848780947717203,
+    "rank_same_language": 1
+   },
+   "ixil_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "ixil_nt",
+     "mopan_maya_nt",
+     "guajajara_nt"
+    ],
+    "d_own": 0.12695903192732472,
+    "d_nearest_other": 0.40273489096181514,
+    "rank_same_language": 1
+   },
+   "achi_nt": {
+    "rank_own": 1,
+    "nearest": [
+     "achi_nt",
+     "mam_nt",
+     "qeqchi_nt"
+    ],
+    "d_own": 0.11461927418650097,
+    "d_nearest_other": 0.33247805182524937,
+    "rank_same_language": 1
+   },
+   "nahuatl_axolotl": {
+    "rank_own": 1,
+    "nearest": [
+     "nahuatl_axolotl",
+     "shuar_nt",
+     "old_georgian"
+    ],
+    "d_own": 0.10131025433800966,
+    "d_nearest_other": 0.5155020289252094,
+    "rank_same_language": 1
+   },
+   "quechua_wikipedia": {
+    "rank_own": 1,
+    "nearest": [
+     "quechua_wikipedia",
+     "coptic_bohairic",
+     "aguaruna_ot"
+    ],
+    "d_own": 0.39877937828339716,
+    "d_nearest_other": 0.6720180987631538,
+    "rank_same_language": 1
+   },
+   "aymara_wikipedia": {
+    "rank_own": 1,
+    "nearest": [
+     "aymara_wikipedia",
+     "nahuatl_wikipedia",
+     "akkadian"
+    ],
+    "d_own": 0.6430190648310312,
+    "d_nearest_other": 1.9593373019180496,
+    "rank_same_language": 1
+   },
+   "guarani_wikipedia": {
+    "rank_own": 1,
+    "nearest": [
+     "guarani_wikipedia",
+     "turkish_bible",
+     "korean_bible"
+    ],
+    "d_own": 0.191015729988477,
+    "d_nearest_other": 0.47245734337125334,
+    "rank_same_language": 1
+   },
+   "nahuatl_wikipedia": {
+    "rank_own": 1,
+    "nearest": [
+     "nahuatl_wikipedia",
+     "aymara_wikipedia",
+     "ixil_nt"
+    ],
+    "d_own": 1.145383424044317,
+    "d_nearest_other": 1.6874945329403634,
+    "rank_same_language": 1
+   },
+   "voynich": {
+    "rank_own": 1,
+    "nearest": [
+     "voynich",
+     "secoya_nt",
+     "yagua_nt"
+    ],
+    "d_own": 0.11807317347885951,
+    "d_nearest_other": 1.3980148004635282,
+    "rank_same_language": 1
+   }
+  },
+  "d_own_all": [
+   0.08235166736339784,
+   0.11477992508011363,
+   0.0768459297573446,
+   0.11546197073352951,
+   0.19906543100419355,
+   0.08140354583056543,
+   0.12004969828962957,
+   0.13904376020517603,
+   0.24041360218369398,
+   0.1316569489496175,
+   0.10818414689805013,
+   0.11157043551480247,
+   0.1566823359929757,
+   0.1334911742154624,
+   0.15032610900478427,
+   0.0672085668565833,
+   0.20621183385802713,
+   0.08661023689034496,
+   0.0803744042417381,
+   0.1608852708883039,
+   0.05015182932484215,
+   0.13430583186296993,
+   0.14771903579813844,
+   0.12447286442622853,
+   0.07615955223895535,
+   0.07746919763911833,
+   0.12839137115393534,
+   0.2734713595399266,
+   0.6069713322944498,
+   0.20958449188711584,
+   0.3634296865535542,
+   0.06181543867730729,
+   0.03668633261611441,
+   0.11754895100929086,
+   0.14466519671974415,
+   0.3249238524064264,
+   0.13539264595713218,
+   0.06475404021690542,
+   0.12738781549054803,
+   0.07273347917279688,
+   0.08705991778747707,
+   0.1808409083923109,
+   0.14841318848359383,
+   0.07266758187139609,
+   0.32482052371120085,
+   0.07302060117051,
+   0.07107884656310352,
+   0.2659883706543247,
+   0.10896385428864257,
+   0.17227721173533517,
+   0.07106685138390596,
+   0.07101282505872783,
+   0.09265314481368096,
+   0.09819459618456998,
+   0.11051713046824797,
+   0.1061070713143569,
+   0.08008969864068505,
+   0.0777752236230396,
+   0.06554646242068746,
+   0.1807801313946254,
+   0.05802948042131576,
+   0.127044523144845,
+   0.15451637651555408,
+   0.06554508512088139,
+   0.0739891594246302,
+   0.06954526163528352,
+   0.1871576603561894,
+   0.10148677453836327,
+   0.1657633715977203,
+   0.09302561915200941,
+   0.23771795160097006,
+   0.2442570397065262,
+   0.15563190210810518,
+   0.07674976183134477,
+   0.10025110322864464,
+   0.0923856160601347,
+   0.3051021891985168,
+   0.05727769407256977,
+   0.11726595937018361,
+   0.17359002142031962,
+   0.12949058663845736,
+   0.0959930743999839,
+   0.1231099367288783,
+   0.18793631068449895,
+   0.13964131138858105,
+   0.23725807127674617,
+   0.15973433275903023,
+   0.1570385069542241,
+   0.07361960279029346,
+   0.12297243040342892,
+   0.13548962192131292,
+   0.12988717458220275,
+   0.11690790117857523,
+   0.1411406681252545,
+   0.12695903192732472,
+   0.11461927418650097,
+   0.10131025433800966,
+   0.39877937828339716,
+   0.6430190648310312,
+   0.191015729988477,
+   1.145383424044317
+  ],
+  "pass_primary": true,
+  "n_top1": 98,
+  "n_top3": 101,
+  "top1_family": 0.9900990099009901,
+  "misses": {
+   "sanskrit_vedic": {
+    "rank_own": 2,
+    "nearest": [
+     "kabyle_nt",
+     "sanskrit_vedic",
+     "greek_nt"
+    ],
+    "d_own": 0.6069713322944498,
+    "d_nearest_other": 0.5621177924621868,
+    "same_family_nearest": false
+   },
+   "nahuatl_nt": {
+    "rank_own": 2,
+    "nearest": [
+     "nahuatl_guerrero_nt",
+     "nahuatl_nt",
+     "nahuatl_highland_puebla_nt"
+    ],
+    "d_own": 0.3249238524064264,
+    "d_nearest_other": 0.13400581717389873,
+    "same_family_nearest": true
+   },
+   "quechua_south_bolivian_nt": {
+    "rank_own": 2,
+    "nearest": [
+     "quechua_cajamarca_nt",
+     "quechua_south_bolivian_nt",
+     "quechua_north_bolivian_nt"
+    ],
+    "d_own": 0.32482052371120085,
+    "d_nearest_other": 0.2731457940521693,
+    "same_family_nearest": true
+   }
+  },
+  "family_misses": [
+   "sanskrit_vedic"
+  ],
+  "voynich": {
+   "rank_own": 1,
+   "nearest": [
+    "voynich",
+    "secoya_nt",
+    "yagua_nt"
+   ],
+   "d_own": 0.11807317347885951,
+   "d_nearest_other": 1.3980148004635282,
+   "rank_same_language": 1
+  },
+  "top1_old41": 0.9512195121951219,
+  "top3_old41": 1.0,
+  "top1_americas60": 0.9833333333333333,
+  "top3_americas60": 1.0
+ },
+ "full": {
+  "scale": {
+   "h1": 0.28505615890504393,
+   "h2": 0.30856415177970786,
+   "h3": 0.2846632599232424,
+   "h2_order": 0.05299507516158392,
+   "h3_order": 0.06047115893655961,
+   "wl_mean": 1.4564687586819667,
+   "wl_sd": 0.7408720765782884,
+   "rigid_lift": 0.06079004994320405,
+   "pre_lift": 0.07930486761016524,
+   "suf_lift": 0.10123273453502771,
+   "nwce_ratio": 0.05332554203015211,
+   "mi1_excess": 0.2011042945200207,
+   "mi2_excess": 0.09353205988259387,
+   "mi35_excess": 0.05250852912309283,
+   "rep2_lift": 0.06315867700878527,
+   "rep3_lift": 0.09761396465567768,
+   "hap_li": 0.004412732170504423,
+   "hap_lf": 0.004799881409088002,
+   "ttr": 0.08435664709635615,
+   "hapax": 0.09944566682326186
+  },
+  "tau": 1.2086641322076943,
+  "tau_pairs": {
+   "latin_bede|latin_caesar": 0.41382524188363007,
+   "italian_dante|italian_prose": 0.38229147619025233,
+   "greek_nt|greek_herodotus": 1.2086641322076943
+  },
+  "tau_15b_scale": 1.0902491496869229,
+  "languages": [
+   {
+    "name": "chinese_classical",
+    "family": "Sinitic",
+    "D": 1.6078839527609132,
+    "D_over_tau": 1.3302983930068488,
+    "rank": 1,
+    "americas": false
+   },
+   {
+    "name": "nahuatl_huasteca_central_ot",
+    "family": "Uto-Aztecan",
+    "D": 1.6822261219816448,
+    "D_over_tau": 1.3918061082105269,
+    "rank": 2,
+    "americas": true
+   },
+   {
+    "name": "greek_herodotus",
+    "family": "Greek",
+    "D": 1.699164874529101,
+    "D_over_tau": 1.405820549523116,
+    "rank": 3,
+    "americas": false
+   },
+   {
+    "name": "quechua_huallaga_ot",
+    "family": "Quechuan",
+    "D": 1.7011250316951971,
+    "D_over_tau": 1.407442304578026,
+    "rank": 4,
+    "americas": true
+   },
+   {
+    "name": "nahuatl_axolotl",
+    "family": "Uto-Aztecan",
+    "D": 1.7405526511246299,
+    "D_over_tau": 1.440063128162338,
+    "rank": 5,
+    "americas": true
+   },
+   {
+    "name": "latin_caesar",
+    "family": "Italic/Romance",
+    "D": 1.7528490317854544,
+    "D_over_tau": 1.450236658039794,
+    "rank": 6,
+    "americas": false
+   },
+   {
+    "name": "quechua_south_bolivian_nt",
+    "family": "Quechuan",
+    "D": 1.7736141571250266,
+    "D_over_tau": 1.467416886017308,
+    "rank": 7,
+    "americas": true
+   },
+   {
+    "name": "italian_prose",
+    "family": "Italic/Romance",
+    "D": 1.7818081515698208,
+    "D_over_tau": 1.4741962668448232,
+    "rank": 8,
+    "americas": false
+   },
+   {
+    "name": "secoya_nt",
+    "family": "Tucanoan",
+    "D": 1.7918159277521066,
+    "D_over_tau": 1.4824762975958028,
+    "rank": 9,
+    "americas": true
+   },
+   {
+    "name": "gothic",
+    "family": "Germanic",
+    "D": 1.7933260645515885,
+    "D_over_tau": 1.4837257239328974,
+    "rank": 10,
+    "americas": false
+   },
+   {
+    "name": "italian_dante",
+    "family": "Italic/Romance",
+    "D": 1.794687464998775,
+    "D_over_tau": 1.4848520918054178,
+    "rank": 11,
+    "americas": false
+   },
+   {
+    "name": "nahuatl_huasteca_oriental_nt",
+    "family": "Uto-Aztecan",
+    "D": 1.7975794026332506,
+    "D_over_tau": 1.487244764473873,
+    "rank": 12,
+    "americas": true
+   },
+   {
+    "name": "quichua_pastaza_n_nt",
+    "family": "Quechuan",
+    "D": 1.8002234007283084,
+    "D_over_tau": 1.4894323019581108,
+    "rank": 13,
+    "americas": true
+   },
+   {
+    "name": "geez",
+    "family": "Semitic",
+    "D": 1.8060404652773017,
+    "D_over_tau": 1.4942451067679696,
+    "rank": 14,
+    "americas": false
+   },
+   {
+    "name": "mapudungun_nt",
+    "family": "Mapudungun",
+    "D": 1.8060705961084533,
+    "D_over_tau": 1.4942700358035461,
+    "rank": 15,
+    "americas": true
+   },
+   {
+    "name": "nahuatl_huasteca_central_nt",
+    "family": "Uto-Aztecan",
+    "D": 1.8137066152691765,
+    "D_over_tau": 1.5005877703645738,
+    "rank": 16,
+    "americas": true
+   },
+   {
+    "name": "shipibo_conibo_nt",
+    "family": "Panoan",
+    "D": 1.8341469497554457,
+    "D_over_tau": 1.5174992794774766,
+    "rank": 17,
+    "americas": true
+   },
+   {
+    "name": "candoshi_nt",
+    "family": "Kandoshi",
+    "D": 1.8435119805279268,
+    "D_over_tau": 1.5252475285757396,
+    "rank": 18,
+    "americas": true
+   },
+   {
+    "name": "old_french",
+    "family": "Romance",
+    "D": 1.847473172909419,
+    "D_over_tau": 1.5285248595363736,
+    "rank": 19,
+    "americas": false
+   },
+   {
+    "name": "latin_bede",
+    "family": "Italic/Romance",
+    "D": 1.8498853330970835,
+    "D_over_tau": 1.5305205836779172,
+    "rank": 20,
+    "americas": false
+   },
+   {
+    "name": "yagua_nt",
+    "family": "Peba-Yaguan",
+    "D": 1.8688468620991807,
+    "D_over_tau": 1.546208588721521,
+    "rank": 21,
+    "americas": true
+   },
+   {
+    "name": "quechua_north_bolivian_nt",
+    "family": "Quechuan",
+    "D": 1.8709690190104125,
+    "D_over_tau": 1.5479643758377941,
+    "rank": 22,
+    "americas": true
+   },
+   {
+    "name": "hebrew_biblical",
+    "family": "Semitic",
+    "D": 1.8718384525655634,
+    "D_over_tau": 1.548683710127596,
+    "rank": 23,
+    "americas": false
+   },
+   {
+    "name": "ticuna_nt",
+    "family": "ticuna_nt",
+    "D": 1.8749971564844958,
+    "D_over_tau": 1.551297094470493,
+    "rank": 24,
+    "americas": true
+   },
+   {
+    "name": "old_norse",
+    "family": "Germanic",
+    "D": 1.8785165549588005,
+    "D_over_tau": 1.554208902954357,
+    "rank": 25,
+    "americas": false
+   },
+   {
+    "name": "sanskrit_vedic",
+    "family": "Indo-Aryan",
+    "D": 1.8786622893586056,
+    "D_over_tau": 1.554329477724404,
+    "rank": 26,
+    "americas": false
+   },
+   {
+    "name": "quechua_cajamarca_nt",
+    "family": "Quechuan",
+    "D": 1.8980088117517409,
+    "D_over_tau": 1.5703360107864863,
+    "rank": 27,
+    "americas": true
+   },
+   {
+    "name": "nahuatl_highland_puebla_nt",
+    "family": "Uto-Aztecan",
+    "D": 1.9021128330816477,
+    "D_over_tau": 1.5737315126637617,
+    "rank": 28,
+    "americas": true
+   },
+   {
+    "name": "guarani_wikipedia",
+    "family": "Tupi-Guarani",
+    "D": 1.9232628163381702,
+    "D_over_tau": 1.5912301565739528,
+    "rank": 29,
+    "americas": true
+   },
+   {
+    "name": "nahuatl_guerrero_nt",
+    "family": "Uto-Aztecan",
+    "D": 1.9312193028771227,
+    "D_over_tau": 1.5978130329305296,
+    "rank": 30,
+    "americas": true
+   },
+   {
+    "name": "nahuatl_se_puebla_nt",
+    "family": "Uto-Aztecan",
+    "D": 1.9328668615862798,
+    "D_over_tau": 1.5991761566182887,
+    "rank": 31,
+    "americas": true
+   },
+   {
+    "name": "quechua_huaylla_wanca_nt",
+    "family": "Quechuan",
+    "D": 1.942673967998001,
+    "D_over_tau": 1.6072901612870696,
+    "rank": 32,
+    "americas": true
+   },
+   {
+    "name": "yanesha_nt",
+    "family": "Arawakan",
+    "D": 1.9442288449582503,
+    "D_over_tau": 1.6085766038303833,
+    "rank": 33,
+    "americas": true
+   },
+   {
+    "name": "ocs",
+    "family": "Slavic",
+    "D": 1.945876627622862,
+    "D_over_tau": 1.6099399128098613,
+    "rank": 34,
+    "americas": false
+   },
+   {
+    "name": "ashaninka_nt",
+    "family": "Arawakan",
+    "D": 1.9706647924165113,
+    "D_over_tau": 1.630448641523745,
+    "rank": 35,
+    "americas": true
+   },
+   {
+    "name": "kaqchikel_nt",
+    "family": "Mayan",
+    "D": 1.9904267066410983,
+    "D_over_tau": 1.646798853049002,
+    "rank": 36,
+    "americas": true
+   },
+   {
+    "name": "shuar_nt",
+    "family": "Jivaroan",
+    "D": 2.0032663737646685,
+    "D_over_tau": 1.6574218762540656,
+    "rank": 37,
+    "americas": true
+   },
+   {
+    "name": "quechua_huallaga_nt",
+    "family": "Quechuan",
+    "D": 2.005176376004867,
+    "D_over_tau": 1.6590021351442747,
+    "rank": 38,
+    "americas": true
+   },
+   {
+    "name": "yine_nt",
+    "family": "Arawakan",
+    "D": 2.0080801994550015,
+    "D_over_tau": 1.6614046416576687,
+    "rank": 39,
+    "americas": true
+   },
+   {
+    "name": "achuar_ot",
+    "family": "Jivaroan",
+    "D": 2.039405624218666,
+    "D_over_tau": 1.6873220358525696,
+    "rank": 40,
+    "americas": true
+   },
+   {
+    "name": "kannada_bible",
+    "family": "Dravidian",
+    "D": 2.0471389601423353,
+    "D_over_tau": 1.6937202863818905,
+    "rank": 41,
+    "americas": false
+   },
+   {
+    "name": "quechua_conchucos_nt",
+    "family": "Quechuan",
+    "D": 2.060677952253306,
+    "D_over_tau": 1.7049219029023057,
+    "rank": 42,
+    "americas": true
+   },
+   {
+    "name": "tzotzil_nt",
+    "family": "Mayan",
+    "D": 2.066519108067203,
+    "D_over_tau": 1.7097546398539911,
+    "rank": 43,
+    "americas": true
+   },
+   {
+    "name": "nahuatl_nt",
+    "family": "Uto-Aztecan",
+    "D": 2.067836336108317,
+    "D_over_tau": 1.7108444612576492,
+    "rank": 44,
+    "americas": false
+   },
+   {
+    "name": "kiche_nt",
+    "family": "Mayan",
+    "D": 2.069228314557293,
+    "D_over_tau": 1.711996128136713,
+    "rank": 45,
+    "americas": true
+   },
+   {
+    "name": "quechua_ancash_huaylas_nt",
+    "family": "Quechuan",
+    "D": 2.0769355379928185,
+    "D_over_tau": 1.718372774245544,
+    "rank": 46,
+    "americas": true
+   },
+   {
+    "name": "guarani_mbya_ot",
+    "family": "Tupi-Guarani",
+    "D": 2.0813595647556387,
+    "D_over_tau": 1.7220330357234281,
+    "rank": 47,
+    "americas": true
+   },
+   {
+    "name": "tsafiki_nt",
+    "family": "Barbacoan",
+    "D": 2.084002204637522,
+    "D_over_tau": 1.7242194494768142,
+    "rank": 48,
+    "americas": true
+   },
+   {
+    "name": "nahuatl_zacatlan_nt",
+    "family": "Uto-Aztecan",
+    "D": 2.0997920043030134,
+    "D_over_tau": 1.7372832934717959,
+    "rank": 49,
+    "americas": true
+   },
+   {
+    "name": "basque_1571",
+    "family": "Basque",
+    "D": 2.1449979111126223,
+    "D_over_tau": 1.7746848391990095,
+    "rank": 50,
+    "americas": false
+   },
+   {
+    "name": "quichua_pastaza_s_nt",
+    "family": "Quechuan",
+    "D": 2.1494333099385265,
+    "D_over_tau": 1.7783545094636535,
+    "rank": 51,
+    "americas": true
+   },
+   {
+    "name": "hungarian_bible",
+    "family": "Uralic",
+    "D": 2.1532572194994066,
+    "D_over_tau": 1.7815182581503093,
+    "rank": 52,
+    "americas": false
+   },
+   {
+    "name": "mongolian_wiki",
+    "family": "Mongolic",
+    "D": 2.168803304963592,
+    "D_over_tau": 1.7943804628355675,
+    "rank": 53,
+    "americas": false
+   },
+   {
+    "name": "arabic_quran",
+    "family": "Semitic",
+    "D": 2.1796267386877277,
+    "D_over_tau": 1.8033353357698425,
+    "rank": 54,
+    "americas": false
+   },
+   {
+    "name": "greek_nt",
+    "family": "Greek",
+    "D": 2.185280796227645,
+    "D_over_tau": 1.8080132751487414,
+    "rank": 55,
+    "americas": false
+   },
+   {
+    "name": "qeqchi_nt",
+    "family": "Mayan",
+    "D": 2.186218452432899,
+    "D_over_tau": 1.8087890541102147,
+    "rank": 56,
+    "americas": true
+   },
+   {
+    "name": "aguaruna_ot",
+    "family": "Jivaroan",
+    "D": 2.1876800455322596,
+    "D_over_tau": 1.8099983173458922,
+    "rank": 57,
+    "americas": true
+   },
+   {
+    "name": "chiquitano_nt",
+    "family": "Chiquitano",
+    "D": 2.206673812410092,
+    "D_over_tau": 1.8257129947088575,
+    "rank": 58,
+    "americas": true
+   },
+   {
+    "name": "old_east_slavic",
+    "family": "Slavic",
+    "D": 2.207270627148201,
+    "D_over_tau": 1.8262067751745845,
+    "rank": 59,
+    "americas": false
+   },
+   {
+    "name": "german_luther",
+    "family": "Germanic",
+    "D": 2.2401935690790475,
+    "D_over_tau": 1.8534458907018325,
+    "rank": 60,
+    "americas": false
+   },
+   {
+    "name": "bora_nt",
+    "family": "Boran",
+    "D": 2.2460144216155506,
+    "D_over_tau": 1.8582618295399207,
+    "rank": 61,
+    "americas": true
+   },
+   {
+    "name": "persian_shahnameh",
+    "family": "Iranian",
+    "D": 2.247170630010519,
+    "D_over_tau": 1.859218429776627,
+    "rank": 62,
+    "americas": false
+   },
+   {
+    "name": "aguaruna_nt",
+    "family": "Jivaroan",
+    "D": 2.2529490515051713,
+    "D_over_tau": 1.863999262880442,
+    "rank": 63,
+    "americas": true
+   },
+   {
+    "name": "guarani_mbya_nt",
+    "family": "Tupi-Guarani",
+    "D": 2.270984569095059,
+    "D_over_tau": 1.8789211233951117,
+    "rank": 64,
+    "americas": true
+   },
+   {
+    "name": "korean_bible",
+    "family": "Koreanic",
+    "D": 2.272895318192914,
+    "D_over_tau": 1.8805020002052517,
+    "rank": 65,
+    "americas": false
+   },
+   {
+    "name": "mam_nt",
+    "family": "Mayan",
+    "D": 2.275461224340656,
+    "D_over_tau": 1.8826249275589866,
+    "rank": 66,
+    "americas": true
+   },
+   {
+    "name": "cubeo_nt",
+    "family": "Tucanoan",
+    "D": 2.277986463236177,
+    "D_over_tau": 1.8847142084669162,
+    "rank": 67,
+    "americas": true
+   },
+   {
+    "name": "achi_nt",
+    "family": "Mayan",
+    "D": 2.292557980131004,
+    "D_over_tau": 1.896770094388021,
+    "rank": 68,
+    "americas": true
+   },
+   {
+    "name": "quechua_apurimac_nt",
+    "family": "Quechuan",
+    "D": 2.317246398451369,
+    "D_over_tau": 1.9171962968891827,
+    "rank": 69,
+    "americas": true
+   },
+   {
+    "name": "chol_nt",
+    "family": "Mayan",
+    "D": 2.3362119069035634,
+    "D_over_tau": 1.9328875943694452,
+    "rank": 70,
+    "americas": true
+   },
+   {
+    "name": "tuyuca_nt",
+    "family": "Tucanoan",
+    "D": 2.3399537873750393,
+    "D_over_tau": 1.9359834754928813,
+    "rank": 71,
+    "americas": true
+   },
+   {
+    "name": "coptic_bohairic",
+    "family": "Egyptian",
+    "D": 2.343200020317053,
+    "D_over_tau": 1.938669277822503,
+    "rank": 72,
+    "americas": false
+   },
+   {
+    "name": "guarani_w_bolivian_nt",
+    "family": "Tupi-Guarani",
+    "D": 2.347739713900886,
+    "D_over_tau": 1.9424252373673114,
+    "rank": 73,
+    "americas": true
+   },
+   {
+    "name": "paumari_nt",
+    "family": "Arawan",
+    "D": 2.348613100422015,
+    "D_over_tau": 1.9431478421818793,
+    "rank": 74,
+    "americas": true
+   },
+   {
+    "name": "ese_ejja_nt",
+    "family": "Tacanan",
+    "D": 2.3600649346992015,
+    "D_over_tau": 1.9526226284124173,
+    "rank": 75,
+    "americas": true
+   },
+   {
+    "name": "kabyle_nt",
+    "family": "Berber",
+    "D": 2.362279919305409,
+    "D_over_tau": 1.9544552174230316,
+    "rank": 76,
+    "americas": false
+   },
+   {
+    "name": "guajajara_ot",
+    "family": "Tupi-Guarani",
+    "D": 2.3759641067141026,
+    "D_over_tau": 1.965776962682154,
+    "rank": 77,
+    "americas": true
+   },
+   {
+    "name": "guarani_e_bolivian_nt",
+    "family": "Tupi-Guarani",
+    "D": 2.380129638631975,
+    "D_over_tau": 1.9692233559413497,
+    "rank": 78,
+    "americas": true
+   },
+   {
+    "name": "achuar_nt",
+    "family": "Jivaroan",
+    "D": 2.3827699199507495,
+    "D_over_tau": 1.9714078183146575,
+    "rank": 79,
+    "americas": true
+   },
+   {
+    "name": "quechua_wikipedia",
+    "family": "Quechuan",
+    "D": 2.3848539197937697,
+    "D_over_tau": 1.9731320358102273,
+    "rank": 80,
+    "americas": true
+   },
+   {
+    "name": "armenian_classical",
+    "family": "Armenian",
+    "D": 2.39106205149915,
+    "D_over_tau": 1.978268393827273,
+    "rank": 81,
+    "americas": false
+   },
+   {
+    "name": "czech_kralice",
+    "family": "Slavic",
+    "D": 2.3981631908988126,
+    "D_over_tau": 1.9841435904269205,
+    "rank": 82,
+    "americas": false
+   },
+   {
+    "name": "nahuatl_wikipedia",
+    "family": "Uto-Aztecan",
+    "D": 2.4044446540359816,
+    "D_over_tau": 1.989340619915746,
+    "rank": 83,
+    "americas": true
+   },
+   {
+    "name": "hindi_bible",
+    "family": "Indo-Aryan",
+    "D": 2.446918106747981,
+    "D_over_tau": 2.0244814432265352,
+    "rank": 84,
+    "americas": false
+   },
+   {
+    "name": "malay_indonesian",
+    "family": "Austronesian",
+    "D": 2.4547131580251267,
+    "D_over_tau": 2.0309307545525095,
+    "rank": 85,
+    "americas": false
+   },
+   {
+    "name": "guajajara_nt",
+    "family": "Tupi-Guarani",
+    "D": 2.542905589010809,
+    "D_over_tau": 2.103897618245729,
+    "rank": 86,
+    "americas": true
+   },
+   {
+    "name": "romani_nt",
+    "family": "Indo-Aryan",
+    "D": 2.5723999729407137,
+    "D_over_tau": 2.1283000830363665,
+    "rank": 87,
+    "americas": false
+   },
+   {
+    "name": "syriac_peshitta",
+    "family": "Semitic",
+    "D": 2.5994730044819976,
+    "D_over_tau": 2.1506992184287883,
+    "rank": 88,
+    "americas": false
+   },
+   {
+    "name": "mopan_maya_nt",
+    "family": "Mayan",
+    "D": 2.611692543396377,
+    "D_over_tau": 2.160809172541565,
+    "rank": 89,
+    "americas": true
+   },
+   {
+    "name": "palikur_nt",
+    "family": "Arawakan",
+    "D": 2.6580538771999955,
+    "D_over_tau": 2.1991666720058185,
+    "rank": 90,
+    "americas": true
+   },
+   {
+    "name": "turkish_bible",
+    "family": "Turkic",
+    "D": 2.667662917681609,
+    "D_over_tau": 2.207116804905073,
+    "rank": 91,
+    "americas": false
+   },
+   {
+    "name": "vietnamese_bible",
+    "family": "Austroasiatic",
+    "D": 2.729836177335604,
+    "D_over_tau": 2.25855645467811,
+    "rank": 92,
+    "americas": false
+   },
+   {
+    "name": "ixil_nt",
+    "family": "Mayan",
+    "D": 2.837864802018718,
+    "D_over_tau": 2.3479349857393346,
+    "rank": 93,
+    "americas": true
+   },
+   {
+    "name": "tibetan_classical",
+    "family": "Tibeto-Burman",
+    "D": 2.888339548212889,
+    "D_over_tau": 2.3896957568660295,
+    "rank": 94,
+    "americas": false
+   },
+   {
+    "name": "aymara_wikipedia",
+    "family": "Aymaran",
+    "D": 3.6401408129613846,
+    "D_over_tau": 3.011705829569426,
+    "rank": 95,
+    "americas": true
+   }
+  ],
+  "ranking_15b_scale": [
+   [
+    "chinese_classical",
+    1.4428374661930161,
+    1.3234015973388678
+   ],
+   [
+    "greek_herodotus",
+    1.6362952190016418,
+    1.500845214574597
+   ],
+   [
+    "secoya_nt",
+    1.6376905955056427,
+    1.5021250839552809
+   ],
+   [
+    "nahuatl_huasteca_central_ot",
+    1.6382647463996125,
+    1.5026517075203025
+   ],
+   [
+    "quechua_huallaga_ot",
+    1.676354842912763,
+    1.537588764361015
+   ],
+   [
+    "latin_caesar",
+    1.6843348091064196,
+    1.5449081612125954
+   ],
+   [
+    "italian_prose",
+    1.7149882112398225,
+    1.5730241218094967
+   ],
+   [
+    "gothic",
+    1.7293392003696255,
+    1.5861871581062224
+   ],
+   [
+    "quichua_pastaza_n_nt",
+    1.7390531695391838,
+    1.595097019831267
+   ],
+   [
+    "italian_dante",
+    1.7516117390874255,
+    1.6066160102857407
+   ],
+   [
+    "geez",
+    1.7770402270566044,
+    1.62993956708602
+   ],
+   [
+    "hebrew_biblical",
+    1.7945638586637014,
+    1.646012619389825
+   ],
+   [
+    "quechua_south_bolivian_nt",
+    1.7946684568786413,
+    1.646108559125224
+   ],
+   [
+    "nahuatl_huasteca_oriental_nt",
+    1.806971339529153,
+    1.657393028050556
+   ],
+   [
+    "latin_bede",
+    1.8072477925411279,
+    1.6576465967069078
+   ]
+  ],
+  "families_americas": {
+   "Uto-Aztecan": {
+    "best_variety": "nahuatl_huasteca_central_ot",
+    "best_D": 1.6822261219816448,
+    "best_rank": 2,
+    "n": 9,
+    "mean_D": 1.9227222718769719,
+    "median_D": 1.9021128330816477
+   },
+   "Quechuan": {
+    "best_variety": "quechua_huallaga_ot",
+    "best_D": 1.7011250316951971,
+    "best_rank": 4,
+    "n": 12,
+    "mean_D": 1.998411490228612,
+    "median_D": 1.973925172001434
+   },
+   "Tucanoan": {
+    "best_variety": "secoya_nt",
+    "best_D": 1.7918159277521066,
+    "best_rank": 9,
+    "n": 3,
+    "mean_D": 2.1365853927877745,
+    "median_D": 2.277986463236177
+   },
+   "Mapudungun": {
+    "best_variety": "mapudungun_nt",
+    "best_D": 1.8060705961084533,
+    "best_rank": 15,
+    "n": 1,
+    "mean_D": 1.8060705961084533,
+    "median_D": 1.8060705961084533
+   },
+   "Panoan": {
+    "best_variety": "shipibo_conibo_nt",
+    "best_D": 1.8341469497554457,
+    "best_rank": 17,
+    "n": 1,
+    "mean_D": 1.8341469497554457,
+    "median_D": 1.8341469497554457
+   },
+   "Kandoshi": {
+    "best_variety": "candoshi_nt",
+    "best_D": 1.8435119805279268,
+    "best_rank": 18,
+    "n": 1,
+    "mean_D": 1.8435119805279268,
+    "median_D": 1.8435119805279268
+   },
+   "Peba-Yaguan": {
+    "best_variety": "yagua_nt",
+    "best_D": 1.8688468620991807,
+    "best_rank": 21,
+    "n": 1,
+    "mean_D": 1.8688468620991807,
+    "median_D": 1.8688468620991807
+   },
+   "ticuna_nt": {
+    "best_variety": "ticuna_nt",
+    "best_D": 1.8749971564844958,
+    "best_rank": 24,
+    "n": 1,
+    "mean_D": 1.8749971564844958,
+    "median_D": 1.8749971564844958
+   },
+   "Tupi-Guarani": {
+    "best_variety": "guarani_wikipedia",
+    "best_D": 1.9232628163381702,
+    "best_rank": 29,
+    "n": 7,
+    "mean_D": 2.2746208569209485,
+    "median_D": 2.347739713900886
+   },
+   "Arawakan": {
+    "best_variety": "yanesha_nt",
+    "best_D": 1.9442288449582503,
+    "best_rank": 33,
+    "n": 4,
+    "mean_D": 2.1452569285074397,
+    "median_D": 1.9893724959357564
+   },
+   "Mayan": {
+    "best_variety": "kaqchikel_nt",
+    "best_D": 1.9904267066410983,
+    "best_rank": 36,
+    "n": 9,
+    "mean_D": 2.296242337609868,
+    "median_D": 2.275461224340656
+   },
+   "Jivaroan": {
+    "best_variety": "shuar_nt",
+    "best_D": 2.0032663737646685,
+    "best_rank": 37,
+    "n": 5,
+    "mean_D": 2.173214202994303,
+    "median_D": 2.1876800455322596
+   },
+   "Barbacoan": {
+    "best_variety": "tsafiki_nt",
+    "best_D": 2.084002204637522,
+    "best_rank": 48,
+    "n": 1,
+    "mean_D": 2.084002204637522,
+    "median_D": 2.084002204637522
+   },
+   "Chiquitano": {
+    "best_variety": "chiquitano_nt",
+    "best_D": 2.206673812410092,
+    "best_rank": 58,
+    "n": 1,
+    "mean_D": 2.206673812410092,
+    "median_D": 2.206673812410092
+   },
+   "Boran": {
+    "best_variety": "bora_nt",
+    "best_D": 2.2460144216155506,
+    "best_rank": 61,
+    "n": 1,
+    "mean_D": 2.2460144216155506,
+    "median_D": 2.2460144216155506
+   },
+   "Arawan": {
+    "best_variety": "paumari_nt",
+    "best_D": 2.348613100422015,
+    "best_rank": 74,
+    "n": 1,
+    "mean_D": 2.348613100422015,
+    "median_D": 2.348613100422015
+   },
+   "Tacanan": {
+    "best_variety": "ese_ejja_nt",
+    "best_D": 2.3600649346992015,
+    "best_rank": 75,
+    "n": 1,
+    "mean_D": 2.3600649346992015,
+    "median_D": 2.3600649346992015
+   },
+   "Aymaran": {
+    "best_variety": "aymara_wikipedia",
+    "best_D": 3.6401408129613846,
+    "best_rank": 95,
+    "n": 1,
+    "mean_D": 3.6401408129613846,
+    "median_D": 3.6401408129613846
+   }
+  },
+  "old_world_family_best": {
+   "Sinitic": 1.6078839527609132,
+   "Greek": 1.699164874529101,
+   "Italic/Romance": 1.7528490317854544,
+   "Germanic": 1.7933260645515885,
+   "Semitic": 1.8060404652773017,
+   "Romance": 1.847473172909419,
+   "Indo-Aryan": 1.8786622893586056,
+   "Slavic": 1.945876627622862,
+   "Dravidian": 2.0471389601423353,
+   "Uto-Aztecan": 2.067836336108317,
+   "Basque": 2.1449979111126223,
+   "Uralic": 2.1532572194994066,
+   "Mongolic": 2.168803304963592,
+   "Iranian": 2.247170630010519,
+   "Koreanic": 2.272895318192914,
+   "Egyptian": 2.343200020317053,
+   "Berber": 2.362279919305409,
+   "Armenian": 2.39106205149915,
+   "Austronesian": 2.4547131580251267,
+   "Turkic": 2.667662917681609,
+   "Austroasiatic": 2.729836177335604,
+   "Tibeto-Burman": 2.888339548212889
+  },
+  "voynich": {
+   "h1": 3.9893241828961354,
+   "h2": 2.607555529222397,
+   "h3": 2.400571423193334,
+   "h2_order": 0.6912177039564014,
+   "h3_order": 0.6704877553749107,
+   "wl_mean": 4.2554985232128,
+   "wl_sd": 1.5424810499176043,
+   "rigid_lift": 0.257854930879307,
+   "pre_lift": 0.38768963596448114,
+   "suf_lift": 0.6428028441298863,
+   "nwce_ratio": 0.9713992762266603,
+   "mi1_excess": 0.06147260754244238,
+   "mi2_excess": 0.008947360982412361,
+   "mi35_excess": 0.005117972672058255,
+   "rep2_lift": 0.042588416690758385,
+   "rep3_lift": 0.0077933560692181394,
+   "hap_li": 0.09290693904020754,
+   "hap_lf": 0.0926376388551042,
+   "ttr": 0.20611934734608436,
+   "hapax": 0.6872565386755703
+  },
+  "leave_one_family_out": {
+   "F1 glyph entropy level (raw)": [
+    [
+     "ocs",
+     1.5980000232975136
+    ],
+    [
+     "greek_herodotus",
+     1.6458980620651595
+    ],
+    [
+     "chinese_classical",
+     1.6867429195248527
+    ],
+    [
+     "old_norse",
+     1.7096744331942693
+    ],
+    [
+     "latin_caesar",
+     1.73024189396724
+    ]
+   ],
+   "F2 glyph ordering constraint (vs glyph shuffle)": [
+    [
+     "greek_herodotus",
+     1.5253865472387977
+    ],
+    [
+     "latin_caesar",
+     1.590944801510783
+    ],
+    [
+     "latin_bede",
+     1.609883950508267
+    ],
+    [
+     "italian_dante",
+     1.613723352348438
+    ],
+    [
+     "old_french",
+     1.6137357780537906
+    ]
+   ],
+   "F3 word length": [
+    [
+     "ashaninka_nt",
+     1.3562791528335096
+    ],
+    [
+     "quechua_south_bolivian_nt",
+     1.5462472688166073
+    ],
+    [
+     "nahuatl_axolotl",
+     1.5796395508636554
+    ],
+    [
+     "quechua_huallaga_ot",
+     1.5842469877399548
+    ],
+    [
+     "nahuatl_huasteca_central_ot",
+     1.6522635995696973
+    ]
+   ],
+   "F4 positional rigidity and affix concentration (vs glyph shuffle)": [
+    [
+     "nahuatl_huasteca_central_ot",
+     1.4393248557298253
+    ],
+    [
+     "italian_dante",
+     1.456829752586843
+    ],
+    [
+     "greek_herodotus",
+     1.4651389161640396
+    ],
+    [
+     "italian_prose",
+     1.5022659477497724
+    ],
+    [
+     "latin_caesar",
+     1.5067183995449511
+    ]
+   ],
+   "F5 next-word conditional entropy (ratio to within-page shuffle)": [
+    [
+     "quechua_huallaga_ot",
+     1.6242954311193165
+    ],
+    [
+     "secoya_nt",
+     1.633761181939375
+    ],
+    [
+     "nahuatl_huasteca_central_ot",
+     1.657971408073584
+    ],
+    [
+     "chinese_classical",
+     1.6711047375782337
+    ],
+    [
+     "shipibo_conibo_nt",
+     1.687281568952136
+    ]
+   ],
+   "F6 top-50 word MI decay (excess over within-page shuffle)": [
+    [
+     "chinese_classical",
+     1.7089707275082784
+    ],
+    [
+     "nahuatl_huasteca_central_ot",
+     1.7460030917299334
+    ],
+    [
+     "ticuna_nt",
+     1.7644225531183124
+    ],
+    [
+     "greek_herodotus",
+     1.8067801524265341
+    ],
+    [
+     "quechua_huallaga_ot",
+     1.8115492995750084
+    ]
+   ],
+   "F7 repeated n-grams (lift over within-page shuffle)": [
+    [
+     "chinese_classical",
+     1.6017092341114105
+    ],
+    [
+     "nahuatl_huasteca_central_ot",
+     1.619941629207564
+    ],
+    [
+     "secoya_nt",
+     1.6311321005823407
+    ],
+    [
+     "quechua_huallaga_ot",
+     1.6830934003474962
+    ],
+    [
+     "yagua_nt",
+     1.691988055694172
+    ]
+   ],
+   "F9 vocabulary at equal size (raw)": [
+    [
+     "chinese_classical",
+     1.2254130028067178
+    ],
+    [
+     "nahuatl_huasteca_central_ot",
+     1.7541020086791668
+    ],
+    [
+     "quechua_huallaga_ot",
+     1.7948714940062238
+    ],
+    [
+     "greek_herodotus",
+     1.8092080674498712
+    ],
+    [
+     "secoya_nt",
+     1.8333840429604296
+    ]
+   ]
+  },
+  "features": {
+   "old_french": {
+    "h1": 4.031000449224726,
+    "h2": 3.4871184518797005,
+    "h3": 3.080525758970982,
+    "h2_order": 0.8824105616584921,
+    "h3_order": 0.8075408932754911,
+    "wl_mean": 4.0927938519771745,
+    "wl_sd": 2.1924689144398806,
+    "rigid_lift": 0.1117337688432819,
+    "pre_lift": 0.1579944925784136,
+    "suf_lift": 0.28560145073544224,
+    "nwce_ratio": 0.9079423463499774,
+    "mi1_excess": 0.21639544034006158,
+    "mi2_excess": 0.05018152706335345,
+    "mi35_excess": 0.011860694638241144,
+    "rep2_lift": 0.16023769687878617,
+    "rep3_lift": 0.09261441132940597,
+    "hap_li": -0.007611867704280163,
+    "hap_lf": 0.003177691309987035,
+    "ttr": 0.17698506007512976,
+    "hapax": 0.5886260531432275
+   },
+   "old_norse": {
+    "h1": 4.505075978835743,
+    "h2": 3.774030430837513,
+    "h3": 3.082849045915071,
+    "h2_order": 0.8655544153612668,
+    "h3_order": 0.7520021119978029,
+    "wl_mean": 4.268746594786798,
+    "wl_sd": 2.160078578104666,
+    "rigid_lift": 0.07633064236052767,
+    "pre_lift": 0.16992645672260986,
+    "suf_lift": 0.29017411528065873,
+    "nwce_ratio": 0.9098285095859646,
+    "mi1_excess": 0.22042457597403964,
+    "mi2_excess": 0.09752552088961218,
+    "mi35_excess": 0.023901959100682827,
+    "rep2_lift": 0.15139137291101756,
+    "rep3_lift": 0.09945829343084052,
+    "hap_li": 0.0010214007782101177,
+    "hap_lf": -0.0001621271076524003,
+    "ttr": 0.1773578413098959,
+    "hapax": 0.5985448666127728
+   },
+   "gothic": {
+    "h1": 3.9884748859825834,
+    "h2": 3.3915860796416855,
+    "h3": 2.91427952823235,
+    "h2_order": 0.8675891747355835,
+    "h3_order": 0.7685549693116377,
+    "wl_mean": 5.205459811315344,
+    "wl_sd": 2.6966030604461166,
+    "rigid_lift": 0.03345747093509022,
+    "pre_lift": 0.22474503488996242,
+    "suf_lift": 0.3041182718333505,
+    "nwce_ratio": 0.9085041905868865,
+    "mi1_excess": 0.19258383173503024,
+    "mi2_excess": 0.05961646276599281,
+    "mi35_excess": 0.015776036349628184,
+    "rep2_lift": 0.168678243812381,
+    "rep3_lift": 0.10523907639029959,
+    "hap_li": 0.00029993514915694166,
+    "hap_lf": -0.0008916990920881903,
+    "ttr": 0.1920110113841654,
+    "hapax": 0.600358422939068
+   },
+   "german_luther": {
+    "h1": 4.1256062775374005,
+    "h2": 3.3668555681212364,
+    "h3": 2.7050748695319466,
+    "h2_order": 0.8423497204009943,
+    "h3_order": 0.7121842021136923,
+    "wl_mean": 4.546870071401944,
+    "wl_sd": 2.195383101305384,
+    "rigid_lift": 0.05825470309727432,
+    "pre_lift": 0.22971730172889857,
+    "suf_lift": 0.3892804044008325,
+    "nwce_ratio": 0.8321123419439252,
+    "mi1_excess": 0.38677631380582783,
+    "mi2_excess": 0.15509953096111803,
+    "mi35_excess": 0.04538118685505538,
+    "rep2_lift": 0.2888161310794438,
+    "rep3_lift": 0.3094943749576792,
+    "hap_li": 0.0012564850843060933,
+    "hap_lf": -0.0022049286640726307,
+    "ttr": 0.09617755856966707,
+    "hapax": 0.40518783542039355
+   },
+   "ocs": {
+    "h1": 4.821601058258766,
+    "h2": 3.9214226385936506,
+    "h3": 3.3270866699644923,
+    "h2_order": 0.8302904706224822,
+    "h3_order": 0.755943268290982,
+    "wl_mean": 4.712729045393284,
+    "wl_sd": 2.790314488957705,
+    "rigid_lift": 0.04943460336984917,
+    "pre_lift": 0.19777057316682678,
+    "suf_lift": 0.28329597609136514,
+    "nwce_ratio": 0.949478043839631,
+    "mi1_excess": 0.0959666656171013,
+    "mi2_excess": 0.036240640453427155,
+    "mi35_excess": 0.00864769256765465,
+    "rep2_lift": 0.12253985653570262,
+    "rep3_lift": 0.0549580661075481,
+    "hap_li": -0.0005836575875486305,
+    "hap_lf": 0.008625162127107655,
+    "ttr": 0.3130788862443724,
+    "hapax": 0.6924345118153508
+   },
+   "old_east_slavic": {
+    "h1": 4.780247274816627,
+    "h2": 4.056624557063854,
+    "h3": 3.5181139591693364,
+    "h2_order": 0.863080786233418,
+    "h3_order": 0.8001431202548958,
+    "wl_mean": 4.417859088693258,
+    "wl_sd": 2.6745971554741192,
+    "rigid_lift": 0.05691095985312977,
+    "pre_lift": 0.17246974350344288,
+    "suf_lift": 0.17570084283450432,
+    "nwce_ratio": 0.9866853161256517,
+    "mi1_excess": 0.09539551234097718,
+    "mi2_excess": 0.03352495859333171,
+    "mi35_excess": 0.014098033281339144,
+    "rep2_lift": 0.0734360276159157,
+    "rep3_lift": 0.022450835292182978,
+    "hap_li": 0.0032587548638132197,
+    "hap_lf": 0.0018887808041504416,
+    "ttr": 0.357841309895908,
+    "hapax": 0.7368378876512541
+   },
+   "czech_kralice": {
+    "h1": 4.719246649361597,
+    "h2": 3.8940137306088385,
+    "h3": 3.1899111418507733,
+    "h2_order": 0.8429501199119968,
+    "h3_order": 0.7351629607028735,
+    "wl_mean": 4.488773549737619,
+    "wl_sd": 2.465951751560976,
+    "rigid_lift": 0.032341563996387324,
+    "pre_lift": 0.23006400602409638,
+    "suf_lift": 0.18396460843373494,
+    "nwce_ratio": 0.8553125101092887,
+    "mi1_excess": 0.21857950892691752,
+    "mi2_excess": 0.08705065845916551,
+    "mi35_excess": 0.028292569381257848,
+    "rep2_lift": 0.2948364391622916,
+    "rep3_lift": 0.21157607591630634,
+    "hap_li": 0.0008025291828793715,
+    "hap_lf": -0.005933852140077827,
+    "ttr": 0.17059042812491038,
+    "hapax": 0.5000840477391159
+   },
+   "hungarian_bible": {
+    "h1": 4.483364306296988,
+    "h2": 3.746882215325817,
+    "h3": 2.9764121555082586,
+    "h2_order": 0.8579557733044729,
+    "h3_order": 0.7187752422814677,
+    "wl_mean": 5.080922203423852,
+    "wl_sd": 3.121157403138889,
+    "rigid_lift": 0.034700062645679264,
+    "pre_lift": 0.2591358122781927,
+    "suf_lift": 0.2539779649345834,
+    "nwce_ratio": 0.8681209456480513,
+    "mi1_excess": 0.3665245018804198,
+    "mi2_excess": 0.10070594576073291,
+    "mi35_excess": 0.026470440939390254,
+    "rep2_lift": 0.23446893209484804,
+    "rep3_lift": 0.20498466776942648,
+    "hap_li": 0.0006971465629053166,
+    "hap_lf": -0.00017833981841763684,
+    "ttr": 0.19917988128351446,
+    "hapax": 0.5742873596314425
+   },
+   "basque_1571": {
+    "h1": 3.9870848564985213,
+    "h2": 3.3415457155938846,
+    "h3": 2.8299215643902804,
+    "h2_order": 0.8487304124658744,
+    "h3_order": 0.7393405227690633,
+    "wl_mean": 6.1607547386230035,
+    "wl_sd": 2.6025207254799922,
+    "rigid_lift": 0.032709994677491694,
+    "pre_lift": 0.22252574748393536,
+    "suf_lift": 0.36520935418561656,
+    "nwce_ratio": 0.8483273047794261,
+    "mi1_excess": 0.21385932393650323,
+    "mi2_excess": 0.08333409012885273,
+    "mi35_excess": 0.024251631391692896,
+    "rep2_lift": 0.3075664916633012,
+    "rep3_lift": 0.20923803167048763,
+    "hap_li": 0.0008430609597924706,
+    "hap_lf": -0.001759079118028535,
+    "ttr": 0.178160754738623,
+    "hapax": 0.4915499758570739
+   },
+   "romani_nt": {
+    "h1": 4.072934318632937,
+    "h2": 3.2700241422834253,
+    "h3": 2.7359806440222973,
+    "h2_order": 0.8234021329256431,
+    "h3_order": 0.714821131030256,
+    "wl_mean": 4.537292461216414,
+    "wl_sd": 2.4762789465918846,
+    "rigid_lift": 0.033063627418134844,
+    "pre_lift": 0.2948758047280215,
+    "suf_lift": 0.2486381525790393,
+    "nwce_ratio": 0.7993837906581975,
+    "mi1_excess": 0.45341292189652266,
+    "mi2_excess": 0.14554369203110196,
+    "mi35_excess": 0.03341302924174833,
+    "rep2_lift": 0.3405450104809708,
+    "rep3_lift": 0.3899116824825638,
+    "hap_li": -0.00019455252918288145,
+    "hap_lf": -0.0005188067444876767,
+    "ttr": 0.09313795773234307,
+    "hapax": 0.38947044334975367
+   },
+   "hindi_bible": {
+    "h1": 4.520404346712892,
+    "h2": 3.393861791546337,
+    "h3": 2.6562330039321456,
+    "h2_order": 0.7855693200240145,
+    "h3_order": 0.675103462283024,
+    "wl_mean": 4.042783815559315,
+    "wl_sd": 1.8845325478637793,
+    "rigid_lift": 0.1264064964516869,
+    "pre_lift": 0.18995535144788878,
+    "suf_lift": 0.3090700344431687,
+    "nwce_ratio": 0.7858186471983228,
+    "mi1_excess": 0.5305877818498229,
+    "mi2_excess": 0.2126605214732316,
+    "mi35_excess": 0.0691304499973299,
+    "rep2_lift": 0.30319333064097376,
+    "rep3_lift": 0.33979705350319706,
+    "hap_li": -0.00297503242542153,
+    "hap_lf": 0.0028291180285343743,
+    "ttr": 0.08344564562842313,
+    "hapax": 0.4061855670103093
+   },
+   "armenian_classical": {
+    "h1": 4.402918370977133,
+    "h2": 3.7272725549417967,
+    "h3": 3.0630529181566137,
+    "h2_order": 0.8668530355958777,
+    "h3_order": 0.7533308298597949,
+    "wl_mean": 4.638373526797236,
+    "wl_sd": 2.62146787923077,
+    "rigid_lift": 0.03551689602730079,
+    "pre_lift": 0.13564789502460362,
+    "suf_lift": 0.12326668228800539,
+    "nwce_ratio": 0.8643063094446628,
+    "mi1_excess": 0.31636047681499685,
+    "mi2_excess": 0.10186856616410787,
+    "mi35_excess": 0.03189869347505887,
+    "rep2_lift": 0.2602107732841016,
+    "rep3_lift": 0.21765769948828076,
+    "hap_li": 0.004490920881971471,
+    "hap_lf": -0.006241893644617375,
+    "ttr": 0.1712499641556505,
+    "hapax": 0.5212659075686538
+   },
+   "greek_nt": {
+    "h1": 4.044152574709992,
+    "h2": 3.3804860369634486,
+    "h3": 2.9073680048945842,
+    "h2_order": 0.8522984796095938,
+    "h3_order": 0.7546454141732851,
+    "wl_mean": 4.953316319215439,
+    "wl_sd": 2.673937929947625,
+    "rigid_lift": 0.042521289590533584,
+    "pre_lift": 0.23055155546412484,
+    "suf_lift": 0.42266680381265853,
+    "nwce_ratio": 0.8336122941503846,
+    "mi1_excess": 0.3614892285605533,
+    "mi2_excess": 0.14635786819061558,
+    "mi35_excess": 0.028312233049769774,
+    "rep2_lift": 0.29110175195676835,
+    "rep3_lift": 0.26890314093076795,
+    "hap_li": -0.003777561608300909,
+    "hap_lf": -0.004199092088197142,
+    "ttr": 0.1642244716542884,
+    "hapax": 0.5171992317094465
+   },
+   "greek_herodotus": {
+    "h1": 4.049226487041791,
+    "h2": 3.4321082199188044,
+    "h3": 3.0508471104837396,
+    "h2_order": 0.8600613007849571,
+    "h3_order": 0.7831098607143386,
+    "wl_mean": 5.1877383649241535,
+    "wl_sd": 2.870621717096241,
+    "rigid_lift": 0.017118820199876095,
+    "pre_lift": 0.22783145851360445,
+    "suf_lift": 0.42884938948178064,
+    "nwce_ratio": 0.9143179179289997,
+    "mi1_excess": 0.1945153561941643,
+    "mi2_excess": 0.05932675894617224,
+    "mi35_excess": 0.01050818216912535,
+    "rep2_lift": 0.11310409815573383,
+    "rep3_lift": 0.04452537798543196,
+    "hap_li": -0.0030885214007782048,
+    "hap_lf": 0.0018725680933852065,
+    "ttr": 0.25673156883548875,
+    "hapax": 0.6776499497375181
+   },
+   "hebrew_biblical": {
+    "h1": 4.633196317528975,
+    "h2": 3.6290009033373654,
+    "h3": 2.8077370220689826,
+    "h2_order": 0.7994920078349548,
+    "h3_order": 0.6474107513603213,
+    "wl_mean": 6.286984199810742,
+    "wl_sd": 2.2229932065665885,
+    "rigid_lift": 0.030723479561771128,
+    "pre_lift": 0.40484985803194995,
+    "suf_lift": 0.314841158306326,
+    "nwce_ratio": 0.8571050996973764,
+    "mi1_excess": 0.15150130148023208,
+    "mi2_excess": 0.07136918408106166,
+    "mi35_excess": 0.014992191352948383,
+    "rep2_lift": 0.2296688397853805,
+    "rep3_lift": 0.12194395271675518,
+    "hap_li": 0.0034533073929961106,
+    "hap_lf": 0.004393644617380022,
+    "ttr": 0.24683852837438705,
+    "hapax": 0.6148931226765799
+   },
+   "arabic_quran": {
+    "h1": 4.145179273652563,
+    "h2": 3.233571829411831,
+    "h3": 2.685291977066565,
+    "h2_order": 0.7908366514121726,
+    "h3_order": 0.6786751228590813,
+    "wl_mean": 7.455165887649471,
+    "wl_sd": 2.6570054625185926,
+    "rigid_lift": 0.008415902517077689,
+    "pre_lift": 0.4034754681272044,
+    "suf_lift": 0.4004779246599567,
+    "nwce_ratio": 0.7912215247341046,
+    "mi1_excess": 0.17086803870615222,
+    "mi2_excess": 0.07057608828627149,
+    "mi35_excess": 0.019508072869169328,
+    "rep2_lift": 0.3151810611742534,
+    "rep3_lift": 0.1977838397322422,
+    "hap_li": 0.008025291828793774,
+    "hap_lf": 0.00047016861219195867,
+    "ttr": 0.27806612565595157,
+    "hapax": 0.6454573579457564
+   },
+   "syriac_peshitta": {
+    "h1": 4.0135510909678995,
+    "h2": 3.724290945236815,
+    "h3": 3.2281850713587468,
+    "h2_order": 0.9412887545674246,
+    "h3_order": 0.8392029901417144,
+    "wl_mean": 4.113354170848507,
+    "wl_sd": 1.4663852274831586,
+    "rigid_lift": 0.07894314894210308,
+    "pre_lift": 0.12118365687793192,
+    "suf_lift": 0.3300121947200158,
+    "nwce_ratio": 0.8269020765363572,
+    "mi1_excess": 0.20061091792637853,
+    "mi2_excess": 0.09719887534771102,
+    "mi35_excess": 0.030388039937638958,
+    "rep2_lift": 0.32055327987076676,
+    "rep3_lift": 0.22573976803350843,
+    "hap_li": 0.008868352788586257,
+    "hap_lf": -0.00022697795071336497,
+    "ttr": 0.18983167493476327,
+    "hapax": 0.4918429003021148
+   },
+   "geez": {
+    "h1": 4.347638570365257,
+    "h2": 3.5972049328139093,
+    "h3": 2.9366641287693627,
+    "h2_order": 0.8402147510995277,
+    "h3_order": 0.7145773705443959,
+    "wl_mean": 6.423049350500387,
+    "wl_sd": 2.1946783871864235,
+    "rigid_lift": 0.04354571989503475,
+    "pre_lift": 0.3854182229117585,
+    "suf_lift": 0.2500373498822043,
+    "nwce_ratio": 0.8889533793100325,
+    "mi1_excess": 0.06851964706412991,
+    "mi2_excess": 0.016675686100770012,
+    "mi35_excess": 0.007187678335923685,
+    "rep2_lift": 0.18087751687532455,
+    "rep3_lift": 0.06685045996691721,
+    "hap_li": 0.0027318417639429363,
+    "hap_lf": -0.0027966926070039054,
+    "ttr": 0.32973933989045967,
+    "hapax": 0.6608400730498304
+   },
+   "persian_shahnameh": {
+    "h1": 4.175224156778848,
+    "h2": 3.774697516402405,
+    "h3": 3.3195221732809994,
+    "h2_order": 0.9237936708258964,
+    "h3_order": 0.8477706847840605,
+    "wl_mean": 3.492702090442463,
+    "wl_sd": 1.5716606099488841,
+    "rigid_lift": 0.11710450271302225,
+    "pre_lift": 0.08868823881897916,
+    "suf_lift": 0.26289698752519475,
+    "nwce_ratio": 0.9089685192080618,
+    "mi1_excess": 0.17770297891567188,
+    "mi2_excess": 0.038055790929658606,
+    "mi35_excess": 0.012640249460442357,
+    "rep2_lift": 0.18684397776880318,
+    "rep3_lift": 0.08101415208411929,
+    "hap_li": -0.004750324254215307,
+    "hap_lf": 0.00025940337224384286,
+    "ttr": 0.1328248214951395,
+    "hapax": 0.4913644214162349
+   },
+   "turkish_bible": {
+    "h1": 4.357680737076336,
+    "h2": 3.6194188858768346,
+    "h3": 2.907322009362357,
+    "h2_order": 0.8552159906215712,
+    "h3_order": 0.7169488126948895,
+    "wl_mean": 6.091904912109655,
+    "wl_sd": 2.7866758032507186,
+    "rigid_lift": 0.026977476268715495,
+    "pre_lift": 0.1745487196953277,
+    "suf_lift": 0.19877904036494615,
+    "nwce_ratio": 0.803267883847171,
+    "mi1_excess": 0.12172893568984774,
+    "mi2_excess": 0.07566654504598044,
+    "mi35_excess": 0.016652398361594045,
+    "rep2_lift": 0.39179888074770663,
+    "rep3_lift": 0.2645182197200538,
+    "hap_li": -0.004053177691309989,
+    "hap_lf": -0.004101815823605712,
+    "ttr": 0.22472973360479453,
+    "hapax": 0.4938114074263111
+   },
+   "mongolian_wiki": {
+    "h1": 4.467668407412617,
+    "h2": 3.7612808729764904,
+    "h3": 3.0922039056905213,
+    "h2_order": 0.8709297990689588,
+    "h3_order": 0.7529266304354614,
+    "wl_mean": 5.816104149341898,
+    "wl_sd": 2.360601471184597,
+    "rigid_lift": 0.04106206588233752,
+    "pre_lift": 0.18288853047685705,
+    "suf_lift": 0.24859154215229806,
+    "nwce_ratio": 0.8603127810083593,
+    "mi1_excess": 0.09270140318634232,
+    "mi2_excess": 0.01849635158975129,
+    "mi35_excess": 0.005338612959800058,
+    "rep2_lift": 0.2445739341141176,
+    "rep3_lift": 0.09947377076138793,
+    "hap_li": -0.0002026588845654867,
+    "hap_lf": 0.00258592736705577,
+    "ttr": 0.2643592464083962,
+    "hapax": 0.5840112810500054
+   },
+   "coptic_bohairic": {
+    "h1": 4.289849323385333,
+    "h2": 3.589694310633819,
+    "h3": 2.902429006552134,
+    "h2_order": 0.8565268708840461,
+    "h3_order": 0.7224975045386876,
+    "wl_mean": 5.336707481432627,
+    "wl_sd": 2.5978423819628884,
+    "rigid_lift": 0.011493628884302276,
+    "pre_lift": 0.2785074463425318,
+    "suf_lift": 0.22699299167761722,
+    "nwce_ratio": 0.8187583503346559,
+    "mi1_excess": 0.32596909769013865,
+    "mi2_excess": 0.16569011964941638,
+    "mi35_excess": 0.0376551784827135,
+    "rep2_lift": 0.29233639108444387,
+    "rep3_lift": 0.23184557493446317,
+    "hap_li": 0.0034533073929960967,
+    "hap_lf": -0.000494487678339813,
+    "ttr": 0.22610615662546957,
+    "hapax": 0.5809765377298668
+   },
+   "chinese_classical": {
+    "h1": 4.360073983820497,
+    "h2": 2.6727780348809027,
+    "h3": 2.186874401436625,
+    "h2_order": 0.6499020748792118,
+    "h3_order": 0.574682723256166,
+    "wl_mean": 4.010151119777478,
+    "wl_sd": 1.1419283759928425,
+    "rigid_lift": 0.4488122649199834,
+    "pre_lift": 0.3742879845295193,
+    "suf_lift": 0.503583292646735,
+    "nwce_ratio": 0.9146084718267268,
+    "mi1_excess": 0.18361273430498856,
+    "mi2_excess": 0.054132352261860486,
+    "mi35_excess": 0.02273196705008575,
+    "rep2_lift": 0.14157483797765347,
+    "rep3_lift": 0.17663213287288276,
+    "hap_li": -0.0022454604409857326,
+    "hap_lf": 0.0008592736705577178,
+    "ttr": 0.03641785908869326,
+    "hapax": 0.2858267716535433
+   },
+   "sanskrit_vedic": {
+    "h1": 4.403308518040271,
+    "h2": 3.6073322399053325,
+    "h3": 3.1235122483898508,
+    "h2_order": 0.8333772418248168,
+    "h3_order": 0.7619012330948841,
+    "wl_mean": 5.459295156711496,
+    "wl_sd": 2.474441192878637,
+    "rigid_lift": 0.05930206280383654,
+    "pre_lift": 0.14460832722754932,
+    "suf_lift": 0.4092521210962803,
+    "nwce_ratio": 0.8787201751360135,
+    "mi1_excess": 0.12230518567231699,
+    "mi2_excess": 0.06327025137688652,
+    "mi35_excess": 0.04048730789220308,
+    "rep2_lift": 0.18545356641473876,
+    "rep3_lift": 0.13494684504290122,
+    "hap_li": 0.010465304798962377,
+    "hap_lf": -0.0063715953307393,
+    "ttr": 0.3094657758151005,
+    "hapax": 0.6486286137879911
+   },
+   "tibetan_classical": {
+    "h1": 4.437169689244746,
+    "h2": 3.6681173942020333,
+    "h3": 2.837722606703685,
+    "h2_order": 0.858434020538194,
+    "h3_order": 0.7202336165814119,
+    "wl_mean": 3.18039744214722,
+    "wl_sd": 1.780535623215307,
+    "rigid_lift": 0.12698684859642162,
+    "pre_lift": 0.18766417718259076,
+    "suf_lift": 0.23542793372821696,
+    "nwce_ratio": 0.7498754115546968,
+    "mi1_excess": 0.6823163422585412,
+    "mi2_excess": 0.27573519193755414,
+    "mi35_excess": 0.07838816123581328,
+    "rep2_lift": 0.2988615165676264,
+    "rep3_lift": 0.4005513799007516,
+    "hap_li": -0.0014672503242542149,
+    "hap_lf": 0.0005998702983138783,
+    "ttr": 0.06420439881857024,
+    "hapax": 0.37427422956677087
+   },
+   "korean_bible": {
+    "h1": 4.740985733401855,
+    "h2": 3.51934790274772,
+    "h3": 2.7889296286541114,
+    "h2_order": 0.7601441810608239,
+    "h3_order": 0.648240622307209,
+    "wl_mean": 5.947409170418375,
+    "wl_sd": 2.4141946130780867,
+    "rigid_lift": 0.03344653972756495,
+    "pre_lift": 0.2520542300243129,
+    "suf_lift": 0.42917645362014256,
+    "nwce_ratio": 0.8121105271225152,
+    "mi1_excess": 0.13008144343778233,
+    "mi2_excess": 0.0456961724658474,
+    "mi35_excess": 0.026018592220537762,
+    "rep2_lift": 0.36922825438950746,
+    "rep3_lift": 0.22171566209118082,
+    "hap_li": 0.0017509727626459012,
+    "hap_lf": 0.00759565499351491,
+    "ttr": 0.2517420353855418,
+    "hapax": 0.5325207882446747
+   },
+   "kannada_bible": {
+    "h1": 4.423255307619884,
+    "h2": 3.2689230631394643,
+    "h3": 2.561631657954951,
+    "h2_order": 0.7511320330587871,
+    "h3_order": 0.6150822058840193,
+    "wl_mean": 7.7924755541536435,
+    "wl_sd": 3.700603591256593,
+    "rigid_lift": 0.04406890298294108,
+    "pre_lift": 0.16318995789922977,
+    "suf_lift": 0.41574898628329743,
+    "nwce_ratio": 0.838157578654904,
+    "mi1_excess": 0.19161512944735903,
+    "mi2_excess": 0.07728354157037445,
+    "mi35_excess": 0.040285333291848385,
+    "rep2_lift": 0.2611021365795496,
+    "rep3_lift": 0.1423837023709336,
+    "hap_li": -0.0005025940337224386,
+    "hap_lf": 0.0032911802853436995,
+    "ttr": 0.29845439164970033,
+    "hapax": 0.632782475019216
+   },
+   "vietnamese_bible": {
+    "h1": 4.692677563630271,
+    "h2": 3.27094188816905,
+    "h3": 2.4729423528825913,
+    "h2_order": 0.7394362858550233,
+    "h3_order": 0.6225566018214856,
+    "wl_mean": 4.05660539672526,
+    "wl_sd": 1.0926755013697689,
+    "rigid_lift": 0.3214770777959999,
+    "pre_lift": 0.2984465157567687,
+    "suf_lift": 0.30077068958560305,
+    "nwce_ratio": 0.7428686617721798,
+    "mi1_excess": 0.5274761973389108,
+    "mi2_excess": 0.2038707021034113,
+    "mi35_excess": 0.04555804752673518,
+    "rep2_lift": 0.3373132175618762,
+    "rep3_lift": 0.35549687067722996,
+    "hap_li": -0.002059014267185473,
+    "hap_lf": -0.00013780804150453994,
+    "ttr": 0.046798382702950704,
+    "hapax": 0.2493872549019608
+   },
+   "malay_indonesian": {
+    "h1": 3.9652275625106874,
+    "h2": 3.1511773740256004,
+    "h3": 2.650356209460017,
+    "h2_order": 0.8097913850434307,
+    "h3_order": 0.703357073573729,
+    "wl_mean": 5.868264846729562,
+    "wl_sd": 2.618426685796014,
+    "rigid_lift": 0.015259792088142543,
+    "pre_lift": 0.29976604679064184,
+    "suf_lift": 0.3724375124975005,
+    "nwce_ratio": 0.802417597625039,
+    "mi1_excess": 0.34371726210624876,
+    "mi2_excess": 0.09873281619184623,
+    "mi35_excess": 0.030397545423437717,
+    "rep2_lift": 0.3418998442277736,
+    "rep3_lift": 0.35829730017315264,
+    "hap_li": -0.0036721789883268517,
+    "hap_lf": 0.0003485732814526606,
+    "ttr": 0.09425630143664153,
+    "hapax": 0.3772436872528141
+   },
+   "nahuatl_nt": {
+    "h1": 4.006045249184952,
+    "h2": 2.873280014163228,
+    "h3": 2.339668517733781,
+    "h2_order": 0.7346137244785638,
+    "h3_order": 0.6180749634757795,
+    "wl_mean": 6.707252028790181,
+    "wl_sd": 3.9562033827650462,
+    "rigid_lift": 0.02732578274309616,
+    "pre_lift": 0.37215859824555475,
+    "suf_lift": 0.4673592108374717,
+    "nwce_ratio": 0.8289887153177768,
+    "mi1_excess": 0.4941167185878661,
+    "mi2_excess": 0.12822371366660273,
+    "mi35_excess": 0.028574921395264626,
+    "rep2_lift": 0.24844900863478137,
+    "rep3_lift": 0.3022277682656684,
+    "hap_li": -0.002067120622568092,
+    "hap_lf": -0.0041666666666666605,
+    "ttr": 0.133799787801451,
+    "hapax": 0.5338619802828976
+   },
+   "kabyle_nt": {
+    "h1": 4.308150451061884,
+    "h2": 3.666986482091408,
+    "h3": 3.020809831796476,
+    "h2_order": 0.8690074770359706,
+    "h3_order": 0.753582446658427,
+    "wl_mean": 4.81332262782095,
+    "wl_sd": 2.625742533545118,
+    "rigid_lift": 0.014101456614339924,
+    "pre_lift": 0.19024776350182235,
+    "suf_lift": 0.3159052142006896,
+    "nwce_ratio": 0.820832332631056,
+    "mi1_excess": 0.47810130376041227,
+    "mi2_excess": 0.17500375547607963,
+    "mi35_excess": 0.022564524654684347,
+    "rep2_lift": 0.2640570010961749,
+    "rep3_lift": 0.2383760410923126,
+    "hap_li": -7.295719844358276e-05,
+    "hap_lf": 0.0003891050583657634,
+    "ttr": 0.17925042296332405,
+    "hapax": 0.5765477523596224
+   },
+   "latin_bede": {
+    "h1": 3.943635879328811,
+    "h2": 3.4747975722686935,
+    "h3": 3.067256576684053,
+    "h2_order": 0.8897161858422771,
+    "h3_order": 0.7979013015838203,
+    "wl_mean": 6.085366902761448,
+    "wl_sd": 2.877491054901828,
+    "rigid_lift": 0.018408888805095724,
+    "pre_lift": 0.19507701666340785,
+    "suf_lift": 0.3648145734211041,
+    "nwce_ratio": 0.9388430269418373,
+    "mi1_excess": 0.07072119888458564,
+    "mi2_excess": 0.017029677293267355,
+    "mi35_excess": 0.0039639518031426456,
+    "rep2_lift": 0.10396257620338853,
+    "rep3_lift": 0.024228793638817143,
+    "hap_li": -0.0032668612191958444,
+    "hap_lf": 0.0009646562905317661,
+    "ttr": 0.30473432168153014,
+    "hapax": 0.6522066434553496
+   },
+   "latin_caesar": {
+    "h1": 3.9886211566461647,
+    "h2": 3.4441629894954247,
+    "h3": 2.934641488071587,
+    "h2_order": 0.8724570485501768,
+    "h3_order": 0.7566096550578382,
+    "wl_mean": 6.104923579846873,
+    "wl_sd": 2.8929865674163744,
+    "rigid_lift": 0.014319288521458584,
+    "pre_lift": 0.21215096418732782,
+    "suf_lift": 0.4138192837465565,
+    "nwce_ratio": 0.9183398097444144,
+    "mi1_excess": 0.08311428775799054,
+    "mi2_excess": 0.020036117370937787,
+    "mi35_excess": 0.0068049094649689805,
+    "rep2_lift": 0.14394507586684363,
+    "rep3_lift": 0.0350029503661356,
+    "hap_li": 8.106355382627345e-06,
+    "hap_lf": -0.0025291828793774195,
+    "ttr": 0.23814985805637598,
+    "hapax": 0.5838651414810355
+   },
+   "italian_dante": {
+    "h1": 4.012237755393592,
+    "h2": 3.3834750216036458,
+    "h3": 3.0484017407518955,
+    "h2_order": 0.8627153730591577,
+    "h3_order": 0.8002491421078818,
+    "wl_mean": 3.9239526281077053,
+    "wl_sd": 2.2328039378753957,
+    "rigid_lift": 0.03820475156936243,
+    "pre_lift": 0.21596098234710173,
+    "suf_lift": 0.2508927158415699,
+    "nwce_ratio": 0.90864351579654,
+    "mi1_excess": 0.3008100584595489,
+    "mi2_excess": 0.04503274607753707,
+    "mi35_excess": 0.0077903383852351545,
+    "rep2_lift": 0.11591472912940637,
+    "rep3_lift": 0.061995414840825325,
+    "hap_li": -0.0012889105058365774,
+    "hap_lf": -0.0016942282749675722,
+    "ttr": 0.18621856450549135,
+    "hapax": 0.6157991992608561
+   },
+   "italian_prose": {
+    "h1": 3.976908995064443,
+    "h2": 3.3334806457204476,
+    "h3": 2.911490591550959,
+    "h2_order": 0.8559373155842575,
+    "h3_order": 0.7686249713343821,
+    "wl_mean": 4.585151836664468,
+    "wl_sd": 2.66873917290649,
+    "rigid_lift": 0.03472235251443101,
+    "pre_lift": 0.23969460688758934,
+    "suf_lift": 0.2943521767381416,
+    "nwce_ratio": 0.8937447725991408,
+    "mi1_excess": 0.2777734741683153,
+    "mi2_excess": 0.04447039291097822,
+    "mi35_excess": 0.009254694778665315,
+    "rep2_lift": 0.16006365507028986,
+    "rep3_lift": 0.08251642048037765,
+    "hap_li": 0.0028696498054474762,
+    "hap_lf": -0.0015402075226978007,
+    "ttr": 0.15261090241734293,
+    "hapax": 0.5638857572341225
+   },
+   "quechua_huallaga_nt": {
+    "h1": 4.006377416817571,
+    "h2": 3.0143813546232447,
+    "h3": 2.46518759434488,
+    "h2_order": 0.7630173770817886,
+    "h3_order": 0.641344109409372,
+    "wl_mean": 8.141972299486708,
+    "wl_sd": 3.4703875082364313,
+    "rigid_lift": 0.006910298378959845,
+    "pre_lift": 0.3023089233379609,
+    "suf_lift": 0.5050738469844207,
+    "nwce_ratio": 0.820109718581423,
+    "mi1_excess": 0.19735518228391075,
+    "mi2_excess": 0.07430251486433968,
+    "mi35_excess": 0.018642845348831687,
+    "rep2_lift": 0.2703484682397738,
+    "rep3_lift": 0.1640132718109444,
+    "hap_li": 0.010116731517509726,
+    "hap_lf": -0.003899156939040214,
+    "ttr": 0.28173658704441834,
+    "hapax": 0.6060050890585241
+   },
+   "quechua_huallaga_ot": {
+    "h1": 4.002635785304083,
+    "h2": 3.0622665547157304,
+    "h3": 2.518443520477006,
+    "h2_order": 0.7750038314923253,
+    "h3_order": 0.6550942686037844,
+    "wl_mean": 7.895764631663464,
+    "wl_sd": 3.185245537321781,
+    "rigid_lift": 0.007928347551434789,
+    "pre_lift": 0.29282153252067666,
+    "suf_lift": 0.5056242375339808,
+    "nwce_ratio": 0.8560106218070024,
+    "mi1_excess": 0.16286007799042312,
+    "mi2_excess": 0.054094607973425406,
+    "mi35_excess": 0.01671054062905269,
+    "rep2_lift": 0.19820958095347985,
+    "rep3_lift": 0.081543283322209,
+    "hap_li": -0.00429636835278858,
+    "hap_lf": -0.00021887159533074318,
+    "ttr": 0.29228916353626017,
+    "hapax": 0.6479937211812028
+   },
+   "quechua_apurimac_nt": {
+    "h1": 4.001350800044245,
+    "h2": 3.0069374213393534,
+    "h3": 2.4405529759367037,
+    "h2_order": 0.7635356335203902,
+    "h3_order": 0.6377933829977802,
+    "wl_mean": 8.328764373584148,
+    "wl_sd": 3.489585409927133,
+    "rigid_lift": 0.00777417766499211,
+    "pre_lift": 0.2521237263883687,
+    "suf_lift": 0.53106027868207,
+    "nwce_ratio": 0.7815192034139484,
+    "mi1_excess": 0.23460674023196842,
+    "mi2_excess": 0.07044148410213207,
+    "mi35_excess": 0.041885338004709026,
+    "rep2_lift": 0.3360872324467778,
+    "rep3_lift": 0.22188397806088395,
+    "hap_li": 0.003469520103761343,
+    "hap_lf": -0.005350194552529189,
+    "ttr": 0.24703925673156885,
+    "hapax": 0.6011607661056297
+   },
+   "quechua_south_bolivian_nt": {
+    "h1": 4.009185631702785,
+    "h2": 2.903320708175661,
+    "h3": 2.3890747194171826,
+    "h2_order": 0.7345029472760628,
+    "h3_order": 0.6207644464374793,
+    "wl_mean": 8.376738450950592,
+    "wl_sd": 3.746782560448868,
+    "rigid_lift": 0.00678362693306489,
+    "pre_lift": 0.2929741797709183,
+    "suf_lift": 0.5476752086973403,
+    "nwce_ratio": 0.8655104132976682,
+    "mi1_excess": 0.11282427214026261,
+    "mi2_excess": 0.04932298018413839,
+    "mi35_excess": 0.022222156388136186,
+    "rep2_lift": 0.2265745495105675,
+    "rep3_lift": 0.09599620805401589,
+    "hap_li": 0.004620622568093394,
+    "hap_lf": 0.0019374189364461882,
+    "ttr": 0.2842600292489892,
+    "hapax": 0.6313931201452638
+   },
+   "quechua_ancash_huaylas_nt": {
+    "h1": 4.01934574255456,
+    "h2": 3.183371021748215,
+    "h3": 2.5883648554069496,
+    "h2_order": 0.8011777845822919,
+    "h3_order": 0.6685220139311742,
+    "wl_mean": 7.907435551859605,
+    "wl_sd": 3.722252804941335,
+    "rigid_lift": 0.012003997093023244,
+    "pre_lift": 0.2621435333096675,
+    "suf_lift": 0.4840127401096517,
+    "nwce_ratio": 0.8322296485395986,
+    "mi1_excess": 0.17987812642936377,
+    "mi2_excess": 0.049621903275040145,
+    "mi35_excess": 0.024200666627725752,
+    "rep2_lift": 0.2806130887132445,
+    "rep3_lift": 0.18007874091915996,
+    "hap_li": 0.002756160830090783,
+    "hap_lf": -0.005358300907911805,
+    "ttr": 0.2910274424339747,
+    "hapax": 0.614444772884028
+   },
+   "quechua_cajamarca_nt": {
+    "h1": 3.912307422409107,
+    "h2": 2.8885715560597767,
+    "h3": 2.4173053486594887,
+    "h2_order": 0.7488631562938506,
+    "h3_order": 0.6410372379530468,
+    "wl_mean": 7.9653600206463455,
+    "wl_sd": 3.5357190465724435,
+    "rigid_lift": 0.004163514853743666,
+    "pre_lift": 0.2971573994045904,
+    "suf_lift": 0.5164630750024009,
+    "nwce_ratio": 0.8319573469092206,
+    "mi1_excess": 0.23849751381986217,
+    "mi2_excess": 0.07994683644503796,
+    "mi35_excess": 0.023756161699117387,
+    "rep2_lift": 0.2504144310467509,
+    "rep3_lift": 0.14994824767598208,
+    "hap_li": 0.0015645265888456494,
+    "hap_lf": -0.00496919584954604,
+    "ttr": 0.25515441745763195,
+    "hapax": 0.6224994380759721
+   },
+   "quechua_north_bolivian_nt": {
+    "h1": 4.065152652122084,
+    "h2": 3.0405000460277023,
+    "h3": 2.46971013572149,
+    "h2_order": 0.7590207671853691,
+    "h3_order": 0.6350877195876004,
+    "wl_mean": 8.517764459610587,
+    "wl_sd": 3.6229673443950308,
+    "rigid_lift": 0.010865061083436878,
+    "pre_lift": 0.21615714590733517,
+    "suf_lift": 0.5421727906209359,
+    "nwce_ratio": 0.8627448581073746,
+    "mi1_excess": 0.10142083920744784,
+    "mi2_excess": 0.033197245700757466,
+    "mi35_excess": 0.022138358380231104,
+    "rep2_lift": 0.24571049443258522,
+    "rep3_lift": 0.10898749238225136,
+    "hap_li": 0.002115758754863805,
+    "hap_lf": 0.002602140077821007,
+    "ttr": 0.28294095718750895,
+    "hapax": 0.6037296037296037
+   },
+   "quechua_conchucos_nt": {
+    "h1": 4.088796526733448,
+    "h2": 3.159231266229911,
+    "h3": 2.464908856745568,
+    "h2_order": 0.7859901626194313,
+    "h3_order": 0.6346309687413942,
+    "wl_mean": 8.265793020388266,
+    "wl_sd": 3.6839067109064807,
+    "rigid_lift": 0.011475789895870614,
+    "pre_lift": 0.2579457590239733,
+    "suf_lift": 0.44730446438978894,
+    "nwce_ratio": 0.8072862240854428,
+    "mi1_excess": 0.30773842269134094,
+    "mi2_excess": 0.07509638468605502,
+    "mi35_excess": 0.014089347673814602,
+    "rep2_lift": 0.2224446623973538,
+    "rep3_lift": 0.11587974114164659,
+    "hap_li": -0.005998702983138797,
+    "hap_lf": 0.009119649805447464,
+    "ttr": 0.3002609468643363,
+    "hapax": 0.653901251074396
+   },
+   "quechua_huaylla_wanca_nt": {
+    "h1": 4.082691606478104,
+    "h2": 3.11466842972737,
+    "h3": 2.571469414564917,
+    "h2_order": 0.7751443610897027,
+    "h3_order": 0.661460699164691,
+    "wl_mean": 8.345682906546612,
+    "wl_sd": 3.927941082432947,
+    "rigid_lift": 0.013931773094076672,
+    "pre_lift": 0.30023733719247464,
+    "suf_lift": 0.36702170767004344,
+    "nwce_ratio": 0.8651019651640414,
+    "mi1_excess": 0.12326623900542497,
+    "mi2_excess": 0.0324365546241926,
+    "mi35_excess": 0.01290879522426906,
+    "rep2_lift": 0.22693321025404334,
+    "rep3_lift": 0.1305783684958937,
+    "hap_li": 0.0047178988326848255,
+    "hap_lf": -0.012378404669260691,
+    "ttr": 0.3463137670977547,
+    "hapax": 0.661836548811791
+   },
+   "quichua_pastaza_s_nt": {
+    "h1": 3.71852097090391,
+    "h2": 2.6355769777434315,
+    "h3": 2.1864440776297327,
+    "h2_order": 0.7219244709876609,
+    "h3_order": 0.6137535603215989,
+    "wl_mean": 8.119462048002752,
+    "wl_sd": 3.6732074838011233,
+    "rigid_lift": 0.007440407844578112,
+    "pre_lift": 0.33835241986533926,
+    "suf_lift": 0.4960628033223993,
+    "nwce_ratio": 0.7996656557052879,
+    "mi1_excess": 0.3365230536883422,
+    "mi2_excess": 0.08746299431676956,
+    "mi35_excess": 0.02862045598156748,
+    "rep2_lift": 0.28862958903055824,
+    "rep3_lift": 0.2089604070537934,
+    "hap_li": -0.00023508430609598123,
+    "hap_lf": 0.002034695201037615,
+    "ttr": 0.2088721933874344,
+    "hapax": 0.5686436024162548
+   },
+   "quichua_pastaza_n_nt": {
+    "h1": 3.688052125509774,
+    "h2": 2.7931009767335215,
+    "h3": 2.2775136215285885,
+    "h2_order": 0.7698619983214178,
+    "h3_order": 0.6432705773560637,
+    "wl_mean": 7.343331517219625,
+    "wl_sd": 3.228640380896277,
+    "rigid_lift": 0.009462707477253529,
+    "pre_lift": 0.28124904038077686,
+    "suf_lift": 0.3824850299401198,
+    "nwce_ratio": 0.8565296755680685,
+    "mi1_excess": 0.20625957187481248,
+    "mi2_excess": 0.0635078769776614,
+    "mi35_excess": 0.018174372783686287,
+    "rep2_lift": 0.23521702340429623,
+    "rep3_lift": 0.1252677094518123,
+    "hap_li": 0.0061608300907911836,
+    "hap_lf": 0.001694228274967576,
+    "ttr": 0.19760272990565766,
+    "hapax": 0.5752430706718908
+   },
+   "guarani_mbya_nt": {
+    "h1": 4.381794713546402,
+    "h2": 3.1938045322936937,
+    "h3": 2.553873768782183,
+    "h2_order": 0.7686233577075574,
+    "h3_order": 0.6642541879206167,
+    "wl_mean": 4.394890029535744,
+    "wl_sd": 2.1245517973472086,
+    "rigid_lift": 0.07465756407743729,
+    "pre_lift": 0.2718759612881853,
+    "suf_lift": 0.24121648801495468,
+    "nwce_ratio": 0.7905949656258443,
+    "mi1_excess": 0.5022784923634525,
+    "mi2_excess": 0.15053882348763847,
+    "mi35_excess": 0.040105728277889004,
+    "rep2_lift": 0.24154118348429765,
+    "rep3_lift": 0.32665389786896504,
+    "hap_li": 0.0016374837872892348,
+    "hap_lf": -0.0017023346303501924,
+    "ttr": 0.08728815989447423,
+    "hapax": 0.41819973718791065
+   },
+   "guarani_mbya_ot": {
+    "h1": 4.407244968765038,
+    "h2": 3.281014187537375,
+    "h3": 2.6226218875021674,
+    "h2_order": 0.7850787291522942,
+    "h3_order": 0.6810226818386994,
+    "wl_mean": 4.338284632810484,
+    "wl_sd": 2.004885039936931,
+    "rigid_lift": 0.07569193105501704,
+    "pre_lift": 0.2519091667825845,
+    "suf_lift": 0.24134789261371536,
+    "nwce_ratio": 0.8089589284182458,
+    "mi1_excess": 0.4809526027034101,
+    "mi2_excess": 0.13725827947296185,
+    "mi35_excess": 0.031219679576896208,
+    "rep2_lift": 0.20670493663339684,
+    "rep3_lift": 0.23979705350319702,
+    "hap_li": -0.0017833981841763942,
+    "hap_lf": 0.004507133592736708,
+    "ttr": 0.09018438333381126,
+    "hapax": 0.4616852146263911
+   },
+   "guarani_w_bolivian_nt": {
+    "h1": 4.221523397748328,
+    "h2": 3.1145678717163,
+    "h3": 2.40173822804411,
+    "h2_order": 0.7713172047864097,
+    "h3_order": 0.6405387858892149,
+    "wl_mean": 4.7019470650646635,
+    "wl_sd": 2.141216666915907,
+    "rigid_lift": 0.05960536742671929,
+    "pre_lift": 0.3258577279260004,
+    "suf_lift": 0.307131973935877,
+    "nwce_ratio": 0.7804453485792949,
+    "mi1_excess": 0.5570787618527242,
+    "mi2_excess": 0.19802415434826426,
+    "mi35_excess": 0.06268621406811313,
+    "rep2_lift": 0.22696205696263383,
+    "rep3_lift": 0.38505180069067585,
+    "hap_li": -0.002829118028534372,
+    "hap_lf": 0.003996433203631645,
+    "ttr": 0.06956671350328335,
+    "hapax": 0.3965375103050289
+   },
+   "guarani_e_bolivian_nt": {
+    "h1": 4.036558957661255,
+    "h2": 3.020306530171096,
+    "h3": 2.3900231878523757,
+    "h2_order": 0.777134707612182,
+    "h3_order": 0.6515091544725037,
+    "wl_mean": 4.723969833395463,
+    "wl_sd": 2.1461987465339534,
+    "rigid_lift": 0.05150477647396867,
+    "pre_lift": 0.31904562263501896,
+    "suf_lift": 0.3289753181974545,
+    "nwce_ratio": 0.7761306235882364,
+    "mi1_excess": 0.5541888442326388,
+    "mi2_excess": 0.19198306610692634,
+    "mi35_excess": 0.06084639274551499,
+    "rep2_lift": 0.22807938614204126,
+    "rep3_lift": 0.38960890720373004,
+    "hap_li": -0.0023346303501945507,
+    "hap_lf": 0.0022211413748378724,
+    "ttr": 0.06311473059386918,
+    "hapax": 0.36619718309859156
+   },
+   "guajajara_nt": {
+    "h1": 4.068124727285609,
+    "h2": 3.103556515657516,
+    "h3": 2.4636169349774057,
+    "h2_order": 0.7992754986133302,
+    "h3_order": 0.6747611985368556,
+    "wl_mean": 4.148653686232902,
+    "wl_sd": 2.066020822946901,
+    "rigid_lift": 0.0404044035462513,
+    "pre_lift": 0.23806258587259396,
+    "suf_lift": 0.37018760352864133,
+    "nwce_ratio": 0.7476619639745714,
+    "mi1_excess": 0.7767983058868325,
+    "mi2_excess": 0.2698060939906019,
+    "mi35_excess": 0.08280173451737143,
+    "rep2_lift": 0.1989855574145657,
+    "rep3_lift": 0.363594416553005,
+    "hap_li": -0.0008349546044098571,
+    "hap_lf": 0.00312094682230869,
+    "ttr": 0.058325925501104006,
+    "hapax": 0.3977384464110128
+   },
+   "guajajara_ot": {
+    "h1": 4.10063476905235,
+    "h2": 3.220378160708778,
+    "h3": 2.5678047823625296,
+    "h2_order": 0.8187696000196735,
+    "h3_order": 0.6890863132087035,
+    "wl_mean": 4.2753993060533935,
+    "wl_sd": 2.120823947905628,
+    "rigid_lift": 0.027137643728281424,
+    "pre_lift": 0.2536492761200533,
+    "suf_lift": 0.37159253588278496,
+    "nwce_ratio": 0.7731578255865097,
+    "mi1_excess": 0.620332323723447,
+    "mi2_excess": 0.23852851222493954,
+    "mi35_excess": 0.0748796208390962,
+    "rep2_lift": 0.19983461220408083,
+    "rep3_lift": 0.3140302001412306,
+    "hap_li": 0.0008754863813229585,
+    "hap_lf": -0.004515239948119325,
+    "ttr": 0.06497863676769994,
+    "hapax": 0.41041482789055606
+   },
+   "mapudungun_nt": {
+    "h1": 4.235144020004244,
+    "h2": 3.1718602993392846,
+    "h3": 2.5532602740071213,
+    "h2_order": 0.7791319248920023,
+    "h3_order": 0.6579341322918231,
+    "wl_mean": 5.277463940584406,
+    "wl_sd": 3.0973891030829925,
+    "rigid_lift": 0.02604675803460943,
+    "pre_lift": 0.3413825494016143,
+    "suf_lift": 0.39624733277669544,
+    "nwce_ratio": 0.8423033236766742,
+    "mi1_excess": 0.576578811779742,
+    "mi2_excess": 0.1477096273199746,
+    "mi35_excess": 0.03395695732664548,
+    "rep2_lift": 0.174132194849901,
+    "rep3_lift": 0.22171856409065846,
+    "hap_li": 0.007360570687418942,
+    "hap_lf": 0.00631485084306096,
+    "ttr": 0.13942018180254065,
+    "hapax": 0.6456190867955574
+   },
+   "shipibo_conibo_nt": {
+    "h1": 3.8388971398078127,
+    "h2": 3.0197410769541406,
+    "h3": 2.4987703747762176,
+    "h2_order": 0.8038256163210961,
+    "h3_order": 0.6902252712696212,
+    "wl_mean": 5.8717632552404435,
+    "wl_sd": 2.945691851982501,
+    "rigid_lift": 0.05531110100698966,
+    "pre_lift": 0.3016408452153159,
+    "suf_lift": 0.3635876386231302,
+    "nwce_ratio": 0.8304711917860556,
+    "mi1_excess": 0.3397693329764248,
+    "mi2_excess": 0.1380059997573878,
+    "mi35_excess": 0.04395288757480977,
+    "rep2_lift": 0.22723129290947902,
+    "rep3_lift": 0.18802538282209774,
+    "hap_li": 0.00605544747081712,
+    "hap_lf": 0.00010538261997406059,
+    "ttr": 0.17927909844292145,
+    "hapax": 0.6018873960332694
+   },
+   "shuar_nt": {
+    "h1": 3.979597955907595,
+    "h2": 3.2672523740424264,
+    "h3": 2.724914259128112,
+    "h2_order": 0.8361752539642933,
+    "h3_order": 0.7194505471460464,
+    "wl_mean": 6.96828491956528,
+    "wl_sd": 3.3402647840387503,
+    "rigid_lift": 0.0035528073810729977,
+    "pre_lift": 0.15955294602389783,
+    "suf_lift": 0.26080449114132676,
+    "nwce_ratio": 0.8704587071356129,
+    "mi1_excess": 0.17013526617405,
+    "mi2_excess": 0.051616542256028096,
+    "mi35_excess": 0.013458673256094992,
+    "rep2_lift": 0.2093501798111502,
+    "rep3_lift": 0.10740783733325594,
+    "hap_li": 0.002253566796368365,
+    "hap_lf": 0.010749027237354093,
+    "ttr": 0.25767785966220286,
+    "hapax": 0.6404406855107946
+   },
+   "aguaruna_nt": {
+    "h1": 3.855198438501807,
+    "h2": 3.171689188364592,
+    "h3": 2.719761636684858,
+    "h2_order": 0.8366954222333542,
+    "h3_order": 0.7399322905458109,
+    "wl_mean": 6.789378602357124,
+    "wl_sd": 2.736006860863552,
+    "rigid_lift": 0.009476604750914053,
+    "pre_lift": 0.19700673460171597,
+    "suf_lift": 0.25207437513498654,
+    "nwce_ratio": 0.8185226361048109,
+    "mi1_excess": 0.17649063782429592,
+    "mi2_excess": 0.06839513036715114,
+    "mi35_excess": 0.0205886659946256,
+    "rep2_lift": 0.305822227350526,
+    "rep3_lift": 0.1799587916074175,
+    "hap_li": -0.009565499351491563,
+    "hap_lf": 0.005309662775616096,
+    "ttr": 0.24712528317036103,
+    "hapax": 0.5925968902297517
+   },
+   "aguaruna_ot": {
+    "h1": 3.8573571133605604,
+    "h2": 3.202623398123979,
+    "h3": 2.7204993102683614,
+    "h2_order": 0.8470586476439138,
+    "h3_order": 0.74432004192818,
+    "wl_mean": 6.439881857024059,
+    "wl_sd": 2.49070311224076,
+    "rigid_lift": 0.004977172611886904,
+    "pre_lift": 0.16423347071457597,
+    "suf_lift": 0.21996865385731693,
+    "nwce_ratio": 0.8200046728662732,
+    "mi1_excess": 0.2294776703660128,
+    "mi2_excess": 0.085800019072533,
+    "mi35_excess": 0.03083228416538544,
+    "rep2_lift": 0.25729052481778497,
+    "rep3_lift": 0.12946400069647987,
+    "hap_li": -0.0040531776913099865,
+    "hap_lf": 0.0005025940337224292,
+    "ttr": 0.2249878129211711,
+    "hapax": 0.6356105021667091
+   },
+   "achuar_nt": {
+    "h1": 3.7475136723580125,
+    "h2": 3.0547015412465814,
+    "h3": 2.567561325299314,
+    "h2_order": 0.8327920415450659,
+    "h3_order": 0.7227570509248035,
+    "wl_mean": 6.874085969087833,
+    "wl_sd": 3.0722855927198816,
+    "rigid_lift": 0.007398267385991142,
+    "pre_lift": 0.25699415558242644,
+    "suf_lift": 0.22909411527609838,
+    "nwce_ratio": 0.7962751046568488,
+    "mi1_excess": 0.2521131619137691,
+    "mi2_excess": 0.10264208627973789,
+    "mi35_excess": 0.03709903039921391,
+    "rep2_lift": 0.3207427065905113,
+    "rep3_lift": 0.22873366416127378,
+    "hap_li": -0.005528534370946824,
+    "hap_lf": 0.009508754863813222,
+    "ttr": 0.2004129269062025,
+    "hapax": 0.566175418514809
+   },
+   "achuar_ot": {
+    "h1": 3.7566608021325276,
+    "h2": 3.109383305253738,
+    "h3": 2.6406879466772444,
+    "h2_order": 0.8436438484586138,
+    "h3_order": 0.738564330186553,
+    "wl_mean": 6.6026725546984775,
+    "wl_sd": 2.9455074007549955,
+    "rigid_lift": 0.005471565089112951,
+    "pre_lift": 0.2020083589527197,
+    "suf_lift": 0.2432194024152551,
+    "nwce_ratio": 0.8484668977009605,
+    "mi1_excess": 0.20230933673757773,
+    "mi2_excess": 0.08049910040243535,
+    "mi35_excess": 0.02232167321658325,
+    "rep2_lift": 0.23627569760956943,
+    "rep3_lift": 0.12251274461437264,
+    "hap_li": 0.0036559662775616057,
+    "hap_lf": -0.0008511673151750877,
+    "ttr": 0.2189946376853153,
+    "hapax": 0.6257692811313343
+   },
+   "ashaninka_nt": {
+    "h1": 3.647365440287528,
+    "h2": 2.621816288713953,
+    "h3": 2.2914629386863936,
+    "h2_order": 0.7242053833225638,
+    "h3_order": 0.6402900357191053,
+    "wl_mean": 9.789636681673501,
+    "wl_sd": 5.0131898825345775,
+    "rigid_lift": 0.0026801568186213265,
+    "pre_lift": 0.2461226868716305,
+    "suf_lift": 0.5118558453543154,
+    "nwce_ratio": 0.8924870150754904,
+    "mi1_excess": 0.2616014712040385,
+    "mi2_excess": 0.05811254113251459,
+    "mi35_excess": 0.02814962215340437,
+    "rep2_lift": 0.1465297409565568,
+    "rep3_lift": 0.07911721175890188,
+    "hap_li": -0.002245460440985729,
+    "hap_lf": -0.011413748378728916,
+    "ttr": 0.26407249161242224,
+    "hapax": 0.6809642740797046
+   },
+   "yine_nt": {
+    "h1": 4.014859167413139,
+    "h2": 2.9177795420393853,
+    "h3": 2.5464694968938826,
+    "h2_order": 0.7372326468250705,
+    "h3_order": 0.6570810995058054,
+    "wl_mean": 7.492702090442463,
+    "wl_sd": 4.5382566062818315,
+    "rigid_lift": 0.02590403746374126,
+    "pre_lift": 0.39542090762119453,
+    "suf_lift": 0.5269383154587062,
+    "nwce_ratio": 0.807688698681239,
+    "mi1_excess": 0.49757509883750384,
+    "mi2_excess": 0.09287341707382032,
+    "mi35_excess": 0.03395941520872861,
+    "rep2_lift": 0.1854881824650474,
+    "rep3_lift": 0.17025450535418904,
+    "hap_li": 0.002075226977950707,
+    "hap_lf": 0.0024562256809338386,
+    "ttr": 0.2558999799271643,
+    "hapax": 0.6717839533841327
+   },
+   "yanesha_nt": {
+    "h1": 4.182330496372581,
+    "h2": 3.1843041461112307,
+    "h3": 2.5636689788134666,
+    "h2_order": 0.7798629881656131,
+    "h3_order": 0.6535320833411359,
+    "wl_mean": 6.983425572792705,
+    "wl_sd": 3.524095281752844,
+    "rigid_lift": 0.01004258314945472,
+    "pre_lift": 0.32938191745052076,
+    "suf_lift": 0.40337081985697754,
+    "nwce_ratio": 0.8321983911025396,
+    "mi1_excess": 0.3112627686569833,
+    "mi2_excess": 0.08311324050890209,
+    "mi35_excess": 0.028897017267388986,
+    "rep2_lift": 0.23607088597857648,
+    "rep3_lift": 0.20716020004449734,
+    "hap_li": 0.0021725032425421544,
+    "hap_lf": -0.0006322957198443549,
+    "ttr": 0.2235253634617039,
+    "hapax": 0.6545221295702374
+   },
+   "ticuna_nt": {
+    "h1": 4.325204022351446,
+    "h2": 2.9259456422534775,
+    "h3": 2.3168307614385157,
+    "h2_order": 0.702581579913891,
+    "h3_order": 0.5936283712745645,
+    "wl_mean": 5.096349611447251,
+    "wl_sd": 3.2652908647879135,
+    "rigid_lift": 0.07548021515443792,
+    "pre_lift": 0.4594576067863416,
+    "suf_lift": 0.5876654813418448,
+    "nwce_ratio": 0.8488553228296816,
+    "mi1_excess": 0.6962404585254598,
+    "mi2_excess": 0.26638405027598167,
+    "mi35_excess": 0.06854768333935238,
+    "rep2_lift": 0.2181965037789188,
+    "rep3_lift": 0.2858430792149124,
+    "hap_li": 0.00014591439688715598,
+    "hap_lf": 0.00380998702983139,
+    "ttr": 0.13319760272990566,
+    "hapax": 0.6107642626480086
+   },
+   "chiquitano_nt": {
+    "h1": 3.8899652969137026,
+    "h2": 3.057327835537084,
+    "h3": 2.499658014072631,
+    "h2_order": 0.8051643169440379,
+    "h3_order": 0.6792123697798624,
+    "wl_mean": 6.572448599202822,
+    "wl_sd": 3.0046142007587027,
+    "rigid_lift": 0.005490569083698049,
+    "pre_lift": 0.27898151809158833,
+    "suf_lift": 0.4418970568853473,
+    "nwce_ratio": 0.7946556406380351,
+    "mi1_excess": 0.39240392898791826,
+    "mi2_excess": 0.1159289021376276,
+    "mi35_excess": 0.030735536154225113,
+    "rep2_lift": 0.28458335737225704,
+    "rep3_lift": 0.23528928098126276,
+    "hap_li": 0.007311932555123217,
+    "hap_lf": 0.003688391699092089,
+    "ttr": 0.12181343732973934,
+    "hapax": 0.4889359698681733
+   },
+   "ese_ejja_nt": {
+    "h1": 3.7196481935780383,
+    "h2": 2.7332712144315607,
+    "h3": 2.235990911375193,
+    "h2_order": 0.7514211424307714,
+    "h3_order": 0.6354419871685917,
+    "wl_mean": 5.709918848392739,
+    "wl_sd": 2.8606433626384686,
+    "rigid_lift": 0.023731631125887498,
+    "pre_lift": 0.24929635847375073,
+    "suf_lift": 0.40289228792306575,
+    "nwce_ratio": 0.753319358855155,
+    "mi1_excess": 0.47648123686678806,
+    "mi2_excess": 0.18775865698299873,
+    "mi35_excess": 0.040568644741208436,
+    "rep2_lift": 0.2598203811611762,
+    "rep3_lift": 0.2822465345289571,
+    "hap_li": 0.0013456549935149126,
+    "hap_lf": -0.0018968871595330724,
+    "ttr": 0.0761333983310871,
+    "hapax": 0.4519774011299435
+   },
+   "bora_nt": {
+    "h1": 4.622108714859639,
+    "h2": 3.459314937039773,
+    "h3": 2.651168904130011,
+    "h2_order": 0.7628398938683968,
+    "h3_order": 0.6077845169392718,
+    "wl_mean": 7.704011699595676,
+    "wl_sd": 3.4860463841108533,
+    "rigid_lift": 0.007590166742379778,
+    "pre_lift": 0.295828629152059,
+    "suf_lift": 0.3306514548299562,
+    "nwce_ratio": 0.8236167951363961,
+    "mi1_excess": 0.1859729984419991,
+    "mi2_excess": 0.05799739160125003,
+    "mi35_excess": 0.046992447668938675,
+    "rep2_lift": 0.30131444835477605,
+    "rep3_lift": 0.19976493804231113,
+    "hap_li": 0.002780479896238657,
+    "hap_lf": -0.006955252918287946,
+    "ttr": 0.2327301924124681,
+    "hapax": 0.5909314933464761
+   },
+   "candoshi_nt": {
+    "h1": 3.911552820556741,
+    "h2": 2.8543448487735397,
+    "h3": 2.4511365395739837,
+    "h2_order": 0.742342693305082,
+    "h3_order": 0.6552398401343037,
+    "wl_mean": 8.00671006222579,
+    "wl_sd": 3.340013698289033,
+    "rigid_lift": 0.0048915704666565585,
+    "pre_lift": 0.27450116435245575,
+    "suf_lift": 0.3186663574610353,
+    "nwce_ratio": 0.8627725011411095,
+    "mi1_excess": 0.19065847536587952,
+    "mi2_excess": 0.043279331548624414,
+    "mi35_excess": 0.018473418468870604,
+    "rep2_lift": 0.23433719879228446,
+    "rep3_lift": 0.11896069725374116,
+    "hap_li": -0.003372243839169911,
+    "hap_lf": -0.0032263294422827525,
+    "ttr": 0.22685171909500187,
+    "hapax": 0.571861964353432
+   },
+   "tuyuca_nt": {
+    "h1": 4.721363385661185,
+    "h2": 3.4701940709884234,
+    "h3": 2.5647799730989544,
+    "h2_order": 0.7656586563523707,
+    "h3_order": 0.6080874818881975,
+    "wl_mean": 6.482464944226193,
+    "wl_sd": 2.695659915364302,
+    "rigid_lift": 0.02843078631214191,
+    "pre_lift": 0.299547944680688,
+    "suf_lift": 0.32938934222120064,
+    "nwce_ratio": 0.8019899391304882,
+    "mi1_excess": 0.21460783698057795,
+    "mi2_excess": 0.05442426556235613,
+    "mi35_excess": 0.03796597428327397,
+    "rep2_lift": 0.3470220581165023,
+    "rep3_lift": 0.25618561188658984,
+    "hap_li": 0.003404669260700389,
+    "hap_lf": -0.00721465629053178,
+    "ttr": 0.19115074699624351,
+    "hapax": 0.5288028802880288
+   },
+   "secoya_nt": {
+    "h1": 4.560516445819767,
+    "h2": 3.0879884718065824,
+    "h3": 2.3882130716849526,
+    "h2_order": 0.7005475777175934,
+    "h3_order": 0.5808663740208964,
+    "wl_mean": 5.457746680813236,
+    "wl_sd": 2.4054034850535313,
+    "rigid_lift": 0.062483669758233606,
+    "pre_lift": 0.3136281242555131,
+    "suf_lift": 0.4682897776120485,
+    "nwce_ratio": 0.8303070531126822,
+    "mi1_excess": 0.2207156467508757,
+    "mi2_excess": 0.08217700431227287,
+    "mi35_excess": 0.025522696628898583,
+    "rep2_lift": 0.2648224004307775,
+    "rep3_lift": 0.13657003008406127,
+    "hap_li": 0.005325875486381327,
+    "hap_lf": 0.0011105706874189386,
+    "ttr": 0.1474206406102142,
+    "hapax": 0.4927056992802957
+   },
+   "paumari_nt": {
+    "h1": 3.6412994168144692,
+    "h2": 2.7835902674026958,
+    "h3": 2.3305058521257207,
+    "h2_order": 0.7881750975311564,
+    "h3_order": 0.681687889374636,
+    "wl_mean": 6.864106902187939,
+    "wl_sd": 3.415202486481689,
+    "rigid_lift": 0.0011023602297524082,
+    "pre_lift": 0.18523601760621028,
+    "suf_lift": 0.5120469627360897,
+    "nwce_ratio": 0.7695747279319083,
+    "mi1_excess": 0.44433110170789325,
+    "mi2_excess": 0.20365053476661626,
+    "mi35_excess": 0.0649349835944615,
+    "rep2_lift": 0.2762706975134137,
+    "rep3_lift": 0.2538301556439053,
+    "hap_li": 0.008430609597924774,
+    "hap_lf": -0.0017833981841763893,
+    "ttr": 0.15613798640782267,
+    "hapax": 0.5669421487603306
+   },
+   "yagua_nt": {
+    "h1": 4.150431792433148,
+    "h2": 3.0248658981259133,
+    "h3": 2.4393808590158326,
+    "h2_order": 0.7414706651162771,
+    "h3_order": 0.6172289967824827,
+    "wl_mean": 7.544260602758581,
+    "wl_sd": 3.413627505238363,
+    "rigid_lift": 0.01441982669135633,
+    "pre_lift": 0.3904749215372772,
+    "suf_lift": 0.5177700795483706,
+    "nwce_ratio": 0.8443977430863536,
+    "mi1_excess": 0.20195852475417742,
+    "mi2_excess": 0.09879276131702248,
+    "mi35_excess": 0.045037955632666084,
+    "rep2_lift": 0.260702128887094,
+    "rep3_lift": 0.1999651760062683,
+    "hap_li": 0.0016212710765239936,
+    "hap_lf": 0.002715629053177689,
+    "ttr": 0.2257333753907034,
+    "hapax": 0.5853658536585366
+   },
+   "tsafiki_nt": {
+    "h1": 3.9602884432732584,
+    "h2": 2.9035564213325173,
+    "h3": 2.309554938389172,
+    "h2_order": 0.7468655671507028,
+    "h3_order": 0.6129894969914518,
+    "wl_mean": 6.421787629398102,
+    "wl_sd": 2.898738972569833,
+    "rigid_lift": 0.04546519851994135,
+    "pre_lift": 0.32531327568260066,
+    "suf_lift": 0.46335475218192007,
+    "nwce_ratio": 0.7945283441647235,
+    "mi1_excess": 0.23545178943033065,
+    "mi2_excess": 0.07978953159502875,
+    "mi35_excess": 0.03504961789329837,
+    "rep2_lift": 0.3215177214946441,
+    "rep3_lift": 0.22351780376679534,
+    "hap_li": -0.0019130998702983088,
+    "hap_lf": 0.0035181582360570675,
+    "ttr": 0.15909156080635448,
+    "hapax": 0.5212689257390051
+   },
+   "cubeo_nt": {
+    "h1": 4.362595479583952,
+    "h2": 3.1261591551861745,
+    "h3": 2.45511018648011,
+    "h2_order": 0.7376345292824777,
+    "h3_order": 0.6107777904880253,
+    "wl_mean": 6.222349668798211,
+    "wl_sd": 3.257446380205415,
+    "rigid_lift": 0.009443896321841061,
+    "pre_lift": 0.19652487029520493,
+    "suf_lift": 0.4019133454781766,
+    "nwce_ratio": 0.797317629313652,
+    "mi1_excess": 0.30393549786995316,
+    "mi2_excess": 0.10944652130479185,
+    "mi35_excess": 0.04200676733944201,
+    "rep2_lift": 0.3105232792938326,
+    "rep3_lift": 0.2778219526587152,
+    "hap_li": -8.106355382619297e-05,
+    "hap_lf": -0.0026994163424124452,
+    "ttr": 0.15496229174432943,
+    "hapax": 0.5186898593634345
+   },
+   "palikur_nt": {
+    "h1": 3.916559218942238,
+    "h2": 3.3164215355099067,
+    "h3": 2.6750196388354963,
+    "h2_order": 0.8630596138117301,
+    "h3_order": 0.7199388083875397,
+    "wl_mean": 5.670404037507527,
+    "wl_sd": 2.79633791764114,
+    "rigid_lift": 0.01198737212761447,
+    "pre_lift": 0.28984829102987053,
+    "suf_lift": 0.2804843017123364,
+    "nwce_ratio": 0.7439004362877449,
+    "mi1_excess": 0.5853283874459079,
+    "mi2_excess": 0.1967833897336257,
+    "mi35_excess": 0.06738191541589929,
+    "rep2_lift": 0.28268620550395196,
+    "rep3_lift": 0.3204929529779351,
+    "hap_li": -0.0054798962386510995,
+    "hap_lf": -0.0030317769130998712,
+    "ttr": 0.1174834399105325,
+    "hapax": 0.5137905784720527
+   },
+   "nahuatl_highland_puebla_nt": {
+    "h1": 4.061485238230691,
+    "h2": 2.9893071749149023,
+    "h3": 2.405885732680289,
+    "h2_order": 0.7547960359609962,
+    "h3_order": 0.6313413918382744,
+    "wl_mean": 6.22335331058412,
+    "wl_sd": 4.041554650985069,
+    "rigid_lift": 0.03535157119971499,
+    "pre_lift": 0.42506848840031897,
+    "suf_lift": 0.39216169042087134,
+    "nwce_ratio": 0.8441720956101282,
+    "mi1_excess": 0.5896261275509127,
+    "mi2_excess": 0.17983962703314674,
+    "mi35_excess": 0.036411949946784504,
+    "rep2_lift": 0.18071212907940531,
+    "rep3_lift": 0.21876529595558003,
+    "hap_li": -0.0008106355382619921,
+    "hap_lf": -0.007352464332036322,
+    "ttr": 0.14475382100765635,
+    "hapax": 0.6463946117274167
+   },
+   "nahuatl_guerrero_nt": {
+    "h1": 4.017894763834267,
+    "h2": 2.9016147333615745,
+    "h3": 2.3584982933331453,
+    "h2_order": 0.7399356693747805,
+    "h3_order": 0.6224936176892245,
+    "wl_mean": 6.668855561609268,
+    "wl_sd": 3.918842118045391,
+    "rigid_lift": 0.02932828489268502,
+    "pre_lift": 0.3615928607509682,
+    "suf_lift": 0.4540573609474098,
+    "nwce_ratio": 0.8397264013547932,
+    "mi1_excess": 0.4864460081672235,
+    "mi2_excess": 0.12081057209480003,
+    "mi35_excess": 0.03215980142711273,
+    "rep2_lift": 0.21686474739898848,
+    "rep3_lift": 0.2538485349739304,
+    "hap_li": -0.005042153047989617,
+    "hap_lf": 0.002407587548638131,
+    "ttr": 0.14105468413959224,
+    "hapax": 0.5515348648099208
+   },
+   "nahuatl_huasteca_central_nt": {
+    "h1": 3.965859020800842,
+    "h2": 2.818962270434419,
+    "h3": 2.353201766306964,
+    "h2_order": 0.7288891174035041,
+    "h3_order": 0.6304576705682678,
+    "wl_mean": 6.639749949817911,
+    "wl_sd": 3.6355300167312476,
+    "rigid_lift": 0.0008660910022527668,
+    "pre_lift": 0.42497116143524993,
+    "suf_lift": 0.3724718191569021,
+    "nwce_ratio": 0.8698281741704816,
+    "mi1_excess": 0.4043162800023068,
+    "mi2_excess": 0.08475601803205575,
+    "mi35_excess": 0.03302764545731386,
+    "rep2_lift": 0.20884536241081564,
+    "rep3_lift": 0.21063776275186938,
+    "hap_li": 0.0025697146562905374,
+    "hap_lf": -0.009443904020752276,
+    "ttr": 0.13554899205689216,
+    "hapax": 0.5428390099428814
+   },
+   "nahuatl_huasteca_central_ot": {
+    "h1": 3.981312205655321,
+    "h2": 2.8968138486906323,
+    "h3": 2.4185195058246887,
+    "h2_order": 0.7459790766556925,
+    "h3_order": 0.6467582461572459,
+    "wl_mean": 6.246551773578413,
+    "wl_sd": 3.2302557882481633,
+    "rigid_lift": 0.0017521385181207272,
+    "pre_lift": 0.40943243462067846,
+    "suf_lift": 0.38295380940814505,
+    "nwce_ratio": 0.8731153188708051,
+    "mi1_excess": 0.4040881801054037,
+    "mi2_excess": 0.09823155936971778,
+    "mi35_excess": 0.02037665554954824,
+    "rep2_lift": 0.1905113559876151,
+    "rep3_lift": 0.17837623455894447,
+    "hap_li": 0.004199092088197151,
+    "hap_lf": -0.0005998702983138742,
+    "ttr": 0.1329968743727239,
+    "hapax": 0.567485985338508
+   },
+   "nahuatl_huasteca_oriental_nt": {
+    "h1": 4.000989136322989,
+    "h2": 2.822431081919703,
+    "h3": 2.3344034833224088,
+    "h2_order": 0.7237961890549646,
+    "h3_order": 0.6211648054213327,
+    "wl_mean": 6.76024431508617,
+    "wl_sd": 3.736927348279746,
+    "rigid_lift": 0.0009295782222805693,
+    "pre_lift": 0.4723347037185868,
+    "suf_lift": 0.3849412176851823,
+    "nwce_ratio": 0.8752702501054185,
+    "mi1_excess": 0.3980398384989671,
+    "mi2_excess": 0.08340496840518359,
+    "mi35_excess": 0.03176385199391698,
+    "rep2_lift": 0.20102309659801149,
+    "rep3_lift": 0.2018301943372317,
+    "hap_li": -0.0025535019455252945,
+    "hap_lf": -0.0011267833981841724,
+    "ttr": 0.13884667221059271,
+    "hapax": 0.5563816604708798
+   },
+   "nahuatl_zacatlan_nt": {
+    "h1": 3.865571880527156,
+    "h2": 2.9830658013951385,
+    "h3": 2.5022945510731303,
+    "h2_order": 0.7887044029352058,
+    "h3_order": 0.6809058922722335,
+    "wl_mean": 6.87147650044447,
+    "wl_sd": 4.237656325067376,
+    "rigid_lift": 0.014612974307791404,
+    "pre_lift": 0.3074340301755708,
+    "suf_lift": 0.3728995333458891,
+    "nwce_ratio": 0.8549587495749231,
+    "mi1_excess": 0.33053605405861114,
+    "mi2_excess": 0.07402655057488203,
+    "mi35_excess": 0.022128407183345484,
+    "rep2_lift": 0.2624540856554935,
+    "rep3_lift": 0.27409191599678845,
+    "hap_li": -0.0008916990920881958,
+    "hap_lf": -4.053177691310341e-05,
+    "ttr": 0.15378659708083617,
+    "hapax": 0.53608055192989
+   },
+   "nahuatl_se_puebla_nt": {
+    "h1": 3.9990465407206006,
+    "h2": 3.1255037986082357,
+    "h3": 2.57293129732145,
+    "h2_order": 0.8003197460351144,
+    "h3_order": 0.6833501926181739,
+    "wl_mean": 6.276488974278095,
+    "wl_sd": 3.8940315336286195,
+    "rigid_lift": 0.02341976099018339,
+    "pre_lift": 0.31860704607046075,
+    "suf_lift": 0.33456151761517616,
+    "nwce_ratio": 0.8556988975613194,
+    "mi1_excess": 0.36791396854939007,
+    "mi2_excess": 0.10087210454791098,
+    "mi35_excess": 0.02501431906092356,
+    "rep2_lift": 0.21758206888594017,
+    "rep3_lift": 0.2001305899764938,
+    "hap_li": -0.0036802853437094673,
+    "hap_lf": 0.00554474708171206,
+    "ttr": 0.15998050067387376,
+    "hapax": 0.57806058433411
+   },
+   "kaqchikel_nt": {
+    "h1": 4.494057706728125,
+    "h2": 3.3185983059245654,
+    "h3": 2.552448057739475,
+    "h2_order": 0.7752803224852358,
+    "h3_order": 0.649898763472911,
+    "wl_mean": 4.264015140653227,
+    "wl_sd": 2.384270931272986,
+    "rigid_lift": 0.11682746649442932,
+    "pre_lift": 0.33651106639839035,
+    "suf_lift": 0.2526559356136821,
+    "nwce_ratio": 0.8337518368566569,
+    "mi1_excess": 0.5621441874718558,
+    "mi2_excess": 0.20561330133195407,
+    "mi35_excess": 0.03760024807014011,
+    "rep2_lift": 0.20125963960845406,
+    "rep3_lift": 0.28733760894589705,
+    "hap_li": 0.0011916342412451333,
+    "hap_lf": -0.0012808041504539566,
+    "ttr": 0.0921343159464342,
+    "hapax": 0.5185185185185185
+   },
+   "kiche_nt": {
+    "h1": 4.450171277953826,
+    "h2": 3.3798065295842363,
+    "h3": 2.6310349541306604,
+    "h2_order": 0.8016399700729288,
+    "h3_order": 0.6798500171472265,
+    "wl_mean": 4.125914030912167,
+    "wl_sd": 2.22708019637373,
+    "rigid_lift": 0.09316875516913048,
+    "pre_lift": 0.3511516491615994,
+    "suf_lift": 0.3597355104817791,
+    "nwce_ratio": 0.8225305620600203,
+    "mi1_excess": 0.5883225713004249,
+    "mi2_excess": 0.2728953498411655,
+    "mi35_excess": 0.04476967857264286,
+    "rep2_lift": 0.20882805438566127,
+    "rep3_lift": 0.27370788473258073,
+    "hap_li": -0.0019374189364461758,
+    "hap_lf": 0.0007376783398184191,
+    "ttr": 0.09184756115046024,
+    "hapax": 0.47299406806119265
+   },
+   "mam_nt": {
+    "h1": 4.467538978514073,
+    "h2": 3.5056230179192287,
+    "h3": 2.6585784653444837,
+    "h2_order": 0.8214136668592043,
+    "h3_order": 0.6781479589417264,
+    "wl_mean": 4.36079488429444,
+    "wl_sd": 2.0972436297114756,
+    "rigid_lift": 0.09466627198175681,
+    "pre_lift": 0.303366844342487,
+    "suf_lift": 0.3045149899916785,
+    "nwce_ratio": 0.7789922111314443,
+    "mi1_excess": 0.4639145068277688,
+    "mi2_excess": 0.1721975231660603,
+    "mi35_excess": 0.0339352197896253,
+    "rep2_lift": 0.27601203869305185,
+    "rep3_lift": 0.2634290025827795,
+    "hap_li": -0.004823281452658882,
+    "hap_lf": -0.003972114137483783,
+    "ttr": 0.11625039428784446,
+    "hapax": 0.5281203749383325
+   },
+   "qeqchi_nt": {
+    "h1": 4.541336306032555,
+    "h2": 3.465189742555946,
+    "h3": 2.5555640849768633,
+    "h2_order": 0.8018449754322275,
+    "h3_order": 0.6446269343439996,
+    "wl_mean": 4.40142803888395,
+    "wl_sd": 2.425853452381907,
+    "rigid_lift": 0.06762482568065997,
+    "pre_lift": 0.32596950591007057,
+    "suf_lift": 0.3553043385138482,
+    "nwce_ratio": 0.805214341542766,
+    "mi1_excess": 0.5199729550860253,
+    "mi2_excess": 0.15050168843825099,
+    "mi35_excess": 0.042107336982589026,
+    "rep2_lift": 0.2438037269947499,
+    "rep3_lift": 0.3080665912146803,
+    "hap_li": -0.004263942931258106,
+    "hap_lf": 0.0005674448767833992,
+    "ttr": 0.09508789034496602,
+    "hapax": 0.4822074788902292
+   },
+   "chol_nt": {
+    "h1": 4.57766658916629,
+    "h2": 3.2953950316632845,
+    "h3": 2.4193474096318885,
+    "h2_order": 0.7633814851136685,
+    "h3_order": 0.617653098247338,
+    "wl_mean": 4.075072405585983,
+    "wl_sd": 2.3611710277329765,
+    "rigid_lift": 0.0937828897910088,
+    "pre_lift": 0.3251985169615228,
+    "suf_lift": 0.4032580136626379,
+    "nwce_ratio": 0.782464525922946,
+    "mi1_excess": 0.7711572281970553,
+    "mi2_excess": 0.25598920160825767,
+    "mi35_excess": 0.05284381062531298,
+    "rep2_lift": 0.22422065808957858,
+    "rep3_lift": 0.34905056250423205,
+    "hap_li": -0.0032020103761348884,
+    "hap_lf": 0.00336413748378729,
+    "ttr": 0.06664181458434892,
+    "hapax": 0.4341652323580034
+   },
+   "tzotzil_nt": {
+    "h1": 4.335656623118464,
+    "h2": 3.302975023390953,
+    "h3": 2.501261797825812,
+    "h2_order": 0.7996298084498523,
+    "h3_order": 0.6493241541012332,
+    "wl_mean": 4.607031227597282,
+    "wl_sd": 2.7112269303737064,
+    "rigid_lift": 0.048184978877715,
+    "pre_lift": 0.27751225999501294,
+    "suf_lift": 0.44661291663203395,
+    "nwce_ratio": 0.8336566924258141,
+    "mi1_excess": 0.596700294393023,
+    "mi2_excess": 0.19823610367948716,
+    "mi35_excess": 0.04166067455024807,
+    "rep2_lift": 0.2348689397873036,
+    "rep3_lift": 0.3004575485843079,
+    "hap_li": -0.0008916990920881993,
+    "hap_lf": -0.007709143968871594,
+    "ttr": 0.10624265190835316,
+    "hapax": 0.47584345479082324
+   },
+   "mopan_maya_nt": {
+    "h1": 4.4070705607627065,
+    "h2": 3.3077436612237605,
+    "h3": 2.5051154316943487,
+    "h2_order": 0.7897003095051147,
+    "h3_order": 0.6567621669907013,
+    "wl_mean": 3.5953029564419463,
+    "wl_sd": 2.306009888395029,
+    "rigid_lift": 0.09854254931529083,
+    "pre_lift": 0.2640332705586943,
+    "suf_lift": 0.34661644695543004,
+    "nwce_ratio": 0.7795812925851617,
+    "mi1_excess": 0.9829608028649898,
+    "mi2_excess": 0.4140652506832215,
+    "mi35_excess": 0.1330877115186617,
+    "rep2_lift": 0.2225937037250716,
+    "rep3_lift": 0.37430182729233774,
+    "hap_li": 0.0020103761348897516,
+    "hap_lf": 0.0012645914396887143,
+    "ttr": 0.06890717747254323,
+    "hapax": 0.437786100707449
+   },
+   "ixil_nt": {
+    "h1": 4.380336016460758,
+    "h2": 3.4076906774030586,
+    "h3": 2.592021658306722,
+    "h2_order": 0.818526011612396,
+    "h3_order": 0.6808895807849904,
+    "wl_mean": 3.705646201932727,
+    "wl_sd": 1.8990786014253422,
+    "rigid_lift": 0.09845505581692143,
+    "pre_lift": 0.2755859298065939,
+    "suf_lift": 0.29543073226454486,
+    "nwce_ratio": 0.737193367710659,
+    "mi1_excess": 0.9200070957150202,
+    "mi2_excess": 0.42837989087174805,
+    "mi35_excess": 0.139891691643369,
+    "rep2_lift": 0.2552501009634801,
+    "rep3_lift": 0.4010572951430202,
+    "hap_li": -0.004393644617380023,
+    "hap_lf": -0.0010295071335927372,
+    "ttr": 0.07693631175981418,
+    "hapax": 0.47782333209094296
+   },
+   "achi_nt": {
+    "h1": 4.525623931206839,
+    "h2": 3.453887379805355,
+    "h3": 2.7414872582967336,
+    "h2_order": 0.8010021667795164,
+    "h3_order": 0.6896200157690222,
+    "wl_mean": 4.122673701717662,
+    "wl_sd": 2.2482191176419106,
+    "rigid_lift": 0.0896824016015626,
+    "pre_lift": 0.3467954773150136,
+    "suf_lift": 0.25709746672391587,
+    "nwce_ratio": 0.7966835360148721,
+    "mi1_excess": 0.43544751253050434,
+    "mi2_excess": 0.17484583508481344,
+    "mi35_excess": 0.03739543154077343,
+    "rep2_lift": 0.262332929479413,
+    "rep3_lift": 0.3151764899348985,
+    "hap_li": -0.001013294422827494,
+    "hap_lf": 0.00089980544747082,
+    "ttr": 0.09161815731368107,
+    "hapax": 0.4538341158059468
+   },
+   "nahuatl_axolotl": {
+    "h1": 3.997417801954688,
+    "h2": 3.2048133990962615,
+    "h3": 2.784490386865786,
+    "h2_order": 0.8178383613503213,
+    "h3_order": 0.7312399594952228,
+    "wl_mean": 6.314340607346658,
+    "wl_sd": 4.059320544267643,
+    "rigid_lift": 0.03404462451305035,
+    "pre_lift": 0.2016985607708664,
+    "suf_lift": 0.4058552413259098,
+    "nwce_ratio": 0.9227301275580386,
+    "mi1_excess": 0.2290307833323489,
+    "mi2_excess": 0.10954562554504914,
+    "mi35_excess": 0.048858230848778016,
+    "rep2_lift": 0.14767783995846068,
+    "rep3_lift": 0.09261634599572438,
+    "hap_li": 0.01701523994811933,
+    "hap_lf": -0.015393968871595344,
+    "ttr": 0.29205975969948095,
+    "hapax": 0.7344133529700541
+   },
+   "quechua_wikipedia": {
+    "h1": 4.159484290998773,
+    "h2": 3.428642653691286,
+    "h3": 2.9852342547649497,
+    "h2_order": 0.8425992468391271,
+    "h3_order": 0.763290468913722,
+    "wl_mean": 6.913170647779084,
+    "wl_sd": 2.930498416821623,
+    "rigid_lift": 0.0004017514870202632,
+    "pre_lift": 0.19495064426944533,
+    "suf_lift": 0.25418051521593754,
+    "nwce_ratio": 0.7861930182445641,
+    "mi1_excess": 0.14848455762057555,
+    "mi2_excess": 0.12141542229942417,
+    "mi35_excess": 0.07780481037432546,
+    "rep2_lift": 0.22342545048943246,
+    "rep3_lift": 0.13997214080501466,
+    "hap_li": -0.008649481193255515,
+    "hap_lf": 0.0008835927367056037,
+    "ttr": 0.3659277951423738,
+    "hapax": 0.7080166131180942
+   },
+   "aymara_wikipedia": {
+    "h1": 4.286623839457258,
+    "h2": 3.5347744507509145,
+    "h3": 3.019105114688342,
+    "h2_order": 0.8493314295258703,
+    "h3_order": 0.7647752030869442,
+    "wl_mean": 6.458635620680756,
+    "wl_sd": 2.939143117550436,
+    "rigid_lift": 0.01239992649172883,
+    "pre_lift": 0.19755412428018218,
+    "suf_lift": 0.1684785007724874,
+    "nwce_ratio": 0.6528975851793288,
+    "mi1_excess": 0.7544578020177692,
+    "mi2_excess": 0.5312073049506705,
+    "mi35_excess": 0.41459357150465986,
+    "rep2_lift": 0.21360410777130331,
+    "rep3_lift": 0.21914932721978778,
+    "hap_li": 0.0029263942931257855,
+    "hap_lf": 0.007344357976653716,
+    "ttr": 0.3493246924554813,
+    "hapax": 0.7205713347561977
+   },
+   "guarani_wikipedia": {
+    "h1": 4.597052194865759,
+    "h2": 3.5904098607586814,
+    "h3": 3.005699175288184,
+    "h2_order": 0.7988694782134254,
+    "h3_order": 0.7102208990722778,
+    "wl_mean": 6.168296389757119,
+    "wl_sd": 3.055932339571901,
+    "rigid_lift": 0.0024451311454047886,
+    "pre_lift": 0.16601716315699366,
+    "suf_lift": 0.255212078411231,
+    "nwce_ratio": 0.9033578307345664,
+    "mi1_excess": 0.083724670342332,
+    "mi2_excess": 0.02002766798395588,
+    "mi35_excess": 0.007576058457793126,
+    "rep2_lift": 0.1737937268024385,
+    "rep3_lift": 0.08230650918482835,
+    "hap_li": -0.0019455252918288036,
+    "hap_lf": 0.012775616083009079,
+    "ttr": 0.28767241132107935,
+    "hapax": 0.6623803827751196
+   },
+   "nahuatl_wikipedia": {
+    "h1": 4.166259342666795,
+    "h2": 3.3112000202414524,
+    "h3": 2.7033077187438748,
+    "h2_order": 0.8134938155958967,
+    "h3_order": 0.6895681973535629,
+    "wl_mean": 6.838614400825854,
+    "wl_sd": 4.387451056783124,
+    "rigid_lift": 0.017325479600712734,
+    "pre_lift": 0.25739686555625835,
+    "suf_lift": 0.42304917187902635,
+    "nwce_ratio": 0.8435546527853329,
+    "mi1_excess": 0.4571262303775106,
+    "mi2_excess": 0.37656510297102125,
+    "mi35_excess": 0.2964914979830984,
+    "rep2_lift": 0.13214196426854363,
+    "rep3_lift": 0.12127649283689797,
+    "hap_li": 0.007060635538261993,
+    "hap_lf": 0.005042153047989624,
+    "ttr": 0.2904252573624294,
+    "hapax": 0.7131714060031595
+   }
+  },
+  "contributions_top": {
+   "chinese_classical": {
+    "F1 glyph entropy level (raw)": 0.03706617388812344,
+    "F2 glyph ordering constraint (vs glyph shuffle)": 0.07537431672388106,
+    "F3 word length": 0.007752496056384495,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.18997478438989246,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": 0.054838566624711906,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": 0.01151997153937762,
+    "F7 repeated n-grams (lift over within-page shuffle)": 0.13170757928181967,
+    "F8 hapax by line position (vs within-page shuffle)": 0.0,
+    "F9 vocabulary at equal size (raw)": 0.49176611149580923
+   },
+   "nahuatl_huasteca_central_ot": {
+    "F1 glyph entropy level (raw)": 0.013009165921475547,
+    "F2 glyph ordering constraint (vs glyph shuffle)": 0.02698333574869104,
+    "F3 word length": 0.155892073747931,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.3594442137653968,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": 0.1500499933490945,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": 0.057395899283786814,
+    "F7 repeated n-grams (lift over within-page shuffle)": 0.18859432643591797,
+    "F8 hapax by line position (vs within-page shuffle)": 0.0,
+    "F9 vocabulary at equal size (raw)": 0.04863099174770636
+   },
+   "greek_herodotus": {
+    "F1 glyph entropy level (raw)": 0.17900052871420755,
+    "F2 glyph ordering constraint (vs glyph shuffle)": 0.29482511965907504,
+    "F3 word length": 0.07843692509163662,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.34942912362536793,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": 0.04960860450657043,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": 0.010655298975547263,
+    "F7 repeated n-grams (lift over within-page shuffle)": 0.030049810189825592,
+    "F8 hapax by line position (vs within-page shuffle)": 0.0,
+    "F9 vocabulary at equal size (raw)": 0.007994589237769658
+   },
+   "quechua_huallaga_ot": {
+    "F1 glyph entropy level (raw)": 0.03376786721882284,
+    "F2 glyph ordering constraint (vs glyph shuffle)": 0.0553854902402139,
+    "F3 word length": 0.24110557442775454,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.2904185159375324,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": 0.20225217629401002,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": 0.0077162081916553665,
+    "F7 repeated n-grams (lift over within-page shuffle)": 0.1434513857709476,
+    "F8 hapax by line position (vs within-page shuffle)": 0.0,
+    "F9 vocabulary at equal size (raw)": 0.02590278191906347
+   },
+   "nahuatl_axolotl": {
+    "F1 glyph entropy level (raw)": 0.0765562984148766,
+    "F2 glyph ordering constraint (vs glyph shuffle)": 0.13859498672902584,
+    "F3 word length": 0.27930796732990193,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.33742453305903103,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": 0.03436945336013354,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": 0.035001661463696154,
+    "F7 repeated n-grams (lift over within-page shuffle)": 0.07269388392999938,
+    "F8 hapax by line position (vs within-page shuffle)": 0.0,
+    "F9 vocabulary at equal size (raw)": 0.026051215713335393
+   },
+   "latin_caesar": {
+    "F1 glyph entropy level (raw)": 0.14742484348547524,
+    "F2 glyph ordering constraint (vs glyph shuffle)": 0.27917597928387256,
+    "F3 word length": 0.1003914205825187,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.35347814492173996,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": 0.04027876883019867,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": 0.00036165691308294977,
+    "F7 repeated n-grams (lift over within-page shuffle)": 0.0539682832224761,
+    "F8 hapax by line position (vs within-page shuffle)": 0.0,
+    "F9 vocabulary at equal size (raw)": 0.024920902760635893
+   },
+   "quechua_south_bolivian_nt": {
+    "F1 glyph entropy level (raw)": 0.01225543257150954,
+    "F2 glyph ordering constraint (vs glyph shuffle)": 0.026688092359460222,
+    "F3 word length": 0.33496017885017865,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.25653300583354766,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": 0.15668294718488543,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": 0.00473734100271495,
+    "F7 repeated n-grams (lift over within-page shuffle)": 0.18482516799326415,
+    "F8 hapax by line position (vs within-page shuffle)": 0.0,
+    "F9 vocabulary at equal size (raw)": 0.0233178342044395
+   },
+   "italian_prose": {
+    "F1 glyph entropy level (raw)": 0.11493959222790696,
+    "F2 glyph ordering constraint (vs glyph shuffle)": 0.2420332857365673,
+    "F3 word length": 0.046501799706500584,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.3780151359459312,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": 0.08349315437307106,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": 0.017156931776928487,
+    "F7 repeated n-grams (lift over within-page shuffle)": 0.0796415931012518,
+    "F8 hapax by line position (vs within-page shuffle)": 0.0,
+    "F9 vocabulary at equal size (raw)": 0.038218507131842744
+   },
+   "secoya_nt": {
+    "F1 glyph entropy level (raw)": 0.08359391606528066,
+    "F2 glyph ordering constraint (vs glyph shuffle)": 0.04336160541938266,
+    "F3 word length": 0.03967304008955185,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.18393284989289302,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": 0.2725579306430788,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": 0.018052329254516632,
+    "F7 repeated n-grams (lift over within-page shuffle)": 0.2748972756877921,
+    "F8 hapax by line position (vs within-page shuffle)": 0.0,
+    "F9 vocabulary at equal size (raw)": 0.08393105294750432
+   },
+   "gothic": {
+    "F1 glyph entropy level (raw)": 0.1258391162063392,
+    "F2 glyph ordering constraint (vs glyph shuffle)": 0.26636276383682533,
+    "F3 word length": 0.055427948040061646,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.3762516145376428,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": 0.0540697498340766,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": 0.009842893321870409,
+    "F7 repeated n-grams (lift over within-page shuffle)": 0.09682312051942389,
+    "F8 hapax by line position (vs within-page shuffle)": 0.0,
+    "F9 vocabulary at equal size (raw)": 0.015382793703760219
+   },
+   "italian_dante": {
+    "F1 glyph entropy level (raw)": 0.1488830029682285,
+    "F2 glyph ordering constraint (vs glyph shuffle)": 0.2925617110987059,
+    "F3 word length": 0.017852429719426823,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.4234353670138433,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": 0.05374882687561043,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": 0.02028175968799896,
+    "F7 repeated n-grams (lift over within-page shuffle)": 0.032137953059064674,
+    "F8 hapax by line position (vs within-page shuffle)": 0.0,
+    "F9 vocabulary at equal size (raw)": 0.011098949577121663
+   },
+   "nahuatl_huasteca_oriental_nt": {
+    "F1 glyph entropy level (raw)": 0.0069713961225714785,
+    "F2 glyph ordering constraint (vs glyph shuffle)": 0.020177447753118943,
+    "F3 word length": 0.22689864114799224,
+    "F4 positional rigidity and affix concentration (vs glyph shuffle)": 0.3286907018499914,
+    "F5 next-word conditional entropy (ratio to within-page shuffle)": 0.12571073762801296,
+    "F6 top-50 word MI decay (excess over within-page shuffle)": 0.04760937994387469,
+    "F7 repeated n-grams (lift over within-page shuffle)": 0.1981406409481108,
+    "F8 hapax by line position (vs within-page shuffle)": 0.0,
+    "F9 vocabulary at equal size (raw)": 0.045801054606327406
+   }
+  }
+ },
+ "transform_selection": [
+  "nahuatl_huasteca_central_ot",
+  "quechua_huallaga_ot",
+  "nahuatl_axolotl",
+  "quechua_south_bolivian_nt",
+  "secoya_nt",
+  "nahuatl_huasteca_oriental_nt",
+  "quichua_pastaza_n_nt",
+  "mapudungun_nt",
+  "nahuatl_huasteca_central_nt",
+  "shipibo_conibo_nt",
+  "candoshi_nt",
+  "yagua_nt",
+  "ticuna_nt",
+  "guarani_wikipedia",
+  "yanesha_nt",
+  "kaqchikel_nt",
+  "shuar_nt",
+  "tsafiki_nt",
+  "chiquitano_nt",
+  "bora_nt",
+  "paumari_nt",
+  "ese_ejja_nt",
+  "aymara_wikipedia"
+ ],
+ "bible_effect": {
+  "groups": {
+   "old_bible": [
+    "german_luther",
+    "czech_kralice",
+    "hungarian_bible",
+    "basque_1571",
+    "romani_nt",
+    "hindi_bible",
+    "syriac_peshitta",
+    "turkish_bible",
+    "coptic_bohairic",
+    "korean_bible",
+    "kannada_bible",
+    "vietnamese_bible",
+    "malay_indonesian",
+    "nahuatl_nt",
+    "kabyle_nt"
+   ],
+   "old_nonbible": [
+    "old_french",
+    "old_norse",
+    "gothic",
+    "ocs",
+    "old_east_slavic",
+    "armenian_classical",
+    "greek_nt",
+    "greek_herodotus",
+    "hebrew_biblical",
+    "arabic_quran",
+    "geez",
+    "persian_shahnameh",
+    "mongolian_wiki",
+    "chinese_classical",
+    "sanskrit_vedic",
+    "tibetan_classical",
+    "latin_bede",
+    "latin_caesar",
+    "italian_dante",
+    "italian_prose"
+   ],
+   "americas_bible": [
+    "quechua_huallaga_nt",
+    "quechua_huallaga_ot",
+    "quechua_apurimac_nt",
+    "quechua_south_bolivian_nt",
+    "quechua_ancash_huaylas_nt",
+    "quechua_cajamarca_nt",
+    "quechua_north_bolivian_nt",
+    "quechua_conchucos_nt",
+    "quechua_huaylla_wanca_nt",
+    "quichua_pastaza_s_nt",
+    "quichua_pastaza_n_nt",
+    "guarani_mbya_nt",
+    "guarani_mbya_ot",
+    "guarani_w_bolivian_nt",
+    "guarani_e_bolivian_nt",
+    "guajajara_nt",
+    "guajajara_ot",
+    "mapudungun_nt",
+    "shipibo_conibo_nt",
+    "shuar_nt",
+    "aguaruna_nt",
+    "aguaruna_ot",
+    "achuar_nt",
+    "achuar_ot",
+    "ashaninka_nt",
+    "yine_nt",
+    "yanesha_nt",
+    "ticuna_nt",
+    "chiquitano_nt",
+    "ese_ejja_nt",
+    "bora_nt",
+    "candoshi_nt",
+    "tuyuca_nt",
+    "secoya_nt",
+    "paumari_nt",
+    "yagua_nt",
+    "tsafiki_nt",
+    "cubeo_nt",
+    "palikur_nt",
+    "nahuatl_highland_puebla_nt",
+    "nahuatl_guerrero_nt",
+    "nahuatl_huasteca_central_nt",
+    "nahuatl_huasteca_central_ot",
+    "nahuatl_huasteca_oriental_nt",
+    "nahuatl_zacatlan_nt",
+    "nahuatl_se_puebla_nt",
+    "kaqchikel_nt",
+    "kiche_nt",
+    "mam_nt",
+    "qeqchi_nt",
+    "chol_nt",
+    "tzotzil_nt",
+    "mopan_maya_nt",
+    "ixil_nt",
+    "achi_nt"
+   ],
+   "americas_nonbible": [
+    "nahuatl_axolotl",
+    "quechua_wikipedia",
+    "aymara_wikipedia",
+    "guarani_wikipedia",
+    "nahuatl_wikipedia"
+   ]
+  },
+  "pairwise": {
+   "AMB|AMB": {
+    "mean": 1.0819554719252207,
+    "median": 1.0572454578441792,
+    "n": 2958
+   },
+   "OWB|OWB": {
+    "mean": 1.1255813923989013,
+    "median": 1.0598220567809045,
+    "n": 210
+   },
+   "AMB|OWB": {
+    "mean": 1.2578549856925263,
+    "median": 1.2193398260389077,
+    "n": 825
+   },
+   "AMB|OWN": {
+    "mean": 1.5637590052488628,
+    "median": 1.5286980127016583,
+    "n": 1100
+   },
+   "OWB|OWN": {
+    "mean": 1.4498726775123654,
+    "median": 1.4022013152342208,
+    "n": 300
+   },
+   "OWN|OWN": {
+    "mean": 1.2375211256819114,
+    "median": 1.0663566606390151,
+    "n": 374
+   },
+   "AMB|AMN": {
+    "mean": 1.6723502585753636,
+    "median": 1.5893498583796064,
+    "n": 275
+   },
+   "AMN|OWB": {
+    "mean": 1.746200256851267,
+    "median": 1.6563095064235918,
+    "n": 75
+   },
+   "AMN|OWN": {
+    "mean": 1.6513805800334358,
+    "median": 1.426901963860633,
+    "n": 100
+   }
+  },
+  "americas_nearest_bible_vs_nonbible": {
+   "quechua_huallaga_nt": {
+    "nearest_old_bible": [
+     0.5965856318477235,
+     "kannada_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.6203314819613132,
+     "arabic_quran"
+    ]
+   },
+   "quechua_huallaga_ot": {
+    "nearest_old_bible": [
+     0.6736035965434618,
+     "kannada_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.8408573676676435,
+     "arabic_quran"
+    ]
+   },
+   "quechua_apurimac_nt": {
+    "nearest_old_bible": [
+     0.760407103698386,
+     "kannada_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.6920643405386293,
+     "arabic_quran"
+    ]
+   },
+   "quechua_south_bolivian_nt": {
+    "nearest_old_bible": [
+     0.6776962259584336,
+     "kannada_bible"
+    ],
+    "nearest_old_nonbible": [
+     1.000216320732858,
+     "arabic_quran"
+    ]
+   },
+   "quechua_ancash_huaylas_nt": {
+    "nearest_old_bible": [
+     0.5610364854332436,
+     "kannada_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.6473360140439246,
+     "arabic_quran"
+    ]
+   },
+   "quechua_cajamarca_nt": {
+    "nearest_old_bible": [
+     0.654987860904297,
+     "kannada_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.7567286398423759,
+     "arabic_quran"
+    ]
+   },
+   "quechua_north_bolivian_nt": {
+    "nearest_old_bible": [
+     0.5301057651995794,
+     "kannada_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.9629709746153114,
+     "arabic_quran"
+    ]
+   },
+   "quechua_conchucos_nt": {
+    "nearest_old_bible": [
+     0.5293397385145303,
+     "kannada_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.7524481009187948,
+     "arabic_quran"
+    ]
+   },
+   "quechua_huaylla_wanca_nt": {
+    "nearest_old_bible": [
+     0.6172926439344032,
+     "kannada_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.8673499181944258,
+     "arabic_quran"
+    ]
+   },
+   "quichua_pastaza_s_nt": {
+    "nearest_old_bible": [
+     0.6141230158140202,
+     "nahuatl_nt"
+    ],
+    "nearest_old_nonbible": [
+     0.9362584641382959,
+     "arabic_quran"
+    ]
+   },
+   "quichua_pastaza_n_nt": {
+    "nearest_old_bible": [
+     0.8062266715504711,
+     "nahuatl_nt"
+    ],
+    "nearest_old_nonbible": [
+     0.9264956289203615,
+     "arabic_quran"
+    ]
+   },
+   "guarani_mbya_nt": {
+    "nearest_old_bible": [
+     0.48929766716549083,
+     "hindi_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.9037120992364217,
+     "tibetan_classical"
+    ]
+   },
+   "guarani_mbya_ot": {
+    "nearest_old_bible": [
+     0.6299399917607033,
+     "hindi_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.8629929743782853,
+     "greek_nt"
+    ]
+   },
+   "guarani_w_bolivian_nt": {
+    "nearest_old_bible": [
+     0.6645177856198976,
+     "hindi_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.9952147401478221,
+     "tibetan_classical"
+    ]
+   },
+   "guarani_e_bolivian_nt": {
+    "nearest_old_bible": [
+     0.7200219908917952,
+     "romani_nt"
+    ],
+    "nearest_old_nonbible": [
+     1.0302449305875356,
+     "tibetan_classical"
+    ]
+   },
+   "guajajara_nt": {
+    "nearest_old_bible": [
+     0.7795585655019526,
+     "hindi_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.8862876381422664,
+     "tibetan_classical"
+    ]
+   },
+   "guajajara_ot": {
+    "nearest_old_bible": [
+     0.6692332131325565,
+     "german_luther"
+    ],
+    "nearest_old_nonbible": [
+     0.8634738342385698,
+     "tibetan_classical"
+    ]
+   },
+   "mapudungun_nt": {
+    "nearest_old_bible": [
+     0.7463363854248201,
+     "nahuatl_nt"
+    ],
+    "nearest_old_nonbible": [
+     0.9154195369671714,
+     "hebrew_biblical"
+    ]
+   },
+   "shipibo_conibo_nt": {
+    "nearest_old_bible": [
+     0.7026018950604294,
+     "basque_1571"
+    ],
+    "nearest_old_nonbible": [
+     0.7276568627811939,
+     "greek_nt"
+    ]
+   },
+   "shuar_nt": {
+    "nearest_old_bible": [
+     0.7903107081645038,
+     "basque_1571"
+    ],
+    "nearest_old_nonbible": [
+     0.6415029088529202,
+     "gothic"
+    ]
+   },
+   "aguaruna_nt": {
+    "nearest_old_bible": [
+     0.5107373858572809,
+     "basque_1571"
+    ],
+    "nearest_old_nonbible": [
+     0.7274258752029616,
+     "greek_nt"
+    ]
+   },
+   "aguaruna_ot": {
+    "nearest_old_bible": [
+     0.642144506514307,
+     "basque_1571"
+    ],
+    "nearest_old_nonbible": [
+     0.7792590412376074,
+     "mongolian_wiki"
+    ]
+   },
+   "achuar_nt": {
+    "nearest_old_bible": [
+     0.6413770631264221,
+     "basque_1571"
+    ],
+    "nearest_old_nonbible": [
+     0.7633645736515203,
+     "arabic_quran"
+    ]
+   },
+   "achuar_ot": {
+    "nearest_old_bible": [
+     0.646772955404868,
+     "basque_1571"
+    ],
+    "nearest_old_nonbible": [
+     0.6828101556046475,
+     "gothic"
+    ]
+   },
+   "ashaninka_nt": {
+    "nearest_old_bible": [
+     1.1697678284795157,
+     "kannada_bible"
+    ],
+    "nearest_old_nonbible": [
+     1.550230343273217,
+     "latin_caesar"
+    ]
+   },
+   "yine_nt": {
+    "nearest_old_bible": [
+     0.7600686411484927,
+     "nahuatl_nt"
+    ],
+    "nearest_old_nonbible": [
+     1.005343781778723,
+     "arabic_quran"
+    ]
+   },
+   "yanesha_nt": {
+    "nearest_old_bible": [
+     0.6356879239766596,
+     "kannada_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.610687389283708,
+     "arabic_quran"
+    ]
+   },
+   "ticuna_nt": {
+    "nearest_old_bible": [
+     0.7622583527760961,
+     "nahuatl_nt"
+    ],
+    "nearest_old_nonbible": [
+     1.3727011517172083,
+     "arabic_quran"
+    ]
+   },
+   "chiquitano_nt": {
+    "nearest_old_bible": [
+     0.5716249512699224,
+     "malay_indonesian"
+    ],
+    "nearest_old_nonbible": [
+     0.7164998062804684,
+     "greek_nt"
+    ]
+   },
+   "ese_ejja_nt": {
+    "nearest_old_bible": [
+     0.8354222567712739,
+     "nahuatl_nt"
+    ],
+    "nearest_old_nonbible": [
+     1.1773416285541891,
+     "greek_nt"
+    ]
+   },
+   "bora_nt": {
+    "nearest_old_bible": [
+     0.5642841609717058,
+     "kannada_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.7197060492634462,
+     "arabic_quran"
+    ]
+   },
+   "candoshi_nt": {
+    "nearest_old_bible": [
+     0.7221839336931559,
+     "kannada_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.8999508285154261,
+     "arabic_quran"
+    ]
+   },
+   "tuyuca_nt": {
+    "nearest_old_bible": [
+     0.4367219735438457,
+     "korean_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.7938573519582977,
+     "arabic_quran"
+    ]
+   },
+   "secoya_nt": {
+    "nearest_old_bible": [
+     0.8593865362361681,
+     "korean_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.9704636863466787,
+     "hebrew_biblical"
+    ]
+   },
+   "paumari_nt": {
+    "nearest_old_bible": [
+     0.8542751422899567,
+     "nahuatl_nt"
+    ],
+    "nearest_old_nonbible": [
+     1.0357014114861198,
+     "greek_nt"
+    ]
+   },
+   "yagua_nt": {
+    "nearest_old_bible": [
+     0.6033679235301421,
+     "nahuatl_nt"
+    ],
+    "nearest_old_nonbible": [
+     0.7239909382181067,
+     "arabic_quran"
+    ]
+   },
+   "tsafiki_nt": {
+    "nearest_old_bible": [
+     0.646231589129499,
+     "nahuatl_nt"
+    ],
+    "nearest_old_nonbible": [
+     0.7747863924186725,
+     "arabic_quran"
+    ]
+   },
+   "cubeo_nt": {
+    "nearest_old_bible": [
+     0.7378862229333616,
+     "nahuatl_nt"
+    ],
+    "nearest_old_nonbible": [
+     0.9378969157200103,
+     "arabic_quran"
+    ]
+   },
+   "palikur_nt": {
+    "nearest_old_bible": [
+     0.6926510016594656,
+     "romani_nt"
+    ],
+    "nearest_old_nonbible": [
+     0.8199615344360227,
+     "greek_nt"
+    ]
+   },
+   "nahuatl_highland_puebla_nt": {
+    "nearest_old_bible": [
+     0.5510023127951785,
+     "nahuatl_nt"
+    ],
+    "nearest_old_nonbible": [
+     1.1040672552722595,
+     "arabic_quran"
+    ]
+   },
+   "nahuatl_guerrero_nt": {
+    "nearest_old_bible": [
+     0.20561971549481783,
+     "nahuatl_nt"
+    ],
+    "nearest_old_nonbible": [
+     1.031477183796032,
+     "arabic_quran"
+    ]
+   },
+   "nahuatl_huasteca_central_nt": {
+    "nearest_old_bible": [
+     0.5014415093881871,
+     "nahuatl_nt"
+    ],
+    "nearest_old_nonbible": [
+     1.0787702546261984,
+     "arabic_quran"
+    ]
+   },
+   "nahuatl_huasteca_central_ot": {
+    "nearest_old_bible": [
+     0.6261766726630094,
+     "nahuatl_nt"
+    ],
+    "nearest_old_nonbible": [
+     0.995991239040016,
+     "hebrew_biblical"
+    ]
+   },
+   "nahuatl_huasteca_oriental_nt": {
+    "nearest_old_bible": [
+     0.5741213249476472,
+     "nahuatl_nt"
+    ],
+    "nearest_old_nonbible": [
+     1.1295851938247659,
+     "arabic_quran"
+    ]
+   },
+   "nahuatl_zacatlan_nt": {
+    "nearest_old_bible": [
+     0.5664659717794271,
+     "nahuatl_nt"
+    ],
+    "nearest_old_nonbible": [
+     0.9275674091847426,
+     "greek_nt"
+    ]
+   },
+   "nahuatl_se_puebla_nt": {
+    "nearest_old_bible": [
+     0.688996961014093,
+     "nahuatl_nt"
+    ],
+    "nearest_old_nonbible": [
+     0.8443485284268067,
+     "greek_nt"
+    ]
+   },
+   "kaqchikel_nt": {
+    "nearest_old_bible": [
+     0.765690412310183,
+     "hindi_bible"
+    ],
+    "nearest_old_nonbible": [
+     1.000670595833552,
+     "greek_nt"
+    ]
+   },
+   "kiche_nt": {
+    "nearest_old_bible": [
+     0.6941404201981706,
+     "german_luther"
+    ],
+    "nearest_old_nonbible": [
+     0.8741516168310746,
+     "greek_nt"
+    ]
+   },
+   "mam_nt": {
+    "nearest_old_bible": [
+     0.571692830071771,
+     "hindi_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.7700259312476704,
+     "greek_nt"
+    ]
+   },
+   "qeqchi_nt": {
+    "nearest_old_bible": [
+     0.6184442858783712,
+     "hindi_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.8473672307038247,
+     "greek_nt"
+    ]
+   },
+   "chol_nt": {
+    "nearest_old_bible": [
+     0.6899757225562517,
+     "hindi_bible"
+    ],
+    "nearest_old_nonbible": [
+     1.0247059493560737,
+     "tibetan_classical"
+    ]
+   },
+   "tzotzil_nt": {
+    "nearest_old_bible": [
+     0.589167453702135,
+     "german_luther"
+    ],
+    "nearest_old_nonbible": [
+     0.7564669782078463,
+     "greek_nt"
+    ]
+   },
+   "mopan_maya_nt": {
+    "nearest_old_bible": [
+     0.8306584282764198,
+     "hindi_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.9012899982238473,
+     "tibetan_classical"
+    ]
+   },
+   "ixil_nt": {
+    "nearest_old_bible": [
+     0.8657015938935149,
+     "hindi_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.7358287252463541,
+     "tibetan_classical"
+    ]
+   },
+   "achi_nt": {
+    "nearest_old_bible": [
+     0.5479517893247082,
+     "hindi_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.8382163793639844,
+     "greek_nt"
+    ]
+   },
+   "nahuatl_axolotl": {
+    "nearest_old_bible": [
+     1.0703794755716787,
+     "kannada_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.676842555390923,
+     "greek_herodotus"
+    ]
+   },
+   "quechua_wikipedia": {
+    "nearest_old_bible": [
+     0.8420580333077873,
+     "coptic_bohairic"
+    ],
+    "nearest_old_nonbible": [
+     0.8849246407183461,
+     "sanskrit_vedic"
+    ]
+   },
+   "aymara_wikipedia": {
+    "nearest_old_bible": [
+     2.1643389579071264,
+     "coptic_bohairic"
+    ],
+    "nearest_old_nonbible": [
+     2.2243925487702176,
+     "tibetan_classical"
+    ]
+   },
+   "guarani_wikipedia": {
+    "nearest_old_bible": [
+     0.8054966363345589,
+     "hungarian_bible"
+    ],
+    "nearest_old_nonbible": [
+     0.605884912678302,
+     "sanskrit_vedic"
+    ]
+   },
+   "nahuatl_wikipedia": {
+    "nearest_old_bible": [
+     1.4735515430139445,
+     "kannada_bible"
+    ],
+    "nearest_old_nonbible": [
+     1.5927739918876165,
+     "sanskrit_vedic"
+    ]
+   }
+  },
+  "americas_closer_to_old_bible_count": 54,
+  "voynich_D_mean": {
+   "old_bible": 2.3667310521245963,
+   "old_nonbible": 1.9887783066367504,
+   "americas_bible": 2.104557240934608,
+   "americas_nonbible": 2.418650970850787
+  },
+  "F7_share_of_D2_mean": {
+   "old_bible": 0.27893234305072656,
+   "old_nonbible": 0.11284987960475426,
+   "americas_bible": 0.22248402339755738,
+   "americas_nonbible": 0.07174718585724565
+  },
+  "feature_mean": {
+   "old_bible": {
+    "rep2_lift": 0.3064109566209607,
+    "rep3_lift": 0.26704018624387754,
+    "ttr": 0.16437740754547453,
+    "hapax": 0.4823826675018377,
+    "nwce_ratio": 0.8188919509452579
+   },
+   "old_nonbible": {
+    "rep2_lift": 0.18238105540491162,
+    "rep3_lift": 0.11943735066794356,
+    "ttr": 0.21765549278811686,
+    "hapax": 0.5826984721877684,
+    "nwce_ratio": 0.8892005707784734
+   },
+   "americas_bible": {
+    "rep2_lift": 0.24274877663731292,
+    "rep3_lift": 0.22612691235170126,
+    "ttr": 0.17068531789375993,
+    "hapax": 0.5500927364129656,
+    "nwce_ratio": 0.8193193703793532
+   },
+   "americas_nonbible": {
+    "rep2_lift": 0.17812861785803571,
+    "rep3_lift": 0.13106416320845063,
+    "ttr": 0.317081983196169,
+    "hapax": 0.7077106179245252,
+    "nwce_ratio": 0.8217466429003661
+   },
+   "voynich": {
+    "rep2_lift": 0.042588416690758385,
+    "rep3_lift": 0.0077933560692181394,
+    "ttr": 0.20611934734608436,
+    "hapax": 0.6872565386755703,
+    "nwce_ratio": 0.9713992762266603
+   }
+  },
+  "ranking_without_bible_top10": [
+   [
+    "chinese_classical",
+    1.49524677214845,
+    1.237106928470936
+   ],
+   [
+    "greek_herodotus",
+    1.6722454096822024,
+    1.3835484690256756
+   ],
+   [
+    "latin_caesar",
+    1.7298394580255383,
+    1.4311994638790906
+   ],
+   [
+    "nahuatl_axolotl",
+    1.7347232731136588,
+    1.435240135690208
+   ],
+   [
+    "italian_prose",
+    1.7447193106938879,
+    1.4435104543948516
+   ],
+   [
+    "gothic",
+    1.7757846236327068,
+    1.4692126425470526
+   ],
+   [
+    "italian_dante",
+    1.7890731979483758,
+    1.4802070734741926
+   ],
+   [
+    "geez",
+    1.8029357264399317,
+    1.4916763709590408
+   ],
+   [
+    "hebrew_biblical",
+    1.8181681886985466,
+    1.5042790964414225
+   ],
+   [
+    "sanskrit_vedic",
+    1.8574238753284453,
+    1.5367576697554135
+   ]
+  ],
+  "same_language_bible_vs_wikipedia": {
+   "quechua_wikipedia": {
+    "mean_D_to_bible_varieties": 1.1602342888915507,
+    "n": 9,
+    "D_to_voynich": 2.3848539197937697
+   },
+   "guarani_wikipedia": {
+    "mean_D_to_bible_varieties": 1.6930897831321068,
+    "n": 4,
+    "D_to_voynich": 1.9232628163381702
+   },
+   "nahuatl_wikipedia": {
+    "mean_D_to_bible_varieties": 1.5704687110265687,
+    "n": 8,
+    "D_to_voynich": 2.4044446540359816
+   }
+  },
+  "median_D_between_different_family_pairs_all": 1.2830666084509716,
+  "median_D_within_family_pairs_americas": 0.6202789572046259
+ },
+ "mid": {
+  "tau": 1.226808755570621,
+  "ranking": [
+   [
+    "yagua_nt",
+    1.6113111748194966,
+    1.3134167550589686,
+    "Peba-Yaguan"
+   ],
+   [
+    "greek_byzantine",
+    1.6367662121362563,
+    1.3341657407514615,
+    "Greek"
+   ],
+   [
+    "chinese_classical",
+    1.6638165290481763,
+    1.3562150754901414,
+    "Sinitic"
+   ],
+   [
+    "quechua_huallaga_ot",
+    1.6828522643437056,
+    1.371731540635253,
+    "Quechuan"
+   ],
+   [
+    "greek_herodotus",
+    1.7073285631975437,
+    1.3916827341221738,
+    "Greek"
+   ],
+   [
+    "quechua_south_bolivian_nt",
+    1.708055323302018,
+    1.3922751329791059,
+    "Quechuan"
+   ],
+   [
+    "quichua_pastaza_n_nt",
+    1.7203055452347447,
+    1.4022605702993904,
+    "Quechuan"
+   ],
+   [
+    "nahuatl_axolotl",
+    1.7204787597994988,
+    1.4024017614703597,
+    "Uto-Aztecan"
+   ],
+   [
+    "candoshi_nt",
+    1.7272835565127644,
+    1.4079485075971432,
+    "Kandoshi"
+   ],
+   [
+    "nahuatl_huasteca_central_ot",
+    1.7311009802864321,
+    1.4110601774122906,
+    "Uto-Aztecan"
+   ],
+   [
+    "old_georgian",
+    1.7325447506564056,
+    1.4122370278084242,
+    "Kartvelian"
+   ],
+   [
+    "secoya_nt",
+    1.7348021402626201,
+    1.4140770779351979,
+    "Tucanoan"
+   ],
+   [
+    "latin_caesar",
+    1.7478261455763475,
+    1.4246932438653712,
+    "Italic/Romance"
+   ],
+   [
+    "italian_prose",
+    1.7502252214973695,
+    1.4266487857622874,
+    "Italic/Romance"
+   ],
+   [
+    "nahuatl_huasteca_oriental_nt",
+    1.7600436866344824,
+    1.4346520422540021,
+    "Uto-Aztecan"
+   ],
+   [
+    "mapudungun_nt",
+    1.7626013522372936,
+    1.436736854243807,
+    "Mapudungun"
+   ],
+   [
+    "nahuatl_huasteca_central_nt",
+    1.7708918060256105,
+    1.4434945935822916,
+    "Uto-Aztecan"
+   ],
+   [
+    "quechua_cajamarca_nt",
+    1.7794729967519025,
+    1.4504893192779853,
+    "Quechuan"
+   ],
+   [
+    "italian_dante",
+    1.7898523426140585,
+    1.45894976253373,
+    "Italic/Romance"
+   ],
+   [
+    "geez",
+    1.80535199905516,
+    1.4715838885706707,
+    "Semitic"
+   ],
+   [
+    "sanskrit_vedic",
+    1.8089896257834572,
+    1.4745490016836802,
+    "Indo-Aryan"
+   ],
+   [
+    "shipibo_conibo_nt",
+    1.8124594708939397,
+    1.477377352145581,
+    "Panoan"
+   ],
+   [
+    "quechua_huallaga_nt",
+    1.823747075913244,
+    1.486578138305649,
+    "Quechuan"
+   ],
+   [
+    "old_french",
+    1.8316701102998107,
+    1.493036385649084,
+    "Romance"
+   ],
+   [
+    "nahuatl_se_puebla_nt",
+    1.8355633164636032,
+    1.4962098274313622,
+    "Uto-Aztecan"
+   ]
+  ],
+  "voynich_spread": 0.07383217558238896,
+  "n_pool": 101,
+  "chinese_rank": 3,
+  "popol_vuh_ocr": {
+   "D": 1.9061788574009733,
+   "D_over_tau": 1.5537701770919945,
+   "rank_among": 37,
+   "of": 102,
+   "nearest_clean": [
+    [
+     1.0025207268950467,
+     "kiche_nt"
+    ],
+    [
+     1.016706768217066,
+     "achi_nt"
+    ],
+    [
+     1.0198904674121883,
+     "kaqchikel_nt"
+    ]
+   ],
+   "D_to_kiche_nt": 1.0025207268950467
+  }
+ },
+ "k5": {
+  "tau": 0.7275660674660165,
+  "ranking": [
+   [
+    "yagua_nt",
+    1.4927627439107831,
+    2.051721225963452,
+    "Peba-Yaguan"
+   ],
+   [
+    "secoya_nt",
+    1.5221022332591132,
+    2.0920467588054583,
+    "Tucanoan"
+   ],
+   [
+    "quechua_south_bolivian_nt",
+    1.5634382692230644,
+    2.1488608926859967,
+    "Quechuan"
+   ],
+   [
+    "greek_byzantine",
+    1.5713447528147826,
+    2.1597279244859475,
+    "Greek"
+   ],
+   [
+    "shipibo_conibo_nt",
+    1.573392664340381,
+    2.162542667527402,
+    "Panoan"
+   ],
+   [
+    "quichua_pastaza_n_nt",
+    1.5828146536476884,
+    2.175492679531291,
+    "Quechuan"
+   ],
+   [
+    "nahuatl_axolotl",
+    1.596881949282366,
+    2.1948274125043,
+    "Uto-Aztecan"
+   ],
+   [
+    "quechua_cajamarca_nt",
+    1.5989154436416242,
+    2.19762233993452,
+    "Quechuan"
+   ],
+   [
+    "candoshi_nt",
+    1.6215803543224394,
+    2.2287740273128955,
+    "Kandoshi"
+   ],
+   [
+    "italian_prose",
+    1.6225363117602403,
+    2.230087938833165,
+    "Italic/Romance"
+   ],
+   [
+    "hebrew_biblical",
+    1.6291626269793056,
+    2.2391954488111163,
+    "Semitic"
+   ],
+   [
+    "old_georgian",
+    1.6368056355023766,
+    2.2497003484550624,
+    "Kartvelian"
+   ],
+   [
+    "korean_bible",
+    1.652469092826062,
+    2.2712289188819903,
+    "Koreanic"
+   ],
+   [
+    "quechua_north_bolivian_nt",
+    1.6601142115985106,
+    2.281736718948966,
+    "Quechuan"
+   ],
+   [
+    "greek_herodotus",
+    1.6637157754298464,
+    2.2866868726083847,
+    "Greek"
+   ],
+   [
+    "latin_caesar",
+    1.6785328318231256,
+    2.3070521109775743,
+    "Italic/Romance"
+   ],
+   [
+    "nahuatl_huasteca_central_nt",
+    1.6973240861401815,
+    2.3328796683051207,
+    "Uto-Aztecan"
+   ],
+   [
+    "quechua_ancash_huaylas_nt",
+    1.7048337325117808,
+    2.343201268923129,
+    "Quechuan"
+   ],
+   [
+    "nahuatl_se_puebla_nt",
+    1.717233385818389,
+    2.360243918190424,
+    "Uto-Aztecan"
+   ],
+   [
+    "quechua_huaylla_wanca_nt",
+    1.7232018767675936,
+    2.3684472844771336,
+    "Quechuan"
+   ]
+  ],
+  "voynich_spread": 0.17342177777362064,
+  "ocr": {
+   "kiche_popol_vuh_1861_ocr": {
+    "D": 1.8429104070291613,
+    "D_over_tau": 2.5329801504455687,
+    "rank_among": 42,
+    "of": 102,
+    "nearest_clean_same_family": [
+     [
+      0.8824551042159869,
+      "kiche_nt"
+     ],
+     [
+      0.9172843999810073,
+      "qeqchi_nt"
+     ],
+     [
+      0.9188294480827096,
+      "achi_nt"
+     ]
+    ],
+    "median_D_clean_same_family_pairs": 0.7190088037978895,
+    "nearest_overall": [
+     [
+      0.45498323184623485,
+      "old_english"
+     ],
+     [
+      0.5545146500723432,
+      "kabyle_nt"
+     ],
+     [
+      0.5860314850211639,
+      "old_french"
+     ]
+    ]
+   },
+   "quechua_ollanta_tschudi_1875_ocr": {
+    "D": 1.49863226029382,
+    "D_over_tau": 2.059788557090479,
+    "rank_among": 2,
+    "of": 102,
+    "nearest_clean_same_family": [
+     [
+      0.6621725679397584,
+      "quechua_huaylla_wanca_nt"
+     ],
+     [
+      0.7644435171956694,
+      "quechua_ancash_huaylas_nt"
+     ],
+     [
+      0.8914031582228822,
+      "quechua_north_bolivian_nt"
+     ]
+    ],
+    "median_D_clean_same_family_pairs": 0.7157529541680697,
+    "nearest_overall": [
+     [
+      0.6621725679397584,
+      "quechua_huaylla_wanca_nt"
+     ],
+     [
+      0.6818320268061139,
+      "nahuatl_axolotl"
+     ],
+     [
+      0.7058453913815066,
+      "old_georgian"
+     ]
+    ]
+   },
+   "nahuatl_cantares_brinton_1887_ocr": {
+    "D": 1.6235898956807722,
+    "D_over_tau": 2.231536032645733,
+    "rank_among": 11,
+    "of": 102,
+    "nearest_clean_same_family": [
+     [
+      0.4954388956250478,
+      "nahuatl_axolotl"
+     ],
+     [
+      0.6415906912476022,
+      "nahuatl_wikipedia"
+     ],
+     [
+      0.7327569209343171,
+      "nahuatl_zacatlan_nt"
+     ]
+    ],
+    "median_D_clean_same_family_pairs": 0.67603693117158,
+    "nearest_overall": [
+     [
+      0.4954388956250478,
+      "nahuatl_axolotl"
+     ],
+     [
+      0.6314630098046704,
+      "quechua_ancash_huaylas_nt"
+     ],
+     [
+      0.6415906912476022,
+      "nahuatl_wikipedia"
+     ]
+    ]
+   }
+  },
+  "chinese_rank": 71,
+  "voynich_k5_vs_full_scale_note": "k5 distances are not comparable with full-size D"
+ },
+ "pairs": {
+  "ranking_top40": [
+   [
+    "latin_bede+alpha",
+    0.927986283095817,
+    0.7677784575279791
+   ],
+   [
+    "latin_caesar+alpha",
+    1.046054303571594,
+    0.8654631801317011
+   ],
+   [
+    "chinese_classical+mark_edge",
+    1.0865104284268239,
+    0.8989349476618044
+   ],
+   [
+    "ticuna_nt+mark_edge",
+    1.0876677465173175,
+    0.8998924660158732
+   ],
+   [
+    "secoya_nt+mark_edge",
+    1.1583046935676369,
+    0.9583346296972732
+   ],
+   [
+    "tsafiki_nt+mark_edge",
+    1.1656532130406674,
+    0.9644144986014725
+   ],
+   [
+    "nahuatl_huasteca_central_ot+mark_edge",
+    1.1755952817520294,
+    0.9726401656386852
+   ],
+   [
+    "shipibo_conibo_nt+mark_edge",
+    1.1831471717737392,
+    0.9788882951400676
+   ],
+   [
+    "greek_herodotus+alpha",
+    1.220749283391622,
+    1.0099987671197403
+   ],
+   [
+    "nahuatl_huasteca_central_nt+mark_edge",
+    1.2588607829916194,
+    1.0415306861900817
+   ],
+   [
+    "mapudungun_nt+mark_edge",
+    1.2724560431834233,
+    1.0527788566532619
+   ],
+   [
+    "nahuatl_huasteca_oriental_nt+mark_edge",
+    1.2884142834019034,
+    1.0659820615744928
+   ],
+   [
+    "kaqchikel_nt+mark_edge",
+    1.3074810784127564,
+    1.0817571594720587
+   ],
+   [
+    "quichua_pastaza_n_nt+mark_edge",
+    1.3107426521930863,
+    1.084455654193146
+   ],
+   [
+    "ese_ejja_nt+mark_edge",
+    1.3185399141678147,
+    1.0909067945612203
+   ],
+   [
+    "nahuatl_nt+mark_edge",
+    1.330125045753193,
+    1.1004918656133555
+   ],
+   [
+    "german_luther+mark_edge",
+    1.3356340948981855,
+    1.1050498308893912
+   ],
+   [
+    "old_french+alpha",
+    1.343904203904532,
+    1.111892185838107
+   ],
+   [
+    "hindi_bible+mark_edge",
+    1.3507314543274258,
+    1.1175407777347024
+   ],
+   [
+    "italian_prose+mark_edge",
+    1.351890448744344,
+    1.1184996830137075
+   ],
+   [
+    "chiquitano_nt+mark_edge",
+    1.3537016954541472,
+    1.1199982355574112
+   ],
+   [
+    "italian_dante+alpha",
+    1.3560766557789936,
+    1.1219631820314233
+   ],
+   [
+    "romani_nt+mark_edge",
+    1.3563210261914342,
+    1.1221653642637976
+   ],
+   [
+    "malay_indonesian+mark_edge",
+    1.3832351950408257,
+    1.1444330630663022
+   ],
+   [
+    "italian_prose+alpha",
+    1.383795865974692,
+    1.1448969396048094
+   ],
+   [
+    "greek_nt+mark_edge",
+    1.3990118116209236,
+    1.1574859999076406
+   ],
+   [
+    "yagua_nt+mark_edge",
+    1.4055502427169697,
+    1.1628956343311452
+   ],
+   [
+    "paumari_nt+mark_edge",
+    1.438616038660458,
+    1.1902529415121663
+   ],
+   [
+    "gothic+alpha",
+    1.4404771572279018,
+    1.1917927560213009
+   ],
+   [
+    "italian_dante+mark_type",
+    1.4422052648164034,
+    1.1932225226061213
+   ]
+  ],
+  "under_tau": [
+   [
+    "latin_bede+alpha",
+    0.927986283095817,
+    0.7677784575279791
+   ],
+   [
+    "latin_caesar+alpha",
+    1.046054303571594,
+    0.8654631801317011
+   ],
+   [
+    "chinese_classical+mark_edge",
+    1.0865104284268239,
+    0.8989349476618044
+   ],
+   [
+    "ticuna_nt+mark_edge",
+    1.0876677465173175,
+    0.8998924660158732
+   ],
+   [
+    "secoya_nt+mark_edge",
+    1.1583046935676369,
+    0.9583346296972732
+   ],
+   [
+    "tsafiki_nt+mark_edge",
+    1.1656532130406674,
+    0.9644144986014725
+   ],
+   [
+    "nahuatl_huasteca_central_ot+mark_edge",
+    1.1755952817520294,
+    0.9726401656386852
+   ],
+   [
+    "shipibo_conibo_nt+mark_edge",
+    1.1831471717737392,
+    0.9788882951400676
+   ]
+  ],
+  "americas_best_per_corpus": {
+   "nahuatl_huasteca_central_ot": {
+    "none": 1.6822261219816448,
+    "naibbe": 2.297985378355817,
+    "abbr_trunc": 1.9524633520166474,
+    "abbr_susp": 1.7521896008459246,
+    "verbose": 2.7259082262124967,
+    "alpha": 1.671439314010566,
+    "mark_edge": 1.1755952817520294,
+    "abjad": 2.36179277681185,
+    "mark_type": 1.5788076742968118
+   },
+   "quechua_huallaga_ot": {
+    "none": 1.7011250316951971,
+    "abbr_trunc": 2.1022551820105337,
+    "naibbe": 2.245289901534834,
+    "abbr_susp": 1.7906570447001318,
+    "verbose": 2.928231313491362,
+    "alpha": 1.9427969324871148,
+    "mark_edge": 1.580020807870206,
+    "mark_type": 1.7183322964149401,
+    "abjad": 2.168296766193845
+   },
+   "nahuatl_axolotl": {
+    "none": 1.7405526511246299,
+    "abbr_trunc": 2.2075175708509365,
+    "abbr_susp": 1.828965649806206,
+    "naibbe": 2.20152276181105,
+    "alpha": 1.5803277970507246,
+    "verbose": 2.802913418535151,
+    "mark_type": 1.7086542712074106,
+    "mark_edge": 1.697567962227244,
+    "abjad": 2.099771783733882
+   },
+   "quechua_south_bolivian_nt": {
+    "none": 1.7736141571250266,
+    "abbr_trunc": 2.1262934537025706,
+    "naibbe": 2.2541142738293356,
+    "abbr_susp": 1.7933107418914098,
+    "alpha": 2.0276790244576617,
+    "verbose": 3.2276488543965924,
+    "abjad": 2.033249948279579,
+    "mark_edge": 1.6167180235379108,
+    "mark_type": 1.8098816307578456
+   },
+   "secoya_nt": {
+    "none": 1.7918159277521066,
+    "abbr_trunc": 2.204400158279064,
+    "naibbe": 2.496749845486905,
+    "abbr_susp": 1.9616876030578616,
+    "alpha": 1.8612414678032334,
+    "verbose": 2.4736744852001036,
+    "mark_edge": 1.1583046935676369,
+    "abjad": 2.478637918954991,
+    "mark_type": 1.7880197961926292
+   },
+   "nahuatl_huasteca_oriental_nt": {
+    "none": 1.7975794026332506,
+    "abbr_trunc": 1.8705435642672916,
+    "naibbe": 2.4258692689263825,
+    "abbr_susp": 1.8381245674846496,
+    "alpha": 1.8300891778726835,
+    "verbose": 3.003357955439464,
+    "mark_edge": 1.2884142834019034,
+    "mark_type": 1.6996133567396656,
+    "abjad": 2.1329343093364597
+   },
+   "quichua_pastaza_n_nt": {
+    "none": 1.8002234007283084,
+    "abbr_trunc": 2.115703482026248,
+    "naibbe": 2.2645864270682146,
+    "abbr_susp": 1.7395847249223233,
+    "alpha": 1.866250165199383,
+    "verbose": 2.9053465969289753,
+    "mark_edge": 1.3107426521930863,
+    "abjad": 2.0082749650599196,
+    "mark_type": 1.7197475482942532
+   },
+   "mapudungun_nt": {
+    "none": 1.8060705961084533,
+    "abbr_trunc": 2.263302518514176,
+    "abbr_susp": 1.863456364074311,
+    "naibbe": 2.5343895415516675,
+    "alpha": 1.729280486228095,
+    "verbose": 2.5595717159681324,
+    "mark_type": 1.7191100677184645,
+    "mark_edge": 1.2724560431834233,
+    "abjad": 2.0624800205492413
+   },
+   "nahuatl_huasteca_central_nt": {
+    "none": 1.8137066152691765,
+    "abbr_trunc": 1.9506346528170753,
+    "naibbe": 2.3126388181122706,
+    "abbr_susp": 1.8512202925961014,
+    "alpha": 1.846454999093002,
+    "verbose": 3.031236053761551,
+    "abjad": 2.3504929508248864,
+    "mark_type": 1.7069644499611243,
+    "mark_edge": 1.2588607829916194
+   },
+   "shipibo_conibo_nt": {
+    "none": 1.8341469497554457,
+    "abbr_trunc": 2.271824816155873,
+    "naibbe": 2.1439278303302958,
+    "abbr_susp": 1.9020435518245082,
+    "alpha": 1.8653217499982502,
+    "verbose": 2.5648424498717812,
+    "mark_edge": 1.1831471717737392,
+    "abjad": 2.0799510692949883,
+    "mark_type": 1.6887683046334792
+   },
+   "candoshi_nt": {
+    "none": 1.8435119805279268,
+    "abbr_trunc": 2.1740824293606247,
+    "naibbe": 2.190383707874856,
+    "abbr_susp": 1.8501320864368378,
+    "alpha": 1.873268269437831,
+    "verbose": 2.983817717158859,
+    "mark_edge": 1.5634391997410295,
+    "mark_type": 1.8519901883238257,
+    "abjad": 1.6617460251321141
+   },
+   "yagua_nt": {
+    "none": 1.8688468620991807,
+    "abbr_trunc": 2.1704415348867534,
+    "naibbe": 2.3943203497203425,
+    "alpha": 1.8334156464404894,
+    "abbr_susp": 1.9111193203064425,
+    "verbose": 3.088573298123664,
+    "mark_edge": 1.4055502427169697,
+    "abjad": 2.3414412792812445,
+    "mark_type": 1.845700286326741
+   },
+   "ticuna_nt": {
+    "none": 1.8749971564844958,
+    "abbr_trunc": 2.291569356586544,
+    "abbr_susp": 2.041967149591044,
+    "alpha": 2.0021630671819364,
+    "naibbe": 2.4274850031648203,
+    "verbose": 2.7302434214049978,
+    "mark_edge": 1.0876677465173175,
+    "abjad": 2.2393856931486753,
+    "mark_type": 1.8864719760594395
+   },
+   "guarani_wikipedia": {
+    "none": 1.9232628163381702,
+    "abbr_trunc": 2.3034684194458923,
+    "abbr_susp": 2.095372770038078,
+    "naibbe": 2.4282139662756115,
+    "alpha": 1.7231907420047405,
+    "verbose": 2.4594096634010056,
+    "mark_edge": 1.7641550023909203,
+    "abjad": 2.3423998697214,
+    "mark_type": 1.729087392943773
+   },
+   "yanesha_nt": {
+    "none": 1.9442288449582503,
+    "abbr_trunc": 2.3006198079359415,
+    "abbr_susp": 2.0763181334351715,
+    "naibbe": 2.4009050593873313,
+    "verbose": 3.109813734378091,
+    "alpha": 1.9641562297062818,
+    "mark_edge": 1.5580836689973638,
+    "mark_type": 1.9384521511688484,
+    "abjad": 1.967041507781017
+   },
+   "kaqchikel_nt": {
+    "none": 1.9904267066410983,
+    "abbr_trunc": 2.290011086176879,
+    "abbr_susp": 2.0579763657027983,
+    "naibbe": 2.37502769115091,
+    "verbose": 2.45685238864331,
+    "alpha": 1.9678902653252093,
+    "mark_edge": 1.3074810784127564,
+    "abjad": 2.2840966921086765,
+    "mark_type": 1.9590197875484099
+   },
+   "shuar_nt": {
+    "none": 2.0032663737646685,
+    "abbr_trunc": 2.275724746350976,
+    "naibbe": 2.2319287349684176,
+    "abbr_susp": 1.9435115711578346,
+    "alpha": 1.662558485571737,
+    "verbose": 2.8034128133694023,
+    "mark_edge": 1.7594285392143154,
+    "mark_type": 1.8758681682853746,
+    "abjad": 1.981027642703787
+   },
+   "tsafiki_nt": {
+    "none": 2.084002204637522,
+    "abbr_trunc": 2.2776970410614927,
+    "abbr_susp": 2.104028060919755,
+    "naibbe": 2.4468871369481007,
+    "alpha": 2.127566050527233,
+    "verbose": 2.922716124475281,
+    "abjad": 2.360598761189862,
+    "mark_edge": 1.1656532130406674,
+    "mark_type": 2.060181023297959
+   },
+   "chiquitano_nt": {
+    "none": 2.206673812410092,
+    "abbr_trunc": 2.5819086325482505,
+    "abbr_susp": 2.222045114762251,
+    "naibbe": 2.3141262532767644,
+    "alpha": 2.103610771595712,
+    "verbose": 2.995721141884447,
+    "mark_edge": 1.3537016954541472,
+    "mark_type": 2.136654040977979,
+    "abjad": 2.506773554505528
+   },
+   "bora_nt": {
+    "none": 2.2460144216155506,
+    "abbr_trunc": 2.514522091602294,
+    "naibbe": 2.6727723031997153,
+    "abbr_susp": 2.354575303506247,
+    "verbose": 3.3042453677400982,
+    "alpha": 2.0600405702587015,
+    "mark_edge": 1.7003134715271135,
+    "abjad": 2.2243118227765546,
+    "mark_type": 2.2088974124007734
+   },
+   "paumari_nt": {
+    "none": 2.348613100422015,
+    "abbr_trunc": 2.645909301523867,
+    "naibbe": 2.3282187636714364,
+    "alpha": 2.4150672791473817,
+    "abbr_susp": 2.254532113406201,
+    "verbose": 3.2943507105350434,
+    "abjad": 2.509748051985648,
+    "mark_edge": 1.438616038660458,
+    "mark_type": 2.255275844267639
+   },
+   "ese_ejja_nt": {
+    "none": 2.3600649346992015,
+    "abbr_trunc": 2.5984322742925037,
+    "abbr_susp": 2.332447103749647,
+    "naibbe": 2.5531656826465663,
+    "alpha": 2.3781775113910557,
+    "verbose": 3.0820529348776606,
+    "mark_type": 2.2568745105280446,
+    "mark_edge": 1.3185399141678147,
+    "abjad": 2.5895924379156097
+   },
+   "aymara_wikipedia": {
+    "none": 3.6401408129613846,
+    "abbr_trunc": 2.934455880755163,
+    "abbr_susp": 3.676371405195135,
+    "naibbe": 2.3130347355910983,
+    "verbose": 3.9145995995433602,
+    "alpha": 3.4050406414439953,
+    "abjad": 3.4535434731595345,
+    "mark_edge": 2.308120685601738,
+    "mark_type": 3.532104717931874
+   }
+  },
+  "mean_D_by_transform_americas_selected": {
+   "abbr_trunc": 2.2792948414420695,
+   "abbr_susp": 2.053984201713516,
+   "verbose": 2.929066955884384,
+   "naibbe": 2.358849714560119,
+   "alpha": 1.9885663758362182,
+   "mark_edge": 1.446633834736583,
+   "mark_type": 1.9423685607077086,
+   "abjad": 2.2711995356717085,
+   "none": 2.0032656905101214
+  }
+ }
+}

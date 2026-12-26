@@ -1,0 +1,144 @@
+{
+  "@context" : "http://iiif.io/api/presentation/2/context.json",
+  "@type" : "sc:Manifest",
+  "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~519573~117851/manifest",
+  "label" : "Cover binding",
+  "attribution" : "Medieval Collection",
+  "service" : {
+    "@context" : "http://iiif.io/api/search/1/context.json",
+    "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/services/Man4MedievalVC~4~4~519573~117851/search",
+    "profile" : "http://iiif.io/api/search/1/search"
+  },
+  "sequences" : [ {
+    "@type" : "sc:Sequence",
+    "canvases" : [ {
+      "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~519573~117851/canvas/c1",
+      "@type" : "sc:Canvas",
+      "label" : "Cover binding",
+      "description" : "",
+      "metadata" : [ {
+        "label" : "Image Number",
+        "value" : "Chethams_A.2.166_173"
+      }, {
+        "label" : "Reference Number",
+        "value" : "Chetham's MS Mun.A.2.166"
+      }, {
+        "label" : "Image Title",
+        "value" : "Cover binding"
+      }, {
+        "label" : "Parent Work Title",
+        "value" : "Life of Christ"
+      }, {
+        "label" : "Creator",
+        "value" : "Woods, W.H."
+      }, {
+        "label" : "Creator Role",
+        "value" : "Binder"
+      }, {
+        "label" : "Date Created",
+        "value" : "15th century [early]"
+      }, {
+        "label" : "Page",
+        "value" : "Inner lower cover"
+      }, {
+        "label" : "Image Sequence Number",
+        "value" : "086r"
+      }, {
+        "label" : "Description",
+        "value" : "Inside lower cover: full bound black leather binding."
+      }, {
+        "label" : "Language Code",
+        "value" : "enm-GB"
+      }, {
+        "label" : "Subject",
+        "value" : "Bookbinding"
+      }, {
+        "label" : "Category of Material",
+        "value" : "Manuscripts"
+      }, {
+        "label" : "Sub-Category",
+        "value" : "Codex"
+      }, {
+        "label" : "Technique Used",
+        "value" : "Handwriting"
+      }, {
+        "label" : "Medium",
+        "value" : "Ink"
+      }, {
+        "label" : "Support",
+        "value" : "Leather"
+      }, {
+        "label" : "Time Period Covered",
+        "value" : "19th Century CE"
+      }, {
+        "label" : "Item Height",
+        "value" : "139 mm"
+      }, {
+        "label" : "Item Width",
+        "value" : "103 mm"
+      }, {
+        "label" : "Current Repository",
+        "value" : "Chetham's Library, Manchester, UK."
+      }, {
+        "label" : "Rights Holder - Image",
+        "value" : "Chetham's Library, Manchester, UK."
+      }, {
+        "label" : "Rights holder - Work",
+        "value" : "Chetham's Library, Manchester, UK."
+      }, {
+        "label" : "References",
+        "value" : "Lester, 'Index of Middle English Prose, handlist II' (Cambridge: Brewer, 1985), pp. 91-2."
+      }, {
+        "label" : "Bibliographic Citation",
+        "value" : "Ker, N. R., 'Medieval Manuscripts in British Libraries', vol. 3 (Oxford: Clarendon Press, 1983), pp. 377-8."
+      }, {
+        "label" : "Date Captured (yyyy-mm-dd)",
+        "value" : "2009-12-02"
+      }, {
+        "label" : "Multi Page Number",
+        "value" : "865"
+      }, {
+        "label" : "Image Creation Technique",
+        "value" : "Digital capture by The University of Manchester Library"
+      }, {
+        "label" : "Date Image Added (yyyy-mm)",
+        "value" : "2010-04"
+      }, {
+        "label" : "Metadata Language",
+        "value" : "eng-GB"
+      }, {
+        "label" : "Collection Code",
+        "value" : "Medieval"
+      } ],
+      "thumbnail" : {
+        "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~519573~117851/full/!96,96/0/default.jpg",
+        "format" : "image/jpeg"
+      },
+      "images" : [ {
+        "@type" : "oa:Annotation",
+        "motivation" : "sc:painting",
+        "resource" : {
+          "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~519573~117851/full/!1024,1024/0/default.jpg",
+          "@type" : "dctypes:Image",
+          "service" : {
+            "@context" : "http://iiif.io/api/image/2/context.json",
+            "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~519573~117851",
+            "profile" : "http://iiif.io/api/image/2/level1.json",
+            "protocol" : "http://iiif.io/api/image"
+          },
+          "format" : "image/jpeg",
+          "width" : 4317,
+          "height" : 4712
+        },
+        "on" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~519573~117851/canvas/c1"
+      } ],
+      "width" : 4317,
+      "height" : 4712
+    } ]
+  } ],
+  "logo" : {
+    "@id" : "https://luna.manchester.ac.uk/luna/images/LUNAIIIF80.png",
+    "format" : "image/png"
+  },
+  "related" : "https://luna.manchester.ac.uk/luna/servlet/detail/Man4MedievalVC~4~4~519573~117851"
+}

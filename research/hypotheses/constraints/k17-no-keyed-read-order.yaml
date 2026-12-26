@@ -1,0 +1,46 @@
+id: "k17-no-keyed-read-order"
+code: "K17"
+title: "No keyed reading order beats the written order"
+strength: "consistent"
+kind: "rejection"
+statement: "172 orders (reversals, column-wise, boustrophedon, step-k, 20 glyph-count keys) and 27 plant-count keys: best alternative lift 0.1325 against 0.1322 for the written order (z 0.13, ratio 1.002 against the 1.5 needed); all step-k scrambles of Latin and of Voynich are recovered by the same search. Column-wise 0.028; boustrophedon 0.099 / 0.097; plant keys p 0.30 / 0.28."
+evidence:
+  - "scripts21/REPORT21_PLANT_KEY_READ_ORDER.md"
+  - "results21/testB_voynich.json"
+  - "results21/testB_controls.json"
+  - "scripts49/REPORT49_READ_ORDER.md"
+caveats:
+  - "Permutations of words within a page only; orders outside the tested families are not excluded."
+  - "The glyph-key control's literal p-value is limited by a 40-permutation null."
+  - "Currier A/B split is exploratory."
+  - "Round 49 (#144, review 2: sound with caveats): every tested word-order family makes Voynich worse (nwce ratio 0.971 to 0.994-0.996, columnar keys of length 8 included); in-regime positive control added by review 2 (columnar key recovered from Voynich itself in 6 of 6 runs); the z of -10 to -24 is against unstructured nulls and is not evidence. Direction untested."
+cells:
+  - {"c": "altered-state-imagery", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "astral-herbal-behenian", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "boustrophedon", "r": "contradicts", "why": "Reading alternate lines reversed lowers the lift (0.099 and 0.097 against 0.132)."}
+  - {"c": "closed-group-secret-text", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "copying-drift-composite-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "diplomatic-or-war-item", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "fifteenth-century-hoax", "r": "silent", "why": "No signatures stated; the statistical side is judged through the generator contenders."}
+  - {"c": "first-person-diary", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "ghost-text-contamination", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "gift-dowry-heirloom-circulation", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "instruction-book", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "keyed-read-order-transposition", "r": "contradicts", "why": "Predicts some keyed order beats the written one; none of 172 does (G4 rejected)."}
+  - {"c": "lost-settlement-relic", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "magnified-views-drawn-as-plants", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "medical-astro-balneological-manual", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "mirror-master-press-copy", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "modern-forgery-voynich-1912", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "nomina-sacra-opening-marks", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "paradise-sacred-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "persecution-driven-secrecy", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "pigment-degradation-alien-plants", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "plant-count-as-read-key", "r": "contradicts", "why": "Predicts a plant-count-keyed order beats the written one; no better than another page's count (G4 rejected)."}
+  - {"c": "plants-drawn-from-memory", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "private-household-book", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "reading-order-column", "r": "contradicts", "why": "Predicts column order scores better than row order; column-wise lift is 0.028 against 0.132 (G4 rejected)."}
+  - {"c": "sixteenth-century-fake", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "souvenir-travel-piece", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "traced-press-copy-rtl-original", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "trade-prestige-good", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}

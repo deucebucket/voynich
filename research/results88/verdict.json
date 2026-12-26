@@ -1,0 +1,476 @@
+{
+ "instrument": {
+  "own_fit_share": {
+   "SPELL": 1.0,
+   "SET": 0.9666666666666667,
+   "WRAP": 0.9666666666666667,
+   "SPELL+WRAP": 0.8333333333333334,
+   "SET+WRAP": 0.9
+  },
+  "G_own": {
+   "SPELL": true,
+   "SET": true,
+   "WRAP": true,
+   "SPELL+WRAP": true,
+   "SET+WRAP": true
+  },
+  "ss_shares": {
+   "SPELL->SET": 1.0,
+   "SPELL+WRAP->SET+WRAP": 1.0,
+   "SET->SPELL": 1.0,
+   "SET+WRAP->SPELL+WRAP": 1.0
+  },
+  "G_ss": true,
+  "lay_shares": {
+   "WRAP->SPELL&SET": 1.0,
+   "SPELL->WRAP(M2)": 0.26666666666666666,
+   "SET->WRAP(M2)": 1.0
+  },
+  "G_lay": false
+ },
+ "controls": {
+  "shuffled_nonsig_share": 0.9333333333333333,
+  "shuffled_lambda_share": 0.7666666666666667,
+  "shuffled_pass": false,
+  "timm_eval_pass": true,
+  "timm_full_pass": false
+ },
+ "nearest_model": {
+  "shuffled": {
+   "SPELL": 30,
+   "SET": 0,
+   "WRAP": 0,
+   "SPELL+WRAP": 0,
+   "SET+WRAP": 0
+  },
+  "ADD": {
+   "SPELL": 30,
+   "SET": 0,
+   "WRAP": 0,
+   "SPELL+WRAP": 0,
+   "SET+WRAP": 0
+  },
+  "LEX_freq": {
+   "SPELL": 17,
+   "SET": 13,
+   "WRAP": 0,
+   "SPELL+WRAP": 0,
+   "SET+WRAP": 0
+  },
+  "SPELL5": {
+   "SPELL": 30,
+   "SET": 0,
+   "WRAP": 0,
+   "SPELL+WRAP": 0,
+   "SET+WRAP": 0
+  },
+  "SPELL20": {
+   "SPELL": 30,
+   "SET": 0,
+   "WRAP": 0,
+   "SPELL+WRAP": 0,
+   "SET+WRAP": 0
+  },
+  "timm|eval": "WRAP",
+  "herbarium_de": "WRAP",
+  "pittura_it": "WRAP",
+  "pliny_la": "WRAP"
+ },
+ "voynich_eval": {
+  "z": {
+   "SPELL|M1": 5.9816086317157495,
+   "SPELL|M2": 12.082577269176419,
+   "SPELL|M3": 19.751757920522003,
+   "SPELL|M4": 11.471548163990995,
+   "SET|M1": 5.5087976816910595,
+   "SET|M2": -2.381274144484217,
+   "SET|M3": -0.6464673606194118,
+   "SET|M4": 3.2298661247184524,
+   "WRAP|M1": -1.5619125094207662,
+   "WRAP|M2": 29.03533909035022,
+   "WRAP|M3": 21.27392414040043,
+   "WRAP|M4": 13.751339652585811,
+   "SPELL+WRAP|M1": -2.7856141744867937,
+   "SPELL+WRAP|M2": 24.224391398885437,
+   "SPELL+WRAP|M3": 20.396013987872028,
+   "SPELL+WRAP|M4": 10.77911243177998,
+   "SET+WRAP|M1": -2.4859073310146944,
+   "SET+WRAP|M2": -2.2195939882175053,
+   "SET+WRAP|M3": -0.8002579401382243,
+   "SET+WRAP|M4": 5.834511126064153
+  },
+  "holm_p": {
+   "WRAP|M2": 4.713560831958166e-184,
+   "SPELL+WRAP|M2": 2.3394439542899836e-128,
+   "WRAP|M3": 3.5640618423777805e-99,
+   "SPELL+WRAP|M3": 3.084048200537791e-91,
+   "SPELL|M3": 1.2395771193599716e-85,
+   "WRAP|M4": 7.499267241962905e-42,
+   "SPELL|M2": 1.8278700348349798e-32,
+   "SPELL|M4": 2.3835414813796038e-29,
+   "SPELL+WRAP|M4": 5.18441082268937e-26,
+   "SPELL|M1": 2.4303909077853837e-08,
+   "SET+WRAP|M4": 5.394850834020347e-08,
+   "SET|M1": 3.2516357298137594e-07,
+   "SET|M4": 0.009907855640040555,
+   "SPELL+WRAP|M1": 0.037398494818395744,
+   "SET+WRAP|M1": 0.07753296596357069,
+   "SET|M2": 0.08626433460535919,
+   "SET+WRAP|M2": 0.10578536295148275,
+   "WRAP|M1": 0.35492580336042384,
+   "SET+WRAP|M3": 0.8471227328566631,
+   "SET|M3": 0.8471227328566631
+  },
+  "fits": {
+   "SPELL": {
+    "M1": false,
+    "M2": false,
+    "M3": false,
+    "M4": false
+   },
+   "SET": {
+    "M1": false,
+    "M2": true,
+    "M3": true,
+    "M4": false
+   },
+   "WRAP": {
+    "M1": true,
+    "M2": false,
+    "M3": false,
+    "M4": false
+   },
+   "SPELL+WRAP": {
+    "M1": false,
+    "M2": false,
+    "M3": false,
+    "M4": false
+   },
+   "SET+WRAP": {
+    "M1": true,
+    "M2": true,
+    "M3": true,
+    "M4": false
+   }
+  },
+  "per_measure": {
+   "M1": [
+    "WRAP",
+    "SET+WRAP"
+   ],
+   "M2": [
+    "SET",
+    "SET+WRAP"
+   ],
+   "M3": [
+    "SET",
+    "SET+WRAP"
+   ],
+   "M4": []
+  },
+  "layout_component": true,
+  "wrap_fits_M2": false,
+  "spelling_vs_set": "neither a spelling rule nor a selected set as modelled",
+  "models_fitting_all": []
+ },
+ "voynich_full": {
+  "z": {
+   "SPELL|M1": 9.72703704332224,
+   "SPELL|M2": 19.17033134604309,
+   "SPELL|M3": 43.22570295496665,
+   "SPELL|M4": 19.677352604010046,
+   "SET|M1": 10.28404771460128,
+   "SET|M2": -1.3174382483694276,
+   "SET|M3": 0.5414362882494984,
+   "SET|M4": 7.858741581968015,
+   "WRAP|M1": -1.6796814405096254,
+   "WRAP|M2": 73.96086375985841,
+   "WRAP|M3": 39.33742223418562,
+   "WRAP|M4": 23.242551957067402,
+   "SPELL+WRAP|M1": -4.123285463799269,
+   "SPELL+WRAP|M2": 31.268209502122655,
+   "SPELL+WRAP|M3": 55.79241428874515,
+   "SPELL+WRAP|M4": 16.938954610604828,
+   "SET+WRAP|M1": -1.8853285103342217,
+   "SET+WRAP|M2": -1.6866109621804446,
+   "SET+WRAP|M3": 0.37146638214511163,
+   "SET+WRAP|M4": 5.719567916014172
+  },
+  "holm_p": {
+   "SPELL|M3": 0.0,
+   "WRAP|M2": 0.0,
+   "WRAP|M3": 0.0,
+   "SPELL+WRAP|M3": 0.0,
+   "SPELL+WRAP|M2": 2.0204844856562917e-213,
+   "WRAP|M4": 2.5379628385234075e-118,
+   "SPELL|M4": 4.7202491293027033e-85,
+   "SPELL|M2": 8.513745096220413e-81,
+   "SPELL+WRAP|M4": 2.786574862880945e-63,
+   "SET|M1": 9.147604372254821e-24,
+   "SPELL|M1": 2.3123009906933673e-21,
+   "SET|M4": 3.492106114165093e-14,
+   "SET+WRAP|M4": 8.543622505268567e-08,
+   "SPELL+WRAP|M1": 0.00026145443467509957,
+   "SET+WRAP|M1": 0.3563129955149163,
+   "SET+WRAP|M2": 0.45839091352296973,
+   "WRAP|M1": 0.45839091352296973,
+   "SET|M2": 0.5630753017982751,
+   "SET|M3": 1.0,
+   "SET+WRAP|M3": 1.0
+  },
+  "fits": {
+   "SPELL": {
+    "M1": false,
+    "M2": false,
+    "M3": false,
+    "M4": false
+   },
+   "SET": {
+    "M1": false,
+    "M2": true,
+    "M3": true,
+    "M4": false
+   },
+   "WRAP": {
+    "M1": true,
+    "M2": false,
+    "M3": false,
+    "M4": false
+   },
+   "SPELL+WRAP": {
+    "M1": false,
+    "M2": false,
+    "M3": false,
+    "M4": false
+   },
+   "SET+WRAP": {
+    "M1": true,
+    "M2": true,
+    "M3": true,
+    "M4": false
+   }
+  },
+  "per_measure": {
+   "M1": [
+    "WRAP",
+    "SET+WRAP"
+   ],
+   "M2": [
+    "SET",
+    "SET+WRAP"
+   ],
+   "M3": [
+    "SET",
+    "SET+WRAP"
+   ],
+   "M4": []
+  },
+  "layout_component": true,
+  "wrap_fits_M2": false,
+  "spelling_vs_set": "neither a spelling rule nor a selected set as modelled",
+  "models_fitting_all": []
+ },
+ "voynich_currier": {
+  "A": {
+   "z": {
+    "SPELL|M1": 14.579232803399567,
+    "SPELL|M2": -1.0728518424775797,
+    "SPELL|M3": 14.59881661758885,
+    "SPELL|M4": 27.867538218122576,
+    "SET|M1": 14.588971855903798,
+    "SET|M2": -6.207351514509163,
+    "SET|M3": -3.017888964036828,
+    "SET|M4": 14.848883458517594,
+    "WRAP|M1": 3.2505994763010104,
+    "WRAP|M2": 4.976811291593983,
+    "WRAP|M3": 13.532068972326922,
+    "WRAP|M4": 32.66338810400821,
+    "SPELL+WRAP|M1": 1.676077051529317,
+    "SPELL+WRAP|M2": -0.4586259811758647,
+    "SPELL+WRAP|M3": 18.976695006669416,
+    "SPELL+WRAP|M4": 24.12314837926268,
+    "SET+WRAP|M1": 2.4160912770337832,
+    "SET+WRAP|M2": -5.986423419642858,
+    "SET+WRAP|M3": -3.5226824824830256,
+    "SET+WRAP|M4": 11.605824570169576
+   },
+   "holm_p": {
+    "WRAP|M4": 1.034617038102866e-232,
+    "SPELL|M4": 1.2547534774303729e-169,
+    "SPELL+WRAP|M4": 2.572454106044399e-127,
+    "SPELL+WRAP|M3": 4.5185815576603543e-79,
+    "SET|M4": 1.1317918887693174e-48,
+    "SPELL|M3": 4.2864383381942076e-47,
+    "SET|M1": 4.621896382420664e-47,
+    "SPELL|M1": 4.950032332711203e-47,
+    "WRAP|M3": 1.2136386096287747e-40,
+    "SET+WRAP|M4": 4.234547486372032e-30,
+    "SET|M2": 5.388498080377158e-09,
+    "SET+WRAP|M2": 1.9305496163998148e-08,
+    "WRAP|M2": 5.171222751327042e-06,
+    "SET+WRAP|M3": 0.0029904198224911475,
+    "WRAP|M1": 0.006909718324707947,
+    "SET|M3": 0.012727107521017971,
+    "SET+WRAP|M1": 0.062752512331937,
+    "SPELL+WRAP|M1": 0.28116930338655505,
+    "SPELL|M2": 0.5666751920660952,
+    "SPELL+WRAP|M2": 0.6465027759643652
+   },
+   "fits": {
+    "SPELL": {
+     "M1": false,
+     "M2": true,
+     "M3": false,
+     "M4": false
+    },
+    "SET": {
+     "M1": false,
+     "M2": false,
+     "M3": false,
+     "M4": false
+    },
+    "WRAP": {
+     "M1": false,
+     "M2": false,
+     "M3": false,
+     "M4": false
+    },
+    "SPELL+WRAP": {
+     "M1": true,
+     "M2": true,
+     "M3": false,
+     "M4": false
+    },
+    "SET+WRAP": {
+     "M1": true,
+     "M2": false,
+     "M3": false,
+     "M4": false
+    }
+   },
+   "per_measure": {
+    "M1": [
+     "SPELL+WRAP",
+     "SET+WRAP"
+    ],
+    "M2": [
+     "SPELL",
+     "SPELL+WRAP"
+    ],
+    "M3": [],
+    "M4": []
+   },
+   "layout_component": true,
+   "wrap_fits_M2": false,
+   "spelling_vs_set": "neither a spelling rule nor a selected set as modelled",
+   "models_fitting_all": []
+  },
+  "B": {
+   "z": {
+    "SPELL|M1": 8.723627151759828,
+    "SPELL|M2": 21.943032215003246,
+    "SPELL|M3": 49.72775815819767,
+    "SPELL|M4": 22.041594431816574,
+    "SET|M1": 9.3938108652661,
+    "SET|M2": -0.6476687444381506,
+    "SET|M3": 1.349869626191753,
+    "SET|M4": 9.876569575800518,
+    "WRAP|M1": -2.699238953174848,
+    "WRAP|M2": 83.40958239476238,
+    "WRAP|M3": 45.19861962289374,
+    "WRAP|M4": 25.962042811234397,
+    "SPELL+WRAP|M1": -5.322564718052652,
+    "SPELL+WRAP|M2": 35.6138217259839,
+    "SPELL+WRAP|M3": 64.15440784604516,
+    "SPELL+WRAP|M4": 19.01279911269532,
+    "SET+WRAP|M1": -2.774840676747423,
+    "SET+WRAP|M2": -1.0976673347803612,
+    "SET+WRAP|M3": 1.2559485640005494,
+    "SET+WRAP|M4": 7.418739930745936
+   },
+   "holm_p": {
+    "SPELL|M3": 0.0,
+    "WRAP|M2": 0.0,
+    "WRAP|M3": 0.0,
+    "SPELL+WRAP|M3": 0.0,
+    "SPELL+WRAP|M2": 1.3697296385238563e-276,
+    "WRAP|M4": 1.994354257041218e-147,
+    "SPELL|M4": 1.610209222262048e-106,
+    "SPELL|M2": 1.3122530449603781e-105,
+    "SPELL+WRAP|M4": 1.6035384599526944e-79,
+    "SET|M4": 5.7863185515472605e-22,
+    "SET|M1": 5.786776643264795e-20,
+    "SPELL|M1": 2.4248631195987125e-17,
+    "SET+WRAP|M4": 9.459186060865614e-13,
+    "SPELL+WRAP|M1": 7.162005587174491e-07,
+    "SET+WRAP|M1": 0.03313725389135381,
+    "WRAP|M1": 0.034749127754420774,
+    "SET|M3": 0.7082312245018021,
+    "SET+WRAP|M3": 0.7082312245018021,
+    "SET+WRAP|M2": 0.7082312245018021,
+    "SET|M2": 0.7082312245018021
+   },
+   "fits": {
+    "SPELL": {
+     "M1": false,
+     "M2": false,
+     "M3": false,
+     "M4": false
+    },
+    "SET": {
+     "M1": false,
+     "M2": true,
+     "M3": true,
+     "M4": false
+    },
+    "WRAP": {
+     "M1": false,
+     "M2": false,
+     "M3": false,
+     "M4": false
+    },
+    "SPELL+WRAP": {
+     "M1": false,
+     "M2": false,
+     "M3": false,
+     "M4": false
+    },
+    "SET+WRAP": {
+     "M1": false,
+     "M2": true,
+     "M3": true,
+     "M4": false
+    }
+   },
+   "per_measure": {
+    "M1": [],
+    "M2": [
+     "SET",
+     "SET+WRAP"
+    ],
+    "M3": [
+     "SET",
+     "SET+WRAP"
+    ],
+    "M4": []
+   },
+   "layout_component": false,
+   "wrap_fits_M2": false,
+   "spelling_vs_set": "neither a spelling rule nor a selected set as modelled",
+   "models_fitting_all": []
+  }
+ },
+ "spelling_vs_set": "neither a spelling rule nor a selected set as modelled",
+ "layout_component": "inconclusive (instrument)",
+ "wrap_alone_fits_M2": false,
+ "models_fitting_all": [],
+ "natural_gate": {
+  "g_nat": 0.010674621350504603,
+  "voynich_phi_ex_LM": 0.09003266684408984,
+  "beyond_natural_layout": true
+ },
+ "B18": {
+  "eval": 11,
+  "full": 3
+ }
+}

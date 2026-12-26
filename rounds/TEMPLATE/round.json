@@ -1,0 +1,15 @@
+{
+  "round": "c000",
+  "title": "<short title>",
+  "question": "<one sentence, as in the prereg>",
+  "proposed_in": "https://github.com/deucebucket/voynich/issues/<n>",
+  "prereg_pr": "https://github.com/deucebucket/voynich/pull/<n>",
+  "results_pr": "https://github.com/deucebucket/voynich/pull/<n>",
+  "contributors": ["<github-handle>"],
+  "verdict_token": "<VERDICT_TOKEN>",
+  "proposed_grade": "Holds | Partial Support | Not interpretable",
+  "null_strength": "STRONG | WEAK | MIXED | N/A",
+  "null_basis": "<power figure or positive-control detection rate>",
+  "scope": "<what the result covers, for Holds rows>",
+  "reproduce": {"commands": ["python3 scripts/01_controls.py", "python3 scripts/02_voynich.py"], "timeout": 600}
+}

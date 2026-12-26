@@ -1,0 +1,29 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "cheshire-2019-proto-romance"
+title: "Cheshire 2019: the text is 'calligraphic proto-Romance' in a proto-Italic alphabet (his proposal)"
+family: "language"
+owner_words: null
+owner_sources: null
+issues: []
+predictions:
+  - "His sign table applied to running text yields Romance words"
+simulator: null
+positive_controls:
+nulls:
+gates:
+  G1:
+    status: "stated"
+    evidence: "ledger/claims/cheshire-proto-romance.md; Cheshire, Romance Studies 37(1), 2019, doi:10.1080/02639904.2019.1599566"
+  G2:
+    status: "untested"
+    evidence: "Sign table not machine-readable: the publisher returned HTTP 403 and the 2018 preprint (lingbuzz/003808) gives the alphabet as an image; not bypassed, not transcribed by eye."
+  G3:
+    status: "untested"
+    evidence: "Not run."
+  G4:
+    status: "untested"
+    evidence: "The specific mapping is not tested. The class (one fixed one-to-one sign-to-letter mapping into Latin or Italian) is bounded by constraint K23 (rounds 1 and 10)."
+  G5:
+    status: "untested"
+    evidence: "Not run."
+verdict: "Not tested as his mapping; the class of fixed one-to-one substitutions into Latin/Italian is already not supported (K23). Shown as his proposal."

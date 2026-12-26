@@ -1,0 +1,34 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "hybrid-latin-italian-like-layers"
+title: "Hybrid vocabulary with layers as close as Latin and Italian, or an Italian-like borrowed layer"
+family: "language"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #66"
+  - "docs/ideas/2026-11-18-hybrid-compounds-phrases.md"
+issues: [66]
+predictions:
+  - "A mixture of two Latin/Italian-like layers is recovered at ARI >= 0.8 at k=2"
+simulator: null
+positive_controls:
+  - "Latin+Italian mixtures at 50/50, 70/30, 90/10 and an Italian-model borrowed layer: none detected (ARI -0.07 to 0.33; supervised ceiling only 0.45 to 0.59)"
+nulls:
+  - "Order-2 single-model null, 30 seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "results13/prereg13.json; scripts13/REPORT13_HYBRID_COMPOUNDS_PHRASES.md #66 criteria."
+  G2:
+    status: "blind"
+    evidence: "scripts13/REPORT13_HYBRID_COMPOUNDS_PHRASES.md, #66 positive controls: Latin+Italian at any proportion and the Italian-like layer are not detected, because the two languages share most short spellings. Round 15d (scripts15d/REPORT15d_HYBRIDS.md) confirms the blindness for the distance battery: identification control FAIL (a parent in the top 3 in 39% of segment and word cells against an 80% bar)."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #66."
+  G4:
+    status: "untested"
+    evidence: "Not judged (blind)."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #66."
+verdict: "Blind: the method cannot see a layer as close as Latin versus Italian, so such a hybrid is neither supported nor refuted."

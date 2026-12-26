@@ -1,0 +1,250 @@
+{
+ "items": [
+  {
+   "name": "f43v l10 f_flatbar (Owner's case)",
+   "page": "f43v",
+   "line": "f43v:10",
+   "box": [
+    2445,
+    935,
+    2504,
+    1016
+   ],
+   "expect": "intrusion",
+   "src": "font v3 f_flatbar source (results95/font_v3/masters.json)",
+   "instance_ids": [
+    "f43v.10.53",
+    "f43v.10.54",
+    "f43v.10.55"
+   ],
+   "matched": {
+    "id": "f43v.10.54",
+    "eva": "f",
+    "box_frame": [
+     2472.0,
+     922.6,
+     2495.0,
+     993.8
+    ],
+    "iou": 0.267,
+    "primary": "INTRUSION",
+    "labels": {
+     "INTRUSION": 0.9644
+    },
+    "foreign_by": {
+     "9": 0.4798433429432942
+    }
+   },
+   "overlapping": [
+    {
+     "id": "f43v.10.53",
+     "eva": "y",
+     "primary": "CLEAN",
+     "labels": {},
+     "foreign_by": {}
+    },
+    {
+     "id": "f43v.10.54",
+     "eva": "f",
+     "primary": "INTRUSION",
+     "labels": {
+      "INTRUSION": 0.9644
+     },
+     "foreign_by": {
+      "9": 0.4798433429432942
+     }
+    },
+    {
+     "id": "f43v.10.55",
+     "eva": "o",
+     "primary": "MERGED",
+     "labels": {
+      "MERGED": 0.9981
+     },
+     "foreign_by": {}
+    }
+   ],
+   "pass": true
+  },
+  {
+   "name": "f43v l10 p (font agent)",
+   "page": "f43v",
+   "line": "f43v:10",
+   "box": [
+    1769,
+    935,
+    1806,
+    985
+   ],
+   "expect": "intrusion",
+   "src": "font agent message, round-17 frame",
+   "instance_ids": [
+    "f43v.10.29",
+    "f43v.10.30"
+   ],
+   "matched": {
+    "id": "f43v.10.29",
+    "eva": "p",
+    "box_frame": [
+     1746.0,
+     917.8,
+     1792.0,
+     993.8
+    ],
+    "iou": 0.274,
+    "primary": "AMBIGUOUS",
+    "labels": {
+     "AMBIGUOUS": 0.9832,
+     "INTRUSION": 0.9995,
+     "SPLIT": 0.8306
+    },
+    "foreign_by": {
+     "9": 0.9028336752117845
+    }
+   },
+   "overlapping": [
+    {
+     "id": "f43v.10.29",
+     "eva": "p",
+     "primary": "AMBIGUOUS",
+     "labels": {
+      "AMBIGUOUS": 0.9832,
+      "INTRUSION": 0.9995,
+      "SPLIT": 0.8306
+     },
+     "foreign_by": {
+      "9": 0.9028336752117845
+     }
+    },
+    {
+     "id": "f43v.10.30",
+     "eva": "y",
+     "primary": "CLEAN",
+     "labels": {},
+     "foreign_by": {}
+    }
+   ],
+   "pass": true
+  },
+  {
+   "name": "f43v l10 paragraph t (font agent)",
+   "page": "f43v",
+   "line": "f43v:10",
+   "box": [
+    835,
+    935,
+    845,
+    994
+   ],
+   "expect": "intrusion",
+   "src": "font agent message, round-17 frame",
+   "instance_ids": [
+    "f43v.10.0"
+   ],
+   "matched": {
+    "id": "f43v.10.0",
+    "eva": "t",
+    "box_frame": [
+     811.1,
+     924.3,
+     855.0,
+     994.5
+    ],
+    "iou": 0.191,
+    "primary": "INTRUSION",
+    "labels": {
+     "INTRUSION": 1.0
+    },
+    "foreign_by": {
+     "9": 1.9273307345221982
+    }
+   },
+   "overlapping": [
+    {
+     "id": "f43v.10.0",
+     "eva": "t",
+     "primary": "INTRUSION",
+     "labels": {
+      "INTRUSION": 1.0
+     },
+     "foreign_by": {
+      "9": 1.9273307345221982
+     }
+    }
+   ],
+   "pass": true
+  },
+  {
+   "name": "f43v l10 y (font agent, negative)",
+   "page": "f43v",
+   "line": "f43v:10",
+   "box": [
+    1425,
+    975,
+    1450,
+    1013
+   ],
+   "expect": "not intrusion",
+   "src": "font agent message, round-17 frame",
+   "instance_ids": [
+    "f43v.10.18"
+   ],
+   "matched": {
+    "id": "f43v.10.18",
+    "eva": "y",
+    "box_frame": [
+     1422.0,
+     966.8,
+     1453.9,
+     1010.9
+    ],
+    "iou": 0.615,
+    "primary": "CLEAN",
+    "labels": {},
+    "foreign_by": {}
+   },
+   "overlapping": [
+    {
+     "id": "f43v.10.18",
+     "eva": "y",
+     "primary": "CLEAN",
+     "labels": {},
+     "foreign_by": {}
+    }
+   ],
+   "pass": true
+  },
+  {
+   "name": "f54r @165 (line 11, the row round 17 missed)",
+   "page": "f54r",
+   "line": "f54r:11",
+   "eva": "@165",
+   "expect": "located",
+   "row_y": 2794.5,
+   "instance_ids": [
+    "f54r.11.27"
+   ],
+   "matched": {
+    "id": "f54r.11.27",
+    "box_frame": [
+     1429.0,
+     2756.8,
+     1485.2,
+     2837.7
+    ],
+    "primary": "INTRUSION",
+    "labels": {
+     "INTRUSION": 0.969
+    },
+    "foreign_by": {
+     "10": 0.27721378056765766,
+     "12": 0.21697240752389196
+    },
+    "own_len": 2.773
+   },
+   "y_centre": 2797.2,
+   "pass": true,
+   "note": "own ink = strokes owned by line 11 only (by construction); INTRUSION here would mean ink owned by lines 10/12 inside its window, which is reported, not tuned"
+  }
+ ]
+}

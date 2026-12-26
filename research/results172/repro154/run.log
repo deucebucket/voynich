@@ -1,0 +1,28 @@
+=== ROUND 154: M4_LEXICALIZED_ORDERED_BARCODE — ATTACKING ROUND 150'S 4 BLOCKERS ===
+
+--- STEP 1: BLIND CONTROL GATES ---
+  GATE 1 (voynich_FIT vs EVAL): 14/14, D=0.9829 -> PASS
+  GATE 2 (Neg Controls): prose D=7.167, shuf D=5.4713 -> PASS
+  GATE 5 (Parameter Budget): active FIT parameters = 928 <= 1,500 -> PASS
+  GATE 3 (R121 Detector on FIT): PC turn=1.1268(p=0.0033, facing=0.9581) | NC turn=1.0118 -> PASS
+  GATE 4a (Zero FIT-Word Memorization): J(M4c, FIT)=0.1503, J(M4c, EVAL)=0.1154, excess=+0.0349 (<=0.05) -> PASS
+  GATE 4b (Flat FIT-Unigram Bag NC): D=5.7834, cpl_met=False, slot_bal=0.197 -> PASS
+=== ALL 5 ROUND 154 BLIND CONTROL GATES: PASS ===
+
+--- STEP 2: FIT-ONLY HYPERPARAMETER CALIBRATION (against voynich_FIT only!) ---
+  FIT grid b=0.6 tw=0.16 lp=1.0 col=0.07 sf=0.65 ls=0.14 -> D_fit=5.039 (3/14, 11/26) h2=2.734 F1=0.8911 wl=4.2603 qo=0.5366 ch=0.3095 nw=0.9931 w1=0.0045 Rls=0.4691 | worst: mg_excl:+14.8 phi_ex:-11.0 later_rarer:-9.9 F1:+9.2
+  FIT grid b=0.65 tw=0.14 lp=1.1 col=0.09 sf=0.72 ls=0.14 -> D_fit=5.744 (2/14, 9/26) h2=2.6916 F1=0.8981 wl=4.1524 qo=0.7688 ch=0.3949 nw=0.9829 w1=0.0094 Rls=0.5005 | worst: qo_o:+28.7 mg_excl:-14.2 later_rarer:+13.9 F1:+11.1
+  FIT grid b=0.55 tw=0.12 lp=0.9 col=0.11 sf=0.7 ls=0.12 -> D_fit=5.490 (4/14, 11/26) h2=2.7226 F1=0.9126 wl=4.0504 qo=0.6878 ch=0.3699 nw=0.9808 w1=0.0207 Rls=0.4561 | worst: later_rarer:+19.8 qo_o:+19.1 F1:+15.2 mg_excl:+14.4
+  FIT grid b=0.62 tw=0.12 lp=1.2 col=0.08 sf=0.76 ls=0.12 -> D_fit=4.911 (3/14, 12/26) h2=2.5585 F1=0.8513 wl=4.331 qo=0.64 ch=0.3888 nw=0.9866 w1=0.0075 Rls=0.4747 | worst: mg_excl:+14.9 qo_o:+13.4 later_rarer:+13.4 phi_ex:-9.0
+  FIT grid b=0.58 tw=0.15 lp=1.0 col=0.06 sf=0.68 ls=0.16 -> D_fit=5.394 (5/14, 14/26) h2=2.8204 F1=0.8909 wl=4.2568 qo=0.681 ch=0.3932 nw=0.9918 w1=0.0015 Rls=0.4841 | worst: qo_o:+18.3 mg_excl:+14.5 phi_ex:-11.7 F1:+9.1
+  FIT grid b=0.68 tw=0.13 lp=1.1 col=0.1 sf=0.74 ls=0.14 -> D_fit=4.709 (7/14, 15/26) h2=2.6232 F1=0.8708 wl=4.4741 qo=0.6651 ch=0.3438 nw=0.9822 w1=0.0154 Rls=0.4893 | worst: qo_o:+16.4 phi_ex:-13.1 later_rarer:+9.6 R_ls:+8.1
+  LOCKED FIT config: b=0.68, tw=0.13, lp=1.1, col=0.1, cp=0.07, sf=0.74, ls=0.14 (D_fit=4.709)
+
+--- STEP 3: HELD-OUT EVALUATION ON voynich_EVAL (M4a -> M4b -> M4c, 4 seeds each) ---
+  [M4a_morph_3slot         ] D=5.9819 ( 3/14, 11/26, viable_3sd=False) | h2=2.3882 F1=0.9343 wl=4.1758 cpl=1.088 nw=0.9977 w1=0.0033 | slot_bal=0.703 R121_t=1.0574 (72.2s)
+  [M4b_plus_lexicalization ] D=5.4042 ( 2/14, 10/26, viable_3sd=False) | h2=2.7805 F1=0.8931 wl=4.1933 cpl=1.1394 nw=0.9987 w1=0.0011 | slot_bal=0.64 R121_t=1.1119 (75.9s)
+  [M4c_plus_phrase_order   ] D=4.8712 ( 5/14, 13/26, viable_3sd=False) | h2=2.7139 F1=0.9192 wl=4.194 cpl=1.1156 nw=0.9798 w1=0.0122 | slot_bal=0.864 R121_t=1.1107 (87.4s)
+  [M4c FULL-BOOK R121] turn=1.2904 (z=11.68, p=0.002) | facing=0.9593 (p=0.8982)
+
+=== ROUND 154 VERDICT: PARTIAL_OR_NO_IMPROVEMENT (M3 D=5.4332 -> M4a 5.9819 -> M4b 5.4042 -> M4c 4.8712, 5/14, 13/26) ===
+Saved results154/eval_154.json & figure in 386.1s

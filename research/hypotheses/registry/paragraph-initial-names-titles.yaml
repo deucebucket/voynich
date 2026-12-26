@@ -1,0 +1,34 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "paragraph-initial-names-titles"
+title: "Paragraph-first words (and labels) are names, titles or headwords of their paragraph"
+family: "language"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #69"
+  - "docs/ideas/2026-11-18-rare-words-names-titles.md"
+issues: [69]
+predictions:
+  - "Rare words are bursty on pages; paragraph-first words recur in their own paragraph or page; label words recur in the text of their page"
+simulator: null
+positive_controls:
+  - "Injected unique titles at paragraph starts detected on all four languages down to 25% injection (P1); echoed titles detected on 3 of 4; planted labels detected at q = 0.1 (z +34 to +39)"
+nulls:
+  - "within_page, within_line, within_paragraph, same_line_position, within_section, pi_swap_section; 30 seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts14/positional/criteria.py (criteria N1-N3 written before the tests)."
+  G2:
+    status: "detectable"
+    evidence: "scripts14/REPORT14_RARE_WORDS.md, Test 3 positive controls and scorecard (P1 detected, sensitivity 25%; planted labels q = 0.1 detected)."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #69."
+  G4:
+    status: "rejected"
+    evidence: "scripts14/REPORT14_RARE_WORDS.md scorecard: N1 burstiness fail (same-page 2.3% vs 1.4%, z +2.6); N2 headword echo fail (1.3% recur, z -0.1); N3 labels fail (10.8% vs 8.5%, z +2.2). Names recurring in their paragraph, label-text links and page clustering are not seen. Rechecked on corpus 10b (REPORT10b_CORPUS_FIX.md, results10b/paragraph_initial_recheck.json): paragraph-opener once-only rate 50.9% (n 739) against 49.0% (n 712) on the round-10 corpus; no conclusion changes. Round 91 (scripts91/REPORT91_OPENER_KEY.md, T4): openers do not echo their own paragraph (z +1.4; title control +104) and only 39% of opener types occur in any body."
+  G5:
+    status: "partial"
+    evidence: "scripts14/REPORT14_RARE_WORDS.md criterion C5 (the paragraph-start effect itself): holds in Currier A (z +11.4) and B (+22.5), hands 1 to 3 and five sections. This applies to the effect, not to the name-like reading. No second transcription run."
+verdict: "Nothing name-like or title-like in the recurrence tests (burstiness, echo, label links all fail); labels are a separate rare-word population (36.4% once-only vs 21.4% shuffle). Narrow: tests how names behave, not what the words are. Round 29 (#170): remainders after stripping the opener gallows are not rarer than ordinary line-initial words (p 0.36); round 36 T3: labels do not recur on their own page beyond a shuffled-label null."

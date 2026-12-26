@@ -1,0 +1,31 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "homophonic-cipher"
+title: "Homophonic substitution (several glyphs per plaintext letter) flattening glyph frequencies"
+family: "cipher"
+owner_words: null
+owner_sources: null
+issues: [39]
+predictions:
+  - "Some homophone count k reaches Voynich's H2 of about 2.59 together with its repetition and word-level lift"
+simulator: null
+positive_controls:
+  - "Planned: a known k-homophone cipher detected and k recovered within tolerance"
+nulls:
+  - "Planned: 30+ own-shuffle seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "Issue #39 'What to do'."
+  G2:
+    status: "untested"
+    evidence: "REPORT10_FOUNDATION.md item 1 leaves the solver rerun open."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #39."
+  G4:
+    status: "untested"
+    evidence: "No test run. Planned in issue #39."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #39."
+verdict: "Not tested on clean corpora (#39 open)."

@@ -1,0 +1,95 @@
+{
+  "generated_at": "2026-11-24 06:10:25",
+  "n_pools": 69,
+  "n_exact_pairings": 945,
+  "scale_diagnostics": {
+    "hue": {
+      "within_page_sd": 35.263,
+      "leaf_mean_sd": 28.863,
+      "total_pool_sd": 39.212
+    },
+    "chroma": {
+      "within_page_sd": 2.86,
+      "leaf_mean_sd": 1.058,
+      "total_pool_sd": 2.782
+    }
+  },
+  "NC_PERM_LEAF": {
+    "hue": {
+      "n_seeds": 200,
+      "fpr_ICC_pool": 0.06,
+      "fpr_ICC_leaf": 0.055,
+      "fpr_D_conj": 0.07,
+      "pass": true
+    },
+    "chroma": {
+      "n_seeds": 200,
+      "fpr_ICC_pool": 0.075,
+      "fpr_ICC_leaf": 0.07,
+      "fpr_D_conj": 0.035,
+      "pass": true
+    }
+  },
+  "PC_BIFOL": {
+    "hue": {
+      "offset_1p0_within_page_sd": {
+        "sigma": 35.263,
+        "n_seeds": 150,
+        "mean_ICC_pool": 0.4634,
+        "mean_ICC_leaf": 0.5575,
+        "power_ICC_pool": 0.4,
+        "power_ICC_leaf": 0.3267,
+        "power_D_conj": 0.52
+      },
+      "offset_1p5_within_page_sd": {
+        "sigma": 52.895,
+        "n_seeds": 150,
+        "mean_ICC_pool": 0.6565,
+        "mean_ICC_leaf": 0.7556,
+        "power_ICC_pool": 0.8,
+        "power_ICC_leaf": 0.7133,
+        "power_D_conj": 0.8
+      },
+      "offset_2p0_leaf_sd": {
+        "sigma": 57.727,
+        "n_seeds": 150,
+        "mean_ICC_pool": 0.6938,
+        "mean_ICC_leaf": 0.7834,
+        "power_ICC_pool": 0.8667,
+        "power_ICC_leaf": 0.78,
+        "power_D_conj": 0.86
+      }
+    },
+    "chroma": {
+      "offset_1p0_within_page_sd": {
+        "sigma": 2.86,
+        "n_seeds": 150,
+        "mean_ICC_pool": 0.5127,
+        "mean_ICC_leaf": 0.8715,
+        "power_ICC_pool": 0.9267,
+        "power_ICC_leaf": 0.9533,
+        "power_D_conj": 0.8667
+      },
+      "offset_1p5_within_page_sd": {
+        "sigma": 4.29,
+        "n_seeds": 150,
+        "mean_ICC_pool": 0.6966,
+        "mean_ICC_leaf": 0.942,
+        "power_ICC_pool": 0.98,
+        "power_ICC_leaf": 0.9867,
+        "power_D_conj": 0.9933
+      },
+      "offset_2p0_leaf_sd": {
+        "sigma": 2.115,
+        "n_seeds": 150,
+        "mean_ICC_pool": 0.3492,
+        "mean_ICC_leaf": 0.7754,
+        "power_ICC_pool": 0.7067,
+        "power_ICC_leaf": 0.7733,
+        "power_D_conj": 0.6667
+      }
+    }
+  },
+  "all_controls_pass": true,
+  "elapsed_sec": 8.84
+}

@@ -1,0 +1,729 @@
+{
+ "round": 164,
+ "phase": "controls",
+ "corpus_meta": {
+  "FORME_OF_CURY": {
+   "genre": "INSTRUCTION",
+   "lang": "Middle English",
+   "n_entries": 277,
+   "n_tokens": 16350,
+   "n_sblocks": 7,
+   "median_entry_len": 50.0
+  },
+  "MASTER_OF_GAME": {
+   "genre": "INSTRUCTION",
+   "lang": "English (modernised ME)",
+   "n_entries": 88,
+   "n_tokens": 43806,
+   "n_sblocks": 10,
+   "median_entry_len": 313.5
+  },
+  "CENNINI": {
+   "genre": "INSTRUCTION",
+   "lang": "Italian (Tuscan)",
+   "n_entries": 189,
+   "n_tokens": 33560,
+   "n_sblocks": 15,
+   "median_entry_len": 130.0
+  },
+  "MANDEVILLE": {
+   "genre": "TRAVEL",
+   "lang": "English (modernised ME)",
+   "n_entries": 604,
+   "n_tokens": 79550,
+   "n_sblocks": 37,
+   "median_entry_len": 112.0
+  },
+  "MILIONE": {
+   "genre": "TRAVEL",
+   "lang": "Italian (Tuscan)",
+   "n_entries": 184,
+   "n_tokens": 51044,
+   "n_sblocks": 19,
+   "median_entry_len": 181.5
+  },
+  "HILDEGARD_CC": {
+   "genre": "WOMENS_MED",
+   "lang": "Latin",
+   "n_entries": 591,
+   "n_tokens": 75112,
+   "n_sblocks": 35,
+   "median_entry_len": 91.0
+  },
+  "latin_bede": {
+   "genre": "GENERIC",
+   "lang": "Latin",
+   "n_entries": 274,
+   "n_tokens": 34873,
+   "n_sblocks": 16,
+   "median_entry_len": 117.0
+  },
+  "latin_caesar": {
+   "genre": "GENERIC",
+   "lang": "Latin",
+   "n_entries": 273,
+   "n_tokens": 34873,
+   "n_sblocks": 16,
+   "median_entry_len": 116.0
+  }
+ },
+ "class_samples": {
+  "INSTRUCTION": {
+   "n": 30,
+   "by_text": {
+    "CENNINI": 13,
+    "FORME_OF_CURY": 7,
+    "MASTER_OF_GAME": 10
+   }
+  },
+  "TRAVEL": {
+   "n": 30,
+   "by_text": {
+    "MANDEVILLE": 15,
+    "MILIONE": 15
+   }
+  },
+  "WOMENS_MED": {
+   "n": 30,
+   "by_text": {
+    "HILDEGARD_CC": 30
+   }
+  },
+  "GENERIC": {
+   "n": 30,
+   "by_text": {
+    "latin_bede": 15,
+    "latin_caesar": 15
+   }
+  }
+ },
+ "PC_GENRE_SEPARATION": {
+  "tests": {
+   "T_ALL": {
+    "acc": 0.6666666666666666,
+    "p": 0.000999000999000999,
+    "n": 120,
+    "classes": [
+     "GENERIC",
+     "INSTRUCTION",
+     "TRAVEL",
+     "WOMENS_MED"
+    ],
+    "confusion": {
+     "GENERIC->GENERIC": 27,
+     "GENERIC->WOMENS_MED": 3,
+     "INSTRUCTION->INSTRUCTION": 14,
+     "INSTRUCTION->TRAVEL": 16,
+     "TRAVEL->INSTRUCTION": 16,
+     "TRAVEL->TRAVEL": 12,
+     "TRAVEL->WOMENS_MED": 2,
+     "WOMENS_MED->GENERIC": 2,
+     "WOMENS_MED->TRAVEL": 1,
+     "WOMENS_MED->WOMENS_MED": 27
+    },
+    "p_holm": 0.004995004995004995,
+    "pass": false
+   },
+   "T_GENRES": {
+    "acc": 0.5666666666666667,
+    "p": 0.000999000999000999,
+    "n": 90,
+    "classes": [
+     "INSTRUCTION",
+     "TRAVEL",
+     "WOMENS_MED"
+    ],
+    "confusion": {
+     "INSTRUCTION->INSTRUCTION": 11,
+     "INSTRUCTION->TRAVEL": 18,
+     "INSTRUCTION->WOMENS_MED": 1,
+     "TRAVEL->INSTRUCTION": 19,
+     "TRAVEL->TRAVEL": 11,
+     "WOMENS_MED->INSTRUCTION": 1,
+     "WOMENS_MED->WOMENS_MED": 29
+    },
+    "p_holm": 0.004995004995004995,
+    "pass": false
+   },
+   "T_INSTRUCTION_vs_GENERIC": {
+    "acc": 1.0,
+    "p": 0.000999000999000999,
+    "n": 60,
+    "classes": [
+     "GENERIC",
+     "INSTRUCTION"
+    ],
+    "confusion": {
+     "GENERIC->GENERIC": 30,
+     "INSTRUCTION->INSTRUCTION": 30
+    },
+    "p_holm": 0.004995004995004995,
+    "pass": true
+   },
+   "T_TRAVEL_vs_GENERIC": {
+    "acc": 1.0,
+    "p": 0.000999000999000999,
+    "n": 60,
+    "classes": [
+     "GENERIC",
+     "TRAVEL"
+    ],
+    "confusion": {
+     "GENERIC->GENERIC": 30,
+     "TRAVEL->TRAVEL": 30
+    },
+    "p_holm": 0.004995004995004995,
+    "pass": true
+   },
+   "T_WOMENS_MED_vs_GENERIC": {
+    "acc": 0.95,
+    "p": 0.000999000999000999,
+    "n": 60,
+    "classes": [
+     "GENERIC",
+     "WOMENS_MED"
+    ],
+    "confusion": {
+     "GENERIC->GENERIC": 28,
+     "GENERIC->WOMENS_MED": 2,
+     "WOMENS_MED->GENERIC": 1,
+     "WOMENS_MED->WOMENS_MED": 29
+    },
+    "p_holm": 0.004995004995004995,
+    "pass": true
+   }
+  },
+  "pass": false
+ },
+ "DIAG_STRUCT_SEPARATION": {
+  "tests": {
+   "T_ALL": {
+    "acc": 0.49166666666666664,
+    "p": 0.000999000999000999,
+    "n": 120,
+    "classes": [
+     "GENERIC",
+     "INSTRUCTION",
+     "TRAVEL",
+     "WOMENS_MED"
+    ],
+    "confusion": {
+     "GENERIC->GENERIC": 24,
+     "GENERIC->INSTRUCTION": 1,
+     "GENERIC->TRAVEL": 2,
+     "GENERIC->WOMENS_MED": 3,
+     "INSTRUCTION->GENERIC": 4,
+     "INSTRUCTION->INSTRUCTION": 8,
+     "INSTRUCTION->TRAVEL": 14,
+     "INSTRUCTION->WOMENS_MED": 4,
+     "TRAVEL->GENERIC": 2,
+     "TRAVEL->INSTRUCTION": 19,
+     "TRAVEL->TRAVEL": 5,
+     "TRAVEL->WOMENS_MED": 4,
+     "WOMENS_MED->GENERIC": 5,
+     "WOMENS_MED->INSTRUCTION": 2,
+     "WOMENS_MED->TRAVEL": 1,
+     "WOMENS_MED->WOMENS_MED": 22
+    },
+    "p_holm": 0.004995004995004995,
+    "pass": false
+   },
+   "T_GENRES": {
+    "acc": 0.4444444444444444,
+    "p": 0.05194805194805195,
+    "n": 90,
+    "classes": [
+     "INSTRUCTION",
+     "TRAVEL",
+     "WOMENS_MED"
+    ],
+    "confusion": {
+     "INSTRUCTION->INSTRUCTION": 10,
+     "INSTRUCTION->TRAVEL": 12,
+     "INSTRUCTION->WOMENS_MED": 8,
+     "TRAVEL->INSTRUCTION": 18,
+     "TRAVEL->TRAVEL": 6,
+     "TRAVEL->WOMENS_MED": 6,
+     "WOMENS_MED->INSTRUCTION": 4,
+     "WOMENS_MED->TRAVEL": 2,
+     "WOMENS_MED->WOMENS_MED": 24
+    },
+    "p_holm": 0.05194805194805195,
+    "pass": false
+   },
+   "T_INSTRUCTION_vs_GENERIC": {
+    "acc": 0.7666666666666667,
+    "p": 0.000999000999000999,
+    "n": 60,
+    "classes": [
+     "GENERIC",
+     "INSTRUCTION"
+    ],
+    "confusion": {
+     "GENERIC->GENERIC": 26,
+     "GENERIC->INSTRUCTION": 4,
+     "INSTRUCTION->GENERIC": 10,
+     "INSTRUCTION->INSTRUCTION": 20
+    },
+    "p_holm": 0.004995004995004995,
+    "pass": false
+   },
+   "T_TRAVEL_vs_GENERIC": {
+    "acc": 0.8833333333333333,
+    "p": 0.000999000999000999,
+    "n": 60,
+    "classes": [
+     "GENERIC",
+     "TRAVEL"
+    ],
+    "confusion": {
+     "GENERIC->GENERIC": 27,
+     "GENERIC->TRAVEL": 3,
+     "TRAVEL->GENERIC": 4,
+     "TRAVEL->TRAVEL": 26
+    },
+    "p_holm": 0.004995004995004995,
+    "pass": true
+   },
+   "T_WOMENS_MED_vs_GENERIC": {
+    "acc": 0.8333333333333334,
+    "p": 0.000999000999000999,
+    "n": 60,
+    "classes": [
+     "GENERIC",
+     "WOMENS_MED"
+    ],
+    "confusion": {
+     "GENERIC->GENERIC": 25,
+     "GENERIC->WOMENS_MED": 5,
+     "WOMENS_MED->GENERIC": 5,
+     "WOMENS_MED->WOMENS_MED": 25
+    },
+    "p_holm": 0.004995004995004995,
+    "pass": true
+   }
+  },
+  "pass": false
+ },
+ "DIAG_LOTO": {
+  "FULL": {
+   "FORME_OF_CURY": {
+    "genre": "INSTRUCTION",
+    "n_blocks": 7,
+    "own_genre_share": 0.0,
+    "assigned": {
+     "TRAVEL": 7
+    }
+   },
+   "MASTER_OF_GAME": {
+    "genre": "INSTRUCTION",
+    "n_blocks": 10,
+    "own_genre_share": 0.1,
+    "assigned": {
+     "TRAVEL": 9,
+     "INSTRUCTION": 1
+    }
+   },
+   "CENNINI": {
+    "genre": "INSTRUCTION",
+    "n_blocks": 15,
+    "own_genre_share": 0.2,
+    "assigned": {
+     "WOMENS_MED": 4,
+     "TRAVEL": 8,
+     "INSTRUCTION": 3
+    }
+   },
+   "MANDEVILLE": {
+    "genre": "TRAVEL",
+    "n_blocks": 37,
+    "own_genre_share": 0.0,
+    "assigned": {
+     "INSTRUCTION": 36,
+     "WOMENS_MED": 1
+    }
+   },
+   "MILIONE": {
+    "genre": "TRAVEL",
+    "n_blocks": 19,
+    "own_genre_share": 0.05263157894736842,
+    "assigned": {
+     "INSTRUCTION": 18,
+     "TRAVEL": 1
+    }
+   }
+  },
+  "STRUCT": {
+   "FORME_OF_CURY": {
+    "genre": "INSTRUCTION",
+    "n_blocks": 7,
+    "own_genre_share": 0.0,
+    "assigned": {
+     "TRAVEL": 7
+    }
+   },
+   "MASTER_OF_GAME": {
+    "genre": "INSTRUCTION",
+    "n_blocks": 10,
+    "own_genre_share": 0.1,
+    "assigned": {
+     "TRAVEL": 5,
+     "GENERIC": 3,
+     "INSTRUCTION": 1,
+     "WOMENS_MED": 1
+    }
+   },
+   "CENNINI": {
+    "genre": "INSTRUCTION",
+    "n_blocks": 15,
+    "own_genre_share": 0.26666666666666666,
+    "assigned": {
+     "WOMENS_MED": 6,
+     "TRAVEL": 1,
+     "GENERIC": 4,
+     "INSTRUCTION": 4
+    }
+   },
+   "MANDEVILLE": {
+    "genre": "TRAVEL",
+    "n_blocks": 37,
+    "own_genre_share": 0.0,
+    "assigned": {
+     "INSTRUCTION": 34,
+     "GENERIC": 3
+    }
+   },
+   "MILIONE": {
+    "genre": "TRAVEL",
+    "n_blocks": 19,
+    "own_genre_share": 0.05263157894736842,
+    "assigned": {
+     "INSTRUCTION": 12,
+     "WOMENS_MED": 5,
+     "GENERIC": 1,
+     "TRAVEL": 1
+    }
+   }
+  }
+ },
+ "DIAG_SIGNATURE_PRESENCE": {
+  "CENNINI": {
+   "n_blocks": 15,
+   "open_z_ge3": 0.4,
+   "drift_z_ge3": 0.26666666666666666,
+   "means": {
+    "elen_logmean": 7.156905061943703,
+    "elen_cv": 0.7644415324123265,
+    "open_rep": 0.4230583227514174,
+    "open_z": 2.8202331271601953,
+    "drift_ratio": 1.2296758114893847,
+    "drift_z": 2.5187606661687543,
+    "h2": 3.317467341292167,
+    "wl": 4.284001831681309,
+    "ttr": 0.31096666666666667
+   },
+   "sds": {
+    "elen_logmean": 0.6238410888217184,
+    "elen_cv": 0.3790259088150403,
+    "open_rep": 0.329041081840802,
+    "open_z": 2.7974740147227357,
+    "drift_ratio": 0.25165524157452634,
+    "drift_z": 2.1097795113601365,
+    "h2": 0.026794935232360515,
+    "wl": 0.07854739628986308,
+    "ttr": 0.021771103609623296
+   }
+  },
+  "FORME_OF_CURY": {
+   "n_blocks": 7,
+   "open_z_ge3": 1.0,
+   "drift_z_ge3": 1.0,
+   "means": {
+    "elen_logmean": 5.719062215867148,
+    "elen_cv": 0.5601209980667958,
+    "open_rep": 0.9360284696097165,
+    "open_z": 5.9508566344056195,
+    "drift_ratio": 1.2132141842154476,
+    "drift_z": 4.681186413284121,
+    "h2": 3.2184457400427697,
+    "wl": 4.0572978834028595,
+    "ttr": 0.22007142857142856
+   },
+   "sds": {
+    "elen_logmean": 0.24099238776791818,
+    "elen_cv": 0.10820616640916196,
+    "open_rep": 0.07665531105510184,
+    "open_z": 1.0446053177257086,
+    "drift_ratio": 0.07566639057239953,
+    "drift_z": 0.8918049726410653,
+    "h2": 0.051692517120865596,
+    "wl": 0.13341596919647358,
+    "ttr": 0.02950766647758478
+   }
+  },
+  "HILDEGARD_CC": {
+   "n_blocks": 35,
+   "open_z_ge3": 0.2571428571428571,
+   "drift_z_ge3": 0.2857142857142857,
+   "means": {
+    "elen_logmean": 6.614209233885247,
+    "elen_cv": 0.7790840711023156,
+    "open_rep": 0.32712288765304937,
+    "open_z": 2.0165529704712566,
+    "drift_ratio": 1.1948630241061715,
+    "drift_z": 2.1829424700946922,
+    "h2": 3.42671260194897,
+    "wl": 5.196896305221877,
+    "ttr": 0.4170714285714286
+   },
+   "sds": {
+    "elen_logmean": 0.49549051445182,
+    "elen_cv": 0.17130734156630095,
+    "open_rep": 0.18498505410077312,
+    "open_z": 1.6070228209619803,
+    "drift_ratio": 0.1435266440560774,
+    "drift_z": 1.4657843621072815,
+    "h2": 0.03243544486374236,
+    "wl": 0.11308656390339862,
+    "ttr": 0.03632474906944277
+   }
+  },
+  "MANDEVILLE": {
+   "n_blocks": 37,
+   "open_z_ge3": 0.8648648648648649,
+   "drift_z_ge3": 0.3783783783783784,
+   "means": {
+    "elen_logmean": 6.757568337042122,
+    "elen_cv": 0.6124333845417206,
+    "open_rep": 0.7479316539418842,
+    "open_z": 4.3999611252658966,
+    "drift_ratio": 1.1707669246617904,
+    "drift_z": 2.6367507862949706,
+    "h2": 3.336677157725561,
+    "wl": 4.022714900040746,
+    "ttr": 0.2604459459459459
+   },
+   "sds": {
+    "elen_logmean": 0.48323975788988366,
+    "elen_cv": 0.1465722854744748,
+    "open_rep": 0.12474482969097693,
+    "open_z": 1.2157785202874327,
+    "drift_ratio": 0.15645298229756416,
+    "drift_z": 2.026774481262517,
+    "h2": 0.04401579301867236,
+    "wl": 0.08351019260320615,
+    "ttr": 0.018114904768581443
+   }
+  },
+  "MASTER_OF_GAME": {
+   "n_blocks": 10,
+   "open_z_ge3": 0.6,
+   "drift_z_ge3": 0.0,
+   "means": {
+    "elen_logmean": 8.185843679583432,
+    "elen_cv": 0.7930451997861183,
+    "open_rep": 0.5574786324786325,
+    "open_z": 3.219278347347371,
+    "drift_ratio": 1.1187528113536036,
+    "drift_z": 1.6433059155039118,
+    "h2": 3.3012819397494666,
+    "wl": 3.905208214472689,
+    "ttr": 0.23539999999999997
+   },
+   "sds": {
+    "elen_logmean": 0.9639637834054974,
+    "elen_cv": 0.3000825599707305,
+    "open_rep": 0.1703863893030391,
+    "open_z": 1.3194242074319071,
+    "drift_ratio": 0.07253123797639213,
+    "drift_z": 0.6944601231346702,
+    "h2": 0.042609257562328695,
+    "wl": 0.08850496431005136,
+    "ttr": 0.01649040124840306
+   }
+  },
+  "MILIONE": {
+   "n_blocks": 19,
+   "open_z_ge3": 0.2631578947368421,
+   "drift_z_ge3": 0.3684210526315789,
+   "means": {
+    "elen_logmean": 7.654842892467754,
+    "elen_cv": 0.7739840699476533,
+    "open_rep": 0.3901477177792967,
+    "open_z": 2.1331880991434597,
+    "drift_ratio": 1.2263612929171808,
+    "drift_z": 2.6775617955396367,
+    "h2": 3.2804271450148916,
+    "wl": 4.236134627456148,
+    "ttr": 0.29255263157894734
+   },
+   "sds": {
+    "elen_logmean": 0.4963339169048284,
+    "elen_cv": 0.2672120528194256,
+    "open_rep": 0.225896063640258,
+    "open_z": 2.001804283529967,
+    "drift_ratio": 0.09594408380205209,
+    "drift_z": 0.9796380229991696,
+    "h2": 0.022617481689138564,
+    "wl": 0.09067692971567914,
+    "ttr": 0.02835435236865082
+   }
+  },
+  "latin_bede": {
+   "n_blocks": 16,
+   "open_z_ge3": 0.4375,
+   "drift_z_ge3": 0.125,
+   "means": {
+    "elen_logmean": 6.665410948356038,
+    "elen_cv": 0.586340291598611,
+    "open_rep": 0.20091739884212795,
+    "open_z": 2.710153704556867,
+    "drift_ratio": 1.1378793178264524,
+    "drift_z": 1.7978439724844888,
+    "h2": 3.4420609885595157,
+    "wl": 6.093057166879333,
+    "ttr": 0.5891875
+   },
+   "sds": {
+    "elen_logmean": 0.308993349286436,
+    "elen_cv": 0.21553832047680782,
+    "open_rep": 0.15040750575088838,
+    "open_z": 2.7303998690427362,
+    "drift_ratio": 0.09307855750529502,
+    "drift_z": 1.3490131937074605,
+    "h2": 0.018896872566665623,
+    "wl": 0.22920295106279798,
+    "ttr": 0.0398358611471289
+   }
+  },
+  "latin_caesar": {
+   "n_blocks": 16,
+   "open_z_ge3": 0.5,
+   "drift_z_ge3": 0.125,
+   "means": {
+    "elen_logmean": 6.9261334270827914,
+    "elen_cv": 0.35013567561742465,
+    "open_rep": 0.26590259209744505,
+    "open_z": 3.30614316418376,
+    "drift_ratio": 1.1241428605636457,
+    "drift_z": 2.2366562318912355,
+    "h2": 3.4118117155585272,
+    "wl": 6.093376292422215,
+    "ttr": 0.544625
+   },
+   "sds": {
+    "elen_logmean": 0.1494792045332672,
+    "elen_cv": 0.09622174932303572,
+    "open_rep": 0.1962623571676185,
+    "open_z": 2.604083066860309,
+    "drift_ratio": 0.040917484618172226,
+    "drift_z": 0.7884400994320758,
+    "h2": 0.015497329674148111,
+    "wl": 0.11159444484960475,
+    "ttr": 0.02287028639960592
+   }
+  }
+ },
+ "NC_TOKSHUF": {
+  "INSTRUCTION": {
+   "fpr_open": 0.0,
+   "open_z_mean": 0.07437579916774455,
+   "fpr_drift_reported": 0.0
+  },
+  "TRAVEL": {
+   "fpr_open": 0.0,
+   "open_z_mean": 0.17602130553444667,
+   "fpr_drift_reported": 0.0
+  },
+  "WOMENS_MED": {
+   "fpr_open": 0.0,
+   "open_z_mean": -0.19889890502678317,
+   "fpr_drift_reported": 0.0
+  },
+  "GENERIC": {
+   "fpr_open": 0.0,
+   "open_z_mean": -0.07626309961030654,
+   "fpr_drift_reported": 0.0
+  }
+ },
+ "NC_CHAPSHUF": {
+  "INSTRUCTION": {
+   "fpr_drift": 0.0,
+   "drift_z_mean": -0.10368059802348556
+  },
+  "TRAVEL": {
+   "fpr_drift": 0.0,
+   "drift_z_mean": 0.0543198545353246
+  },
+  "WOMENS_MED": {
+   "fpr_drift": 0.0,
+   "drift_z_mean": -0.052796512303875276
+  },
+  "GENERIC": {
+   "fpr_drift": 0.0,
+   "drift_z_mean": -0.12917726280656486
+  }
+ },
+ "NC_SHUF_pass": true,
+ "PC_PLANT_OPEN": {
+  "power": 1.0,
+  "z_mean": 7.197299844701576,
+  "pass": true
+ },
+ "PC_PLANT_DRIFT": {
+  "power": 1.0,
+  "z_mean": 9.80091986621128,
+  "pass": true
+ },
+ "r107_tokens_per_text": {
+  "FORME_OF_CURY": 16350,
+  "MASTER_OF_GAME": 43806,
+  "CENNINI": 33560,
+  "MANDEVILLE": 79550,
+  "MILIONE": 51044,
+  "HILDEGARD_CC": 75112
+ },
+ "PC_KNOWN_FAR": {
+  "per_ref": {
+   "latin_bede": {
+    "D_mean": 7.876933333333333,
+    "D_sd": 0.09556671016600915,
+    "share_gt_6.5": 1.0,
+    "share_lt_5.5": 0.0
+   },
+   "italian_dante": {
+    "D_mean": 7.805303333333333,
+    "D_sd": 0.09266200531979146,
+    "share_gt_6.5": 1.0,
+    "share_lt_5.5": 0.0
+   }
+  },
+  "pass": true
+ },
+ "NC_FALSE_CLOSE": {
+  "pass": true
+ },
+ "PC_AXIS": {
+  "z_h2": 317.67198066626906,
+  "z_slot_balance": -8.692326933359217,
+  "pass": true
+ },
+ "PC_D_CLOSE_inherited_r163": {
+  "D_mean": 1.0055466666666668,
+  "share_lt_5.5": 1.0,
+  "pass": true
+ },
+ "gates": {
+  "PC_GENRE_SEPARATION": false,
+  "NC_SHUF": true,
+  "PC_PLANT_OPEN": true,
+  "PC_PLANT_DRIFT": true,
+  "PC_KNOWN_FAR": true,
+  "NC_FALSE_CLOSE": true,
+  "PC_D_CLOSE": true,
+  "PC_AXIS": true,
+  "all": false
+ },
+ "block_timing_sec_mean": 35.59958333333334,
+ "elapsed_sec": 1475.4
+}

@@ -1,0 +1,32 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "vadugwi-fitted-charges"
+title: "Words carry fitted unsigned (then signed) charges that improve held-out structure prediction (VADUGWI stage 2, pendulum physics)"
+family: "language"
+owner_words: null
+owner_sources: null
+issues: [50]
+predictions:
+  - "Unsigned charges improve held-out structure prediction over stage 1 on known languages"
+  - "A signed model must beat unsigned to be kept; charges fitted on one corpus hold on a disjoint one"
+simulator: null
+positive_controls:
+  - "Planned: held-out known-language text"
+nulls:
+  - "Planned: 30+ own-shuffle seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "Issue #50 acceptance criteria state the held-out improvement and unsigned-before-signed rule."
+  G2:
+    status: "untested"
+    evidence: "No test run. Planned in issue #50."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #50."
+  G4:
+    status: "untested"
+    evidence: "No test run. Planned in issue #50."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #50."
+verdict: "Not tested. Gated behind stage 1 (#49). The lineage's recorded accuracy figures were never rerun."

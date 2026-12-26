@@ -1,0 +1,33 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "gallows-scope-marker"
+title: "The paragraph-initial gallows marks a scope: a flat effect over its first line (or a short stretch) that switches off at the line break"
+family: "layout-markup"
+owner_words: []
+owner_sources:
+  - "issue #99 (model (b), written by the project from the project owner's question about the P symbol; his hypothesis is recorded in gallows-operator-decay)"
+  - "scripts19/REPORT19_TEXT_STRUCTURE.md"
+issues: [99]
+predictions:
+  - "Rarity (once-only rate) is flat over the first line of a paragraph and drops at the line break; a step fits better than a decay by held-out likelihood"
+simulator: null
+positive_controls:
+  - "Synthetic flat heading-line scope recovered as step (decay minus step_line z -39.1); unmodified Bede credits nothing"
+nulls:
+  - "Within-page shuffles keeping paragraph structure (30 seeds); line-initial pseudo-anchors"
+gates:
+  G1:
+    status: "stated"
+    evidence: "results19/criteria.json written before any Voynich number (scripts19/REPORT19_TEXT_STRUCTURE.md)."
+  G2:
+    status: "detectable"
+    evidence: "scripts19/REPORT19_TEXT_STRUCTURE.md Test 3 controls: flat heading-line scope recovered as step; all pass."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "consistent"
+    evidence: "scripts19/REPORT19_TEXT_STRUCTURE.md Test 3: once-only is a step (decay minus step, paired z -2.9; all 740 openers -3.5); line-initial baseline anchors show no effect. REPORT10b_CORPUS_FIX.md: once-only 50.8% at word 1 of the first line, then 18 to 24% over words 2 to 10 and beyond, against 11.7% on later lines."
+  G5:
+    status: "partial"
+    evidence: "scripts19/REPORT19_TEXT_STRUCTURE.md: all 740 openers give the same pattern; the 10b table reproduces the round-10 shape. Not run on a second transliteration."
+verdict: "Consistent for rarity (once-only) only: it is flat across the first line and stops at the line break. Ending, prefix and length cannot separate a scope from a decay. This describes the first-line pattern; it does not say what the scope is for."

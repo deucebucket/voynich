@@ -1,0 +1,67 @@
+{
+ "positive_three_texts": {
+  "real": 0.9333333333333332,
+  "null_mean": 0.341,
+  "null_sd": 0.05763282007774198,
+  "z": 10.277708648202946,
+  "ratio": 2.7370478983382203,
+  "n_seeds": 50
+ },
+ "negative_bede_skeleton_sections": {
+  "real": 0.2531358885017422,
+  "null_mean": 0.2440052264808362,
+  "null_sd": 0.0595551690612369,
+  "z": 0.153314349784105,
+  "ratio": 1.0374199444519812,
+  "n_seeds": 50,
+  "n": {
+   "herbal": 82,
+   "biological": 10,
+   "pharmaceutical": 8,
+   "stars": 7
+  }
+ },
+ "positive_pass": true,
+ "negative_pass": true,
+ "voynich_A": {
+  "real": 0.8786764705882353,
+  "null_mean": 0.5079926470588236,
+  "null_sd": 0.07668282380140322,
+  "z": 4.8339876539944076,
+  "ratio": 1.7297031279401331,
+  "n_seeds": 50,
+  "n": {
+   "herbal": 85,
+   "pharmaceutical": 16
+  },
+  "chance": 0.5
+ },
+ "voynich_B": {
+  "real": 0.9501811594202899,
+  "null_mean": 0.32205425247902364,
+  "null_sd": 0.0703963039829503,
+  "z": 8.922725646127617,
+  "ratio": 2.950376068958065,
+  "n_seeds": 50,
+  "n": {
+   "herbal": 32,
+   "biological": 19,
+   "stars": 23
+  },
+  "chance": 0.3333333333333333
+ },
+ "pass": true,
+ "exploratory_within_hand2": {
+  "real": 1.0,
+  "null_mean": 0.5126315789473684,
+  "null_sd": 0.1272657729664093,
+  "z": 3.8295325576757246,
+  "ratio": 1.9507186858316221,
+  "n_seeds": 50,
+  "n": {
+   "herbal": 20,
+   "biological": 19
+  },
+  "chance": 0.5
+ }
+}

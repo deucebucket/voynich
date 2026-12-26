@@ -1,0 +1,31 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "local-copy-near-repeats"
+title: "The scribe copies and mutates nearby words or the line above (local self-citation, vertical neighbours)"
+family: "other"
+owner_words: null
+owner_sources: null
+issues: [29, 45, 48]
+predictions:
+  - "One-edit adjacent pairs exceed the within-page shuffle; vertical neighbours are enriched beyond a column-preserving null"
+simulator: null
+positive_controls:
+  - "Copy-and-mutate planted in shuffled Latin at 1% detected at z +7; rate 0 gives z -0.7 (ledger/retests/README.md)"
+nulls:
+  - "Within-page shuffle 3.43%; columns kept rows permuted 3.85% +- 0.09 (auditor); page shuffle 3.39% +- 0.14"
+gates:
+  G1:
+    status: "stated"
+    evidence: "#29 asks for one-edit rate by vertical offset against a column-preserving null."
+  G2:
+    status: "detectable"
+    evidence: "ledger/retests/README.md, retest 2 positive control."
+  G3:
+    status: "untested"
+    evidence: "Voynich and the Timm and Schinner generator both show near-copy clustering (z +9.9 vs +10.2), so this statistic alone does not separate them; the decay profile does, but no confusion matrix exists."
+  G4:
+    status: "consistent"
+    evidence: "ledger/retests/README.md retest 2: 4.34% vs 3.43% within-page shuffle (z +9.9); with a 20-word window four fifths is shared page vocabulary and one fifth locality. audit/AUDIT_ROUNDS_1-3.md Round 3 item 2: vertical neighbours enriched about 5 sd beyond the vocabulary effect (4.57% vs 3.85% +- 0.09). Round 19 (scripts19/REPORT19_TEXT_STRUCTURE.md): tokens inside same-line doubles have a one-edit neighbour within 3 words at 0.302 vs 0.211 (z +3.8); adjacent one-edit rate 0.0463 vs 0.0336 (z +12.6). The project's own copy-and-modify generator gives a ratio of 5.7 on the same statistic against Voynich's 1.43."
+  G5:
+    status: "partial"
+    evidence: "ledger/retests/README.md: v101 +8.2, Takahashi +8.3, spaces-merged +8.4 (z). Not stratified by Currier A/B, hand or section; the within-page-null z includes page composition."
+verdict: "Near-copy clustering of adjacent and vertical neighbours is real and replicates across transcriptions (z +8 to +10; about 5 sd vertical). It indicates locality of similar words, not which mechanism produced it. Round 19 finds the copy-and-modify signature around doubled words, much weaker than the project's own generator (ratio 1.43 vs 5.7). Round 80 (#324): neighbouring lines in a paragraph share interior words and one-edit variants beyond a position-stratified within-page line shuffle (ED1 lag-1 z +12.2, LEX +6.3), decaying within about 3 lines and present in every section x Currier cell. Round 82 (#324): the lag-1 excess is position-free and undirected (one-edit pairs: later form rarer in 49.3%, flip z -1.2; no slot alignment) but chains across 3 lines (z +9.4) and is sharper at lag 1 than a smooth drift (DT_ED1 +3.5); copying fits only if mutations land on common forms as often as on rare ones (secondary reading, gate partly failed)."

@@ -1,0 +1,147 @@
+{
+  "@context" : "http://iiif.io/api/presentation/2/context.json",
+  "@type" : "sc:Manifest",
+  "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~40802~101197/manifest",
+  "label" : "Cover binding",
+  "attribution" : "Medieval Collection",
+  "service" : {
+    "@context" : "http://iiif.io/api/search/1/context.json",
+    "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/services/Man4MedievalVC~4~4~40802~101197/search",
+    "profile" : "http://iiif.io/api/search/1/search"
+  },
+  "sequences" : [ {
+    "@type" : "sc:Sequence",
+    "canvases" : [ {
+      "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~40802~101197/canvas/c1",
+      "@type" : "sc:Canvas",
+      "label" : "Cover binding",
+      "description" : "",
+      "metadata" : [ {
+        "label" : "Image Number",
+        "value" : "JRL0905280dc"
+      }, {
+        "label" : "Reference Number",
+        "value" : "English MS 109"
+      }, {
+        "label" : "Link to Catalogue",
+        "value" : "<A href=https://www.librarysearch.manchester.ac.uk/primo-explore/fulldisplay?docid=44MAN_ELGAR_DSgb133engms109&context=L&vid=MU_NUI&search_scope=BLENDED&tab=local&lang=en_US>UoM online catalogue.</a>"
+      }, {
+        "label" : "Image Title",
+        "value" : "Cover binding"
+      }, {
+        "label" : "Parent Work Title",
+        "value" : "Fifteenth Century Sermons Collection"
+      }, {
+        "label" : "Alternative Parent Work Title",
+        "value" : "'Mirrour' and other sermons in English and Latin"
+      }, {
+        "label" : "Date Created",
+        "value" : "15th century [1432?]"
+      }, {
+        "label" : "Page",
+        "value" : "Upper cover"
+      }, {
+        "label" : "Image Sequence Number",
+        "value" : "001a"
+      }, {
+        "label" : "Description",
+        "value" : "Full bound in light brown calf with decorative tooling. The binding is very scuffed especially round the edges and corners."
+      }, {
+        "label" : "Subject",
+        "value" : "Bookbinding"
+      }, {
+        "label" : "Category of Material",
+        "value" : "Manuscripts"
+      }, {
+        "label" : "Sub-Category",
+        "value" : "Codex"
+      }, {
+        "label" : "Technique Used",
+        "value" : "Blind tooling"
+      }, {
+        "label" : "Support",
+        "value" : "Calf (leather)"
+      }, {
+        "label" : "Item Height",
+        "value" : "285 mm"
+      }, {
+        "label" : "Item Width",
+        "value" : "198 mm"
+      }, {
+        "label" : "Current Repository",
+        "value" : "The University of Manchester Library, U.K."
+      }, {
+        "label" : "Provenance",
+        "value" : "Clark, Charles, of Totham Hall, Essex."
+      }, {
+        "label" : "Provenance",
+        "value" : "Gibbon, Thomas"
+      }, {
+        "label" : "Provenance",
+        "value" : "Preswold, Robert (Section d only ff. 79-126)"
+      }, {
+        "label" : "Provenance",
+        "value" : "The library of abbey of Wells (?) [Bath] (Section d only ff. 79-126)"
+      }, {
+        "label" : "Provenance",
+        "value" : "Wildon, Johannes (Section c only ff. 37-78)"
+      }, {
+        "label" : "Rights Holder - Image",
+        "value" : "The University of Manchester Library"
+      }, {
+        "label" : "Rights holder - Work",
+        "value" : "The University of Manchester Library"
+      }, {
+        "label" : "Access Rights",
+        "value" : "<a rel=\"license\" href=\"http://creativecommons.org/licenses/by-nc-sa/4.0/\"><img alt=\"Creative Commons License\" style=\"border-width:0\" src=\"https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png\" /></a>"
+      }, {
+        "label" : "Date Captured (yyyy-mm-dd)",
+        "value" : "2008-11-13"
+      }, {
+        "label" : "Multi Page Number",
+        "value" : "5"
+      }, {
+        "label" : "Image Creation Technique",
+        "value" : "Digital capture by The University of Manchester Library"
+      }, {
+        "label" : "Date Image Added (yyyy-mm)",
+        "value" : "2009-03"
+      }, {
+        "label" : "Metadata Language",
+        "value" : "eng-GB"
+      }, {
+        "label" : "Collection Code",
+        "value" : "Medieval"
+      } ],
+      "thumbnail" : {
+        "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~40802~101197/full/!96,96/0/default.jpg",
+        "format" : "image/jpeg"
+      },
+      "images" : [ {
+        "@type" : "oa:Annotation",
+        "motivation" : "sc:painting",
+        "resource" : {
+          "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~40802~101197/full/!1024,1024/0/default.jpg",
+          "@type" : "dctypes:Image",
+          "service" : {
+            "@context" : "http://iiif.io/api/image/2/context.json",
+            "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~40802~101197",
+            "profile" : "http://iiif.io/api/image/2/level1.json",
+            "protocol" : "http://iiif.io/api/image"
+          },
+          "format" : "image/jpeg",
+          "width" : 4805,
+          "height" : 7306
+        },
+        "on" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~40802~101197/canvas/c1"
+      } ],
+      "width" : 4805,
+      "height" : 7306
+    } ]
+  } ],
+  "logo" : {
+    "@id" : "https://luna.manchester.ac.uk/luna/images/LUNAIIIF80.png",
+    "format" : "image/png"
+  },
+  "related" : "https://luna.manchester.ac.uk/luna/servlet/detail/Man4MedievalVC~4~4~40802~101197"
+}

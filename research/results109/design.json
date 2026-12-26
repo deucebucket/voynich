@@ -1,0 +1,827 @@
+{
+ "units": {
+  "currier": {
+   "A": 11336,
+   "B": 23184
+  },
+  "hand": {
+   "1": 10583,
+   "2": 10846,
+   "5": 874,
+   "3": 11762,
+   "4": 544
+  },
+  "section": {
+   "text_only": 2297,
+   "herbal": 11550,
+   "stars": 11643,
+   "cosmological": 703,
+   "biological": 6259,
+   "pharmaceutical": 2339
+  },
+  "bifolium": {
+   "A1": 576,
+   "A2": 306,
+   "A3": 401,
+   "B1": 331,
+   "B2": 314,
+   "C1": 408,
+   "C2": 358,
+   "C3": 344,
+   "C4": 337,
+   "D2": 396,
+   "D3": 317,
+   "E1": 396,
+   "E2": 569,
+   "E4": 306,
+   "F1": 379,
+   "F2": 418,
+   "F3": 578,
+   "F4": 348,
+   "G1": 451,
+   "G2": 422,
+   "G3": 374,
+   "H1": 495,
+   "H2": 798,
+   "I1": 368,
+   "M1": 1436,
+   "M2": 1559,
+   "M3": 1226,
+   "M4": 1048,
+   "M5": 1551,
+   "N1": 1665,
+   "O1": 474,
+   "O2": 913,
+   "Q1": 381,
+   "Q2": 535,
+   "S1": 832,
+   "S2": 594,
+   "T1": 1538,
+   "T2": 1796,
+   "T3": 1614,
+   "T4": 1907,
+   "T5": 1769,
+   "T6": 2266
+  },
+  "pagegroup": {
+   "G01_herb": 601,
+   "G02_herb": 717,
+   "G03_herb": 650,
+   "G04_herb": 613,
+   "G05_herb": 646,
+   "G06_herb": 635,
+   "G07_herb": 693,
+   "G08_herb": 614,
+   "G09_herb": 628,
+   "G10_herb": 658,
+   "G11_herb": 627,
+   "G12_herb": 652,
+   "G13_herb": 652,
+   "G14_herb": 621,
+   "G15_herb": 608,
+   "G17_star": 753,
+   "G25_biol": 741,
+   "G27_biol": 721,
+   "G28_biol": 611,
+   "G29_biol": 678,
+   "G30_biol": 792,
+   "G31_biol": 839,
+   "G32_biol": 925,
+   "G33_biol": 611,
+   "G37_text": 880,
+   "G39_phar": 603,
+   "G41_herb": 600,
+   "G43_phar": 703,
+   "G44_phar": 723,
+   "G45_star": 985,
+   "G46_star": 925,
+   "G47_star": 778,
+   "G48_star": 876,
+   "G49_star": 949,
+   "G50_star": 1075,
+   "G51_star": 624,
+   "G52_star": 968,
+   "G53_star": 948,
+   "G54_star": 962,
+   "G55_star": 837,
+   "G56_star": 963
+  }
+ },
+ "pairs": {
+  "currier": [
+   [
+    "A",
+    "B"
+   ]
+  ],
+  "hand": [
+   [
+    "1",
+    "2"
+   ],
+   [
+    "1",
+    "3"
+   ],
+   [
+    "1",
+    "4"
+   ],
+   [
+    "1",
+    "5"
+   ],
+   [
+    "2",
+    "3"
+   ],
+   [
+    "2",
+    "4"
+   ],
+   [
+    "2",
+    "5"
+   ],
+   [
+    "3",
+    "4"
+   ],
+   [
+    "3",
+    "5"
+   ],
+   [
+    "4",
+    "5"
+   ]
+  ],
+  "section": [
+   [
+    "biological",
+    "cosmological"
+   ],
+   [
+    "biological",
+    "herbal"
+   ],
+   [
+    "biological",
+    "pharmaceutical"
+   ],
+   [
+    "biological",
+    "stars"
+   ],
+   [
+    "biological",
+    "text_only"
+   ],
+   [
+    "cosmological",
+    "herbal"
+   ],
+   [
+    "cosmological",
+    "pharmaceutical"
+   ],
+   [
+    "cosmological",
+    "stars"
+   ],
+   [
+    "cosmological",
+    "text_only"
+   ],
+   [
+    "herbal",
+    "pharmaceutical"
+   ],
+   [
+    "herbal",
+    "stars"
+   ],
+   [
+    "herbal",
+    "text_only"
+   ],
+   [
+    "pharmaceutical",
+    "stars"
+   ],
+   [
+    "pharmaceutical",
+    "text_only"
+   ],
+   [
+    "stars",
+    "text_only"
+   ]
+  ],
+  "bifolium": [
+   [
+    "C1",
+    "C3"
+   ],
+   [
+    "B2",
+    "C1"
+   ],
+   [
+    "D3",
+    "G1"
+   ],
+   [
+    "D3",
+    "F2"
+   ],
+   [
+    "F2",
+    "G1"
+   ],
+   [
+    "A1",
+    "O1"
+   ],
+   [
+    "A2",
+    "F2"
+   ],
+   [
+    "E2",
+    "G2"
+   ],
+   [
+    "E2",
+    "F3"
+   ],
+   [
+    "C1",
+    "F4"
+   ],
+   [
+    "F3",
+    "G2"
+   ],
+   [
+    "E4",
+    "G1"
+   ],
+   [
+    "A2",
+    "C2"
+   ],
+   [
+    "B2",
+    "C3"
+   ],
+   [
+    "E2",
+    "Q2"
+   ],
+   [
+    "E1",
+    "H2"
+   ],
+   [
+    "G1",
+    "I1"
+   ],
+   [
+    "C2",
+    "T3"
+   ],
+   [
+    "E2",
+    "O2"
+   ],
+   [
+    "M1",
+    "T4"
+   ],
+   [
+    "H2",
+    "T2"
+   ],
+   [
+    "E2",
+    "T6"
+   ],
+   [
+    "A3",
+    "S1"
+   ],
+   [
+    "I1",
+    "M2"
+   ],
+   [
+    "C3",
+    "E2"
+   ],
+   [
+    "O2",
+    "T4"
+   ],
+   [
+    "A1",
+    "I1"
+   ],
+   [
+    "E4",
+    "T5"
+   ],
+   [
+    "O1",
+    "T6"
+   ],
+   [
+    "C4",
+    "H2"
+   ]
+  ],
+  "pagegroup": [
+   [
+    "G09_herb",
+    "G41_herb"
+   ],
+   [
+    "G07_herb",
+    "G46_star"
+   ],
+   [
+    "G25_biol",
+    "G51_star"
+   ],
+   [
+    "G30_biol",
+    "G47_star"
+   ],
+   [
+    "G33_biol",
+    "G48_star"
+   ],
+   [
+    "G47_star",
+    "G48_star"
+   ],
+   [
+    "G04_herb",
+    "G15_herb"
+   ],
+   [
+    "G48_star",
+    "G56_star"
+   ],
+   [
+    "G02_herb",
+    "G31_biol"
+   ],
+   [
+    "G09_herb",
+    "G43_phar"
+   ],
+   [
+    "G27_biol",
+    "G32_biol"
+   ],
+   [
+    "G13_herb",
+    "G14_herb"
+   ],
+   [
+    "G37_text",
+    "G50_star"
+   ],
+   [
+    "G50_star",
+    "G53_star"
+   ],
+   [
+    "G27_biol",
+    "G54_star"
+   ],
+   [
+    "G01_herb",
+    "G55_star"
+   ],
+   [
+    "G02_herb",
+    "G48_star"
+   ],
+   [
+    "G17_star",
+    "G31_biol"
+   ],
+   [
+    "G03_herb",
+    "G11_herb"
+   ],
+   [
+    "G27_biol",
+    "G52_star"
+   ],
+   [
+    "G11_herb",
+    "G25_biol"
+   ],
+   [
+    "G06_herb",
+    "G47_star"
+   ],
+   [
+    "G13_herb",
+    "G32_biol"
+   ],
+   [
+    "G15_herb",
+    "G17_star"
+   ],
+   [
+    "G08_herb",
+    "G10_herb"
+   ],
+   [
+    "G43_phar",
+    "G51_star"
+   ],
+   [
+    "G09_herb",
+    "G17_star"
+   ],
+   [
+    "G28_biol",
+    "G51_star"
+   ],
+   [
+    "G01_herb",
+    "G29_biol"
+   ],
+   [
+    "G49_star",
+    "G54_star"
+   ]
+  ]
+ },
+ "triples": {
+  "currier": [],
+  "hand": [
+   [
+    "1",
+    "2",
+    "3"
+   ],
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   [
+    "1",
+    "2",
+    "5"
+   ],
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   [
+    "1",
+    "3",
+    "5"
+   ],
+   [
+    "1",
+    "4",
+    "5"
+   ],
+   [
+    "2",
+    "3",
+    "4"
+   ],
+   [
+    "2",
+    "3",
+    "5"
+   ],
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   [
+    "3",
+    "4",
+    "5"
+   ]
+  ],
+  "section": [
+   [
+    "biological",
+    "cosmological",
+    "herbal"
+   ],
+   [
+    "biological",
+    "cosmological",
+    "pharmaceutical"
+   ],
+   [
+    "biological",
+    "cosmological",
+    "stars"
+   ],
+   [
+    "biological",
+    "cosmological",
+    "text_only"
+   ],
+   [
+    "biological",
+    "herbal",
+    "pharmaceutical"
+   ],
+   [
+    "biological",
+    "herbal",
+    "stars"
+   ],
+   [
+    "biological",
+    "herbal",
+    "text_only"
+   ],
+   [
+    "biological",
+    "pharmaceutical",
+    "stars"
+   ],
+   [
+    "biological",
+    "pharmaceutical",
+    "text_only"
+   ],
+   [
+    "biological",
+    "stars",
+    "text_only"
+   ],
+   [
+    "cosmological",
+    "herbal",
+    "pharmaceutical"
+   ],
+   [
+    "cosmological",
+    "herbal",
+    "stars"
+   ],
+   [
+    "cosmological",
+    "herbal",
+    "text_only"
+   ],
+   [
+    "cosmological",
+    "pharmaceutical",
+    "stars"
+   ],
+   [
+    "cosmological",
+    "pharmaceutical",
+    "text_only"
+   ],
+   [
+    "cosmological",
+    "stars",
+    "text_only"
+   ],
+   [
+    "herbal",
+    "pharmaceutical",
+    "stars"
+   ],
+   [
+    "herbal",
+    "pharmaceutical",
+    "text_only"
+   ],
+   [
+    "herbal",
+    "stars",
+    "text_only"
+   ],
+   [
+    "pharmaceutical",
+    "stars",
+    "text_only"
+   ]
+  ],
+  "bifolium": [
+   [
+    "A3",
+    "M4",
+    "T6"
+   ],
+   [
+    "G2",
+    "M2",
+    "M4"
+   ],
+   [
+    "B1",
+    "M4",
+    "T1"
+   ],
+   [
+    "D3",
+    "F2",
+    "G2"
+   ],
+   [
+    "M2",
+    "O1",
+    "T2"
+   ],
+   [
+    "M2",
+    "T1",
+    "T3"
+   ],
+   [
+    "E1",
+    "M3",
+    "M4"
+   ],
+   [
+    "B1",
+    "B2",
+    "M5"
+   ],
+   [
+    "D3",
+    "Q1",
+    "S2"
+   ],
+   [
+    "C4",
+    "N1",
+    "Q1"
+   ],
+   [
+    "B1",
+    "C4",
+    "T3"
+   ],
+   [
+    "B1",
+    "S1",
+    "T3"
+   ],
+   [
+    "A1",
+    "M1",
+    "M4"
+   ],
+   [
+    "O1",
+    "Q1",
+    "T4"
+   ],
+   [
+    "A1",
+    "E4",
+    "Q1"
+   ],
+   [
+    "D2",
+    "S2",
+    "T2"
+   ],
+   [
+    "D2",
+    "M1",
+    "Q1"
+   ],
+   [
+    "H2",
+    "M5",
+    "N1"
+   ],
+   [
+    "E4",
+    "G1",
+    "H1"
+   ],
+   [
+    "A3",
+    "F1",
+    "T4"
+   ]
+  ],
+  "pagegroup": [
+   [
+    "G17_star",
+    "G27_biol",
+    "G32_biol"
+   ],
+   [
+    "G25_biol",
+    "G29_biol",
+    "G45_star"
+   ],
+   [
+    "G12_herb",
+    "G32_biol",
+    "G46_star"
+   ],
+   [
+    "G08_herb",
+    "G39_phar",
+    "G54_star"
+   ],
+   [
+    "G30_biol",
+    "G47_star",
+    "G54_star"
+   ],
+   [
+    "G05_herb",
+    "G28_biol",
+    "G48_star"
+   ],
+   [
+    "G27_biol",
+    "G49_star",
+    "G56_star"
+   ],
+   [
+    "G30_biol",
+    "G47_star",
+    "G48_star"
+   ],
+   [
+    "G33_biol",
+    "G45_star",
+    "G46_star"
+   ],
+   [
+    "G03_herb",
+    "G14_herb",
+    "G33_biol"
+   ],
+   [
+    "G09_herb",
+    "G32_biol",
+    "G54_star"
+   ],
+   [
+    "G03_herb",
+    "G12_herb",
+    "G48_star"
+   ],
+   [
+    "G02_herb",
+    "G45_star",
+    "G52_star"
+   ],
+   [
+    "G30_biol",
+    "G47_star",
+    "G50_star"
+   ],
+   [
+    "G06_herb",
+    "G49_star",
+    "G54_star"
+   ],
+   [
+    "G01_herb",
+    "G32_biol",
+    "G53_star"
+   ],
+   [
+    "G07_herb",
+    "G14_herb",
+    "G17_star"
+   ],
+   [
+    "G09_herb",
+    "G47_star",
+    "G49_star"
+   ],
+   [
+    "G30_biol",
+    "G44_phar",
+    "G47_star"
+   ],
+   [
+    "G04_herb",
+    "G08_herb",
+    "G46_star"
+   ]
+  ]
+ }
+}

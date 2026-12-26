@@ -1,0 +1,30 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "glossary-label-list"
+title: "The text is a glossary or label list (short entries, labels, headwords)"
+family: "other"
+owner_words: []
+owner_sources:
+  - "docs/superpowers/specs/2026-11-18-hypothesis-tournament-design.md (simulator examples)"
+issues: [69, 332]
+predictions: []
+simulator: null
+positive_controls:
+  - "Planned: a glossary/label-list simulator (phase 2)"
+nulls: []
+gates:
+  G1:
+    status: "stated"
+    evidence: "Round 63 (scripts63/REPORT63_CATALOGUE.md) states a list/catalogue layout signature (classifier gate 0.906)."
+  G2:
+    status: "detectable"
+    evidence: "Round 63 positive control passes, but the simulated catalogue uses 4 fixed unit words, exactly what the top features reward, while the Voynich m/g class has 333 types (review #298)."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "rejected"
+    evidence: "Narrow: not a one-entry-per-line catalogue with a closed set of repeated end words (round 63; review #298 grade sound with caveats). Paragraph-level entries and an open value class are untested."
+  G5:
+    status: "untested"
+    evidence: "No test run."
+verdict: "Placeholder contender from the tournament design. No signatures stated, not tested. Round 18 describes the labels (own word shape, no sharing beyond nulls) but is not a test of a glossary. Round 63 entered (Independent review #298 (review/REVIEW_37_68.md)): rejected only as a one-entry-per-line catalogue with closed end words. The line-final m/g class is open (333 types, 17.6% of lines, 70.8% of m/g tokens line-final): K45. Round 82 (#324): line-per-entry lists put shared words in matching slots and repeat frames (price lists EDGE_x +7.4; entry SPAN_x +12 to +30) while Voynich neighbouring lines do neither (EDGE_x -1.1, SPAN_x +2.0). Round 85 (#332): label words are not the page's paragraph words respelled (respelled-pair rate at null); they lean toward a selection of o-favouring stems (lambda 0.89) and toward a vocabulary rare or absent in paragraphs (59% of label tokens attested elsewhere vs 79% for page draws; 27% have neither their form nor any same-stem form in paragraphs). Fits a separate label word list at least as well as a layout spelling rule; preregistered class withheld (one classifier control failed)."

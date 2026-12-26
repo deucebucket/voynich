@@ -1,0 +1,35 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "repeated-phrases-formulas"
+title: "Repeated phrases, sayings or formulas (exact, root-normalized, one-edit and line-aligned repeats)"
+family: "language"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #68"
+  - "docs/ideas/2026-11-18-hybrid-compounds-phrases.md"
+issues: [68]
+predictions:
+  - "Repeats beyond the shuffle at z > 4 against both shuffles, with a lift inside the range of the four languages"
+simulator: null
+positive_controls:
+  - "Inflection-scrambled Latin: lemma repeats survive stemmer/truncation (Latin passes all marks; Italian narrowly misses two)"
+  - "Formulas injected into Voynich: exact (z +9.3 at 2 copies), inflected (via top-5 endings), aligned (z +6.0); truncation blind in Voynich"
+nulls:
+  - "Within-page and within-line shuffles, 30 seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "results13/prereg13.json; scripts13/REPORT13_HYBRID_COMPOUNDS_PHRASES.md #68 'Criteria (stated before the run)'."
+  G2:
+    status: "detectable"
+    evidence: "scripts13/REPORT13_HYBRID_COMPOUNDS_PHRASES.md, #68 positive controls (exact and aligned formulas pass; one inflected-formula caveat noted in the report)."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #68."
+  G4:
+    status: "rejected"
+    evidence: "scripts13/REPORT13_HYBRID_COMPOUNDS_PHRASES.md, #68: exact 4-grams 8 tokens vs 1.2 in the shuffle (z 2.4); no exact repeats of 5-6 words; lift 2 to 6 vs languages 8 to 600; Voynich below the language range in every cell for n = 2 to 4 but one. Repeats are runs of near-identical words (qoke qoke qoke ched). Rounds 19 and 20 (scripts19/REPORT19_TEXT_STRUCTURE.md, scripts20/REPORT20_GENRE_CONTROLS.md): no line-level refrain (R 1.15, z +1.0) and 0 identical consecutive lines in Voynich; the litany control repeats across line breaks (462 to 469 identical consecutive lines)."
+  G5:
+    status: "untested"
+    evidence: "Not repeated on a second transliteration; spaces-joined variant not run."
+verdict: "Short repeats exist but phrases and formulas do not: Voynich sits below all four language controls at every normalization. Narrowly: no formula-like phrase repetition of the kind the controls show."

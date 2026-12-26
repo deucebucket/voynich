@@ -1,0 +1,480 @@
+{
+ "name": "Voynich Glyph Clusters",
+ "params": {
+  "segment": {
+   "thr_rel": 0.45,
+   "thr_min": 0.1,
+   "thr_max": 0.4
+  },
+  "seed": 20261120,
+  "font_file": "voynich_glyphs.ttf",
+  "describe": {
+   "vcentre": "ink"
+  },
+  "reseg_rounds": 1,
+  "reseg_compound_share": 2.0,
+  "k": 120,
+  "extra_k": [
+   60,
+   200
+  ]
+ },
+ "pages": {
+  "f2v": {
+   "source": "supplied",
+   "n_lines": 8
+  },
+  "f3v": {
+   "source": "supplied",
+   "n_lines": 14
+  },
+  "f4r": {
+   "source": "supplied",
+   "n_lines": 12
+  },
+  "f4v": {
+   "source": "supplied",
+   "n_lines": 14
+  },
+  "f5r": {
+   "source": "supplied",
+   "n_lines": 6
+  },
+  "f5v": {
+   "source": "supplied",
+   "n_lines": 4
+  },
+  "f6r": {
+   "source": "supplied",
+   "n_lines": 14
+  },
+  "f6v": {
+   "source": "supplied",
+   "n_lines": 20
+  },
+  "f7r": {
+   "source": "supplied",
+   "n_lines": 10
+  },
+  "f7v": {
+   "source": "supplied",
+   "n_lines": 9
+  },
+  "f9v": {
+   "source": "supplied",
+   "n_lines": 12
+  },
+  "f10r": {
+   "source": "supplied",
+   "n_lines": 12
+  },
+  "f10v": {
+   "source": "supplied",
+   "n_lines": 7
+  },
+  "f11r": {
+   "source": "supplied",
+   "n_lines": 6
+  },
+  "f13r": {
+   "source": "supplied",
+   "n_lines": 10
+  },
+  "f13v": {
+   "source": "supplied",
+   "n_lines": 10
+  },
+  "f14r": {
+   "source": "supplied",
+   "n_lines": 12
+  },
+  "f14v": {
+   "source": "supplied",
+   "n_lines": 9
+  },
+  "f15v": {
+   "source": "supplied",
+   "n_lines": 12
+  },
+  "f16r": {
+   "source": "supplied",
+   "n_lines": 13
+  },
+  "f16v": {
+   "source": "supplied",
+   "n_lines": 13
+  },
+  "f18r": {
+   "source": "supplied",
+   "n_lines": 13
+  },
+  "f18v": {
+   "source": "supplied",
+   "n_lines": 9
+  },
+  "f19r": {
+   "source": "supplied",
+   "n_lines": 13
+  },
+  "f19v": {
+   "source": "supplied",
+   "n_lines": 14
+  },
+  "f20r": {
+   "source": "supplied",
+   "n_lines": 13
+  },
+  "f20v": {
+   "source": "supplied",
+   "n_lines": 10
+  },
+  "f21r": {
+   "source": "supplied",
+   "n_lines": 12
+  },
+  "f21v": {
+   "source": "supplied",
+   "n_lines": 8
+  },
+  "f22v": {
+   "source": "supplied",
+   "n_lines": 16
+  },
+  "f23v": {
+   "source": "supplied",
+   "n_lines": 12
+  },
+  "f24v": {
+   "source": "supplied",
+   "n_lines": 16
+  },
+  "f25v": {
+   "source": "supplied",
+   "n_lines": 6
+  },
+  "f26r": {
+   "source": "supplied",
+   "n_lines": 9
+  },
+  "f26v": {
+   "source": "supplied",
+   "n_lines": 7
+  },
+  "f27r": {
+   "source": "supplied",
+   "n_lines": 12
+  },
+  "f27v": {
+   "source": "supplied",
+   "n_lines": 8
+  },
+  "f28r": {
+   "source": "supplied",
+   "n_lines": 9
+  },
+  "f29r": {
+   "source": "supplied",
+   "n_lines": 9
+  },
+  "f29v": {
+   "source": "supplied",
+   "n_lines": 12
+  },
+  "f30r": {
+   "source": "supplied",
+   "n_lines": 13
+  },
+  "f31r": {
+   "source": "supplied",
+   "n_lines": 15
+  },
+  "f32r": {
+   "source": "supplied",
+   "n_lines": 19
+  },
+  "f32v": {
+   "source": "supplied",
+   "n_lines": 10
+  },
+  "f33r": {
+   "source": "supplied",
+   "n_lines": 7
+  },
+  "f34r": {
+   "source": "supplied",
+   "n_lines": 15
+  },
+  "f34v": {
+   "source": "supplied",
+   "n_lines": 11
+  },
+  "f35r": {
+   "source": "supplied",
+   "n_lines": 14
+  },
+  "f36v": {
+   "source": "supplied",
+   "n_lines": 14
+  },
+  "f37r": {
+   "source": "supplied",
+   "n_lines": 10
+  },
+  "f37v": {
+   "source": "supplied",
+   "n_lines": 22
+  },
+  "f38r": {
+   "source": "supplied",
+   "n_lines": 6
+  },
+  "f38v": {
+   "source": "supplied",
+   "n_lines": 7
+  },
+  "f39r": {
+   "source": "supplied",
+   "n_lines": 15
+  },
+  "f39v": {
+   "source": "supplied",
+   "n_lines": 14
+  },
+  "f40r": {
+   "source": "supplied",
+   "n_lines": 10
+  },
+  "f42r": {
+   "source": "supplied",
+   "n_lines": 20
+  },
+  "f43r": {
+   "source": "supplied",
+   "n_lines": 14
+  },
+  "f43v": {
+   "source": "supplied",
+   "n_lines": 16
+  },
+  "f44r": {
+   "source": "supplied",
+   "n_lines": 10
+  },
+  "f44v": {
+   "source": "supplied",
+   "n_lines": 13
+  },
+  "f45v": {
+   "source": "supplied",
+   "n_lines": 11
+  },
+  "f46r": {
+   "source": "supplied",
+   "n_lines": 15
+  },
+  "f47r": {
+   "source": "supplied",
+   "n_lines": 10
+  },
+  "f47v": {
+   "source": "supplied",
+   "n_lines": 13
+  },
+  "f48r": {
+   "source": "supplied",
+   "n_lines": 8
+  },
+  "f48v": {
+   "source": "supplied",
+   "n_lines": 11
+  },
+  "f49r": {
+   "source": "supplied",
+   "n_lines": 19
+  },
+  "f50r": {
+   "source": "supplied",
+   "n_lines": 10
+  },
+  "f50v": {
+   "source": "supplied",
+   "n_lines": 11
+  },
+  "f51r": {
+   "source": "supplied",
+   "n_lines": 15
+  },
+  "f51v": {
+   "source": "supplied",
+   "n_lines": 13
+  },
+  "f52r": {
+   "source": "supplied",
+   "n_lines": 8
+  },
+  "f52v": {
+   "source": "supplied",
+   "n_lines": 14
+  },
+  "f54r": {
+   "source": "supplied",
+   "n_lines": 11
+  },
+  "f55r": {
+   "source": "supplied",
+   "n_lines": 11
+  },
+  "f55v": {
+   "source": "supplied",
+   "n_lines": 11
+  },
+  "f56r": {
+   "source": "supplied",
+   "n_lines": 19
+  },
+  "f56v": {
+   "source": "supplied",
+   "n_lines": 16
+  },
+  "f57r": {
+   "source": "supplied",
+   "n_lines": 11
+  },
+  "f79r": {
+   "source": "supplied",
+   "n_lines": 44
+  },
+  "f80v": {
+   "source": "supplied",
+   "n_lines": 44
+  },
+  "f81r": {
+   "source": "supplied",
+   "n_lines": 31
+  },
+  "f87r": {
+   "source": "supplied",
+   "n_lines": 15
+  },
+  "f87v": {
+   "source": "supplied",
+   "n_lines": 16
+  },
+  "f93r": {
+   "source": "supplied",
+   "n_lines": 30
+  },
+  "f93v": {
+   "source": "supplied",
+   "n_lines": 10
+  },
+  "f96r": {
+   "source": "supplied",
+   "n_lines": 13
+  },
+  "f112v": {
+   "source": "supplied",
+   "n_lines": 46
+  },
+  "f115v": {
+   "source": "supplied",
+   "n_lines": 45
+  }
+ },
+ "n_candidates_pass1": 34883,
+ "resegment": [
+  {
+   "n_in": 34883,
+   "n_out": 35175,
+   "n_cut": 287,
+   "n_cut_compound": 0,
+   "n_with_cuts": 20654,
+   "min_count": 13,
+   "n_known_shapes": 588,
+   "n_compound_shapes": 0,
+   "share_atoms_known": 0.9836309950405642
+  }
+ ],
+ "n_glyphs": 35175,
+ "k": 120,
+ "k_auto": 150,
+ "k_forced": true,
+ "stability": {
+  "5": {
+   "ari": 0.6035621206104581,
+   "sd": 0.065595084735574
+  },
+  "8": {
+   "ari": 0.43143023095652344,
+   "sd": 0.05181391629738723
+  },
+  "10": {
+   "ari": 0.4291502838832321,
+   "sd": 0.053190815248687434
+  },
+  "12": {
+   "ari": 0.4369532397024805,
+   "sd": 0.04475673238075581
+  },
+  "15": {
+   "ari": 0.42722676481902117,
+   "sd": 0.030866299305953887
+  },
+  "20": {
+   "ari": 0.43394597380216465,
+   "sd": 0.04094127363027444
+  },
+  "25": {
+   "ari": 0.4247738167628694,
+   "sd": 0.04108056421708767
+  },
+  "30": {
+   "ari": 0.43164150500330595,
+   "sd": 0.030944142070026957
+  },
+  "35": {
+   "ari": 0.4519224194680795,
+   "sd": 0.03434403624591648
+  },
+  "40": {
+   "ari": 0.46725242819510376,
+   "sd": 0.03327673563554331
+  },
+  "50": {
+   "ari": 0.4710995357663236,
+   "sd": 0.03266173898981418
+  },
+  "60": {
+   "ari": 0.47420466043045606,
+   "sd": 0.023760404663076492
+  },
+  "70": {
+   "ari": 0.46427700553304657,
+   "sd": 0.025786151776648895
+  },
+  "80": {
+   "ari": 0.4602141847315468,
+   "sd": 0.02151565403961215
+  },
+  "100": {
+   "ari": 0.46692474126626454,
+   "sd": 0.02528222669656977
+  },
+  "120": {
+   "ari": 0.4680886307864758,
+   "sd": 0.028820546104156797
+  },
+  "150": {
+   "ari": 0.4671807426528113,
+   "sd": 0.019836091051794912
+  }
+ },
+ "hdbscan": {
+  "n_clusters": 7,
+  "noise_share": 0.4886666666666667,
+  "min_cluster_size": 37,
+  "n": 15000
+ },
+ "n_micro": 600,
+ "mean_conf": 0.2386927753686905
+}

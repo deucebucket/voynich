@@ -1,0 +1,135 @@
+{
+  "@context" : "http://iiif.io/api/presentation/2/context.json",
+  "@type" : "sc:Manifest",
+  "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~190027~105564/manifest",
+  "label" : "Flyleaf",
+  "attribution" : "Medieval Collection",
+  "service" : {
+    "@context" : "http://iiif.io/api/search/1/context.json",
+    "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/services/Man4MedievalVC~4~4~190027~105564/search",
+    "profile" : "http://iiif.io/api/search/1/search"
+  },
+  "sequences" : [ {
+    "@type" : "sc:Sequence",
+    "canvases" : [ {
+      "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~190027~105564/canvas/c1",
+      "@type" : "sc:Canvas",
+      "label" : "Flyleaf",
+      "description" : "",
+      "metadata" : [ {
+        "label" : "Image Number",
+        "value" : "JRL0922908dc"
+      }, {
+        "label" : "Reference Number",
+        "value" : "English MS 88"
+      }, {
+        "label" : "Link to Catalogue",
+        "value" : "&amp;"
+      }, {
+        "label" : "Image Title",
+        "value" : "Flyleaf"
+      }, {
+        "label" : "Parent Work Title",
+        "value" : "Psalms and canticles"
+      }, {
+        "label" : "Alternative Parent Work Title",
+        "value" : "Wycliffe Later Version Psalms"
+      }, {
+        "label" : "Creator Attribution",
+        "value" : "Wycliffe, John, -1384"
+      }, {
+        "label" : "Display Creator",
+        "value" : "Wycliffe, John, -1384"
+      }, {
+        "label" : "Date Created",
+        "value" : "14th century [late]"
+      }, {
+        "label" : "Image Sequence Number",
+        "value" : "076r"
+      }, {
+        "label" : "Description",
+        "value" : "Blank flyleaf."
+      }, {
+        "label" : "Category of Material",
+        "value" : "Manuscripts"
+      }, {
+        "label" : "Sub-Category",
+        "value" : "Codex"
+      }, {
+        "label" : "Support",
+        "value" : "Paper"
+      }, {
+        "label" : "Item Height",
+        "value" : "169 mm"
+      }, {
+        "label" : "Item Width",
+        "value" : "113 mm"
+      }, {
+        "label" : "Current Repository",
+        "value" : "The University of Manchester Library, U.K."
+      }, {
+        "label" : "Provenance",
+        "value" : "Wilbraham, Roger"
+      }, {
+        "label" : "Provenance",
+        "value" : "Hay, Robert"
+      }, {
+        "label" : "Rights Holder - Image",
+        "value" : "The University of Manchester Library"
+      }, {
+        "label" : "Rights holder - Work",
+        "value" : "The University of Manchester Library"
+      }, {
+        "label" : "Access Rights",
+        "value" : "<a rel=\"license\" href=\"http://creativecommons.org/licenses/by-nc-sa/4.0/\"><img alt=\"Creative Commons License\" style=\"border-width:0\" src=\"https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png\" /></a>"
+      }, {
+        "label" : "Date Captured (yyyy-mm-dd)",
+        "value" : "2009-06-09"
+      }, {
+        "label" : "Multi Page Number",
+        "value" : "850"
+      }, {
+        "label" : "Image Creation Technique",
+        "value" : "Digital capture by The University of Manchester Library"
+      }, {
+        "label" : "Date Image Added (yyyy-mm)",
+        "value" : "2009-08"
+      }, {
+        "label" : "Metadata Language",
+        "value" : "eng-GB"
+      }, {
+        "label" : "Collection Code",
+        "value" : "Medieval"
+      } ],
+      "thumbnail" : {
+        "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~190027~105564/full/!96,96/0/default.jpg",
+        "format" : "image/jpeg"
+      },
+      "images" : [ {
+        "@type" : "oa:Annotation",
+        "motivation" : "sc:painting",
+        "resource" : {
+          "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~190027~105564/full/!1024,1024/0/default.jpg",
+          "@type" : "dctypes:Image",
+          "service" : {
+            "@context" : "http://iiif.io/api/image/2/context.json",
+            "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~190027~105564",
+            "profile" : "http://iiif.io/api/image/2/level1.json",
+            "protocol" : "http://iiif.io/api/image"
+          },
+          "format" : "image/jpeg",
+          "width" : 5496,
+          "height" : 6320
+        },
+        "on" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~190027~105564/canvas/c1"
+      } ],
+      "width" : 5496,
+      "height" : 6320
+    } ]
+  } ],
+  "logo" : {
+    "@id" : "https://luna.manchester.ac.uk/luna/images/LUNAIIIF80.png",
+    "format" : "image/png"
+  },
+  "related" : "https://luna.manchester.ac.uk/luna/servlet/detail/Man4MedievalVC~4~4~190027~105564"
+}

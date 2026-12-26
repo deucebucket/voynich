@@ -1,0 +1,9 @@
+{
+ "amendment": 2,
+ "date": "2026-11-18",
+ "status": "POST-HOC SUPPLEMENT, added after the first Voynich doubling run showed the pre-registered stability statistic is nearly undefined",
+ "what": "Replication statistic: select words in page-subset x with E_x >= 0.5, O_x >= 2, O_x/E_x >= 1.5; report sum O_y / sum E_y over the selected words in the other subset y; null = the same procedure on the 100 within-page shuffles. Subsets: Currier A, B; herbal, stars, biological sections; for controls, even/odd pages.",
+ "why": "The pre-registered Spearman rho over words with E >= 1 in BOTH subsets leaves almost no words (the whole Voynich doubled set has only 25 words with E >= 2), so rho is undefined for A|B and based on 5-8 words elsewhere. The pre-registered rho is still reported with the word counts. The replication statistic is NOT the pre-registered stability test and a verdict from it is labelled supplementary.",
+ "positive_control": "PC1a strong (planted class) must show ratio >> 1 in even/odd pages; unplanted Bede must not.",
+ "pre_registered_thresholds_unchanged": true
+}

@@ -1,0 +1,31 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "paragraph-initial-decoration"
+title: "Paragraph-first words carry a decorative or section-opening prefix (p, pch, t, tch; a pilcrow-style mark)"
+family: "layout-markup"
+owner_words: null
+owner_sources: null
+issues: [69, 81]
+predictions:
+  - "Stripping the enriched first glyphs makes paragraph-first once-only words common types; the once-only excess is removed (N4)"
+simulator: null
+positive_controls:
+  - "Letter g prefixed to first words: detected at 100% on all four languages; N4 positive on all eight texts (z +13 to +60, 97-110% removed)"
+nulls:
+  - "Same shuffle family as the names contender, 30 seeds; matched once-only words elsewhere (18.1%)"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts14/positional/criteria.py (N4 and P3 written before the tests)."
+  G2:
+    status: "detectable"
+    evidence: "scripts14/REPORT14_RARE_WORDS.md, Test 3: P3 decoration detected at 100%, titles and decoration fully separated by N4."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #69."
+  G4:
+    status: "rejected"
+    evidence: "scripts14/REPORT14_RARE_WORDS.md N4: fails by the letter (z +3.6 vs 4; removal alone +4.9); stripping removes only 50% (58% generous) of the once-only excess; 33% once-only remain, z +16.8 above the page. 70% of paragraph-first words begin p/pch/t/tch vs 2-3% elsewhere. Rechecked on corpus 10b (REPORT10b_CORPUS_FIX.md, results10b/paragraph_initial_recheck.json): paragraph-opener once-only rate 50.9% (n 739) against 49.0% (n 712) on the round-10 corpus; no conclusion changes."
+  G5:
+    status: "untested"
+    evidence: "Not run on a second transcription; Currier A shows removal z only +2.3."
+verdict: "Decoration alone does not account for the paragraph-start effect: the pre-registered test fails by its letter and removes only about half of the once-only excess (verdict 'partly explained'). Reading as a mark is neither confirmed nor excluded."

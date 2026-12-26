@@ -1,0 +1,862 @@
+{
+ "cfg": {
+  "prob": "mix",
+  "graph": "v21",
+  "paint": true,
+  "centre": true,
+  "prm": {
+   "edge_gap_px": 0
+  }
+ },
+ "rows": [
+  {
+   "n_gt_pts": 416,
+   "cover": {
+    "mask": 1.0,
+    "mskel": 0.7115384615384616,
+    "skel": 0.6923076923076923,
+    "graph": 0.6634615384615384,
+    "pruned": 0.65625,
+    "bridged": 0.65625,
+    "chains": 0.65625,
+    "final": 0.6418269230769231
+   },
+   "cover3": {
+    "mask": 1.0,
+    "mskel": 0.9495192307692307,
+    "skel": 0.9399038461538461,
+    "graph": 0.9375,
+    "pruned": 0.9182692307692307,
+    "bridged": 0.9182692307692307,
+    "chains": 0.9182692307692307,
+    "final": 0.9038461538461539
+   },
+   "n_missed": 40,
+   "first_loss": {
+    "mask": 0,
+    "skel": 24,
+    "graph": 1,
+    "pruned": 8,
+    "bridged": 0,
+    "chains": 0,
+    "smooth/tau": 7
+   },
+   "where": {
+    "junction": 3,
+    "end": 10,
+    "loop": 2,
+    "faint": 12,
+    "other": 20
+   },
+   "stage_x_where": {
+    "smooth/tau": {
+     "end": 1,
+     "other": 6
+    },
+    "skel": {
+     "faint": 5,
+     "other": 14,
+     "end": 3,
+     "loop": 2
+    },
+    "pruned": {
+     "end": 5,
+     "junction": 3
+    },
+    "graph": {
+     "faint": 1
+    }
+   },
+   "source": "data96/gt_A.json",
+   "tracer": "A",
+   "id": "f1r_faded"
+  },
+  {
+   "n_gt_pts": 561,
+   "cover": {
+    "mask": 0.9269162210338681,
+    "mskel": 0.696969696969697,
+    "skel": 0.5686274509803921,
+    "graph": 0.5543672014260249,
+    "pruned": 0.5508021390374331,
+    "bridged": 0.5508021390374331,
+    "chains": 0.5508021390374331,
+    "final": 0.5436720142602496
+   },
+   "cover3": {
+    "mask": 0.9411764705882353,
+    "mskel": 0.8253119429590018,
+    "skel": 0.7112299465240641,
+    "graph": 0.6844919786096256,
+    "pruned": 0.6773618538324421,
+    "bridged": 0.6773618538324421,
+    "chains": 0.6773618538324421,
+    "final": 0.6631016042780749
+   },
+   "n_missed": 189,
+   "first_loss": {
+    "mask": 33,
+    "skel": 127,
+    "graph": 15,
+    "pruned": 4,
+    "bridged": 0,
+    "chains": 0,
+    "smooth/tau": 10
+   },
+   "where": {
+    "junction": 0,
+    "end": 34,
+    "loop": 31,
+    "faint": 62,
+    "other": 76
+   },
+   "stage_x_where": {
+    "smooth/tau": {
+     "other": 2,
+     "end": 4,
+     "loop": 4
+    },
+    "skel": {
+     "other": 52,
+     "faint": 25,
+     "end": 26,
+     "loop": 24
+    },
+    "mask": {
+     "faint": 23,
+     "other": 7,
+     "loop": 3
+    },
+    "graph": {
+     "other": 15
+    },
+    "pruned": {
+     "end": 4
+    }
+   },
+   "source": "data96/gt_A.json",
+   "tracer": "A",
+   "id": "f26r_drawing"
+  },
+  {
+   "n_gt_pts": 602,
+   "cover": {
+    "mask": 0.9767441860465116,
+    "mskel": 0.7774086378737541,
+    "skel": 0.8039867109634552,
+    "graph": 0.7956810631229236,
+    "pruned": 0.7740863787375415,
+    "bridged": 0.7740863787375415,
+    "chains": 0.7740863787375415,
+    "final": 0.7674418604651163
+   },
+   "cover3": {
+    "mask": 0.9800664451827242,
+    "mskel": 0.8953488372093024,
+    "skel": 0.9036544850498339,
+    "graph": 0.9019933554817275,
+    "pruned": 0.8820598006644518,
+    "bridged": 0.8820598006644518,
+    "chains": 0.8820598006644518,
+    "final": 0.8737541528239202
+   },
+   "n_missed": 76,
+   "first_loss": {
+    "mask": 12,
+    "skel": 45,
+    "graph": 0,
+    "pruned": 12,
+    "bridged": 0,
+    "chains": 0,
+    "smooth/tau": 7
+   },
+   "where": {
+    "junction": 8,
+    "end": 24,
+    "loop": 29,
+    "faint": 25,
+    "other": 4
+   },
+   "stage_x_where": {
+    "skel": {
+     "end": 13,
+     "faint": 3,
+     "loop": 27,
+     "junction": 1,
+     "other": 1
+    },
+    "pruned": {
+     "junction": 6,
+     "other": 2,
+     "faint": 4
+    },
+    "smooth/tau": {
+     "junction": 1,
+     "end": 3,
+     "loop": 2,
+     "other": 1
+    },
+    "mask": {
+     "faint": 12
+    }
+   },
+   "source": "data96/gt_A.json",
+   "tracer": "A",
+   "id": "f66r_clean"
+  },
+  {
+   "n_gt_pts": 228,
+   "cover": {
+    "mask": 0.9605263157894737,
+    "mskel": 0.8333333333333334,
+    "skel": 0.8552631578947368,
+    "graph": 0.8552631578947368,
+    "pruned": 0.8114035087719298,
+    "bridged": 0.8114035087719298,
+    "chains": 0.8026315789473685,
+    "final": 0.793859649122807
+   },
+   "cover3": {
+    "mask": 0.9692982456140351,
+    "mskel": 0.9078947368421053,
+    "skel": 0.9122807017543859,
+    "graph": 0.9122807017543859,
+    "pruned": 0.8640350877192983,
+    "bridged": 0.8640350877192983,
+    "chains": 0.8640350877192983,
+    "final": 0.8552631578947368
+   },
+   "n_missed": 33,
+   "first_loss": {
+    "mask": 7,
+    "skel": 13,
+    "graph": 0,
+    "pruned": 11,
+    "bridged": 0,
+    "chains": 0,
+    "smooth/tau": 2
+   },
+   "where": {
+    "junction": 18,
+    "end": 19,
+    "loop": 10,
+    "faint": 13,
+    "other": 0
+   },
+   "stage_x_where": {
+    "smooth/tau": {
+     "junction": 1,
+     "loop": 1
+    },
+    "pruned": {
+     "junction": 11
+    },
+    "skel": {
+     "junction": 3,
+     "end": 1,
+     "loop": 9
+    },
+    "mask": {
+     "junction": 3,
+     "faint": 4
+    }
+   },
+   "source": "data96/gt_A.json",
+   "tracer": "A",
+   "id": "f17r_paint"
+  },
+  {
+   "n_gt_pts": 894,
+   "cover": {
+    "mask": 0.9988814317673378,
+    "mskel": 0.8400447427293065,
+    "skel": 0.8165548098434005,
+    "graph": 0.7953020134228188,
+    "pruned": 0.7941834451901566,
+    "bridged": 0.7941834451901566,
+    "chains": 0.7941834451901566,
+    "final": 0.7785234899328859
+   },
+   "cover3": {
+    "mask": 1.0,
+    "mskel": 0.941834451901566,
+    "skel": 0.9194630872483222,
+    "graph": 0.8959731543624161,
+    "pruned": 0.8959731543624161,
+    "bridged": 0.8959731543624161,
+    "chains": 0.8959731543624161,
+    "final": 0.8814317673378076
+   },
+   "n_missed": 106,
+   "first_loss": {
+    "mask": 0,
+    "skel": 71,
+    "graph": 21,
+    "pruned": 0,
+    "bridged": 0,
+    "chains": 0,
+    "smooth/tau": 14
+   },
+   "where": {
+    "junction": 6,
+    "end": 48,
+    "loop": 35,
+    "faint": 19,
+    "other": 15
+   },
+   "stage_x_where": {
+    "skel": {
+     "other": 12,
+     "end": 37,
+     "loop": 8,
+     "junction": 6,
+     "faint": 8
+    },
+    "smooth/tau": {
+     "other": 3,
+     "loop": 5,
+     "end": 6
+    },
+    "graph": {
+     "loop": 21
+    }
+   },
+   "source": "data96/gt_A.json",
+   "tracer": "A",
+   "id": "f54r_L10-12"
+  },
+  {
+   "n_gt_pts": 836,
+   "cover": {
+    "mask": 0.9784688995215312,
+    "mskel": 0.8935406698564593,
+    "skel": 0.8803827751196173,
+    "graph": 0.8672248803827751,
+    "pruned": 0.8588516746411483,
+    "bridged": 0.8588516746411483,
+    "chains": 0.8588516746411483,
+    "final": 0.8480861244019139
+   },
+   "cover3": {
+    "mask": 1.0,
+    "mskel": 0.9497607655502392,
+    "skel": 0.9401913875598086,
+    "graph": 0.9401913875598086,
+    "pruned": 0.930622009569378,
+    "bridged": 0.930622009569378,
+    "chains": 0.930622009569378,
+    "final": 0.9234449760765551
+   },
+   "n_missed": 64,
+   "first_loss": {
+    "mask": 0,
+    "skel": 50,
+    "graph": 0,
+    "pruned": 8,
+    "bridged": 0,
+    "chains": 0,
+    "smooth/tau": 6
+   },
+   "where": {
+    "junction": 7,
+    "end": 23,
+    "loop": 35,
+    "faint": 34,
+    "other": 1
+   },
+   "stage_x_where": {
+    "skel": {
+     "loop": 34,
+     "end": 10,
+     "junction": 2,
+     "faint": 4
+    },
+    "smooth/tau": {
+     "loop": 1,
+     "other": 1,
+     "end": 3,
+     "faint": 1
+    },
+    "pruned": {
+     "junction": 5,
+     "end": 3
+    }
+   },
+   "source": "data96/gt_A.json",
+   "tracer": "A",
+   "id": "f4r_L10-11"
+  },
+  {
+   "n_gt_pts": 519,
+   "cover": {
+    "mask": 1.0,
+    "mskel": 0.9190751445086706,
+    "skel": 0.9344894026974951,
+    "graph": 0.9267822736030829,
+    "pruned": 0.9036608863198459,
+    "bridged": 0.9036608863198459,
+    "chains": 0.9036608863198459,
+    "final": 0.8940269749518305
+   },
+   "cover3": {
+    "mask": 1.0,
+    "mskel": 0.9710982658959537,
+    "skel": 0.9749518304431599,
+    "graph": 0.9749518304431599,
+    "pruned": 0.9556840077071291,
+    "bridged": 0.9556840077071291,
+    "chains": 0.9556840077071291,
+    "final": 0.9518304431599229
+   },
+   "n_missed": 25,
+   "first_loss": {
+    "mask": 0,
+    "skel": 13,
+    "graph": 0,
+    "pruned": 10,
+    "bridged": 0,
+    "chains": 0,
+    "smooth/tau": 2
+   },
+   "where": {
+    "junction": 10,
+    "end": 23,
+    "loop": 0,
+    "faint": 3,
+    "other": 0
+   },
+   "stage_x_where": {
+    "pruned": {
+     "junction": 10
+    },
+    "smooth/tau": {
+     "end": 2
+    },
+    "skel": {
+     "end": 11,
+     "faint": 2
+    }
+   },
+   "source": "data96/gt_B.json",
+   "tracer": "B",
+   "id": "f66r_clean"
+  },
+  {
+   "n_gt_pts": 598,
+   "cover": {
+    "mask": 0.9949832775919732,
+    "mskel": 0.882943143812709,
+    "skel": 0.8946488294314381,
+    "graph": 0.8946488294314381,
+    "pruned": 0.8846153846153846,
+    "bridged": 0.8846153846153846,
+    "chains": 0.8846153846153846,
+    "final": 0.8812709030100334
+   },
+   "cover3": {
+    "mask": 1.0,
+    "mskel": 0.9548494983277592,
+    "skel": 0.9531772575250836,
+    "graph": 0.9531772575250836,
+    "pruned": 0.9414715719063546,
+    "bridged": 0.9414715719063546,
+    "chains": 0.9414715719063546,
+    "final": 0.9331103678929766
+   },
+   "n_missed": 40,
+   "first_loss": {
+    "mask": 0,
+    "skel": 26,
+    "graph": 0,
+    "pruned": 7,
+    "bridged": 0,
+    "chains": 0,
+    "smooth/tau": 7
+   },
+   "where": {
+    "junction": 3,
+    "end": 17,
+    "loop": 23,
+    "faint": 12,
+    "other": 0
+   },
+   "stage_x_where": {
+    "smooth/tau": {
+     "loop": 3,
+     "end": 4
+    },
+    "skel": {
+     "loop": 20,
+     "end": 6
+    },
+    "pruned": {
+     "end": 4,
+     "junction": 3
+    }
+   },
+   "source": "data96/gt_B.json",
+   "tracer": "B",
+   "id": "f103r_dense"
+  },
+  {
+   "n_gt_pts": 316,
+   "cover": {
+    "mask": 0.9367088607594937,
+    "mskel": 0.7784810126582279,
+    "skel": 0.7626582278481012,
+    "graph": 0.7468354430379747,
+    "pruned": 0.7341772151898734,
+    "bridged": 0.7341772151898734,
+    "chains": 0.7341772151898734,
+    "final": 0.6993670886075949
+   },
+   "cover3": {
+    "mask": 0.9525316455696202,
+    "mskel": 0.8607594936708861,
+    "skel": 0.8512658227848101,
+    "graph": 0.8417721518987342,
+    "pruned": 0.8259493670886076,
+    "bridged": 0.8259493670886076,
+    "chains": 0.8259493670886076,
+    "final": 0.8132911392405063
+   },
+   "n_missed": 59,
+   "first_loss": {
+    "mask": 15,
+    "skel": 32,
+    "graph": 3,
+    "pruned": 5,
+    "bridged": 0,
+    "chains": 0,
+    "smooth/tau": 4
+   },
+   "where": {
+    "junction": 0,
+    "end": 42,
+    "loop": 0,
+    "faint": 25,
+    "other": 9
+   },
+   "stage_x_where": {
+    "skel": {
+     "end": 23,
+     "faint": 7,
+     "other": 2
+    },
+    "pruned": {
+     "end": 5
+    },
+    "graph": {
+     "end": 3
+    },
+    "smooth/tau": {
+     "end": 4
+    },
+    "mask": {
+     "faint": 1,
+     "other": 7,
+     "end": 7
+    }
+   },
+   "source": "data96/gt_B.json",
+   "tracer": "B",
+   "id": "f57v_ring"
+  },
+  {
+   "n_gt_pts": 611,
+   "cover": {
+    "mask": 0.9983633387888707,
+    "mskel": 0.9050736497545008,
+    "skel": 0.88379705400982,
+    "graph": 0.8756137479541735,
+    "pruned": 0.8756137479541735,
+    "bridged": 0.8756137479541735,
+    "chains": 0.8756137479541735,
+    "final": 0.855973813420622
+   },
+   "cover3": {
+    "mask": 1.0,
+    "mskel": 0.9689034369885434,
+    "skel": 0.9623567921440261,
+    "graph": 0.9623567921440261,
+    "pruned": 0.9623567921440261,
+    "bridged": 0.9623567921440261,
+    "chains": 0.9623567921440261,
+    "final": 0.9525368248772504
+   },
+   "n_missed": 29,
+   "first_loss": {
+    "mask": 0,
+    "skel": 23,
+    "graph": 0,
+    "pruned": 0,
+    "bridged": 0,
+    "chains": 0,
+    "smooth/tau": 6
+   },
+   "where": {
+    "junction": 8,
+    "end": 25,
+    "loop": 0,
+    "faint": 6,
+    "other": 1
+   },
+   "stage_x_where": {
+    "skel": {
+     "junction": 6,
+     "end": 17
+    },
+    "smooth/tau": {
+     "end": 3,
+     "other": 1,
+     "junction": 2
+    }
+   },
+   "source": "data96/gt_B.json",
+   "tracer": "B",
+   "id": "f78r_pool"
+  },
+  {
+   "n_gt_pts": 376,
+   "cover": {
+    "mask": 0.9654255319148937,
+    "mskel": 0.723404255319149,
+    "skel": 0.7047872340425532,
+    "graph": 0.6941489361702128,
+    "pruned": 0.6861702127659575,
+    "bridged": 0.6861702127659575,
+    "chains": 0.6861702127659575,
+    "final": 0.675531914893617
+   },
+   "cover3": {
+    "mask": 0.9893617021276596,
+    "mskel": 0.824468085106383,
+    "skel": 0.8297872340425532,
+    "graph": 0.8271276595744681,
+    "pruned": 0.7925531914893617,
+    "bridged": 0.7925531914893617,
+    "chains": 0.7925531914893617,
+    "final": 0.7792553191489362
+   },
+   "n_missed": 83,
+   "first_loss": {
+    "mask": 4,
+    "skel": 60,
+    "graph": 1,
+    "pruned": 13,
+    "bridged": 0,
+    "chains": 0,
+    "smooth/tau": 5
+   },
+   "where": {
+    "junction": 16,
+    "end": 69,
+    "loop": 1,
+    "faint": 37,
+    "other": 11
+   },
+   "stage_x_where": {
+    "skel": {
+     "junction": 11,
+     "end": 42,
+     "other": 5,
+     "faint": 2
+    },
+    "smooth/tau": {
+     "end": 2,
+     "junction": 3
+    },
+    "mask": {
+     "junction": 2,
+     "end": 2
+    },
+    "graph": {
+     "end": 1
+    },
+    "pruned": {
+     "end": 7,
+     "other": 6
+    }
+   },
+   "source": "data96/gt_B.json",
+   "tracer": "B",
+   "id": "f88r_jar"
+  },
+  {
+   "n_gt_pts": 74,
+   "cover": {
+    "mask": 1.0,
+    "mskel": 0.9324324324324325,
+    "skel": 0.8243243243243243,
+    "graph": 0.7972972972972973,
+    "pruned": 0.7972972972972973,
+    "bridged": 0.7972972972972973,
+    "chains": 0.7972972972972973,
+    "final": 0.7567567567567568
+   },
+   "cover3": {
+    "mask": 1.0,
+    "mskel": 1.0,
+    "skel": 0.972972972972973,
+    "graph": 0.972972972972973,
+    "pruned": 0.972972972972973,
+    "bridged": 0.972972972972973,
+    "chains": 0.972972972972973,
+    "final": 0.9054054054054054
+   },
+   "n_missed": 7,
+   "first_loss": {
+    "mask": 0,
+    "skel": 2,
+    "graph": 0,
+    "pruned": 0,
+    "bridged": 0,
+    "chains": 0,
+    "smooth/tau": 5
+   },
+   "where": {
+    "junction": 0,
+    "end": 3,
+    "loop": 4,
+    "faint": 0,
+    "other": 0
+   },
+   "stage_x_where": {
+    "smooth/tau": {
+     "end": 1,
+     "loop": 4
+    },
+    "skel": {
+     "end": 2
+    }
+   },
+   "source": "data96v2/regression.json",
+   "tracer": "coordinator (by eye, 12x grid)",
+   "id": "owner_f54r_leg"
+  },
+  {
+   "n_gt_pts": 53,
+   "cover": {
+    "mask": 1.0,
+    "mskel": 0.7924528301886793,
+    "skel": 0.8679245283018868,
+    "graph": 0.8679245283018868,
+    "pruned": 0.8679245283018868,
+    "bridged": 0.8679245283018868,
+    "chains": 0.8679245283018868,
+    "final": 0.8679245283018868
+   },
+   "cover3": {
+    "mask": 1.0,
+    "mskel": 0.9245283018867925,
+    "skel": 0.9622641509433962,
+    "graph": 0.9622641509433962,
+    "pruned": 0.9622641509433962,
+    "bridged": 0.9622641509433962,
+    "chains": 0.9622641509433962,
+    "final": 0.9622641509433962
+   },
+   "n_missed": 2,
+   "first_loss": {
+    "mask": 0,
+    "skel": 2,
+    "graph": 0,
+    "pruned": 0,
+    "bridged": 0,
+    "chains": 0,
+    "smooth/tau": 0
+   },
+   "where": {
+    "junction": 0,
+    "end": 0,
+    "loop": 2,
+    "faint": 2,
+    "other": 0
+   },
+   "stage_x_where": {
+    "skel": {
+     "loop": 2
+    }
+   },
+   "source": "data96v2/regression.json",
+   "tracer": "coordinator (by eye, 12x grid)",
+   "id": "owner_f54r_loop"
+  }
+ ],
+ "total": {
+  "n_gt_pts": 6084,
+  "n_missed": 753,
+  "cover": {
+   "mask": 0.980276134122288,
+   "mskel": 0.826758711374096,
+   "skel": 0.809500328731098,
+   "graph": 0.797172912557528,
+   "pruned": 0.787146614069691,
+   "bridged": 0.787146614069691,
+   "chains": 0.7868178829717292,
+   "final": 0.7743261012491782
+  },
+  "cover3": {
+   "mask": 0.9883300460223537,
+   "mskel": 0.9224194608809994,
+   "skel": 0.9069690992767916,
+   "graph": 0.9000657462195923,
+   "pruned": 0.8872452333990796,
+   "bridged": 0.8872452333990796,
+   "chains": 0.8872452333990796,
+   "final": 0.876232741617357
+  },
+  "first_loss": {
+   "mask": 71,
+   "skel": 488,
+   "graph": 41,
+   "pruned": 78,
+   "bridged": 0,
+   "chains": 0,
+   "smooth/tau": 75
+  },
+  "where": {
+   "junction": 79,
+   "end": 337,
+   "loop": 172,
+   "faint": 250,
+   "other": 137
+  },
+  "stage_x_where": {
+   "smooth/tau": {
+    "end": 33,
+    "other": 14,
+    "loop": 20,
+    "junction": 7,
+    "faint": 1
+   },
+   "skel": {
+    "faint": 56,
+    "other": 86,
+    "end": 191,
+    "loop": 126,
+    "junction": 29
+   },
+   "pruned": {
+    "end": 28,
+    "junction": 38,
+    "other": 8,
+    "faint": 4
+   },
+   "graph": {
+    "faint": 1,
+    "other": 15,
+    "loop": 21,
+    "end": 4
+   },
+   "mask": {
+    "faint": 40,
+    "other": 14,
+    "loop": 3,
+    "junction": 5,
+    "end": 9
+   }
+  }
+ },
+ "rung": "v2.3"
+}

@@ -1,0 +1,151 @@
+{
+ "written_utc": "2026-11-18T06:51:28Z",
+ "what_was_seen_before_this_file": [
+  "Smoke tests (single seeds) on the FIRST eval split (split seed 11) of it_isdt; the split was then re-drawn (seed 2611).",
+  "Gold-only facts on struct/dev documents (02_gold_structure.py).",
+  "Dev-document tuning (03_tune.py). No eval-document result of the final split has been computed.",
+  "The smoke tests showed that the joint sampler (regime U at intermediate context sizes) does not mix, which is why the primary analysis is regime P."
+ ],
+ "primary_treebanks": {
+  "Latin": "la_proiel",
+  "Italian": "it_isdt"
+ },
+ "primary_model": "P-blind: flow learned without gold on separate documents (stage A), then each context window of the eval documents solved as its own puzzle with the flow clamped and no lexicon; one word type = one slot inside a window. Metric: many-to-one accuracy (cluster->slot map fitted on all scored eval tokens).",
+ "secondary_models": {
+  "P-own": "same, with the flow fitted on gold slots of separate documents of the same language; metric: plain accuracy of named slots",
+  "+rep": "either model plus a prior from how often the type occurs inside its window (an ablation: this information survives shuffling)",
+  "U-joint": "structure learned jointly with a global lexicon and window-level type consistency; reported with convergence diagnostics"
+ },
+ "n_seeds": 30,
+ "gain_rule": "G = mean(paragraph) - mean(sentence) over seeds; s = sqrt((sd_par^2 + sd_sent^2)/2). The gain is PRESENT iff G > 3*s.",
+ "hypothesis_pass": [
+  "(i) the gain is PRESENT on the real text of la_proiel AND it_isdt",
+  "(ii) the gain is NOT PRESENT on the same texts with words shuffled inside each paragraph (whole pipeline re-run on shuffled text, a new shuffle per seed)",
+  "(iii) G_real - G_shuffled > 3 * sqrt((s_real^2 + s_shuffled^2)/2)"
+ ],
+ "usefulness_bar": "Separately reported: mean accuracy at paragraph context must exceed the frequency-only baseline (6 frequency bands, many-to-one; for P-own the band->slot map learned on struct documents) and the random baselines. A gain that passes (i)-(iii) but stays below the frequency-only baseline is reported as 'gain confirmed, not yet useful'.",
+ "repeated_words_prediction": "The gain (paragraph minus sentence) is larger for tokens whose type is repeated inside the paragraph than for tokens whose type occurs once in it.",
+ "word_order_positive_control": "For it_isdt, en_ewt, es_ancora (SVO), hi_hdtb, ko_kaist, tr_boun (SOV), ga_idt (VSO): among the SVO/SOV/VSO templates (built from OTHER languages), the one with the highest held-out gain on the blinded text must be the language's measured order, and its margin over the runner-up must exceed 3 sd of the seed spread. Latin and Arabic-PADT are mixed-order in their own trees and are reported without a pass/fail.",
+ "unit_positive_control": "True sentences must give a higher held-out gain than pseudo-lines of the same mean length (margin > 3 sd).",
+ "phase4_gate": "Voynich is run only if (i)-(iii) hold for P-blind or P-own; only the regime(s) that passed are run. If neither passes, Phase 4 does not run.",
+ "hyperparameters_frozen": {
+  "la_proiel": {
+   "blind_rho": 0.0,
+   "blind_beta": 0.01,
+   "own_rho": 0.5,
+   "argmax_rho": 0.9,
+   "pooled_sd": 0.011796047242344265
+  },
+  "la_ittb": {
+   "blind_rho": 0.0,
+   "blind_beta": 0.01,
+   "own_rho": 0.5,
+   "argmax_rho": 0.0,
+   "pooled_sd": 0.019777209338020664
+  },
+  "la_llct": {
+   "blind_rho": 0.6,
+   "blind_beta": 0.01,
+   "own_rho": 0.0,
+   "argmax_rho": 0.9,
+   "pooled_sd": 0.046688526305336625
+  },
+  "it_isdt": {
+   "blind_rho": 0.0,
+   "blind_beta": 0.01,
+   "own_rho": 0.0,
+   "argmax_rho": 0.0,
+   "pooled_sd": 0.02032376718243215
+  },
+  "it_old": {
+   "blind_rho": 0.0,
+   "blind_beta": 0.01,
+   "own_rho": 0.2,
+   "argmax_rho": 0.0,
+   "pooled_sd": 0.01618157559184789
+  },
+  "en_ewt": {
+   "blind_rho": 0.0,
+   "blind_beta": 0.01,
+   "own_rho": 0.3,
+   "argmax_rho": 0.0,
+   "pooled_sd": 0.044688681358429426
+  },
+  "es_ancora": {
+   "blind_rho": 0.0,
+   "blind_beta": 0.01,
+   "own_rho": 0.1,
+   "argmax_rho": 0.0,
+   "pooled_sd": 0.04025427323483836
+  },
+  "hi_hdtb": {
+   "blind_rho": 0.0,
+   "blind_beta": 0.01,
+   "own_rho": 0.0,
+   "argmax_rho": 0.0,
+   "pooled_sd": 0.02981170812253961
+  },
+  "ko_kaist": {
+   "blind_rho": 0.0,
+   "blind_beta": 0.01,
+   "own_rho": 0.0,
+   "argmax_rho": 0.0,
+   "pooled_sd": 0.01685619410211104
+  },
+  "tr_boun": {
+   "blind_rho": 0.3,
+   "blind_beta": 0.01,
+   "own_rho": 0.2,
+   "argmax_rho": 0.6,
+   "pooled_sd": 0.012479744257215014
+  },
+  "ga_idt": {
+   "blind_rho": 0.0,
+   "blind_beta": 0.01,
+   "own_rho": 0.0,
+   "argmax_rho": 0.0,
+   "pooled_sd": 0.027813129131811144
+  },
+  "ar_padt": {
+   "blind_rho": 0.0,
+   "blind_beta": 0.01,
+   "own_rho": 0.1,
+   "argmax_rho": 0.3,
+   "pooled_sd": 0.029369675059996495
+  }
+ },
+ "hyperparameter_rule": "Decay rate: the SMALLEST rho whose mean held-out gain is within one pooled sd of the\nbest cell (ties between rates go to the simpler, shorter-range model).  beta: the best\ncell's value. beta=0.01 is the lower edge of the grid {0.01, 0.1} for every language; it was not extended.",
+ "script_sha256": {
+  "01_build_ud.py": "f9a508101fe7f9154ede6da42a3188e0b464bf634ac16349329adc4eeb1c60bc",
+  "02_gold_structure.py": "68e9fddae5d3461c7b48f09fe5f160f0bbba1922ac37a9c435e2d5af270a8dfb",
+  "03_tune.py": "2e63e1873aa0d24720f0ca919b29720e57d338ce8881da1003c415b55ee2bc9f",
+  "04_prereg.py": "f10fb9d6d4e736a09dc803152c6cf48905b06cdc7d3726baa1289ef3362e01eb",
+  "05_ladder.py": "594243857292e1ecba78ef4f967d093e50ce094111b4dc2cc9f62b8447334a97",
+  "05b_joint.py": "bcfe28893e641e48b81509b2ef4ca6e75e930443bc09ebcd18d08dd40ea4e95b",
+  "06_order_fit.py": "dd3f814e1866deb3825cdd155cb7aed1ebe9c58d23e6b00c696a9989ad3b1c66",
+  "07_unit_fit.py": "21036e2a479a46e8831511e56729d564a4b5dbe3d47cf2302340ee8de0291ea7",
+  "08_voynich.py": "214675939bd3ff81d0490cc8e37aff653daba2c0c5590d427217c501faf1ddb5",
+  "09_summarize.py": "f9747aaaaaf2280e2ab0d62680d930fa7ca6d7829bd7e4155ec2a2fb5294da18",
+  "explore_decay.py": "36fde5d162f109582389faeb394771d4c462126691b5093c1fd61a4e7d34c43a",
+  "lib.rs": "33331adb9b30258c6fbdcb4a854669d291069315bcca04e0f59eadefbe25d3a8",
+  "model.rs": "f9d9091ebf8af84815b03b05d394736f71221693947bf709e7c5a571f241e167",
+  "rng.rs": "0a0140c9d3a946c9118239dbfb8a407e3b2c92f5e3ef6aa1a71032acf5750c7c",
+  "sampler.rs": "862744ad7869f7c6a6316bf582a7b93b7b62b676858cc4f1ecb68683ba522518",
+  "__init__.py": "cf3ed3d79ae33e4220b79579e11638a9620298e87f982b45e5ac1535981d1b57",
+  "baselines.py": "33239f04dab8f2f97c9af2c004345c08680fc806df8354d78235e344b4eec600",
+  "blind.py": "610453a1edbb327bbb79df593ad46bfb290c1ff9394162230e182ee61f0d2761",
+  "conllu.py": "10d9116f452f7ab2e315e393bcd49136c4260206ebb8544519eb6e8834eca4a5",
+  "goldorder.py": "2f355ffd72c6271987bd969018aefb706a9574c0d1d6af812f530ec68a35f8cb",
+  "kernel.py": "9a1bbe955805cd2ce283eb8c6d4488cbfb09367b6caa332cf3b1abb83fa37f05",
+  "metrics.py": "f35efeb8b467fde1f15cc2b84b1e5ba8bdafd9abdbb671d2c7006103a07b684a",
+  "paths.py": "f336609d1931b962172608d126325eb1eef2a4a9d8f70bb8100141cd2cf022e7",
+  "pipeline.py": "86bc791c525bd4e0673d74392c00dfc7ee9a5f572eb85014be6176863621872b",
+  "runner.py": "bb181cc5d6afa2521949db3bbd70ab31a1caa138f8ea228d1c4e1797cd3b836c",
+  "segment.py": "7cab25a9c6714bea55274981f64b5b940beb5e0ae6c59dc2f8259f8df1a6430b",
+  "slots.py": "97f184e3ccf6ac17f34d57ec1b220a45c67eeaab3d4aa86a18d95875ed3b2474",
+  "structure.py": "23663e0f1cc2bc19503e60ac8f9bc1ca734ecb79b7395ca5d6b68a04502d76e0",
+  "templates.py": "3c14c3a6dfd53ccb8224539d4c0d7a6bfc603f1097d4437da567ab0e3f4859aa",
+  "treebanks.py": "b0fa0625c2730cd17dae8ad45be8cf2907b7102ccca27e3d212e0b556a919520",
+  "voynich.py": "087956be8a2b84a2d564aa7efc1ae76284ed1d5343f691595f7df96d062772fe"
+ }
+}

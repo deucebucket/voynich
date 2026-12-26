@@ -1,0 +1,493 @@
+{
+ "purpose": "Proposal AC (Wave 6D) unblocking kit: candidate snippets for a fresh tracer v2.5 held-out set. NOT ground truth; nothing scored.",
+ "procedure": "tools/stroketrace/v2/heldout.py candidates (line-anchored 240x90 windows, Otsu ink proxy, automatic condition proxies), filtered to pages disjoint from dev, synthetic-background and gt_heldout pools; stratified 4 per hand over proxy conditions; any hand whose pool cannot fill its quota has its slots redistributed to the other hands, preferring non-clean conditions, and the shortfall is recorded.",
+ "seed": 20261127,
+ "window_px": [
+  240,
+  90
+ ],
+ "exclusions": {
+  "dev_pages": [
+   "f103r",
+   "f17r",
+   "f1r",
+   "f26r",
+   "f4r",
+   "f54r",
+   "f57v",
+   "f66r",
+   "f78r",
+   "f88r"
+  ],
+  "synthetic_background_pages": [
+   "f107r",
+   "f13r",
+   "f21r",
+   "f25r",
+   "f2r",
+   "f46r",
+   "f49v",
+   "f75r",
+   "f9v"
+  ],
+  "gt_heldout_pages": [
+   "f104r",
+   "f106r",
+   "f112v",
+   "f114r",
+   "f17v",
+   "f24v",
+   "f26v",
+   "f28v",
+   "f2v",
+   "f35r",
+   "f38v",
+   "f3r",
+   "f41r",
+   "f41v",
+   "f46v",
+   "f48v",
+   "f51v",
+   "f52r",
+   "f55v",
+   "f56v",
+   "f57r",
+   "f58r",
+   "f58v",
+   "f65r",
+   "f66v",
+   "f69r",
+   "f71r",
+   "f73r",
+   "f73v",
+   "f75v",
+   "f77r",
+   "f77v",
+   "f81v",
+   "f84r",
+   "f84v",
+   "f87v",
+   "f99r",
+   "f9r"
+  ],
+  "gt_heldout_snippets": 46
+ },
+ "pool_size_after_exclusions": 1497,
+ "pool_hands": {
+  "1": 873,
+  "2": 324,
+  "3": 240,
+  "4": 48,
+  "5": 12
+ },
+ "selected_per_hand": {
+  "1": 4,
+  "2": 4,
+  "3": 4,
+  "4": 4,
+  "5": 4
+ },
+ "condition_note": "proxy_condition is an ordering label from automatic proxies; per V2_PLAN the condition of each snippet is confirmed by eye on the original crop before tracing.",
+ "candidates": [
+  {
+   "id": "AC01_f10v",
+   "page": "f10v",
+   "image": "0022-f10v.jpg",
+   "hand": "1",
+   "section": "herbal",
+   "box": [
+    2066,
+    513,
+    2306,
+    603
+   ],
+   "proxy_condition": "clean",
+   "proxies": {
+    "ink_share": 0.159,
+    "paint": 0.0,
+    "drawing": 0.0,
+    "faded": 1.054
+   }
+  },
+  {
+   "id": "AC02_f24r",
+   "page": "f24r",
+   "image": "0047-f24r.jpg",
+   "hand": "1",
+   "section": "herbal",
+   "box": [
+    1409,
+    1386,
+    1649,
+    1476
+   ],
+   "proxy_condition": "faded",
+   "proxies": {
+    "ink_share": 0.084,
+    "paint": 0.0,
+    "drawing": 0.0,
+    "faded": 0.763
+   }
+  },
+  {
+   "id": "AC03_f35v",
+   "page": "f35v",
+   "image": "0070-f35v.jpg",
+   "hand": "1",
+   "section": "herbal",
+   "box": [
+    613,
+    3575,
+    853,
+    3665
+   ],
+   "proxy_condition": "paint",
+   "proxies": {
+    "ink_share": 0.192,
+    "paint": 0.217,
+    "drawing": 0.0,
+    "faded": 1.041
+   }
+  },
+  {
+   "id": "AC04_f37v",
+   "page": "f37v",
+   "image": "0074-f37v.jpg",
+   "hand": "1",
+   "section": "herbal",
+   "box": [
+    1405,
+    1151,
+    1645,
+    1241
+   ],
+   "proxy_condition": "drawings",
+   "proxies": {
+    "ink_share": 0.145,
+    "paint": 0.067,
+    "drawing": 0.287,
+    "faded": 1.067
+   }
+  },
+  {
+   "id": "AC05_f40v",
+   "page": "f40v",
+   "image": "0080-f40v.jpg",
+   "hand": "2",
+   "section": "herbal",
+   "box": [
+    1145,
+    458,
+    1385,
+    548
+   ],
+   "proxy_condition": "clean",
+   "proxies": {
+    "ink_share": 0.188,
+    "paint": 0.0,
+    "drawing": 0.0,
+    "faded": 1.148
+   }
+  },
+  {
+   "id": "AC06_f80v",
+   "page": "f80v",
+   "image": "0146-f80v.jpg",
+   "hand": "2",
+   "section": "biological",
+   "box": [
+    2412,
+    568,
+    2652,
+    658
+   ],
+   "proxy_condition": "faded",
+   "proxies": {
+    "ink_share": 0.084,
+    "paint": 0.005,
+    "drawing": 0.0,
+    "faded": 0.77
+   }
+  },
+  {
+   "id": "AC07_f31r",
+   "page": "f31r",
+   "image": "0061-f31r.jpg",
+   "hand": "2",
+   "section": "herbal",
+   "box": [
+    803,
+    3128,
+    1043,
+    3218
+   ],
+   "proxy_condition": "paint",
+   "proxies": {
+    "ink_share": 0.125,
+    "paint": 0.581,
+    "drawing": 0.15,
+    "faded": 0.817
+   }
+  },
+  {
+   "id": "AC08_f83r",
+   "page": "f83r",
+   "image": "0151-f83r.jpg",
+   "hand": "2",
+   "section": "biological",
+   "box": [
+    859,
+    2695,
+    1099,
+    2785
+   ],
+   "proxy_condition": "drawings",
+   "proxies": {
+    "ink_share": 0.144,
+    "paint": 0.0,
+    "drawing": 0.707,
+    "faded": 0.979
+   }
+  },
+  {
+   "id": "AC09_f114v",
+   "page": "f114v",
+   "image": "0202-f114v.jpg",
+   "hand": "3",
+   "section": "stars",
+   "box": [
+    888,
+    2666,
+    1128,
+    2756
+   ],
+   "proxy_condition": "clean",
+   "proxies": {
+    "ink_share": 0.15,
+    "paint": 0.0,
+    "drawing": 0.0,
+    "faded": 0.996
+   }
+  },
+  {
+   "id": "AC10_f94r",
+   "page": "f94r",
+   "image": "0169-f94r.jpg",
+   "hand": "3",
+   "section": "herbal",
+   "box": [
+    1270,
+    2797,
+    1510,
+    2887
+   ],
+   "proxy_condition": "paint",
+   "proxies": {
+    "ink_share": 0.133,
+    "paint": 0.649,
+    "drawing": 0.0,
+    "faded": 0.826
+   }
+  },
+  {
+   "id": "AC11_f65v",
+   "page": "f65v",
+   "image": "0118-f65v.jpg",
+   "hand": "3",
+   "section": "herbal",
+   "box": [
+    2442,
+    1028,
+    2682,
+    1118
+   ],
+   "proxy_condition": "drawings",
+   "proxies": {
+    "ink_share": 0.219,
+    "paint": 0.0,
+    "drawing": 0.439,
+    "faded": 1.046
+   }
+  },
+  {
+   "id": "AC12_f106v",
+   "page": "f106v",
+   "image": "0190-f106v.jpg",
+   "hand": "3",
+   "section": "stars",
+   "box": [
+    1402,
+    806,
+    1642,
+    896
+   ],
+   "proxy_condition": "mixed",
+   "proxies": {
+    "ink_share": 0.142,
+    "paint": 0.0,
+    "drawing": 0.0,
+    "faded": 0.898
+   }
+  },
+  {
+   "id": "AC13_f67v",
+   "page": "f67v",
+   "image": "0122-f67v.jpg",
+   "hand": "4",
+   "section": "astronomical",
+   "box": [
+    2737,
+    1284,
+    2977,
+    1374
+   ],
+   "proxy_condition": "clean",
+   "proxies": {
+    "ink_share": 0.083,
+    "paint": 0.0,
+    "drawing": 0.0,
+    "faded": 0.936
+   }
+  },
+  {
+   "id": "AC14_f68v",
+   "page": "f68v",
+   "image": "0124-f68v.jpg",
+   "hand": "4",
+   "section": "astronomical",
+   "box": [
+    4462,
+    1671,
+    4702,
+    1761
+   ],
+   "proxy_condition": "faded",
+   "proxies": {
+    "ink_share": 0.116,
+    "paint": 0.084,
+    "drawing": 0.0,
+    "faded": 0.784
+   }
+  },
+  {
+   "id": "AC15_f68v",
+   "page": "f68v",
+   "image": "0124-f68v.jpg",
+   "hand": "4",
+   "section": "astronomical",
+   "box": [
+    5016,
+    3644,
+    5256,
+    3734
+   ],
+   "proxy_condition": "paint",
+   "proxies": {
+    "ink_share": 0.162,
+    "paint": 0.179,
+    "drawing": 0.0,
+    "faded": 0.761
+   }
+  },
+  {
+   "id": "AC16_f67r",
+   "page": "f67r",
+   "image": "0121-f67r.jpg",
+   "hand": "4",
+   "section": "astronomical",
+   "box": [
+    513,
+    1662,
+    753,
+    1752
+   ],
+   "proxy_condition": "mixed",
+   "proxies": {
+    "ink_share": 0.166,
+    "paint": 0.003,
+    "drawing": 0.0,
+    "faded": 0.834
+   }
+  },
+  {
+   "id": "AC17_f48r",
+   "page": "f48r",
+   "image": "0095-f48r.jpg",
+   "hand": "5",
+   "section": "herbal",
+   "box": [
+    1146,
+    738,
+    1386,
+    828
+   ],
+   "proxy_condition": "clean",
+   "proxies": {
+    "ink_share": 0.154,
+    "paint": 0.0,
+    "drawing": 0.0,
+    "faded": 1.229
+   }
+  },
+  {
+   "id": "AC18_f48r",
+   "page": "f48r",
+   "image": "0095-f48r.jpg",
+   "hand": "5",
+   "section": "herbal",
+   "box": [
+    673,
+    677,
+    913,
+    767
+   ],
+   "proxy_condition": "clean",
+   "proxies": {
+    "ink_share": 0.108,
+    "paint": 0.0,
+    "drawing": 0.0,
+    "faded": 1.158
+   }
+  },
+  {
+   "id": "AC19_f48r",
+   "page": "f48r",
+   "image": "0095-f48r.jpg",
+   "hand": "5",
+   "section": "herbal",
+   "box": [
+    1033,
+    458,
+    1273,
+    548
+   ],
+   "proxy_condition": "clean",
+   "proxies": {
+    "ink_share": 0.137,
+    "paint": 0.0,
+    "drawing": 0.0,
+    "faded": 1.21
+   }
+  },
+  {
+   "id": "AC20_f48r",
+   "page": "f48r",
+   "image": "0095-f48r.jpg",
+   "hand": "5",
+   "section": "herbal",
+   "box": [
+    486,
+    398,
+    726,
+    488
+   ],
+   "proxy_condition": "clean",
+   "proxies": {
+    "ink_share": 0.156,
+    "paint": 0.0,
+    "drawing": 0.0,
+    "faded": 1.162
+   }
+  }
+ ]
+}

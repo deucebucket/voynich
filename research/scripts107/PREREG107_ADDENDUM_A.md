@@ -1,0 +1,42 @@
+# Round 107 preregistration, addendum A (2026-11-22): changes from Gemini's blind pre-results critique
+
+Source: Gemini, third-pass review 2026-11-22, Section 4 (written blind to PREREG107) and its "Addendum: Pre-Results Attack on PREREG107_RANK2_SIMULATOR.md" (six flaws), forwarded by the coordinator. The text is not in the repository; the points adopted are quoted or paraphrased below with Gemini as the source. This addendum is merged **before any simulator EVAL result is computed**. It amends `PREREG107_RANK2_SIMULATOR.md`; where it is silent, the original holds.
+
+## What had been computed when this addendum was written (stated plainly)
+
+- The Voynich reference under the **original** split: the 19-metric battery on Voynich FIT and EVAL quire halves and on the 60 random page halves (sd_half). These numbers were read. They showed that the FIT and EVAL quire halves differ by several sd_half on R_ls, mg_cov, ttr, phi_ex and D_lang, which is Gemini's flaw 3.
+- Smoke tests: one seed each of R1, R2, R3 at hand-picked settings on FIT pages, and one seed of N1 on EVAL pages, were scored and read (to check the code runs).
+- Partial tuning under the original design (15 R1 and 14 R2 candidates on FIT pages) ran and was stopped. Those logs are archived in `results107/preaddendum/` and are not used.
+- No R1, R2 or R3 output has been scored on EVAL pages. No control has been scored.
+- Correction to the original text: the battery has 12 constraints, not 13 (C1, C2, C3a, C4, C5, C6, C7, C9, C10, R80/82, R98, R106); "all 13" read "all 12". After this addendum there are 14 (below).
+
+## Changes (each with Gemini's flaw number)
+
+**1. Chunk-free R2 arm (flaw 1).** R2 and R3 draw syllable codes from round-37 Voynich ini/med/fin chunk pools and use `sim37.edit` variants, which can carry Voynich's h2, F1 and twin shares by construction. Added family **R2cf**: identical to R2 except that a syllable code is a string of k units drawn independently from the Voynich FIT unit unigram distribution (position-specific codes use the FIT first-unit / interior / last-unit unigram marginals; no n-gram chunk is copied), the one-syllable word prefix is dropped, and a homophone variant is a single random unit substitution (not `sim37.edit`). Same 4 parameters, same tuning budget. The report states, per metric, R2 minus R2cf (how much of R2's fit comes from the borrowed chunks).
+
+**2. E1 in two arms (flaw 2).** E1 is either SPELL (round 98 any-word spelling rule, the original) or SET (round 98 selected-set scribe `set_scribe` with the FIT calibration `set_V`, `set_w`, `set_q`). The arm is a discrete fifth setting of every family's search: the 48 Latin-hypercube candidates alternate SPELL / SET (24 each), and the 16 local steps are split 8 / 8 around the best candidate of each arm. The tuned setting is the best of either arm; the best setting of the other arm is also scored on EVAL (30 seeds) and reported, so both arms are visible.
+
+**3. Section-balanced split and a sanity gate (flaw 3).** The round-53 quire split is replaced by a stratified split: every page gets a stratum (section, Currier, hand; majority over its `voynich_all` tokens) and a bifolium (`lib78.bifolium_map`); inside each stratum the bifolia, in manuscript order of first appearance, alternate FIT, EVAL, FIT, ... (all pages of one bifolium in one stratum go to the same half). sd_half stays the 60 random equal-token page halves (split seeds 107001-107030). **Sanity gate: Voynich FIT, scored against the Voynich EVAL target, must meet at least 13 of the 14 constraints; otherwise the primary verdict is "inconclusive (instrument)"** and the tables are descriptive. The quire split is not run for simulators (the change favours no family); its Voynich FIT-vs-EVAL gaps are reported as the reason.
+
+**4. Undirected R1 coupling and clause-bounded R2/R3 lines (flaw 4).** R1: a coupling event picks a word w of the previous line and a `sim37.edit` variant v; with probability 1/2 v is written in the current line, otherwise w is written in the current line and the previous line's w is replaced by v, so neither line systematically holds the rarer form. The original directed edit is kept as a reported arm **R1d** (R1's tuned setting, directed edit, 30 EVAL seeds, not retuned). R2 / R3 / R2cf: lines start only at clause starts. Clauses are the source words between punctuation marks (. , ; : ? !) inside an entry: Culpeper re-read from the EEBO-TCP XML with round 62's cleaning steps (`scripts107/1074_build_clauses.py`, checked to reproduce `data62/culpeper_tokens.json` word for word once punctuation is removed); Pliny from its own punctuation. A line takes words from the current clause onwards; if the entry runs out first, the next entry begins; the rest of a clause cut by the line end is dropped and the next line begins at the next clause (kappa) or the next entry (1 - kappa); a paragraph start always begins a new entry. The original word-level laying is kept as a reported arm **R2w** (R2's tuned setting, 30 EVAL seeds, not retuned).
+
+**5. C10 against a position-preserving null (flaw 5).** The C10 metric becomes nwce_pp: next-word conditional entropy (`lib10.next_word_cond_entropy`, within page) divided by its mean over 30 within-page shuffles that keep each word's line-position class (first / interior / last word of the line). The original within-page nwce is reported, not used in the verdict.
+
+**6. Effective fitted parameters and a Pareto view (flaw 6).** For each family the report logs the number of Voynich-FIT-derived numbers the generator draws on (distinct entries of every Voynich table used: slot pools, chunk pools, unit marginals, junction tables T and P, label tables, plus the shared E1-E3 calibrations) next to the 4 knobs, and plots EVAL D against that count.
+
+**7. Gemini's win rules (Section 4.2), adopted as a second verdict line** beside the original constraint rule:
+- Viability gate: a family is viable iff its EVAL seed mean is within 3 sd_half on every metric of the core constraints C1, C2, C3a, C5, C10 and it shows no sign flip on a directional constraint (later_rarer or R82 DIR above 0.55, or rho_wrap above +0.15).
+- Comparative win: family A beats B iff A's seed-level EVAL D is lower than B's in at least 80% of the 30 paired seeds (seed i against seed i), A's effective fitted parameter count is equal or smaller, and their page-bootstrap 95% intervals of D do not overlap (page bootstrap: 100 resamples of EVAL pages with replacement, battery recomputed, on seed 107100 of each family; 100 resamples rather than 1,000 for run time). Otherwise "tied / neither viable as built".
+
+**8. Gemini's two sharpest measurements (Section 4.3) added to the panel.**
+- C10+ (position- and edge-class-controlled word-order residual): excess within-line word mutual information (`lib10.word_mi`, top 50 types, within line) at lag 1 (wo_res1) and lag 2 (wo_res2) over the mean of 30 within-page shuffles that hold each word's line-position class and its first and last unit fixed.
+- SPEC (LEX vs ED1 decay spectrum): `common80.analyze` with the lag range extended to 20 lines (module constant `MAXLAG` set to 20 for this call only): sp_ed1_lex1 = (ED1 lag-1 obs/null - 1) - (LEX lag-1 obs/null - 1); sp_lex_tail and sp_ed1_tail = mean over lags 4-20 of (obs/null - 1); plus pd_ed1_across = round-82 `PARDROP_ED1` across-paragraph ratio (`common82.measure`, 100 nulls).
+- C6 gains dir82 = round-82 DIR (`common82.measure`), beside R51's later_rarer.
+
+## Battery after this addendum: 14 constraints, 25 metrics
+
+C1 closure; C2 F1; C3a R_ls, bare_ratio; C4 mg_cov, mg_excl; C5 h2, wl, ttr; C6 qo_o, ch_sh, later_rarer, dir82; C7 D_lang (one-sided); C9 lab_o_ex, lab_att; C10 nwce_pp; C10+ wo_res1, wo_res2; R80/82 cpl; SPEC sp_ed1_lex1, sp_lex_tail, sp_ed1_tail, pd_ed1_across; R98 phi_ex; R106 rho_wrap. The per-metric criterion (2 sd_half), the "meets all" rule (now 14 of 14), the lean rule (at least 2 more constraints and separated D intervals), the positive control (now 50 held-out texts: R1, R2, R2cf, R3, N1, 10 each; pass at 80% overall and at least 6 of 10 per family) and the control expectations are unchanged.
+
+## Families and budget after this addendum
+
+R1, R2, R2cf, R3: 4 continuous knobs plus the E1 arm, 64 candidates x 2 seeds each on FIT. N1, N2 unchanged (E1 = SPELL and SET both scored, 30 seeds each). Reported arms not retuned: R1d, R2w, the other-E1-arm best of each family, Pliny for R2 / R3 / R2cf (10 seeds).

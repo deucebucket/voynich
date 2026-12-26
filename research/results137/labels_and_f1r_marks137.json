@@ -1,0 +1,1636 @@
+{
+  "generated_at": "2026-11-24 08:11:29",
+  "arm1_cross_section_label_reuse": {
+    "section_summary": {
+      "pharmaceutical": {
+        "tokens": 248,
+        "types": 233,
+        "pages": 15
+      },
+      "zodiac": {
+        "tokens": 348,
+        "types": 282,
+        "pages": 12
+      },
+      "cosmological": {
+        "tokens": 212,
+        "types": 190,
+        "pages": 5
+      },
+      "astronomical": {
+        "tokens": 143,
+        "types": 137,
+        "pages": 5
+      },
+      "biological": {
+        "tokens": 119,
+        "types": 109,
+        "pages": 11
+      }
+    },
+    "pairs": {
+      "pharmaceutical|zodiac": {
+        "n_types_a": 233,
+        "n_types_b": 282,
+        "obs_shared_types": 27,
+        "obs_jaccard": 0.0553,
+        "obs_idf_overlap": 69.32,
+        "obs_rare_shared": 4,
+        "null_main_lex_shared": {
+          "null_mean": 21.63,
+          "null_sd": 3.76,
+          "z": 1.43,
+          "p_ge": 0.09963,
+          "p_le": 0.93436
+        },
+        "null_main_lex_idf": {
+          "null_mean": 53.58,
+          "null_sd": 12.52,
+          "z": 1.26,
+          "p_ge": 0.1133,
+          "p_le": 0.88704
+        },
+        "null_label_tok_shared": {
+          "null_mean": 36.19,
+          "null_sd": 4.18,
+          "z": -2.2,
+          "p_ge": 0.99067,
+          "p_le": 0.01799
+        },
+        "null_label_tok_idf": {
+          "null_mean": 85.68,
+          "null_sd": 13.17,
+          "z": -1.24,
+          "p_ge": 0.8977,
+          "p_le": 0.10263
+        },
+        "null_label_pg_shared": {
+          "null_mean": 33.88,
+          "null_sd": 6.89,
+          "z": -1.0,
+          "p_ge": 0.84905,
+          "p_le": 0.18627
+        },
+        "null_label_pg_idf": {
+          "null_mean": 80.82,
+          "null_sd": 19.82,
+          "z": -0.58,
+          "p_ge": 0.70477,
+          "p_le": 0.29557
+        },
+        "p_holm_lex_ge": 0.63448,
+        "p_holm_tok_ge": 1.0,
+        "p_holm_pg_ge": 1.0,
+        "p_holm_lex_idf_ge": 0.6798,
+        "p_holm_tok_idf_ge": 1.0,
+        "p_holm_pg_idf_ge": 1.0
+      },
+      "pharmaceutical|cosmological": {
+        "n_types_a": 233,
+        "n_types_b": 190,
+        "obs_shared_types": 18,
+        "obs_jaccard": 0.0444,
+        "obs_idf_overlap": 41.38,
+        "obs_rare_shared": 2,
+        "null_main_lex_shared": {
+          "null_mean": 13.62,
+          "null_sd": 3.1,
+          "z": 1.41,
+          "p_ge": 0.11063,
+          "p_le": 0.93702
+        },
+        "null_main_lex_idf": {
+          "null_mean": 33.13,
+          "null_sd": 9.99,
+          "z": 0.83,
+          "p_ge": 0.20393,
+          "p_le": 0.7964
+        },
+        "null_label_tok_shared": {
+          "null_mean": 25.75,
+          "null_sd": 3.72,
+          "z": -2.09,
+          "p_ge": 0.98934,
+          "p_le": 0.02266
+        },
+        "null_label_tok_idf": {
+          "null_mean": 58.28,
+          "null_sd": 11.17,
+          "z": -1.51,
+          "p_ge": 0.94035,
+          "p_le": 0.05998
+        },
+        "null_label_pg_shared": {
+          "null_mean": 16.69,
+          "null_sd": 6.26,
+          "z": 0.21,
+          "p_ge": 0.4122,
+          "p_le": 0.64345
+        },
+        "null_label_pg_idf": {
+          "null_mean": 37.95,
+          "null_sd": 16.14,
+          "z": 0.21,
+          "p_ge": 0.37554,
+          "p_le": 0.62479
+        },
+        "p_holm_lex_ge": 0.63448,
+        "p_holm_tok_ge": 1.0,
+        "p_holm_pg_ge": 1.0,
+        "p_holm_lex_idf_ge": 0.968,
+        "p_holm_tok_idf_ge": 1.0,
+        "p_holm_pg_idf_ge": 1.0
+      },
+      "pharmaceutical|astronomical": {
+        "n_types_a": 233,
+        "n_types_b": 137,
+        "obs_shared_types": 15,
+        "obs_jaccard": 0.0423,
+        "obs_idf_overlap": 23.56,
+        "obs_rare_shared": 1,
+        "null_main_lex_shared": {
+          "null_mean": 10.63,
+          "null_sd": 2.81,
+          "z": 1.56,
+          "p_ge": 0.08997,
+          "p_le": 0.94968
+        },
+        "null_main_lex_idf": {
+          "null_mean": 25.05,
+          "null_sd": 8.55,
+          "z": -0.17,
+          "p_ge": 0.54482,
+          "p_le": 0.45551
+        },
+        "null_label_tok_shared": {
+          "null_mean": 19.16,
+          "null_sd": 3.39,
+          "z": -1.23,
+          "p_ge": 0.91703,
+          "p_le": 0.13695
+        },
+        "null_label_tok_idf": {
+          "null_mean": 42.59,
+          "null_sd": 9.64,
+          "z": -1.97,
+          "p_ge": 0.98201,
+          "p_le": 0.01833
+        },
+        "null_label_pg_shared": {
+          "null_mean": 16.74,
+          "null_sd": 6.3,
+          "z": -0.28,
+          "p_ge": 0.6148,
+          "p_le": 0.45685
+        },
+        "null_label_pg_idf": {
+          "null_mean": 38.0,
+          "null_sd": 16.14,
+          "z": -0.89,
+          "p_ge": 0.80473,
+          "p_le": 0.1956
+        },
+        "p_holm_lex_ge": 0.63448,
+        "p_holm_tok_ge": 1.0,
+        "p_holm_pg_ge": 1.0,
+        "p_holm_lex_idf_ge": 1.0,
+        "p_holm_tok_idf_ge": 1.0,
+        "p_holm_pg_idf_ge": 1.0
+      },
+      "pharmaceutical|biological": {
+        "n_types_a": 233,
+        "n_types_b": 109,
+        "obs_shared_types": 16,
+        "obs_jaccard": 0.0491,
+        "obs_idf_overlap": 35.85,
+        "obs_rare_shared": 1,
+        "null_main_lex_shared": {
+          "null_mean": 8.91,
+          "null_sd": 2.59,
+          "z": 2.74,
+          "p_ge": 0.01066,
+          "p_le": 0.99733
+        },
+        "null_main_lex_idf": {
+          "null_mean": 19.59,
+          "null_sd": 7.38,
+          "z": 2.2,
+          "p_ge": 0.02333,
+          "p_le": 0.97701
+        },
+        "null_label_tok_shared": {
+          "null_mean": 16.44,
+          "null_sd": 3.23,
+          "z": -0.13,
+          "p_ge": 0.60846,
+          "p_le": 0.51083
+        },
+        "null_label_tok_idf": {
+          "null_mean": 36.22,
+          "null_sd": 9.0,
+          "z": -0.04,
+          "p_ge": 0.50616,
+          "p_le": 0.49417
+        },
+        "null_label_pg_shared": {
+          "null_mean": 31.35,
+          "null_sd": 6.87,
+          "z": -2.23,
+          "p_ge": 0.99234,
+          "p_le": 0.012
+        },
+        "null_label_pg_idf": {
+          "null_mean": 73.93,
+          "null_sd": 19.25,
+          "z": -1.98,
+          "p_ge": 0.98667,
+          "p_le": 0.01366
+        },
+        "p_holm_lex_ge": 0.1066,
+        "p_holm_tok_ge": 1.0,
+        "p_holm_pg_ge": 1.0,
+        "p_holm_lex_idf_ge": 0.2333,
+        "p_holm_tok_idf_ge": 1.0,
+        "p_holm_pg_idf_ge": 1.0
+      },
+      "zodiac|cosmological": {
+        "n_types_a": 282,
+        "n_types_b": 190,
+        "obs_shared_types": 28,
+        "obs_jaccard": 0.0631,
+        "obs_idf_overlap": 71.25,
+        "obs_rare_shared": 6,
+        "null_main_lex_shared": {
+          "null_mean": 23.67,
+          "null_sd": 3.7,
+          "z": 1.17,
+          "p_ge": 0.14462,
+          "p_le": 0.9097
+        },
+        "null_main_lex_idf": {
+          "null_mean": 49.56,
+          "null_sd": 11.24,
+          "z": 1.93,
+          "p_ge": 0.02966,
+          "p_le": 0.97068
+        },
+        "null_label_tok_shared": {
+          "null_mean": 32.35,
+          "null_sd": 4.02,
+          "z": -1.08,
+          "p_ge": 0.88737,
+          "p_le": 0.16361
+        },
+        "null_label_tok_idf": {
+          "null_mean": 75.97,
+          "null_sd": 12.45,
+          "z": -0.38,
+          "p_ge": 0.63912,
+          "p_le": 0.36121
+        },
+        "null_label_pg_shared": {
+          "null_mean": 14.57,
+          "null_sd": 5.89,
+          "z": 2.28,
+          "p_ge": 0.02799,
+          "p_le": 0.97967
+        },
+        "null_label_pg_idf": {
+          "null_mean": 32.68,
+          "null_sd": 14.94,
+          "z": 2.58,
+          "p_ge": 0.01599,
+          "p_le": 0.98434
+        },
+        "p_holm_lex_ge": 0.63448,
+        "p_holm_tok_ge": 1.0,
+        "p_holm_pg_ge": 0.2799,
+        "p_holm_lex_idf_ge": 0.26694,
+        "p_holm_tok_idf_ge": 1.0,
+        "p_holm_pg_idf_ge": 0.1599
+      },
+      "zodiac|astronomical": {
+        "n_types_a": 282,
+        "n_types_b": 137,
+        "obs_shared_types": 11,
+        "obs_jaccard": 0.027,
+        "obs_idf_overlap": 18.61,
+        "obs_rare_shared": 1,
+        "null_main_lex_shared": {
+          "null_mean": 16.1,
+          "null_sd": 3.12,
+          "z": -1.64,
+          "p_ge": 0.96201,
+          "p_le": 0.07098
+        },
+        "null_main_lex_idf": {
+          "null_mean": 35.29,
+          "null_sd": 9.7,
+          "z": -1.72,
+          "p_ge": 0.96335,
+          "p_le": 0.03699
+        },
+        "null_label_tok_shared": {
+          "null_mean": 23.83,
+          "null_sd": 3.64,
+          "z": -3.52,
+          "p_ge": 1.0,
+          "p_le": 0.00067
+        },
+        "null_label_tok_idf": {
+          "null_mean": 54.54,
+          "null_sd": 10.75,
+          "z": -3.34,
+          "p_ge": 0.99967,
+          "p_le": 0.00067
+        },
+        "null_label_pg_shared": {
+          "null_mean": 14.41,
+          "null_sd": 5.77,
+          "z": -0.59,
+          "p_ge": 0.74009,
+          "p_le": 0.33855
+        },
+        "null_label_pg_idf": {
+          "null_mean": 32.06,
+          "null_sd": 14.54,
+          "z": -0.93,
+          "p_ge": 0.82572,
+          "p_le": 0.17461
+        },
+        "p_holm_lex_ge": 0.96201,
+        "p_holm_tok_ge": 1.0,
+        "p_holm_pg_ge": 1.0,
+        "p_holm_lex_idf_ge": 1.0,
+        "p_holm_tok_idf_ge": 1.0,
+        "p_holm_pg_idf_ge": 1.0
+      },
+      "zodiac|biological": {
+        "n_types_a": 282,
+        "n_types_b": 109,
+        "obs_shared_types": 20,
+        "obs_jaccard": 0.0539,
+        "obs_idf_overlap": 43.95,
+        "obs_rare_shared": 1,
+        "null_main_lex_shared": {
+          "null_mean": 15.54,
+          "null_sd": 3.05,
+          "z": 1.47,
+          "p_ge": 0.0963,
+          "p_le": 0.94702
+        },
+        "null_main_lex_idf": {
+          "null_mean": 31.35,
+          "null_sd": 8.67,
+          "z": 1.45,
+          "p_ge": 0.08064,
+          "p_le": 0.91969
+        },
+        "null_label_tok_shared": {
+          "null_mean": 20.37,
+          "null_sd": 3.52,
+          "z": -0.11,
+          "p_ge": 0.5878,
+          "p_le": 0.52749
+        },
+        "null_label_tok_idf": {
+          "null_mean": 46.31,
+          "null_sd": 10.15,
+          "z": -0.23,
+          "p_ge": 0.58014,
+          "p_le": 0.42019
+        },
+        "null_label_pg_shared": {
+          "null_mean": 26.93,
+          "null_sd": 6.58,
+          "z": -1.05,
+          "p_ge": 0.86704,
+          "p_le": 0.17461
+        },
+        "null_label_pg_idf": {
+          "null_mean": 62.49,
+          "null_sd": 18.12,
+          "z": -1.02,
+          "p_ge": 0.83905,
+          "p_le": 0.16128
+        },
+        "p_holm_lex_ge": 0.63448,
+        "p_holm_tok_ge": 1.0,
+        "p_holm_pg_ge": 1.0,
+        "p_holm_lex_idf_ge": 0.56448,
+        "p_holm_tok_idf_ge": 1.0,
+        "p_holm_pg_idf_ge": 1.0
+      },
+      "cosmological|astronomical": {
+        "n_types_a": 190,
+        "n_types_b": 137,
+        "obs_shared_types": 15,
+        "obs_jaccard": 0.0481,
+        "obs_idf_overlap": 27.92,
+        "obs_rare_shared": 2,
+        "null_main_lex_shared": {
+          "null_mean": 10.7,
+          "null_sd": 2.73,
+          "z": 1.57,
+          "p_ge": 0.07931,
+          "p_le": 0.95635
+        },
+        "null_main_lex_idf": {
+          "null_mean": 22.62,
+          "null_sd": 7.66,
+          "z": 0.69,
+          "p_ge": 0.22426,
+          "p_le": 0.77607
+        },
+        "null_label_tok_shared": {
+          "null_mean": 17.13,
+          "null_sd": 3.35,
+          "z": -0.64,
+          "p_ge": 0.78274,
+          "p_le": 0.32289
+        },
+        "null_label_tok_idf": {
+          "null_mean": 37.48,
+          "null_sd": 9.17,
+          "z": -1.04,
+          "p_ge": 0.85205,
+          "p_le": 0.14828
+        },
+        "null_label_pg_shared": {
+          "null_mean": 7.29,
+          "null_sd": 4.01,
+          "z": 1.93,
+          "p_ge": 0.05798,
+          "p_le": 0.95968
+        },
+        "null_label_pg_idf": {
+          "null_mean": 15.67,
+          "null_sd": 9.77,
+          "z": 1.25,
+          "p_ge": 0.11529,
+          "p_le": 0.88504
+        },
+        "p_holm_lex_ge": 0.63448,
+        "p_holm_tok_ge": 1.0,
+        "p_holm_pg_ge": 0.52182,
+        "p_holm_lex_idf_ge": 0.968,
+        "p_holm_tok_idf_ge": 1.0,
+        "p_holm_pg_idf_ge": 1.0
+      },
+      "cosmological|biological": {
+        "n_types_a": 190,
+        "n_types_b": 109,
+        "obs_shared_types": 17,
+        "obs_jaccard": 0.0603,
+        "obs_idf_overlap": 34.27,
+        "obs_rare_shared": 1,
+        "null_main_lex_shared": {
+          "null_mean": 11.17,
+          "null_sd": 2.62,
+          "z": 2.23,
+          "p_ge": 0.02433,
+          "p_le": 0.99067
+        },
+        "null_main_lex_idf": {
+          "null_mean": 21.0,
+          "null_sd": 6.85,
+          "z": 1.94,
+          "p_ge": 0.03732,
+          "p_le": 0.96301
+        },
+        "null_label_tok_shared": {
+          "null_mean": 14.73,
+          "null_sd": 3.1,
+          "z": 0.73,
+          "p_ge": 0.27891,
+          "p_le": 0.82139
+        },
+        "null_label_tok_idf": {
+          "null_mean": 31.9,
+          "null_sd": 8.38,
+          "z": 0.28,
+          "p_ge": 0.37121,
+          "p_le": 0.62912
+        },
+        "null_label_pg_shared": {
+          "null_mean": 13.41,
+          "null_sd": 5.55,
+          "z": 0.65,
+          "p_ge": 0.26991,
+          "p_le": 0.78074
+        },
+        "null_label_pg_idf": {
+          "null_mean": 29.73,
+          "null_sd": 14.08,
+          "z": 0.32,
+          "p_ge": 0.33322,
+          "p_le": 0.66711
+        },
+        "p_holm_lex_ge": 0.21897,
+        "p_holm_tok_ge": 1.0,
+        "p_holm_pg_ge": 1.0,
+        "p_holm_lex_idf_ge": 0.29856,
+        "p_holm_tok_idf_ge": 1.0,
+        "p_holm_pg_idf_ge": 1.0
+      },
+      "astronomical|biological": {
+        "n_types_a": 137,
+        "n_types_b": 109,
+        "obs_shared_types": 10,
+        "obs_jaccard": 0.0424,
+        "obs_idf_overlap": 18.67,
+        "obs_rare_shared": 1,
+        "null_main_lex_shared": {
+          "null_mean": 6.96,
+          "null_sd": 2.19,
+          "z": 1.39,
+          "p_ge": 0.12363,
+          "p_le": 0.94302
+        },
+        "null_main_lex_idf": {
+          "null_mean": 13.65,
+          "null_sd": 5.79,
+          "z": 0.87,
+          "p_ge": 0.1936,
+          "p_le": 0.80673
+        },
+        "null_label_tok_shared": {
+          "null_mean": 11.01,
+          "null_sd": 2.8,
+          "z": -0.36,
+          "p_ge": 0.69777,
+          "p_le": 0.42919
+        },
+        "null_label_tok_idf": {
+          "null_mean": 23.51,
+          "null_sd": 7.47,
+          "z": -0.65,
+          "p_ge": 0.73409,
+          "p_le": 0.26624
+        },
+        "null_label_pg_shared": {
+          "null_mean": 13.35,
+          "null_sd": 5.34,
+          "z": -0.63,
+          "p_ge": 0.74942,
+          "p_le": 0.31956
+        },
+        "null_label_pg_idf": {
+          "null_mean": 29.46,
+          "null_sd": 13.51,
+          "z": -0.8,
+          "p_ge": 0.77108,
+          "p_le": 0.22926
+        },
+        "p_holm_lex_ge": 0.63448,
+        "p_holm_tok_ge": 1.0,
+        "p_holm_pg_ge": 1.0,
+        "p_holm_lex_idf_ge": 0.968,
+        "p_holm_tok_idf_ge": 1.0,
+        "p_holm_pg_idf_ge": 1.0
+      }
+    },
+    "pharma_zodiac_case_table": [
+      {
+        "word": "arom",
+        "running_text_count": 1,
+        "label_counts_by_section": {
+          "pharmaceutical": 1,
+          "zodiac": 1
+        },
+        "pharma_pages": [
+          "f101v"
+        ],
+        "zodiac_pages": [
+          "f71v"
+        ]
+      },
+      {
+        "word": "otalam",
+        "running_text_count": 1,
+        "label_counts_by_section": {
+          "pharmaceutical": 1,
+          "zodiac": 1,
+          "cosmological": 1
+        },
+        "pharma_pages": [
+          "f99r"
+        ],
+        "zodiac_pages": [
+          "f70v2"
+        ]
+      },
+      {
+        "word": "okeeos",
+        "running_text_count": 2,
+        "label_counts_by_section": {
+          "pharmaceutical": 1,
+          "zodiac": 1
+        },
+        "pharma_pages": [
+          "f100r"
+        ],
+        "zodiac_pages": [
+          "f73r"
+        ]
+      },
+      {
+        "word": "otear",
+        "running_text_count": 2,
+        "label_counts_by_section": {
+          "pharmaceutical": 1,
+          "zodiac": 1
+        },
+        "pharma_pages": [
+          "f100r"
+        ],
+        "zodiac_pages": [
+          "f70v1"
+        ]
+      },
+      {
+        "word": "okeoly",
+        "running_text_count": 3,
+        "label_counts_by_section": {
+          "pharmaceutical": 1,
+          "zodiac": 2
+        },
+        "pharma_pages": [
+          "f99r"
+        ],
+        "zodiac_pages": [
+          "f70v2",
+          "f72v1"
+        ]
+      },
+      {
+        "word": "okeos",
+        "running_text_count": 4,
+        "label_counts_by_section": {
+          "pharmaceutical": 1,
+          "zodiac": 2
+        },
+        "pharma_pages": [
+          "f102v2"
+        ],
+        "zodiac_pages": [
+          "f73r",
+          "f73v"
+        ]
+      },
+      {
+        "word": "otaldy",
+        "running_text_count": 4,
+        "label_counts_by_section": {
+          "pharmaceutical": 2,
+          "zodiac": 1
+        },
+        "pharma_pages": [
+          "f101v",
+          "f88r"
+        ],
+        "zodiac_pages": [
+          "f70v2"
+        ]
+      },
+      {
+        "word": "otoly",
+        "running_text_count": 4,
+        "label_counts_by_section": {
+          "pharmaceutical": 1,
+          "zodiac": 1,
+          "biological": 2
+        },
+        "pharma_pages": [
+          "f101v"
+        ],
+        "zodiac_pages": [
+          "f72v3"
+        ]
+      },
+      {
+        "word": "okody",
+        "running_text_count": 5,
+        "label_counts_by_section": {
+          "pharmaceutical": 1,
+          "zodiac": 2,
+          "cosmological": 2
+        },
+        "pharma_pages": [
+          "f102v2"
+        ],
+        "zodiac_pages": [
+          "f70v2",
+          "f72v1"
+        ]
+      },
+      {
+        "word": "okary",
+        "running_text_count": 6,
+        "label_counts_by_section": {
+          "pharmaceutical": 1,
+          "zodiac": 2,
+          "cosmological": 1,
+          "biological": 1
+        },
+        "pharma_pages": [
+          "f99r"
+        ],
+        "zodiac_pages": [
+          "f72v3",
+          "f73r"
+        ]
+      },
+      {
+        "word": "otaly",
+        "running_text_count": 9,
+        "label_counts_by_section": {
+          "pharmaceutical": 2,
+          "zodiac": 6,
+          "biological": 1
+        },
+        "pharma_pages": [
+          "f88r",
+          "f99v"
+        ],
+        "zodiac_pages": [
+          "f70v1",
+          "f70v2",
+          "f72v3",
+          "f73r"
+        ]
+      },
+      {
+        "word": "dan",
+        "running_text_count": 16,
+        "label_counts_by_section": {
+          "pharmaceutical": 1,
+          "zodiac": 1
+        },
+        "pharma_pages": [
+          "f89r1"
+        ],
+        "zodiac_pages": [
+          "f71v"
+        ]
+      },
+      {
+        "word": "ary",
+        "running_text_count": 18,
+        "label_counts_by_section": {
+          "pharmaceutical": 1,
+          "zodiac": 3,
+          "cosmological": 1,
+          "astronomical": 1
+        },
+        "pharma_pages": [
+          "f99v"
+        ],
+        "zodiac_pages": [
+          "f72r1",
+          "f72r2"
+        ]
+      },
+      {
+        "word": "otair",
+        "running_text_count": 22,
+        "label_counts_by_section": {
+          "pharmaceutical": 1,
+          "zodiac": 1
+        },
+        "pharma_pages": [
+          "f89v2"
+        ],
+        "zodiac_pages": [
+          "f72r2"
+        ]
+      },
+      {
+        "word": "okeody",
+        "running_text_count": 25,
+        "label_counts_by_section": {
+          "pharmaceutical": 2,
+          "zodiac": 3
+        },
+        "pharma_pages": [
+          "f102v1"
+        ],
+        "zodiac_pages": [
+          "f72v2",
+          "f73r",
+          "f73v"
+        ]
+      },
+      {
+        "word": "okam",
+        "running_text_count": 29,
+        "label_counts_by_section": {
+          "pharmaceutical": 1,
+          "zodiac": 2
+        },
+        "pharma_pages": [
+          "f89v2"
+        ],
+        "zodiac_pages": [
+          "f72r2",
+          "f72v3"
+        ]
+      },
+      {
+        "word": "ches",
+        "running_text_count": 32,
+        "label_counts_by_section": {
+          "pharmaceutical": 1,
+          "zodiac": 1
+        },
+        "pharma_pages": [
+          "f89r1"
+        ],
+        "zodiac_pages": [
+          "f72r3"
+        ]
+      },
+      {
+        "word": "olaiin",
+        "running_text_count": 43,
+        "label_counts_by_section": {
+          "pharmaceutical": 1,
+          "zodiac": 1,
+          "biological": 1
+        },
+        "pharma_pages": [
+          "f89v1"
+        ],
+        "zodiac_pages": [
+          "f72r3"
+        ]
+      },
+      {
+        "word": "okol",
+        "running_text_count": 64,
+        "label_counts_by_section": {
+          "pharmaceutical": 4,
+          "zodiac": 1,
+          "astronomical": 1,
+          "biological": 1
+        },
+        "pharma_pages": [
+          "f101v",
+          "f102v2",
+          "f88r",
+          "f89r2"
+        ],
+        "zodiac_pages": [
+          "f73v"
+        ]
+      },
+      {
+        "word": "am",
+        "running_text_count": 73,
+        "label_counts_by_section": {
+          "pharmaceutical": 1,
+          "zodiac": 3,
+          "cosmological": 1,
+          "astronomical": 1
+        },
+        "pharma_pages": [
+          "f88r"
+        ],
+        "zodiac_pages": [
+          "f70v1",
+          "f70v2",
+          "f71v"
+        ]
+      },
+      {
+        "word": "char",
+        "running_text_count": 76,
+        "label_counts_by_section": {
+          "pharmaceutical": 1,
+          "zodiac": 2,
+          "cosmological": 1
+        },
+        "pharma_pages": [
+          "f100r"
+        ],
+        "zodiac_pages": [
+          "f71v",
+          "f72r1"
+        ]
+      },
+      {
+        "word": "oky",
+        "running_text_count": 91,
+        "label_counts_by_section": {
+          "pharmaceutical": 2,
+          "zodiac": 4,
+          "cosmological": 1,
+          "astronomical": 1
+        },
+        "pharma_pages": [
+          "f99r"
+        ],
+        "zodiac_pages": [
+          "f70v2",
+          "f72v3",
+          "f73r",
+          "f73v"
+        ]
+      },
+      {
+        "word": "sheol",
+        "running_text_count": 104,
+        "label_counts_by_section": {
+          "pharmaceutical": 1,
+          "zodiac": 1
+        },
+        "pharma_pages": [
+          "f89v2"
+        ],
+        "zodiac_pages": [
+          "f73v"
+        ]
+      },
+      {
+        "word": "otal",
+        "running_text_count": 125,
+        "label_counts_by_section": {
+          "pharmaceutical": 1,
+          "zodiac": 5,
+          "biological": 1
+        },
+        "pharma_pages": [
+          "f99v"
+        ],
+        "zodiac_pages": [
+          "f70v1",
+          "f70v2",
+          "f72r2",
+          "f73r"
+        ]
+      },
+      {
+        "word": "otar",
+        "running_text_count": 126,
+        "label_counts_by_section": {
+          "pharmaceutical": 1,
+          "zodiac": 5,
+          "astronomical": 1
+        },
+        "pharma_pages": [
+          "f88v"
+        ],
+        "zodiac_pages": [
+          "f70v2",
+          "f71v"
+        ]
+      },
+      {
+        "word": "okaiin",
+        "running_text_count": 204,
+        "label_counts_by_section": {
+          "pharmaceutical": 2,
+          "zodiac": 2,
+          "biological": 1
+        },
+        "pharma_pages": [
+          "f88v",
+          "f89r1"
+        ],
+        "zodiac_pages": [
+          "f72r3",
+          "f72v2"
+        ]
+      },
+      {
+        "word": "dy",
+        "running_text_count": 245,
+        "label_counts_by_section": {
+          "pharmaceutical": 1,
+          "zodiac": 2,
+          "cosmological": 2,
+          "astronomical": 1
+        },
+        "pharma_pages": [
+          "f89r2"
+        ],
+        "zodiac_pages": [
+          "f70v1",
+          "f72r2"
+        ]
+      }
+    ],
+    "sensitivity_min_len1_pharma_zodiac_shared": 28
+  },
+  "arm2_f1r_red_marks_vs_hudd_rziha": {
+    "A_top_V": {
+      "mask_px": 1116,
+      "latin_vwum_auc": 0.7159,
+      "latin_vwum_p": 0.09638,
+      "latin_top5": [
+        [
+          "Y",
+          0.3975
+        ],
+        [
+          "V",
+          0.4378
+        ],
+        [
+          "X",
+          0.4588
+        ],
+        [
+          "K",
+          0.5085
+        ],
+        [
+          "P",
+          0.5153
+        ]
+      ],
+      "hudd_pre1450_vwum_auc": 0.5511,
+      "hudd_pre1450_vwum_p": 0.22356,
+      "hudd_pre1450_nn_d": 0.325,
+      "hudd_pre1450_median_d": 0.4975,
+      "hudd_106_rank_pre1450": {
+        "rank": 6,
+        "of": 241,
+        "d_reg": 0.3688
+      },
+      "hudd_106_rank_all": {
+        "rank": 13,
+        "of": 488,
+        "d_reg": 0.3688
+      },
+      "hudd_pre1450_top8": [
+        {
+          "id": "hudd.144",
+          "owner": "Edward Pounset",
+          "year": 1392,
+          "vwum": false,
+          "d_reg": 0.325
+        },
+        {
+          "id": "hudd.54",
+          "owner": "unattributed",
+          "year": 1345,
+          "vwum": false,
+          "d_reg": 0.3495
+        },
+        {
+          "id": "hudd.79",
+          "owner": "AQVILA TOME",
+          "year": 1364,
+          "vwum": false,
+          "d_reg": 0.3508
+        },
+        {
+          "id": "hudd.137",
+          "owner": "John Inhyne",
+          "year": 1392,
+          "vwum": false,
+          "d_reg": 0.363
+        },
+        {
+          "id": "hudd.142",
+          "owner": "unattributed",
+          "year": 1392,
+          "vwum": false,
+          "d_reg": 0.368
+        },
+        {
+          "id": "hudd.106",
+          "owner": "unattributed",
+          "year": 1381,
+          "vwum": false,
+          "d_reg": 0.3688
+        },
+        {
+          "id": "hudd.136",
+          "owner": "unattributed",
+          "year": 1384,
+          "vwum": false,
+          "d_reg": 0.3753
+        },
+        {
+          "id": "hudd.86",
+          "owner": "Robert Charme",
+          "year": 1370,
+          "vwum": false,
+          "d_reg": 0.3779
+        }
+      ],
+      "rziha_pre1450_nn_d": 0.2986,
+      "rziha_pre1450_median_d": 0.5719,
+      "rziha_pre1450_top5": [
+        {
+          "id": "rziha.t64.07",
+          "place": "Buckelquaderthuerme, Pottendorf",
+          "d_reg": 0.2986
+        },
+        {
+          "id": "rziha.t60.12",
+          "place": "Dom zu Worms; Dom zu Speyer",
+          "d_reg": 0.3645
+        },
+        {
+          "id": "rziha.t66.19",
+          "place": "Servianische Mauer, Palatin, Capitol (Rom); Spalato",
+          "d_reg": 0.3737
+        },
+        {
+          "id": "rziha.t67.12",
+          "place": "Pompeji; Samothrake",
+          "d_reg": 0.3795
+        },
+        {
+          "id": "rziha.t61.02",
+          "place": "sog. Markomannenthurm, Zvikov (Klingenberg), Boehmen",
+          "d_reg": 0.3829
+        }
+      ],
+      "rziha_all_nn_d": 0.2324,
+      "voynich_v3_top5": [
+        [
+          "lig_cth",
+          0.4175
+        ],
+        [
+          "lig_ckh",
+          0.4268
+        ],
+        [
+          "starter.p",
+          0.4298
+        ],
+        [
+          "q",
+          0.4417
+        ],
+        [
+          "t",
+          0.445
+        ]
+      ],
+      "voynich_v3_nn_d": 0.4175
+    },
+    "B_low_V": {
+      "mask_px": 655,
+      "latin_vwum_auc": 0.9205,
+      "latin_vwum_p": 0.003,
+      "latin_top5": [
+        [
+          "V",
+          0.2874
+        ],
+        [
+          "Y",
+          0.3792
+        ],
+        [
+          "K",
+          0.4034
+        ],
+        [
+          "M",
+          0.4487
+        ],
+        [
+          "W",
+          0.4804
+        ]
+      ],
+      "hudd_pre1450_vwum_auc": 0.4952,
+      "hudd_pre1450_vwum_p": 0.53749,
+      "hudd_pre1450_nn_d": 0.3365,
+      "hudd_pre1450_median_d": 0.5087,
+      "hudd_106_rank_pre1450": {
+        "rank": 198,
+        "of": 241,
+        "d_reg": 0.5726
+      },
+      "hudd_106_rank_all": {
+        "rank": 371,
+        "of": 488,
+        "d_reg": 0.5726
+      },
+      "hudd_pre1450_top8": [
+        {
+          "id": "hudd.417",
+          "owner": "Roger Palmer",
+          "year": 1253,
+          "vwum": false,
+          "d_reg": 0.3365
+        },
+        {
+          "id": "hudd.173",
+          "owner": "unattributed",
+          "year": 1409,
+          "vwum": false,
+          "d_reg": 0.3775
+        },
+        {
+          "id": "hudd.453",
+          "owner": "William Hauker",
+          "year": 1390,
+          "vwum": true,
+          "d_reg": 0.3779
+        },
+        {
+          "id": "hudd.450",
+          "owner": "IOHIS . WYKE",
+          "year": 1389,
+          "vwum": false,
+          "d_reg": 0.3803
+        },
+        {
+          "id": "hudd.165",
+          "owner": "unattributed",
+          "year": 1403,
+          "vwum": false,
+          "d_reg": 0.3873
+        },
+        {
+          "id": "hudd.422",
+          "owner": "Roger Palmer",
+          "year": 1253,
+          "vwum": false,
+          "d_reg": 0.3909
+        },
+        {
+          "id": "hudd.86",
+          "owner": "Robert Charme",
+          "year": 1370,
+          "vwum": false,
+          "d_reg": 0.4009
+        },
+        {
+          "id": "hudd.112",
+          "owner": "Thomas Ashford",
+          "year": 1383,
+          "vwum": false,
+          "d_reg": 0.4013
+        }
+      ],
+      "rziha_pre1450_nn_d": 0.2423,
+      "rziha_pre1450_median_d": 0.5821,
+      "rziha_pre1450_top5": [
+        {
+          "id": "rziha.t64.07",
+          "place": "Buckelquaderthuerme, Pottendorf",
+          "d_reg": 0.2423
+        },
+        {
+          "id": "rziha.t58.16",
+          "place": "Barbarossabau, Gelnhausen bei Frankfurt a. M.",
+          "d_reg": 0.2873
+        },
+        {
+          "id": "rziha.t61.16",
+          "place": "sog. Markomannenthurm, Zvikov (Klingenberg), Boehmen",
+          "d_reg": 0.3772
+        },
+        {
+          "id": "rziha.t61.15",
+          "place": "sog. Markomannenthurm, Zvikov (Klingenberg), Boehmen",
+          "d_reg": 0.3777
+        },
+        {
+          "id": "rziha.t66.19",
+          "place": "Servianische Mauer, Palatin, Capitol (Rom); Spalato",
+          "d_reg": 0.3909
+        }
+      ],
+      "rziha_all_nn_d": 0.2423,
+      "voynich_v3_top5": [
+        [
+          "t",
+          0.3587
+        ],
+        [
+          "t_flatbar",
+          0.3626
+        ],
+        [
+          "lig_cth",
+          0.4051
+        ],
+        [
+          "k",
+          0.4125
+        ],
+        [
+          "f_flatbar",
+          0.4357
+        ]
+      ],
+      "voynich_v3_nn_d": 0.3587
+    },
+    "C_s_mark": {
+      "mask_px": 194,
+      "latin_vwum_auc": 0.4432,
+      "latin_vwum_p": 0.65827,
+      "latin_top5": [
+        [
+          "A",
+          0.5424
+        ],
+        [
+          "S",
+          0.545
+        ],
+        [
+          "R",
+          0.5487
+        ],
+        [
+          "J",
+          0.5572
+        ],
+        [
+          "G",
+          0.5645
+        ]
+      ],
+      "hudd_pre1450_vwum_auc": 0.5212,
+      "hudd_pre1450_vwum_p": 0.37892,
+      "hudd_pre1450_nn_d": 0.5211,
+      "hudd_pre1450_median_d": 0.6698,
+      "hudd_106_rank_pre1450": {
+        "rank": 238,
+        "of": 241,
+        "d_reg": 0.9038
+      },
+      "hudd_106_rank_all": {
+        "rank": 467,
+        "of": 488,
+        "d_reg": 0.9038
+      },
+      "hudd_pre1450_top8": [
+        {
+          "id": "hudd.414",
+          "owner": "Roger Palmer",
+          "year": 1253,
+          "vwum": false,
+          "d_reg": 0.5211
+        },
+        {
+          "id": "hudd.104",
+          "owner": "John Sutton",
+          "year": 1380,
+          "vwum": false,
+          "d_reg": 0.556
+        },
+        {
+          "id": "hudd.22",
+          "owner": "unattributed",
+          "year": 1322,
+          "vwum": false,
+          "d_reg": 0.5622
+        },
+        {
+          "id": "hudd.13",
+          "owner": "ROGERI LE PROUTE",
+          "year": 1306,
+          "vwum": false,
+          "d_reg": 0.5644
+        },
+        {
+          "id": "hudd.418",
+          "owner": "Roger Palmer",
+          "year": 1253,
+          "vwum": false,
+          "d_reg": 0.5681
+        },
+        {
+          "id": "hudd.210",
+          "owner": "Thomas Parhous",
+          "year": 1440,
+          "vwum": false,
+          "d_reg": 0.5682
+        },
+        {
+          "id": "hudd.62",
+          "owner": "IOHIS DE \u2022 WYCOMBE",
+          "year": 1349,
+          "vwum": false,
+          "d_reg": 0.5709
+        },
+        {
+          "id": "hudd.425",
+          "owner": "William Canynges",
+          "year": 1442,
+          "vwum": true,
+          "d_reg": 0.5802
+        }
+      ],
+      "rziha_pre1450_nn_d": 0.4742,
+      "rziha_pre1450_median_d": 0.7432,
+      "rziha_pre1450_top5": [
+        {
+          "id": "rziha.t59.15",
+          "place": "Hambacher Schloss, Pfalz",
+          "d_reg": 0.4742
+        },
+        {
+          "id": "rziha.t62.09",
+          "place": "Buckelquaderthurm, Bruck a. d. Leitha",
+          "d_reg": 0.5073
+        },
+        {
+          "id": "rziha.t62.17",
+          "place": "Buckelquaderthurm, Bruck a. d. Leitha",
+          "d_reg": 0.5194
+        },
+        {
+          "id": "rziha.t67.21",
+          "place": "Pompeji; Samothrake",
+          "d_reg": 0.5249
+        },
+        {
+          "id": "rziha.t62.03",
+          "place": "Buckelquaderthurm, Bruck a. d. Leitha",
+          "d_reg": 0.539
+        }
+      ],
+      "rziha_all_nn_d": 0.4231,
+      "voynich_v3_top5": [
+        [
+          "y",
+          0.5321
+        ],
+        [
+          "lig_sh",
+          0.5776
+        ],
+        [
+          "plume",
+          0.581
+        ],
+        [
+          "g",
+          0.5853
+        ],
+        [
+          "lig_cfh",
+          0.6
+        ]
+      ],
+      "voynich_v3_nn_d": 0.5321
+    },
+    "D_top_right": {
+      "mask_px": 566,
+      "latin_vwum_auc": 0.375,
+      "latin_vwum_p": 0.80324,
+      "latin_top5": [
+        [
+          "S",
+          0.4263
+        ],
+        [
+          "R",
+          0.459
+        ],
+        [
+          "B",
+          0.4651
+        ],
+        [
+          "P",
+          0.4718
+        ],
+        [
+          "O",
+          0.4736
+        ]
+      ],
+      "hudd_pre1450_vwum_auc": 0.5286,
+      "hudd_pre1450_vwum_p": 0.33633,
+      "hudd_pre1450_nn_d": 0.3374,
+      "hudd_pre1450_median_d": 0.4978,
+      "hudd_106_rank_pre1450": {
+        "rank": 222,
+        "of": 241,
+        "d_reg": 0.5924
+      },
+      "hudd_106_rank_all": {
+        "rank": 440,
+        "of": 488,
+        "d_reg": 0.5924
+      },
+      "hudd_pre1450_top8": [
+        {
+          "id": "hudd.165",
+          "owner": "unattributed",
+          "year": 1403,
+          "vwum": false,
+          "d_reg": 0.3374
+        },
+        {
+          "id": "hudd.180",
+          "owner": "John Canterbury",
+          "year": 1416,
+          "vwum": false,
+          "d_reg": 0.3423
+        },
+        {
+          "id": "hudd.200",
+          "owner": "Thomas Halewey",
+          "year": 1433,
+          "vwum": false,
+          "d_reg": 0.3491
+        },
+        {
+          "id": "hudd.73",
+          "owner": "unattributed",
+          "year": 1359,
+          "vwum": false,
+          "d_reg": 0.3558
+        },
+        {
+          "id": "hudd.154",
+          "owner": "Thomas Halewey",
+          "year": 1399,
+          "vwum": false,
+          "d_reg": 0.361
+        },
+        {
+          "id": "hudd.27",
+          "owner": "unattributed",
+          "year": 1325,
+          "vwum": false,
+          "d_reg": 0.3667
+        },
+        {
+          "id": "hudd.450",
+          "owner": "IOHIS . WYKE",
+          "year": 1389,
+          "vwum": false,
+          "d_reg": 0.3675
+        },
+        {
+          "id": "hudd.220",
+          "owner": "William Smert",
+          "year": 1446,
+          "vwum": true,
+          "d_reg": 0.3695
+        }
+      ],
+      "rziha_pre1450_nn_d": 0.4016,
+      "rziha_pre1450_median_d": 0.5772,
+      "rziha_pre1450_top5": [
+        {
+          "id": "rziha.t66.12",
+          "place": "Servianische Mauer, Palatin, Capitol (Rom); Spalato",
+          "d_reg": 0.4016
+        },
+        {
+          "id": "rziha.t58.06",
+          "place": "Barbarossabau, Gelnhausen bei Frankfurt a. M.",
+          "d_reg": 0.411
+        },
+        {
+          "id": "rziha.t67.13",
+          "place": "Pompeji; Samothrake",
+          "d_reg": 0.4274
+        },
+        {
+          "id": "rziha.t65.01",
+          "place": "St. Sala in Acri (now next to St Mark's, Venice); Aja Sophia (Constantinople)",
+          "d_reg": 0.4302
+        },
+        {
+          "id": "rziha.t61.19",
+          "place": "sog. Markomannenthurm, Zvikov (Klingenberg), Boehmen",
+          "d_reg": 0.4324
+        }
+      ],
+      "rziha_all_nn_d": 0.3606,
+      "voynich_v3_top5": [
+        [
+          "p_mixed",
+          0.4602
+        ],
+        [
+          "s",
+          0.4689
+        ],
+        [
+          "q",
+          0.4717
+        ],
+        [
+          "p_flatbar",
+          0.4749
+        ],
+        [
+          "y",
+          0.4788
+        ]
+      ],
+      "voynich_v3_nn_d": 0.4602
+    }
+  },
+  "elapsed_sec": 60.38
+}

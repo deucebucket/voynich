@@ -1,0 +1,4476 @@
+{
+  "generated_at": "2026-11-24 06:44:26",
+  "gates": {
+    "PC_PLANT_4X": true,
+    "PC_PLANT_2X": true,
+    "NC_TIMM_SKELETON": true
+  },
+  "all_controls_pass": true,
+  "PC_PLANT_4X": {
+    "N1000_b1": {
+      "N": 1000,
+      "b": 1,
+      "R": 400,
+      "n_pairs": 10,
+      "n_degenerate_pair_draws": 0,
+      "cells": {
+        "biological_B": 6820,
+        "herbal_A": 8244,
+        "herbal_B": 3275,
+        "pharmaceutical_A": 2339,
+        "stars_B": 10890
+      },
+      "pairs": {
+        "biological_B|herbal_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 0.915,
+          "null_mean": 3.6752,
+          "null_sd": 1.3494,
+          "z_M": -2.0456,
+          "p_emp": 0.99751,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": -0.0072,
+              "z_perm": -0.186
+            },
+            "heaps": {
+              "delta": 0.00059,
+              "z_perm": 0.039
+            },
+            "zipf": {
+              "delta": 0.0148,
+              "z_perm": 0.334
+            },
+            "top50": {
+              "delta": 0.00217,
+              "z_perm": 0.024
+            },
+            "h2": {
+              "delta": -0.00908,
+              "z_perm": 0.05
+            },
+            "wlen": {
+              "delta": 0.03001,
+              "z_perm": 0.499
+            },
+            "f1": {
+              "delta": -0.00266,
+              "z_perm": -0.513
+            },
+            "prefix": {
+              "delta": -0.00335,
+              "z_perm": -0.164
+            },
+            "mg": {
+              "delta": 0.0137,
+              "z_perm": 0.064
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "biological_B|herbal_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 2.6871,
+          "null_mean": 3.7826,
+          "null_sd": 1.5516,
+          "z_M": -0.706,
+          "p_emp": 0.73566,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.01993,
+              "z_perm": 0.363
+            },
+            "heaps": {
+              "delta": 0.01196,
+              "z_perm": 0.223
+            },
+            "zipf": {
+              "delta": -0.04449,
+              "z_perm": -0.545
+            },
+            "top50": {
+              "delta": 0.0025,
+              "z_perm": 0.049
+            },
+            "h2": {
+              "delta": 0.00579,
+              "z_perm": 0.244
+            },
+            "wlen": {
+              "delta": -0.01369,
+              "z_perm": -0.141
+            },
+            "f1": {
+              "delta": 0.00486,
+              "z_perm": 0.683
+            },
+            "prefix": {
+              "delta": 0.00097,
+              "z_perm": 0.035
+            },
+            "mg": {
+              "delta": 0.04668,
+              "z_perm": 0.633
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "biological_B|pharmaceutical_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 4.8585,
+          "null_mean": 3.9846,
+          "null_sd": 1.6482,
+          "z_M": 0.5302,
+          "p_emp": 0.25436,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.06439,
+              "z_perm": 0.954
+            },
+            "heaps": {
+              "delta": 0.06978,
+              "z_perm": 0.96
+            },
+            "zipf": {
+              "delta": -0.07483,
+              "z_perm": -0.861
+            },
+            "top50": {
+              "delta": -0.01133,
+              "z_perm": -0.475
+            },
+            "h2": {
+              "delta": 0.0719,
+              "z_perm": 1.097
+            },
+            "wlen": {
+              "delta": -0.05437,
+              "z_perm": -0.571
+            },
+            "f1": {
+              "delta": 0.00208,
+              "z_perm": 0.261
+            },
+            "prefix": {
+              "delta": 0.04145,
+              "z_perm": 0.427
+            },
+            "mg": {
+              "delta": 0.04203,
+              "z_perm": 0.624
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "biological_B|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 27.551,
+          "null_mean": 3.9522,
+          "null_sd": 1.5663,
+          "z_M": 15.0667,
+          "p_emp": 0.00249,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.18181,
+              "z_perm": 2.815
+            },
+            "heaps": {
+              "delta": 0.19057,
+              "z_perm": 2.858
+            },
+            "zipf": {
+              "delta": -0.30882,
+              "z_perm": -3.561
+            },
+            "top50": {
+              "delta": -0.05817,
+              "z_perm": -2.451
+            },
+            "h2": {
+              "delta": 0.1788,
+              "z_perm": 3.248
+            },
+            "wlen": {
+              "delta": -0.28912,
+              "z_perm": -2.337
+            },
+            "f1": {
+              "delta": 0.01637,
+              "z_perm": 1.927
+            },
+            "prefix": {
+              "delta": 0.40711,
+              "z_perm": 2.918
+            },
+            "mg": {
+              "delta": 0.23048,
+              "z_perm": 2.909
+            }
+          },
+          "p_holm": 0.02494,
+          "sig_holm": true
+        },
+        "herbal_A|herbal_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 3.9615,
+          "null_mean": 3.9568,
+          "null_sd": 1.5526,
+          "z_M": 0.003,
+          "p_emp": 0.43392,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.02295,
+              "z_perm": 0.544
+            },
+            "heaps": {
+              "delta": 0.03833,
+              "z_perm": 0.708
+            },
+            "zipf": {
+              "delta": -0.02006,
+              "z_perm": -0.426
+            },
+            "top50": {
+              "delta": -0.022,
+              "z_perm": -1.143
+            },
+            "h2": {
+              "delta": 0.01487,
+              "z_perm": 0.249
+            },
+            "wlen": {
+              "delta": -0.04369,
+              "z_perm": -0.71
+            },
+            "f1": {
+              "delta": 0.00752,
+              "z_perm": 1.364
+            },
+            "prefix": {
+              "delta": 0.00432,
+              "z_perm": 0.222
+            },
+            "mg": {
+              "delta": 0.03299,
+              "z_perm": 0.747
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "herbal_A|pharmaceutical_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 3.7401,
+          "null_mean": 3.4439,
+          "null_sd": 1.1142,
+          "z_M": 0.2659,
+          "p_emp": 0.3616,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.07331,
+              "z_perm": 1.247
+            },
+            "heaps": {
+              "delta": 0.05649,
+              "z_perm": 0.848
+            },
+            "zipf": {
+              "delta": -0.0506,
+              "z_perm": -0.784
+            },
+            "top50": {
+              "delta": -0.02233,
+              "z_perm": -0.93
+            },
+            "h2": {
+              "delta": 0.08098,
+              "z_perm": 1.251
+            },
+            "wlen": {
+              "delta": -0.08438,
+              "z_perm": -1.121
+            },
+            "f1": {
+              "delta": 0.00474,
+              "z_perm": 0.661
+            },
+            "prefix": {
+              "delta": 0.04481,
+              "z_perm": 0.668
+            },
+            "mg": {
+              "delta": 0.02833,
+              "z_perm": 0.707
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "herbal_A|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 18.8507,
+          "null_mean": 3.8069,
+          "null_sd": 1.4044,
+          "z_M": 10.7117,
+          "p_emp": 0.00249,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.17777,
+              "z_perm": 3.393
+            },
+            "heaps": {
+              "delta": 0.22767,
+              "z_perm": 4.064
+            },
+            "zipf": {
+              "delta": -0.28505,
+              "z_perm": -3.943
+            },
+            "top50": {
+              "delta": -0.079,
+              "z_perm": -4.009
+            },
+            "h2": {
+              "delta": 0.18788,
+              "z_perm": 3.821
+            },
+            "wlen": {
+              "delta": -0.31913,
+              "z_perm": -3.34
+            },
+            "f1": {
+              "delta": 0.01903,
+              "z_perm": 2.848
+            },
+            "prefix": {
+              "delta": 0.41047,
+              "z_perm": 3.75
+            },
+            "mg": {
+              "delta": 0.21679,
+              "z_perm": 3.664
+            }
+          },
+          "p_holm": 0.02494,
+          "sig_holm": true
+        },
+        "herbal_B|pharmaceutical_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 3.5459,
+          "null_mean": 3.9227,
+          "null_sd": 1.5903,
+          "z_M": -0.237,
+          "p_emp": 0.54364,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.05343,
+              "z_perm": 0.835
+            },
+            "heaps": {
+              "delta": 0.05497,
+              "z_perm": 0.768
+            },
+            "zipf": {
+              "delta": -0.03007,
+              "z_perm": -0.411
+            },
+            "top50": {
+              "delta": -0.01383,
+              "z_perm": -0.557
+            },
+            "h2": {
+              "delta": 0.06611,
+              "z_perm": 0.867
+            },
+            "wlen": {
+              "delta": -0.04068,
+              "z_perm": -0.464
+            },
+            "f1": {
+              "delta": -0.00278,
+              "z_perm": -0.277
+            },
+            "prefix": {
+              "delta": 0.04049,
+              "z_perm": 0.414
+            },
+            "mg": {
+              "delta": -0.00465,
+              "z_perm": 0.096
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "herbal_B|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 13.8957,
+          "null_mean": 3.9871,
+          "null_sd": 1.6305,
+          "z_M": 6.0769,
+          "p_emp": 0.00249,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.17786,
+              "z_perm": 2.905
+            },
+            "heaps": {
+              "delta": 0.18042,
+              "z_perm": 2.761
+            },
+            "zipf": {
+              "delta": -0.28296,
+              "z_perm": -3.444
+            },
+            "top50": {
+              "delta": -0.0585,
+              "z_perm": -2.556
+            },
+            "h2": {
+              "delta": 0.17301,
+              "z_perm": 2.97
+            },
+            "wlen": {
+              "delta": -0.27544,
+              "z_perm": -2.245
+            },
+            "f1": {
+              "delta": 0.01151,
+              "z_perm": 1.228
+            },
+            "prefix": {
+              "delta": 0.40615,
+              "z_perm": 2.907
+            },
+            "mg": {
+              "delta": 0.1838,
+              "z_perm": 2.434
+            }
+          },
+          "p_holm": 0.02494,
+          "sig_holm": true
+        },
+        "pharmaceutical_A|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 20.0191,
+          "null_mean": 3.975,
+          "null_sd": 1.525,
+          "z_M": 10.5209,
+          "p_emp": 0.00249,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.14991,
+              "z_perm": 2.16
+            },
+            "heaps": {
+              "delta": 0.16032,
+              "z_perm": 2.138
+            },
+            "zipf": {
+              "delta": -0.27076,
+              "z_perm": -2.951
+            },
+            "top50": {
+              "delta": -0.05367,
+              "z_perm": -1.967
+            },
+            "h2": {
+              "delta": 0.1069,
+              "z_perm": 1.991
+            },
+            "wlen": {
+              "delta": -0.23475,
+              "z_perm": -1.567
+            },
+            "f1": {
+              "delta": 0.01429,
+              "z_perm": 1.258
+            },
+            "prefix": {
+              "delta": 0.36566,
+              "z_perm": 2.181
+            },
+            "mg": {
+              "delta": 0.18846,
+              "z_perm": 2.019
+            }
+          },
+          "p_holm": 0.02494,
+          "sig_holm": true
+        }
+      }
+    },
+    "N1000_b2": {
+      "N": 1000,
+      "b": 2,
+      "R": 400,
+      "n_pairs": 10,
+      "n_degenerate_pair_draws": 0,
+      "cells": {
+        "biological_B": 6820,
+        "herbal_A": 8244,
+        "herbal_B": 3275,
+        "pharmaceutical_A": 2339,
+        "stars_B": 10890
+      },
+      "pairs": {
+        "biological_B|herbal_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 2.4677,
+          "null_mean": 3.8178,
+          "null_sd": 1.3605,
+          "z_M": -0.9923,
+          "p_emp": 0.86783,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": -0.00816,
+              "z_perm": -0.153
+            },
+            "heaps": {
+              "delta": -0.01716,
+              "z_perm": -0.25
+            },
+            "zipf": {
+              "delta": -0.00362,
+              "z_perm": 0.007
+            },
+            "top50": {
+              "delta": 0.01483,
+              "z_perm": 0.603
+            },
+            "h2": {
+              "delta": -0.00908,
+              "z_perm": 0.022
+            },
+            "wlen": {
+              "delta": 0.03001,
+              "z_perm": 0.534
+            },
+            "f1": {
+              "delta": -0.00266,
+              "z_perm": -0.517
+            },
+            "prefix": {
+              "delta": -0.00335,
+              "z_perm": -0.189
+            },
+            "mg": {
+              "delta": 0.0137,
+              "z_perm": -0.014
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "biological_B|herbal_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 2.9207,
+          "null_mean": 4.0103,
+          "null_sd": 1.8392,
+          "z_M": -0.5924,
+          "p_emp": 0.71571,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.02101,
+              "z_perm": 0.335
+            },
+            "heaps": {
+              "delta": -0.01181,
+              "z_perm": -0.181
+            },
+            "zipf": {
+              "delta": -0.03224,
+              "z_perm": -0.371
+            },
+            "top50": {
+              "delta": 0.00467,
+              "z_perm": 0.201
+            },
+            "h2": {
+              "delta": 0.00579,
+              "z_perm": 0.134
+            },
+            "wlen": {
+              "delta": -0.01369,
+              "z_perm": 0.029
+            },
+            "f1": {
+              "delta": 0.00486,
+              "z_perm": 0.37
+            },
+            "prefix": {
+              "delta": 0.00097,
+              "z_perm": -0.076
+            },
+            "mg": {
+              "delta": 0.04668,
+              "z_perm": 0.477
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "biological_B|pharmaceutical_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 5.3974,
+          "null_mean": 4.4214,
+          "null_sd": 2.2585,
+          "z_M": 0.4322,
+          "p_emp": 0.24688,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.10088,
+              "z_perm": 1.392
+            },
+            "heaps": {
+              "delta": 0.01044,
+              "z_perm": 0.13
+            },
+            "zipf": {
+              "delta": -0.07131,
+              "z_perm": -0.708
+            },
+            "top50": {
+              "delta": 0.00617,
+              "z_perm": 0.207
+            },
+            "h2": {
+              "delta": 0.0719,
+              "z_perm": 0.848
+            },
+            "wlen": {
+              "delta": -0.05437,
+              "z_perm": -0.387
+            },
+            "f1": {
+              "delta": 0.00208,
+              "z_perm": 0.063
+            },
+            "prefix": {
+              "delta": 0.04145,
+              "z_perm": 0.254
+            },
+            "mg": {
+              "delta": 0.04203,
+              "z_perm": 0.483
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "biological_B|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 28.8931,
+          "null_mean": 4.5876,
+          "null_sd": 2.0985,
+          "z_M": 11.5825,
+          "p_emp": 0.00249,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.21595,
+              "z_perm": 2.639
+            },
+            "heaps": {
+              "delta": 0.21502,
+              "z_perm": 2.521
+            },
+            "zipf": {
+              "delta": -0.36631,
+              "z_perm": -3.198
+            },
+            "top50": {
+              "delta": -0.06133,
+              "z_perm": -1.963
+            },
+            "h2": {
+              "delta": 0.1788,
+              "z_perm": 2.331
+            },
+            "wlen": {
+              "delta": -0.28912,
+              "z_perm": -1.667
+            },
+            "f1": {
+              "delta": 0.01637,
+              "z_perm": 1.356
+            },
+            "prefix": {
+              "delta": 0.40711,
+              "z_perm": 2.092
+            },
+            "mg": {
+              "delta": 0.23048,
+              "z_perm": 2.165
+            }
+          },
+          "p_holm": 0.02494,
+          "sig_holm": true
+        },
+        "herbal_A|herbal_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 3.6608,
+          "null_mean": 3.8306,
+          "null_sd": 1.4137,
+          "z_M": -0.1201,
+          "p_emp": 0.49875,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.05451,
+              "z_perm": 1.047
+            },
+            "heaps": {
+              "delta": 0.00664,
+              "z_perm": 0.079
+            },
+            "zipf": {
+              "delta": -0.05257,
+              "z_perm": -0.781
+            },
+            "top50": {
+              "delta": 0.00683,
+              "z_perm": 0.46
+            },
+            "h2": {
+              "delta": 0.01487,
+              "z_perm": 0.175
+            },
+            "wlen": {
+              "delta": -0.04369,
+              "z_perm": -0.664
+            },
+            "f1": {
+              "delta": 0.00752,
+              "z_perm": 1.256
+            },
+            "prefix": {
+              "delta": 0.00432,
+              "z_perm": 0.139
+            },
+            "mg": {
+              "delta": 0.03299,
+              "z_perm": 0.743
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "herbal_A|pharmaceutical_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 4.1617,
+          "null_mean": 3.4761,
+          "null_sd": 1.1472,
+          "z_M": 0.5976,
+          "p_emp": 0.24688,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.09758,
+              "z_perm": 1.6
+            },
+            "heaps": {
+              "delta": 0.05187,
+              "z_perm": 0.731
+            },
+            "zipf": {
+              "delta": -0.08248,
+              "z_perm": -1.019
+            },
+            "top50": {
+              "delta": -0.0135,
+              "z_perm": -0.487
+            },
+            "h2": {
+              "delta": 0.08098,
+              "z_perm": 1.09
+            },
+            "wlen": {
+              "delta": -0.08438,
+              "z_perm": -1.028
+            },
+            "f1": {
+              "delta": 0.00474,
+              "z_perm": 0.539
+            },
+            "prefix": {
+              "delta": 0.04481,
+              "z_perm": 0.513
+            },
+            "mg": {
+              "delta": 0.02833,
+              "z_perm": 0.638
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "herbal_A|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 18.4131,
+          "null_mean": 4.1982,
+          "null_sd": 1.6824,
+          "z_M": 8.4493,
+          "p_emp": 0.00249,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.17152,
+              "z_perm": 2.392
+            },
+            "heaps": {
+              "delta": 0.20602,
+              "z_perm": 2.83
+            },
+            "zipf": {
+              "delta": -0.26831,
+              "z_perm": -2.656
+            },
+            "top50": {
+              "delta": -0.07367,
+              "z_perm": -2.87
+            },
+            "h2": {
+              "delta": 0.18788,
+              "z_perm": 2.737
+            },
+            "wlen": {
+              "delta": -0.31913,
+              "z_perm": -2.67
+            },
+            "f1": {
+              "delta": 0.01903,
+              "z_perm": 2.508
+            },
+            "prefix": {
+              "delta": 0.41047,
+              "z_perm": 2.72
+            },
+            "mg": {
+              "delta": 0.21679,
+              "z_perm": 2.638
+            }
+          },
+          "p_holm": 0.02494,
+          "sig_holm": true
+        },
+        "herbal_B|pharmaceutical_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 3.255,
+          "null_mean": 3.8767,
+          "null_sd": 1.6541,
+          "z_M": -0.3759,
+          "p_emp": 0.58603,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.05263,
+              "z_perm": 0.79
+            },
+            "heaps": {
+              "delta": -0.00385,
+              "z_perm": -0.044
+            },
+            "zipf": {
+              "delta": -0.04243,
+              "z_perm": -0.461
+            },
+            "top50": {
+              "delta": -0.01,
+              "z_perm": -0.382
+            },
+            "h2": {
+              "delta": 0.06611,
+              "z_perm": 0.814
+            },
+            "wlen": {
+              "delta": -0.04068,
+              "z_perm": -0.463
+            },
+            "f1": {
+              "delta": -0.00278,
+              "z_perm": -0.257
+            },
+            "prefix": {
+              "delta": 0.04049,
+              "z_perm": 0.362
+            },
+            "mg": {
+              "delta": -0.00465,
+              "z_perm": 0.061
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "herbal_B|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 14.7348,
+          "null_mean": 4.3151,
+          "null_sd": 1.9011,
+          "z_M": 5.4809,
+          "p_emp": 0.00249,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.15998,
+              "z_perm": 1.939
+            },
+            "heaps": {
+              "delta": 0.19584,
+              "z_perm": 2.401
+            },
+            "zipf": {
+              "delta": -0.29685,
+              "z_perm": -2.727
+            },
+            "top50": {
+              "delta": -0.068,
+              "z_perm": -2.396
+            },
+            "h2": {
+              "delta": 0.17301,
+              "z_perm": 2.315
+            },
+            "wlen": {
+              "delta": -0.27544,
+              "z_perm": -1.821
+            },
+            "f1": {
+              "delta": 0.01151,
+              "z_perm": 1.09
+            },
+            "prefix": {
+              "delta": 0.40615,
+              "z_perm": 2.267
+            },
+            "mg": {
+              "delta": 0.1838,
+              "z_perm": 1.751
+            }
+          },
+          "p_holm": 0.02494,
+          "sig_holm": true
+        },
+        "pharmaceutical_A|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 19.7512,
+          "null_mean": 4.4688,
+          "null_sd": 1.9694,
+          "z_M": 7.7601,
+          "p_emp": 0.00249,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.13001,
+              "z_perm": 1.405
+            },
+            "heaps": {
+              "delta": 0.15282,
+              "z_perm": 1.615
+            },
+            "zipf": {
+              "delta": -0.27886,
+              "z_perm": -2.301
+            },
+            "top50": {
+              "delta": -0.05317,
+              "z_perm": -1.612
+            },
+            "h2": {
+              "delta": 0.1069,
+              "z_perm": 1.516
+            },
+            "wlen": {
+              "delta": -0.23475,
+              "z_perm": -1.21
+            },
+            "f1": {
+              "delta": 0.01429,
+              "z_perm": 1.169
+            },
+            "prefix": {
+              "delta": 0.36566,
+              "z_perm": 1.708
+            },
+            "mg": {
+              "delta": 0.18846,
+              "z_perm": 1.577
+            }
+          },
+          "p_holm": 0.02494,
+          "sig_holm": true
+        }
+      }
+    },
+    "N5000_b1": {
+      "N": 5000,
+      "b": 1,
+      "R": 400,
+      "n_pairs": 3,
+      "n_degenerate_pair_draws": 0,
+      "cells": {
+        "biological_B": 6820,
+        "herbal_A": 8244,
+        "stars_B": 10890
+      },
+      "pairs": {
+        "biological_B|herbal_A": {
+          "obs_neff": 5000,
+          "null_neff_median": 3228,
+          "T_omnibus": 3.1808,
+          "null_mean": 4.0272,
+          "null_sd": 1.4821,
+          "z_M": -0.5711,
+          "p_emp": 0.67581,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.01284,
+              "z_perm": -0.215
+            },
+            "heaps": {
+              "delta": -0.00259,
+              "z_perm": 0.201
+            },
+            "zipf": {
+              "delta": -0.0863,
+              "z_perm": -0.143
+            },
+            "top50": {
+              "delta": 0.01313,
+              "z_perm": 0.594
+            },
+            "h2": {
+              "delta": -0.00908,
+              "z_perm": 0.061
+            },
+            "wlen": {
+              "delta": 0.03001,
+              "z_perm": 0.502
+            },
+            "f1": {
+              "delta": -0.00266,
+              "z_perm": -0.457
+            },
+            "prefix": {
+              "delta": -0.00335,
+              "z_perm": -0.144
+            },
+            "mg": {
+              "delta": 0.0137,
+              "z_perm": 0.104
+            }
+          },
+          "p_holm": 0.67581,
+          "sig_holm": false
+        },
+        "biological_B|stars_B": {
+          "obs_neff": 5000,
+          "null_neff_median": 3016,
+          "T_omnibus": 28.3091,
+          "null_mean": 4.3587,
+          "null_sd": 1.7803,
+          "z_M": 13.4529,
+          "p_emp": 0.00249,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.18659,
+              "z_perm": 3.577
+            },
+            "heaps": {
+              "delta": 0.22832,
+              "z_perm": 2.98
+            },
+            "zipf": {
+              "delta": -0.10674,
+              "z_perm": -0.726
+            },
+            "top50": {
+              "delta": -0.06643,
+              "z_perm": -2.563
+            },
+            "h2": {
+              "delta": 0.1788,
+              "z_perm": 3.041
+            },
+            "wlen": {
+              "delta": -0.28912,
+              "z_perm": -2.233
+            },
+            "f1": {
+              "delta": 0.01637,
+              "z_perm": 1.781
+            },
+            "prefix": {
+              "delta": 0.40711,
+              "z_perm": 2.815
+            },
+            "mg": {
+              "delta": 0.23048,
+              "z_perm": 2.87
+            }
+          },
+          "p_holm": 0.00748,
+          "sig_holm": true
+        },
+        "herbal_A|stars_B": {
+          "obs_neff": 5000,
+          "null_neff_median": 4105,
+          "T_omnibus": 17.873,
+          "null_mean": 4.1937,
+          "null_sd": 1.6046,
+          "z_M": 8.525,
+          "p_emp": 0.00249,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.18422,
+              "z_perm": 4.888
+            },
+            "heaps": {
+              "delta": 0.2084,
+              "z_perm": 3.087
+            },
+            "zipf": {
+              "delta": -0.04001,
+              "z_perm": -0.852
+            },
+            "top50": {
+              "delta": -0.07763,
+              "z_perm": -3.822
+            },
+            "h2": {
+              "delta": 0.18788,
+              "z_perm": 3.723
+            },
+            "wlen": {
+              "delta": -0.31913,
+              "z_perm": -3.414
+            },
+            "f1": {
+              "delta": 0.01903,
+              "z_perm": 2.893
+            },
+            "prefix": {
+              "delta": 0.41047,
+              "z_perm": 3.708
+            },
+            "mg": {
+              "delta": 0.21679,
+              "z_perm": 3.559
+            }
+          },
+          "p_holm": 0.00748,
+          "sig_holm": true
+        }
+      }
+    },
+    "N5000_b2": {
+      "N": 5000,
+      "b": 2,
+      "R": 400,
+      "n_pairs": 3,
+      "n_degenerate_pair_draws": 0,
+      "cells": {
+        "biological_B": 6820,
+        "herbal_A": 8244,
+        "stars_B": 10890
+      },
+      "pairs": {
+        "biological_B|herbal_A": {
+          "obs_neff": 5000,
+          "null_neff_median": 3189,
+          "T_omnibus": 2.7523,
+          "null_mean": 4.4848,
+          "null_sd": 1.9132,
+          "z_M": -0.9055,
+          "p_emp": 0.86534,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.0152,
+              "z_perm": 0.011
+            },
+            "heaps": {
+              "delta": 0.00659,
+              "z_perm": 0.331
+            },
+            "zipf": {
+              "delta": -0.06921,
+              "z_perm": -0.048
+            },
+            "top50": {
+              "delta": 0.0119,
+              "z_perm": 0.446
+            },
+            "h2": {
+              "delta": -0.00908,
+              "z_perm": 0.082
+            },
+            "wlen": {
+              "delta": 0.03001,
+              "z_perm": 0.432
+            },
+            "f1": {
+              "delta": -0.00266,
+              "z_perm": -0.366
+            },
+            "prefix": {
+              "delta": -0.00335,
+              "z_perm": -0.122
+            },
+            "mg": {
+              "delta": 0.0137,
+              "z_perm": 0.058
+            }
+          },
+          "p_holm": 0.86534,
+          "sig_holm": false
+        },
+        "biological_B|stars_B": {
+          "obs_neff": 5000,
+          "null_neff_median": 2838,
+          "T_omnibus": 28.3614,
+          "null_mean": 4.8836,
+          "null_sd": 2.3647,
+          "z_M": 9.9286,
+          "p_emp": 0.00499,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.19317,
+              "z_perm": 2.627
+            },
+            "heaps": {
+              "delta": 0.2303,
+              "z_perm": 2.251
+            },
+            "zipf": {
+              "delta": -0.10982,
+              "z_perm": -0.933
+            },
+            "top50": {
+              "delta": -0.06577,
+              "z_perm": -1.725
+            },
+            "h2": {
+              "delta": 0.1788,
+              "z_perm": 2.234
+            },
+            "wlen": {
+              "delta": -0.28912,
+              "z_perm": -1.649
+            },
+            "f1": {
+              "delta": 0.01637,
+              "z_perm": 1.363
+            },
+            "prefix": {
+              "delta": 0.40711,
+              "z_perm": 1.94
+            },
+            "mg": {
+              "delta": 0.23048,
+              "z_perm": 2.026
+            }
+          },
+          "p_holm": 0.00998,
+          "sig_holm": true
+        },
+        "herbal_A|stars_B": {
+          "obs_neff": 5000,
+          "null_neff_median": 4654,
+          "T_omnibus": 18.0588,
+          "null_mean": 4.977,
+          "null_sd": 2.0688,
+          "z_M": 6.3234,
+          "p_emp": 0.00249,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.19537,
+              "z_perm": 4.655
+            },
+            "heaps": {
+              "delta": 0.21847,
+              "z_perm": 2.562
+            },
+            "zipf": {
+              "delta": -0.09379,
+              "z_perm": -1.496
+            },
+            "top50": {
+              "delta": -0.07507,
+              "z_perm": -2.786
+            },
+            "h2": {
+              "delta": 0.18788,
+              "z_perm": 2.701
+            },
+            "wlen": {
+              "delta": -0.31913,
+              "z_perm": -2.607
+            },
+            "f1": {
+              "delta": 0.01903,
+              "z_perm": 2.382
+            },
+            "prefix": {
+              "delta": 0.41047,
+              "z_perm": 2.665
+            },
+            "mg": {
+              "delta": 0.21679,
+              "z_perm": 2.587
+            }
+          },
+          "p_holm": 0.00748,
+          "sig_holm": true
+        }
+      }
+    }
+  },
+  "PC_PLANT_2X": {
+    "N1000_b1": {
+      "N": 1000,
+      "b": 1,
+      "R": 400,
+      "n_pairs": 10,
+      "n_degenerate_pair_draws": 0,
+      "cells": {
+        "biological_B": 6820,
+        "herbal_A": 8244,
+        "herbal_B": 3275,
+        "pharmaceutical_A": 2339,
+        "stars_B": 10890
+      },
+      "pairs": {
+        "biological_B|herbal_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 1.653,
+          "null_mean": 3.2321,
+          "null_sd": 1.0873,
+          "z_M": -1.4523,
+          "p_emp": 0.94514,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": -0.01569,
+              "z_perm": -0.275
+            },
+            "heaps": {
+              "delta": -0.03208,
+              "z_perm": -0.874
+            },
+            "zipf": {
+              "delta": -0.01628,
+              "z_perm": -0.557
+            },
+            "top50": {
+              "delta": 0.014,
+              "z_perm": 0.864
+            },
+            "h2": {
+              "delta": -0.00754,
+              "z_perm": 0.304
+            },
+            "wlen": {
+              "delta": 0.03658,
+              "z_perm": 0.894
+            },
+            "f1": {
+              "delta": -0.0016,
+              "z_perm": -0.389
+            },
+            "prefix": {
+              "delta": -0.0196,
+              "z_perm": -0.493
+            },
+            "mg": {
+              "delta": -0.0061,
+              "z_perm": -0.269
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "biological_B|herbal_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 3.8697,
+          "null_mean": 3.543,
+          "null_sd": 1.3101,
+          "z_M": 0.2493,
+          "p_emp": 0.34913,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.04552,
+              "z_perm": 1.372
+            },
+            "heaps": {
+              "delta": 0.05781,
+              "z_perm": 1.599
+            },
+            "zipf": {
+              "delta": -0.05345,
+              "z_perm": -1.439
+            },
+            "top50": {
+              "delta": -0.01083,
+              "z_perm": -0.639
+            },
+            "h2": {
+              "delta": 0.052,
+              "z_perm": 1.539
+            },
+            "wlen": {
+              "delta": -0.0471,
+              "z_perm": -0.6
+            },
+            "f1": {
+              "delta": 0.00039,
+              "z_perm": 0.018
+            },
+            "prefix": {
+              "delta": 0.00466,
+              "z_perm": -0.014
+            },
+            "mg": {
+              "delta": 0.01324,
+              "z_perm": 0.333
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "biological_B|pharmaceutical_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 3.5566,
+          "null_mean": 3.9657,
+          "null_sd": 1.5813,
+          "z_M": -0.2587,
+          "p_emp": 0.54863,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": -0.00277,
+              "z_perm": -0.069
+            },
+            "heaps": {
+              "delta": 0.02065,
+              "z_perm": 0.467
+            },
+            "zipf": {
+              "delta": 0.04253,
+              "z_perm": 0.964
+            },
+            "top50": {
+              "delta": -0.01567,
+              "z_perm": -0.795
+            },
+            "h2": {
+              "delta": 0.06608,
+              "z_perm": 1.188
+            },
+            "wlen": {
+              "delta": -0.06457,
+              "z_perm": -0.862
+            },
+            "f1": {
+              "delta": 0.0103,
+              "z_perm": 1.281
+            },
+            "prefix": {
+              "delta": 0.0208,
+              "z_perm": 0.279
+            },
+            "mg": {
+              "delta": -0.00807,
+              "z_perm": -0.064
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "biological_B|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 14.2057,
+          "null_mean": 3.6922,
+          "null_sd": 1.4288,
+          "z_M": 7.3585,
+          "p_emp": 0.00249,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.07235,
+              "z_perm": 2.003
+            },
+            "heaps": {
+              "delta": 0.08662,
+              "z_perm": 2.439
+            },
+            "zipf": {
+              "delta": -0.07852,
+              "z_perm": -2.045
+            },
+            "top50": {
+              "delta": -0.03833,
+              "z_perm": -2.247
+            },
+            "h2": {
+              "delta": 0.11126,
+              "z_perm": 2.88
+            },
+            "wlen": {
+              "delta": -0.15128,
+              "z_perm": -2.065
+            },
+            "f1": {
+              "delta": 0.00862,
+              "z_perm": 1.316
+            },
+            "prefix": {
+              "delta": 0.21774,
+              "z_perm": 2.664
+            },
+            "mg": {
+              "delta": 0.09846,
+              "z_perm": 2.12
+            }
+          },
+          "p_holm": 0.02494,
+          "sig_holm": true
+        },
+        "herbal_A|herbal_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 2.9271,
+          "null_mean": 3.2529,
+          "null_sd": 1.1585,
+          "z_M": -0.2813,
+          "p_emp": 0.56608,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.02347,
+              "z_perm": 0.663
+            },
+            "heaps": {
+              "delta": 0.03248,
+              "z_perm": 0.981
+            },
+            "zipf": {
+              "delta": -0.0217,
+              "z_perm": -0.675
+            },
+            "top50": {
+              "delta": -0.0175,
+              "z_perm": -1.223
+            },
+            "h2": {
+              "delta": 0.05955,
+              "z_perm": 1.682
+            },
+            "wlen": {
+              "delta": -0.08368,
+              "z_perm": -1.887
+            },
+            "f1": {
+              "delta": 0.00198,
+              "z_perm": 0.488
+            },
+            "prefix": {
+              "delta": 0.02426,
+              "z_perm": 0.552
+            },
+            "mg": {
+              "delta": 0.01934,
+              "z_perm": 0.765
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "herbal_A|pharmaceutical_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 3.3729,
+          "null_mean": 3.3074,
+          "null_sd": 0.957,
+          "z_M": 0.0685,
+          "p_emp": 0.44389,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.00766,
+              "z_perm": 0.053
+            },
+            "heaps": {
+              "delta": 0.03705,
+              "z_perm": 0.876
+            },
+            "zipf": {
+              "delta": 0.04252,
+              "z_perm": 1.134
+            },
+            "top50": {
+              "delta": -0.02483,
+              "z_perm": -1.361
+            },
+            "h2": {
+              "delta": 0.07362,
+              "z_perm": 1.084
+            },
+            "wlen": {
+              "delta": -0.10115,
+              "z_perm": -1.739
+            },
+            "f1": {
+              "delta": 0.0119,
+              "z_perm": 1.769
+            },
+            "prefix": {
+              "delta": 0.04039,
+              "z_perm": 0.733
+            },
+            "mg": {
+              "delta": -0.00197,
+              "z_perm": 0.152
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "herbal_A|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 8.4933,
+          "null_mean": 3.3048,
+          "null_sd": 1.051,
+          "z_M": 4.9367,
+          "p_emp": 0.00249,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.05405,
+              "z_perm": 1.446
+            },
+            "heaps": {
+              "delta": 0.09669,
+              "z_perm": 3.127
+            },
+            "zipf": {
+              "delta": -0.01321,
+              "z_perm": -0.326
+            },
+            "top50": {
+              "delta": -0.05317,
+              "z_perm": -3.787
+            },
+            "h2": {
+              "delta": 0.11881,
+              "z_perm": 3.398
+            },
+            "wlen": {
+              "delta": -0.18786,
+              "z_perm": -3.648
+            },
+            "f1": {
+              "delta": 0.01022,
+              "z_perm": 2.071
+            },
+            "prefix": {
+              "delta": 0.23734,
+              "z_perm": 3.899
+            },
+            "mg": {
+              "delta": 0.10456,
+              "z_perm": 3.133
+            }
+          },
+          "p_holm": 0.02494,
+          "sig_holm": true
+        },
+        "herbal_B|pharmaceutical_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 1.5745,
+          "null_mean": 3.7912,
+          "null_sd": 1.337,
+          "z_M": -1.658,
+          "p_emp": 0.97756,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.00554,
+              "z_perm": 0.059
+            },
+            "heaps": {
+              "delta": -0.00428,
+              "z_perm": -0.106
+            },
+            "zipf": {
+              "delta": 0.01784,
+              "z_perm": 0.479
+            },
+            "top50": {
+              "delta": -0.00533,
+              "z_perm": -0.354
+            },
+            "h2": {
+              "delta": 0.01407,
+              "z_perm": -0.225
+            },
+            "wlen": {
+              "delta": -0.01747,
+              "z_perm": -0.417
+            },
+            "f1": {
+              "delta": 0.00992,
+              "z_perm": 1.291
+            },
+            "prefix": {
+              "delta": 0.01613,
+              "z_perm": 0.314
+            },
+            "mg": {
+              "delta": -0.02131,
+              "z_perm": -0.366
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "herbal_B|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 10.0504,
+          "null_mean": 3.5736,
+          "null_sd": 1.2966,
+          "z_M": 4.9954,
+          "p_emp": 0.00249,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.08382,
+              "z_perm": 2.293
+            },
+            "heaps": {
+              "delta": 0.07036,
+              "z_perm": 2.074
+            },
+            "zipf": {
+              "delta": -0.07017,
+              "z_perm": -1.882
+            },
+            "top50": {
+              "delta": -0.02433,
+              "z_perm": -1.593
+            },
+            "h2": {
+              "delta": 0.05926,
+              "z_perm": 1.465
+            },
+            "wlen": {
+              "delta": -0.10418,
+              "z_perm": -1.644
+            },
+            "f1": {
+              "delta": 0.00823,
+              "z_perm": 1.411
+            },
+            "prefix": {
+              "delta": 0.21307,
+              "z_perm": 2.787
+            },
+            "mg": {
+              "delta": 0.08522,
+              "z_perm": 1.897
+            }
+          },
+          "p_holm": 0.02494,
+          "sig_holm": true
+        },
+        "pharmaceutical_A|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 8.2853,
+          "null_mean": 3.9615,
+          "null_sd": 1.5399,
+          "z_M": 2.8078,
+          "p_emp": 0.01496,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.07764,
+              "z_perm": 1.8
+            },
+            "heaps": {
+              "delta": 0.08216,
+              "z_perm": 1.941
+            },
+            "zipf": {
+              "delta": -0.08399,
+              "z_perm": -1.91
+            },
+            "top50": {
+              "delta": -0.0235,
+              "z_perm": -1.179
+            },
+            "h2": {
+              "delta": 0.04519,
+              "z_perm": 1.519
+            },
+            "wlen": {
+              "delta": -0.08671,
+              "z_perm": -0.875
+            },
+            "f1": {
+              "delta": -0.00168,
+              "z_perm": -0.159
+            },
+            "prefix": {
+              "delta": 0.19694,
+              "z_perm": 2.027
+            },
+            "mg": {
+              "delta": 0.10653,
+              "z_perm": 2.0
+            }
+          },
+          "p_holm": 0.10474,
+          "sig_holm": false
+        }
+      }
+    },
+    "N1000_b2": {
+      "N": 1000,
+      "b": 2,
+      "R": 400,
+      "n_pairs": 10,
+      "n_degenerate_pair_draws": 0,
+      "cells": {
+        "biological_B": 6820,
+        "herbal_A": 8244,
+        "herbal_B": 3275,
+        "pharmaceutical_A": 2339,
+        "stars_B": 10890
+      },
+      "pairs": {
+        "biological_B|herbal_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 2.6561,
+          "null_mean": 3.3157,
+          "null_sd": 1.0577,
+          "z_M": -0.6236,
+          "p_emp": 0.72319,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.03913,
+              "z_perm": 1.176
+            },
+            "heaps": {
+              "delta": 0.02745,
+              "z_perm": 0.856
+            },
+            "zipf": {
+              "delta": -0.04721,
+              "z_perm": -1.312
+            },
+            "top50": {
+              "delta": 0.013,
+              "z_perm": 0.794
+            },
+            "h2": {
+              "delta": -0.00754,
+              "z_perm": 0.336
+            },
+            "wlen": {
+              "delta": 0.03658,
+              "z_perm": 0.79
+            },
+            "f1": {
+              "delta": -0.0016,
+              "z_perm": -0.282
+            },
+            "prefix": {
+              "delta": -0.0196,
+              "z_perm": -0.357
+            },
+            "mg": {
+              "delta": -0.0061,
+              "z_perm": -0.228
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "biological_B|herbal_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 2.6625,
+          "null_mean": 3.6508,
+          "null_sd": 1.3008,
+          "z_M": -0.7598,
+          "p_emp": 0.77556,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.01489,
+              "z_perm": 0.344
+            },
+            "heaps": {
+              "delta": 0.01354,
+              "z_perm": 0.328
+            },
+            "zipf": {
+              "delta": -0.03043,
+              "z_perm": -0.805
+            },
+            "top50": {
+              "delta": -0.00767,
+              "z_perm": -0.433
+            },
+            "h2": {
+              "delta": 0.052,
+              "z_perm": 1.426
+            },
+            "wlen": {
+              "delta": -0.0471,
+              "z_perm": -0.521
+            },
+            "f1": {
+              "delta": 0.00039,
+              "z_perm": 0.003
+            },
+            "prefix": {
+              "delta": 0.00466,
+              "z_perm": -0.025
+            },
+            "mg": {
+              "delta": 0.01324,
+              "z_perm": 0.229
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "biological_B|pharmaceutical_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 3.4122,
+          "null_mean": 4.2584,
+          "null_sd": 1.9061,
+          "z_M": -0.444,
+          "p_emp": 0.5985,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": -0.00013,
+              "z_perm": -0.046
+            },
+            "heaps": {
+              "delta": 0.01266,
+              "z_perm": 0.171
+            },
+            "zipf": {
+              "delta": 0.0151,
+              "z_perm": 0.432
+            },
+            "top50": {
+              "delta": -0.0095,
+              "z_perm": -0.373
+            },
+            "h2": {
+              "delta": 0.06608,
+              "z_perm": 1.045
+            },
+            "wlen": {
+              "delta": -0.06457,
+              "z_perm": -0.753
+            },
+            "f1": {
+              "delta": 0.0103,
+              "z_perm": 1.099
+            },
+            "prefix": {
+              "delta": 0.0208,
+              "z_perm": 0.22
+            },
+            "mg": {
+              "delta": -0.00807,
+              "z_perm": -0.208
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "biological_B|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 14.0715,
+          "null_mean": 3.9805,
+          "null_sd": 1.7209,
+          "z_M": 5.8639,
+          "p_emp": 0.00249,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.03218,
+              "z_perm": 0.663
+            },
+            "heaps": {
+              "delta": 0.08174,
+              "z_perm": 1.791
+            },
+            "zipf": {
+              "delta": -0.00141,
+              "z_perm": 0.15
+            },
+            "top50": {
+              "delta": -0.043,
+              "z_perm": -2.099
+            },
+            "h2": {
+              "delta": 0.11126,
+              "z_perm": 2.313
+            },
+            "wlen": {
+              "delta": -0.15128,
+              "z_perm": -1.52
+            },
+            "f1": {
+              "delta": 0.00862,
+              "z_perm": 1.083
+            },
+            "prefix": {
+              "delta": 0.21774,
+              "z_perm": 2.001
+            },
+            "mg": {
+              "delta": 0.09846,
+              "z_perm": 1.744
+            }
+          },
+          "p_holm": 0.02494,
+          "sig_holm": true
+        },
+        "herbal_A|herbal_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 3.4991,
+          "null_mean": 3.1919,
+          "null_sd": 1.1225,
+          "z_M": 0.2737,
+          "p_emp": 0.35661,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.0001,
+              "z_perm": -0.112
+            },
+            "heaps": {
+              "delta": 0.03367,
+              "z_perm": 0.992
+            },
+            "zipf": {
+              "delta": 0.00082,
+              "z_perm": -0.03
+            },
+            "top50": {
+              "delta": -0.02433,
+              "z_perm": -1.729
+            },
+            "h2": {
+              "delta": 0.05955,
+              "z_perm": 1.718
+            },
+            "wlen": {
+              "delta": -0.08368,
+              "z_perm": -1.945
+            },
+            "f1": {
+              "delta": 0.00198,
+              "z_perm": 0.359
+            },
+            "prefix": {
+              "delta": 0.02426,
+              "z_perm": 0.431
+            },
+            "mg": {
+              "delta": 0.01934,
+              "z_perm": 0.643
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "herbal_A|pharmaceutical_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 4.5234,
+          "null_mean": 3.3179,
+          "null_sd": 1.0541,
+          "z_M": 1.1437,
+          "p_emp": 0.14464,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": -0.03282,
+              "z_perm": -0.883
+            },
+            "heaps": {
+              "delta": 0.04703,
+              "z_perm": 0.984
+            },
+            "zipf": {
+              "delta": 0.06323,
+              "z_perm": 1.524
+            },
+            "top50": {
+              "delta": -0.03433,
+              "z_perm": -1.669
+            },
+            "h2": {
+              "delta": 0.07362,
+              "z_perm": 0.942
+            },
+            "wlen": {
+              "delta": -0.10115,
+              "z_perm": -1.666
+            },
+            "f1": {
+              "delta": 0.0119,
+              "z_perm": 1.579
+            },
+            "prefix": {
+              "delta": 0.04039,
+              "z_perm": 0.59
+            },
+            "mg": {
+              "delta": -0.00197,
+              "z_perm": -0.065
+            }
+          },
+          "p_holm": 0.86783,
+          "sig_holm": false
+        },
+        "herbal_A|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 8.3923,
+          "null_mean": 3.5814,
+          "null_sd": 1.2389,
+          "z_M": 3.8831,
+          "p_emp": 0.00249,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.05858,
+              "z_perm": 1.566
+            },
+            "heaps": {
+              "delta": 0.09545,
+              "z_perm": 2.383
+            },
+            "zipf": {
+              "delta": -0.04144,
+              "z_perm": -1.136
+            },
+            "top50": {
+              "delta": -0.05067,
+              "z_perm": -2.874
+            },
+            "h2": {
+              "delta": 0.11881,
+              "z_perm": 2.349
+            },
+            "wlen": {
+              "delta": -0.18786,
+              "z_perm": -2.709
+            },
+            "f1": {
+              "delta": 0.01022,
+              "z_perm": 1.813
+            },
+            "prefix": {
+              "delta": 0.23734,
+              "z_perm": 2.796
+            },
+            "mg": {
+              "delta": 0.10456,
+              "z_perm": 2.374
+            }
+          },
+          "p_holm": 0.02494,
+          "sig_holm": true
+        },
+        "herbal_B|pharmaceutical_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 2.0176,
+          "null_mean": 3.7898,
+          "null_sd": 1.3016,
+          "z_M": -1.3616,
+          "p_emp": 0.95012,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": -0.00278,
+              "z_perm": -0.061
+            },
+            "heaps": {
+              "delta": 0.01682,
+              "z_perm": 0.319
+            },
+            "zipf": {
+              "delta": 0.05536,
+              "z_perm": 1.346
+            },
+            "top50": {
+              "delta": -0.00717,
+              "z_perm": -0.294
+            },
+            "h2": {
+              "delta": 0.01407,
+              "z_perm": -0.314
+            },
+            "wlen": {
+              "delta": -0.01747,
+              "z_perm": -0.324
+            },
+            "f1": {
+              "delta": 0.00992,
+              "z_perm": 1.271
+            },
+            "prefix": {
+              "delta": 0.01613,
+              "z_perm": 0.262
+            },
+            "mg": {
+              "delta": -0.02131,
+              "z_perm": -0.45
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "herbal_B|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 9.8149,
+          "null_mean": 3.8021,
+          "null_sd": 1.4168,
+          "z_M": 4.2439,
+          "p_emp": 0.00249,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.04984,
+              "z_perm": 1.309
+            },
+            "heaps": {
+              "delta": 0.05817,
+              "z_perm": 1.291
+            },
+            "zipf": {
+              "delta": -0.01986,
+              "z_perm": -0.393
+            },
+            "top50": {
+              "delta": -0.02867,
+              "z_perm": -1.382
+            },
+            "h2": {
+              "delta": 0.05926,
+              "z_perm": 0.952
+            },
+            "wlen": {
+              "delta": -0.10418,
+              "z_perm": -1.112
+            },
+            "f1": {
+              "delta": 0.00823,
+              "z_perm": 1.193
+            },
+            "prefix": {
+              "delta": 0.21307,
+              "z_perm": 2.177
+            },
+            "mg": {
+              "delta": 0.08522,
+              "z_perm": 1.67
+            }
+          },
+          "p_holm": 0.02494,
+          "sig_holm": true
+        },
+        "pharmaceutical_A|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 8.2942,
+          "null_mean": 4.2434,
+          "null_sd": 1.8403,
+          "z_M": 2.2011,
+          "p_emp": 0.03491,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.04389,
+              "z_perm": 0.828
+            },
+            "heaps": {
+              "delta": 0.00561,
+              "z_perm": 0.002
+            },
+            "zipf": {
+              "delta": -0.00179,
+              "z_perm": 0.043
+            },
+            "top50": {
+              "delta": -0.0165,
+              "z_perm": -0.657
+            },
+            "h2": {
+              "delta": 0.04519,
+              "z_perm": 1.19
+            },
+            "wlen": {
+              "delta": -0.08671,
+              "z_perm": -0.64
+            },
+            "f1": {
+              "delta": -0.00168,
+              "z_perm": -0.296
+            },
+            "prefix": {
+              "delta": 0.19694,
+              "z_perm": 1.649
+            },
+            "mg": {
+              "delta": 0.10653,
+              "z_perm": 1.844
+            }
+          },
+          "p_holm": 0.24439,
+          "sig_holm": false
+        }
+      }
+    },
+    "N5000_b1": {
+      "N": 5000,
+      "b": 1,
+      "R": 400,
+      "n_pairs": 3,
+      "n_degenerate_pair_draws": 0,
+      "cells": {
+        "biological_B": 6820,
+        "herbal_A": 8244,
+        "stars_B": 10890
+      },
+      "pairs": {
+        "biological_B|herbal_A": {
+          "obs_neff": 5000,
+          "null_neff_median": 3246,
+          "T_omnibus": 2.704,
+          "null_mean": 3.3898,
+          "null_sd": 1.0456,
+          "z_M": -0.6559,
+          "p_emp": 0.73815,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.04765,
+              "z_perm": 1.152
+            },
+            "heaps": {
+              "delta": 0.01316,
+              "z_perm": 0.412
+            },
+            "zipf": {
+              "delta": -0.04427,
+              "z_perm": -0.414
+            },
+            "top50": {
+              "delta": 0.01003,
+              "z_perm": 0.721
+            },
+            "h2": {
+              "delta": -0.00754,
+              "z_perm": 0.37
+            },
+            "wlen": {
+              "delta": 0.03658,
+              "z_perm": 0.796
+            },
+            "f1": {
+              "delta": -0.0016,
+              "z_perm": -0.423
+            },
+            "prefix": {
+              "delta": -0.0196,
+              "z_perm": -0.431
+            },
+            "mg": {
+              "delta": -0.0061,
+              "z_perm": -0.271
+            }
+          },
+          "p_holm": 0.73815,
+          "sig_holm": false
+        },
+        "biological_B|stars_B": {
+          "obs_neff": 5000,
+          "null_neff_median": 2928,
+          "T_omnibus": 13.3239,
+          "null_mean": 3.701,
+          "null_sd": 1.3501,
+          "z_M": 7.1273,
+          "p_emp": 0.00249,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": -0.00139,
+              "z_perm": -0.038
+            },
+            "heaps": {
+              "delta": 0.0041,
+              "z_perm": 0.071
+            },
+            "zipf": {
+              "delta": 0.27744,
+              "z_perm": 2.536
+            },
+            "top50": {
+              "delta": -0.03293,
+              "z_perm": -1.925
+            },
+            "h2": {
+              "delta": 0.11126,
+              "z_perm": 3.0
+            },
+            "wlen": {
+              "delta": -0.15128,
+              "z_perm": -2.086
+            },
+            "f1": {
+              "delta": 0.00862,
+              "z_perm": 1.267
+            },
+            "prefix": {
+              "delta": 0.21774,
+              "z_perm": 2.661
+            },
+            "mg": {
+              "delta": 0.09846,
+              "z_perm": 2.109
+            }
+          },
+          "p_holm": 0.00748,
+          "sig_holm": true
+        },
+        "herbal_A|stars_B": {
+          "obs_neff": 5000,
+          "null_neff_median": 4094,
+          "T_omnibus": 11.6244,
+          "null_mean": 3.3121,
+          "null_sd": 1.0486,
+          "z_M": 7.9269,
+          "p_emp": 0.00249,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": -0.0321,
+              "z_perm": -0.725
+            },
+            "heaps": {
+              "delta": 0.00481,
+              "z_perm": 0.036
+            },
+            "zipf": {
+              "delta": 0.32503,
+              "z_perm": 3.327
+            },
+            "top50": {
+              "delta": -0.0416,
+              "z_perm": -3.057
+            },
+            "h2": {
+              "delta": 0.11881,
+              "z_perm": 3.343
+            },
+            "wlen": {
+              "delta": -0.18786,
+              "z_perm": -3.739
+            },
+            "f1": {
+              "delta": 0.01022,
+              "z_perm": 2.038
+            },
+            "prefix": {
+              "delta": 0.23734,
+              "z_perm": 3.966
+            },
+            "mg": {
+              "delta": 0.10456,
+              "z_perm": 2.826
+            }
+          },
+          "p_holm": 0.00748,
+          "sig_holm": true
+        }
+      }
+    },
+    "N5000_b2": {
+      "N": 5000,
+      "b": 2,
+      "R": 400,
+      "n_pairs": 3,
+      "n_degenerate_pair_draws": 0,
+      "cells": {
+        "biological_B": 6820,
+        "herbal_A": 8244,
+        "stars_B": 10890
+      },
+      "pairs": {
+        "biological_B|herbal_A": {
+          "obs_neff": 5000,
+          "null_neff_median": 3399,
+          "T_omnibus": 2.1042,
+          "null_mean": 3.4913,
+          "null_sd": 1.1793,
+          "z_M": -1.1762,
+          "p_emp": 0.89526,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.01926,
+              "z_perm": 0.279
+            },
+            "heaps": {
+              "delta": 0.0289,
+              "z_perm": 0.821
+            },
+            "zipf": {
+              "delta": -0.05272,
+              "z_perm": -0.351
+            },
+            "top50": {
+              "delta": 0.0108,
+              "z_perm": 0.652
+            },
+            "h2": {
+              "delta": -0.00754,
+              "z_perm": 0.401
+            },
+            "wlen": {
+              "delta": 0.03658,
+              "z_perm": 0.718
+            },
+            "f1": {
+              "delta": -0.0016,
+              "z_perm": -0.225
+            },
+            "prefix": {
+              "delta": -0.0196,
+              "z_perm": -0.229
+            },
+            "mg": {
+              "delta": -0.0061,
+              "z_perm": -0.116
+            }
+          },
+          "p_holm": 0.89526,
+          "sig_holm": false
+        },
+        "biological_B|stars_B": {
+          "obs_neff": 5000,
+          "null_neff_median": 2811,
+          "T_omnibus": 13.1209,
+          "null_mean": 4.1179,
+          "null_sd": 1.5752,
+          "z_M": 5.7154,
+          "p_emp": 0.00249,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": -0.00571,
+              "z_perm": -0.121
+            },
+            "heaps": {
+              "delta": -0.00213,
+              "z_perm": -0.192
+            },
+            "zipf": {
+              "delta": 0.26273,
+              "z_perm": 1.788
+            },
+            "top50": {
+              "delta": -0.02883,
+              "z_perm": -1.173
+            },
+            "h2": {
+              "delta": 0.11126,
+              "z_perm": 2.174
+            },
+            "wlen": {
+              "delta": -0.15128,
+              "z_perm": -1.604
+            },
+            "f1": {
+              "delta": 0.00862,
+              "z_perm": 1.243
+            },
+            "prefix": {
+              "delta": 0.21774,
+              "z_perm": 1.98
+            },
+            "mg": {
+              "delta": 0.09846,
+              "z_perm": 1.797
+            }
+          },
+          "p_holm": 0.00748,
+          "sig_holm": true
+        },
+        "herbal_A|stars_B": {
+          "obs_neff": 5000,
+          "null_neff_median": 4630,
+          "T_omnibus": 11.9345,
+          "null_mean": 3.6567,
+          "null_sd": 1.2139,
+          "z_M": 6.8194,
+          "p_emp": 0.00249,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": -0.05338,
+              "z_perm": -1.136
+            },
+            "heaps": {
+              "delta": -0.03092,
+              "z_perm": -1.01
+            },
+            "zipf": {
+              "delta": 0.3352,
+              "z_perm": 2.626
+            },
+            "top50": {
+              "delta": -0.04043,
+              "z_perm": -2.283
+            },
+            "h2": {
+              "delta": 0.11881,
+              "z_perm": 2.439
+            },
+            "wlen": {
+              "delta": -0.18786,
+              "z_perm": -2.915
+            },
+            "f1": {
+              "delta": 0.01022,
+              "z_perm": 1.908
+            },
+            "prefix": {
+              "delta": 0.23734,
+              "z_perm": 2.969
+            },
+            "mg": {
+              "delta": 0.10456,
+              "z_perm": 2.495
+            }
+          },
+          "p_holm": 0.00748,
+          "sig_holm": true
+        }
+      }
+    }
+  },
+  "NC_TIMM_SKELETON": {
+    "N1000_b1": {
+      "N": 1000,
+      "b": 1,
+      "R": 400,
+      "n_pairs": 10,
+      "n_degenerate_pair_draws": 0,
+      "cells": {
+        "biological_B": 6820,
+        "herbal_A": 8244,
+        "herbal_B": 3275,
+        "pharmaceutical_A": 2339,
+        "stars_B": 10890
+      },
+      "pairs": {
+        "biological_B|herbal_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 3.3092,
+          "null_mean": 3.3958,
+          "null_sd": 1.3,
+          "z_M": -0.0666,
+          "p_emp": 0.46633,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.01866,
+              "z_perm": 0.534
+            },
+            "heaps": {
+              "delta": 0.04408,
+              "z_perm": 1.182
+            },
+            "zipf": {
+              "delta": -0.0374,
+              "z_perm": -0.696
+            },
+            "top50": {
+              "delta": 0.02733,
+              "z_perm": 1.279
+            },
+            "h2": {
+              "delta": -0.06196,
+              "z_perm": -0.622
+            },
+            "wlen": {
+              "delta": 0.07863,
+              "z_perm": 1.067
+            },
+            "f1": {
+              "delta": 0.00563,
+              "z_perm": 0.568
+            },
+            "prefix": {
+              "delta": -0.02003,
+              "z_perm": -0.634
+            },
+            "mg": {
+              "delta": -0.02667,
+              "z_perm": -0.821
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "biological_B|herbal_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 5.261,
+          "null_mean": 4.0039,
+          "null_sd": 1.516,
+          "z_M": 0.8292,
+          "p_emp": 0.18703,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.05622,
+              "z_perm": 1.658
+            },
+            "heaps": {
+              "delta": 0.05631,
+              "z_perm": 1.355
+            },
+            "zipf": {
+              "delta": -0.05938,
+              "z_perm": -1.036
+            },
+            "top50": {
+              "delta": 0.01083,
+              "z_perm": 0.426
+            },
+            "h2": {
+              "delta": 0.01714,
+              "z_perm": 0.834
+            },
+            "wlen": {
+              "delta": 0.11246,
+              "z_perm": 1.104
+            },
+            "f1": {
+              "delta": -0.00581,
+              "z_perm": -0.459
+            },
+            "prefix": {
+              "delta": -0.00852,
+              "z_perm": -0.184
+            },
+            "mg": {
+              "delta": -0.0594,
+              "z_perm": -1.458
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "biological_B|pharmaceutical_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 3.4592,
+          "null_mean": 4.7722,
+          "null_sd": 1.9003,
+          "z_M": -0.6909,
+          "p_emp": 0.72818,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": -0.0031,
+              "z_perm": 0.022
+            },
+            "heaps": {
+              "delta": 0.04464,
+              "z_perm": 0.981
+            },
+            "zipf": {
+              "delta": -0.01178,
+              "z_perm": -0.272
+            },
+            "top50": {
+              "delta": -0.01217,
+              "z_perm": -0.386
+            },
+            "h2": {
+              "delta": 0.12975,
+              "z_perm": 1.869
+            },
+            "wlen": {
+              "delta": -0.07385,
+              "z_perm": -0.455
+            },
+            "f1": {
+              "delta": -0.0006,
+              "z_perm": -0.117
+            },
+            "prefix": {
+              "delta": -0.04231,
+              "z_perm": -0.76
+            },
+            "mg": {
+              "delta": 0.00059,
+              "z_perm": 0.119
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "biological_B|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 2.9424,
+          "null_mean": 4.1172,
+          "null_sd": 1.625,
+          "z_M": -0.723,
+          "p_emp": 0.74314,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.01762,
+              "z_perm": 0.514
+            },
+            "heaps": {
+              "delta": 0.06623,
+              "z_perm": 1.735
+            },
+            "zipf": {
+              "delta": -0.04633,
+              "z_perm": -0.956
+            },
+            "top50": {
+              "delta": -0.0095,
+              "z_perm": -0.33
+            },
+            "h2": {
+              "delta": 0.02977,
+              "z_perm": 0.974
+            },
+            "wlen": {
+              "delta": -0.10821,
+              "z_perm": -0.807
+            },
+            "f1": {
+              "delta": 0.00297,
+              "z_perm": 0.193
+            },
+            "prefix": {
+              "delta": 0.02129,
+              "z_perm": 0.506
+            },
+            "mg": {
+              "delta": 0.00413,
+              "z_perm": 0.096
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "herbal_A|herbal_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 3.3898,
+          "null_mean": 3.5462,
+          "null_sd": 1.2925,
+          "z_M": -0.121,
+          "p_emp": 0.4813,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.02309,
+              "z_perm": 0.835
+            },
+            "heaps": {
+              "delta": -0.01631,
+              "z_perm": -0.403
+            },
+            "zipf": {
+              "delta": 0.00548,
+              "z_perm": 0.118
+            },
+            "top50": {
+              "delta": -0.02,
+              "z_perm": -0.952
+            },
+            "h2": {
+              "delta": 0.0791,
+              "z_perm": 1.763
+            },
+            "wlen": {
+              "delta": 0.03384,
+              "z_perm": 0.26
+            },
+            "f1": {
+              "delta": -0.01144,
+              "z_perm": -1.269
+            },
+            "prefix": {
+              "delta": 0.01152,
+              "z_perm": 0.468
+            },
+            "mg": {
+              "delta": -0.03272,
+              "z_perm": -1.05
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "herbal_A|pharmaceutical_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 3.9957,
+          "null_mean": 3.4498,
+          "null_sd": 1.2842,
+          "z_M": 0.425,
+          "p_emp": 0.29426,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.03355,
+              "z_perm": 1.124
+            },
+            "heaps": {
+              "delta": 0.03206,
+              "z_perm": 0.904
+            },
+            "zipf": {
+              "delta": -0.04878,
+              "z_perm": -1.039
+            },
+            "top50": {
+              "delta": -0.02083,
+              "z_perm": -0.825
+            },
+            "h2": {
+              "delta": 0.19171,
+              "z_perm": 2.774
+            },
+            "wlen": {
+              "delta": -0.15248,
+              "z_perm": -1.447
+            },
+            "f1": {
+              "delta": -0.00623,
+              "z_perm": -0.537
+            },
+            "prefix": {
+              "delta": -0.02227,
+              "z_perm": -0.419
+            },
+            "mg": {
+              "delta": 0.02726,
+              "z_perm": 0.78
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "herbal_A|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 6.3233,
+          "null_mean": 3.4025,
+          "null_sd": 1.158,
+          "z_M": 2.5223,
+          "p_emp": 0.02494,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.01249,
+              "z_perm": 0.481
+            },
+            "heaps": {
+              "delta": 0.07481,
+              "z_perm": 2.331
+            },
+            "zipf": {
+              "delta": 0.03683,
+              "z_perm": 0.658
+            },
+            "top50": {
+              "delta": -0.0495,
+              "z_perm": -2.357
+            },
+            "h2": {
+              "delta": 0.09173,
+              "z_perm": 2.033
+            },
+            "wlen": {
+              "delta": -0.18684,
+              "z_perm": -2.206
+            },
+            "f1": {
+              "delta": -0.00266,
+              "z_perm": -0.341
+            },
+            "prefix": {
+              "delta": 0.04133,
+              "z_perm": 1.378
+            },
+            "mg": {
+              "delta": 0.0308,
+              "z_perm": 0.984
+            }
+          },
+          "p_holm": 0.24938,
+          "sig_holm": false
+        },
+        "herbal_B|pharmaceutical_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 2.4897,
+          "null_mean": 4.3148,
+          "null_sd": 1.6798,
+          "z_M": -1.0864,
+          "p_emp": 0.89277,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.01052,
+              "z_perm": 0.43
+            },
+            "heaps": {
+              "delta": 0.02739,
+              "z_perm": 0.692
+            },
+            "zipf": {
+              "delta": -0.01234,
+              "z_perm": -0.363
+            },
+            "top50": {
+              "delta": -0.01383,
+              "z_perm": -0.438
+            },
+            "h2": {
+              "delta": 0.11262,
+              "z_perm": 1.404
+            },
+            "wlen": {
+              "delta": -0.18631,
+              "z_perm": -1.432
+            },
+            "f1": {
+              "delta": 0.00521,
+              "z_perm": 0.239
+            },
+            "prefix": {
+              "delta": -0.03379,
+              "z_perm": -0.653
+            },
+            "mg": {
+              "delta": 0.05998,
+              "z_perm": 1.399
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "herbal_B|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 4.9392,
+          "null_mean": 3.8799,
+          "null_sd": 1.5372,
+          "z_M": 0.6891,
+          "p_emp": 0.22444,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.00724,
+              "z_perm": 0.269
+            },
+            "heaps": {
+              "delta": -0.00834,
+              "z_perm": -0.195
+            },
+            "zipf": {
+              "delta": 0.00983,
+              "z_perm": 0.085
+            },
+            "top50": {
+              "delta": -0.02733,
+              "z_perm": -1.071
+            },
+            "h2": {
+              "delta": 0.01263,
+              "z_perm": 0.177
+            },
+            "wlen": {
+              "delta": -0.22068,
+              "z_perm": -1.987
+            },
+            "f1": {
+              "delta": 0.00878,
+              "z_perm": 0.7
+            },
+            "prefix": {
+              "delta": 0.02981,
+              "z_perm": 0.756
+            },
+            "mg": {
+              "delta": 0.06353,
+              "z_perm": 1.526
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "pharmaceutical_A|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 3.6633,
+          "null_mean": 4.4491,
+          "null_sd": 1.7774,
+          "z_M": -0.4421,
+          "p_emp": 0.62344,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": -0.01912,
+              "z_perm": -0.672
+            },
+            "heaps": {
+              "delta": -0.02366,
+              "z_perm": -0.614
+            },
+            "zipf": {
+              "delta": 0.02557,
+              "z_perm": 0.513
+            },
+            "top50": {
+              "delta": -0.006,
+              "z_perm": -0.213
+            },
+            "h2": {
+              "delta": -0.09998,
+              "z_perm": -1.197
+            },
+            "wlen": {
+              "delta": -0.03437,
+              "z_perm": -0.238
+            },
+            "f1": {
+              "delta": 0.00357,
+              "z_perm": 0.281
+            },
+            "prefix": {
+              "delta": 0.0636,
+              "z_perm": 1.224
+            },
+            "mg": {
+              "delta": 0.00354,
+              "z_perm": -0.039
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        }
+      }
+    },
+    "N1000_b2": {
+      "N": 1000,
+      "b": 2,
+      "R": 400,
+      "n_pairs": 10,
+      "n_degenerate_pair_draws": 0,
+      "cells": {
+        "biological_B": 6820,
+        "herbal_A": 8244,
+        "herbal_B": 3275,
+        "pharmaceutical_A": 2339,
+        "stars_B": 10890
+      },
+      "pairs": {
+        "biological_B|herbal_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 2.4139,
+          "null_mean": 3.6165,
+          "null_sd": 1.3127,
+          "z_M": -0.9161,
+          "p_emp": 0.8404,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.00027,
+              "z_perm": -0.016
+            },
+            "heaps": {
+              "delta": -0.02418,
+              "z_perm": -0.73
+            },
+            "zipf": {
+              "delta": -0.00451,
+              "z_perm": -0.084
+            },
+            "top50": {
+              "delta": 0.02083,
+              "z_perm": 0.977
+            },
+            "h2": {
+              "delta": -0.06196,
+              "z_perm": -0.457
+            },
+            "wlen": {
+              "delta": 0.07863,
+              "z_perm": 0.926
+            },
+            "f1": {
+              "delta": 0.00563,
+              "z_perm": 0.489
+            },
+            "prefix": {
+              "delta": -0.02003,
+              "z_perm": -0.645
+            },
+            "mg": {
+              "delta": -0.02667,
+              "z_perm": -0.707
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "biological_B|herbal_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 4.0082,
+          "null_mean": 4.1723,
+          "null_sd": 1.6545,
+          "z_M": -0.0991,
+          "p_emp": 0.46384,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.03505,
+              "z_perm": 1.109
+            },
+            "heaps": {
+              "delta": 0.01256,
+              "z_perm": 0.241
+            },
+            "zipf": {
+              "delta": -0.06268,
+              "z_perm": -1.232
+            },
+            "top50": {
+              "delta": 0.01167,
+              "z_perm": 0.61
+            },
+            "h2": {
+              "delta": 0.01714,
+              "z_perm": 0.727
+            },
+            "wlen": {
+              "delta": 0.11246,
+              "z_perm": 1.006
+            },
+            "f1": {
+              "delta": -0.00581,
+              "z_perm": -0.339
+            },
+            "prefix": {
+              "delta": -0.00852,
+              "z_perm": -0.241
+            },
+            "mg": {
+              "delta": -0.0594,
+              "z_perm": -1.386
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "biological_B|pharmaceutical_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 3.7095,
+          "null_mean": 4.958,
+          "null_sd": 1.8596,
+          "z_M": -0.6714,
+          "p_emp": 0.74065,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.03731,
+              "z_perm": 0.987
+            },
+            "heaps": {
+              "delta": 0.04056,
+              "z_perm": 0.916
+            },
+            "zipf": {
+              "delta": -0.00707,
+              "z_perm": -0.154
+            },
+            "top50": {
+              "delta": -0.01667,
+              "z_perm": -0.545
+            },
+            "h2": {
+              "delta": 0.12975,
+              "z_perm": 1.906
+            },
+            "wlen": {
+              "delta": -0.07385,
+              "z_perm": -0.529
+            },
+            "f1": {
+              "delta": -0.0006,
+              "z_perm": -0.092
+            },
+            "prefix": {
+              "delta": -0.04231,
+              "z_perm": -0.782
+            },
+            "mg": {
+              "delta": 0.00059,
+              "z_perm": 0.005
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "biological_B|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 4.0832,
+          "null_mean": 4.2318,
+          "null_sd": 1.598,
+          "z_M": -0.093,
+          "p_emp": 0.48379,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": -0.0242,
+              "z_perm": -0.825
+            },
+            "heaps": {
+              "delta": 0.03948,
+              "z_perm": 0.845
+            },
+            "zipf": {
+              "delta": 0.02022,
+              "z_perm": 0.34
+            },
+            "top50": {
+              "delta": -0.02417,
+              "z_perm": -0.779
+            },
+            "h2": {
+              "delta": 0.02977,
+              "z_perm": 1.094
+            },
+            "wlen": {
+              "delta": -0.10821,
+              "z_perm": -0.681
+            },
+            "f1": {
+              "delta": 0.00297,
+              "z_perm": 0.45
+            },
+            "prefix": {
+              "delta": 0.02129,
+              "z_perm": 0.185
+            },
+            "mg": {
+              "delta": 0.00413,
+              "z_perm": -0.174
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "herbal_A|herbal_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 3.6907,
+          "null_mean": 3.3492,
+          "null_sd": 1.1599,
+          "z_M": 0.2944,
+          "p_emp": 0.32668,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.02958,
+              "z_perm": 1.154
+            },
+            "heaps": {
+              "delta": 0.01177,
+              "z_perm": 0.366
+            },
+            "zipf": {
+              "delta": -0.00935,
+              "z_perm": -0.307
+            },
+            "top50": {
+              "delta": -0.02133,
+              "z_perm": -0.995
+            },
+            "h2": {
+              "delta": 0.0791,
+              "z_perm": 1.523
+            },
+            "wlen": {
+              "delta": 0.03384,
+              "z_perm": 0.368
+            },
+            "f1": {
+              "delta": -0.01144,
+              "z_perm": -1.144
+            },
+            "prefix": {
+              "delta": 0.01152,
+              "z_perm": 0.421
+            },
+            "mg": {
+              "delta": -0.03272,
+              "z_perm": -1.072
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "herbal_A|pharmaceutical_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 4.101,
+          "null_mean": 3.6791,
+          "null_sd": 1.3287,
+          "z_M": 0.3175,
+          "p_emp": 0.29676,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.01401,
+              "z_perm": 0.456
+            },
+            "heaps": {
+              "delta": 0.054,
+              "z_perm": 1.469
+            },
+            "zipf": {
+              "delta": 0.02199,
+              "z_perm": 0.328
+            },
+            "top50": {
+              "delta": -0.03917,
+              "z_perm": -1.587
+            },
+            "h2": {
+              "delta": 0.19171,
+              "z_perm": 2.699
+            },
+            "wlen": {
+              "delta": -0.15248,
+              "z_perm": -1.398
+            },
+            "f1": {
+              "delta": -0.00623,
+              "z_perm": -0.48
+            },
+            "prefix": {
+              "delta": -0.02227,
+              "z_perm": -0.392
+            },
+            "mg": {
+              "delta": 0.02726,
+              "z_perm": 0.545
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "herbal_A|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 6.2323,
+          "null_mean": 3.3135,
+          "null_sd": 1.1621,
+          "z_M": 2.5116,
+          "p_emp": 0.02494,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": -0.01888,
+              "z_perm": -0.741
+            },
+            "heaps": {
+              "delta": 0.03597,
+              "z_perm": 1.0
+            },
+            "zipf": {
+              "delta": 0.06671,
+              "z_perm": 1.52
+            },
+            "top50": {
+              "delta": -0.05033,
+              "z_perm": -2.374
+            },
+            "h2": {
+              "delta": 0.09173,
+              "z_perm": 2.258
+            },
+            "wlen": {
+              "delta": -0.18684,
+              "z_perm": -2.032
+            },
+            "f1": {
+              "delta": -0.00266,
+              "z_perm": 0.04
+            },
+            "prefix": {
+              "delta": 0.04133,
+              "z_perm": 1.011
+            },
+            "mg": {
+              "delta": 0.0308,
+              "z_perm": 0.543
+            }
+          },
+          "p_holm": 0.24938,
+          "sig_holm": false
+        },
+        "herbal_B|pharmaceutical_A": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 3.6903,
+          "null_mean": 4.502,
+          "null_sd": 1.6549,
+          "z_M": -0.4905,
+          "p_emp": 0.6384,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.00286,
+              "z_perm": 0.017
+            },
+            "heaps": {
+              "delta": 0.04896,
+              "z_perm": 1.232
+            },
+            "zipf": {
+              "delta": 0.03164,
+              "z_perm": 0.561
+            },
+            "top50": {
+              "delta": -0.027,
+              "z_perm": -1.066
+            },
+            "h2": {
+              "delta": 0.11262,
+              "z_perm": 1.323
+            },
+            "wlen": {
+              "delta": -0.18631,
+              "z_perm": -1.51
+            },
+            "f1": {
+              "delta": 0.00521,
+              "z_perm": 0.192
+            },
+            "prefix": {
+              "delta": -0.03379,
+              "z_perm": -0.65
+            },
+            "mg": {
+              "delta": 0.05998,
+              "z_perm": 1.097
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "herbal_B|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 4.8366,
+          "null_mean": 3.8289,
+          "null_sd": 1.3727,
+          "z_M": 0.7341,
+          "p_emp": 0.21197,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": -0.01073,
+              "z_perm": -0.521
+            },
+            "heaps": {
+              "delta": 0.04124,
+              "z_perm": 1.081
+            },
+            "zipf": {
+              "delta": 0.03815,
+              "z_perm": 0.828
+            },
+            "top50": {
+              "delta": -0.02133,
+              "z_perm": -0.847
+            },
+            "h2": {
+              "delta": 0.01263,
+              "z_perm": 0.259
+            },
+            "wlen": {
+              "delta": -0.22068,
+              "z_perm": -1.923
+            },
+            "f1": {
+              "delta": 0.00878,
+              "z_perm": 0.941
+            },
+            "prefix": {
+              "delta": 0.02981,
+              "z_perm": 0.489
+            },
+            "mg": {
+              "delta": 0.06353,
+              "z_perm": 1.198
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        },
+        "pharmaceutical_A|stars_B": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 4.579,
+          "null_mean": 4.6521,
+          "null_sd": 1.8746,
+          "z_M": -0.039,
+          "p_emp": 0.44389,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": -0.02925,
+              "z_perm": -0.85
+            },
+            "heaps": {
+              "delta": 0.02305,
+              "z_perm": 0.425
+            },
+            "zipf": {
+              "delta": 0.06717,
+              "z_perm": 1.149
+            },
+            "top50": {
+              "delta": -0.015,
+              "z_perm": -0.408
+            },
+            "h2": {
+              "delta": -0.09998,
+              "z_perm": -1.278
+            },
+            "wlen": {
+              "delta": -0.03437,
+              "z_perm": -0.034
+            },
+            "f1": {
+              "delta": 0.00357,
+              "z_perm": 0.453
+            },
+            "prefix": {
+              "delta": 0.0636,
+              "z_perm": 1.039
+            },
+            "mg": {
+              "delta": 0.00354,
+              "z_perm": -0.142
+            }
+          },
+          "p_holm": 1.0,
+          "sig_holm": false
+        }
+      }
+    },
+    "N5000_b1": {
+      "N": 5000,
+      "b": 1,
+      "R": 400,
+      "n_pairs": 3,
+      "n_degenerate_pair_draws": 0,
+      "cells": {
+        "biological_B": 6820,
+        "herbal_A": 8244,
+        "stars_B": 10890
+      },
+      "pairs": {
+        "biological_B|herbal_A": {
+          "obs_neff": 5000,
+          "null_neff_median": 3296,
+          "T_omnibus": 4.4914,
+          "null_mean": 3.6812,
+          "null_sd": 1.4421,
+          "z_M": 0.5618,
+          "p_emp": 0.25436,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.03529,
+              "z_perm": 0.893
+            },
+            "heaps": {
+              "delta": 0.00234,
+              "z_perm": 0.203
+            },
+            "zipf": {
+              "delta": -0.11106,
+              "z_perm": -1.287
+            },
+            "top50": {
+              "delta": 0.0334,
+              "z_perm": 1.674
+            },
+            "h2": {
+              "delta": -0.06196,
+              "z_perm": -0.576
+            },
+            "wlen": {
+              "delta": 0.07863,
+              "z_perm": 0.981
+            },
+            "f1": {
+              "delta": 0.00563,
+              "z_perm": 0.591
+            },
+            "prefix": {
+              "delta": -0.02003,
+              "z_perm": -0.65
+            },
+            "mg": {
+              "delta": -0.02667,
+              "z_perm": -0.858
+            }
+          },
+          "p_holm": 0.27431,
+          "sig_holm": false
+        },
+        "biological_B|stars_B": {
+          "obs_neff": 5000,
+          "null_neff_median": 2925,
+          "T_omnibus": 6.7605,
+          "null_mean": 4.6358,
+          "null_sd": 2.0848,
+          "z_M": 1.0192,
+          "p_emp": 0.13716,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": -0.04382,
+              "z_perm": -1.092
+            },
+            "heaps": {
+              "delta": -0.01624,
+              "z_perm": -0.379
+            },
+            "zipf": {
+              "delta": 0.16215,
+              "z_perm": 1.325
+            },
+            "top50": {
+              "delta": -0.0342,
+              "z_perm": -1.269
+            },
+            "h2": {
+              "delta": 0.02977,
+              "z_perm": 0.942
+            },
+            "wlen": {
+              "delta": -0.10821,
+              "z_perm": -0.916
+            },
+            "f1": {
+              "delta": 0.00297,
+              "z_perm": 0.253
+            },
+            "prefix": {
+              "delta": 0.02129,
+              "z_perm": 0.424
+            },
+            "mg": {
+              "delta": 0.00413,
+              "z_perm": 0.081
+            }
+          },
+          "p_holm": 0.27431,
+          "sig_holm": false
+        },
+        "herbal_A|stars_B": {
+          "obs_neff": 5000,
+          "null_neff_median": 3988,
+          "T_omnibus": 8.9389,
+          "null_mean": 3.9041,
+          "null_sd": 1.6675,
+          "z_M": 3.0194,
+          "p_emp": 0.01995,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": -0.06325,
+              "z_perm": -1.771
+            },
+            "heaps": {
+              "delta": 0.02265,
+              "z_perm": 0.478
+            },
+            "zipf": {
+              "delta": 0.22416,
+              "z_perm": 2.556
+            },
+            "top50": {
+              "delta": -0.05727,
+              "z_perm": -2.748
+            },
+            "h2": {
+              "delta": 0.09173,
+              "z_perm": 1.829
+            },
+            "wlen": {
+              "delta": -0.18684,
+              "z_perm": -2.095
+            },
+            "f1": {
+              "delta": -0.00266,
+              "z_perm": -0.283
+            },
+            "prefix": {
+              "delta": 0.04133,
+              "z_perm": 1.281
+            },
+            "mg": {
+              "delta": 0.0308,
+              "z_perm": 0.945
+            }
+          },
+          "p_holm": 0.05985,
+          "sig_holm": false
+        }
+      }
+    },
+    "N5000_b2": {
+      "N": 5000,
+      "b": 2,
+      "R": 400,
+      "n_pairs": 3,
+      "n_degenerate_pair_draws": 0,
+      "cells": {
+        "biological_B": 6820,
+        "herbal_A": 8244,
+        "stars_B": 10890
+      },
+      "pairs": {
+        "biological_B|herbal_A": {
+          "obs_neff": 5000,
+          "null_neff_median": 3074,
+          "T_omnibus": 3.5902,
+          "null_mean": 4.1812,
+          "null_sd": 1.696,
+          "z_M": -0.3485,
+          "p_emp": 0.57357,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.03743,
+              "z_perm": 1.214
+            },
+            "heaps": {
+              "delta": -0.00108,
+              "z_perm": -0.031
+            },
+            "zipf": {
+              "delta": -0.08115,
+              "z_perm": -0.888
+            },
+            "top50": {
+              "delta": 0.0285,
+              "z_perm": 1.325
+            },
+            "h2": {
+              "delta": -0.06196,
+              "z_perm": -0.579
+            },
+            "wlen": {
+              "delta": 0.07863,
+              "z_perm": 0.948
+            },
+            "f1": {
+              "delta": 0.00563,
+              "z_perm": 0.517
+            },
+            "prefix": {
+              "delta": -0.02003,
+              "z_perm": -0.594
+            },
+            "mg": {
+              "delta": -0.02667,
+              "z_perm": -0.682
+            }
+          },
+          "p_holm": 0.7581,
+          "sig_holm": false
+        },
+        "biological_B|stars_B": {
+          "obs_neff": 5000,
+          "null_neff_median": 2780,
+          "T_omnibus": 5.2507,
+          "null_mean": 5.0211,
+          "null_sd": 2.286,
+          "z_M": 0.1004,
+          "p_emp": 0.37905,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": -0.01357,
+              "z_perm": -0.363
+            },
+            "heaps": {
+              "delta": -0.01429,
+              "z_perm": -0.445
+            },
+            "zipf": {
+              "delta": 0.12054,
+              "z_perm": 0.786
+            },
+            "top50": {
+              "delta": -0.02583,
+              "z_perm": -0.68
+            },
+            "h2": {
+              "delta": 0.02977,
+              "z_perm": 1.034
+            },
+            "wlen": {
+              "delta": -0.10821,
+              "z_perm": -0.646
+            },
+            "f1": {
+              "delta": 0.00297,
+              "z_perm": 0.417
+            },
+            "prefix": {
+              "delta": 0.02129,
+              "z_perm": 0.289
+            },
+            "mg": {
+              "delta": 0.00413,
+              "z_perm": -0.217
+            }
+          },
+          "p_holm": 0.7581,
+          "sig_holm": false
+        },
+        "herbal_A|stars_B": {
+          "obs_neff": 5000,
+          "null_neff_median": 4871,
+          "T_omnibus": 8.8436,
+          "null_mean": 4.0159,
+          "null_sd": 1.6396,
+          "z_M": 2.9444,
+          "p_emp": 0.01995,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": -0.05525,
+              "z_perm": -1.75
+            },
+            "heaps": {
+              "delta": 0.00835,
+              "z_perm": 0.066
+            },
+            "zipf": {
+              "delta": 0.22026,
+              "z_perm": 2.221
+            },
+            "top50": {
+              "delta": -0.05627,
+              "z_perm": -2.448
+            },
+            "h2": {
+              "delta": 0.09173,
+              "z_perm": 1.999
+            },
+            "wlen": {
+              "delta": -0.18684,
+              "z_perm": -1.999
+            },
+            "f1": {
+              "delta": -0.00266,
+              "z_perm": -0.055
+            },
+            "prefix": {
+              "delta": 0.04133,
+              "z_perm": 1.136
+            },
+            "mg": {
+              "delta": 0.0308,
+              "z_perm": 0.489
+            }
+          },
+          "p_holm": 0.05985,
+          "sig_holm": false
+        }
+      }
+    }
+  },
+  "NC_VHALF": {
+    "herbal_A_b1": {
+      "N": 1000,
+      "b": 1,
+      "R": 400,
+      "n_pairs": 1,
+      "n_degenerate_pair_draws": 0,
+      "cells": {
+        "h1": 4302,
+        "h2": 3942
+      },
+      "pairs": {
+        "h1|h2": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 3.4921,
+          "null_mean": 3.9269,
+          "null_sd": 1.2137,
+          "z_M": -0.3583,
+          "p_emp": 0.601,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": -0.00993,
+              "z_perm": -0.431
+            },
+            "heaps": {
+              "delta": -0.02648,
+              "z_perm": -1.015
+            },
+            "zipf": {
+              "delta": -0.02817,
+              "z_perm": -0.672
+            },
+            "top50": {
+              "delta": 0.02583,
+              "z_perm": 0.624
+            },
+            "h2": {
+              "delta": -0.01708,
+              "z_perm": -0.262
+            },
+            "wlen": {
+              "delta": -0.17288,
+              "z_perm": -2.138
+            },
+            "f1": {
+              "delta": 0.01137,
+              "z_perm": 1.193
+            },
+            "prefix": {
+              "delta": -0.02365,
+              "z_perm": -0.76
+            },
+            "mg": {
+              "delta": 0.00089,
+              "z_perm": 0.069
+            }
+          },
+          "p_holm": 0.601,
+          "sig_holm": false
+        }
+      }
+    },
+    "herbal_A_b2": {
+      "N": 1000,
+      "b": 2,
+      "R": 400,
+      "n_pairs": 1,
+      "n_degenerate_pair_draws": 0,
+      "cells": {
+        "h1": 4302,
+        "h2": 3942
+      },
+      "pairs": {
+        "h1|h2": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 3.6207,
+          "null_mean": 3.9809,
+          "null_sd": 1.0922,
+          "z_M": -0.3298,
+          "p_emp": 0.601,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": -0.0052,
+              "z_perm": -0.315
+            },
+            "heaps": {
+              "delta": 0.017,
+              "z_perm": 0.535
+            },
+            "zipf": {
+              "delta": -0.04559,
+              "z_perm": -1.242
+            },
+            "top50": {
+              "delta": 0.02983,
+              "z_perm": 0.829
+            },
+            "h2": {
+              "delta": -0.01708,
+              "z_perm": -0.497
+            },
+            "wlen": {
+              "delta": -0.17288,
+              "z_perm": -1.816
+            },
+            "f1": {
+              "delta": 0.01137,
+              "z_perm": 1.417
+            },
+            "prefix": {
+              "delta": -0.02365,
+              "z_perm": -0.88
+            },
+            "mg": {
+              "delta": 0.00089,
+              "z_perm": -0.121
+            }
+          },
+          "p_holm": 0.601,
+          "sig_holm": false
+        }
+      }
+    },
+    "biological_B_b1": {
+      "N": 1000,
+      "b": 1,
+      "R": 400,
+      "n_pairs": 1,
+      "n_degenerate_pair_draws": 0,
+      "cells": {
+        "h1": 4221,
+        "h2": 2599
+      },
+      "pairs": {
+        "h1|h2": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 7.422,
+          "null_mean": 8.8025,
+          "null_sd": 2.7781,
+          "z_M": -0.4969,
+          "p_emp": 0.69327,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.031,
+              "z_perm": 1.287
+            },
+            "heaps": {
+              "delta": -0.00702,
+              "z_perm": -0.31
+            },
+            "zipf": {
+              "delta": -0.0828,
+              "z_perm": -1.244
+            },
+            "top50": {
+              "delta": 0.02167,
+              "z_perm": 0.672
+            },
+            "h2": {
+              "delta": -0.07658,
+              "z_perm": -1.429
+            },
+            "wlen": {
+              "delta": 0.12393,
+              "z_perm": 0.978
+            },
+            "f1": {
+              "delta": -0.02266,
+              "z_perm": -1.045
+            },
+            "prefix": {
+              "delta": 0.04154,
+              "z_perm": 0.775
+            },
+            "mg": {
+              "delta": -0.013,
+              "z_perm": -0.442
+            }
+          },
+          "p_holm": 0.69327,
+          "sig_holm": false
+        }
+      }
+    },
+    "biological_B_b2": {
+      "N": 1000,
+      "b": 2,
+      "R": 400,
+      "n_pairs": 1,
+      "n_degenerate_pair_draws": 0,
+      "cells": {
+        "h1": 4221,
+        "h2": 2599
+      },
+      "pairs": {
+        "h1|h2": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 8.0381,
+          "null_mean": 10.7469,
+          "null_sd": 2.7031,
+          "z_M": -1.0021,
+          "p_emp": 0.79052,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.02808,
+              "z_perm": 0.734
+            },
+            "heaps": {
+              "delta": -0.00496,
+              "z_perm": -0.17
+            },
+            "zipf": {
+              "delta": -0.1151,
+              "z_perm": -0.823
+            },
+            "top50": {
+              "delta": 0.03,
+              "z_perm": -0.104
+            },
+            "h2": {
+              "delta": -0.07658,
+              "z_perm": -0.57
+            },
+            "wlen": {
+              "delta": 0.12393,
+              "z_perm": 0.854
+            },
+            "f1": {
+              "delta": -0.02266,
+              "z_perm": -0.926
+            },
+            "prefix": {
+              "delta": 0.04154,
+              "z_perm": 0.913
+            },
+            "mg": {
+              "delta": -0.013,
+              "z_perm": -0.706
+            }
+          },
+          "p_holm": 0.79052,
+          "sig_holm": false
+        }
+      }
+    },
+    "stars_B_b1": {
+      "N": 1000,
+      "b": 1,
+      "R": 400,
+      "n_pairs": 1,
+      "n_degenerate_pair_draws": 0,
+      "cells": {
+        "h1": 6855,
+        "h2": 4035
+      },
+      "pairs": {
+        "h1|h2": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 10.1102,
+          "null_mean": 6.6974,
+          "null_sd": 1.75,
+          "z_M": 1.9502,
+          "p_emp": 0.05486,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.01275,
+              "z_perm": 0.619
+            },
+            "heaps": {
+              "delta": 0.05444,
+              "z_perm": 1.601
+            },
+            "zipf": {
+              "delta": 0.1345,
+              "z_perm": 1.804
+            },
+            "top50": {
+              "delta": -0.0895,
+              "z_perm": -1.488
+            },
+            "h2": {
+              "delta": 0.20691,
+              "z_perm": 2.105
+            },
+            "wlen": {
+              "delta": -0.06175,
+              "z_perm": -0.462
+            },
+            "f1": {
+              "delta": -0.04201,
+              "z_perm": -1.649
+            },
+            "prefix": {
+              "delta": -0.13621,
+              "z_perm": -1.764
+            },
+            "mg": {
+              "delta": -0.04151,
+              "z_perm": -1.537
+            }
+          },
+          "p_holm": 0.05486,
+          "sig_holm": false
+        }
+      }
+    },
+    "stars_B_b2": {
+      "N": 1000,
+      "b": 2,
+      "R": 400,
+      "n_pairs": 1,
+      "n_degenerate_pair_draws": 0,
+      "cells": {
+        "h1": 6855,
+        "h2": 4035
+      },
+      "pairs": {
+        "h1|h2": {
+          "obs_neff": 1000,
+          "null_neff_median": 1000,
+          "T_omnibus": 12.6072,
+          "null_mean": 8.281,
+          "null_sd": 2.1638,
+          "z_M": 1.9993,
+          "p_emp": 0.01995,
+          "n_null": 400,
+          "univariate": {
+            "hapax": {
+              "delta": 0.03744,
+              "z_perm": 1.316
+            },
+            "heaps": {
+              "delta": 0.04166,
+              "z_perm": 0.837
+            },
+            "zipf": {
+              "delta": 0.08704,
+              "z_perm": 0.684
+            },
+            "top50": {
+              "delta": -0.0475,
+              "z_perm": -0.276
+            },
+            "h2": {
+              "delta": 0.20691,
+              "z_perm": 1.264
+            },
+            "wlen": {
+              "delta": -0.06175,
+              "z_perm": -0.583
+            },
+            "f1": {
+              "delta": -0.04201,
+              "z_perm": -0.951
+            },
+            "prefix": {
+              "delta": -0.13621,
+              "z_perm": -1.125
+            },
+            "mg": {
+              "delta": -0.04151,
+              "z_perm": -1.194
+            }
+          },
+          "p_holm": 0.01995,
+          "sig_holm": true
+        }
+      }
+    }
+  },
+  "elapsed_sec": 621.15
+}

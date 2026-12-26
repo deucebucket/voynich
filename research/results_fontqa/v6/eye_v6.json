@@ -1,0 +1,26 @@
+{
+ "_note": "v6 eye picks (extend results_fontqa/v5/eye_v5.json; entries here win). 'auto' = no eye override (the automatic / composite rule decides).",
+ "_reasons": {
+  "h": "h re-located (fq21): the v5 override (pool of mislocated boxes) no longer applies; the automatic choice on the re-located instances decides",
+  "p_flatbar": "the composite '+miss' adds a knot at the foot of the loop; the v4 restroke is clean (v5 pick kept)",
+  "lig_ckh": "v6: the v5 eye pick (v4 restroke) gives way to the composite rule (gallows k on the family's bench)",
+  "lig_cph": "v6: the v5 eye pick gives way to the composite rule",
+  "f": "v6: the consensus at support 0.5 (fq21 retry) passes on the held-out half; the v5 pick (v4: added strokes did not help) no longer applies"
+ },
+ "pick": {
+  "*": {
+   "h": "auto"
+  },
+  "VoynichWorkshop": {
+   "lig_ckh": "auto",
+   "f": "auto"
+  },
+  "VoynichWorkshop-Hand1": {
+   "lig_cph": "auto"
+  },
+  "VoynichWorkshop-Hand2": {
+   "lig_ckh": "auto"
+  }
+ },
+ "reject": {}
+}

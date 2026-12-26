@@ -1,0 +1,31 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "respace-scramble-marker-combos"
+title: "A combination of respacing, within-word reordering and markers (54 combinations of A x B x C, plus 90 transforms in all)"
+family: "cipher"
+owner_words: null
+owner_sources: null
+issues: [65]
+predictions:
+  - "Some transform or combination lies inside the 95% bands of at least one language on the core statistic set"
+simulator: null
+positive_controls:
+  - "All 90 transforms and combinations are visible (with the caveat of tight bands from rotated-text seeds)"
+nulls:
+  - "10 seeds for the 49 screened combinations; the 5 nearest rerun at 30 seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts12/spacing/criteria.py, consistency criterion (every statistic inside the 95% band for at least one language)."
+  G2:
+    status: "detectable"
+    evidence: "scripts12/REPORT12_SPACING.md: all 90 transforms visible; 'visible' means moves a statistic reproducibly, not easy to see."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #65."
+  G4:
+    status: "rejected"
+    evidence: "scripts12/REPORT12_SPACING.md joint fit: Voynich is consistent with none of the 90 transforms and combinations; nearest alphabetically sorted Bede at 2.60 spreads, untransformed languages 5.66 to 6.50 away."
+  G5:
+    status: "untested"
+    evidence: "49 of 54 combinations screened at 10 seeds only; Latin and Italian controls only."
+verdict: "None of the 90 tested transforms or combinations over Latin or Italian reproduces Voynich on the core statistics; nearest miss is alphabetically sorted Bede. Other plaintext languages and rule-governed orderings were not tried."

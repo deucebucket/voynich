@@ -1,0 +1,31 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "rosettes-foldout-map-reading"
+title: "The rosettes foldout (f85v-f86r) is a map, the heavens, or paradise (castle, labels, routes)"
+family: "other"
+owner_words: null
+owner_sources: "issue #121 (the project owner); review #298"
+issues: [121]
+predictions:
+  - "Connector graph and label vocabulary fit a map, a celestial or a paradise layout"
+simulator: null
+positive_controls:
+  - "Planted label-sharing control (96.5%)."
+nulls:
+  - "Ring permutations (null B p 0.0001 for orthogonal-neighbour connectors); page-level rank is the corrected unit."
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts65/ preregistration (PR #272)."
+  G2:
+    status: "detectable"
+    evidence: "Round 65: planted label-sharing control 96.5%; hub / Jerusalem-centred layout untestable under random layouts (positive control 0)."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "untested"
+    evidence: "No reading preferred. Review #298 grade: verdict overstated (item 4): the ring-text o-initial 'Holm 0.0014' (0.62 vs 0.36) permutes nine rings of one page as independent; with pages as units the rosette page ranks p 0.148 (three of 26 other pages match or exceed it, including f85r2 on the same foldout). Drop the Holm figure and the 'different hand' explanation (62 of 72 other rings are hand 4). Rebuild on corpus 10b (round 65 read data/eva_words.jsonl)."
+  G5:
+    status: "untested"
+    evidence: "No test run."
+verdict: "No reading preferred. Connectors join orthogonal neighbours (10 of 12, 0 of 8 diagonals); the nine-spheres spiral and grid pass Holm but only restate that. Ring-text o-initial excess: page-level p 0.148, not 0.0014."

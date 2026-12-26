@@ -1,0 +1,572 @@
+{
+ "pages": {
+  "f75r": {
+   "nodes": {
+    "pool": 2,
+    "source": 2,
+    "vessel": 1
+   },
+   "edges": 4,
+   "rules": {
+    "source": 3,
+    "gravity": 1
+   },
+   "figures": 14,
+   "figures_in_water": 12,
+   "figure_hop_values": [
+    0,
+    1,
+    2
+   ],
+   "roots": [
+    "N3",
+    "N4"
+   ],
+   "isolated": [
+    "N5"
+   ],
+   "errors": []
+  },
+  "f75v": {
+   "nodes": {
+    "source": 1,
+    "outlet": 11,
+    "pool": 2,
+    "offpage": 1
+   },
+   "edges": 23,
+   "rules": {
+    "source": 11,
+    "gravity": 12
+   },
+   "figures": 29,
+   "figures_in_water": 29,
+   "figure_hop_values": [
+    2,
+    3
+   ],
+   "roots": [
+    "N1"
+   ],
+   "isolated": [],
+   "errors": []
+  },
+  "f76v": {
+   "nodes": {
+    "source": 1,
+    "outlet": 4,
+    "vessel": 3,
+    "offpage": 1
+   },
+   "edges": 4,
+   "rules": {
+    "cue": 1,
+    "gravity": 3
+   },
+   "figures": 5,
+   "figures_in_water": 4,
+   "figure_hop_values": [
+    0,
+    1
+   ],
+   "roots": [
+    "N1",
+    "N4",
+    "N9"
+   ],
+   "isolated": [
+    "N3",
+    "N7"
+   ],
+   "errors": []
+  },
+  "f77r": {
+   "nodes": {
+    "outlet": 11,
+    "vessel": 5
+   },
+   "edges": 15,
+   "rules": {
+    "none": 4,
+    "gravity": 4,
+    "cue": 7
+   },
+   "figures": 4,
+   "figures_in_water": 4,
+   "figure_hop_values": [
+    1,
+    2,
+    3
+   ],
+   "roots": [
+    "N1",
+    "N2",
+    "N3",
+    "N4",
+    "N5"
+   ],
+   "isolated": [],
+   "errors": []
+  },
+  "f77v": {
+   "nodes": {
+    "vessel": 7,
+    "outlet": 15
+   },
+   "edges": 16,
+   "rules": {
+    "none": 3,
+    "gravity": 8,
+    "cue": 5
+   },
+   "figures": 7,
+   "figures_in_water": 6,
+   "figure_hop_values": [
+    0,
+    1,
+    3
+   ],
+   "roots": [
+    "N1",
+    "N15",
+    "N17",
+    "N22",
+    "N3",
+    "N4",
+    "N5",
+    "N7",
+    "N9"
+   ],
+   "isolated": [],
+   "errors": []
+  },
+  "f78r": {
+   "nodes": {
+    "source": 3,
+    "junction": 6,
+    "outlet": 1,
+    "pool": 2
+   },
+   "edges": 10,
+   "rules": {
+    "source": 2,
+    "none": 3,
+    "gravity": 3,
+    "cue": 2
+   },
+   "figures": 15,
+   "figures_in_water": 15,
+   "figure_hop_values": [
+    4,
+    5
+   ],
+   "roots": [
+    "N1",
+    "N3",
+    "N4",
+    "N6"
+   ],
+   "isolated": [],
+   "errors": []
+  },
+  "f78v": {
+   "nodes": {
+    "outlet": 1,
+    "pool": 1
+   },
+   "edges": 1,
+   "rules": {
+    "gravity": 1
+   },
+   "figures": 9,
+   "figures_in_water": 9,
+   "figure_hop_values": [
+    1
+   ],
+   "roots": [
+    "N1"
+   ],
+   "isolated": [],
+   "errors": []
+  },
+  "f79r": {
+   "nodes": {
+    "source": 2,
+    "junction": 3,
+    "pool": 3,
+    "vessel": 2,
+    "outlet": 1
+   },
+   "edges": 8,
+   "rules": {
+    "source": 2,
+    "gravity": 4,
+    "cue": 2
+   },
+   "figures": 7,
+   "figures_in_water": 6,
+   "figure_hop_values": [
+    0,
+    3,
+    4,
+    6
+   ],
+   "roots": [
+    "N1",
+    "N3"
+   ],
+   "isolated": [
+    "N7",
+    "N8"
+   ],
+   "errors": []
+  },
+  "f79v": {
+   "nodes": {
+    "source": 1,
+    "junction": 5,
+    "vessel": 3,
+    "pool": 3,
+    "outlet": 1
+   },
+   "edges": 10,
+   "rules": {
+    "source": 1,
+    "gravity": 6,
+    "cue": 3
+   },
+   "figures": 4,
+   "figures_in_water": 4,
+   "figure_hop_values": [
+    0,
+    2,
+    5
+   ],
+   "roots": [
+    "N1",
+    "N3",
+    "N8"
+   ],
+   "isolated": [
+    "N7"
+   ],
+   "errors": []
+  },
+  "f80r": {
+   "nodes": {
+    "outlet": 4,
+    "pool": 1,
+    "vessel": 4
+   },
+   "edges": 5,
+   "rules": {
+    "gravity": 4,
+    "cue": 1
+   },
+   "figures": 16,
+   "figures_in_water": 7,
+   "figure_hop_values": [
+    0,
+    2,
+    3
+   ],
+   "roots": [
+    "N1",
+    "N7"
+   ],
+   "isolated": [
+    "N4",
+    "N9"
+   ],
+   "errors": []
+  },
+  "f80v": {
+   "nodes": {
+    "source": 3,
+    "vessel": 3,
+    "outlet": 4,
+    "pool": 2
+   },
+   "edges": 7,
+   "rules": {
+    "none": 1,
+    "gravity": 4,
+    "cue": 2
+   },
+   "figures": 12,
+   "figures_in_water": 10,
+   "figure_hop_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "roots": [
+    "N11",
+    "N4",
+    "N5"
+   ],
+   "isolated": [
+    "N3"
+   ],
+   "errors": []
+  },
+  "f81r": {
+   "nodes": {
+    "pool": 2
+   },
+   "edges": 1,
+   "rules": {
+    "gravity": 1
+   },
+   "figures": 13,
+   "figures_in_water": 13,
+   "figure_hop_values": [
+    0,
+    1
+   ],
+   "roots": [
+    "N1"
+   ],
+   "isolated": [],
+   "errors": []
+  },
+  "f81v": {
+   "nodes": {
+    "pool": 1,
+    "outlet": 3
+   },
+   "edges": 3,
+   "rules": {
+    "gravity": 2,
+    "none": 1
+   },
+   "figures": 16,
+   "figures_in_water": 16,
+   "figure_hop_values": [
+    1
+   ],
+   "roots": [
+    "N2",
+    "N3"
+   ],
+   "isolated": [],
+   "errors": []
+  },
+  "f82r": {
+   "nodes": {
+    "vessel": 6,
+    "source": 1,
+    "outlet": 5,
+    "offpage": 2,
+    "junction": 4,
+    "pool": 1
+   },
+   "edges": 12,
+   "rules": {
+    "source": 2,
+    "none": 5,
+    "gravity": 3,
+    "cue": 2
+   },
+   "figures": 15,
+   "figures_in_water": 15,
+   "figure_hop_values": [
+    0,
+    1
+   ],
+   "roots": [
+    "N10",
+    "N11",
+    "N12",
+    "N19",
+    "N2",
+    "N5",
+    "N6",
+    "N9"
+   ],
+   "isolated": [
+    "N1",
+    "N14",
+    "N15",
+    "N8"
+   ],
+   "errors": []
+  },
+  "f82v": {
+   "nodes": {
+    "vessel": 6,
+    "outlet": 15,
+    "pool": 2,
+    "source": 1,
+    "junction": 4
+   },
+   "edges": 21,
+   "rules": {
+    "gravity": 16,
+    "source": 2,
+    "none": 3
+   },
+   "figures": 8,
+   "figures_in_water": 8,
+   "figure_hop_values": [
+    0,
+    1
+   ],
+   "roots": [
+    "N11",
+    "N14",
+    "N15",
+    "N17",
+    "N22",
+    "N23",
+    "N24",
+    "N25",
+    "N26",
+    "N27",
+    "N28",
+    "N3",
+    "N6",
+    "N7",
+    "N9"
+   ],
+   "isolated": [
+    "N20",
+    "N21"
+   ],
+   "errors": []
+  },
+  "f83r": {
+   "nodes": {
+    "pool": 1,
+    "outlet": 12,
+    "vessel": 2,
+    "junction": 1
+   },
+   "edges": 14,
+   "rules": {
+    "cue": 8,
+    "none": 1,
+    "gravity": 5
+   },
+   "figures": 5,
+   "figures_in_water": 5,
+   "figure_hop_values": [
+    0
+   ],
+   "roots": [
+    "N1",
+    "N6",
+    "N7"
+   ],
+   "isolated": [],
+   "errors": []
+  },
+  "f83v": {
+   "nodes": {
+    "vessel": 4,
+    "outlet": 11,
+    "junction": 3,
+    "pool": 2
+   },
+   "edges": 15,
+   "rules": {
+    "cue": 11,
+    "none": 1,
+    "gravity": 3
+   },
+   "figures": 4,
+   "figures_in_water": 4,
+   "figure_hop_values": [
+    0,
+    1
+   ],
+   "roots": [
+    "N13",
+    "N17",
+    "N3",
+    "N6",
+    "N8",
+    "N9"
+   ],
+   "isolated": [
+    "N1"
+   ],
+   "errors": []
+  },
+  "f84r": {
+   "nodes": {
+    "source": 1,
+    "pool": 3,
+    "offpage": 1
+   },
+   "edges": 10,
+   "rules": {
+    "cue": 7,
+    "gravity": 3
+   },
+   "figures": 33,
+   "figures_in_water": 33,
+   "figure_hop_values": [
+    1,
+    2,
+    3
+   ],
+   "roots": [
+    "N1"
+   ],
+   "isolated": [],
+   "errors": []
+  },
+  "f84v": {
+   "nodes": {
+    "source": 1,
+    "pool": 2,
+    "outlet": 1
+   },
+   "edges": 3,
+   "rules": {
+    "cue": 1,
+    "gravity": 2
+   },
+   "figures": 16,
+   "figures_in_water": 16,
+   "figure_hop_values": [
+    1,
+    2
+   ],
+   "roots": [
+    "N1"
+   ],
+   "isolated": [],
+   "errors": []
+  }
+ },
+ "pages_with_edges": [
+  "f75r",
+  "f75v",
+  "f76v",
+  "f77r",
+  "f77v",
+  "f78r",
+  "f78v",
+  "f79r",
+  "f79v",
+  "f80r",
+  "f80v",
+  "f81r",
+  "f81v",
+  "f82r",
+  "f82v",
+  "f83r",
+  "f83v",
+  "f84r",
+  "f84v"
+ ],
+ "blind_pages_seed6601": [
+  "f77r",
+  "f79v",
+  "f80v",
+  "f82v"
+ ]
+}

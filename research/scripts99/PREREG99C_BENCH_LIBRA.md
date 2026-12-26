@@ -1,0 +1,11 @@
+> **Redacted copy.** In this public copy, quotations of the project owner are replaced by "[project hypothesis, see Research Questions in the ledger]", his name and local paths or private links are removed. Everything else is identical to the source; see `kit_tools/alignment.tsv`.
+
+# Round 99 addendum C (exploratory, dated 2026-11-22): bench gallows vs handwritten libra signs
+
+Written and merged before any bench-gallows-to-libra distance is computed. Exploratory (picked by eye), outside every round-99 Holm family. Shapes only; no meaning is assigned.
+
+**A Symbol Lab equation of the project owner (equation C, ckh against a flipped libra sign)** (as relayed): `voynich-glyphs:lig_ckh` + `apothecary_handwritten:w683_36r_libra_a` (Wellcome MS.683 f. 36r, mid-15th c., "lb" with a bar through the stems) flipped vertically: flipped, the libra's bowl sits top-right on the stems and the crossing bar lies at the bottom with a hooked end, like ckh (two legs + loop) standing on its c-c bench.
+
+**Test.** Queries: the v2 masters cth, ckh, cph, cfh. Targets: the four libra forms of `data61/apothecary_hand` (w683_36r_libra_a, _b, _d; cap423_libbre_xvf, Cappelli). Freedom: the 144 mirror x 5-degree transforms on the query (a vertical flip = mirror + 180 is included). Statistic: d = min over the 4 forms of D (round-45 combined). Chance: 5,000 draws of 4 null-script letters, each from the stratum (skeleton-length quintile x hole x junction) of the corresponding libra form, same freedom; p = (1 + #{d_null <= d}) / 5001. Also: fraction of all 1,140 null letters closer than the best libra; rank of the best libra among the 16 handwritten weight signs; D for w683 libra_a with the query flipped vertically (the project owner's exact transform). Clean primary, fast-hand secondary; raw p, 4 queries, no correction claimed. Positive-control coverage: the PREREG99B warped-sign control (whole weight signs, warped, rotated, must be separated from words) and PREREG99 PC3 show whether the machinery recovers a turned sign.
+
+**Context to cite in the report.** Round 38 found ckh enriched in the pharmaceutical section, but as a swap with cth (the total bench-gallows count unchanged) and without recipe-slot behaviour.

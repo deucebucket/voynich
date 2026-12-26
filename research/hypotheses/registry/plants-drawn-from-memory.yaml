@@ -1,0 +1,25 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "plants-drawn-from-memory"
+title: "Plants were drawn from memory (e.g. by someone far from home, not a botanist), not from specimens or model books"
+family: "illustration-origin"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "conversation with the project owner"
+issues: [116, 88]
+predictions:
+  - "Memory drawings keep the salient gestalt (e.g. pineapple: crown + scaly fruit + long spiny sword-leaf rosette) but invent fine structure: regularised part counts, symmetric or stamped repeats, missing small or reproductive parts, conflations of similar plants."
+  - "The same plant drawn twice from memory differs more than two copies of a specimen or exemplar: compare herbal pages with the small plant parts of the pharmaceutical section."
+  - "Competing explanation, copy-of-copy drift in the herbal tradition (Pseudo-Apuleius lineage): drawings should resemble known herbal archetypes and degrade in known ways."
+simulator: null
+positive_controls:
+  - "Needed: a scored set of known memory drawings vs drawings from life, using the parts-kit rubric (#88)"
+nulls:
+  - "Period herbals drawn from exemplars"
+gates:
+  G1: {status: "stated", evidence: "Predictions above."}
+  G2: {status: "untested", evidence: "No memory-drawing control set yet."}
+  G3: {status: "untested", evidence: "Not run."}
+  G4: {status: "untested", evidence: "Not run."}
+  G5: {status: "untested", evidence: "Not run."}
+verdict: "Untested. Note: f34v's crowned scaly heads sit on a branching plant with round cupped leaves; a remembered pineapple would most likely keep the salient long spiny rosette leaves, so f34v fits a composite head (thistle/cardoon) better."

@@ -1,0 +1,41 @@
+{
+ "notes": "Eye check of results35/work/lab_pairs.png (30 closest traced pairs). 'duplicate' = the two Lab glyphs are drawn the same, so the Lab cannot tell them apart; 'variant' = deliberate round-28 gallows variant of the same letter (expected to be close); 'different' = close by the metric but visibly different.",
+ "duplicates": [
+  {"a": "lig_cth", "b": "lig_ckh", "verdict": "duplicate", "why": "both are median prototypes; the median blurred the inner loop so the cth and ckh glyphs are the same two-stem bench gallows"},
+  {"a": "@196", "b": "t", "verdict": "duplicate", "why": "the Lab @196 is a free-standing two-stem gallows like t / t_hook, not a bench; ZL writes @196 only inside a bench {c@196;h}. Its round-30 source box (0069-f35r.jpg y 740-815) is the t of 'taiin' on f35r.3 (checked by eye: line 3 'dchaiin.cthey.qotchey.taiin.cthory', two lines below the {c@196;h} of f35r.1 at y about 600-650), so the Lab @196 is an ordinary t traced from the wrong line"},
+  {"a": "@150", "b": "lig_ch", "verdict": "near-duplicate", "why": "@150 is a ch bench with a small extra tick at the right end; RF1b reads the two @150 spots as cl and ch"},
+  {"a": "@148", "b": "lig_cph", "verdict": "near-duplicate", "why": "@148 is a bench gallows with a two-loop top like cph, broken by the crop; RF1b reads one @148 spot as cph"}
+ ],
+ "pairs": {
+  "lig_cth|lig_ckh": "duplicate",
+  "t|@196": "duplicate (Lab @196 mis-traced; a t)",
+  "@196|t_hook": "duplicate (Lab @196 mis-traced; a t)",
+  "lig_ch|@150": "near-duplicate",
+  "lig_cph|@148": "near-duplicate",
+  "p|p_mixed": "variant",
+  "p_flatbar|p_hook": "variant",
+  "t|t_hook": "variant",
+  "p_hook|f_hook": "variant (p and f differ in loop count, close at this size)",
+  "f_flatbar|f_hook": "variant",
+  "f|f_hook": "variant",
+  "p_flatbar|f_flatbar": "different (p two loops, f one)",
+  "p_flatbar|f_hook": "different",
+  "p_hook|f_flatbar": "different",
+  "p|t": "different (one stem vs two)",
+  "p|@245": "different",
+  "p|f_flatbar": "different",
+  "lig_cph|p_hook": "different (bench vs free gallows)",
+  "@164|@245": "different",
+  "@164|@243": "different (closed loop vs open 2-shape)",
+  "@134|@176": "different (both bench pieces with a stem; @134 two stems, @176 one stem with a top loop)",
+  "@245|p_mixed": "different",
+  "t|@245": "different",
+  "k|t_flatbar": "different",
+  "t|p_mixed": "different",
+  "lig_cph|lig_cfh": "different (cfh one loop)",
+  "t_hook|p_mixed": "different",
+  "c|o": "different",
+  "p|p_hook": "variant",
+  "@164|f57v_l_over_d": "different"
+ }
+}

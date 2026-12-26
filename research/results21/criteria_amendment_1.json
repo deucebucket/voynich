@@ -1,0 +1,19 @@
+{
+ "amendment": 1,
+ "round": 21,
+ "written_before_any_voynich_number_in_this_round": true,
+ "state_when_written": "criteria.json written; no counter built, no page text feature, no correlation and no reordered-text score computed yet",
+ "reason": "addition relayed by the coordinator during the run",
+ "owner_words_verbatim": "[project hypothesis, see Research Questions in the ledger]",
+ "context": "Owner earlier counted the f3v stem/root as 'broken into the knots' (7 of his 15 parts). The idea is a khipu-like knotted record.",
+ "knot_counter": {
+  "what": "constrictions, bands or swellings along stems and roots, and the separate segments of a jointed stem or root",
+  "how": "segment the painted brown/red stem-and-root colour (HSV); count (a) the painted segments = connected brown components above an area threshold after a small opening, and (b) pale bands = gaps between neighbouring brown segments that lie along the same root (segments whose dilations touch). knot_count = number of segments in the largest chain of such neighbouring segments, 0 if the page has no painted brown root. A width-profile version (local minima of the distance transform along the skeleton of the brown mask) is computed as a second estimate (knot_width_count).",
+  "calibration": "f3v: Owner's 7 root segments",
+  "validation": "the same held-out pages as the leaf counter; I count knots/bands/segments by eye before seeing the counter output; reliable_if: Spearman >= 0.80 AND at least half the pages within +-1 AND median absolute relative error <= 0.25 (pages with hand count 0 use absolute error <= 1)",
+  "if_not_reliable": "knot counts are reported as BLIND and the herbal pages are listed for manual tagging; statistics on them are computed but not interpreted"
+ },
+ "testA_change": "knot_count is added as a fourth predictor, and total_count becomes green + flowers + knots (Owner's f3v definition: 2 + 6 + 7 = 15); the previous green+flower sum is kept as leafflower_count. Comparisons: 5 predictors x 8 features = 40 Spearman, 5 x 6 exact and 5 x 6 +-1 match rates; the family-wise max-statistic and Bonferroni use these enlarged families.",
+ "testB_change": "knot_count is added as a third plant key (with green_count and total_count); the plant-key family max-statistic covers all three keys; the Bonferroni z threshold of the wins rule stays 3.5 for up to 110 orders (one-sided 0.05/110 -> z 3.32).",
+ "positive_controls": "unchanged in form; the Test A planted-link control is also run with the knot-count distribution and its measured error"
+}

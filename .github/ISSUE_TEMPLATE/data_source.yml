@@ -1,0 +1,16 @@
+name: Data source
+description: Suggest a new data source, report a broken fetch, or a licence problem
+title: "[Data] "
+labels: ["data"]
+body:
+  - type: textarea
+    id: source
+    attributes: {label: Source, description: "What it is, URL, edition/version."}
+    validations: {required: true}
+  - type: input
+    id: licence
+    attributes: {label: Licence, description: "Licence name and the URL where it is stated."}
+    validations: {required: true}
+  - type: textarea
+    id: use
+    attributes: {label: Use, description: "Which test or control it would serve, or what is broken."}

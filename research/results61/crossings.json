@@ -1,0 +1,5236 @@
+{
+ "note": "PREREG61 section 2; synthetic geometry known exactly (an optimistic setting: real crossings also need the crossing found)",
+ "measured": {
+  "n": 120,
+  "stroke_width_px": 5.477200031280518,
+  "ink_darkness_median": 0.38823530077934265,
+  "ink_darkness_sd": 0.0722297573661734,
+  "background_sd": 0.031045527197420597
+ },
+ "synthetic": {
+  "opaque_1x": {
+   "n": 400,
+   "call_rate": 0.4575,
+   "accuracy_among_calls": 0.8907103825136612,
+   "n_calls": 183
+  },
+  "transmissive_1x": {
+   "n": 400,
+   "call_rate": 0.545,
+   "accuracy_among_calls": 0.5275229357798165,
+   "n_calls": 218
+  },
+  "opaque_4x": {
+   "n": 400,
+   "call_rate": 0.5775,
+   "accuracy_among_calls": 0.9090909090909091,
+   "n_calls": 231
+  },
+  "transmissive_4x": {
+   "n": 400,
+   "call_rate": 0.645,
+   "accuracy_among_calls": 0.49612403100775193,
+   "n_calls": 258
+  }
+ },
+ "synthetic_pass_page_resolution": true,
+ "f116v_real_check": "not done (looked at by eye on the three note lines): the f116v Latin notes have fewer than 8 t crossbars that cross a stem (the crossbars sit on top of the stem); the '+' signs and x's that do cross have no known stroke order, so they cannot validate the method",
+ "result": "validated at page resolution on synthetic crossings; see Voynich application",
+ "voynich": {
+  "all": {
+   "n_crossings": 636,
+   "stem_on_top": 67,
+   "crossing_stroke_on_top": 53,
+   "undecided": 516,
+   "share_stem_on_top_among_calls": 0.5583333333333333,
+   "wilson95": [
+    0.469,
+    0.644
+   ],
+   "n_crops": 252
+  },
+  "f": {
+   "n_crossings": 118,
+   "stem_on_top": 10,
+   "crossing_stroke_on_top": 6,
+   "undecided": 102,
+   "share_stem_on_top_among_calls": 0.625,
+   "wilson95": [
+    0.386,
+    0.815
+   ],
+   "n_crops": 57
+  },
+  "p": {
+   "n_crossings": 518,
+   "stem_on_top": 57,
+   "crossing_stroke_on_top": 47,
+   "undecided": 414,
+   "share_stem_on_top_among_calls": 0.5480769230769231,
+   "wilson95": [
+    0.452,
+    0.64
+   ],
+   "n_crops": 195
+  },
+  "flat": {
+   "n_crossings": 49,
+   "stem_on_top": 6,
+   "crossing_stroke_on_top": 1,
+   "undecided": 42,
+   "share_stem_on_top_among_calls": 0.8571428571428571,
+   "wilson95": [
+    0.487,
+    0.974
+   ],
+   "n_crops": 24
+  },
+  "hook": {
+   "n_crossings": 20,
+   "stem_on_top": 3,
+   "crossing_stroke_on_top": 1,
+   "undecided": 16,
+   "share_stem_on_top_among_calls": 0.75,
+   "wilson95": [
+    0.301,
+    0.954
+   ],
+   "n_crops": 9
+  },
+  "hand1": {
+   "n_crossings": 281,
+   "stem_on_top": 45,
+   "crossing_stroke_on_top": 28,
+   "undecided": 208,
+   "share_stem_on_top_among_calls": 0.6164383561643836,
+   "wilson95": [
+    0.502,
+    0.719
+   ],
+   "n_crops": 103
+  },
+  "hand2": {
+   "n_crossings": 272,
+   "stem_on_top": 16,
+   "crossing_stroke_on_top": 20,
+   "undecided": 236,
+   "share_stem_on_top_among_calls": 0.4444444444444444,
+   "wilson95": [
+    0.295,
+    0.604
+   ],
+   "n_crops": 113
+  },
+  "hand3": {
+   "n_crossings": 68,
+   "stem_on_top": 6,
+   "crossing_stroke_on_top": 5,
+   "undecided": 57,
+   "share_stem_on_top_among_calls": 0.5454545454545454,
+   "wilson95": [
+    0.28,
+    0.787
+   ],
+   "n_crops": 29
+  },
+  "hand5": {
+   "n_crossings": 15,
+   "stem_on_top": 0,
+   "crossing_stroke_on_top": 0,
+   "undecided": 15,
+   "share_stem_on_top_among_calls": null,
+   "wilson95": null,
+   "n_crops": 7
+  }
+ },
+ "voynich_rows": [
+  {
+   "id": 3,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.181,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 3,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.509,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 5,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.019,
+   "call": "undecided"
+  },
+  {
+   "id": 5,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.148,
+   "call": "undecided"
+  },
+  {
+   "id": 5,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.37,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 5,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.509,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 49,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.09,
+   "call": "undecided"
+  },
+  {
+   "id": 49,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.202,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 49,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.348,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 49,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.517,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 80,
+   "unit": "f",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.035,
+   "call": "undecided"
+  },
+  {
+   "id": 80,
+   "unit": "f",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.36,
+   "call": "undecided"
+  },
+  {
+   "id": 137,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.222,
+   "call": "undecided"
+  },
+  {
+   "id": 137,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.46,
+   "call": "undecided"
+  },
+  {
+   "id": 162,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.027,
+   "call": "undecided"
+  },
+  {
+   "id": 162,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.453,
+   "call": "undecided"
+  },
+  {
+   "id": 165,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.179,
+   "call": "undecided"
+  },
+  {
+   "id": 165,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.462,
+   "call": "undecided"
+  },
+  {
+   "id": 167,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.062,
+   "call": "undecided"
+  },
+  {
+   "id": 167,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.25,
+   "call": "undecided"
+  },
+  {
+   "id": 167,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.469,
+   "call": "undecided"
+  },
+  {
+   "id": 174,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.264,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 174,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.514,
+   "call": "undecided"
+  },
+  {
+   "id": 188,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.035,
+   "call": "undecided"
+  },
+  {
+   "id": 188,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.167,
+   "call": "undecided"
+  },
+  {
+   "id": 188,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.263,
+   "call": "undecided"
+  },
+  {
+   "id": 188,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.535,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 208,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.232,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 208,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.464,
+   "call": "undecided"
+  },
+  {
+   "id": 260,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.317,
+   "call": "undecided"
+  },
+  {
+   "id": 260,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.508,
+   "call": "undecided"
+  },
+  {
+   "id": 265,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.106,
+   "call": "undecided"
+  },
+  {
+   "id": 265,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.273,
+   "call": "undecided"
+  },
+  {
+   "id": 265,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.485,
+   "call": "undecided"
+  },
+  {
+   "id": 266,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.15,
+   "call": "undecided"
+  },
+  {
+   "id": 266,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.4,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 285,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.067,
+   "call": "undecided"
+  },
+  {
+   "id": 285,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.213,
+   "call": "undecided"
+  },
+  {
+   "id": 285,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.4,
+   "call": "undecided"
+  },
+  {
+   "id": 294,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.104,
+   "call": "undecided"
+  },
+  {
+   "id": 294,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.182,
+   "call": "undecided"
+  },
+  {
+   "id": 294,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.351,
+   "call": "undecided"
+  },
+  {
+   "id": 297,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.111,
+   "call": "undecided"
+  },
+  {
+   "id": 297,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.384,
+   "call": "undecided"
+  },
+  {
+   "id": 297,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.515,
+   "call": "undecided"
+  },
+  {
+   "id": 298,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.203,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 298,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.418,
+   "call": "undecided"
+  },
+  {
+   "id": 300,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.174,
+   "call": "undecided"
+  },
+  {
+   "id": 300,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.349,
+   "call": "undecided"
+  },
+  {
+   "id": 301,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.163,
+   "call": "undecided"
+  },
+  {
+   "id": 301,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.283,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 331,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.206,
+   "call": "undecided"
+  },
+  {
+   "id": 331,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.559,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 351,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.14,
+   "call": "undecided"
+  },
+  {
+   "id": 351,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.395,
+   "call": "undecided"
+  },
+  {
+   "id": 357,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.296,
+   "call": "undecided"
+  },
+  {
+   "id": 357,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.494,
+   "call": "undecided"
+  },
+  {
+   "id": 360,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.23,
+   "call": "undecided"
+  },
+  {
+   "id": 360,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.527,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 361,
+   "unit": "p",
+   "hand": "3",
+   "style": "hook",
+   "y_frac": 0.214,
+   "call": "undecided"
+  },
+  {
+   "id": 361,
+   "unit": "p",
+   "hand": "3",
+   "style": "hook",
+   "y_frac": 0.414,
+   "call": "undecided"
+  },
+  {
+   "id": 362,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.163,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 362,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.391,
+   "call": "undecided"
+  },
+  {
+   "id": 363,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.055,
+   "call": "undecided"
+  },
+  {
+   "id": 363,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.176,
+   "call": "undecided"
+  },
+  {
+   "id": 363,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.418,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 377,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.056,
+   "call": "undecided"
+  },
+  {
+   "id": 377,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.157,
+   "call": "undecided"
+  },
+  {
+   "id": 377,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.491,
+   "call": "undecided"
+  },
+  {
+   "id": 392,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.357,
+   "call": "undecided"
+  },
+  {
+   "id": 392,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.496,
+   "call": "undecided"
+  },
+  {
+   "id": 397,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.117,
+   "call": "undecided"
+  },
+  {
+   "id": 397,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.234,
+   "call": "undecided"
+  },
+  {
+   "id": 397,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.447,
+   "call": "undecided"
+  },
+  {
+   "id": 446,
+   "unit": "f",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.145,
+   "call": "undecided"
+  },
+  {
+   "id": 446,
+   "unit": "f",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.446,
+   "call": "undecided"
+  },
+  {
+   "id": 488,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.193,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 488,
+   "unit": "p",
+   "hand": "3",
+   "style": null,
+   "y_frac": 0.432,
+   "call": "undecided"
+  },
+  {
+   "id": 521,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.113,
+   "call": "undecided"
+  },
+  {
+   "id": 521,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.237,
+   "call": "undecided"
+  },
+  {
+   "id": 521,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.487,
+   "call": "undecided"
+  },
+  {
+   "id": 522,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.273,
+   "call": "undecided"
+  },
+  {
+   "id": 522,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.489,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 523,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.097,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 523,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.419,
+   "call": "undecided"
+  },
+  {
+   "id": 524,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.326,
+   "call": "undecided"
+  },
+  {
+   "id": 524,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.478,
+   "call": "undecided"
+  },
+  {
+   "id": 538,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.236,
+   "call": "undecided"
+  },
+  {
+   "id": 538,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.472,
+   "call": "undecided"
+  },
+  {
+   "id": 579,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.081,
+   "call": "undecided"
+  },
+  {
+   "id": 579,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.323,
+   "call": "undecided"
+  },
+  {
+   "id": 579,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.419,
+   "call": "undecided"
+  },
+  {
+   "id": 579,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.484,
+   "call": "undecided"
+  },
+  {
+   "id": 579,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.573,
+   "call": "undecided"
+  },
+  {
+   "id": 598,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.122,
+   "call": "undecided"
+  },
+  {
+   "id": 598,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.206,
+   "call": "undecided"
+  },
+  {
+   "id": 598,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.412,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 598,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.534,
+   "call": "undecided"
+  },
+  {
+   "id": 599,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.112,
+   "call": "undecided"
+  },
+  {
+   "id": 599,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.259,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 599,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.474,
+   "call": "undecided"
+  },
+  {
+   "id": 627,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.037,
+   "call": "undecided"
+  },
+  {
+   "id": 627,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.385,
+   "call": "undecided"
+  },
+  {
+   "id": 628,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.325,
+   "call": "undecided"
+  },
+  {
+   "id": 630,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.265,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 630,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.49,
+   "call": "undecided"
+  },
+  {
+   "id": 666,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.105,
+   "call": "undecided"
+  },
+  {
+   "id": 666,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.246,
+   "call": "undecided"
+  },
+  {
+   "id": 666,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.465,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 668,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.071,
+   "call": "undecided"
+  },
+  {
+   "id": 668,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.293,
+   "call": "undecided"
+  },
+  {
+   "id": 668,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.444,
+   "call": "undecided"
+  },
+  {
+   "id": 695,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.045,
+   "call": "undecided"
+  },
+  {
+   "id": 695,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.232,
+   "call": "undecided"
+  },
+  {
+   "id": 695,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.562,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 696,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.244,
+   "call": "undecided"
+  },
+  {
+   "id": 696,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.467,
+   "call": "undecided"
+  },
+  {
+   "id": 698,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.24,
+   "call": "undecided"
+  },
+  {
+   "id": 698,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.5,
+   "call": "undecided"
+  },
+  {
+   "id": 700,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.262,
+   "call": "undecided"
+  },
+  {
+   "id": 700,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.512,
+   "call": "undecided"
+  },
+  {
+   "id": 703,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.136,
+   "call": "undecided"
+  },
+  {
+   "id": 703,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.432,
+   "call": "undecided"
+  },
+  {
+   "id": 703,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.511,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 728,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.278,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 728,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.533,
+   "call": "undecided"
+  },
+  {
+   "id": 778,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.252,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 778,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.485,
+   "call": "undecided"
+  },
+  {
+   "id": 778,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.573,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 787,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.106,
+   "call": "undecided"
+  },
+  {
+   "id": 787,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.197,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 787,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.242,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 787,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.303,
+   "call": "undecided"
+  },
+  {
+   "id": 788,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.191,
+   "call": "undecided"
+  },
+  {
+   "id": 788,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.258,
+   "call": "undecided"
+  },
+  {
+   "id": 858,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.097,
+   "call": "undecided"
+  },
+  {
+   "id": 858,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.226,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 858,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.452,
+   "call": "undecided"
+  },
+  {
+   "id": 957,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.18,
+   "call": "undecided"
+  },
+  {
+   "id": 957,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.281,
+   "call": "undecided"
+  },
+  {
+   "id": 957,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.416,
+   "call": "undecided"
+  },
+  {
+   "id": 960,
+   "unit": "p",
+   "hand": "1",
+   "style": "hook",
+   "y_frac": 0.046,
+   "call": "undecided"
+  },
+  {
+   "id": 960,
+   "unit": "p",
+   "hand": "1",
+   "style": "hook",
+   "y_frac": 0.176,
+   "call": "undecided"
+  },
+  {
+   "id": 960,
+   "unit": "p",
+   "hand": "1",
+   "style": "hook",
+   "y_frac": 0.398,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 961,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.102,
+   "call": "undecided"
+  },
+  {
+   "id": 961,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.273,
+   "call": "undecided"
+  },
+  {
+   "id": 961,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.386,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 961,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.477,
+   "call": "undecided"
+  },
+  {
+   "id": 966,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.42,
+   "call": "undecided"
+  },
+  {
+   "id": 973,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.202,
+   "call": "undecided"
+  },
+  {
+   "id": 973,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.372,
+   "call": "undecided"
+  },
+  {
+   "id": 973,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.511,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 974,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.061,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 974,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.183,
+   "call": "undecided"
+  },
+  {
+   "id": 974,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.305,
+   "call": "undecided"
+  },
+  {
+   "id": 976,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.111,
+   "call": "undecided"
+  },
+  {
+   "id": 976,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.259,
+   "call": "undecided"
+  },
+  {
+   "id": 976,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.494,
+   "call": "undecided"
+  },
+  {
+   "id": 977,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.308,
+   "call": "undecided"
+  },
+  {
+   "id": 977,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.477,
+   "call": "undecided"
+  },
+  {
+   "id": 992,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.415,
+   "call": "undecided"
+  },
+  {
+   "id": 992,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.537,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 1006,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.124,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 1006,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.186,
+   "call": "undecided"
+  },
+  {
+   "id": 1006,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.326,
+   "call": "undecided"
+  },
+  {
+   "id": 1006,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.364,
+   "call": "undecided"
+  },
+  {
+   "id": 1006,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.457,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 1006,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.558,
+   "call": "undecided"
+  },
+  {
+   "id": 1010,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.05,
+   "call": "undecided"
+  },
+  {
+   "id": 1010,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.29,
+   "call": "undecided"
+  },
+  {
+   "id": 1010,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.39,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 1010,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.56,
+   "call": "undecided"
+  },
+  {
+   "id": 1034,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.015,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 1034,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.343,
+   "call": "undecided"
+  },
+  {
+   "id": 1034,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.478,
+   "call": "undecided"
+  },
+  {
+   "id": 1055,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.232,
+   "call": "undecided"
+  },
+  {
+   "id": 1055,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.495,
+   "call": "undecided"
+  },
+  {
+   "id": 1065,
+   "unit": "f",
+   "hand": "1",
+   "style": "flat",
+   "y_frac": 0.075,
+   "call": "undecided"
+  },
+  {
+   "id": 1065,
+   "unit": "f",
+   "hand": "1",
+   "style": "flat",
+   "y_frac": 0.183,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 1065,
+   "unit": "f",
+   "hand": "1",
+   "style": "flat",
+   "y_frac": 0.269,
+   "call": "undecided"
+  },
+  {
+   "id": 1065,
+   "unit": "f",
+   "hand": "1",
+   "style": "flat",
+   "y_frac": 0.462,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 1066,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.08,
+   "call": "undecided"
+  },
+  {
+   "id": 1066,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.28,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 1066,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.544,
+   "call": "undecided"
+  },
+  {
+   "id": 1137,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.247,
+   "call": "undecided"
+  },
+  {
+   "id": 1169,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.16,
+   "call": "undecided"
+  },
+  {
+   "id": 1169,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.387,
+   "call": "undecided"
+  },
+  {
+   "id": 1169,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.538,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 1171,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.17,
+   "call": "undecided"
+  },
+  {
+   "id": 1171,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.298,
+   "call": "undecided"
+  },
+  {
+   "id": 1171,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.394,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 1179,
+   "unit": "f",
+   "hand": "1",
+   "style": "flat",
+   "y_frac": 0.176,
+   "call": "undecided"
+  },
+  {
+   "id": 1179,
+   "unit": "f",
+   "hand": "1",
+   "style": "flat",
+   "y_frac": 0.341,
+   "call": "undecided"
+  },
+  {
+   "id": 1198,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.16,
+   "call": "undecided"
+  },
+  {
+   "id": 1198,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.34,
+   "call": "undecided"
+  },
+  {
+   "id": 1198,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.47,
+   "call": "undecided"
+  },
+  {
+   "id": 1198,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.55,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 1202,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.029,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 1202,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.464,
+   "call": "undecided"
+  },
+  {
+   "id": 1204,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.113,
+   "call": "undecided"
+  },
+  {
+   "id": 1204,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.505,
+   "call": "undecided"
+  },
+  {
+   "id": 1219,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.195,
+   "call": "undecided"
+  },
+  {
+   "id": 1219,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.537,
+   "call": "undecided"
+  },
+  {
+   "id": 1222,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.188,
+   "call": "undecided"
+  },
+  {
+   "id": 1222,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.464,
+   "call": "undecided"
+  },
+  {
+   "id": 1223,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.257,
+   "call": "undecided"
+  },
+  {
+   "id": 1223,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.471,
+   "call": "undecided"
+  },
+  {
+   "id": 1225,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.048,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 1225,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.301,
+   "call": "undecided"
+  },
+  {
+   "id": 1240,
+   "unit": "p",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.154,
+   "call": "undecided"
+  },
+  {
+   "id": 1240,
+   "unit": "p",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.253,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 1240,
+   "unit": "p",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.385,
+   "call": "undecided"
+  },
+  {
+   "id": 1240,
+   "unit": "p",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.549,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 1243,
+   "unit": "p",
+   "hand": "2",
+   "style": "hook",
+   "y_frac": 0.155,
+   "call": "undecided"
+  },
+  {
+   "id": 1243,
+   "unit": "p",
+   "hand": "2",
+   "style": "hook",
+   "y_frac": 0.412,
+   "call": "undecided"
+  },
+  {
+   "id": 1244,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.253,
+   "call": "undecided"
+  },
+  {
+   "id": 1244,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.518,
+   "call": "undecided"
+  },
+  {
+   "id": 1257,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.088,
+   "call": "undecided"
+  },
+  {
+   "id": 1257,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.228,
+   "call": "undecided"
+  },
+  {
+   "id": 1257,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.456,
+   "call": "undecided"
+  },
+  {
+   "id": 1259,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.247,
+   "call": "undecided"
+  },
+  {
+   "id": 1259,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.472,
+   "call": "undecided"
+  },
+  {
+   "id": 1260,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.036,
+   "call": "undecided"
+  },
+  {
+   "id": 1260,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.205,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 1260,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.434,
+   "call": "undecided"
+  },
+  {
+   "id": 1260,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.542,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 1261,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.17,
+   "call": "undecided"
+  },
+  {
+   "id": 1261,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.216,
+   "call": "undecided"
+  },
+  {
+   "id": 1261,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.432,
+   "call": "undecided"
+  },
+  {
+   "id": 1261,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.557,
+   "call": "undecided"
+  },
+  {
+   "id": 1271,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.04,
+   "call": "undecided"
+  },
+  {
+   "id": 1271,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.093,
+   "call": "undecided"
+  },
+  {
+   "id": 1271,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.253,
+   "call": "undecided"
+  },
+  {
+   "id": 1271,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.547,
+   "call": "undecided"
+  },
+  {
+   "id": 1272,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.206,
+   "call": "undecided"
+  },
+  {
+   "id": 1272,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.426,
+   "call": "undecided"
+  },
+  {
+   "id": 1278,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.217,
+   "call": "undecided"
+  },
+  {
+   "id": 1278,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.435,
+   "call": "undecided"
+  },
+  {
+   "id": 1284,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.065,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 1284,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.304,
+   "call": "undecided"
+  },
+  {
+   "id": 1306,
+   "unit": "p",
+   "hand": "1",
+   "style": "hook",
+   "y_frac": 0.203,
+   "call": "undecided"
+  },
+  {
+   "id": 1306,
+   "unit": "p",
+   "hand": "1",
+   "style": "hook",
+   "y_frac": 0.422,
+   "call": "undecided"
+  },
+  {
+   "id": 1316,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.24,
+   "call": "undecided"
+  },
+  {
+   "id": 1316,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.49,
+   "call": "undecided"
+  },
+  {
+   "id": 1341,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.096,
+   "call": "undecided"
+  },
+  {
+   "id": 1341,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.191,
+   "call": "undecided"
+  },
+  {
+   "id": 1341,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.27,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 1341,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.539,
+   "call": "undecided"
+  },
+  {
+   "id": 1382,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.215,
+   "call": "undecided"
+  },
+  {
+   "id": 1382,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.38,
+   "call": "undecided"
+  },
+  {
+   "id": 1383,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.07,
+   "call": "undecided"
+  },
+  {
+   "id": 1383,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.11,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 1383,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.26,
+   "call": "undecided"
+  },
+  {
+   "id": 1383,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.49,
+   "call": "undecided"
+  },
+  {
+   "id": 1449,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.024,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 1449,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.137,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 1449,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.266,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 1449,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.355,
+   "call": "undecided"
+  },
+  {
+   "id": 1468,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.011,
+   "call": "undecided"
+  },
+  {
+   "id": 1468,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.117,
+   "call": "undecided"
+  },
+  {
+   "id": 1468,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.287,
+   "call": "undecided"
+  },
+  {
+   "id": 1468,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.511,
+   "call": "undecided"
+  },
+  {
+   "id": 1487,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.203,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 1487,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.432,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 1487,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.541,
+   "call": "undecided"
+  },
+  {
+   "id": 1561,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.244,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 1561,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.528,
+   "call": "undecided"
+  },
+  {
+   "id": 1597,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.112,
+   "call": "undecided"
+  },
+  {
+   "id": 1597,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.235,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 1597,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.316,
+   "call": "undecided"
+  },
+  {
+   "id": 1619,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.115,
+   "call": "undecided"
+  },
+  {
+   "id": 1619,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.213,
+   "call": "undecided"
+  },
+  {
+   "id": 1619,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.426,
+   "call": "undecided"
+  },
+  {
+   "id": 1620,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.28,
+   "call": "undecided"
+  },
+  {
+   "id": 1620,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.35,
+   "call": "undecided"
+  },
+  {
+   "id": 1636,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.243,
+   "call": "undecided"
+  },
+  {
+   "id": 1636,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.554,
+   "call": "undecided"
+  },
+  {
+   "id": 1638,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.0,
+   "call": "undecided"
+  },
+  {
+   "id": 1638,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.415,
+   "call": "undecided"
+  },
+  {
+   "id": 1644,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.027,
+   "call": "undecided"
+  },
+  {
+   "id": 1644,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.258,
+   "call": "undecided"
+  },
+  {
+   "id": 1644,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.368,
+   "call": "undecided"
+  },
+  {
+   "id": 1644,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.445,
+   "call": "undecided"
+  },
+  {
+   "id": 1644,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.511,
+   "call": "undecided"
+  },
+  {
+   "id": 1644,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.56,
+   "call": "undecided"
+  },
+  {
+   "id": 1713,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.234,
+   "call": "undecided"
+  },
+  {
+   "id": 1713,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.531,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 1714,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.186,
+   "call": "undecided"
+  },
+  {
+   "id": 1714,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.414,
+   "call": "undecided"
+  },
+  {
+   "id": 1716,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.08,
+   "call": "undecided"
+  },
+  {
+   "id": 1716,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.213,
+   "call": "undecided"
+  },
+  {
+   "id": 1716,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.427,
+   "call": "undecided"
+  },
+  {
+   "id": 1741,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.0,
+   "call": "undecided"
+  },
+  {
+   "id": 1741,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.181,
+   "call": "undecided"
+  },
+  {
+   "id": 1741,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.446,
+   "call": "undecided"
+  },
+  {
+   "id": 1744,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.253,
+   "call": "undecided"
+  },
+  {
+   "id": 1744,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.422,
+   "call": "undecided"
+  },
+  {
+   "id": 1744,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.566,
+   "call": "undecided"
+  },
+  {
+   "id": 1791,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.31,
+   "call": "undecided"
+  },
+  {
+   "id": 1792,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.077,
+   "call": "undecided"
+  },
+  {
+   "id": 1792,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.25,
+   "call": "undecided"
+  },
+  {
+   "id": 1792,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.394,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 1792,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.49,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 1792,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.558,
+   "call": "undecided"
+  },
+  {
+   "id": 1793,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.048,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 1793,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.276,
+   "call": "undecided"
+  },
+  {
+   "id": 1818,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.294,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 1818,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.529,
+   "call": "undecided"
+  },
+  {
+   "id": 1841,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.221,
+   "call": "undecided"
+  },
+  {
+   "id": 1841,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.526,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 1880,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.056,
+   "call": "undecided"
+  },
+  {
+   "id": 1880,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.247,
+   "call": "undecided"
+  },
+  {
+   "id": 1880,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.326,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 1880,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.416,
+   "call": "undecided"
+  },
+  {
+   "id": 1880,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.562,
+   "call": "undecided"
+  },
+  {
+   "id": 1960,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.275,
+   "call": "undecided"
+  },
+  {
+   "id": 1961,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.394,
+   "call": "undecided"
+  },
+  {
+   "id": 1961,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.549,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 1962,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.09,
+   "call": "undecided"
+  },
+  {
+   "id": 1962,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.295,
+   "call": "undecided"
+  },
+  {
+   "id": 1963,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.092,
+   "call": "undecided"
+  },
+  {
+   "id": 1963,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.289,
+   "call": "undecided"
+  },
+  {
+   "id": 1964,
+   "unit": "p",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.109,
+   "call": "undecided"
+  },
+  {
+   "id": 1964,
+   "unit": "p",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.396,
+   "call": "undecided"
+  },
+  {
+   "id": 1964,
+   "unit": "p",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.545,
+   "call": "undecided"
+  },
+  {
+   "id": 1987,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.043,
+   "call": "undecided"
+  },
+  {
+   "id": 1987,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.304,
+   "call": "undecided"
+  },
+  {
+   "id": 1987,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.565,
+   "call": "undecided"
+  },
+  {
+   "id": 1988,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.543,
+   "call": "undecided"
+  },
+  {
+   "id": 2003,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.509,
+   "call": "undecided"
+  },
+  {
+   "id": 2012,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.045,
+   "call": "undecided"
+  },
+  {
+   "id": 2012,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.159,
+   "call": "undecided"
+  },
+  {
+   "id": 2012,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.364,
+   "call": "undecided"
+  },
+  {
+   "id": 2012,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.398,
+   "call": "undecided"
+  },
+  {
+   "id": 2012,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.5,
+   "call": "undecided"
+  },
+  {
+   "id": 2022,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.1,
+   "call": "undecided"
+  },
+  {
+   "id": 2022,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.388,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 2027,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.203,
+   "call": "undecided"
+  },
+  {
+   "id": 2027,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.464,
+   "call": "undecided"
+  },
+  {
+   "id": 2034,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.276,
+   "call": "undecided"
+  },
+  {
+   "id": 2053,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.14,
+   "call": "undecided"
+  },
+  {
+   "id": 2053,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.388,
+   "call": "undecided"
+  },
+  {
+   "id": 2053,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.411,
+   "call": "undecided"
+  },
+  {
+   "id": 2053,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.574,
+   "call": "undecided"
+  },
+  {
+   "id": 2077,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.107,
+   "call": "undecided"
+  },
+  {
+   "id": 2077,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.286,
+   "call": "undecided"
+  },
+  {
+   "id": 2077,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.455,
+   "call": "undecided"
+  },
+  {
+   "id": 2126,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.026,
+   "call": "undecided"
+  },
+  {
+   "id": 2126,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.237,
+   "call": "undecided"
+  },
+  {
+   "id": 2126,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.5,
+   "call": "undecided"
+  },
+  {
+   "id": 2131,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.197,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 2131,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.437,
+   "call": "undecided"
+  },
+  {
+   "id": 2166,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.426,
+   "call": "undecided"
+  },
+  {
+   "id": 2186,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.046,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 2186,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.277,
+   "call": "undecided"
+  },
+  {
+   "id": 2186,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.492,
+   "call": "undecided"
+  },
+  {
+   "id": 2213,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.068,
+   "call": "undecided"
+  },
+  {
+   "id": 2213,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.181,
+   "call": "undecided"
+  },
+  {
+   "id": 2213,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.226,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 2213,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.367,
+   "call": "undecided"
+  },
+  {
+   "id": 2229,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.259,
+   "call": "undecided"
+  },
+  {
+   "id": 2231,
+   "unit": "p",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.097,
+   "call": "undecided"
+  },
+  {
+   "id": 2231,
+   "unit": "p",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.183,
+   "call": "undecided"
+  },
+  {
+   "id": 2231,
+   "unit": "p",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.387,
+   "call": "undecided"
+  },
+  {
+   "id": 2233,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.377,
+   "call": "undecided"
+  },
+  {
+   "id": 2235,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.257,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 2235,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.473,
+   "call": "undecided"
+  },
+  {
+   "id": 2297,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.051,
+   "call": "undecided"
+  },
+  {
+   "id": 2297,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.291,
+   "call": "undecided"
+  },
+  {
+   "id": 2297,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.468,
+   "call": "undecided"
+  },
+  {
+   "id": 2297,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.57,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 2298,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.221,
+   "call": "undecided"
+  },
+  {
+   "id": 2298,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.485,
+   "call": "undecided"
+  },
+  {
+   "id": 2301,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.082,
+   "call": "undecided"
+  },
+  {
+   "id": 2301,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.247,
+   "call": "undecided"
+  },
+  {
+   "id": 2301,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.479,
+   "call": "undecided"
+  },
+  {
+   "id": 2306,
+   "unit": "p",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.117,
+   "call": "undecided"
+  },
+  {
+   "id": 2306,
+   "unit": "p",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.403,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 2317,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.011,
+   "call": "undecided"
+  },
+  {
+   "id": 2317,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.136,
+   "call": "undecided"
+  },
+  {
+   "id": 2317,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.409,
+   "call": "undecided"
+  },
+  {
+   "id": 2319,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.036,
+   "call": "undecided"
+  },
+  {
+   "id": 2319,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.205,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 2319,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.434,
+   "call": "undecided"
+  },
+  {
+   "id": 2321,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.108,
+   "call": "undecided"
+  },
+  {
+   "id": 2321,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.27,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 2321,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.432,
+   "call": "undecided"
+  },
+  {
+   "id": 2322,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.071,
+   "call": "undecided"
+  },
+  {
+   "id": 2322,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.214,
+   "call": "undecided"
+  },
+  {
+   "id": 2322,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.414,
+   "call": "undecided"
+  },
+  {
+   "id": 2323,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.333,
+   "call": "undecided"
+  },
+  {
+   "id": 2381,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.2,
+   "call": "undecided"
+  },
+  {
+   "id": 2381,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.413,
+   "call": "undecided"
+  },
+  {
+   "id": 2395,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.188,
+   "call": "undecided"
+  },
+  {
+   "id": 2395,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.479,
+   "call": "undecided"
+  },
+  {
+   "id": 2399,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.214,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 2399,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.408,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 2400,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.253,
+   "call": "undecided"
+  },
+  {
+   "id": 2400,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.453,
+   "call": "undecided"
+  },
+  {
+   "id": 2402,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.228,
+   "call": "undecided"
+  },
+  {
+   "id": 2402,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.515,
+   "call": "undecided"
+  },
+  {
+   "id": 2434,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.136,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 2434,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.379,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 2434,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.466,
+   "call": "undecided"
+  },
+  {
+   "id": 2434,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.573,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 2435,
+   "unit": "p",
+   "hand": "1",
+   "style": "hook",
+   "y_frac": 0.226,
+   "call": "undecided"
+  },
+  {
+   "id": 2435,
+   "unit": "p",
+   "hand": "1",
+   "style": "hook",
+   "y_frac": 0.298,
+   "call": "undecided"
+  },
+  {
+   "id": 2435,
+   "unit": "p",
+   "hand": "1",
+   "style": "hook",
+   "y_frac": 0.512,
+   "call": "undecided"
+  },
+  {
+   "id": 2436,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.165,
+   "call": "undecided"
+  },
+  {
+   "id": 2436,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.304,
+   "call": "undecided"
+  },
+  {
+   "id": 2436,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.532,
+   "call": "undecided"
+  },
+  {
+   "id": 2437,
+   "unit": "f",
+   "hand": "1",
+   "style": "flat",
+   "y_frac": 0.402,
+   "call": "undecided"
+  },
+  {
+   "id": 2437,
+   "unit": "f",
+   "hand": "1",
+   "style": "flat",
+   "y_frac": 0.517,
+   "call": "undecided"
+  },
+  {
+   "id": 2478,
+   "unit": "p",
+   "hand": "1",
+   "style": "hook",
+   "y_frac": 0.218,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 2478,
+   "unit": "p",
+   "hand": "1",
+   "style": "hook",
+   "y_frac": 0.494,
+   "call": "undecided"
+  },
+  {
+   "id": 2510,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.233,
+   "call": "undecided"
+  },
+  {
+   "id": 2510,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.493,
+   "call": "undecided"
+  },
+  {
+   "id": 2540,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.051,
+   "call": "undecided"
+  },
+  {
+   "id": 2540,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.329,
+   "call": "undecided"
+  },
+  {
+   "id": 2540,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.544,
+   "call": "undecided"
+  },
+  {
+   "id": 2549,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.071,
+   "call": "undecided"
+  },
+  {
+   "id": 2549,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.243,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 2549,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.514,
+   "call": "undecided"
+  },
+  {
+   "id": 2550,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.346,
+   "call": "undecided"
+  },
+  {
+   "id": 2556,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.154,
+   "call": "undecided"
+  },
+  {
+   "id": 2556,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.462,
+   "call": "undecided"
+  },
+  {
+   "id": 2557,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.143,
+   "call": "undecided"
+  },
+  {
+   "id": 2557,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.429,
+   "call": "undecided"
+  },
+  {
+   "id": 2560,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.235,
+   "call": "undecided"
+  },
+  {
+   "id": 2560,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.485,
+   "call": "undecided"
+  },
+  {
+   "id": 2605,
+   "unit": "p",
+   "hand": "2",
+   "style": "hook",
+   "y_frac": 0.096,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 2605,
+   "unit": "p",
+   "hand": "2",
+   "style": "hook",
+   "y_frac": 0.462,
+   "call": "undecided"
+  },
+  {
+   "id": 2606,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.086,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 2606,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.397,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 2618,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.5,
+   "call": "undecided"
+  },
+  {
+   "id": 2619,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.522,
+   "call": "undecided"
+  },
+  {
+   "id": 2622,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.397,
+   "call": "undecided"
+  },
+  {
+   "id": 2639,
+   "unit": "f",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.141,
+   "call": "undecided"
+  },
+  {
+   "id": 2650,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.05,
+   "call": "undecided"
+  },
+  {
+   "id": 2650,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.26,
+   "call": "undecided"
+  },
+  {
+   "id": 2650,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.49,
+   "call": "undecided"
+  },
+  {
+   "id": 2670,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.043,
+   "call": "undecided"
+  },
+  {
+   "id": 2670,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.136,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 2670,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.221,
+   "call": "undecided"
+  },
+  {
+   "id": 2670,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.264,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 2670,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.35,
+   "call": "undecided"
+  },
+  {
+   "id": 2670,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.471,
+   "call": "undecided"
+  },
+  {
+   "id": 2670,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.543,
+   "call": "undecided"
+  },
+  {
+   "id": 2670,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.586,
+   "call": "undecided"
+  },
+  {
+   "id": 2689,
+   "unit": "p",
+   "hand": "5",
+   "style": null,
+   "y_frac": 0.067,
+   "call": "undecided"
+  },
+  {
+   "id": 2689,
+   "unit": "p",
+   "hand": "5",
+   "style": null,
+   "y_frac": 0.25,
+   "call": "undecided"
+  },
+  {
+   "id": 2689,
+   "unit": "p",
+   "hand": "5",
+   "style": null,
+   "y_frac": 0.433,
+   "call": "undecided"
+  },
+  {
+   "id": 2734,
+   "unit": "p",
+   "hand": "5",
+   "style": null,
+   "y_frac": 0.068,
+   "call": "undecided"
+  },
+  {
+   "id": 2734,
+   "unit": "p",
+   "hand": "5",
+   "style": null,
+   "y_frac": 0.216,
+   "call": "undecided"
+  },
+  {
+   "id": 2734,
+   "unit": "p",
+   "hand": "5",
+   "style": null,
+   "y_frac": 0.352,
+   "call": "undecided"
+  },
+  {
+   "id": 2735,
+   "unit": "f",
+   "hand": "5",
+   "style": null,
+   "y_frac": 0.267,
+   "call": "undecided"
+  },
+  {
+   "id": 2737,
+   "unit": "p",
+   "hand": "5",
+   "style": null,
+   "y_frac": 0.2,
+   "call": "undecided"
+  },
+  {
+   "id": 2737,
+   "unit": "p",
+   "hand": "5",
+   "style": null,
+   "y_frac": 0.333,
+   "call": "undecided"
+  },
+  {
+   "id": 2737,
+   "unit": "p",
+   "hand": "5",
+   "style": null,
+   "y_frac": 0.533,
+   "call": "undecided"
+  },
+  {
+   "id": 2788,
+   "unit": "p",
+   "hand": "5",
+   "style": null,
+   "y_frac": 0.379,
+   "call": "undecided"
+  },
+  {
+   "id": 2790,
+   "unit": "f",
+   "hand": "5",
+   "style": null,
+   "y_frac": 0.154,
+   "call": "undecided"
+  },
+  {
+   "id": 2790,
+   "unit": "f",
+   "hand": "5",
+   "style": null,
+   "y_frac": 0.4,
+   "call": "undecided"
+  },
+  {
+   "id": 2790,
+   "unit": "f",
+   "hand": "5",
+   "style": null,
+   "y_frac": 0.538,
+   "call": "undecided"
+  },
+  {
+   "id": 2792,
+   "unit": "f",
+   "hand": "5",
+   "style": null,
+   "y_frac": 0.319,
+   "call": "undecided"
+  },
+  {
+   "id": 2907,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.188,
+   "call": "undecided"
+  },
+  {
+   "id": 2907,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.426,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 2909,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.214,
+   "call": "undecided"
+  },
+  {
+   "id": 2910,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.182,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 2910,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.455,
+   "call": "undecided"
+  },
+  {
+   "id": 2911,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.174,
+   "call": "undecided"
+  },
+  {
+   "id": 2911,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.293,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 2911,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.489,
+   "call": "undecided"
+  },
+  {
+   "id": 2911,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.565,
+   "call": "undecided"
+  },
+  {
+   "id": 2913,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.096,
+   "call": "undecided"
+  },
+  {
+   "id": 2913,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.288,
+   "call": "undecided"
+  },
+  {
+   "id": 2913,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.452,
+   "call": "undecided"
+  },
+  {
+   "id": 2926,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.136,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 2926,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.273,
+   "call": "undecided"
+  },
+  {
+   "id": 2926,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.47,
+   "call": "undecided"
+  },
+  {
+   "id": 2957,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.074,
+   "call": "undecided"
+  },
+  {
+   "id": 2957,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.294,
+   "call": "undecided"
+  },
+  {
+   "id": 2957,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.5,
+   "call": "undecided"
+  },
+  {
+   "id": 2966,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.202,
+   "call": "undecided"
+  },
+  {
+   "id": 2966,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.449,
+   "call": "undecided"
+  },
+  {
+   "id": 2969,
+   "unit": "f",
+   "hand": "2",
+   "style": "hook",
+   "y_frac": 0.484,
+   "call": "undecided"
+  },
+  {
+   "id": 2981,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.093,
+   "call": "undecided"
+  },
+  {
+   "id": 2981,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.278,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 2981,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.5,
+   "call": "undecided"
+  },
+  {
+   "id": 3029,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.349,
+   "call": "undecided"
+  },
+  {
+   "id": 3044,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.288,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 3044,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.545,
+   "call": "undecided"
+  },
+  {
+   "id": 3131,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.086,
+   "call": "undecided"
+  },
+  {
+   "id": 3131,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.386,
+   "call": "undecided"
+  },
+  {
+   "id": 3131,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.514,
+   "call": "undecided"
+  },
+  {
+   "id": 3208,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.193,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 3208,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.445,
+   "call": "undecided"
+  },
+  {
+   "id": 3209,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.265,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 3209,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.544,
+   "call": "undecided"
+  },
+  {
+   "id": 3211,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.305,
+   "call": "undecided"
+  },
+  {
+   "id": 3211,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.476,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 3249,
+   "unit": "p",
+   "hand": "2",
+   "style": "hook",
+   "y_frac": 0.186,
+   "call": "undecided"
+  },
+  {
+   "id": 3249,
+   "unit": "p",
+   "hand": "2",
+   "style": "hook",
+   "y_frac": 0.5,
+   "call": "undecided"
+  },
+  {
+   "id": 3249,
+   "unit": "p",
+   "hand": "2",
+   "style": "hook",
+   "y_frac": 0.571,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 3285,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.111,
+   "call": "undecided"
+  },
+  {
+   "id": 3285,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.478,
+   "call": "undecided"
+  },
+  {
+   "id": 3329,
+   "unit": "f",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.5,
+   "call": "undecided"
+  },
+  {
+   "id": 3341,
+   "unit": "p",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.211,
+   "call": "undecided"
+  },
+  {
+   "id": 3341,
+   "unit": "p",
+   "hand": "2",
+   "style": "flat",
+   "y_frac": 0.5,
+   "call": "undecided"
+  },
+  {
+   "id": 3521,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.303,
+   "call": "undecided"
+  },
+  {
+   "id": 3537,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.044,
+   "call": "undecided"
+  },
+  {
+   "id": 3537,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.123,
+   "call": "undecided"
+  },
+  {
+   "id": 3537,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.281,
+   "call": "undecided"
+  },
+  {
+   "id": 3537,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.368,
+   "call": "undecided"
+  },
+  {
+   "id": 3537,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.5,
+   "call": "undecided"
+  },
+  {
+   "id": 3537,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.579,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 3569,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.067,
+   "call": "undecided"
+  },
+  {
+   "id": 3569,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.278,
+   "call": "undecided"
+  },
+  {
+   "id": 3569,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.378,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 3569,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.478,
+   "call": "undecided"
+  },
+  {
+   "id": 3574,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.057,
+   "call": "undecided"
+  },
+  {
+   "id": 3574,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.226,
+   "call": "undecided"
+  },
+  {
+   "id": 3574,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.425,
+   "call": "undecided"
+  },
+  {
+   "id": 3613,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.175,
+   "call": "undecided"
+  },
+  {
+   "id": 3613,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.515,
+   "call": "undecided"
+  },
+  {
+   "id": 3616,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.172,
+   "call": "undecided"
+  },
+  {
+   "id": 3616,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.379,
+   "call": "undecided"
+  },
+  {
+   "id": 3617,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.088,
+   "call": "undecided"
+  },
+  {
+   "id": 3617,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.316,
+   "call": "undecided"
+  },
+  {
+   "id": 3617,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.544,
+   "call": "undecided"
+  },
+  {
+   "id": 3667,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.088,
+   "call": "undecided"
+  },
+  {
+   "id": 3667,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.301,
+   "call": "undecided"
+  },
+  {
+   "id": 3667,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.407,
+   "call": "undecided"
+  },
+  {
+   "id": 3667,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.54,
+   "call": "undecided"
+  },
+  {
+   "id": 3668,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.035,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 3668,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.456,
+   "call": "undecided"
+  },
+  {
+   "id": 3673,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.111,
+   "call": "undecided"
+  },
+  {
+   "id": 3673,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.508,
+   "call": "undecided"
+  },
+  {
+   "id": 3675,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.035,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 3675,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.421,
+   "call": "undecided"
+  },
+  {
+   "id": 3697,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.043,
+   "call": "undecided"
+  },
+  {
+   "id": 3697,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.246,
+   "call": "undecided"
+  },
+  {
+   "id": 3697,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.42,
+   "call": "undecided"
+  },
+  {
+   "id": 3725,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.284,
+   "call": "undecided"
+  },
+  {
+   "id": 3725,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.474,
+   "call": "undecided"
+  },
+  {
+   "id": 3732,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.157,
+   "call": "undecided"
+  },
+  {
+   "id": 3732,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.539,
+   "call": "undecided"
+  },
+  {
+   "id": 3735,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.188,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 3735,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.449,
+   "call": "undecided"
+  },
+  {
+   "id": 3778,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.389,
+   "call": "undecided"
+  },
+  {
+   "id": 3778,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.556,
+   "call": "undecided"
+  },
+  {
+   "id": 3784,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.065,
+   "call": "undecided"
+  },
+  {
+   "id": 3784,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.262,
+   "call": "undecided"
+  },
+  {
+   "id": 3784,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.458,
+   "call": "undecided"
+  },
+  {
+   "id": 3840,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.125,
+   "call": "undecided"
+  },
+  {
+   "id": 3840,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.426,
+   "call": "undecided"
+  },
+  {
+   "id": 3841,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.289,
+   "call": "undecided"
+  },
+  {
+   "id": 3845,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.247,
+   "call": "undecided"
+  },
+  {
+   "id": 3845,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.322,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 3845,
+   "unit": "f",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.562,
+   "call": "undecided"
+  },
+  {
+   "id": 3865,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.052,
+   "call": "undecided"
+  },
+  {
+   "id": 3865,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.224,
+   "call": "undecided"
+  },
+  {
+   "id": 3865,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.431,
+   "call": "undecided"
+  },
+  {
+   "id": 3867,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.048,
+   "call": "undecided"
+  },
+  {
+   "id": 3867,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.19,
+   "call": "undecided"
+  },
+  {
+   "id": 3867,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.429,
+   "call": "undecided"
+  },
+  {
+   "id": 3887,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.205,
+   "call": "undecided"
+  },
+  {
+   "id": 3887,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.462,
+   "call": "undecided"
+  },
+  {
+   "id": 3890,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.213,
+   "call": "undecided"
+  },
+  {
+   "id": 3890,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.387,
+   "call": "undecided"
+  },
+  {
+   "id": 3891,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.202,
+   "call": "undecided"
+  },
+  {
+   "id": 3891,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.423,
+   "call": "undecided"
+  },
+  {
+   "id": 3891,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.548,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 3910,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.239,
+   "call": "undecided"
+  },
+  {
+   "id": 3910,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.493,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 3912,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.091,
+   "call": "undecided"
+  },
+  {
+   "id": 3912,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.242,
+   "call": "undecided"
+  },
+  {
+   "id": 3912,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.371,
+   "call": "undecided"
+  },
+  {
+   "id": 3912,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.462,
+   "call": "undecided"
+  },
+  {
+   "id": 3912,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.568,
+   "call": "undecided"
+  },
+  {
+   "id": 3913,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.25,
+   "call": "undecided"
+  },
+  {
+   "id": 3913,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.485,
+   "call": "undecided"
+  },
+  {
+   "id": 3931,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.197,
+   "call": "undecided"
+  },
+  {
+   "id": 3931,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.474,
+   "call": "undecided"
+  },
+  {
+   "id": 3983,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.118,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 3983,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.255,
+   "call": "undecided"
+  },
+  {
+   "id": 3983,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.51,
+   "call": "undecided"
+  },
+  {
+   "id": 4007,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.111,
+   "call": "undecided"
+  },
+  {
+   "id": 4007,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.315,
+   "call": "undecided"
+  },
+  {
+   "id": 4007,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.519,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 4049,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.299,
+   "call": "undecided"
+  },
+  {
+   "id": 4049,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.493,
+   "call": "undecided"
+  },
+  {
+   "id": 4049,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.552,
+   "call": "undecided"
+  },
+  {
+   "id": 4050,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.2,
+   "call": "undecided"
+  },
+  {
+   "id": 4050,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.467,
+   "call": "undecided"
+  },
+  {
+   "id": 4062,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.078,
+   "call": "undecided"
+  },
+  {
+   "id": 4062,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.14,
+   "call": "undecided"
+  },
+  {
+   "id": 4062,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.171,
+   "call": "undecided"
+  },
+  {
+   "id": 4062,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.24,
+   "call": "undecided"
+  },
+  {
+   "id": 4062,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.341,
+   "call": "undecided"
+  },
+  {
+   "id": 4062,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.488,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 4066,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.164,
+   "call": "undecided"
+  },
+  {
+   "id": 4066,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.397,
+   "call": "undecided"
+  },
+  {
+   "id": 4066,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.479,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 4121,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.252,
+   "call": "undecided"
+  },
+  {
+   "id": 4121,
+   "unit": "p",
+   "hand": "2",
+   "style": null,
+   "y_frac": 0.466,
+   "call": "undecided"
+  },
+  {
+   "id": 4176,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.12,
+   "call": "undecided"
+  },
+  {
+   "id": 4176,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.349,
+   "call": "undecided"
+  },
+  {
+   "id": 4224,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.157,
+   "call": "undecided"
+  },
+  {
+   "id": 4224,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.438,
+   "call": "undecided"
+  },
+  {
+   "id": 4247,
+   "unit": "f",
+   "hand": "1",
+   "style": "flat",
+   "y_frac": 0.429,
+   "call": "undecided"
+  },
+  {
+   "id": 4285,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.034,
+   "call": "undecided"
+  },
+  {
+   "id": 4285,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.239,
+   "call": "undecided"
+  },
+  {
+   "id": 4285,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.477,
+   "call": "undecided"
+  },
+  {
+   "id": 4286,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.273,
+   "call": "undecided"
+  },
+  {
+   "id": 4286,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.558,
+   "call": "undecided"
+  },
+  {
+   "id": 4287,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.282,
+   "call": "undecided"
+  },
+  {
+   "id": 4378,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.069,
+   "call": "undecided"
+  },
+  {
+   "id": 4378,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.287,
+   "call": "undecided"
+  },
+  {
+   "id": 4378,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.379,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 4378,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.506,
+   "call": "undecided"
+  },
+  {
+   "id": 4379,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.062,
+   "call": "undecided"
+  },
+  {
+   "id": 4379,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.26,
+   "call": "undecided"
+  },
+  {
+   "id": 4379,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.51,
+   "call": "undecided"
+  },
+  {
+   "id": 4380,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.22,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 4380,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.44,
+   "call": "undecided"
+  },
+  {
+   "id": 4381,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.17,
+   "call": "undecided"
+  },
+  {
+   "id": 4381,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.45,
+   "call": "undecided"
+  },
+  {
+   "id": 4382,
+   "unit": "f",
+   "hand": "1",
+   "style": "flat",
+   "y_frac": 0.425,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 4409,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.299,
+   "call": "crossing_stroke_on_top"
+  },
+  {
+   "id": 4409,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.494,
+   "call": "undecided"
+  },
+  {
+   "id": 4410,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.124,
+   "call": "undecided"
+  },
+  {
+   "id": 4410,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.303,
+   "call": "undecided"
+  },
+  {
+   "id": 4410,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.461,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 4412,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.09,
+   "call": "undecided"
+  },
+  {
+   "id": 4412,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.27,
+   "call": "stem_on_top"
+  },
+  {
+   "id": 4412,
+   "unit": "p",
+   "hand": "1",
+   "style": null,
+   "y_frac": 0.461,
+   "call": "undecided"
+  }
+ ]
+}

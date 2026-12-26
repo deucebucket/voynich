@@ -1,0 +1,34 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "respacing-uncertain-spaces"
+title: "Some written spaces are wrong: the transcription's uncertain spaces are not real word boundaries (local respacing)"
+family: "other"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #65"
+issues: [65, 67]
+predictions:
+  - "Uncertain spaces carry cross-space MI between certain spaces and word-interior pairs"
+  - "The joined form of an uncertain space is a written word type far more often than for certain spaces"
+simulator: null
+positive_controls:
+  - "10% and 30% space deletion and 20%/50% off-by-one respacing are visible; a small rate of wrong spaces other than the flagged ones is not (R12 'cannot see')"
+nulls:
+  - "Glyph and within-line shuffles, 30 seeds (shuffle null for joined-word rate 8.1%)"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts12/spacing/criteria.py (uncertain-space recall criterion in A2); scripts12/REPORT12_SPACING.md section A3."
+  G2:
+    status: "detectable"
+    evidence: "scripts12/REPORT12_SPACING.md, 'What the tests can and cannot see': deleted and inserted spaces at 10% or more are visible; flagged uncertain spaces are tested directly."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #65."
+  G4:
+    status: "consistent"
+    evidence: "scripts12/REPORT12_SPACING.md: uncertain spaces carry MI 0.63 bits (certain 0.23, word-interior 1.57); joined form is a word type for 42.8% of uncertain spaces vs 5.9% of certain ones (shuffle null 8.1%, z +74). scripts13/REPORT13_HYBRID_COMPOUNDS_PHRASES.md compounds: bigram-attested splits z +5.2 (within-line) and +9.4 (within-page), handed to #65."
+  G5:
+    status: "untested"
+    evidence: "Not repeated on a second transliteration."
+verdict: "Supported for the transcription's uncertain spaces only: they behave like word-internal gaps far more than certain spaces do. No claim about spaces in general or about what the joined units mean."

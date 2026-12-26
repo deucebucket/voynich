@@ -1,0 +1,1115 @@
+{
+ "funnel": {
+  "paragraph_starts_in_transcription": 713,
+  "on_mapped_pages": 197,
+  "first_word_has_gallows": 192,
+  "stroke_traced": 170,
+  "mapping_tier": {
+   "None": 128,
+   "count": 46,
+   "prefix": 23
+  },
+  "usable_primary": 44,
+  "usable_extended": 14,
+  "usable_unclipped": 23,
+  "set_aside_for_noise": 0,
+  "by_hand": {
+   "1": 23,
+   "2": 13,
+   "3": 8
+  },
+  "by_section": {
+   "herbal": 32,
+   "biological": 4,
+   "stars": 8
+  },
+  "by_language": {
+   "A": 23,
+   "B": 21
+  }
+ },
+ "all": {
+  "n": 44,
+  "hits": 1,
+  "hit_rate": 0.022727272727272728,
+  "tol_px": 6,
+  "null_a_rate": 0.04312272727272727,
+  "null_a_expected": 0.04327441730174008,
+  "p_a": 0.8557144285571443,
+  "null_b_rate": 0.06282727272727273,
+  "p_b": 0.9612038796120388,
+  "null_a_95": [
+   0.0,
+   0.11363636363636363
+  ],
+  "null_b_95": [
+   0.0,
+   0.13636363636363635
+  ],
+  "verdict": "FAIL",
+  "landing": {
+   "gallows word: inner glyph": 38,
+   "gallows word: last glyph": 3,
+   "next word: first glyph": 1,
+   "next word: inner glyph": 1,
+   "later word: first glyph": 1
+  }
+ },
+ "extended": {
+  "n": 14,
+  "hits": 1,
+  "hit_rate": 0.07142857142857142,
+  "tol_px": 6,
+  "null_a_rate": 0.038478571428571424,
+  "null_a_expected": 0.03792753448946103,
+  "p_a": 0.42475752424757524,
+  "null_b_rate": 0.14695714285714284,
+  "p_b": 0.9061093890610938,
+  "null_a_95": [
+   0.0,
+   0.14285714285714285
+  ],
+  "null_b_95": [
+   0.0,
+   0.35714285714285715
+  ],
+  "verdict": "FAIL",
+  "landing": {
+   "gallows word: inner glyph": 9,
+   "gallows word: last glyph": 2,
+   "next word: first glyph": 1,
+   "next word: inner glyph": 1,
+   "later word: first glyph": 1
+  }
+ },
+ "unclipped": {
+  "n": 23,
+  "hits": 1,
+  "hit_rate": 0.043478260869565216,
+  "tol_px": 6,
+  "null_a_rate": 0.04328695652173913,
+  "null_a_expected": 0.04370403744033386,
+  "p_a": 0.6425357464253575,
+  "null_b_rate": 0.05607826086956522,
+  "p_b": 0.7709229077092291,
+  "null_a_95": [
+   0.0,
+   0.13043478260869565
+  ],
+  "null_b_95": [
+   0.0,
+   0.13043478260869565
+  ],
+  "verdict": "FAIL",
+  "landing": {
+   "gallows word: inner glyph": 17,
+   "gallows word: last glyph": 3,
+   "next word: first glyph": 1,
+   "next word: inner glyph": 1,
+   "later word: first glyph": 1
+  }
+ },
+ "unclipped_extended": {
+  "n": 7,
+  "hits": 1,
+  "hit_rate": 0.14285714285714285,
+  "tol_px": 6,
+  "null_a_rate": 0.03785714285714286,
+  "null_a_expected": 0.03814339405009605,
+  "p_a": 0.23797620237976203,
+  "null_b_rate": 0.18178571428571427,
+  "p_b": 0.8101189881011899,
+  "null_a_95": [
+   0.0,
+   0.2857142857142857
+  ],
+  "null_b_95": [
+   0.0,
+   0.42857142857142855
+  ],
+  "verdict": "FAIL",
+  "landing": {
+   "gallows word: last glyph": 2,
+   "gallows word: inner glyph": 2,
+   "next word: first glyph": 1,
+   "next word: inner glyph": 1,
+   "later word: first glyph": 1
+  }
+ },
+ "deciding_set": "all",
+ "verdict": "FAIL",
+ "sensitivity": {
+  "tol_0px": {
+   "n": 44,
+   "hits": 1,
+   "hit_rate": 0.022727272727272728,
+   "tol_px": 0,
+   "null_a_rate": 0.03465454545454545,
+   "null_a_expected": 0.03482909082271218,
+   "p_a": 0.788021197880212,
+   "null_b_rate": 0.051370454545454546,
+   "p_b": 0.9243075692430757,
+   "null_a_95": [
+    0.0,
+    0.09090909090909091
+   ],
+   "null_b_95": [
+    0.0,
+    0.11363636363636363
+   ],
+   "verdict": "FAIL",
+   "landing": {
+    "gallows word: inner glyph": 38,
+    "gallows word: last glyph": 3,
+    "next word: first glyph": 1,
+    "next word: inner glyph": 1,
+    "later word: first glyph": 1
+   }
+  },
+  "tol_12px": {
+   "n": 44,
+   "hits": 2,
+   "hit_rate": 0.045454545454545456,
+   "tol_px": 12,
+   "null_a_rate": 0.05135454545454545,
+   "null_a_expected": 0.05171974378076798,
+   "p_a": 0.6691330866913309,
+   "null_b_rate": 0.07515681818181819,
+   "p_b": 0.8924107589241076,
+   "null_a_95": [
+    0.0,
+    0.11363636363636363
+   ],
+   "null_b_95": [
+    0.022727272727272728,
+    0.13636363636363635
+   ],
+   "verdict": "FAIL",
+   "landing": {
+    "gallows word: inner glyph": 38,
+    "gallows word: last glyph": 3,
+    "next word: first glyph": 2,
+    "later word: first glyph": 1
+   }
+  },
+  "swaps_within_hand": {
+   "n": 44,
+   "hits": 1,
+   "hit_rate": 0.022727272727272728,
+   "tol_px": 6,
+   "null_a_rate": 0.04312272727272727,
+   "null_a_expected": 0.04327441730174008,
+   "p_a": 0.8557144285571443,
+   "null_b_rate": 0.06299545454545454,
+   "p_b": 0.9651034896510349,
+   "null_a_95": [
+    0.0,
+    0.11363636363636363
+   ],
+   "null_b_95": [
+    0.0,
+    0.13636363636363635
+   ],
+   "verdict": "FAIL",
+   "landing": {
+    "gallows word: inner glyph": 38,
+    "gallows word: last glyph": 3,
+    "next word: first glyph": 1,
+    "next word: inner glyph": 1,
+    "later word: first glyph": 1
+   }
+  },
+  "both_mapping_tiers": {
+   "n": 64,
+   "hits": 3,
+   "hit_rate": 0.046875,
+   "tol_px": 6,
+   "null_a_rate": 0.0433421875,
+   "null_a_expected": 0.04319416971664004,
+   "p_a": 0.5368463153684632,
+   "null_b_rate": 0.0595171875,
+   "p_b": 0.7775222477752225,
+   "null_a_95": [
+    0.0,
+    0.09375
+   ],
+   "null_b_95": [
+    0.015625,
+    0.109375
+   ],
+   "verdict": "FAIL",
+   "landing": {
+    "gallows word: inner glyph": 56,
+    "gallows word: last glyph": 3,
+    "next word: first glyph": 3,
+    "next word: inner glyph": 1,
+    "later word: first glyph": 1
+   }
+  },
+  "both_mapping_tiers_extended": {
+   "n": 22,
+   "hits": 3,
+   "hit_rate": 0.13636363636363635,
+   "tol_px": 6,
+   "null_a_rate": 0.03857272727272727,
+   "null_a_expected": 0.03816665211590427,
+   "p_a": 0.05089491050894911,
+   "null_b_rate": 0.14495,
+   "p_b": 0.662033796620338,
+   "null_a_95": [
+    0.0,
+    0.13636363636363635
+   ],
+   "null_b_95": [
+    0.045454545454545456,
+    0.2727272727272727
+   ],
+   "verdict": "FAIL",
+   "landing": {
+    "gallows word: inner glyph": 15,
+    "next word: first glyph": 3,
+    "gallows word: last glyph": 2,
+    "next word: inner glyph": 1,
+    "later word: first glyph": 1
+   }
+  },
+  "no_noise_gate": {
+   "n": 44,
+   "hits": 1,
+   "hit_rate": 0.022727272727272728,
+   "tol_px": 6,
+   "null_a_rate": 0.04312272727272727,
+   "null_a_expected": 0.04327441730174008,
+   "p_a": 0.8557144285571443,
+   "null_b_rate": 0.06282727272727273,
+   "p_b": 0.9612038796120388,
+   "null_a_95": [
+    0.0,
+    0.11363636363636363
+   ],
+   "null_b_95": [
+    0.0,
+    0.13636363636363635
+   ],
+   "verdict": "FAIL",
+   "landing": {
+    "gallows word: inner glyph": 38,
+    "gallows word: last glyph": 3,
+    "next word: first glyph": 1,
+    "next word: inner glyph": 1,
+    "later word: first glyph": 1
+   }
+  },
+  "unclipped_trace_everywhere": {
+   "n": 44,
+   "hits": 2,
+   "hit_rate": 0.045454545454545456,
+   "tol_px": 6,
+   "null_a_rate": 0.043197727272727277,
+   "null_a_expected": 0.04350847940607445,
+   "p_a": 0.577042295770423,
+   "null_b_rate": 0.07285909090909092,
+   "p_b": 0.8779122087791221,
+   "null_a_95": [
+    0.0,
+    0.11363636363636363
+   ],
+   "null_b_95": [
+    0.022727272727272728,
+    0.13636363636363635
+   ],
+   "verdict": "FAIL",
+   "landing": {
+    "gallows word: inner glyph": 36,
+    "gallows word: last glyph": 4,
+    "next word: first glyph": 2,
+    "next word: inner glyph": 1,
+    "later word: first glyph": 1
+   }
+  },
+  "strict_pages_only": {
+   "n": 35,
+   "hits": 1,
+   "hit_rate": 0.02857142857142857,
+   "tol_px": 6,
+   "null_a_rate": 0.04510857142857143,
+   "null_a_expected": 0.044121697072811064,
+   "p_a": 0.8094190580941906,
+   "null_b_rate": 0.054837142857142855,
+   "p_b": 0.8926107389261074,
+   "null_a_95": [
+    0.0,
+    0.11428571428571428
+   ],
+   "null_b_95": [
+    0.0,
+    0.11428571428571428
+   ],
+   "verdict": "FAIL",
+   "landing": {
+    "gallows word: inner glyph": 30,
+    "gallows word: last glyph": 2,
+    "next word: first glyph": 1,
+    "next word: inner glyph": 1,
+    "later word: first glyph": 1
+   }
+  }
+ },
+ "exploratory_any_following_word_first_glyph": {
+  "n": 44,
+  "hits": 2,
+  "hit_rate": 0.045454545454545456,
+  "null_b_rate": 0.06534318181818183,
+  "p_b": 0.8334166583341666,
+  "note": "not pre-registered; only words inside the checked part of the line count",
+  "extended": {
+   "n": 14,
+   "hits": 2,
+   "null_b_rate": 0.1573,
+   "p_b": 0.6957304269573042
+  }
+ },
+ "post_hoc_word_boundary_zone": {
+  "sets": {
+   "all": {
+    "n": 44,
+    "in_zone": 5,
+    "share": 0.11363636363636363,
+    "null_b_share": 0.167625,
+    "p_b": 0.9425287356321839
+   },
+   "extended": {
+    "n": 14,
+    "in_zone": 4,
+    "share": 0.2857142857142857,
+    "null_b_share": 0.4241428571428571,
+    "p_b": 0.9365317341329336
+   },
+   "unclipped": {
+    "n": 23,
+    "in_zone": 5,
+    "share": 0.21739130434782608,
+    "null_b_share": 0.1676086956521739,
+    "p_b": 0.30484757621189407
+   },
+   "unclipped_extended": {
+    "n": 7,
+    "in_zone": 4,
+    "share": 0.5714285714285714,
+    "null_b_share": 0.46364285714285713,
+    "p_b": 0.3868065967016492
+   }
+  },
+  "note": "defined AFTER the primary result was seen; a lead, not a test"
+ },
+ "by_group": {
+  "hd=1": {
+   "n": 23,
+   "hits": 1,
+   "extended": 7,
+   "median_length": 0.6891891891891891
+  },
+  "hd=2": {
+   "n": 13,
+   "hits": 0,
+   "extended": 4,
+   "median_length": 0.890625
+  },
+  "hd=3": {
+   "n": 8,
+   "hits": 0,
+   "extended": 3,
+   "median_length": 0.7652947719688543
+  },
+  "se=biological": {
+   "n": 4,
+   "hits": 0,
+   "extended": 3,
+   "median_length": 2.189098998887653
+  },
+  "se=herbal": {
+   "n": 32,
+   "hits": 1,
+   "extended": 8,
+   "median_length": 0.6901828298887123
+  },
+  "se=stars": {
+   "n": 8,
+   "hits": 0,
+   "extended": 3,
+   "median_length": 0.7652947719688543
+  },
+  "cu=A": {
+   "n": 23,
+   "hits": 1,
+   "extended": 7,
+   "median_length": 0.6891891891891891
+  },
+  "cu=B": {
+   "n": 21,
+   "hits": 0,
+   "extended": 7,
+   "median_length": 0.8064516129032258
+  }
+ },
+ "paragraphs": [
+  {
+   "line_id": "f4r:1",
+   "hand": "1",
+   "section": "herbal",
+   "gallows": "k",
+   "length": 0.375,
+   "angle": null,
+   "end_form": "plain",
+   "clipped": false,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -227.0,
+   "g2_width_px": 53.7
+  },
+  {
+   "line_id": "f9v:1",
+   "hand": "1",
+   "section": "herbal",
+   "gallows": "f",
+   "length": 1.885,
+   "angle": 5.236499725030445,
+   "end_form": "upturned",
+   "clipped": false,
+   "hit": false,
+   "landing": "gallows word: last glyph",
+   "endpoint_minus_g2_start_px": -31.0,
+   "g2_width_px": 26.3
+  },
+  {
+   "line_id": "f10v:1",
+   "hand": "1",
+   "section": "herbal",
+   "gallows": "p",
+   "length": 2.22,
+   "angle": 15.429942921988278,
+   "end_form": "upturned",
+   "clipped": false,
+   "hit": true,
+   "landing": "next word: first glyph",
+   "endpoint_minus_g2_start_px": 32.0,
+   "g2_width_px": 37.2
+  },
+  {
+   "line_id": "f15v:1",
+   "hand": "1",
+   "section": "herbal",
+   "gallows": "p",
+   "length": 1.413,
+   "angle": 21.313750199093196,
+   "end_form": "plain",
+   "clipped": false,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -103.0,
+   "g2_width_px": 35.5
+  },
+  {
+   "line_id": "f16r:10",
+   "hand": "1",
+   "section": "herbal",
+   "gallows": "t",
+   "length": 0.689,
+   "angle": 8.494893474418307,
+   "end_form": "plain",
+   "clipped": true,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -137.0,
+   "g2_width_px": 36.8
+  },
+  {
+   "line_id": "f18r:1",
+   "hand": "1",
+   "section": "herbal",
+   "gallows": "p",
+   "length": 3.539,
+   "angle": 3.4713275148366285,
+   "end_form": "upturned",
+   "clipped": false,
+   "hit": false,
+   "landing": "next word: inner glyph",
+   "endpoint_minus_g2_start_px": 34.0,
+   "g2_width_px": 26.0
+  },
+  {
+   "line_id": "f18v:1",
+   "hand": "1",
+   "section": "herbal",
+   "gallows": "t",
+   "length": 0.9,
+   "angle": 25.27848281245929,
+   "end_form": "upturned",
+   "clipped": false,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -102.0,
+   "g2_width_px": 56.0
+  },
+  {
+   "line_id": "f20r:1",
+   "hand": "1",
+   "section": "herbal",
+   "gallows": "k",
+   "length": 0.55,
+   "angle": 11.328766139607504,
+   "end_form": "downturned",
+   "clipped": false,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -210.0,
+   "g2_width_px": 56.7
+  },
+  {
+   "line_id": "f20r:9",
+   "hand": "1",
+   "section": "herbal",
+   "gallows": "f",
+   "length": 0.857,
+   "angle": 1.0434491875245855,
+   "end_form": "plain",
+   "clipped": true,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -214.0,
+   "g2_width_px": 102.0
+  },
+  {
+   "line_id": "f20v:1",
+   "hand": "1",
+   "section": "herbal",
+   "gallows": "f",
+   "length": 3.786,
+   "angle": 6.563790295641554,
+   "end_form": "upturned",
+   "clipped": false,
+   "hit": false,
+   "landing": "later word: first glyph",
+   "endpoint_minus_g2_start_px": 97.0,
+   "g2_width_px": 34.7
+  },
+  {
+   "line_id": "f21v:1",
+   "hand": "1",
+   "section": "herbal",
+   "gallows": "t",
+   "length": 0.364,
+   "angle": null,
+   "end_form": "downturned",
+   "clipped": false,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -222.0,
+   "g2_width_px": 60.0
+  },
+  {
+   "line_id": "f23v:6",
+   "hand": "1",
+   "section": "herbal",
+   "gallows": "t",
+   "length": 0.579,
+   "angle": 12.199658996046088,
+   "end_form": "upturned",
+   "clipped": true,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -137.0,
+   "g2_width_px": 89.0
+  },
+  {
+   "line_id": "f29v:1",
+   "hand": "1",
+   "section": "herbal",
+   "gallows": "k",
+   "length": 0.81,
+   "angle": 18.86329531051128,
+   "end_form": "downturned",
+   "clipped": false,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -104.0,
+   "g2_width_px": 93.0
+  },
+  {
+   "line_id": "f31r:10",
+   "hand": "2",
+   "section": "herbal",
+   "gallows": "t",
+   "length": 0.296,
+   "angle": null,
+   "end_form": "downturned",
+   "clipped": true,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -127.0,
+   "g2_width_px": 90.0
+  },
+  {
+   "line_id": "f32r:6",
+   "hand": "1",
+   "section": "herbal",
+   "gallows": "f",
+   "length": 0.743,
+   "angle": 51.073595048506554,
+   "end_form": "both",
+   "clipped": false,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -85.0,
+   "g2_width_px": 33.0
+  },
+  {
+   "line_id": "f32v:1",
+   "hand": "1",
+   "section": "herbal",
+   "gallows": "k",
+   "length": 0.287,
+   "angle": null,
+   "end_form": "downturned",
+   "clipped": false,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -262.0,
+   "g2_width_px": 58.7
+  },
+  {
+   "line_id": "f37r:4",
+   "hand": "1",
+   "section": "herbal",
+   "gallows": "p",
+   "length": 0.636,
+   "angle": 10.520784313874396,
+   "end_form": "upturned",
+   "clipped": true,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -214.0,
+   "g2_width_px": 36.5
+  },
+  {
+   "line_id": "f37v:8",
+   "hand": "1",
+   "section": "herbal",
+   "gallows": "t",
+   "length": 0.588,
+   "angle": 19.753398109114432,
+   "end_form": "downturned",
+   "clipped": false,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -59.0,
+   "g2_width_px": 64.9
+  },
+  {
+   "line_id": "f39r:6",
+   "hand": "2",
+   "section": "herbal",
+   "gallows": "p",
+   "length": 0.97,
+   "angle": 18.05088628734803,
+   "end_form": "plain",
+   "clipped": true,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -142.0,
+   "g2_width_px": 73.0
+  },
+  {
+   "line_id": "f40r:8",
+   "hand": "2",
+   "section": "herbal",
+   "gallows": "k",
+   "length": 0.379,
+   "angle": null,
+   "end_form": "downturned",
+   "clipped": true,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -124.0,
+   "g2_width_px": 48.7
+  },
+  {
+   "line_id": "f42r:16",
+   "hand": "1",
+   "section": "herbal",
+   "gallows": "p",
+   "length": 1.81,
+   "angle": -4.940280497818525,
+   "end_form": "plain",
+   "clipped": false,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -109.0,
+   "g2_width_px": 79.0
+  },
+  {
+   "line_id": "f43r:1",
+   "hand": "2",
+   "section": "herbal",
+   "gallows": "t",
+   "length": 0.691,
+   "angle": 36.03060395539777,
+   "end_form": "upturned",
+   "clipped": false,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -179.0,
+   "g2_width_px": 37.0
+  },
+  {
+   "line_id": "f43r:10",
+   "hand": "2",
+   "section": "herbal",
+   "gallows": "p",
+   "length": 2.109,
+   "angle": 0.5846673452682142,
+   "end_form": "plain",
+   "clipped": true,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -37.0,
+   "g2_width_px": 47.0
+  },
+  {
+   "line_id": "f43v:6",
+   "hand": "2",
+   "section": "herbal",
+   "gallows": "t",
+   "length": 0.4,
+   "angle": null,
+   "end_form": "downturned",
+   "clipped": true,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -233.0,
+   "g2_width_px": 29.4
+  },
+  {
+   "line_id": "f44r:5",
+   "hand": "1",
+   "section": "herbal",
+   "gallows": "t",
+   "length": 0.625,
+   "angle": 22.77694844386354,
+   "end_form": "downturned",
+   "clipped": true,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -82.0,
+   "g2_width_px": 64.0
+  },
+  {
+   "line_id": "f44r:8",
+   "hand": "1",
+   "section": "herbal",
+   "gallows": "p",
+   "length": 1.338,
+   "angle": -20.25923885928888,
+   "end_form": "downturned",
+   "clipped": false,
+   "hit": false,
+   "landing": "gallows word: last glyph",
+   "endpoint_minus_g2_start_px": -31.0,
+   "g2_width_px": 26.3
+  },
+  {
+   "line_id": "f46r:6",
+   "hand": "2",
+   "section": "herbal",
+   "gallows": "t",
+   "length": 0.466,
+   "angle": 4.4140785178981305,
+   "end_form": "plain",
+   "clipped": true,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -84.0,
+   "g2_width_px": 25.8
+  },
+  {
+   "line_id": "f50v:1",
+   "hand": "2",
+   "section": "herbal",
+   "gallows": "t",
+   "length": 0.931,
+   "angle": 32.3133846250176,
+   "end_form": "downturned",
+   "clipped": false,
+   "hit": false,
+   "landing": "gallows word: last glyph",
+   "endpoint_minus_g2_start_px": -82.0,
+   "g2_width_px": 25.0
+  },
+  {
+   "line_id": "f51r:1",
+   "hand": "1",
+   "section": "herbal",
+   "gallows": "t",
+   "length": 0.407,
+   "angle": null,
+   "end_form": "downturned",
+   "clipped": false,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -236.0,
+   "g2_width_px": 25.8
+  },
+  {
+   "line_id": "f55r:1",
+   "hand": "2",
+   "section": "herbal",
+   "gallows": "p",
+   "length": 0.891,
+   "angle": 22.591594515061516,
+   "end_form": "upturned",
+   "clipped": false,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -186.0,
+   "g2_width_px": 77.0
+  },
+  {
+   "line_id": "f79r:7",
+   "hand": "2",
+   "section": "biological",
+   "gallows": "p",
+   "length": 2.362,
+   "angle": 3.3379385157119543,
+   "end_form": "upturned",
+   "clipped": true,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -91.0,
+   "g2_width_px": 22.3
+  },
+  {
+   "line_id": "f79r:35",
+   "hand": "2",
+   "section": "biological",
+   "gallows": "p",
+   "length": 2.903,
+   "angle": 0.49914421014807414,
+   "end_form": "plain",
+   "clipped": true,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -86.0,
+   "g2_width_px": 58.0
+  },
+  {
+   "line_id": "f80v:30",
+   "hand": "2",
+   "section": "biological",
+   "gallows": "p",
+   "length": 2.016,
+   "angle": -3.9114810014058987,
+   "end_form": "plain",
+   "clipped": true,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -97.0,
+   "g2_width_px": 54.0
+  },
+  {
+   "line_id": "f81r:1",
+   "hand": "2",
+   "section": "biological",
+   "gallows": "p",
+   "length": 0.69,
+   "angle": 75.57155185019437,
+   "end_form": "upturned",
+   "clipped": false,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -266.0,
+   "g2_width_px": 23.9
+  },
+  {
+   "line_id": "f93v:1",
+   "hand": "1",
+   "section": "herbal",
+   "gallows": "p",
+   "length": 0.532,
+   "angle": 27.981902844600643,
+   "end_form": "downturned",
+   "clipped": false,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -196.0,
+   "g2_width_px": 23.9
+  },
+  {
+   "line_id": "f96r:1",
+   "hand": "1",
+   "section": "herbal",
+   "gallows": "t",
+   "length": 0.359,
+   "angle": null,
+   "end_form": "plain",
+   "clipped": false,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -79.0,
+   "g2_width_px": 47.0
+  },
+  {
+   "line_id": "f112v:11",
+   "hand": "3",
+   "section": "stars",
+   "gallows": "t",
+   "length": 0.176,
+   "angle": null,
+   "end_form": "downturned",
+   "clipped": true,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -142.0,
+   "g2_width_px": 54.0
+  },
+  {
+   "line_id": "f112v:27",
+   "hand": "3",
+   "section": "stars",
+   "gallows": "p",
+   "length": 0.167,
+   "angle": null,
+   "end_form": "downturned",
+   "clipped": true,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -195.0,
+   "g2_width_px": 48.0
+  },
+  {
+   "line_id": "f115v:1",
+   "hand": "3",
+   "section": "stars",
+   "gallows": "t",
+   "length": 0.724,
+   "angle": -35.235117660164356,
+   "end_form": "downturned",
+   "clipped": false,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -194.0,
+   "g2_width_px": 23.0
+  },
+  {
+   "line_id": "f115v:18",
+   "hand": "3",
+   "section": "stars",
+   "gallows": "p",
+   "length": 2.565,
+   "angle": 0.8008001892223203,
+   "end_form": "plain",
+   "clipped": true,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -113.0,
+   "g2_width_px": 85.0
+  },
+  {
+   "line_id": "f115v:29",
+   "hand": "3",
+   "section": "stars",
+   "gallows": "p",
+   "length": 1.656,
+   "angle": 11.139153533026294,
+   "end_form": "upturned",
+   "clipped": true,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -53.0,
+   "g2_width_px": 56.2
+  },
+  {
+   "line_id": "f115v:31",
+   "hand": "3",
+   "section": "stars",
+   "gallows": "p",
+   "length": 2.742,
+   "angle": -1.2377890182007834,
+   "end_form": "plain",
+   "clipped": true,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -77.0,
+   "g2_width_px": 25.0
+  },
+  {
+   "line_id": "f115v:34",
+   "hand": "3",
+   "section": "stars",
+   "gallows": "t",
+   "length": 0.712,
+   "angle": 0.9215180363595897,
+   "end_form": "plain",
+   "clipped": true,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -114.0,
+   "g2_width_px": 54.3
+  },
+  {
+   "line_id": "f115v:37",
+   "hand": "3",
+   "section": "stars",
+   "gallows": "t",
+   "length": 0.806,
+   "angle": -9.247675126602315,
+   "end_form": "plain",
+   "clipped": true,
+   "hit": false,
+   "landing": "gallows word: inner glyph",
+   "endpoint_minus_g2_start_px": -141.0,
+   "g2_width_px": 81.0
+  }
+ ],
+ "validation_f20v_p1": {
+  "tier": "count",
+  "in_primary_set": true,
+  "endpoint_x_crop": 284,
+  "endpoint_x_page_deskewed": 1077.0,
+  "length_line_heights": 3.7857142857142856,
+  "end_form": "upturned",
+  "floating": true,
+  "words": [
+   "faiis",
+   "ar",
+   "okoy",
+   "shy"
+  ],
+  "blobs": [
+   [
+    52,
+    178
+   ],
+   [
+    187,
+    253
+   ],
+   [
+    265,
+    421
+   ],
+   [
+    448,
+    939
+   ],
+   [
+    977,
+    1116
+   ],
+   [
+    1138,
+    1307
+   ]
+  ],
+  "landing": "later word: first glyph"
+ }
+}

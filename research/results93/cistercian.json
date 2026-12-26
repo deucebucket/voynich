@@ -1,0 +1,466 @@
+{
+ "reachable": {
+  "M1": {
+   "QTR": [
+    0,
+    1,
+    3,
+    5,
+    7,
+    9
+   ],
+   "QTL": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    7,
+    9
+   ],
+   "QBR": [
+    0,
+    2,
+    9
+   ],
+   "QBL": [
+    0,
+    1,
+    2
+   ]
+  },
+  "M2": {
+   "QTR": [
+    0,
+    1,
+    3,
+    5,
+    7
+   ],
+   "QTL": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    7
+   ],
+   "QBR": [
+    0,
+    2,
+    9
+   ],
+   "QBL": [
+    0,
+    1,
+    2
+   ]
+  },
+  "M3": {
+   "QTR": [
+    0,
+    1,
+    3,
+    5,
+    7,
+    9
+   ],
+   "QTL": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    9
+   ],
+   "QBR": [
+    0,
+    2,
+    8
+   ],
+   "QBL": [
+    0,
+    1,
+    2
+   ]
+  }
+ },
+ "M1": {
+  "a_band": {
+   "obs": 0.0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "ratio": null,
+   "p": 1.0,
+   "n_perm": 1999,
+   "random_book_share_ge_obs": 1.0,
+   "untestable_by_construction": true
+  },
+  "b_book": {
+   "obs": 0.11756671511968324,
+   "null_mean": 0.10927940917557669,
+   "null_sd": 0.008203605343673027,
+   "z": 1.0102029043240213,
+   "ratio": 1.0758359329230225,
+   "p": 0.332,
+   "n_perm": 1999,
+   "p_holm": 0.664,
+   "holm_sig": false
+  },
+  "b_section": {
+   "obs": 0.07786752450664727,
+   "null_mean": 0.03897556661853065,
+   "null_sd": 0.027044421908836443,
+   "z": 1.4380768802977866,
+   "ratio": 1.997854842464964,
+   "p": 0.149,
+   "n_perm": 1999,
+   "p_holm": 0.44699999999999995,
+   "holm_sig": false
+  },
+  "c_step1": {
+   "obs": 0.06338028169014084,
+   "null_mean": 0.06613165737798476,
+   "null_sd": 0.009074324504426114,
+   "z": -0.30320446293296033,
+   "ratio": 0.9583954826337098,
+   "p": 0.659,
+   "n_perm": 1999,
+   "p_holm": 0.664,
+   "holm_sig": false
+  },
+  "c_step1_first_prereg": {
+   "obs": 0.0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "ratio": null,
+   "p": 1.0,
+   "n_perm": 1999
+  },
+  "readings_top": [
+   [
+    59,
+    172
+   ],
+   [
+    9,
+    75
+   ],
+   [
+    99,
+    70
+   ],
+   [
+    57,
+    58
+   ],
+   [
+    97,
+    38
+   ],
+   [
+    79,
+    29
+   ],
+   [
+    47,
+    23
+   ],
+   [
+    49,
+    23
+   ],
+   [
+    2057,
+    16
+   ],
+   [
+    77,
+    16
+   ],
+   [
+    19,
+    15
+   ],
+   [
+    2259,
+    14
+   ],
+   [
+    17,
+    9
+   ],
+   [
+    2257,
+    8
+   ],
+   [
+    55,
+    7
+   ]
+  ],
+  "n_distinct": 42
+ },
+ "M2": {
+  "a_band": {
+   "obs": 0.0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "ratio": null,
+   "p": 1.0,
+   "n_perm": 1999,
+   "random_book_share_ge_obs": 1.0,
+   "untestable_by_construction": true
+  },
+  "b_book": {
+   "obs": 0.1667458976236245,
+   "null_mean": 0.16028532963363265,
+   "null_sd": 0.008536896210524227,
+   "z": 0.7567818362401191,
+   "ratio": 1.0403066706401571,
+   "p": 0.465,
+   "n_perm": 1999
+  },
+  "b_section": {
+   "obs": 0.05873556116866073,
+   "null_mean": 0.026225063791128853,
+   "null_sd": 0.027751462482701873,
+   "z": 1.1714877152076733,
+   "ratio": 2.239672766345346,
+   "p": 0.2495,
+   "n_perm": 1999
+  },
+  "c_step1": {
+   "obs": 0.12441314553990611,
+   "null_mean": 0.12716217263561358,
+   "null_sd": 0.011289071943428526,
+   "z": -0.24351223107473463,
+   "ratio": 0.9783817228132389,
+   "p": 0.6255,
+   "n_perm": 1999
+  },
+  "c_step1_first_prereg": {
+   "obs": 0.0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "ratio": null,
+   "p": 1.0,
+   "n_perm": 1999
+  },
+  "readings_top": [
+   [
+    55,
+    250
+   ],
+   [
+    57,
+    96
+   ],
+   [
+    5,
+    76
+   ],
+   [
+    75,
+    30
+   ],
+   [
+    45,
+    24
+   ],
+   [
+    47,
+    23
+   ],
+   [
+    2057,
+    20
+   ],
+   [
+    2255,
+    16
+   ],
+   [
+    77,
+    16
+   ],
+   [
+    15,
+    15
+   ],
+   [
+    2257,
+    13
+   ],
+   [
+    17,
+    9
+   ],
+   [
+    957,
+    6
+   ],
+   [
+    51,
+    6
+   ],
+   [
+    955,
+    4
+   ]
+  ],
+  "n_distinct": 29
+ },
+ "M3": {
+  "a_band": {
+   "obs": 0.0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "ratio": null,
+   "p": 1.0,
+   "n_perm": 1999,
+   "random_book_share_ge_obs": 1.0,
+   "untestable_by_construction": true
+  },
+  "b_book": {
+   "obs": 0.11756671511968324,
+   "null_mean": 0.10898534242603962,
+   "null_sd": 0.008347171716973478,
+   "z": 1.0280575247055128,
+   "ratio": 1.0787387781019009,
+   "p": 0.3245,
+   "n_perm": 1999
+  },
+  "b_section": {
+   "obs": 0.07786752450664727,
+   "null_mean": 0.03672046934929181,
+   "null_sd": 0.028189880863255783,
+   "z": 1.4596392002134626,
+   "ratio": 2.120548181613834,
+   "p": 0.1445,
+   "n_perm": 1999
+  },
+  "c_step1": {
+   "obs": 0.06338028169014084,
+   "null_mean": 0.06593672423065994,
+   "null_sd": 0.009524715091821276,
+   "z": -0.26840094594685265,
+   "ratio": 0.9612288512911842,
+   "p": 0.645,
+   "n_perm": 1999
+  },
+  "c_step1_first_prereg": {
+   "obs": 0.0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "ratio": null,
+   "p": 1.0,
+   "n_perm": 1999
+  },
+  "readings_top": [
+   [
+    59,
+    172
+   ],
+   [
+    9,
+    75
+   ],
+   [
+    99,
+    70
+   ],
+   [
+    57,
+    58
+   ],
+   [
+    97,
+    38
+   ],
+   [
+    69,
+    29
+   ],
+   [
+    47,
+    23
+   ],
+   [
+    49,
+    23
+   ],
+   [
+    2057,
+    16
+   ],
+   [
+    67,
+    16
+   ],
+   [
+    19,
+    15
+   ],
+   [
+    2259,
+    14
+   ],
+   [
+    17,
+    9
+   ],
+   [
+    2257,
+    8
+   ],
+   [
+    55,
+    7
+   ]
+  ],
+  "n_distinct": 42
+ },
+ "positive_control": {
+  "detected": {
+   "b_book": 1.0,
+   "b_section": 1.0,
+   "c_step1": 0.71
+  },
+  "random_flagged": {
+   "b_book": 0.04,
+   "b_section": 0.035,
+   "c_step1": 0.075
+  },
+  "first_prereg_control": {
+   "b_book": 0.95,
+   "a_band_nonzero": 1.0
+  },
+  "note": "reachable readings increasing through the book, noise 0.15 inside the reachable set (PREREG93f); first_prereg_control = years 1300-1500 in free digit space, which the codebook cannot write"
+ },
+ "family": [
+  "b_book",
+  "b_section",
+  "c_step1"
+ ],
+ "verdict": "no numeral structure detected under the three fixed mappings and this codebook",
+ "powered_b_book": true,
+ "composite_readings": [],
+ "reachable_values_count": {
+  "M1": 378,
+  "M2": 270,
+  "M3": 378
+ },
+ "owner_1399_writable": {
+  "M1": false,
+  "M2": false,
+  "M3": false
+ }
+}

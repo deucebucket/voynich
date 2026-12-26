@@ -1,0 +1,138 @@
+{
+ "habits": "underpowered (Voynich planted-habit positive control failed): no section-controlled habit claimed",
+ "habits_controls": {
+  "negative_share_of_tests_passing": 0.0,
+  "negative_n_tests": 120,
+  "negative_ok": true,
+  "positive_voynich_share": 0.0,
+  "positive_voynich_ok": false,
+  "positive_voynich_omni_share": 0.0,
+  "positive_voynich_feature_share": {
+   "HB_2v3:sh": 0.15,
+   "HB_2v3:ckh": 0.0,
+   "HB_3v5:sh": 0.0,
+   "HB_3v5:ckh": 0.0
+  },
+  "positive_bede_share": 1.0,
+  "positive_bede_ok": true,
+  "standard_language_false_pass": false,
+  "timm_pass": {
+   "HB": true,
+   "HAB": false
+  }
+ },
+ "section_controlled_habits": {},
+ "omnibus_HB": {
+  "chi2": 382.0139845799984,
+  "null_mean": 142.36274451885095,
+  "null_sd": 54.51346115344779,
+  "z": 4.396184630188177,
+  "ratio": 2.683384517986825,
+  "p": 0.0017998200179982,
+  "groups": {
+   "2": 20,
+   "3": 6,
+   "5": 6
+  },
+  "n_units": 26
+ },
+ "timm_HB_pass": true,
+ "chronology_seriation": "uninformative (planted-drift positive control failed): no order reported as an order",
+ "seriation_gate_S_letter": {
+  "positive_pass": false,
+  "negative_pass": true
+ },
+ "seriation_gate_S_full": {
+  "positive_pass": false,
+  "negative_pass": true
+ },
+ "quire_gate": {
+  "positive_pass": false
+ },
+ "voynich_order_S_letter": [
+  "3",
+  "5",
+  "2",
+  "1",
+  "4"
+ ],
+ "voynich_order_support": 0.438,
+ "voynich_stable": false,
+ "currier_AB_rule_outcome": "inconsistent",
+ "currier_AB_reported_as": "uninformative (rests on 2a, whose positive control failed); rule outcome inconsistent",
+ "ink_usable_measures": [
+  "chroma",
+  "L"
+ ],
+ "ink_any_hand_contrast_holm_lt_0.01": false,
+ "codicology_agreement": {
+  "agree": 50,
+  "pairs": 50,
+  "null_mean": 38.764,
+  "p_one_sided": 9.999000099990002e-05
+ },
+ "codicology_controls": {
+  "positive_share_p_lt_0.01": 0.99,
+  "negative_share_p_lt_0.01": 0.01
+ },
+ "mixed_bifolia": [
+  {
+   "quire": "H",
+   "bifolium": 1,
+   "position": "outermost",
+   "leaves": [
+    {
+     "leaf": "a",
+     "pages": [
+      "f57r",
+      "f57v"
+     ],
+     "hands": [
+      "5",
+      "1"
+     ]
+    },
+    {
+     "leaf": "z",
+     "pages": [
+      "f66r",
+      "f66v"
+     ],
+     "hands": [
+      "5",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "quire": "T",
+   "bifolium": 2,
+   "position": "2 from outside",
+   "leaves": [
+    {
+     "leaf": "b",
+     "pages": [
+      "f104r",
+      "f104v"
+     ],
+     "hands": [
+      "3",
+      "3"
+     ]
+    },
+    {
+     "leaf": "y",
+     "pages": [
+      "f115r",
+      "f115v"
+     ],
+     "hands": [
+      "@",
+      "3"
+     ]
+    }
+   ]
+  }
+ ]
+}

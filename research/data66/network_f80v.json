@@ -1,0 +1,613 @@
+{
+ "page": "f80v",
+ "image": "0146-f80v.jpg",
+ "by": "pass1-C",
+ "nodes": [
+  {
+   "id": "N1",
+   "type": "source",
+   "box": [
+    0.21,
+    0.115,
+    0.34,
+    0.19
+   ],
+   "note": "scalloped canopy/cloud shape, blue drops fall from its lower fringe to about y=0.23; figure F1 rises from it"
+  },
+  {
+   "id": "N2",
+   "type": "source",
+   "box": [
+    0.2,
+    0.295,
+    0.31,
+    0.352
+   ],
+   "note": "faint scalloped shape with fringe, similar outline to N1; no drops, no figure"
+  },
+  {
+   "id": "N3",
+   "type": "vessel",
+   "box": [
+    0.2,
+    0.443,
+    0.295,
+    0.52
+   ],
+   "note": "bowl on pedestal with a little blue inside; holds F2"
+  },
+  {
+   "id": "N4",
+   "type": "vessel",
+   "box": [
+    0.19,
+    0.615,
+    0.29,
+    0.68
+   ],
+   "note": "tub with blue, narrows into a stem; holds F3"
+  },
+  {
+   "id": "N5",
+   "type": "outlet",
+   "point": [
+    0.235,
+    0.673
+   ],
+   "note": "top of small basin; streaks fall into it"
+  },
+  {
+   "id": "N6",
+   "type": "outlet",
+   "point": [
+    0.237,
+    0.727
+   ],
+   "note": "second small basin; streaks fall into it"
+  },
+  {
+   "id": "N7",
+   "type": "outlet",
+   "point": [
+    0.235,
+    0.782
+   ],
+   "note": "foot of column; faint streaks fall below"
+  },
+  {
+   "id": "N8",
+   "type": "pool",
+   "box": [
+    0.19,
+    0.855,
+    0.945,
+    0.945
+   ],
+   "outline": [
+    [
+     0.19,
+     0.89
+    ],
+    [
+     0.21,
+     0.865
+    ],
+    [
+     0.27,
+     0.87
+    ],
+    [
+     0.3,
+     0.875
+    ],
+    [
+     0.4,
+     0.89
+    ],
+    [
+     0.5,
+     0.875
+    ],
+    [
+     0.56,
+     0.88
+    ],
+    [
+     0.62,
+     0.905
+    ],
+    [
+     0.7,
+     0.89
+    ],
+    [
+     0.8,
+     0.865
+    ],
+    [
+     0.9,
+     0.865
+    ],
+    [
+     0.945,
+     0.88
+    ],
+    [
+     0.945,
+     0.93
+    ],
+    [
+     0.88,
+     0.945
+    ],
+    [
+     0.8,
+     0.93
+    ],
+    [
+     0.7,
+     0.945
+    ],
+    [
+     0.62,
+     0.93
+    ],
+    [
+     0.52,
+     0.945
+    ],
+    [
+     0.45,
+     0.935
+    ],
+    [
+     0.35,
+     0.92
+    ],
+    [
+     0.3,
+     0.935
+    ],
+    [
+     0.24,
+     0.93
+    ],
+    [
+     0.19,
+     0.91
+    ]
+   ],
+   "note": "long blue pool, pinched waist in middle, round left lobe"
+  },
+  {
+   "id": "N9",
+   "type": "source",
+   "box": [
+    0.84,
+    0.075,
+    0.935,
+    0.2
+   ],
+   "note": "scalloped blue-rimmed dome, drops fall from lower fringe; F9 rises from it"
+  },
+  {
+   "id": "N10",
+   "type": "vessel",
+   "box": [
+    0.84,
+    0.435,
+    0.935,
+    0.478
+   ],
+   "note": "open tub with blue; holds F10; wavy pipes run down from its bottom"
+  },
+  {
+   "id": "N11",
+   "type": "outlet",
+   "point": [
+    0.84,
+    0.405
+   ],
+   "note": "fringed drops falling from the raised hand of F10 into N10"
+  },
+  {
+   "id": "N12",
+   "type": "pool",
+   "box": [
+    0.8,
+    0.6,
+    0.95,
+    0.83
+   ],
+   "outline": [
+    [
+     0.84,
+     0.625
+    ],
+    [
+     0.8,
+     0.65
+    ],
+    [
+     0.8,
+     0.7
+    ],
+    [
+     0.85,
+     0.74
+    ],
+    [
+     0.87,
+     0.78
+    ],
+    [
+     0.89,
+     0.82
+    ],
+    [
+     0.905,
+     0.8
+    ],
+    [
+     0.93,
+     0.76
+    ],
+    [
+     0.945,
+     0.7
+    ],
+    [
+     0.945,
+     0.62
+    ],
+    [
+     0.92,
+     0.6
+    ],
+    [
+     0.88,
+     0.6
+    ]
+   ],
+   "note": "tall teardrop container, green wash in lower cone, holds F11 and F12; tail curves down to N8"
+  }
+ ],
+ "edges": [
+  {
+   "a": "N4",
+   "b": "N5",
+   "pa": [
+    0.235,
+    0.668
+   ],
+   "pb": [
+    0.235,
+    0.673
+   ],
+   "kind": "pipe",
+   "rule": "none",
+   "from": null
+  },
+  {
+   "a": "N5",
+   "b": "N6",
+   "pa": [
+    0.236,
+    0.7
+   ],
+   "pb": [
+    0.237,
+    0.725
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N5"
+  },
+  {
+   "a": "N6",
+   "b": "N7",
+   "pa": [
+    0.237,
+    0.745
+   ],
+   "pb": [
+    0.236,
+    0.775
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N6"
+  },
+  {
+   "a": "N7",
+   "b": "N8",
+   "pa": [
+    0.235,
+    0.8
+   ],
+   "pb": [
+    0.24,
+    0.875
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N7"
+  },
+  {
+   "a": "N11",
+   "b": "N10",
+   "pa": [
+    0.84,
+    0.41
+   ],
+   "pb": [
+    0.845,
+    0.447
+   ],
+   "kind": "stream",
+   "rule": "cue",
+   "from": "N11"
+  },
+  {
+   "a": "N10",
+   "b": "N12",
+   "pa": [
+    0.93,
+    0.47
+   ],
+   "pb": [
+    0.935,
+    0.615
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N10"
+  },
+  {
+   "a": "N12",
+   "b": "N8",
+   "pa": [
+    0.89,
+    0.82
+   ],
+   "pb": [
+    0.82,
+    0.858
+   ],
+   "kind": "pipe",
+   "rule": "gravity",
+   "from": "N12"
+  }
+ ],
+ "figures": [
+  {
+   "id": "F1",
+   "box": [
+    0.23,
+    0.035,
+    0.34,
+    0.14
+   ],
+   "head": [
+    0.266,
+    0.056
+   ],
+   "body": [
+    0.26,
+    0.1
+   ],
+   "node": "none",
+   "note": "rises from source N1"
+  },
+  {
+   "id": "F2",
+   "box": [
+    0.215,
+    0.362,
+    0.29,
+    0.47
+   ],
+   "head": [
+    0.253,
+    0.379
+   ],
+   "body": [
+    0.255,
+    0.42
+   ],
+   "node": "N3",
+   "note": null
+  },
+  {
+   "id": "F3",
+   "box": [
+    0.19,
+    0.56,
+    0.285,
+    0.665
+   ],
+   "head": [
+    0.255,
+    0.577
+   ],
+   "body": [
+    0.25,
+    0.62
+   ],
+   "node": "N4",
+   "note": null
+  },
+  {
+   "id": "F4",
+   "box": [
+    0.2,
+    0.81,
+    0.245,
+    0.89
+   ],
+   "head": [
+    0.222,
+    0.825
+   ],
+   "body": [
+    0.225,
+    0.86
+   ],
+   "node": "N8",
+   "note": "faint, partly overlapped by left lobe outline"
+  },
+  {
+   "id": "F5",
+   "box": [
+    0.265,
+    0.815,
+    0.34,
+    0.89
+   ],
+   "head": [
+    0.283,
+    0.833
+   ],
+   "body": [
+    0.29,
+    0.86
+   ],
+   "node": "N8",
+   "note": "standing, body enters water at about y=0.88"
+  },
+  {
+   "id": "F6",
+   "box": [
+    0.195,
+    0.875,
+    0.27,
+    0.935
+   ],
+   "head": [
+    0.223,
+    0.895
+   ],
+   "body": [
+    0.235,
+    0.91
+   ],
+   "node": "N8",
+   "note": "in the left lobe, drawn lying/curled"
+  },
+  {
+   "id": "F7",
+   "box": [
+    0.49,
+    0.85,
+    0.57,
+    0.94
+   ],
+   "head": [
+    0.525,
+    0.865
+   ],
+   "body": [
+    0.525,
+    0.9
+   ],
+   "node": "N8",
+   "note": null
+  },
+  {
+   "id": "F8",
+   "box": [
+    0.85,
+    0.845,
+    0.95,
+    0.93
+   ],
+   "head": [
+    0.886,
+    0.862
+   ],
+   "body": [
+    0.89,
+    0.9
+   ],
+   "node": "N8",
+   "note": "one arm outstretched to the right"
+  },
+  {
+   "id": "F9",
+   "box": [
+    0.875,
+    0.03,
+    0.945,
+    0.14
+   ],
+   "head": [
+    0.905,
+    0.05
+   ],
+   "body": [
+    0.91,
+    0.1
+   ],
+   "node": "none",
+   "note": "rises from source N9"
+  },
+  {
+   "id": "F10",
+   "box": [
+    0.855,
+    0.36,
+    0.945,
+    0.47
+   ],
+   "head": [
+    0.906,
+    0.375
+   ],
+   "body": [
+    0.91,
+    0.42
+   ],
+   "node": "N10",
+   "note": null
+  },
+  {
+   "id": "F11",
+   "box": [
+    0.87,
+    0.58,
+    0.95,
+    0.7
+   ],
+   "head": [
+    0.903,
+    0.597
+   ],
+   "body": [
+    0.91,
+    0.64
+   ],
+   "node": "N12",
+   "note": null
+  },
+  {
+   "id": "F12",
+   "box": [
+    0.8,
+    0.62,
+    0.89,
+    0.72
+   ],
+   "head": [
+    0.835,
+    0.655
+   ],
+   "body": [
+    0.84,
+    0.69
+   ],
+   "node": "N12",
+   "note": "diagonal, head to the left"
+  }
+ ],
+ "notes": "Left strip x<0.19 (hand/arm/figure fragments on underlying folded leaf) not recorded. Object held by F1 near top (long tube-like shape to x=0.40) not recorded as a node. Possible third figure (scaled lower body at x 0.92-0.95, y 0.65-0.75) inside N12 not counted separately. Edge N10->N12 and N7->N8 attachments are uncertain."
+}

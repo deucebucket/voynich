@@ -1,0 +1,1677 @@
+{
+ "voynich": {
+  "biological": {
+   "n_labels": 127,
+   "n_pages": 11,
+   "exact_same_page": {
+    "obs": 0.2440944881889764,
+    "null_mean": 0.23837795275590554,
+    "null_sd": 0.022944908121266754,
+    "z": 0.2491417879234136,
+    "ratio": 1.0239809737728744,
+    "p": 0.4785214785214785
+   },
+   "exact_page_pm1": {
+    "obs": 0.33858267716535434,
+    "null_mean": 0.36194488188976387,
+    "null_sd": 0.022393234265103812,
+    "z": -1.043270679341559,
+    "ratio": 0.9354536950420952,
+    "p": 0.8981018981018981
+   },
+   "one_edit_same_page_200perm": {
+    "obs": 0.5196850393700787,
+    "null_mean": 0.5100787401574803,
+    "null_sd": 0.024599718187722917,
+    "z": 0.39050444152618885,
+    "ratio": 1.0188329731398578,
+    "p": 0.4129353233830846
+   },
+   "pass": false,
+   "hits": [
+    "f75v:dal",
+    "f75v:l",
+    "f75v:lol",
+    "f75v:o",
+    "f75v:olol",
+    "f75v:otedy",
+    "f75v:oteey",
+    "f75v:qokal",
+    "f75v:qotedy",
+    "f75v:s",
+    "f77r:otedy",
+    "f77v:shedy",
+    "f77v:y",
+    "f78r:dar",
+    "f80r:okaly",
+    "f80r:olky",
+    "f81v:otain",
+    "f82r:okal",
+    "f82v:okain",
+    "f82v:olkeedy",
+    "f82v:olkol",
+    "f82v:oteedy",
+    "f83v:okaiin",
+    "f83v:okchdy",
+    "f84r:dshedy",
+    "f84r:okedy",
+    "f84r:or",
+    "f84r:otedy"
+   ],
+   "slot_of_hits": {
+    "obs": 0.03996880072517233,
+    "null_mean": 0.0886077745219976,
+    "null_sd": 0.02971228338539557,
+    "z": -1.636998852155964,
+    "ratio": 0.4510755511103572,
+    "p": 0.962037962037962,
+    "n_own": 89,
+    "n_other": 1066,
+    "own_dist": {
+     "P1": 0.079,
+     "P2": 0.135,
+     "P3": 0.101,
+     "MID": 0.483,
+     "L2": 0.124,
+     "L1": 0.079
+    },
+    "other_dist": {
+     "P1": 0.075,
+     "P2": 0.099,
+     "P3": 0.114,
+     "MID": 0.482,
+     "L2": 0.129,
+     "L1": 0.1
+    }
+   },
+   "p_holm_sections": 1.0
+  },
+  "pharmaceutical": {
+   "n_labels": 250,
+   "n_pages": 15,
+   "exact_same_page": {
+    "obs": 0.076,
+    "null_mean": 0.07064400000000001,
+    "null_sd": 0.011740319378070562,
+    "z": 0.4562056471823347,
+    "ratio": 1.0758167714172469,
+    "p": 0.3776223776223776
+   },
+   "exact_page_pm1": {
+    "obs": 0.128,
+    "null_mean": 0.131064,
+    "null_sd": 0.011783325114361852,
+    "z": -0.26002846991512785,
+    "ratio": 0.9766221082829761,
+    "p": 0.6583416583416584
+   },
+   "one_edit_same_page_200perm": {
+    "obs": 0.264,
+    "null_mean": 0.24262,
+    "null_sd": 0.017412973849732196,
+    "z": 1.2278201405745994,
+    "ratio": 1.0881213420163218,
+    "p": 0.13432835820895522
+   },
+   "pass": false,
+   "hits": [
+    "f102v1:okeody",
+    "f102v2:cheor",
+    "f102v2:os",
+    "f88r:okol",
+    "f89r1:chol",
+    "f89r2:cheody",
+    "f89r2:dy",
+    "f89r2:opcheor",
+    "f89v2:chody",
+    "f89v2:sheol",
+    "f99r:dar",
+    "f99r:okeoly",
+    "f99r:okor",
+    "f99r:r",
+    "f99v:chor",
+    "f99v:dar",
+    "f99v:doldam",
+    "f99v:oldy"
+   ],
+   "slot_of_hits": {
+    "obs": 0.10897435897435898,
+    "null_mean": 0.16621794871794873,
+    "null_sd": 0.05964162855145017,
+    "z": -0.9597925330661999,
+    "ratio": 0.6556112610875433,
+    "p": 0.8351648351648352,
+    "n_own": 24,
+    "n_other": 312,
+    "own_dist": {
+     "P1": 0.042,
+     "P2": 0.167,
+     "P3": 0.083,
+     "MID": 0.417,
+     "L2": 0.125,
+     "L1": 0.167
+    },
+    "other_dist": {
+     "P1": 0.048,
+     "P2": 0.125,
+     "P3": 0.083,
+     "MID": 0.519,
+     "L2": 0.106,
+     "L1": 0.119
+    }
+   },
+   "p_holm_sections": 1.0
+  },
+  "zodiac": {
+   "n_labels": 350,
+   "n_pages": 12,
+   "exact_same_page": {
+    "obs": 0.11714285714285715,
+    "null_mean": 0.09902285714285713,
+    "null_sd": 0.01173165816207595,
+    "z": 1.5445386960366074,
+    "ratio": 1.1829880547059843,
+    "p": 0.07892107892107893
+   },
+   "exact_page_pm1": {
+    "obs": 0.18857142857142858,
+    "null_mean": 0.1795257142857143,
+    "null_sd": 0.012108490663926835,
+    "z": 0.7470554784059876,
+    "ratio": 1.0503867332972594,
+    "p": 0.2677322677322677
+   },
+   "one_edit_same_page_200perm": {
+    "obs": 0.32285714285714284,
+    "null_mean": 0.3275714285714285,
+    "null_sd": 0.016973922339450113,
+    "z": -0.27773696733187686,
+    "ratio": 0.9856083733100742,
+    "p": 0.6467661691542289
+   },
+   "pass": false,
+   "hits": [
+    "f70v1:oteo",
+    "f70v2:al",
+    "f70v2:am",
+    "f70v2:ar",
+    "f70v2:arar",
+    "f70v2:ody",
+    "f70v2:otal",
+    "f70v2:otar",
+    "f71r:oteeol",
+    "f71r:oteos",
+    "f71v:aly",
+    "f71v:ar",
+    "f71v:otaiin",
+    "f71v:otar",
+    "f72r1:ar",
+    "f72r1:otaiin",
+    "f72r2:okal",
+    "f72r2:okaly",
+    "f72r2:okeey",
+    "f72r3:al",
+    "f72r3:ches",
+    "f72r3:o",
+    "f72r3:olaiin",
+    "f72r3:oteey",
+    "f72v2:air",
+    "f72v3:daiin",
+    "f72v3:okeeol",
+    "f72v3:oteey",
+    "f73r:ar",
+    "f73r:opaiin",
+    "f73v:otedy",
+    "f73v:oteody",
+    "f73v:y",
+    "f73v:ykeody"
+   ],
+   "slot_of_hits": {
+    "n_own": 0,
+    "n_other": 0,
+    "skipped": true
+   },
+   "p_holm_sections": 0.4735264735264736
+  },
+  "cosmological": {
+   "n_labels": 220,
+   "n_pages": 5,
+   "exact_same_page": {
+    "obs": 0.21363636363636362,
+    "null_mean": 0.19831363636363636,
+    "null_sd": 0.014020995085200343,
+    "z": 1.0928416406693522,
+    "ratio": 1.0772651218226408,
+    "p": 0.17582417582417584
+   },
+   "exact_page_pm1": {
+    "obs": 0.33636363636363636,
+    "null_mean": 0.3129181818181818,
+    "null_sd": 0.01323462269513229,
+    "z": 1.7715242123281545,
+    "ratio": 1.0749251910171116,
+    "p": 0.053946053946053944
+   },
+   "one_edit_same_page_200perm": {
+    "obs": 0.4590909090909091,
+    "null_mean": 0.4371136363636363,
+    "null_sd": 0.014249046327185218,
+    "z": 1.542367974854793,
+    "ratio": 1.0502781677325432,
+    "p": 0.07462686567164178
+   },
+   "pass": false,
+   "hits": [
+    "f67v2:am",
+    "f69r:al",
+    "f69r:ar",
+    "f69r:chey",
+    "f69r:daiin",
+    "f69r:dair",
+    "f69r:dal",
+    "f69r:dar",
+    "f69r:dy",
+    "f69r:okeey",
+    "f69r:yteey",
+    "fRos:cheky",
+    "fRos:d",
+    "fRos:l",
+    "fRos:o",
+    "fRos:odal",
+    "fRos:okar",
+    "fRos:okary",
+    "fRos:okchdy",
+    "fRos:okchy",
+    "fRos:okedy",
+    "fRos:okody",
+    "fRos:okor",
+    "fRos:opar",
+    "fRos:otdar",
+    "fRos:otedaiin",
+    "fRos:otedy",
+    "fRos:oteedy",
+    "fRos:oteey",
+    "fRos:otodar",
+    "fRos:otody",
+    "fRos:otol",
+    "fRos:qokal",
+    "fRos:sy",
+    "fRos:ykedy"
+   ],
+   "slot_of_hits": {
+    "obs": 0.3691880638445524,
+    "null_mean": 0.2791929215822346,
+    "null_sd": 0.0875402443965915,
+    "z": 1.0280430775884593,
+    "ratio": 1.322340343559929,
+    "p": 0.14385614385614387,
+    "n_own": 11,
+    "n_other": 131,
+    "own_dist": {
+     "P1": 0.455,
+     "P2": 0.0,
+     "P3": 0.182,
+     "MID": 0.182,
+     "L2": 0.091,
+     "L1": 0.091
+    },
+    "other_dist": {
+     "P1": 0.107,
+     "P2": 0.099,
+     "P3": 0.16,
+     "MID": 0.282,
+     "L2": 0.137,
+     "L1": 0.214
+    }
+   },
+   "p_holm_sections": 0.8791208791208792
+  },
+  "astronomical": {
+   "n_labels": 150,
+   "n_pages": 5,
+   "exact_same_page": {
+    "obs": 0.08,
+    "null_mean": 0.06787333333333334,
+    "null_sd": 0.015416566250608593,
+    "z": 0.7865997180914357,
+    "ratio": 1.1786661428150476,
+    "p": 0.2827172827172827
+   },
+   "exact_page_pm1": {
+    "obs": 0.15333333333333332,
+    "null_mean": 0.13391333333333333,
+    "null_sd": 0.015232496915989477,
+    "z": 1.2749058875314732,
+    "ratio": 1.1450191666251803,
+    "p": 0.14685314685314685
+   },
+   "one_edit_same_page_200perm": {
+    "obs": 0.25333333333333335,
+    "null_mean": 0.2259666666666667,
+    "null_sd": 0.022796137280912454,
+    "z": 1.2004957826596863,
+    "ratio": 1.1211093081575452,
+    "p": 0.17412935323383086
+   },
+   "pass": false,
+   "hits": [
+    "f67r2:air",
+    "f67r2:am",
+    "f67r2:daiin",
+    "f67r2:dal",
+    "f67r2:dy",
+    "f67r2:ofar",
+    "f67r2:s",
+    "f67r2:y",
+    "f68r1:otor",
+    "f68r3:o"
+   ],
+   "slot_of_hits": {
+    "obs": 0.5515151515151515,
+    "null_mean": 0.2885,
+    "null_sd": 0.09516102693879092,
+    "z": 2.7638956826761345,
+    "ratio": 1.9116643033454126,
+    "p": 0.006993006993006993,
+    "n_own": 15,
+    "n_other": 22,
+    "own_dist": {
+     "P1": 0.067,
+     "P2": 0.333,
+     "P3": 0.0,
+     "MID": 0.067,
+     "L2": 0.133,
+     "L1": 0.4
+    },
+    "other_dist": {
+     "P1": 0.091,
+     "P2": 0.045,
+     "P3": 0.091,
+     "MID": 0.5,
+     "L2": 0.136,
+     "L1": 0.136
+    }
+   },
+   "p_holm_sections": 1.0
+  },
+  "text_only": {
+   "n_labels": 65,
+   "n_pages": 3,
+   "exact_same_page": {
+    "obs": 0.23076923076923078,
+    "null_mean": 0.19013846153846153,
+    "null_sd": 0.019868126100426146,
+    "z": 2.045022717562567,
+    "ratio": 1.2136904280281577,
+    "p": 0.05094905094905095
+   },
+   "exact_page_pm1": {
+    "obs": 0.46153846153846156,
+    "null_mean": 0.4597692307692308,
+    "null_sd": 0.015589419882111762,
+    "z": 0.11348919861096736,
+    "ratio": 1.0038480843232391,
+    "p": 0.6773226773226774
+   },
+   "one_edit_same_page_200perm": {
+    "obs": 0.4153846153846154,
+    "null_mean": 0.37753846153846154,
+    "null_sd": 0.024524377572101196,
+    "z": 1.5432054793189716,
+    "ratio": 1.1002444987775062,
+    "p": 0.11442786069651742
+   },
+   "pass": false,
+   "hits": [
+    "f66r:daiin",
+    "f66r:dary",
+    "f66r:l",
+    "f66r:qokal",
+    "f66r:r",
+    "f66r:y",
+    "f76r:l",
+    "f76r:o",
+    "f76r:r",
+    "f76r:s"
+   ],
+   "slot_of_hits": {
+    "obs": 0.20652173913043484,
+    "null_mean": 0.18860869565217392,
+    "null_sd": 0.07044291426498253,
+    "z": 0.25429162982777914,
+    "ratio": 1.0949746426924853,
+    "p": 0.3226773226773227,
+    "n_own": 23,
+    "n_other": 92,
+    "own_dist": {
+     "P1": 0.087,
+     "P2": 0.043,
+     "P3": 0.043,
+     "MID": 0.609,
+     "L2": 0.174,
+     "L1": 0.043
+    },
+    "other_dist": {
+     "P1": 0.163,
+     "P2": 0.098,
+     "P3": 0.054,
+     "MID": 0.446,
+     "L2": 0.13,
+     "L1": 0.109
+    }
+   },
+   "p_holm_sections": 0.35664335664335667
+  },
+  "herbal": {
+   "n_labels": 37,
+   "n_pages": 6,
+   "exact_same_page": {
+    "obs": 0.10810810810810811,
+    "null_mean": 0.11781081081081082,
+    "null_sd": 0.03420516367240326,
+    "z": -0.28366192881371455,
+    "ratio": 0.9176416609314062,
+    "p": 0.7532467532467533
+   },
+   "exact_page_pm1": {
+    "obs": 0.32432432432432434,
+    "null_mean": 0.3044864864864866,
+    "null_sd": 0.02349952985868558,
+    "z": 0.8441802009288103,
+    "ratio": 1.0651517841292382,
+    "p": 0.43956043956043955
+   },
+   "one_edit_same_page_200perm": {
+    "obs": 0.10810810810810811,
+    "null_mean": 0.11432432432432432,
+    "null_sd": 0.03326272080278345,
+    "z": -0.18688237360595078,
+    "ratio": 0.9456264775413712,
+    "p": 0.7164179104477612
+   },
+   "pass": false,
+   "hits": [
+    "f2r:an",
+    "f49v:d",
+    "f49v:r",
+    "f49v:s"
+   ],
+   "slot_of_hits": {
+    "obs": 0.33264462809917356,
+    "null_mean": 0.3216841794569067,
+    "null_sd": 0.10203918785990343,
+    "z": 0.10741411091310538,
+    "ratio": 1.034072078585808,
+    "p": 0.4435564435564436,
+    "n_own": 7,
+    "n_other": 484,
+    "own_dist": {
+     "P1": 0.0,
+     "P2": 0.286,
+     "P3": 0.0,
+     "MID": 0.429,
+     "L2": 0.0,
+     "L1": 0.286
+    },
+    "other_dist": {
+     "P1": 0.054,
+     "P2": 0.103,
+     "P3": 0.107,
+     "MID": 0.403,
+     "L2": 0.171,
+     "L1": 0.161
+    }
+   },
+   "p_holm_sections": 1.0
+  }
+ },
+ "sim_pos": {
+  "biological": {
+   "n_labels": 127,
+   "n_pages": 11,
+   "exact_same_page": {
+    "obs": 1.0,
+    "null_mean": 0.721472440944882,
+    "null_sd": 0.029411133011914132,
+    "z": 9.470140403713431,
+    "ratio": 1.3860543289641696,
+    "p": 0.000999000999000999
+   },
+   "exact_page_pm1": {
+    "obs": 1.0,
+    "null_mean": 0.8899527559055119,
+    "null_sd": 0.02010256721483148,
+    "z": 5.474288080643564,
+    "ratio": 1.123655152887882,
+    "p": 0.000999000999000999
+   },
+   "one_edit_same_page_200perm": {
+    "obs": 1.0,
+    "null_mean": 0.7829921259842522,
+    "null_sd": 0.02809385509514986,
+    "z": 7.724389311497951,
+    "ratio": 1.2771520514883343,
+    "p": 0.004975124378109453
+   },
+   "pass": true,
+   "hits": [
+    "f75v:aiedy",
+    "f75v:chcths",
+    "f75v:chsheiin",
+    "f75v:dkeol",
+    "f75v:dtecths",
+    "f75v:kaiin",
+    "f75v:keel",
+    "f75v:laieal",
+    "f75v:ocths",
+    "f75v:oolsheedy",
+    "f75v:qokem",
+    "f75v:soin",
+    "f75v:toaiol",
+    "f75v:ttaiin",
+    "f75v:ykeedy",
+    "f75v:ysheol",
+    "f77r:chcths",
+    "f77r:dtecths",
+    "f77r:keel",
+    "f77r:shaem",
+    "f77r:skaiin",
+    "f77r:toal",
+    "f77r:ykeedy",
+    "f77v:chchetem",
+    "f77v:chcthshel",
+    "f77v:dkeol",
+    "f77v:dtecths",
+    "f77v:kaiin",
+    "f77v:keel",
+    "f77v:soin",
+    "f77v:toaiol",
+    "f77v:ykeedy",
+    "f78r:aiedy",
+    "f78r:dkeol",
+    "f78r:dtecths",
+    "f78r:kaiin",
+    "f78r:schedy",
+    "f78r:sham",
+    "f78r:ykeedy",
+    "f80r:aiedy"
+   ],
+   "slot_of_hits": {
+    "obs": 0.0,
+    "null_mean": 0.0,
+    "null_sd": 0.0,
+    "z": 0.0,
+    "ratio": null,
+    "p": 1.0,
+    "n_own": 200,
+    "n_other": 442,
+    "own_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    },
+    "other_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    }
+   }
+  },
+  "pharmaceutical": {
+   "n_labels": 250,
+   "n_pages": 15,
+   "exact_same_page": {
+    "obs": 1.0,
+    "null_mean": 0.564376,
+    "null_sd": 0.021516169955862696,
+    "z": 20.246354295100826,
+    "ratio": 1.7718683997902107,
+    "p": 0.000999000999000999
+   },
+   "exact_page_pm1": {
+    "obs": 1.0,
+    "null_mean": 0.760788,
+    "null_sd": 0.01979684244951633,
+    "z": 12.083341098966232,
+    "ratio": 1.3144266208194662,
+    "p": 0.000999000999000999
+   },
+   "one_edit_same_page_200perm": {
+    "obs": 1.0,
+    "null_mean": 0.6165600000000001,
+    "null_sd": 0.023512776383624555,
+    "z": 16.307729625117613,
+    "ratio": 1.6219021668612947,
+    "p": 0.004975124378109453
+   },
+   "pass": true,
+   "hits": [
+    "f100r:dkeol",
+    "f100r:dtecths",
+    "f100r:keel",
+    "f100r:scthm",
+    "f100r:toaiol",
+    "f100r:ttaiin",
+    "f100r:ykeedy",
+    "f100v:dkeol",
+    "f100v:qocheol",
+    "f100v:schedy",
+    "f100v:taisheol",
+    "f100v:ttaiin",
+    "f100v:ykeedy",
+    "f101v:aiedy",
+    "f101v:dkeol",
+    "f101v:keel",
+    "f101v:tol",
+    "f101v:tsheiin",
+    "f101v:ykeedy",
+    "f102r1:chsheiin",
+    "f102r1:dtecths",
+    "f102r1:keel",
+    "f102r1:toaiol",
+    "f102r2:aiedy",
+    "f102r2:kaiin",
+    "f102r2:shsheor",
+    "f102r2:toaiol",
+    "f102r2:ykeedy",
+    "f102v1:chsheiin",
+    "f102v1:dkeol",
+    "f102v1:oos",
+    "f102v1:qocheol",
+    "f102v1:skaiin",
+    "f102v1:ykeedy",
+    "f102v2:aiedy",
+    "f102v2:chaiey",
+    "f102v2:chcths",
+    "f102v2:dcthin",
+    "f102v2:dkeol",
+    "f102v2:keel"
+   ],
+   "slot_of_hits": {
+    "obs": 0.0,
+    "null_mean": 0.0,
+    "null_sd": 0.0,
+    "z": 0.0,
+    "ratio": null,
+    "p": 1.0,
+    "n_own": 160,
+    "n_other": 48,
+    "own_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    },
+    "other_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    }
+   }
+  },
+  "zodiac": {
+   "n_labels": 0,
+   "skipped": true
+  },
+  "cosmological": {
+   "n_labels": 215,
+   "n_pages": 4,
+   "exact_same_page": {
+    "obs": 1.0,
+    "null_mean": 0.6942651162790698,
+    "null_sd": 0.02257480480946314,
+    "z": 13.543190574687452,
+    "ratio": 1.440371950933562,
+    "p": 0.000999000999000999
+   },
+   "exact_page_pm1": {
+    "obs": 1.0,
+    "null_mean": 0.8395627906976745,
+    "null_sd": 0.017718718336276234,
+    "z": 9.054673495986224,
+    "ratio": 1.1910961408485035,
+    "p": 0.000999000999000999
+   },
+   "one_edit_same_page_200perm": {
+    "obs": 1.0,
+    "null_mean": 0.6925348837209302,
+    "null_sd": 0.022261787532970232,
+    "z": 13.811339984433268,
+    "ratio": 1.4439705832969543,
+    "p": 0.004975124378109453
+   },
+   "pass": true,
+   "hits": [
+    "f67v2:chsheiin",
+    "f67v2:dkeol",
+    "f67v2:keel",
+    "f67v2:skaiin",
+    "f67v2:toaiol",
+    "f68v3:chail",
+    "f68v3:toaiol",
+    "f69r:taisheol",
+    "f69r:ttaiin",
+    "f69r:ykain",
+    "f69r:ykeedy",
+    "fRos:aiedy",
+    "fRos:dcthin",
+    "fRos:dkeol",
+    "fRos:keel",
+    "fRos:soin",
+    "fRos:tckhor",
+    "fRos:toaiol",
+    "fRos:ykeedy"
+   ],
+   "slot_of_hits": {
+    "obs": 0.0,
+    "null_mean": 0.0,
+    "null_sd": 0.0,
+    "z": 0.0,
+    "ratio": null,
+    "p": 1.0,
+    "n_own": 22,
+    "n_other": 51,
+    "own_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    },
+    "other_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    }
+   }
+  },
+  "astronomical": {
+   "n_labels": 118,
+   "n_pages": 3,
+   "exact_same_page": {
+    "obs": 1.0,
+    "null_mean": 0.6283135593220338,
+    "null_sd": 0.034988984564810616,
+    "z": 10.622955918868863,
+    "ratio": 1.5915620237115768,
+    "p": 0.000999000999000999
+   },
+   "exact_page_pm1": {
+    "obs": 1.0,
+    "null_mean": 0.915991525423729,
+    "null_sd": 0.020295090644379628,
+    "z": 4.139349562330519,
+    "ratio": 1.091713156993903,
+    "p": 0.000999000999000999
+   },
+   "one_edit_same_page_200perm": {
+    "obs": 1.0,
+    "null_mean": 0.6667372881355932,
+    "null_sd": 0.03315488246330816,
+    "z": 10.05169335868471,
+    "ratio": 1.49984111852558,
+    "p": 0.004975124378109453
+   },
+   "pass": true,
+   "hits": [
+    "f67r2:aiedy",
+    "f67r2:chcths",
+    "f67r2:chsheiin",
+    "f67r2:ckham",
+    "f67r2:cthkedy",
+    "f67r2:dkeol",
+    "f67r2:dtecths",
+    "f67r2:kaaar",
+    "f67r2:keel",
+    "f67r2:ocths",
+    "f67r2:oolsheedy",
+    "f67r2:qooaim",
+    "f67r2:shaem",
+    "f67r2:toaiol",
+    "f67r2:ykeedy",
+    "f67r2:ysheol",
+    "f68r1:keel",
+    "f68r1:oolsheedy",
+    "f68r1:otes",
+    "f68r1:shsheor",
+    "f68r1:soin",
+    "f68r1:ttaiin",
+    "f68r1:ykeedy",
+    "f68r2:dkeol",
+    "f68r2:taisheol",
+    "f68r2:ykeedy"
+   ],
+   "slot_of_hits": {
+    "obs": 0.0,
+    "null_mean": 0.0,
+    "null_sd": 0.0,
+    "z": 0.0,
+    "ratio": null,
+    "p": 1.0,
+    "n_own": 31,
+    "n_other": 8,
+    "own_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    },
+    "other_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    }
+   }
+  },
+  "text_only": {
+   "n_labels": 63,
+   "n_pages": 2,
+   "exact_same_page": {
+    "obs": 1.0,
+    "null_mean": 0.9155079365079367,
+    "null_sd": 0.023430043883321337,
+    "z": 3.6061419224318616,
+    "ratio": 1.092289820899145,
+    "p": 0.000999000999000999
+   },
+   "exact_page_pm1": {
+    "obs": 1.0,
+    "null_mean": 1.0,
+    "null_sd": 0.0,
+    "z": 0.0,
+    "ratio": 1.0,
+    "p": 1.0
+   },
+   "one_edit_same_page_200perm": {
+    "obs": 1.0,
+    "null_mean": 0.9412698412698413,
+    "null_sd": 0.021467605416036005,
+    "z": 2.7357573232778036,
+    "ratio": 1.0623946037099494,
+    "p": 0.004975124378109453
+   },
+   "pass": true,
+   "hits": [
+    "f66r:chcthshel",
+    "f66r:chsheiin",
+    "f66r:dcthin",
+    "f66r:dkeol",
+    "f66r:dtecths",
+    "f66r:keel",
+    "f66r:oolsheedy",
+    "f66r:otem",
+    "f66r:scheedy",
+    "f66r:shaem",
+    "f66r:sham",
+    "f66r:sheol",
+    "f66r:skaiin",
+    "f66r:soin",
+    "f66r:ttaiin",
+    "f66r:ykain",
+    "f66r:ykeedy",
+    "f76r:dkeol",
+    "f76r:dtecths",
+    "f76r:kaaar",
+    "f76r:keel",
+    "f76r:qocheol",
+    "f76r:toaiol",
+    "f76r:ykeedy",
+    "f76r:ysheol"
+   ],
+   "slot_of_hits": {
+    "obs": 0.0,
+    "null_mean": 0.0,
+    "null_sd": 0.0,
+    "z": 0.0,
+    "ratio": null,
+    "p": 1.0,
+    "n_own": 52,
+    "n_other": 106,
+    "own_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    },
+    "other_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    }
+   }
+  },
+  "herbal": {
+   "n_labels": 34,
+   "n_pages": 5,
+   "exact_same_page": {
+    "obs": 1.0,
+    "null_mean": 0.7849705882352942,
+    "null_sd": 0.0431103379109792,
+    "z": 4.9878850917088915,
+    "ratio": 1.273933081044625,
+    "p": 0.000999000999000999
+   },
+   "exact_page_pm1": {
+    "obs": 1.0,
+    "null_mean": 0.8391764705882354,
+    "null_sd": 0.04179157167179094,
+    "z": 3.848228792991758,
+    "ratio": 1.1916444693677273,
+    "p": 0.000999000999000999
+   },
+   "one_edit_same_page_200perm": {
+    "obs": 1.0,
+    "null_mean": 0.7922058823529412,
+    "null_sd": 0.0448217049832636,
+    "z": 4.6360154689485595,
+    "ratio": 1.26229812511602,
+    "p": 0.004975124378109453
+   },
+   "pass": true,
+   "hits": [
+    "f11v:ykeedy",
+    "f17r:dkeol",
+    "f17r:keel",
+    "f2r:ckham",
+    "f2r:soin",
+    "f2r:ykeedy",
+    "f41v:schedy",
+    "f49v:chaiey",
+    "f49v:chail",
+    "f49v:chcthshel",
+    "f49v:chsheiin",
+    "f49v:dkeol",
+    "f49v:kaaar",
+    "f49v:keel",
+    "f49v:skaiin",
+    "f49v:toaiol",
+    "f49v:ykeedy",
+    "f49v:yor"
+   ],
+   "slot_of_hits": {
+    "obs": 0.0,
+    "null_mean": 0.0,
+    "null_sd": 0.0,
+    "z": 0.0,
+    "ratio": null,
+    "p": 1.0,
+    "n_own": 30,
+    "n_other": 880,
+    "own_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    },
+    "other_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    }
+   }
+  },
+  "all": {
+   "n_labels": 807,
+   "n_pages": 40,
+   "exact_same_page": {
+    "obs": 1.0,
+    "null_mean": 0.5903543990086741,
+    "null_sd": 0.012080226251128819,
+    "z": 33.91042456287167,
+    "ratio": 1.6938977700161202,
+    "p": 0.000999000999000999
+   },
+   "exact_page_pm1": {
+    "obs": 1.0,
+    "null_mean": 0.7780693928128872,
+    "null_sd": 0.010901471885258272,
+    "z": 20.35785713369795,
+    "ratio": 1.2852324088790925,
+    "p": 0.000999000999000999
+   },
+   "one_edit_same_page_200perm": {
+    "obs": 1.0,
+    "null_mean": 0.6367843866171004,
+    "null_sd": 0.013021409450437971,
+    "z": 27.893724927809792,
+    "ratio": 1.5703902624127968,
+    "p": 0.004975124378109453
+   },
+   "pass": true,
+   "hits": [
+    "f100r:dkeol",
+    "f100r:dtecths",
+    "f100r:keel",
+    "f100r:scthm",
+    "f100r:toaiol",
+    "f100r:ttaiin",
+    "f100r:ykeedy",
+    "f100v:dkeol",
+    "f100v:qocheol",
+    "f100v:schedy",
+    "f100v:taisheol",
+    "f100v:ttaiin",
+    "f100v:ykeedy",
+    "f101v:aiedy",
+    "f101v:dkeol",
+    "f101v:keel",
+    "f101v:tol",
+    "f101v:tsheiin",
+    "f101v:ykeedy",
+    "f102r1:chsheiin",
+    "f102r1:dtecths",
+    "f102r1:keel",
+    "f102r1:toaiol",
+    "f102r2:aiedy",
+    "f102r2:kaiin",
+    "f102r2:shsheor",
+    "f102r2:toaiol",
+    "f102r2:ykeedy",
+    "f102v1:chsheiin",
+    "f102v1:dkeol",
+    "f102v1:oos",
+    "f102v1:qocheol",
+    "f102v1:skaiin",
+    "f102v1:ykeedy",
+    "f102v2:aiedy",
+    "f102v2:chaiey",
+    "f102v2:chcths",
+    "f102v2:dcthin",
+    "f102v2:dkeol",
+    "f102v2:keel"
+   ]
+  }
+ },
+ "sim_neg": {
+  "biological": {
+   "n_labels": 127,
+   "n_pages": 11,
+   "exact_same_page": {
+    "obs": 0.7401574803149606,
+    "null_mean": 0.7350236220472444,
+    "null_sd": 0.02610552455029152,
+    "z": 0.19665792418099315,
+    "ratio": 1.0069846167030891,
+    "p": 0.4945054945054945
+   },
+   "exact_page_pm1": {
+    "obs": 0.8976377952755905,
+    "null_mean": 0.8704488188976379,
+    "null_sd": 0.020848754904139326,
+    "z": 1.3041055210714032,
+    "ratio": 1.031235583055171,
+    "p": 0.13086913086913088
+   },
+   "one_edit_same_page_200perm": {
+    "obs": 0.7874015748031497,
+    "null_mean": 0.7944094488188977,
+    "null_sd": 0.023770488109136127,
+    "z": -0.2948140561343642,
+    "ratio": 0.991178511249876,
+    "p": 0.6517412935323383
+   },
+   "pass": false,
+   "hits": [
+    "f75v:chail",
+    "f75v:chcths",
+    "f75v:chsheiin",
+    "f75v:dkeol",
+    "f75v:dtecths",
+    "f75v:kaiin",
+    "f75v:keel",
+    "f75v:oolsheedy",
+    "f75v:soin",
+    "f75v:toaiol",
+    "f75v:ttaiin",
+    "f75v:ykeedy",
+    "f77r:dtecths",
+    "f77r:toaiol",
+    "f77r:ykeedy",
+    "f77v:dkeol",
+    "f77v:keel",
+    "f77v:oolsheedy",
+    "f77v:ykeedy",
+    "f78r:aiedy",
+    "f78r:dkeol",
+    "f78r:otes",
+    "f78r:soin",
+    "f78r:ykeedy",
+    "f80r:aiedy",
+    "f80r:dkeol",
+    "f80r:sheol",
+    "f80r:toaiol",
+    "f80r:ykeedy",
+    "f82r:dkeol",
+    "f82r:oolsheedy",
+    "f82r:qokem",
+    "f82r:skaiin",
+    "f82r:soin",
+    "f82r:ykeedy",
+    "f82v:aiedy",
+    "f82v:dtecths",
+    "f82v:keel",
+    "f82v:shsheor",
+    "f82v:taisheol"
+   ],
+   "slot_of_hits": {
+    "obs": 0.0,
+    "null_mean": 0.0,
+    "null_sd": 0.0,
+    "z": 0.0,
+    "ratio": null,
+    "p": 1.0,
+    "n_own": 151,
+    "n_other": 500,
+    "own_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    },
+    "other_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    }
+   }
+  },
+  "pharmaceutical": {
+   "n_labels": 250,
+   "n_pages": 15,
+   "exact_same_page": {
+    "obs": 0.492,
+    "null_mean": 0.4781080000000001,
+    "null_sd": 0.020162809200973825,
+    "z": 0.6889912938981215,
+    "ratio": 1.0290561965079017,
+    "p": 0.2777222777222777
+   },
+   "exact_page_pm1": {
+    "obs": 0.676,
+    "null_mean": 0.657164,
+    "null_sd": 0.019101045886389417,
+    "z": 0.9861240118490997,
+    "ratio": 1.028662556074283,
+    "p": 0.18981018981018982
+   },
+   "one_edit_same_page_200perm": {
+    "obs": 0.572,
+    "null_mean": 0.55328,
+    "null_sd": 0.021900680331783624,
+    "z": 0.8547679668577389,
+    "ratio": 1.0338345864661653,
+    "p": 0.23880597014925373
+   },
+   "pass": false,
+   "hits": [
+    "f100r:dtecths",
+    "f100r:keel",
+    "f100r:oos",
+    "f100r:toaiol",
+    "f100r:ykeedy",
+    "f100v:dkeol",
+    "f100v:qocheol",
+    "f101v:dkeol",
+    "f101v:keel",
+    "f101v:ykeedy",
+    "f102r2:dkeol",
+    "f102r2:shsheor",
+    "f102r2:toaiol",
+    "f102r2:ykeedy",
+    "f102v1:chsheiin",
+    "f102v1:dkeol",
+    "f102v2:aiedy",
+    "f102v2:dkeol",
+    "f102v2:keel",
+    "f102v2:taisheol",
+    "f102v2:tateor",
+    "f102v2:toaiol",
+    "f102v2:ykeedy",
+    "f102v2:yoliin",
+    "f88r:dtecths",
+    "f88r:toar",
+    "f88r:ykeedy",
+    "f88r:yoliin",
+    "f88v:aiedy",
+    "f88v:dkeol",
+    "f88v:keel",
+    "f88v:toaiol",
+    "f88v:ykeedy",
+    "f89r1:aiedy",
+    "f89r1:chcthshel",
+    "f89r1:dkeol",
+    "f89r1:soin",
+    "f89r1:ykeedy",
+    "f89r2:chchetem",
+    "f89r2:dkeol"
+   ],
+   "slot_of_hits": {
+    "obs": 0.0,
+    "null_mean": 0.0,
+    "null_sd": 0.0,
+    "z": 0.0,
+    "ratio": null,
+    "p": 1.0,
+    "n_own": 101,
+    "n_other": 113,
+    "own_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    },
+    "other_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    }
+   }
+  },
+  "zodiac": {
+   "n_labels": 0,
+   "skipped": true
+  },
+  "cosmological": {
+   "n_labels": 215,
+   "n_pages": 4,
+   "exact_same_page": {
+    "obs": 0.4046511627906977,
+    "null_mean": 0.41435348837209307,
+    "null_sd": 0.016347336566119613,
+    "z": -0.5935110922903352,
+    "ratio": 0.9765844240396919,
+    "p": 0.7702297702297702
+   },
+   "exact_page_pm1": {
+    "obs": 0.6976744186046512,
+    "null_mean": 0.6883767441860464,
+    "null_sd": 0.016356868163041247,
+    "z": 0.5684263225654083,
+    "ratio": 1.0135066654955036,
+    "p": 0.34765234765234765
+   },
+   "one_edit_same_page_200perm": {
+    "obs": 0.413953488372093,
+    "null_mean": 0.4276511627906977,
+    "null_sd": 0.01776899405660126,
+    "z": -0.7708750633250367,
+    "ratio": 0.967969982054489,
+    "p": 0.8059701492537313
+   },
+   "pass": false,
+   "hits": [
+    "f67v2:toaiol",
+    "f69r:taisheol",
+    "f69r:ykeedy",
+    "fRos:aiedy",
+    "fRos:dcthin",
+    "fRos:dkeol",
+    "fRos:keel",
+    "fRos:soin",
+    "fRos:tckhor",
+    "fRos:toaiol",
+    "fRos:ykeedy"
+   ],
+   "slot_of_hits": {
+    "obs": 0.0,
+    "null_mean": 0.0,
+    "null_sd": 0.0,
+    "z": 0.0,
+    "ratio": null,
+    "p": 1.0,
+    "n_own": 13,
+    "n_other": 90,
+    "own_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    },
+    "other_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    }
+   }
+  },
+  "astronomical": {
+   "n_labels": 118,
+   "n_pages": 3,
+   "exact_same_page": {
+    "obs": 0.5677966101694916,
+    "null_mean": 0.5083389830508475,
+    "null_sd": 0.027321984136591638,
+    "z": 2.1761826235384576,
+    "ratio": 1.1169645238730328,
+    "p": 0.017982017982017984
+   },
+   "exact_page_pm1": {
+    "obs": 0.6864406779661016,
+    "null_mean": 0.6599067796610171,
+    "null_sd": 0.017865651556838474,
+    "z": 1.4851906307849225,
+    "ratio": 1.040208555394316,
+    "p": 0.1028971028971029
+   },
+   "one_edit_same_page_200perm": {
+    "obs": 0.6186440677966102,
+    "null_mean": 0.582457627118644,
+    "null_sd": 0.028957116688872356,
+    "z": 1.249656209448225,
+    "ratio": 1.0621271642659684,
+    "p": 0.10945273631840796
+   },
+   "pass": false,
+   "hits": [
+    "f67r2:aiedy",
+    "f67r2:chcths",
+    "f67r2:ckham",
+    "f67r2:cthkedy",
+    "f67r2:dtecths",
+    "f67r2:kaaar",
+    "f67r2:keel",
+    "f67r2:qooaim",
+    "f67r2:shaem",
+    "f67r2:toaiol",
+    "f67r2:ykeedy",
+    "f68r1:keel",
+    "f68r1:shsheor",
+    "f68r1:soin",
+    "f68r1:ykeedy",
+    "f68r2:dkeol",
+    "f68r2:taisheol",
+    "f68r2:ykeedy"
+   ],
+   "slot_of_hits": {
+    "obs": 0.0,
+    "null_mean": 0.0,
+    "null_sd": 0.0,
+    "z": 0.0,
+    "ratio": null,
+    "p": 1.0,
+    "n_own": 23,
+    "n_other": 12,
+    "own_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    },
+    "other_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    }
+   }
+  },
+  "text_only": {
+   "n_labels": 63,
+   "n_pages": 2,
+   "exact_same_page": {
+    "obs": 0.746031746031746,
+    "null_mean": 0.7361587301587301,
+    "null_sd": 0.023678695277893295,
+    "z": 0.4169577654995833,
+    "ratio": 1.0134115313295098,
+    "p": 0.46853146853146854
+   },
+   "exact_page_pm1": {
+    "obs": 0.8571428571428571,
+    "null_mean": 0.8659365079365081,
+    "null_sd": 0.010689713593162328,
+    "z": -0.8226273526426261,
+    "ratio": 0.9898449242951934,
+    "p": 1.0
+   },
+   "one_edit_same_page_200perm": {
+    "obs": 0.7936507936507936,
+    "null_mean": 0.7925396825396825,
+    "null_sd": 0.020410049657636164,
+    "z": 0.054439412434028764,
+    "ratio": 1.001401962747847,
+    "p": 0.6119402985074627
+   },
+   "pass": false,
+   "hits": [
+    "f66r:aiedy",
+    "f66r:chcthshel",
+    "f66r:chsheiin",
+    "f66r:ckham",
+    "f66r:dcthin",
+    "f66r:dkeol",
+    "f66r:dtecths",
+    "f66r:keel",
+    "f66r:oolsheedy",
+    "f66r:sham",
+    "f66r:skaiin",
+    "f66r:soin",
+    "f66r:toaiol",
+    "f66r:ttaiin",
+    "f66r:ykeedy",
+    "f76r:aiedy",
+    "f76r:ckham",
+    "f76r:keel",
+    "f76r:shaem",
+    "f76r:ykeedy"
+   ],
+   "slot_of_hits": {
+    "obs": 0.0,
+    "null_mean": 0.0,
+    "null_sd": 0.0,
+    "z": 0.0,
+    "ratio": null,
+    "p": 1.0,
+    "n_own": 38,
+    "n_other": 139,
+    "own_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    },
+    "other_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    }
+   }
+  },
+  "herbal": {
+   "n_labels": 34,
+   "n_pages": 5,
+   "exact_same_page": {
+    "obs": 0.5,
+    "null_mean": 0.4331470588235295,
+    "null_sd": 0.03368620181496677,
+    "z": 1.984579370024666,
+    "ratio": 1.154342364364772,
+    "p": 0.04995004995004995
+   },
+   "exact_page_pm1": {
+    "obs": 0.6470588235294118,
+    "null_mean": 0.6073823529411765,
+    "null_sd": 0.03744453591300511,
+    "z": 1.0596064184215197,
+    "ratio": 1.0653237131373783,
+    "p": 0.24975024975024976
+   },
+   "one_edit_same_page_200perm": {
+    "obs": 0.6176470588235294,
+    "null_mean": 0.5011764705882353,
+    "null_sd": 0.038876252952048516,
+    "z": 2.995931433488548,
+    "ratio": 1.232394366197183,
+    "p": 0.009950248756218905
+   },
+   "pass": false,
+   "hits": [
+    "f17r:dkeol",
+    "f2r:oolsheedy",
+    "f2r:ykeedy",
+    "f49v:aiedy",
+    "f49v:chcthshel",
+    "f49v:dkeol",
+    "f49v:dtecths",
+    "f49v:keel",
+    "f49v:soin",
+    "f49v:ykeedy"
+   ],
+   "slot_of_hits": {
+    "obs": 0.0,
+    "null_mean": 0.0,
+    "null_sd": 0.0,
+    "z": 0.0,
+    "ratio": null,
+    "p": 1.0,
+    "n_own": 19,
+    "n_other": 1030,
+    "own_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    },
+    "other_dist": {
+     "P1": 1.0,
+     "P2": 0.0,
+     "P3": 0.0,
+     "MID": 0.0,
+     "L2": 0.0,
+     "L1": 0.0
+    }
+   }
+  },
+  "all": {
+   "n_labels": 807,
+   "n_pages": 40,
+   "exact_same_page": {
+    "obs": 0.5390334572490706,
+    "null_mean": 0.5336022304832714,
+    "null_sd": 0.01138128572717444,
+    "z": 0.4772067845402902,
+    "ratio": 1.0101784184089342,
+    "p": 0.3436563436563437
+   },
+   "exact_page_pm1": {
+    "obs": 0.7372986369268897,
+    "null_mean": 0.7325365551425032,
+    "null_sd": 0.011267820639213869,
+    "z": 0.4226266939157428,
+    "ratio": 1.0065008111212417,
+    "p": 0.36863136863136864
+   },
+   "one_edit_same_page_200perm": {
+    "obs": 0.5898389095415117,
+    "null_mean": 0.5896220570012392,
+    "null_sd": 0.012222566746330701,
+    "z": 0.01774198045084881,
+    "ratio": 1.0003677822728945,
+    "p": 0.5024875621890548
+   },
+   "pass": false,
+   "hits": [
+    "f100r:dtecths",
+    "f100r:keel",
+    "f100r:oos",
+    "f100r:toaiol",
+    "f100r:ykeedy",
+    "f100v:dkeol",
+    "f100v:qocheol",
+    "f101v:dkeol",
+    "f101v:keel",
+    "f101v:ykeedy",
+    "f102r2:dkeol",
+    "f102r2:shsheor",
+    "f102r2:toaiol",
+    "f102r2:ykeedy",
+    "f102v1:chsheiin",
+    "f102v1:dkeol",
+    "f102v2:aiedy",
+    "f102v2:dkeol",
+    "f102v2:keel",
+    "f102v2:taisheol",
+    "f102v2:tateor",
+    "f102v2:toaiol",
+    "f102v2:ykeedy",
+    "f102v2:yoliin",
+    "f17r:dkeol",
+    "f2r:oolsheedy",
+    "f2r:ykeedy",
+    "f49v:aiedy",
+    "f49v:chcthshel",
+    "f49v:dkeol",
+    "f49v:dtecths",
+    "f49v:keel",
+    "f49v:soin",
+    "f49v:ykeedy",
+    "f66r:aiedy",
+    "f66r:chcthshel",
+    "f66r:chsheiin",
+    "f66r:ckham",
+    "f66r:dcthin",
+    "f66r:dkeol"
+   ]
+  }
+ },
+ "_meta": {
+  "seed": 36,
+  "n_perm": 1000
+ }
+}

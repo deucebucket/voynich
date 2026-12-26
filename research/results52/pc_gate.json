@@ -1,0 +1,137 @@
+{
+ "conditions": {
+  "bede_standalone": {
+   "n_seeds": 30,
+   "sensitivity": 0.9333333333333333,
+   "sens_pass": true,
+   "k_P": 3,
+   "punct_items_median": 4.0,
+   "worst_real_item": "cum",
+   "worst_real_share_top_kP": 0.7666666666666667,
+   "spec_pass": true,
+   "pass": true,
+   "best_punct_rank_median": 2.0,
+   "best_punct_rank_max": 5,
+   "per_signature_recovery": {
+    "S1": 1.0,
+    "S2": 0.9,
+    "S3": 0.0,
+    "S4": 1.0
+   },
+   "punct_certified_rate": 0.9333333333333333,
+   "real_items_certified_total": 0,
+   "gate_condition": true
+  },
+  "bede_attached": {
+   "n_seeds": 30,
+   "sensitivity": 1.0,
+   "sens_pass": true,
+   "k_P": 3,
+   "punct_items_median": 4.0,
+   "worst_real_item": "t",
+   "worst_real_share_top_kP": 0.9,
+   "spec_pass": false,
+   "pass": false,
+   "best_punct_rank_median": 1.0,
+   "best_punct_rank_max": 2,
+   "per_signature_recovery": {
+    "S1": 1.0,
+    "S2": 0.0,
+    "S3": 1.0,
+    "S4": 1.0
+   },
+   "punct_certified_rate": 1.0,
+   "real_items_certified_total": 57,
+   "gate_condition": true
+  },
+  "dante_standalone": {
+   "n_seeds": 30,
+   "sensitivity": 0.7666666666666667,
+   "sens_pass": false,
+   "k_P": 3,
+   "punct_items_median": 4.0,
+   "worst_real_item": "e",
+   "worst_real_share_top_kP": 1.0,
+   "spec_pass": false,
+   "pass": false,
+   "best_punct_rank_median": 3.0,
+   "best_punct_rank_max": 5,
+   "per_signature_recovery": {
+    "S1": 1.0,
+    "S2": 1.0,
+    "S3": 0.0,
+    "S4": 1.0
+   },
+   "punct_certified_rate": 0.7333333333333333,
+   "real_items_certified_total": 13,
+   "gate_condition": true
+  },
+  "dante_attached": {
+   "n_seeds": 30,
+   "sensitivity": 1.0,
+   "sens_pass": true,
+   "k_P": 3,
+   "punct_items_median": 4.0,
+   "worst_real_item": "t",
+   "worst_real_share_top_kP": 0.2,
+   "spec_pass": true,
+   "pass": true,
+   "best_punct_rank_median": 1.0,
+   "best_punct_rank_max": 1,
+   "per_signature_recovery": {
+    "S1": 1.0,
+    "S2": 0.0,
+    "S3": 1.0,
+    "S4": 1.0
+   },
+   "punct_certified_rate": 1.0,
+   "real_items_certified_total": 11,
+   "gate_condition": true
+  },
+  "psalms_standalone": {
+   "n_seeds": 30,
+   "sensitivity": 0.9,
+   "sens_pass": true,
+   "k_P": 3,
+   "punct_items_median": 5.0,
+   "worst_real_item": "in",
+   "worst_real_share_top_kP": 1.0,
+   "spec_pass": false,
+   "pass": false,
+   "best_punct_rank_median": 3.0,
+   "best_punct_rank_max": 5,
+   "per_signature_recovery": {
+    "S1": 1.0,
+    "S2": 1.0,
+    "S3": 0.0,
+    "S4": 1.0
+   },
+   "punct_certified_rate": 0.9,
+   "real_items_certified_total": 30,
+   "gate_condition": false
+  },
+  "psalms_attached": {
+   "n_seeds": 30,
+   "sensitivity": 1.0,
+   "sens_pass": true,
+   "k_P": 3,
+   "punct_items_median": 5.0,
+   "worst_real_item": "a",
+   "worst_real_share_top_kP": 0.9333333333333333,
+   "spec_pass": false,
+   "pass": false,
+   "best_punct_rank_median": 1.0,
+   "best_punct_rank_max": 1,
+   "per_signature_recovery": {
+    "S1": 1.0,
+    "S2": 0.0,
+    "S3": 1.0,
+    "S4": 1.0
+   },
+   "punct_certified_rate": 1.0,
+   "real_items_certified_total": 60,
+   "gate_condition": false
+  }
+ },
+ "gate_pass": false
+}

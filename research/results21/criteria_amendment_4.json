@@ -1,0 +1,8 @@
+{
+ "amendment": 4,
+ "round": 21,
+ "written_before_any_voynich_testB_number": true,
+ "state_when_written": "Test A finished. Test B: only the first control (unscrambled latin_bede: original ranked first, no winner) had been computed; the run was stopped because the machine is heavily loaded by other jobs (load average about 50 on 16 cores) and the full budget would take hours. No Voynich reading-order score has been computed.",
+ "change": "Computational budget only, no change to any statistic or decision rule: (1) max-statistic nulls use 30 repetitions of M orderings instead of 100 (still at least 30); (2) the two max-statistic nulls are computed for latin_bede, voynich_running and token-shuffled Voynich only (the other controls report the 100-shuffle null, the bootstrap wins rule and the rank of the original); (3) the permuted-glyph-key null uses 40 permutations and is computed for latin_bede, the glyph-key positive control and voynich_running; the permuted-plant-count null stays at 200 permutations; (4) line permutation patterns are cached (same output).",
+ "also": "A Currier A / Currier B split of the search is run on the Voynich as an exploratory extra that is not in the pre-registration; it is labelled exploratory in the report and uses the same wins rule."
+}

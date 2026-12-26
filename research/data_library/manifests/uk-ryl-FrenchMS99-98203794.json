@@ -1,0 +1,150 @@
+{
+  "@context" : "http://iiif.io/api/presentation/2/context.json",
+  "@type" : "sc:Manifest",
+  "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~994198~203794/manifest",
+  "label" : "Noah's Ark",
+  "attribution" : "Medieval Collection",
+  "service" : {
+    "@context" : "http://iiif.io/api/search/1/context.json",
+    "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/services/Man4MedievalVC~4~4~994198~203794/search",
+    "profile" : "http://iiif.io/api/search/1/search"
+  },
+  "sequences" : [ {
+    "@type" : "sc:Sequence",
+    "canvases" : [ {
+      "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~994198~203794/canvas/c1",
+      "@type" : "sc:Canvas",
+      "label" : "Noah's Ark",
+      "description" : "",
+      "metadata" : [ {
+        "label" : "Image Number",
+        "value" : "JRL0803379dc"
+      }, {
+        "label" : "Reference Number",
+        "value" : "French MS 99"
+      }, {
+        "label" : "Image Title",
+        "value" : "Noah's Ark"
+      }, {
+        "label" : "Parent Work Title",
+        "value" : "Histoire Universelle"
+      }, {
+        "label" : "Alternative Parent Work Title",
+        "value" : "Chronicle Roll"
+      }, {
+        "label" : "Translated Parent Work Title",
+        "value" : "Universal history"
+      }, {
+        "label" : "Date Created",
+        "value" : "15th century"
+      }, {
+        "label" : "Page",
+        "value" : "Frame 2"
+      }, {
+        "label" : "Image Sequence Number",
+        "value" : "002"
+      }, {
+        "label" : "Description",
+        "value" : "Vellum roll depicting a chronological history from the creation to 15th century France. It contains 65 painted medallions. The events relate to events of the Old Testament. The medallions in this frame show the Adam planting the branch from the apple tree (10), Adam working the land watched by Eve (11), now in a red dress, and Noah's Ark (12)."
+      }, {
+        "label" : "Language Code",
+        "value" : "fre-FR"
+      }, {
+        "label" : "Language",
+        "value" : "French"
+      }, {
+        "label" : "Subject",
+        "value" : "Religion"
+      }, {
+        "label" : "Subject",
+        "value" : "Bible. Old Testament"
+      }, {
+        "label" : "Category of Material",
+        "value" : "Manuscripts"
+      }, {
+        "label" : "Sub-Category",
+        "value" : "Miniatures (paintings)"
+      }, {
+        "label" : "Technique Used",
+        "value" : "Handwriting"
+      }, {
+        "label" : "Support",
+        "value" : "Vellum"
+      }, {
+        "label" : "Item Height",
+        "value" : "17230 mm (roll)"
+      }, {
+        "label" : "Item Width",
+        "value" : "686 mm (roll)"
+      }, {
+        "label" : "Current Repository",
+        "value" : "The University of Manchester Library, U.K."
+      }, {
+        "label" : "Provenance",
+        "value" : "Coppock, Mrs, former owner"
+      }, {
+        "label" : "Rights Holder - Image",
+        "value" : "The University of Manchester Library"
+      }, {
+        "label" : "Rights holder - Work",
+        "value" : "The University of Manchester Library"
+      }, {
+        "label" : "Access Rights",
+        "value" : "<a rel=\"license\" href=\"http://creativecommons.org/licenses/by-nc-sa/4.0/\"><img alt=\"Creative Commons License\" style=\"border-width:0\" src=\"https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png\"></a>"
+      }, {
+        "label" : "References",
+        "value" : "Tyson, Moses, 'Hand-List of the Collection of English Manuscripts in the John Rylands Library' (1928), p.7."
+      }, {
+        "label" : "Notes",
+        "value" : "Bought from Mrs Coppock of Newquay in January 1908."
+      }, {
+        "label" : "Date Captured (yyyy-mm-dd)",
+        "value" : "2008-01-28"
+      }, {
+        "label" : "Multi Page Number",
+        "value" : "10"
+      }, {
+        "label" : "Image Creation Technique",
+        "value" : "Digital capture by Gten"
+      }, {
+        "label" : "Date Image Added (yyyy-mm)",
+        "value" : "2008-06"
+      }, {
+        "label" : "Metadata Language",
+        "value" : "eng-GB"
+      }, {
+        "label" : "Collection Code",
+        "value" : "Medieval"
+      } ],
+      "thumbnail" : {
+        "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~994198~203794/full/!96,96/0/default.jpg",
+        "format" : "image/jpeg"
+      },
+      "images" : [ {
+        "@type" : "oa:Annotation",
+        "motivation" : "sc:painting",
+        "resource" : {
+          "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~994198~203794/full/!1024,1024/0/default.jpg",
+          "@type" : "dctypes:Image",
+          "service" : {
+            "@context" : "http://iiif.io/api/image/2/context.json",
+            "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~994198~203794",
+            "profile" : "http://iiif.io/api/image/2/level1.json",
+            "protocol" : "http://iiif.io/api/image"
+          },
+          "format" : "image/jpeg",
+          "width" : 3900,
+          "height" : 5400
+        },
+        "on" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~994198~203794/canvas/c1"
+      } ],
+      "width" : 3900,
+      "height" : 5400
+    } ]
+  } ],
+  "logo" : {
+    "@id" : "https://luna.manchester.ac.uk/luna/images/LUNAIIIF80.png",
+    "format" : "image/png"
+  },
+  "related" : "https://luna.manchester.ac.uk/luna/servlet/detail/Man4MedievalVC~4~4~994198~203794"
+}

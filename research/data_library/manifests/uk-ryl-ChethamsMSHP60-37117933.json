@@ -1,0 +1,147 @@
+{
+  "@context" : "http://iiif.io/api/presentation/2/context.json",
+  "@type" : "sc:Manifest",
+  "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~520037~117933/manifest",
+  "label" : "Treatise on Christian life cognate",
+  "attribution" : "Medieval Collection",
+  "service" : {
+    "@context" : "http://iiif.io/api/search/1/context.json",
+    "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/services/Man4MedievalVC~4~4~520037~117933/search",
+    "profile" : "http://iiif.io/api/search/1/search"
+  },
+  "sequences" : [ {
+    "@type" : "sc:Sequence",
+    "canvases" : [ {
+      "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~520037~117933/canvas/c1",
+      "@type" : "sc:Canvas",
+      "label" : "Treatise on Christian life cognate",
+      "description" : "",
+      "metadata" : [ {
+        "label" : "Image Number",
+        "value" : "Chethams_HP.60_001"
+      }, {
+        "label" : "Reference Number",
+        "value" : "Chetham's MS HP.60"
+      }, {
+        "label" : "Image Title",
+        "value" : "Treatise on Christian life cognate"
+      }, {
+        "label" : "Parent Work Title",
+        "value" : "Treatise on Christian life cognate [verse attributed to John de Taysteke]"
+      }, {
+        "label" : "Creator Attribution",
+        "value" : "John, de Taysteke, active 1357"
+      }, {
+        "label" : "Display Creator",
+        "value" : "John, de Taysteke, fl. 1357"
+      }, {
+        "label" : "Date Created",
+        "value" : "14th century"
+      }, {
+        "label" : "Page",
+        "value" : "3"
+      }, {
+        "label" : "Image Sequence Number",
+        "value" : "001a"
+      }, {
+        "label" : "Description",
+        "value" : "Fragment of verse translation into Middle English of Latin treatise on Christian life cognate, mounted on guard in a modern album. Another example in MS London, British Library, Harley 1022, attributes the translation to John de Taysteke, a monk of St. Mary's, York. Modern pencil foliation appears at the head of the folio."
+      }, {
+        "label" : "Language Code",
+        "value" : "enm-GB"
+      }, {
+        "label" : "Subject",
+        "value" : "Religion"
+      }, {
+        "label" : "Subject",
+        "value" : "Christian life -- Poetry -- Early works to 1800"
+      }, {
+        "label" : "Subject",
+        "value" : "Christian poetry, English (Middle)"
+      }, {
+        "label" : "Category of Material",
+        "value" : "Manuscripts"
+      }, {
+        "label" : "Sub-Category",
+        "value" : "Codex"
+      }, {
+        "label" : "Technique Used",
+        "value" : "Handwriting"
+      }, {
+        "label" : "Medium",
+        "value" : "Ink"
+      }, {
+        "label" : "Support",
+        "value" : "Parchment"
+      }, {
+        "label" : "Creation Site",
+        "value" : "England: Yorkshire: York"
+      }, {
+        "label" : "Item Height",
+        "value" : "179 mm"
+      }, {
+        "label" : "Item Width",
+        "value" : "275 mm"
+      }, {
+        "label" : "Current Repository",
+        "value" : "Chetham's Library, Manchester, UK."
+      }, {
+        "label" : "Rights Holder - Image",
+        "value" : "Chetham's Library, Manchester, UK."
+      }, {
+        "label" : "Rights holder - Work",
+        "value" : "Chetham's Library, Manchester, UK."
+      }, {
+        "label" : "Bibliographic Citation",
+        "value" : "Halliwell, J.O., 'A catalogue of proclamations, broadsides, ballads and poems, presented to the Chetham Library, Manchester', (London, 1860), no. 60."
+      }, {
+        "label" : "Date Captured (yyyy-mm-dd)",
+        "value" : "2009-12-04"
+      }, {
+        "label" : "Multi Page Number",
+        "value" : "5"
+      }, {
+        "label" : "Image Creation Technique",
+        "value" : "Digital capture by The University of Manchester Library"
+      }, {
+        "label" : "Date Image Added (yyyy-mm)",
+        "value" : "2010-07"
+      }, {
+        "label" : "Metadata Language",
+        "value" : "eng-GB"
+      }, {
+        "label" : "Collection Code",
+        "value" : "Medieval"
+      } ],
+      "thumbnail" : {
+        "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~520037~117933/full/!96,96/0/default.jpg",
+        "format" : "image/jpeg"
+      },
+      "images" : [ {
+        "@type" : "oa:Annotation",
+        "motivation" : "sc:painting",
+        "resource" : {
+          "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~520037~117933/full/!1024,1024/0/default.jpg",
+          "@type" : "dctypes:Image",
+          "service" : {
+            "@context" : "http://iiif.io/api/image/2/context.json",
+            "@id" : "https://luna.manchester.ac.uk/luna/servlet/iiif/Man4MedievalVC~4~4~520037~117933",
+            "profile" : "http://iiif.io/api/image/2/level1.json",
+            "protocol" : "http://iiif.io/api/image"
+          },
+          "format" : "image/jpeg",
+          "width" : 4399,
+          "height" : 4672
+        },
+        "on" : "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Man4MedievalVC~4~4~520037~117933/canvas/c1"
+      } ],
+      "width" : 4399,
+      "height" : 4672
+    } ]
+  } ],
+  "logo" : {
+    "@id" : "https://luna.manchester.ac.uk/luna/images/LUNAIIIF80.png",
+    "format" : "image/png"
+  },
+  "related" : "https://luna.manchester.ac.uk/luna/servlet/detail/Man4MedievalVC~4~4~520037~117933"
+}

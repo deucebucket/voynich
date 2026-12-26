@@ -1,0 +1,45 @@
+id: "k16-no-language-switching-or-layers"
+code: "K16"
+title: "No phrase- or sentence-level language switching and no grossly different second vocabulary layer"
+strength: "consistent"
+kind: "rejection"
+statement: "Round 13: the regimes inside pages are page-level Currier A/B plus line-position effects; a second layer as different as a re-alphabetized one is not supported (single language gives as much gain). Round 15d: the same detector sees phrase and sentence-level synthetic mixtures at 4 to 13 times Voynich's stickiness excess (0.033), so a Voynich built from such runs would have shown."
+evidence:
+  - "scripts13/REPORT13_HYBRID_COMPOUNDS_PHRASES.md"
+  - "results13/codeswitch66.json"
+  - "results13/strata66.json"
+  - "scripts15d/REPORT15d_HYBRIDS.md"
+  - "results15d/r13_link.json"
+caveats:
+  - "Blind to word-alternation (mean run 2), matrix and fused mixtures and to layers as close as Latin and Italian."
+  - "The 15d mixtures are synthetic; no real code-switched corpus was obtained."
+cells:
+  - {"c": "altered-state-imagery", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "americas-language-mixed-with-latin", "r": "contradicts", "why": "At phrase or sentence grain, mixing predicts stickiness the detector would see; word, matrix and fused grains are not excluded.", "scope": "leg"}
+  - {"c": "astral-herbal-behenian", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "closed-group-secret-text", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "code-switching-runs", "r": "contradicts", "why": "Predicts regime structure and stickiness beyond shuffles inside lines; not found at phrase or sentence scale (G4 rejected)."}
+  - {"c": "copying-drift-composite-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "diplomatic-or-war-item", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "fifteenth-century-hoax", "r": "silent", "why": "No signatures stated; the statistical side is judged through the generator contenders."}
+  - {"c": "first-person-diary", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "ghost-text-contamination", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "gift-dowry-heirloom-circulation", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "hybrid-gross-second-layer", "r": "contradicts", "why": "Predicts a held-out gain from k=2 above every unmixed language; a single language gives as much (G4 rejected)."}
+  - {"c": "hybrid-latin-italian-like-layers", "r": "compatible", "why": "Layers this close are invisible to the method (G2 blind), so the constraint does not exclude them."}
+  - {"c": "instruction-book", "r": "silent", "why": "Placeholder contender: no signatures stated."}
+  - {"c": "lost-settlement-relic", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "magnified-views-drawn-as-plants", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "medical-astro-balneological-manual", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "mirror-master-press-copy", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "modern-forgery-voynich-1912", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "nomina-sacra-opening-marks", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "paradise-sacred-plants", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "persecution-driven-secrecy", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "pigment-degradation-alien-plants", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "plants-drawn-from-memory", "r": "silent", "why": "Concerns the drawings; states no text-statistic signature."}
+  - {"c": "private-household-book", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "sixteenth-century-fake", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "souvenir-travel-piece", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}
+  - {"c": "traced-press-copy-rtl-original", "r": "silent", "why": "Concerns the object and its making; states no text-statistic signature."}
+  - {"c": "trade-prestige-good", "r": "silent", "why": "Provenance or circulation claim; states no text-statistic signature."}

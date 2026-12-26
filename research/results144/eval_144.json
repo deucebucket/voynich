@@ -1,0 +1,1120 @@
+{
+  "arm1": {
+    "voy_feats": {
+      "voynich_raw_30k": {
+        "h1_minus_h2": 1.74314,
+        "slot_rigidity": 0.29513,
+        "order_dag_consistency": 0.86082,
+        "repeat_ratio": 0.72096,
+        "log10_types_30k": 3.80182,
+        "edge_nmi": 0.03236,
+        "mean_len": 4.95,
+        "n_types": 6336,
+        "n_tokens": 30000
+      },
+      "voynich_atomic_30k": {
+        "h1_minus_h2": 1.63756,
+        "slot_rigidity": 0.31968,
+        "order_dag_consistency": 0.86733,
+        "repeat_ratio": 0.77607,
+        "log10_types_30k": 3.80182,
+        "edge_nmi": 0.03779,
+        "mean_len": 4.269,
+        "n_types": 6336,
+        "n_tokens": 30000
+      }
+    },
+    "voy_ab_10k": {
+      "voynich_currier_A_10k": {
+        "h1_minus_h2": 1.6925,
+        "slot_rigidity": 0.2784,
+        "order_dag_consistency": 0.84337,
+        "repeat_ratio": 0.72829,
+        "log10_types_30k": 3.47509,
+        "edge_nmi": 0.03754,
+        "mean_len": 4.771,
+        "n_types": 2986,
+        "n_tokens": 10000
+      },
+      "voynich_currier_B_10k": {
+        "h1_minus_h2": 1.8907,
+        "slot_rigidity": 0.34957,
+        "order_dag_consistency": 0.88449,
+        "repeat_ratio": 0.62848,
+        "log10_types_30k": 3.36342,
+        "edge_nmi": 0.04556,
+        "mean_len": 4.947,
+        "n_types": 2309,
+        "n_tokens": 10000
+      },
+      "voynich_currier_A_atomic_10k": {
+        "h1_minus_h2": 1.60141,
+        "slot_rigidity": 0.31792,
+        "order_dag_consistency": 0.86154,
+        "repeat_ratio": 0.8189,
+        "log10_types_30k": 3.47509,
+        "edge_nmi": 0.04213,
+        "mean_len": 4.013,
+        "n_types": 2986,
+        "n_tokens": 10000
+      },
+      "voynich_currier_B_atomic_10k": {
+        "h1_minus_h2": 1.79374,
+        "slot_rigidity": 0.37133,
+        "order_dag_consistency": 0.88935,
+        "repeat_ratio": 0.63474,
+        "log10_types_30k": 3.36342,
+        "edge_nmi": 0.05787,
+        "mean_len": 4.267,
+        "n_types": 2309,
+        "n_tokens": 10000
+      }
+    },
+    "group_feats": {
+      "A_single_block": {
+        "hangul_block_jamo": {
+          "h1_minus_h2": 2.4087,
+          "slot_rigidity": 0.83418,
+          "order_dag_consistency": 1.0,
+          "repeat_ratio": 0.0,
+          "log10_types_30k": 2.83569,
+          "edge_nmi": 0.16716,
+          "mean_len": 2.309,
+          "n_types": 685,
+          "n_tokens": 30000
+        },
+        "hangul_block_shared": {
+          "h1_minus_h2": 1.88857,
+          "slot_rigidity": 0.68101,
+          "order_dag_consistency": 0.85674,
+          "repeat_ratio": 0.43299,
+          "log10_types_30k": 2.83569,
+          "edge_nmi": 0.16716,
+          "mean_len": 2.309,
+          "n_types": 685,
+          "n_tokens": 30000
+        },
+        "geez_block_cv": {
+          "h1_minus_h2": 2.14022,
+          "slot_rigidity": 1.0,
+          "order_dag_consistency": 1.0,
+          "repeat_ratio": 0.0,
+          "log10_types_30k": 2.24797,
+          "edge_nmi": 0.07503,
+          "mean_len": 2.0,
+          "n_types": 177,
+          "n_tokens": 30000
+        },
+        "chinese_pinyin_tone": {
+          "h1_minus_h2": 2.18,
+          "slot_rigidity": 0.61171,
+          "order_dag_consistency": 0.94044,
+          "repeat_ratio": 0.12446,
+          "log10_types_30k": 3.086,
+          "edge_nmi": 0.11718,
+          "mean_len": 4.027,
+          "n_types": 1219,
+          "n_tokens": 30000
+        },
+        "vietnamese_syll": {
+          "h1_minus_h2": 1.99713,
+          "slot_rigidity": 0.45289,
+          "order_dag_consistency": 0.90511,
+          "repeat_ratio": 0.24436,
+          "log10_types_30k": 3.1959,
+          "edge_nmi": 0.18528,
+          "mean_len": 4.055,
+          "n_types": 1570,
+          "n_tokens": 30000
+        },
+        "tibetan_syll": {
+          "h1_minus_h2": 1.25273,
+          "slot_rigidity": 0.20841,
+          "order_dag_consistency": 0.75285,
+          "repeat_ratio": 0.50136,
+          "log10_types_30k": 3.3126,
+          "edge_nmi": 0.22059,
+          "mean_len": 3.195,
+          "n_types": 2054,
+          "n_tokens": 30000
+        },
+        "cistercian_4slot": {
+          "h1_minus_h2": 2.69879,
+          "slot_rigidity": 0.8191,
+          "order_dag_consistency": 1.0,
+          "repeat_ratio": 0.0,
+          "log10_types_30k": 3.22531,
+          "edge_nmi": 0.28802,
+          "mean_len": 3.473,
+          "n_types": 1680,
+          "n_tokens": 30000
+        }
+      },
+      "B_multi_block_decomp": {
+        "korean_word_jamo": {
+          "h1_minus_h2": 1.47465,
+          "slot_rigidity": 0.11177,
+          "order_dag_consistency": 0.70127,
+          "repeat_ratio": 0.8449,
+          "log10_types_30k": 3.902,
+          "edge_nmi": 0.08145,
+          "mean_len": 5.956,
+          "n_types": 7980,
+          "n_tokens": 30000
+        },
+        "geez_word_cv": {
+          "h1_minus_h2": 0.94024,
+          "slot_rigidity": 0.10247,
+          "order_dag_consistency": 0.71142,
+          "repeat_ratio": 0.84468,
+          "log10_types_30k": 4.01026,
+          "edge_nmi": 0.07309,
+          "mean_len": 6.39,
+          "n_types": 10239,
+          "n_tokens": 30000
+        },
+        "hindi_word_cv": {
+          "h1_minus_h2": 1.54265,
+          "slot_rigidity": 0.20754,
+          "order_dag_consistency": 0.75424,
+          "repeat_ratio": 0.80625,
+          "log10_types_30k": 3.44342,
+          "edge_nmi": 0.1692,
+          "mean_len": 4.055,
+          "n_types": 2776,
+          "n_tokens": 30000
+        },
+        "sanskrit_word_cv": {
+          "h1_minus_h2": 1.10252,
+          "slot_rigidity": 0.12438,
+          "order_dag_consistency": 0.70104,
+          "repeat_ratio": 0.86279,
+          "log10_types_30k": 3.96308,
+          "edge_nmi": 0.08474,
+          "mean_len": 5.483,
+          "n_types": 9185,
+          "n_tokens": 30000
+        },
+        "kannada_word_cv": {
+          "h1_minus_h2": 1.35551,
+          "slot_rigidity": 0.08886,
+          "order_dag_consistency": 0.68519,
+          "repeat_ratio": 0.9971,
+          "log10_types_30k": 3.96956,
+          "edge_nmi": 0.03594,
+          "mean_len": 7.786,
+          "n_types": 9323,
+          "n_tokens": 30000
+        }
+      },
+      "C_whole_sign": {
+        "korean_syllable_blocks": {
+          "h1_minus_h2": 3.51951,
+          "slot_rigidity": 0.4428,
+          "order_dag_consistency": 0.94441,
+          "repeat_ratio": 0.293,
+          "log10_types_30k": 3.902,
+          "edge_nmi": 0.33102,
+          "mean_len": 2.88,
+          "n_types": 7980,
+          "n_tokens": 30000
+        },
+        "geez_fidel_blocks": {
+          "h1_minus_h2": 2.13842,
+          "slot_rigidity": 0.23949,
+          "order_dag_consistency": 0.88215,
+          "repeat_ratio": 0.38461,
+          "log10_types_30k": 4.01026,
+          "edge_nmi": 0.23915,
+          "mean_len": 3.928,
+          "n_types": 10239,
+          "n_tokens": 30000
+        },
+        "chinese_hanzi": {
+          "h1_minus_h2": 4.51553,
+          "slot_rigidity": 0.78977,
+          "order_dag_consistency": 1.0,
+          "repeat_ratio": 0.29412,
+          "log10_types_30k": 3.41731,
+          "edge_nmi": 0.80963,
+          "mean_len": 1.033,
+          "n_types": 2614,
+          "n_tokens": 30000
+        }
+      },
+      "D_alphabetic": {
+        "latin_bede": {
+          "h1_minus_h2": 0.59339,
+          "slot_rigidity": 0.06087,
+          "order_dag_consistency": 0.63311,
+          "repeat_ratio": 0.85192,
+          "log10_types_30k": 3.98547,
+          "edge_nmi": 0.09348,
+          "mean_len": 6.115,
+          "n_types": 9671,
+          "n_tokens": 30000
+        },
+        "latin_caesar": {
+          "h1_minus_h2": 0.69351,
+          "slot_rigidity": 0.07448,
+          "order_dag_consistency": 0.65584,
+          "repeat_ratio": 0.86868,
+          "log10_types_30k": 3.87035,
+          "edge_nmi": 0.11207,
+          "mean_len": 6.092,
+          "n_types": 7419,
+          "n_tokens": 30000
+        },
+        "italian_dante": {
+          "h1_minus_h2": 0.90478,
+          "slot_rigidity": 0.11928,
+          "order_dag_consistency": 0.67222,
+          "repeat_ratio": 0.84306,
+          "log10_types_30k": 3.77466,
+          "edge_nmi": 0.10128,
+          "mean_len": 3.933,
+          "n_types": 5952,
+          "n_tokens": 30000
+        },
+        "italian_prose": {
+          "h1_minus_h2": 0.8973,
+          "slot_rigidity": 0.10539,
+          "order_dag_consistency": 0.66542,
+          "repeat_ratio": 0.89349,
+          "log10_types_30k": 3.6878,
+          "edge_nmi": 0.11672,
+          "mean_len": 4.594,
+          "n_types": 4873,
+          "n_tokens": 30000
+        },
+        "german_luther": {
+          "h1_minus_h2": 1.02402,
+          "slot_rigidity": 0.13378,
+          "order_dag_consistency": 0.71669,
+          "repeat_ratio": 0.72248,
+          "log10_types_30k": 3.50488,
+          "edge_nmi": 0.20926,
+          "mean_len": 4.541,
+          "n_types": 3198,
+          "n_tokens": 30000
+        },
+        "old_french": {
+          "h1_minus_h2": 0.86793,
+          "slot_rigidity": 0.15433,
+          "order_dag_consistency": 0.72284,
+          "repeat_ratio": 0.60188,
+          "log10_types_30k": 3.7602,
+          "edge_nmi": 0.13211,
+          "mean_len": 4.098,
+          "n_types": 5757,
+          "n_tokens": 30000
+        },
+        "greek_nt": {
+          "h1_minus_h2": 0.90522,
+          "slot_rigidity": 0.12601,
+          "order_dag_consistency": 0.71239,
+          "repeat_ratio": 0.73616,
+          "log10_types_30k": 3.71458,
+          "edge_nmi": 0.13692,
+          "mean_len": 4.962,
+          "n_types": 5183,
+          "n_tokens": 30000
+        },
+        "czech_kralice": {
+          "h1_minus_h2": 1.198,
+          "slot_rigidity": 0.11288,
+          "order_dag_consistency": 0.70221,
+          "repeat_ratio": 0.62681,
+          "log10_types_30k": 3.73263,
+          "edge_nmi": 0.12607,
+          "mean_len": 4.484,
+          "n_types": 5403,
+          "n_tokens": 30000
+        },
+        "armenian_classical": {
+          "h1_minus_h2": 0.99092,
+          "slot_rigidity": 0.11963,
+          "order_dag_consistency": 0.71344,
+          "repeat_ratio": 0.76723,
+          "log10_types_30k": 3.73807,
+          "edge_nmi": 0.23514,
+          "mean_len": 4.639,
+          "n_types": 5471,
+          "n_tokens": 30000
+        },
+        "hebrew_biblical": {
+          "h1_minus_h2": 1.38623,
+          "slot_rigidity": 0.09342,
+          "order_dag_consistency": 0.6758,
+          "repeat_ratio": 0.71191,
+          "log10_types_30k": 3.88536,
+          "edge_nmi": 0.09313,
+          "mean_len": 6.316,
+          "n_types": 7680,
+          "n_tokens": 30000
+        },
+        "arabic_quran": {
+          "h1_minus_h2": 1.02453,
+          "slot_rigidity": 0.09449,
+          "order_dag_consistency": 0.68818,
+          "repeat_ratio": 1.01802,
+          "log10_types_30k": 3.93034,
+          "edge_nmi": 0.11447,
+          "mean_len": 7.466,
+          "n_types": 8518,
+          "n_tokens": 30000
+        }
+      }
+    },
+    "space_all6": {
+      "group_radii95": {
+        "A_single_block": 2.766,
+        "B_multi_block_decomp": 1.654,
+        "C_whole_sign": 6.393,
+        "D_alphabetic": 1.662
+      },
+      "voynich": {
+        "voynich_raw_30k": {
+          "group_dists": {
+            "A_single_block": 3.767,
+            "B_multi_block_decomp": 1.852,
+            "C_whole_sign": 8.175,
+            "D_alphabetic": 2.656
+          },
+          "nearest_group": "B_multi_block_decomp",
+          "nearest_5": [
+            {
+              "dist": 1.74,
+              "corpus": "korean_word_jamo",
+              "group": "B_multi_block_decomp"
+            },
+            {
+              "dist": 1.879,
+              "corpus": "kannada_word_cv",
+              "group": "B_multi_block_decomp"
+            },
+            {
+              "dist": 2.006,
+              "corpus": "hebrew_biblical",
+              "group": "D_alphabetic"
+            },
+            {
+              "dist": 2.015,
+              "corpus": "sanskrit_word_cv",
+              "group": "B_multi_block_decomp"
+            },
+            {
+              "dist": 2.058,
+              "corpus": "geez_word_cv",
+              "group": "B_multi_block_decomp"
+            }
+          ]
+        },
+        "voynich_atomic_30k": {
+          "group_dists": {
+            "A_single_block": 3.776,
+            "B_multi_block_decomp": 1.766,
+            "C_whole_sign": 8.158,
+            "D_alphabetic": 2.555
+          },
+          "nearest_group": "B_multi_block_decomp",
+          "nearest_5": [
+            {
+              "dist": 1.699,
+              "corpus": "korean_word_jamo",
+              "group": "B_multi_block_decomp"
+            },
+            {
+              "dist": 1.831,
+              "corpus": "kannada_word_cv",
+              "group": "B_multi_block_decomp"
+            },
+            {
+              "dist": 1.92,
+              "corpus": "sanskrit_word_cv",
+              "group": "B_multi_block_decomp"
+            },
+            {
+              "dist": 1.958,
+              "corpus": "geez_word_cv",
+              "group": "B_multi_block_decomp"
+            },
+            {
+              "dist": 1.99,
+              "corpus": "hebrew_biblical",
+              "group": "D_alphabetic"
+            }
+          ]
+        }
+      }
+    },
+    "space_int4": {
+      "group_radii95": {
+        "A_single_block": 2.2,
+        "B_multi_block_decomp": 0.612,
+        "C_whole_sign": 2.194,
+        "D_alphabetic": 0.742
+      },
+      "voynich": {
+        "voynich_raw_30k": {
+          "group_dists": {
+            "A_single_block": 2.126,
+            "B_multi_block_decomp": 1.551,
+            "C_whole_sign": 3.016,
+            "D_alphabetic": 1.951
+          },
+          "nearest_group": "B_multi_block_decomp",
+          "nearest_5": [
+            {
+              "dist": 0.968,
+              "corpus": "hindi_word_cv",
+              "group": "B_multi_block_decomp"
+            },
+            {
+              "dist": 1.222,
+              "corpus": "geez_fidel_blocks",
+              "group": "C_whole_sign"
+            },
+            {
+              "dist": 1.355,
+              "corpus": "tibetan_syll",
+              "group": "A_single_block"
+            },
+            {
+              "dist": 1.49,
+              "corpus": "korean_word_jamo",
+              "group": "B_multi_block_decomp"
+            },
+            {
+              "dist": 1.541,
+              "corpus": "hangul_block_shared",
+              "group": "A_single_block"
+            }
+          ]
+        },
+        "voynich_atomic_30k": {
+          "group_dists": {
+            "A_single_block": 2.252,
+            "B_multi_block_decomp": 1.509,
+            "C_whole_sign": 3.205,
+            "D_alphabetic": 1.902
+          },
+          "nearest_group": "B_multi_block_decomp",
+          "nearest_5": [
+            {
+              "dist": 0.969,
+              "corpus": "hindi_word_cv",
+              "group": "B_multi_block_decomp"
+            },
+            {
+              "dist": 1.411,
+              "corpus": "tibetan_syll",
+              "group": "A_single_block"
+            },
+            {
+              "dist": 1.456,
+              "corpus": "geez_fidel_blocks",
+              "group": "C_whole_sign"
+            },
+            {
+              "dist": 1.496,
+              "corpus": "korean_word_jamo",
+              "group": "B_multi_block_decomp"
+            },
+            {
+              "dist": 1.616,
+              "corpus": "hangul_block_shared",
+              "group": "A_single_block"
+            }
+          ]
+        }
+      }
+    },
+    "feature_table": {
+      "h1_minus_h2": {
+        "groupA_mean": 2.0809,
+        "groupA_sd": 0.4196,
+        "groupB_mean": 1.2831,
+        "groupD_mean": 0.9533,
+        "groupD_sd": 0.2069,
+        "voy_raw": 1.74314,
+        "voy_atomic": 1.63756
+      },
+      "slot_rigidity": {
+        "groupA_mean": 0.6582,
+        "groupA_sd": 0.2452,
+        "groupB_mean": 0.127,
+        "groupD_mean": 0.1086,
+        "groupD_sd": 0.0255,
+        "voy_raw": 0.29513,
+        "voy_atomic": 0.31968
+      },
+      "order_dag_consistency": {
+        "groupA_mean": 0.9222,
+        "groupA_sd": 0.086,
+        "groupB_mean": 0.7106,
+        "groupD_mean": 0.6871,
+        "groupD_sd": 0.0277,
+        "voy_raw": 0.86082,
+        "voy_atomic": 0.86733
+      },
+      "repeat_ratio": {
+        "groupA_mean": 0.1862,
+        "groupA_sd": 0.1969,
+        "groupB_mean": 0.8711,
+        "groupD_mean": 0.7856,
+        "groupD_sd": 0.1173,
+        "voy_raw": 0.72096,
+        "voy_atomic": 0.77607
+      },
+      "log10_types_30k": {
+        "groupA_mean": 2.9627,
+        "groupA_sd": 0.3389,
+        "groupB_mean": 3.8577,
+        "groupD_mean": 3.7804,
+        "groupD_sd": 0.1268,
+        "voy_raw": 3.80182,
+        "voy_atomic": 3.80182
+      },
+      "edge_nmi": {
+        "groupA_mean": 0.1743,
+        "groupA_sd": 0.0637,
+        "groupB_mean": 0.0889,
+        "groupD_mean": 0.1337,
+        "groupD_sd": 0.0442,
+        "voy_raw": 0.03236,
+        "voy_atomic": 0.03779
+      },
+      "mean_len": {
+        "groupA_mean": 3.0526,
+        "groupA_sd": 0.7897,
+        "groupB_mean": 5.934,
+        "groupD_mean": 5.2036,
+        "groupD_sd": 1.0668,
+        "voy_raw": 4.95,
+        "voy_atomic": 4.269
+      },
+      "n_types": {
+        "groupA_mean": 1152.8571,
+        "groupA_sd": 616.2558,
+        "groupB_mean": 7900.6,
+        "groupD_mean": 6284.0909,
+        "groupD_sd": 1764.58,
+        "voy_raw": 6336,
+        "voy_atomic": 6336
+      }
+    }
+  },
+  "arm2": {
+    "voynich_raw": {
+      "n_types_eval": 895,
+      "cos_len": 0.0882,
+      "cos_pos": 0.316,
+      "cos_pos_weighted": 0.3483,
+      "cos_bag": 0.2501,
+      "gain_pos": 0.2279,
+      "delta_slot": 0.0659,
+      "z_gain": 34.06,
+      "p_gain": 0.00498,
+      "z_delta": 12.93,
+      "p_delta": 0.00498,
+      "gain_init": 0.1285,
+      "gain_med": 0.1396,
+      "gain_final": 0.1382
+    },
+    "voynich_atomic": {
+      "n_types_eval": 895,
+      "cos_len": 0.0746,
+      "cos_pos": 0.3159,
+      "cos_pos_weighted": 0.3505,
+      "cos_bag": 0.256,
+      "gain_pos": 0.2413,
+      "delta_slot": 0.0599,
+      "z_gain": 35.23,
+      "p_gain": 0.00498,
+      "z_delta": 12.18,
+      "p_delta": 0.00498,
+      "gain_init": 0.1507,
+      "gain_med": 0.1418,
+      "gain_final": 0.1443
+    },
+    "voynich_currier_A": {
+      "n_types_eval": 348,
+      "cos_len": 0.025,
+      "cos_pos": 0.1883,
+      "cos_pos_weighted": 0.2068,
+      "cos_bag": 0.137,
+      "gain_pos": 0.1632,
+      "delta_slot": 0.0513,
+      "z_gain": 12.63,
+      "p_gain": 0.00498,
+      "z_delta": 5.07,
+      "p_delta": 0.00498,
+      "gain_init": 0.0971,
+      "gain_med": 0.0973,
+      "gain_final": 0.1003
+    },
+    "voynich_currier_B": {
+      "n_types_eval": 615,
+      "cos_len": 0.0782,
+      "cos_pos": 0.3026,
+      "cos_pos_weighted": 0.3363,
+      "cos_bag": 0.226,
+      "gain_pos": 0.2244,
+      "delta_slot": 0.0767,
+      "z_gain": 27.53,
+      "p_gain": 0.00498,
+      "z_delta": 11.9,
+      "p_delta": 0.00498,
+      "gain_init": 0.1504,
+      "gain_med": 0.1358,
+      "gain_final": 0.1243
+    },
+    "hangul_block_jamo": {
+      "n_types_eval": 440,
+      "cos_len": 0.1374,
+      "cos_pos": 0.2296,
+      "cos_pos_weighted": 0.2435,
+      "cos_bag": 0.2166,
+      "gain_pos": 0.0921,
+      "delta_slot": 0.0129,
+      "z_gain": 12.19,
+      "p_gain": 0.00498,
+      "z_delta": 5.65,
+      "p_delta": 0.00498,
+      "gain_init": 0.0175,
+      "gain_med": 0.0067,
+      "gain_final": 0.0799
+    },
+    "korean_word_jamo": {
+      "n_types_eval": 1230,
+      "cos_len": 0.0625,
+      "cos_pos": 0.305,
+      "cos_pos_weighted": 0.3145,
+      "cos_bag": 0.192,
+      "gain_pos": 0.2426,
+      "delta_slot": 0.113,
+      "z_gain": 39.42,
+      "p_gain": 0.00498,
+      "z_delta": 21.37,
+      "p_delta": 0.00498,
+      "gain_init": 0.0981,
+      "gain_med": 0.0885,
+      "gain_final": 0.2043
+    },
+    "geez_word_cv": {
+      "n_types_eval": 1142,
+      "cos_len": 0.0696,
+      "cos_pos": 0.2087,
+      "cos_pos_weighted": 0.2139,
+      "cos_bag": 0.1362,
+      "gain_pos": 0.1391,
+      "delta_slot": 0.0725,
+      "z_gain": 21.53,
+      "p_gain": 0.00498,
+      "z_delta": 12.91,
+      "p_delta": 0.00498,
+      "gain_init": 0.0774,
+      "gain_med": 0.0389,
+      "gain_final": 0.0984
+    },
+    "chinese_pinyin_tone": {
+      "n_types_eval": 624,
+      "cos_len": 0.0457,
+      "cos_pos": 0.0566,
+      "cos_pos_weighted": 0.0536,
+      "cos_bag": 0.0594,
+      "gain_pos": 0.0109,
+      "delta_slot": -0.0028,
+      "z_gain": 2.04,
+      "p_gain": 0.02488,
+      "z_delta": 0.87,
+      "p_delta": 0.18905,
+      "gain_init": 0.0082,
+      "gain_med": 0.0021,
+      "gain_final": 0.001
+    },
+    "latin_bede": {
+      "n_types_eval": 1106,
+      "cos_len": 0.0752,
+      "cos_pos": 0.1561,
+      "cos_pos_weighted": 0.166,
+      "cos_bag": 0.103,
+      "gain_pos": 0.0809,
+      "delta_slot": 0.0532,
+      "z_gain": 15.94,
+      "p_gain": 0.00498,
+      "z_delta": 10.89,
+      "p_delta": 0.00498,
+      "gain_init": 0.0285,
+      "gain_med": 0.0092,
+      "gain_final": 0.069
+    },
+    "italian_dante": {
+      "n_types_eval": 835,
+      "cos_len": 0.0816,
+      "cos_pos": 0.2475,
+      "cos_pos_weighted": 0.2589,
+      "cos_bag": 0.1484,
+      "gain_pos": 0.1659,
+      "delta_slot": 0.0991,
+      "z_gain": 26.15,
+      "p_gain": 0.00498,
+      "z_delta": 17.35,
+      "p_delta": 0.00498,
+      "gain_init": 0.0699,
+      "gain_med": 0.0202,
+      "gain_final": 0.1272
+    },
+    "german_luther": {
+      "n_types_eval": 879,
+      "cos_len": 0.0776,
+      "cos_pos": 0.2124,
+      "cos_pos_weighted": 0.2294,
+      "cos_bag": 0.1362,
+      "gain_pos": 0.1348,
+      "delta_slot": 0.0762,
+      "z_gain": 19.86,
+      "p_gain": 0.00498,
+      "z_delta": 12.74,
+      "p_delta": 0.00498,
+      "gain_init": 0.055,
+      "gain_med": 0.0322,
+      "gain_final": 0.1141
+    }
+  },
+  "arm3": {
+    "standard_jupiter": {
+      "stats": {
+        "n_marks": 241,
+        "r_rule_mean": -0.0153,
+        "r_nonrule_mean": 0.0026,
+        "r_diff": -0.0179,
+        "z_diff": -0.25,
+        "p_diff": 0.58188,
+        "top1_rule_rate": 0.1037,
+        "top1_chance": 0.1429,
+        "z_top1": -1.25,
+        "p_top1": 0.90902,
+        "Cmat": [
+          [
+            -0.037,
+            -0.013,
+            -0.161,
+            -0.209,
+            0.138,
+            0.116,
+            0.157
+          ],
+          [
+            0.119,
+            -0.045,
+            0.168,
+            -0.068,
+            0.318,
+            -0.211,
+            -0.144
+          ],
+          [
+            -0.115,
+            -0.081,
+            -0.141,
+            -0.177,
+            0.056,
+            -0.03,
+            0.472
+          ],
+          [
+            0.03,
+            -0.123,
+            0.344,
+            0.099,
+            -0.036,
+            -0.056,
+            -0.213
+          ],
+          [
+            0.05,
+            0.085,
+            0.039,
+            0.459,
+            -0.213,
+            -0.264,
+            -0.153
+          ],
+          [
+            -0.105,
+            0.082,
+            -0.194,
+            -0.047,
+            -0.006,
+            -0.06,
+            0.308
+          ],
+          [
+            0.006,
+            -0.123,
+            0.206,
+            -0.061,
+            -0.014,
+            0.282,
+            -0.31
+          ],
+          [
+            -0.054,
+            0.059,
+            -0.335,
+            -0.234,
+            0.021,
+            0.081,
+            0.396
+          ],
+          [
+            0.006,
+            0.202,
+            -0.054,
+            0.268,
+            -0.19,
+            -0.08,
+            -0.18
+          ],
+          [
+            -0.038,
+            0.106,
+            -0.223,
+            -0.099,
+            -0.051,
+            -0.042,
+            0.303
+          ],
+          [
+            0.24,
+            0.025,
+            0.246,
+            0.22,
+            -0.167,
+            -0.248,
+            -0.29
+          ],
+          [
+            -0.061,
+            -0.08,
+            0.068,
+            0.003,
+            0.037,
+            0.262,
+            -0.24
+          ]
+        ]
+      },
+      "hudd_211": {
+        "hudd_no": "211",
+        "year": 1442,
+        "owner": "Richard Hatter",
+        "top3_zodiac": [
+          [
+            "Gemini",
+            1.57,
+            0.727
+          ],
+          [
+            "Pisces",
+            0.91,
+            0.705
+          ],
+          [
+            "Aquarius",
+            0.52,
+            0.69
+          ]
+        ],
+        "top3_planet": [
+          [
+            "Sun",
+            1.36,
+            0.757
+          ],
+          [
+            "Mars",
+            0.79,
+            0.645
+          ],
+          [
+            "Saturn",
+            0.75,
+            0.805
+          ]
+        ],
+        "pisces_rank": 2,
+        "jupiter_rank": 4,
+        "sun_rank": 1
+      }
+    },
+    "medieval_jupiter4": {
+      "stats": {
+        "n_marks": 241,
+        "r_rule_mean": -0.002,
+        "r_nonrule_mean": 0.0003,
+        "r_diff": -0.0023,
+        "z_diff": -0.02,
+        "p_diff": 0.4931,
+        "top1_rule_rate": 0.1203,
+        "top1_chance": 0.1429,
+        "z_top1": -0.83,
+        "p_top1": 0.81104,
+        "Cmat": [
+          [
+            -0.051,
+            -0.021,
+            -0.14,
+            -0.218,
+            0.118,
+            0.128,
+            0.174
+          ],
+          [
+            0.111,
+            -0.068,
+            0.138,
+            -0.095,
+            0.334,
+            -0.14,
+            -0.166
+          ],
+          [
+            -0.096,
+            -0.078,
+            -0.144,
+            -0.189,
+            0.064,
+            -0.041,
+            0.461
+          ],
+          [
+            0.012,
+            -0.171,
+            0.29,
+            0.058,
+            -0.06,
+            0.125,
+            -0.237
+          ],
+          [
+            0.05,
+            0.08,
+            0.007,
+            0.453,
+            -0.203,
+            -0.216,
+            -0.183
+          ],
+          [
+            -0.087,
+            0.088,
+            -0.172,
+            -0.047,
+            0.015,
+            -0.134,
+            0.32
+          ],
+          [
+            0.009,
+            -0.101,
+            0.235,
+            -0.02,
+            -0.015,
+            0.182,
+            -0.271
+          ],
+          [
+            -0.014,
+            0.126,
+            -0.281,
+            -0.188,
+            0.116,
+            -0.198,
+            0.43
+          ],
+          [
+            0.022,
+            0.2,
+            -0.059,
+            0.27,
+            -0.181,
+            -0.076,
+            -0.203
+          ],
+          [
+            -0.032,
+            0.139,
+            -0.187,
+            -0.074,
+            -0.033,
+            -0.158,
+            0.314
+          ],
+          [
+            0.224,
+            -0.009,
+            0.193,
+            0.195,
+            -0.192,
+            -0.095,
+            -0.321
+          ],
+          [
+            -0.095,
+            -0.092,
+            0.065,
+            0.002,
+            -0.043,
+            0.376,
+            -0.236
+          ]
+        ]
+      },
+      "hudd_211": {
+        "hudd_no": "211",
+        "year": 1442,
+        "owner": "Richard Hatter",
+        "top3_zodiac": [
+          [
+            "Gemini",
+            1.57,
+            0.727
+          ],
+          [
+            "Pisces",
+            0.91,
+            0.705
+          ],
+          [
+            "Aquarius",
+            0.52,
+            0.69
+          ]
+        ],
+        "top3_planet": [
+          [
+            "Sun",
+            1.56,
+            0.757
+          ],
+          [
+            "Mars",
+            0.94,
+            0.645
+          ],
+          [
+            "Saturn",
+            0.92,
+            0.805
+          ]
+        ],
+        "pisces_rank": 2,
+        "jupiter_rank": 5,
+        "sun_rank": 1
+      }
+    }
+  }
+}

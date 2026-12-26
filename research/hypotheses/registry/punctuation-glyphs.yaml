@@ -1,0 +1,34 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "punctuation-glyphs"
+title: "Some symbols are periods or similar punctuation"
+family: "layout-markup"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #81"
+  - "docs/ideas/2026-11-18-tone-tags-markup-layer.md"
+issues: [81]
+predictions:
+  - "Standalone one-glyph tokens or attached word-edge glyphs show high frequency, no affixation, line/paragraph-relative positions, and segment lengths like sentence lengths; removal changes the next-word conditional entropy lift"
+simulator: null
+positive_controls:
+  - "Planned: Latin and Italian rebuilt from raw downloads with real punctuation encoded as glyph tokens, standalone and attached"
+nulls:
+  - "Planned: 30+ own-shuffle seeds"
+gates:
+  G1:
+    status: "stated"
+    evidence: "Issue #81 'Full test' lists candidates and signatures."
+  G2:
+    status: "blind"
+    evidence: "Round 52 (scripts52/REPORT52_PUNCTUATION.md; review #298 grade sound): positive control failed and Voynich was not run, reported as such."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #81."
+  G4:
+    status: "partial"
+    evidence: "No test run. Planned in issue #81. Round 142 (scripts142/REPORT142_SYMBOL_MUTING_25B.md): no single hidden word-joiner, silent filler or edge marker among the Voynich glyph units (12 of 12 blind control cells pass). Round 123 (scripts123/REPORT123_DAIIN_TERMINATOR.md): daiin is not a sentence or clause terminator (FALSIFIED). Not run: a dedicated period-detector with a passing positive control (Round 52 stays blind)."
+  G5:
+    status: "untested"
+    evidence: "No test run. Planned in issue #81."
+verdict: "Not tested; the single-run probe suggests one-glyph tokens behave like detached word pieces rather than standalone periods (#81 open). Round 25 muting test (#161) is blind: its statistic cannot tell a planted linker from a letter, so no glyph was ruled in or out as hidden punctuation. Round 52: blind, not rejected; Voynich was never scored because the positive control failed. Rounds 123 and 142 (scripts123/REPORT123_DAIIN_TERMINATOR.md, scripts142/REPORT142_SYMBOL_MUTING_25B.md): daiin is not a terminator and no single hidden linker or edge marker exists; the Round 52 detector remains blind, so the general question stays open."

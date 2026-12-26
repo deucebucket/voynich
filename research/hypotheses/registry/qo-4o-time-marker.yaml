@@ -1,0 +1,35 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "qo-4o-time-marker"
+title: "The qo (4o) word is a time marker, one per entry"
+family: "concept-notation"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issues #170, #169"
+  - "scripts34/REPORT34_TIME_AND_VALUE.md (P3, P4)"
+issues: [170, 181]
+predictions:
+  - "qo-words per line have variance-to-mean ratio below the within-page shuffle (about one per line)"
+  - "Consecutive qo-followers cycle (P4)"
+simulator: null
+positive_controls:
+  - "Simulated log passes P3 (VMR 0.141 against 0.896 shuffle) and P4; Bede, Italian and Timm fail P3"
+nulls:
+  - "Within-page shuffle, 1,000 permutations (P3); within-section shuffle (P4)"
+gates:
+  G1:
+    status: "stated"
+    evidence: "scripts34/PREREG34_TIME_AND_VALUE.md (PR #200)."
+  G2:
+    status: "detectable"
+    evidence: "scripts34/REPORT34_TIME_AND_VALUE.md: P3 informative (sim passes, three negatives fail); P4 uninformative (negatives pass)."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "rejected"
+    evidence: "scripts34/REPORT34_TIME_AND_VALUE.md P3: Voynich VMR 1.183 against shuffle 1.171 (Currier A, p 0.637) and 1.159 against 1.095 (B, p 0.995); o-initial words the same (p 0.992, 1.000). Round 156 (scripts156/REPORT156_PROPOSAL_O_Q4_QO_ORDINAL.md): ORDINAL_FALSIFIED (qo- depleted at line start 0.83x, self-clustering 944 vs 874, irregular spacing; Currier A alone shows line-start enrichment 1.48x); PERIODIC at lag 2 (z 6.2, lag 4 z 1.1); qo- ranks 7 of 11 prefixes on interaction. Controls pass with real enumerators (Durham, 1691 catalogue)."
+  G5:
+    status: "partial"
+    evidence: "A and B run separately."
+verdict: "Not supported for the one-per-line form: qo-words clump rather than appear about once per line (A p 0.64, B p 0.995). Narrow: a qo time marker written at other intervals, or several per entry, is not excluded; the cycling test (P4) is uninformative. qo is 14.8% of tokens, close to 1/7, which is context, not evidence. Round 156 (scripts156/REPORT156_PROPOSAL_O_Q4_QO_ORDINAL.md): qo- as an ordinal marker is falsified; a lag-2 periodicity (z 6.2) is a descriptive finding."

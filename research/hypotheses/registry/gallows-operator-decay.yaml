@@ -1,0 +1,35 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "gallows-operator-decay"
+title: "The paragraph-initial P (gallows) is an operator that modifies the words around it, with a strength that fades with distance (VADUGWI-style decay, e.g. 0.90^d)"
+family: "layout-markup"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #99"
+  - "scripts19/REPORT19_TEXT_STRUCTURE.md"
+issues: [99]
+predictions:
+  - "For some property (ending, prefix, length, once-only, gallows use) a decay model beats both a flat step over the first line and a null, by held-out likelihood in 5-fold cross-validation by page, around paragraph-initial gallows words"
+  - "Mid-text p/f-initial words show the same rightward decay"
+simulator: null
+positive_controls:
+  - "Synthetic decay operator on Bede (endings rewritten with p = 0.8^(d-1)) recovered as decay (fitted lambda 0.20, true 0.223, decay minus step z +33.7); a flat heading-line scope recovered as step (z -39.1); mid-text decay recovered (z +36.7); unmodified Bede credits nothing"
+nulls:
+  - "Within-page shuffles that keep paragraph structure (30 seeds); line-initial pseudo-anchors and equal-size reference anchors (post hoc)"
+gates:
+  G1:
+    status: "stated"
+    evidence: "results19/criteria.json written before any Voynich number; amendments 2 and 5 are post hoc and labelled, thresholds never changed (scripts19/REPORT19_TEXT_STRUCTURE.md 'Deviations')."
+  G2:
+    status: "detectable"
+    evidence: "scripts19/REPORT19_TEXT_STRUCTURE.md Test 3 controls: all pass (synthetic decay, flat heading scope, mid-text decay, unmodified Bede). Derived properties (vowel share, once-only, pmi_lift) also respond to an ending rewrite, so the clean-property rule was limited to prefix and length (amendment 4)."
+  G3:
+    status: "untested"
+    evidence: "No test run."
+  G4:
+    status: "partial"
+    evidence: "scripts19/REPORT19_TEXT_STRUCTURE.md Test 3, 426 paragraph-initial gallows anchors: once-only is a step (decay minus step, paired z -2.9; all 740 openers z -3.5). Ending, prefix and length are ambiguous (paired z -0.1 to +0.9; fits around k = 6 words or lambda 0.15 to 0.2). Mid-text p/f-initial words (229 anchors): nothing credited, underpowered. t/k-initial: the strong effects are leftward (the opposite of an operator) and the rightward ones are nearly flat over 4 words. The pmi_lift effect comes only from the d = +1 observation. Round 91 (scripts91/REPORT91_OPENER_KEY.md): the opener gallows class does not set the whole body's glyph profile (T1a z +1.8, T3a +0.7), alphabet, nulls or reading order; local decay is not tested there."
+  G5:
+    status: "untested"
+    evidence: "Not run on a second transliteration."
+verdict: "Not supported as a proximity-decay operator for once-only (a flat first-line scope fits better); for ending, prefix and length the data cannot choose between decay and a short scope; no mid-text p/f operator at the power available. Not rejected for those properties."

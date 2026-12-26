@@ -1,0 +1,809 @@
+{
+  "generated_at": "2026-11-24 06:02:52",
+  "verdict": "DISTINCT_WORD_CLASS_NULL",
+  "corpus_summary": {
+    "n_pages": 40,
+    "total_label_tokens": 807,
+    "label_o_rate": 0.4771,
+    "total_par_tokens": 7241,
+    "par_o_rate": 0.1845,
+    "par_qo_rate": 0.1936
+  },
+  "nc_para_split_baseline": {
+    "n_seeds": 200,
+    "P_qo_mean": 0.1831,
+    "P_qo_sd": 0.018,
+    "P_qo_or_ch_mean": 0.1907,
+    "P_qo_or_ch_sd": 0.0185,
+    "P_exact_share_mean": 0.1822,
+    "P_qo_excl_verbatim_mean": 0.1139,
+    "P_qoch_excl_verbatim_mean": 0.1188,
+    "pass": true
+  },
+  "primary_all40_types": {
+    "label": "primary_all40_types",
+    "n_pages": 40,
+    "n_o": 350,
+    "n_o_nonverb": 320,
+    "n_par_qo": 664,
+    "P_exact_share": 0.08571,
+    "P_ch": 0.00857,
+    "scores": {
+      "cross_page": {
+        "P_qo": {
+          "obs": 0.08,
+          "null_mean": 0.06574,
+          "null_sd": 0.00703,
+          "diff": 0.01426,
+          "z": 2.028,
+          "p": 0.03798,
+          "p_holm": 0.11394
+        },
+        "P_qo_or_ch": {
+          "obs": 0.08286,
+          "null_mean": 0.06911,
+          "null_sd": 0.00706,
+          "diff": 0.01375,
+          "z": 1.947,
+          "p": 0.04348,
+          "p_holm": 0.11394
+        },
+        "P_rev_qo": {
+          "obs": 0.04217,
+          "null_mean": 0.03465,
+          "null_sd": 0.00371,
+          "diff": 0.00752,
+          "z": 2.028,
+          "p": 0.03798,
+          "p_holm": 0.11394
+        },
+        "P_qo_excl_verbatim": {
+          "obs": 0.05,
+          "null_mean": 0.03368,
+          "null_sd": 0.00844,
+          "diff": 0.01632,
+          "z": 1.933,
+          "p": 0.02649
+        },
+        "P_qoch_excl_verbatim": {
+          "obs": 0.05312,
+          "null_mean": 0.03729,
+          "null_sd": 0.00832,
+          "diff": 0.01583,
+          "z": 1.903,
+          "p": 0.02049
+        }
+      },
+      "freq_len": {
+        "P_qo": {
+          "obs": 0.08,
+          "null_mean": 0.08119,
+          "null_sd": 0.01102,
+          "diff": -0.00119,
+          "z": -0.108,
+          "p": 0.58071,
+          "p_holm": 0.97651
+        },
+        "P_qo_or_ch": {
+          "obs": 0.08286,
+          "null_mean": 0.08125,
+          "null_sd": 0.01103,
+          "diff": 0.00161,
+          "z": 0.146,
+          "p": 0.48826,
+          "p_holm": 0.97651
+        },
+        "P_qo_excl_verbatim": {
+          "obs": 0.05,
+          "null_mean": 0.03123,
+          "null_sd": 0.00831,
+          "diff": 0.01877,
+          "z": 2.257,
+          "p": 0.01349
+        },
+        "P_qoch_excl_verbatim": {
+          "obs": 0.05312,
+          "null_mean": 0.0313,
+          "null_sd": 0.00832,
+          "diff": 0.02183,
+          "z": 2.623,
+          "p": 0.0075
+        }
+      }
+    }
+  },
+  "secondary_all40_tokens": {
+    "label": "secondary_all40_tokens",
+    "n_pages": 40,
+    "n_o": 367,
+    "n_o_nonverb": 331,
+    "n_par_qo": 664,
+    "P_exact_share": 0.09809,
+    "P_ch": 0.00817,
+    "scores": {
+      "cross_page": {
+        "P_qo": {
+          "obs": 0.08447,
+          "null_mean": 0.06671,
+          "null_sd": 0.0077,
+          "diff": 0.01776,
+          "z": 2.307,
+          "p": 0.01449,
+          "p_holm": 0.04348
+        },
+        "P_qo_or_ch": {
+          "obs": 0.08719,
+          "null_mean": 0.07007,
+          "null_sd": 0.00728,
+          "diff": 0.01713,
+          "z": 2.353,
+          "p": 0.01499,
+          "p_holm": 0.04348
+        },
+        "P_rev_qo": {
+          "obs": 0.04217,
+          "null_mean": 0.03461,
+          "null_sd": 0.00375,
+          "diff": 0.00756,
+          "z": 2.019,
+          "p": 0.03448,
+          "p_holm": 0.04348
+        },
+        "P_qo_excl_verbatim": {
+          "obs": 0.05438,
+          "null_mean": 0.03591,
+          "null_sd": 0.0089,
+          "diff": 0.01847,
+          "z": 2.076,
+          "p": 0.01349
+        },
+        "P_qoch_excl_verbatim": {
+          "obs": 0.0574,
+          "null_mean": 0.03953,
+          "null_sd": 0.00834,
+          "diff": 0.01787,
+          "z": 2.144,
+          "p": 0.01849
+        }
+      },
+      "freq_len": {
+        "P_qo": {
+          "obs": 0.08447,
+          "null_mean": 0.0802,
+          "null_sd": 0.01065,
+          "diff": 0.00427,
+          "z": 0.401,
+          "p": 0.38081,
+          "p_holm": 0.58671
+        },
+        "P_qo_or_ch": {
+          "obs": 0.08719,
+          "null_mean": 0.08026,
+          "null_sd": 0.01065,
+          "diff": 0.00693,
+          "z": 0.651,
+          "p": 0.29335,
+          "p_holm": 0.58671
+        },
+        "P_qo_excl_verbatim": {
+          "obs": 0.05438,
+          "null_mean": 0.03305,
+          "null_sd": 0.00804,
+          "diff": 0.02133,
+          "z": 2.652,
+          "p": 0.0075
+        },
+        "P_qoch_excl_verbatim": {
+          "obs": 0.0574,
+          "null_mean": 0.03312,
+          "null_sd": 0.00806,
+          "diff": 0.02428,
+          "z": 3.014,
+          "p": 0.004
+        }
+      }
+    }
+  },
+  "strata": {
+    "pharmaceutical": {
+      "label": "stratum_pharmaceutical_15",
+      "n_pages": 15,
+      "n_o": 121,
+      "n_o_nonverb": 115,
+      "n_par_qo": 205,
+      "P_exact_share": 0.04959,
+      "P_ch": 0.00826,
+      "scores": {
+        "cross_page": {
+          "P_qo": {
+            "obs": 0.05785,
+            "null_mean": 0.04029,
+            "null_sd": 0.01088,
+            "diff": 0.01756,
+            "z": 1.613,
+            "p": 0.11144,
+            "p_holm": 0.22289
+          },
+          "P_qo_or_ch": {
+            "obs": 0.06612,
+            "null_mean": 0.04198,
+            "null_sd": 0.01148,
+            "diff": 0.02414,
+            "z": 2.103,
+            "p": 0.03998,
+            "p_holm": 0.11994
+          },
+          "P_rev_qo": {
+            "obs": 0.03415,
+            "null_mean": 0.02378,
+            "null_sd": 0.00642,
+            "diff": 0.01036,
+            "z": 1.613,
+            "p": 0.11144,
+            "p_holm": 0.22289
+          },
+          "P_qo_excl_verbatim": {
+            "obs": 0.04348,
+            "null_mean": 0.02379,
+            "null_sd": 0.01089,
+            "diff": 0.01969,
+            "z": 1.808,
+            "p": 0.05047
+          },
+          "P_qoch_excl_verbatim": {
+            "obs": 0.05217,
+            "null_mean": 0.02555,
+            "null_sd": 0.01139,
+            "diff": 0.02662,
+            "z": 2.337,
+            "p": 0.01649
+          }
+        },
+        "freq_len": {
+          "P_qo": {
+            "obs": 0.05785,
+            "null_mean": 0.0359,
+            "null_sd": 0.01513,
+            "diff": 0.02195,
+            "z": 1.451,
+            "p": 0.12744,
+            "p_holm": 0.12744
+          },
+          "P_qo_or_ch": {
+            "obs": 0.06612,
+            "null_mean": 0.03604,
+            "null_sd": 0.01515,
+            "diff": 0.03007,
+            "z": 1.986,
+            "p": 0.05247,
+            "p_holm": 0.10495
+          },
+          "P_qo_excl_verbatim": {
+            "obs": 0.04348,
+            "null_mean": 0.01895,
+            "null_sd": 0.01136,
+            "diff": 0.02453,
+            "z": 2.158,
+            "p": 0.02249
+          },
+          "P_qoch_excl_verbatim": {
+            "obs": 0.05217,
+            "null_mean": 0.0191,
+            "null_sd": 0.01141,
+            "diff": 0.03308,
+            "z": 2.898,
+            "p": 0.003
+          }
+        }
+      }
+    },
+    "biological": {
+      "label": "stratum_biological_11",
+      "n_pages": 11,
+      "n_o": 73,
+      "n_o_nonverb": 57,
+      "n_par_qo": 327,
+      "P_exact_share": 0.21918,
+      "P_ch": 0.0274,
+      "scores": {
+        "cross_page": {
+          "P_qo": {
+            "obs": 0.27397,
+            "null_mean": 0.23639,
+            "null_sd": 0.02639,
+            "diff": 0.03758,
+            "z": 1.424,
+            "p": 0.11744,
+            "p_holm": 0.35232
+          },
+          "P_qo_or_ch": {
+            "obs": 0.27397,
+            "null_mean": 0.23639,
+            "null_sd": 0.02639,
+            "diff": 0.03758,
+            "z": 1.424,
+            "p": 0.11744,
+            "p_holm": 0.35232
+          },
+          "P_rev_qo": {
+            "obs": 0.06116,
+            "null_mean": 0.05277,
+            "null_sd": 0.00589,
+            "diff": 0.00839,
+            "z": 1.424,
+            "p": 0.11744,
+            "p_holm": 0.35232
+          },
+          "P_qo_excl_verbatim": {
+            "obs": 0.17544,
+            "null_mean": 0.12843,
+            "null_sd": 0.03857,
+            "diff": 0.04701,
+            "z": 1.219,
+            "p": 0.11244
+          },
+          "P_qoch_excl_verbatim": {
+            "obs": 0.17544,
+            "null_mean": 0.12843,
+            "null_sd": 0.03857,
+            "diff": 0.04701,
+            "z": 1.219,
+            "p": 0.11244
+          }
+        },
+        "freq_len": {
+          "P_qo": {
+            "obs": 0.27397,
+            "null_mean": 0.30721,
+            "null_sd": 0.04553,
+            "diff": -0.03323,
+            "z": -0.73,
+            "p": 0.81509,
+            "p_holm": 1.0
+          },
+          "P_qo_or_ch": {
+            "obs": 0.27397,
+            "null_mean": 0.30721,
+            "null_sd": 0.04553,
+            "diff": -0.03323,
+            "z": -0.73,
+            "p": 0.81509,
+            "p_holm": 1.0
+          },
+          "P_qo_excl_verbatim": {
+            "obs": 0.17544,
+            "null_mean": 0.12342,
+            "null_sd": 0.04016,
+            "diff": 0.05202,
+            "z": 1.295,
+            "p": 0.10945
+          },
+          "P_qoch_excl_verbatim": {
+            "obs": 0.17544,
+            "null_mean": 0.12342,
+            "null_sd": 0.04016,
+            "diff": 0.05202,
+            "z": 1.295,
+            "p": 0.10945
+          }
+        }
+      }
+    },
+    "herbal": {
+      "label": "stratum_herbal_5",
+      "n_pages": 5,
+      "n_o": 2,
+      "n_o_nonverb": 2,
+      "n_par_qo": 32,
+      "P_exact_share": 0.0,
+      "P_ch": 0.0,
+      "scores": {
+        "cross_page": {
+          "P_qo": {
+            "obs": 0.0,
+            "null_mean": 0.0,
+            "null_sd": 0.0,
+            "diff": 0.0,
+            "z": 0.0,
+            "p": 1.0,
+            "p_holm": 1.0
+          },
+          "P_qo_or_ch": {
+            "obs": 0.0,
+            "null_mean": 0.0,
+            "null_sd": 0.0,
+            "diff": 0.0,
+            "z": 0.0,
+            "p": 1.0,
+            "p_holm": 1.0
+          },
+          "P_rev_qo": {
+            "obs": 0.0,
+            "null_mean": 0.0,
+            "null_sd": 0.0,
+            "diff": 0.0,
+            "z": 0.0,
+            "p": 1.0,
+            "p_holm": 1.0
+          },
+          "P_qo_excl_verbatim": {
+            "obs": 0.0,
+            "null_mean": 0.0,
+            "null_sd": 0.0,
+            "diff": 0.0,
+            "z": 0.0,
+            "p": 1.0
+          },
+          "P_qoch_excl_verbatim": {
+            "obs": 0.0,
+            "null_mean": 0.0,
+            "null_sd": 0.0,
+            "diff": 0.0,
+            "z": 0.0,
+            "p": 1.0
+          }
+        },
+        "freq_len": {
+          "P_qo": {
+            "obs": 0.0,
+            "null_mean": 0.0,
+            "null_sd": 0.0,
+            "diff": 0.0,
+            "z": 0.0,
+            "p": 1.0,
+            "p_holm": 1.0
+          },
+          "P_qo_or_ch": {
+            "obs": 0.0,
+            "null_mean": 0.0,
+            "null_sd": 0.0,
+            "diff": 0.0,
+            "z": 0.0,
+            "p": 1.0,
+            "p_holm": 1.0
+          },
+          "P_qo_excl_verbatim": {
+            "obs": 0.0,
+            "null_mean": 0.0,
+            "null_sd": 0.0,
+            "diff": 0.0,
+            "z": 0.0,
+            "p": 1.0
+          },
+          "P_qoch_excl_verbatim": {
+            "obs": 0.0,
+            "null_mean": 0.0,
+            "null_sd": 0.0,
+            "diff": 0.0,
+            "z": 0.0,
+            "p": 1.0
+          }
+        }
+      }
+    }
+  },
+  "n_matched_pairs": 29,
+  "n_matched_pairs_nonverbatim": 17,
+  "matched_pairs": [
+    {
+      "page": "f101v",
+      "section": "pharmaceutical",
+      "currier": "A",
+      "hand": "1",
+      "label": "okol",
+      "par_qo": "qokol",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": false
+    },
+    {
+      "page": "f102v1",
+      "section": "pharmaceutical",
+      "currier": "A",
+      "hand": "1",
+      "label": "okeody",
+      "par_qo": "qokeody",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": true
+    },
+    {
+      "page": "f102v2",
+      "section": "pharmaceutical",
+      "currier": "A",
+      "hand": "1",
+      "label": "okeos",
+      "par_qo": "qokeos",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": false
+    },
+    {
+      "page": "f75v",
+      "section": "biological",
+      "currier": "B",
+      "hand": "2",
+      "label": "okeey",
+      "par_qo": "qokeey",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": false
+    },
+    {
+      "page": "f75v",
+      "section": "biological",
+      "currier": "B",
+      "hand": "2",
+      "label": "olol",
+      "par_qo": "qolol",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": true
+    },
+    {
+      "page": "f75v",
+      "section": "biological",
+      "currier": "B",
+      "hand": "2",
+      "label": "otedy",
+      "par_qo": "qotedy",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": true
+    },
+    {
+      "page": "f77r",
+      "section": "biological",
+      "currier": "B",
+      "hand": "2",
+      "label": "otedy",
+      "par_qo": "qotedy",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": true
+    },
+    {
+      "page": "f77r",
+      "section": "biological",
+      "currier": "B",
+      "hand": "2",
+      "label": "otol",
+      "par_qo": "qotol",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": false
+    },
+    {
+      "page": "f77v",
+      "section": "biological",
+      "currier": "B",
+      "hand": "2",
+      "label": "okain",
+      "par_qo": "qokain",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": false
+    },
+    {
+      "page": "f77v",
+      "section": "biological",
+      "currier": "B",
+      "hand": "2",
+      "label": "otol",
+      "par_qo": "qotol",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": false
+    },
+    {
+      "page": "f78r",
+      "section": "biological",
+      "currier": "B",
+      "hand": "2",
+      "label": "okchdy",
+      "par_qo": "qokchdy",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": false
+    },
+    {
+      "page": "f80r",
+      "section": "biological",
+      "currier": "B",
+      "hand": "2",
+      "label": "okan",
+      "par_qo": "qokan",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": false
+    },
+    {
+      "page": "f80r",
+      "section": "biological",
+      "currier": "B",
+      "hand": "2",
+      "label": "okar",
+      "par_qo": "qokar",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": false
+    },
+    {
+      "page": "f81v",
+      "section": "biological",
+      "currier": "B",
+      "hand": "2",
+      "label": "otain",
+      "par_qo": "qotain",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": true
+    },
+    {
+      "page": "f82r",
+      "section": "biological",
+      "currier": "B",
+      "hand": "2",
+      "label": "okal",
+      "par_qo": "qokal",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": true
+    },
+    {
+      "page": "f82v",
+      "section": "biological",
+      "currier": "B",
+      "hand": "2",
+      "label": "okain",
+      "par_qo": "qokain",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": true
+    },
+    {
+      "page": "f82v",
+      "section": "biological",
+      "currier": "B",
+      "hand": "2",
+      "label": "okol",
+      "par_qo": "qokol",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": false
+    },
+    {
+      "page": "f82v",
+      "section": "biological",
+      "currier": "B",
+      "hand": "2",
+      "label": "okoldy",
+      "par_qo": "qokoldy",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": false
+    },
+    {
+      "page": "f82v",
+      "section": "biological",
+      "currier": "B",
+      "hand": "2",
+      "label": "otedy",
+      "par_qo": "qotedy",
+      "par_ch": "chtedy",
+      "par_sh": null,
+      "label_also_verbatim_in_par": false
+    },
+    {
+      "page": "f82v",
+      "section": "biological",
+      "currier": "B",
+      "hand": "2",
+      "label": "oteedy",
+      "par_qo": "qoteedy",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": true
+    },
+    {
+      "page": "f83v",
+      "section": "biological",
+      "currier": "B",
+      "hand": "2",
+      "label": "okaiin",
+      "par_qo": "qokaiin",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": true
+    },
+    {
+      "page": "f84r",
+      "section": "biological",
+      "currier": "B",
+      "hand": "2",
+      "label": "okedy",
+      "par_qo": "qokedy",
+      "par_ch": "chkedy",
+      "par_sh": null,
+      "label_also_verbatim_in_par": true
+    },
+    {
+      "page": "f84r",
+      "section": "biological",
+      "currier": "B",
+      "hand": "2",
+      "label": "otedy",
+      "par_qo": "qotedy",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": true
+    },
+    {
+      "page": "f88r",
+      "section": "pharmaceutical",
+      "currier": "A",
+      "hand": "1",
+      "label": "okol",
+      "par_qo": "qokol",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": true
+    },
+    {
+      "page": "f89r2",
+      "section": "pharmaceutical",
+      "currier": "A",
+      "hand": "1",
+      "label": "okol",
+      "par_qo": "qokol",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": false
+    },
+    {
+      "page": "f89v1",
+      "section": "pharmaceutical",
+      "currier": "A",
+      "hand": "1",
+      "label": "opol",
+      "par_qo": "qopol",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": false
+    },
+    {
+      "page": "f89v2",
+      "section": "pharmaceutical",
+      "currier": "A",
+      "hand": "1",
+      "label": "okam",
+      "par_qo": null,
+      "par_ch": "chkam",
+      "par_sh": null,
+      "label_also_verbatim_in_par": false
+    },
+    {
+      "page": "f99r",
+      "section": "pharmaceutical",
+      "currier": "A",
+      "hand": "1",
+      "label": "oky",
+      "par_qo": "qoky",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": false
+    },
+    {
+      "page": "fRos",
+      "section": "cosmological",
+      "currier": "B",
+      "hand": "4",
+      "label": "okedy",
+      "par_qo": "qokedy",
+      "par_ch": null,
+      "par_sh": null,
+      "label_also_verbatim_in_par": false
+    }
+  ],
+  "elapsed_sec": 1.02
+}

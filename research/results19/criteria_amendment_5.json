@@ -1,0 +1,17 @@
+{
+ "amendment": 5,
+ "date": "2026-11-18",
+ "status": "POST-HOC ADDITIONS, made after the first Voynich operator run. The pre-registered verdicts (existence vs within-page shuffle, decay/step/ambiguous rules) are unchanged and still reported as computed. The additions below are labelled 'posthoc' in the results.",
+ "reasons_seen_in_first_run": [
+  "pmi_lift conditions on the predecessor. For the word right after an anchor (d = +1) the predecessor IS the anchor, so pmi_lift at d = 1 depends on the anchor word's frequency. The within-page shuffle replaces the anchor with a random page word and therefore does not contain that dependence, so the pre-registered existence z for pmi_lift is contaminated (mid-text p/f gave existence z = -9.9 while the paired z vs null was +6.8).",
+  "The mid-text shuffle null destroys line-position structure and adjacency; a window to the right of a mid-line anchor has a different line-position mix than a window to its left. The shuffle cannot tell an anchor-word effect from line geometry.",
+  "The reference anchors (ch/sh/d) had 229 anchors against 2181 for t/k, so the reference was underpowered."
+ ],
+ "additions": {
+  "pmi_noD1": "pmi_lift with the d = +1 observation dropped (the one conditioned on the anchor); in addition to, not instead of, pmi_lift",
+  "pseudo_anchor_null_mid": "30 draws of the same number of pseudo-anchors, real words, drawn from non-line-initial non-paragraph-initial tokens stratified on (position in line capped at 6, tokens remaining in line capped at 6) to match the real anchors' line geometry; delta held-out LL (best non-null minus null) of the real anchor class compared with the 30 draws (mean, sd, z). Credit under the post-hoc rule requires z >= 4 against this null as well.",
+  "pseudo_anchor_null_para": "30 draws of N ordinary line-initial (non-paragraph-initial) tokens as pseudo-anchors with the same window geometry, same pipeline; real delta LL compared with the draws",
+  "reference_anchor_size": "ch/sh/d-initial reference uses the same anchor count as the class it is compared with (no longer subsampled to the p/f count)"
+ },
+ "positive_controls": "the same additions are run on PC3a/PC3b/PC3c; they must still be credited"
+}

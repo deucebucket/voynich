@@ -1,0 +1,32 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "free-affix-recombination"
+title: "Cores combine freely with many endings (the project owner's combination grid; shuffled affixes: chedy -> chey, cheaiin)"
+family: "other"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "issue #34 (from REPORT8.md)"
+issues: [34]
+predictions:
+  - "Median number of endings per core exceeds Latin and Italian (frame = word minus suffix)"
+simulator: null
+positive_controls: []
+nulls:
+  - "REPORT8.md: 100 draws (p < 0.01); not the 30-seed own-shuffle standard"
+gates:
+  G1:
+    status: "stated"
+    evidence: "REPORT8.md part A grid test; the faithful operationalization is confirmed by audit/AUDIT_ROUNDS_7-9.md."
+  G2:
+    status: "untested"
+    evidence: "No positive control for the grid statistic is recorded; Latin/Italian comparison is a contrast, not a planted-signal control."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #34."
+  G4:
+    status: "consistent"
+    evidence: "audit/AUDIT_ROUNDS_7-9.md, Round 8 part A: headline survives the auditor's re-cut (median endings Voynich 6.0, Latin 2, Italian 3); 'p = 0.0' from 100 draws should read p < 0.01."
+  G5:
+    status: "untested"
+    evidence: "Not rerun on a second transliteration or across carvings (part B, #34)."
+verdict: "Voynich cores take far more distinct endings than Latin or Italian (6.0 vs 2 and 3; auditor: part A solid). This is a descriptive contrast with no planted-signal control yet."

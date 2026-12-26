@@ -1,0 +1,35 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "travel-narrative-odyssey"
+title: "A travel narrative or itinerary (an 'Odyssey'): the text follows a journey, and the plants are those met or remembered along the way"
+family: "genre"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "owner proposal, 2026-11-18"
+issues: [115, 105, 88]
+predictions:
+  - "Gradual vocabulary drift along the original page order (a narrative moves on). Test only within quires or bifolia, where adjacency survives the rebinding."
+  - "Recurring proper-name-like rare words (places, people) that cluster in runs of adjacent pages and then stop (cf. round 14 rare-word clustering)."
+  - "Plant types cluster in runs (regions) rather than being spread evenly (parts-kit, #88)."
+  - "Text-picture link (#105) weak or regional rather than page-specific."
+  - "the project owner: [project hypothesis, see Research Questions in the ledger] Embellishment predicts: colour unrelated to plant type and botanical rules; more botanical-rule violations than real herbals (#88 consistency score); marvels concentrated on showpiece pages (large or foldout drawings)."
+period_analogue:
+  - "Mandeville's Travels (c. 1357): a hugely popular marvel-filled travel book, illustrated, with invented wonders (e.g. the vegetable lamb). Reportedly translated into Czech around 1400 (verify)."
+caveat_colour_hand:
+  - "Much of the paint is often attributed to a later, cruder colourist than the outline artist (see docs/history). If so, the 'spruce up' layer may be a second person's work and must be tested separately from the drawing."
+simulator: null
+positive_controls:
+  - "A medieval travel text (e.g. Mandeville, or Marco Polo in Latin/Italian) on the same page skeleton: drift and name-run statistics must detect it; a shuffled-page version must not"
+nulls:
+  - "Within-quire page shuffles; a herbal or encyclopedia text (topic per page, no drift)"
+gates:
+  G1: {status: "stated", evidence: "Predictions above."}
+  G2: {status: "untested", evidence: "No travel-text control run yet."}
+  G3: {status: "untested", evidence: "Not run."}
+  G4: {status: "untested", evidence: "Page-level vocabulary clustering is consistent on the scoreboard but does not distinguish drift from topic or scribe."}
+  G5: {status: "untested", evidence: "Not run."}
+verdict: "Untested."
+book_order_note:
+  - "the project owner: [project hypothesis, see Research Questions in the ledger]"
+  - "Section order (by quire): herbal (f1-f66) -> astronomical/zodiac (f67-f73) -> biological/bathing (f75-f84) -> rosettes foldout (f85-f86) -> pharmaceutical jars + plant parts (f87-f102) -> star paragraphs (f103-f116). Quire signatures fix the quire order at an early date; order WITHIN quires is partly scrambled. Currier A dominates the early herbal and B later sections."
+  - "Two readings of the same order: (a) journey -> collection -> preparation (the project owner); (b) the textbook progression of a medical manual (plants -> astrological timing -> baths -> preparations -> recipes). Discriminator: pharma plant parts that re-match herbal plants (revisited specimens) plus gradual drift within the herbal quires (journey) vs topic blocks without drift (manual)."

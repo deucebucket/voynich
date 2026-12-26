@@ -1,0 +1,16 @@
+# Lineage c (merchant "sign of four") - sources examined
+
+Result: 8 crops, 0 verified=yes. Gate (>=20 verified, >=5 documents) NOT met. All 8 rows are verified=no leads.
+
+## Gave rows (all verified=no)
+- Wikimedia Commons, Lubeck councillor seals (Category "House marks in seals of citizens of Lubeck", "Seals of senators of Lubeck"; PD). 4 rows: Schonenberg 1411/1412 (two seals), Crowel 1411, Neystad 1412. Clear 4-forms with cross-strokes seen (best true 4-based marks found). Fail: contour-filtered reproductions of print-plate origin, no archival shelfmark or document id, date only "um 1411/1412" from Commons text citing Fehling, Ratslinie Nr. 451/452/480. Other seals in range viewed (Cropelin 1411, vamme Springe 1412, Gherwer 1442 etc.): no clear 4. About 26 seals dated 1346-1442 viewed on a contact sheet.
+- Durham Cathedral Archive seals catalogue (reed.dur.ac.uk/xtf/view?docId=ark/32150_s1vh53wv76d.xml): real photographs, shelfmark (Misc.Ch./Spec.), date per entry, image URL palimpsest.dur.ac.uk/ead/pictures/gbseals/gb<N>.jpg (only entries flagged "Digitised version"). ~45 seals described "merchant's mark" in 1349-1439; 11 digitised. Looked at 764 Dalton 1376, 1170 Hall 1349, 709 Cowgate 1349, 2019 Pontefract 1399 (rows, verified=no: cross-staff/crossed marks, not figure-4 forms or illegible); also seen without rows: 957, 1972, 2373, 2616, 2649 (cross-staff/shield marks, no 4). Licence as read: published reuse needs prior permission from Durham Cathedral Library; no open licence.
+
+## Dead ends / blocked
+- Portable Antiquities Scheme (finds.org.uk): Cloudflare challenge (HTTP 403), not bypassed. Commons mirrors of PAS images checked: many explicit "figure 4" merchant marks (rings, cloth seals, seal matrices, CC BY/BY-SA) but dates are post-medieval or ranges like 15th-16th c. / 1400-1600 / 1500-1700, outside 1350-1450. Only PAS date-fit item: FindID 761332 (1350-1450) is a WW/MM monogram, not a 4. Leads if range-tolerant dating is accepted: FindID 535992, 534752, 103403, 35605 (ranges mostly 15th-16th c.).
+- Commons categories Merchant marks of England/Germany/France, Sign of Four, House marks in Germany: redrawn plates/modern house photos; Grevel (d.1401) and Whittington items are redrawn/brass rubbing images; Barton-upon-Humber Seman brass 1433 photo shows vintners' shields only.
+- Monasterium.net search is JS-driven (not usable by plain HTTP). datini.archiviodistato.prato.it unreachable (HTTP 000). Yale IIIF host unreachable; Beinecke MS 327 is a zibaldone, no merchant marks expected. OPenn Penn ledgers (Ms. Codex 1415/1418/1393) are 16th-17th c. or undated here. e-codices search page loaded but no merchant-mark query path found. Commons keyword searches (Hausmarke Urkunde, Kaufmannsmarke, marque de marchand, Datini) returned only scanned books (redrawn plates).
+- Commons returned HTTP 429 repeatedly; crops of Lubeck seals were taken from 960px Commons thumbnails (boxes are thumbnail pixels).
+
+## Untried leads
+Hamburg Staatsarchiv charters on Flickr; Durham seals text also lists non-digitised merchant-mark seals (can be imaged in person); Bury St Edmunds 1408 deed (Girling 1961); Archiv der Hansestadt Lubeck seal collection (the original shelfmarked sources behind the Commons Lubeck plates); Datini archive site (needs working access).

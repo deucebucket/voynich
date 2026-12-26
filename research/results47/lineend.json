@@ -1,0 +1,1073 @@
+{
+ "prereg": "scripts47/PREREG47_LINE_HYBRIDS.md",
+ "n_lines": 4130,
+ "n_eligible": 3337,
+ "A1": {
+  "n_lines_boxed_eligible": 1028,
+  "n_lines_used": 802,
+  "n_pages": 90,
+  "class_counts": {
+   "Y": 282,
+   "O": 388,
+   "G": 132
+  },
+  "gap": {
+   "obs": -2.934906102168024,
+   "null_mean": -1.4224391475504639,
+   "null_sd": 0.9580839495549957,
+   "z": -1.5786371907389334,
+   "p_two_sided": 0.11794102948525736,
+   "n_perm": 2000,
+   "mean_by_class": {
+    "G": 4.8673642013657545,
+    "Y": 9.462694952903561,
+    "O": 7.802270303533779
+   },
+   "G_minus_Y": -4.595330751537807
+  },
+  "gap_loc": {
+   "obs": -1.2888466416889095,
+   "null_mean": -0.3158931330150334,
+   "null_sd": 0.6160546112199933,
+   "z": -1.5793299667818477,
+   "p_two_sided": 0.1184407796101949,
+   "n_perm": 2000,
+   "mean_by_class": {
+    "G": 1.909892550201942,
+    "Y": 3.3392825860443773,
+    "O": 3.1987391918908514
+   },
+   "G_minus_Y": -1.4293900358424354
+  },
+  "room_before": {
+   "obs": -3.1194578047609642,
+   "null_mean": -1.360833633648558,
+   "null_sd": 0.9557238459021089,
+   "z": -1.8400965704192918,
+   "p_two_sided": 0.06696651674162919,
+   "n_perm": 2000,
+   "mean_by_class": {
+    "G": 8.94312177712333,
+    "Y": 13.352765874889373,
+    "O": 12.062579581884295
+   },
+   "G_minus_Y": -4.4096440977660425
+  },
+  "G_share_by_gap_tercile (0=fullest)": [
+   0.1947565543071161,
+   0.19101123595505617,
+   0.10820895522388059
+  ],
+  "gap_mean_by_last_unit": {
+   "m": {
+    "n": 107,
+    "mean_gap": 4.674356209474442
+   },
+   "g": {
+    "n": 25,
+    "mean_gap": 5.693438406660574
+   },
+   "y": {
+    "n": 282,
+    "mean_gap": 9.462694952903561
+   },
+   "n": {
+    "n": 165,
+    "mean_gap": 6.428955952688667
+   },
+   "l": {
+    "n": 70,
+    "mean_gap": 9.263329446659966
+   },
+   "r": {
+    "n": 68,
+    "mean_gap": 8.685518298477872
+   },
+   "s": {
+    "n": 38,
+    "mean_gap": 10.056860569388386
+   },
+   "d": {
+    "n": 31,
+    "mean_gap": 8.682785300250128
+   },
+   "o": {
+    "n": 7,
+    "mean_gap": 5.90369899246789
+   }
+  },
+  "power_control": {
+   "planted_odds_ratio_full_vs_empty_third": 2.000000000000003,
+   "slope": 0.46600731662117756,
+   "G_share": 0.16458852867830423,
+   "n_plants": 200,
+   "perms_per_plant": 500,
+   "detect_rate_z_le_-2": 0.815,
+   "z_mean": -2.7467382489483554,
+   "pass": true
+  },
+  "A5_image_indent_gallows_first": {
+   "obs": -0.3384936892125805,
+   "null_mean": 0.07062042633162047,
+   "null_sd": 0.8273704427719006,
+   "z": -0.4944751400274404,
+   "p_two_sided": 0.6351824087956022,
+   "n_perm": 2000,
+   "n_gallows_first": 84
+  }
+ },
+ "A2": {
+  "obs": 0.019366026249543755,
+  "null_mean": 0.008428575777596791,
+  "null_sd": 0.008029983474545348,
+  "z": 1.362076336348405,
+  "p_two_sided": 0.16841579210394803,
+  "n_perm": 2000,
+  "mean_pre_by_class": {
+   "G": 0.9260251494964737,
+   "Y": 0.8998236622311621,
+   "O": 0.90665912324693
+  },
+  "G_share": 0.19388672460293677,
+  "n_lines": 3337,
+  "G_share_by_pre_tercile (2=fullest)": [
+   0.14737793851717904,
+   0.2302867383512545,
+   0.20358744394618833
+  ]
+ },
+ "A3": {
+  "ratio_G_final_over_mid": 1.042344782365035,
+  "ratio_O_final_over_mid": 1.0389238782581427,
+  "diff_G_minus_O": 0.0034209041068922197,
+  "n_G_final": 647,
+  "n_G_mid": 241,
+  "mean_len": {
+   "G_L": 4.139103554868624,
+   "G_M": 3.970954356846473,
+   "O_L": 4.188850174216028,
+   "O_M": 4.031912502809199
+  },
+  "ci95_diff": [
+   -0.05605307255690673,
+   0.06365424769892579
+  ]
+ },
+ "A4": {
+  "PR_LF": 0.8368794326241135,
+  "PR_MID": 0.9,
+  "diff": -0.06312056737588656,
+  "n_m_final": 564,
+  "n_m_mid": 220,
+  "ci95_diff": [
+   -0.11374008124664406,
+   -0.013849701117259885
+  ],
+  "top_final_m": [
+   {
+    "word": "am",
+    "n_final": 53,
+    "n_mid": 15,
+    "partners_mid": {
+     "an": 3,
+     "ain": 80,
+     "aiin": 368,
+     "ar": 260,
+     "al": 158,
+     "air": 46
+    }
+   },
+   {
+    "word": "dam",
+    "n_final": 50,
+    "n_mid": 27,
+    "partners_mid": {
+     "dan": 5,
+     "dain": 122,
+     "daiin": 474,
+     "dar": 191,
+     "dal": 148,
+     "dair": 50
+    }
+   },
+   {
+    "word": "otam",
+    "n_final": 26,
+    "n_mid": 14,
+    "partners_mid": {
+     "otan": 3,
+     "otain": 73,
+     "otaiin": 109,
+     "otar": 108,
+     "otal": 101,
+     "otair": 16
+    }
+   },
+   {
+    "word": "qokam",
+    "n_final": 21,
+    "n_mid": 3,
+    "partners_mid": {
+     "qokan": 6,
+     "qokain": 223,
+     "qokaiin": 194,
+     "qokar": 137,
+     "qokal": 147,
+     "qokair": 16
+    }
+   },
+   {
+    "word": "okam",
+    "n_final": 18,
+    "n_mid": 8,
+    "partners_mid": {
+     "okan": 1,
+     "okain": 101,
+     "okaiin": 149,
+     "okar": 95,
+     "okal": 105,
+     "okair": 17
+    }
+   },
+   {
+    "word": "om",
+    "n_final": 14,
+    "n_mid": 5,
+    "partners_mid": {
+     "oin": 7,
+     "oiin": 26,
+     "or": 278,
+     "ol": 394,
+     "oir": 1
+    }
+   },
+   {
+    "word": "ram",
+    "n_final": 12,
+    "n_mid": 0,
+    "partners_mid": {
+     "rain": 16,
+     "raiin": 50,
+     "rar": 11,
+     "ral": 7,
+     "rair": 4
+    }
+   },
+   {
+    "word": "cham",
+    "n_final": 9,
+    "n_mid": 6,
+    "partners_mid": {
+     "chan": 8,
+     "chain": 14,
+     "chaiin": 36,
+     "char": 63,
+     "chal": 34,
+     "chair": 1
+    }
+   },
+   {
+    "word": "alam",
+    "n_final": 9,
+    "n_mid": 1,
+    "partners_mid": {
+     "alain": 2,
+     "alaiin": 4,
+     "alar": 2,
+     "alal": 4,
+     "alair": 1
+    }
+   },
+   {
+    "word": "oram",
+    "n_final": 8,
+    "n_mid": 0,
+    "partners_mid": {
+     "orain": 5,
+     "oraiin": 15,
+     "orar": 4,
+     "oral": 5,
+     "orair": 3
+    }
+   },
+   {
+    "word": "qotam",
+    "n_final": 8,
+    "n_mid": 3,
+    "partners_mid": {
+     "qotain": 51,
+     "qotaiin": 64,
+     "qotar": 53,
+     "qotal": 47,
+     "qotair": 4
+    }
+   },
+   {
+    "word": "aram",
+    "n_final": 6,
+    "n_mid": 2,
+    "partners_mid": {
+     "arain": 2,
+     "araiin": 6,
+     "arar": 3,
+     "aral": 9
+    }
+   }
+  ],
+  "full_form_depletion": {
+   "n": {
+    "ratio": 0.8946974708976444,
+    "ci95": [
+     0.7893865854672373,
+     1.0201376762085033
+    ]
+   },
+   "r": {
+    "ratio": 0.5681449980693091,
+    "ci95": [
+     0.50534274759943,
+     0.6385163490251408
+    ]
+   },
+   "l": {
+    "ratio": 0.710413630366142,
+    "ci95": [
+     0.6323001703902122,
+     0.7936043391968319
+    ]
+   }
+  }
+ },
+ "A5": {
+  "n_lines": 2609,
+  "len_ratio_first_over_mid": 1.086914904282761,
+  "len_null_mean": 1.005740219019925,
+  "len_z": 11.285155007971568,
+  "gallows_share_first": 0.0935224223840552,
+  "gallows_share_mid": 0.08678791851002239,
+  "gallows_diff": 0.006734503874032807,
+  "gallows_null_mean": 0.009476080887400758,
+  "gallows_z": -0.4675534610184652,
+  "n_perm": 1000
+ },
+ "controls_shuffled_voynich": {
+  "n_candidates": 1561,
+  "n_rewritten_Pplus": 481,
+  "PM_rate": 0.30813581037796284,
+  "P+": {
+   "A2": {
+    "obs": 0.18954294265212113,
+    "null_mean": 0.003964027879302103,
+    "null_sd": 0.01194312704481656,
+    "z": 15.538553184307135,
+    "p_two_sided": 0.0004997501249375312,
+    "n_perm": 2000,
+    "mean_pre_by_class": {
+     "G": 1.0479430767658013,
+     "Y": 0.9244562005441499,
+     "O": 0.8584001341136802
+    },
+    "G_share": 0.16975493126120741,
+    "n_lines": 3346,
+    "G_share_by_pre_tercile (2=fullest)": [
+     0.029596412556053813,
+     0.18565022421524663,
+     0.2939068100358423
+    ]
+   },
+   "A3": {
+    "ratio_G_final_over_mid": 0.9073745958337087,
+    "ratio_O_final_over_mid": 0.9811275326481704,
+    "diff_G_minus_O": -0.07375293681446171,
+    "n_G_final": 568,
+    "n_G_mid": 688,
+    "mean_len": {
+     "G_L": 3.711267605633803,
+     "G_M": 4.090116279069767,
+     "O_L": 4.03886925795053,
+     "O_M": 4.116558881034742
+    },
+    "ci95_diff": [
+     -0.11739402428455714,
+     -0.026559914634831847
+    ]
+   },
+   "A4": {
+    "PR_LF": 0.9187725631768953,
+    "PR_MID": 0.8631239935587761,
+    "diff": 0.05564856961811915,
+    "n_m_final": 554,
+    "n_m_mid": 621,
+    "ci95_diff": [
+     0.019125968386988747,
+     0.09081825656351758
+    ],
+    "top_final_m": [
+     {
+      "word": "dam",
+      "n_final": 64,
+      "n_mid": 53,
+      "partners_mid": {
+       "dan": 12,
+       "dain": 152,
+       "daiin": 542,
+       "dar": 194,
+       "dal": 149,
+       "dair": 66
+      }
+     },
+     {
+      "word": "am",
+      "n_final": 44,
+      "n_mid": 53,
+      "partners_mid": {
+       "an": 3,
+       "ain": 80,
+       "aiin": 316,
+       "ar": 221,
+       "al": 157,
+       "air": 46
+      }
+     },
+     {
+      "word": "om",
+      "n_final": 29,
+      "n_mid": 12,
+      "partners_mid": {
+       "oin": 7,
+       "oiin": 23,
+       "or": 256,
+       "ol": 381,
+       "oir": 1
+      }
+     },
+     {
+      "word": "qokam",
+      "n_final": 23,
+      "n_mid": 14,
+      "partners_mid": {
+       "qokan": 7,
+       "qokain": 200,
+       "qokaiin": 171,
+       "qokar": 117,
+       "qokal": 138,
+       "qokair": 14
+      }
+     },
+     {
+      "word": "chom",
+      "n_final": 20,
+      "n_mid": 8,
+      "partners_mid": {
+       "choiin": 7,
+       "chor": 135,
+       "chol": 244
+      }
+     },
+     {
+      "word": "okam",
+      "n_final": 20,
+      "n_mid": 21,
+      "partners_mid": {
+       "okan": 3,
+       "okain": 85,
+       "okaiin": 138,
+       "okar": 82,
+       "okal": 90,
+       "okair": 12
+      }
+     },
+     {
+      "word": "otam",
+      "n_final": 17,
+      "n_mid": 34,
+      "partners_mid": {
+       "otan": 2,
+       "otain": 60,
+       "otaiin": 94,
+       "otar": 85,
+       "otal": 84,
+       "otair": 17
+      }
+     },
+     {
+      "word": "shom",
+      "n_final": 13,
+      "n_mid": 3,
+      "partners_mid": {
+       "shoiin": 5,
+       "shor": 59,
+       "shol": 109
+      }
+     },
+     {
+      "word": "cheom",
+      "n_final": 10,
+      "n_mid": 6,
+      "partners_mid": {
+       "cheor": 52,
+       "cheol": 113
+      }
+     },
+     {
+      "word": "cthom",
+      "n_final": 9,
+      "n_mid": 4,
+      "partners_mid": {
+       "cthoiin": 2,
+       "cthor": 25,
+       "cthol": 29
+      }
+     },
+     {
+      "word": "sam",
+      "n_final": 9,
+      "n_mid": 6,
+      "partners_mid": {
+       "san": 1,
+       "sain": 44,
+       "saiin": 87,
+       "sar": 48,
+       "sal": 32,
+       "sair": 18
+      }
+     },
+     {
+      "word": "qotam",
+      "n_final": 9,
+      "n_mid": 9,
+      "partners_mid": {
+       "qotan": 2,
+       "qotain": 37,
+       "qotaiin": 53,
+       "qotar": 45,
+       "qotal": 44,
+       "qotair": 4
+      }
+     }
+    ],
+    "full_form_depletion": {
+     "n": {
+      "ratio": 0.6843059455764063,
+      "ci95": [
+       0.6147201226899077,
+       0.7641385843873001
+      ]
+     },
+     "r": {
+      "ratio": 0.744829870181295,
+      "ci95": [
+       0.674705440479194,
+       0.8162887864128165
+      ]
+     },
+     "l": {
+      "ratio": 0.6527693281849447,
+      "ci95": [
+       0.591805026448942,
+       0.7132942792933848
+      ]
+     }
+    }
+   },
+   "X": {
+    "lf_fullness": 0.18954294265212113,
+    "lf_G_share": 0.16975493126120741,
+    "lf_len_ratio": 0.9764109654583635,
+    "li_len_ratio": 0.987916272069913,
+    "n_eligible": 3346
+   }
+  },
+  "PM": {
+   "A2": {
+    "obs": -0.008155415771092356,
+    "null_mean": 0.00216035380403143,
+    "null_sd": 0.011671555735875638,
+    "z": -0.8838384366717728,
+    "p_two_sided": 0.3773113443278361,
+    "n_perm": 2000,
+    "mean_pre_by_class": {
+     "G": 0.9071335843039522,
+     "Y": 0.9231092557862186,
+     "O": 0.9152890000750445
+    },
+    "G_share": 0.18111177525403466,
+    "n_lines": 3346,
+    "G_share_by_pre_tercile (2=fullest)": [
+     0.19658886894075403,
+     0.16681614349775784,
+     0.17994628469113697
+    ]
+   },
+   "A3": {
+    "ratio_G_final_over_mid": 0.8964700307983889,
+    "ratio_O_final_over_mid": 0.986504091404727,
+    "diff_G_minus_O": -0.090034060606338,
+    "n_G_final": 606,
+    "n_G_mid": 688,
+    "mean_len": {
+     "G_L": 3.6666666666666665,
+     "G_M": 4.090116279069767,
+     "O_L": 4.061002178649238,
+     "O_M": 4.116558881034742
+    },
+    "ci95_diff": [
+     -0.12615568960336832,
+     -0.051917482668481604
+    ]
+   },
+   "A4": {
+    "PR_LF": 0.9239864864864865,
+    "PR_MID": 0.8631239935587761,
+    "diff": 0.0608624929277104,
+    "n_m_final": 592,
+    "n_m_mid": 621,
+    "ci95_diff": [
+     0.025718522222622456,
+     0.09363406183146236
+    ],
+    "top_final_m": [
+     {
+      "word": "dam",
+      "n_final": 65,
+      "n_mid": 53,
+      "partners_mid": {
+       "dan": 12,
+       "dain": 152,
+       "daiin": 542,
+       "dar": 194,
+       "dal": 149,
+       "dair": 66
+      }
+     },
+     {
+      "word": "am",
+      "n_final": 37,
+      "n_mid": 53,
+      "partners_mid": {
+       "an": 3,
+       "ain": 80,
+       "aiin": 316,
+       "ar": 221,
+       "al": 157,
+       "air": 46
+      }
+     },
+     {
+      "word": "om",
+      "n_final": 36,
+      "n_mid": 12,
+      "partners_mid": {
+       "oin": 7,
+       "oiin": 23,
+       "or": 256,
+       "ol": 381,
+       "oir": 1
+      }
+     },
+     {
+      "word": "chom",
+      "n_final": 28,
+      "n_mid": 8,
+      "partners_mid": {
+       "choiin": 7,
+       "chor": 135,
+       "chol": 244
+      }
+     },
+     {
+      "word": "qokam",
+      "n_final": 26,
+      "n_mid": 14,
+      "partners_mid": {
+       "qokan": 7,
+       "qokain": 200,
+       "qokaiin": 171,
+       "qokar": 117,
+       "qokal": 138,
+       "qokair": 14
+      }
+     },
+     {
+      "word": "okam",
+      "n_final": 21,
+      "n_mid": 21,
+      "partners_mid": {
+       "okan": 3,
+       "okain": 85,
+       "okaiin": 138,
+       "okar": 82,
+       "okal": 90,
+       "okair": 12
+      }
+     },
+     {
+      "word": "sam",
+      "n_final": 17,
+      "n_mid": 6,
+      "partners_mid": {
+       "san": 1,
+       "sain": 44,
+       "saiin": 87,
+       "sar": 48,
+       "sal": 32,
+       "sair": 18
+      }
+     },
+     {
+      "word": "shom",
+      "n_final": 13,
+      "n_mid": 3,
+      "partners_mid": {
+       "shoiin": 5,
+       "shor": 59,
+       "shol": 109
+      }
+     },
+     {
+      "word": "qotam",
+      "n_final": 12,
+      "n_mid": 9,
+      "partners_mid": {
+       "qotan": 2,
+       "qotain": 37,
+       "qotaiin": 53,
+       "qotar": 45,
+       "qotal": 44,
+       "qotair": 4
+      }
+     },
+     {
+      "word": "tam",
+      "n_final": 10,
+      "n_mid": 5,
+      "partners_mid": {
+       "tain": 4,
+       "taiin": 27,
+       "tar": 23,
+       "tal": 17,
+       "tair": 9
+      }
+     },
+     {
+      "word": "m",
+      "n_final": 10,
+      "n_mid": 6,
+      "partners_mid": {
+       "n": 2,
+       "iin": 1,
+       "r": 99,
+       "l": 116
+      }
+     },
+     {
+      "word": "cthom",
+      "n_final": 9,
+      "n_mid": 4,
+      "partners_mid": {
+       "cthoiin": 2,
+       "cthor": 25,
+       "cthol": 29
+      }
+     }
+    ],
+    "full_form_depletion": {
+     "n": {
+      "ratio": 0.6677945420638389,
+      "ci95": [
+       0.5932026031631142,
+       0.7490614378302322
+      ]
+     },
+     "r": {
+      "ratio": 0.7305844901505052,
+      "ci95": [
+       0.654448975542272,
+       0.8088700988810378
+      ]
+     },
+     "l": {
+      "ratio": 0.6106551779794644,
+      "ci95": [
+       0.5452923590236206,
+       0.6784013793293476
+      ]
+     }
+    }
+   },
+   "X": {
+    "lf_fullness": -0.008155415771092356,
+    "lf_G_share": 0.18111177525403466,
+    "lf_len_ratio": 0.9757771152932507,
+    "li_len_ratio": 0.987916272069913,
+    "n_eligible": 3346
+   }
+  },
+  "P0": {
+   "A2": {
+    "obs": 0.0212152607364684,
+    "null_mean": 0.006445981152744905,
+    "null_sd": 0.025899398181882135,
+    "z": 0.5702557055574871,
+    "p_two_sided": 0.5542228885557221,
+    "n_perm": 2000,
+    "mean_pre_by_class": {
+     "G": 0.9291732730241811,
+     "Y": 0.9209671062274418,
+     "O": 0.9079580122877127
+    },
+    "G_share": 0.026001195457262403,
+    "n_lines": 3346,
+    "G_share_by_pre_tercile (2=fullest)": [
+     0.02605570530098832,
+     0.020590868397493287,
+     0.03136200716845878
+    ]
+   },
+   "A3": {
+    "ratio_G_final_over_mid": 0.949864797523058,
+    "ratio_O_final_over_mid": 0.9984630819801115,
+    "diff_G_minus_O": -0.0485982844570535,
+    "n_G_final": 87,
+    "n_G_mid": 688,
+    "mean_len": {
+     "G_L": 3.8850574712643677,
+     "G_M": 4.090116279069767,
+     "O_L": 4.110232067510548,
+     "O_M": 4.116558881034742
+    },
+    "ci95_diff": [
+     -0.12064997180480014,
+     0.02959201167350812
+    ]
+   },
+   "A4": {
+    "PR_LF": 0.8904109589041096,
+    "PR_MID": 0.8631239935587761,
+    "diff": 0.02728696534533348,
+    "n_m_final": 73,
+    "n_m_mid": 621,
+    "ci95_diff": [
+     -0.05728821825808787,
+     0.10418001312133364
+    ],
+    "top_final_m": [
+     {
+      "word": "am",
+      "n_final": 8,
+      "n_mid": 53,
+      "partners_mid": {
+       "an": 3,
+       "ain": 80,
+       "aiin": 316,
+       "ar": 221,
+       "al": 157,
+       "air": 46
+      }
+     },
+     {
+      "word": "dam",
+      "n_final": 8,
+      "n_mid": 53,
+      "partners_mid": {
+       "dan": 12,
+       "dain": 152,
+       "daiin": 542,
+       "dar": 194,
+       "dal": 149,
+       "dair": 66
+      }
+     },
+     {
+      "word": "chom",
+      "n_final": 4,
+      "n_mid": 8,
+      "partners_mid": {
+       "choiin": 7,
+       "chor": 135,
+       "chol": 244
+      }
+     },
+     {
+      "word": "otam",
+      "n_final": 4,
+      "n_mid": 34,
+      "partners_mid": {
+       "otan": 2,
+       "otain": 60,
+       "otaiin": 94,
+       "otar": 85,
+       "otal": 84,
+       "otair": 17
+      }
+     },
+     {
+      "word": "om",
+      "n_final": 4,
+      "n_mid": 12,
+      "partners_mid": {
+       "oin": 7,
+       "oiin": 23,
+       "or": 256,
+       "ol": 381,
+       "oir": 1
+      }
+     },
+     {
+      "word": "qokam",
+      "n_final": 3,
+      "n_mid": 14,
+      "partners_mid": {
+       "qokan": 7,
+       "qokain": 200,
+       "qokaiin": 171,
+       "qokar": 117,
+       "qokal": 138,
+       "qokair": 14
+      }
+     },
+     {
+      "word": "chdam",
+      "n_final": 2,
+      "n_mid": 7,
+      "partners_mid": {
+       "chdain": 5,
+       "chdaiin": 10,
+       "chdar": 12,
+       "chdal": 13,
+       "chdair": 1
+      }
+     },
+     {
+      "word": "olkam",
+      "n_final": 2,
+      "n_mid": 7,
+      "partners_mid": {
+       "olkain": 29,
+       "olkaiin": 25,
+       "olkar": 8,
+       "olkal": 10,
+       "olkair": 2
+      }
+     },
+     {
+      "word": "oram",
+      "n_final": 2,
+      "n_mid": 5,
+      "partners_mid": {
+       "orain": 13,
+       "oraiin": 21,
+       "orar": 3,
+       "oral": 7,
+       "orair": 3
+      }
+     },
+     {
+      "word": "cthom",
+      "n_final": 1,
+      "n_mid": 4,
+      "partners_mid": {
+       "cthoiin": 2,
+       "cthor": 25,
+       "cthol": 29
+      }
+     },
+     {
+      "word": "shom",
+      "n_final": 1,
+      "n_mid": 3,
+      "partners_mid": {
+       "shoiin": 5,
+       "shor": 59,
+       "shol": 109
+      }
+     },
+     {
+      "word": "daiim",
+      "n_final": 1,
+      "n_mid": 1,
+      "partners_mid": {
+       "daiin": 542,
+       "daiiin": 15,
+       "daiir": 12,
+       "daiil": 1
+      }
+     }
+    ],
+    "full_form_depletion": {
+     "n": {
+      "ratio": 0.9888496103637615,
+      "ci95": [
+       0.9001414076590464,
+       1.0795830894415188
+      ]
+     },
+     "r": {
+      "ratio": 1.076543719469686,
+      "ci95": [
+       0.9917763172474741,
+       1.1669142380680864
+      ]
+     },
+     "l": {
+      "ratio": 0.9437398205137177,
+      "ci95": [
+       0.8665027762889552,
+       1.0272712872196088
+      ]
+     }
+    }
+   },
+   "X": {
+    "lf_fullness": 0.0212152607364684,
+    "lf_G_share": 0.026001195457262403,
+    "lf_len_ratio": 0.9981027266644497,
+    "li_len_ratio": 0.987916272069913,
+    "n_eligible": 3346
+   }
+  }
+ },
+ "herbarium": {
+  "n_lines": 1706,
+  "abbr_share_final": 0.015826494724501757,
+  "abbr_share_mid": 0.019624757386241105,
+  "enrichment_final_over_mid": 0.8064555608518092,
+  "n_final_abbr": 27,
+  "fullness": {
+   "obs": 0.01665503556510084,
+   "null_mean": -0.000769299607149505,
+   "null_sd": 0.017839927956261804,
+   "z": 0.9767043462826549,
+   "p_two_sided": 0.3263368315842079,
+   "n_perm": 2000
+  },
+  "last_word_len_ratio": 1.0049219300990644,
+  "first_word_len_ratio": 1.1989998842716927
+ },
+ "scribe_S+": {
+  "n_lines": 10116,
+  "abbr_share_final": 0.45047449584816135,
+  "abbr_share_mid": 0.0,
+  "enrichment_final_over_mid": null,
+  "n_final_abbr": 4557,
+  "fullness": {
+   "obs": 0.05599553227624299,
+   "null_mean": 2.3829857483081697e-05,
+   "null_sd": 0.0014362284456185847,
+   "z": 38.97130890946311,
+   "p_two_sided": 0.0004997501249375312,
+   "n_perm": 2000
+  },
+  "last_word_len_ratio": 0.9884911815882893,
+  "first_word_len_ratio": 1.0604924762963293
+ },
+ "scribe_S0": {
+  "n_lines": 11253,
+  "abbr_share_final": 0.0,
+  "abbr_share_mid": 0.0,
+  "enrichment_final_over_mid": null,
+  "n_final_abbr": 0,
+  "last_word_len_ratio": 1.0584948447929883,
+  "first_word_len_ratio": 1.2555461656315479
+ }
+}

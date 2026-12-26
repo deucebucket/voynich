@@ -1,0 +1,35 @@
+# Redacted copy: owner quotations, name, local paths or private links removed in this public copy; see kit_tools/alignment.tsv.
+id: "code-switching-runs"
+title: "The text switches between two languages in runs (code-switching, [project hypothesis, see Research Questions in the ledger])"
+family: "language"
+owner_words:
+  - "[project hypothesis, see Research Questions in the ledger]"
+owner_sources:
+  - "docs/ideas/2026-11-18-hybrid-compounds-phrases.md"
+issues: [66]
+predictions:
+  - "A 2-state HMM over word positions shows regime structure inside lines beyond Bede and Decameron, not tied to line position"
+  - "Stickiness (self-transition minus stationary share) exceeds the within-page and within-line shuffles"
+simulator: null
+positive_controls:
+  - "Sentence-level switching passes all marks (F1 0.82); phrase-level switching passes only in part (F1 0.60-0.63 passes; d_run fails on the Caesar pair; run length underestimated 1.8x)"
+  - "Negative control (vocabulary mix, no runs) clean"
+nulls:
+  - "Within-page and within-line shuffles, 30 seeds; stickiness was added post hoc"
+gates:
+  G1:
+    status: "stated"
+    evidence: "results13/prereg13.json; scripts13/REPORT13_HYBRID_COMPOUNDS_PHRASES.md 'Criteria (stated before the run)' for test 1b."
+  G2:
+    status: "detectable"
+    evidence: "scripts13/REPORT13_HYBRID_COMPOUNDS_PHRASES.md, #66 test 1b controls: sentence-level switching fully detected; phrase-level only partly (see evidence in controls table). Read as narrow."
+  G3:
+    status: "untested"
+    evidence: "No test run. Planned in issue #66."
+  G4:
+    status: "rejected"
+    evidence: "scripts13/REPORT13_HYBRID_COMPOUNDS_PHRASES.md, #66 test 1b: regimes are tied to line position (Cramer's V 0.104 with line-initial, z 17.1); stickiness 0.284 vs 0.244 (page shuffle) and 0.265 (line shuffle, z 2.3); the regimes are Currier A/B (V 0.511). Verdict: no code-switching at phrase or sentence scale inside pages. Round 15d (scripts15d/REPORT15d_HYBRIDS.md): the same k=2 detector run on 13 synthetic mixtures gives stickiness excess +0.38 to +0.42 for phrase and sentence-level mixing and +0.13 for word70, against Voynich's 0.033 (4 to 13 times more); it is blind to word50, matrix and fused mixtures and missed Chinese+Herodotus at seg70. Caveat from Round 163 (scripts163/REPORT163_PROPOSAL_V_CHANT_VOLPIANO_PERIOD_LANGUAGES.md): the K16 detector is INSTRUMENT_BLIND on real 15th-century code-switched letters (best power 0.17 vs 0.80 gate; 1.5% foreign tokens overall, 11% in the densest 30 letters), so a rejection by that detector does not cover sparse real-density code-switching."
+  G5:
+    status: "untested"
+    evidence: "Limit stated in the report: two languages written with the same glyph habits would be invisible."
+verdict: "No code-switching at phrase or sentence scale inside pages: the regimes that exist are page-level Currier A/B plus known line-position effects. Letter-model-identical mixtures would be invisible to this test. Round 163 caveat: the detector cannot yet separate real sparse code-switching from monolingual text (power 0.17), so this rejection is limited to what the earlier controls covered."

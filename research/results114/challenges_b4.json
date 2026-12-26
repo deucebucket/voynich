@@ -1,0 +1,68 @@
+{
+ "zl_vs_takahashi": {
+  "lines": 3089,
+  ".": {
+   "real": 0.9956255468066492,
+   "null_mean": 0.18001374828146482,
+   "null_sd": 0.002415436551871894,
+   "z": 337.6664139213711,
+   "ratio": 5.530830596615959,
+   "n_seeds": 50,
+   "n_boundaries": 16002
+  },
+  ",": {
+   "real": 0.6511794138670479,
+   "null_mean": 0.18627591136526092,
+   "null_sd": 0.00821999869192203,
+   "z": 56.55761271089468,
+   "ratio": 3.4957789716039906,
+   "n_seeds": 50,
+   "n_boundaries": 1399
+  },
+  "pass": true
+ },
+ "zl_vs_rf1b": {
+  "lines": 2170,
+  ".": {
+   "real": 1.0,
+   "null_mean": 0.18179747123818202,
+   "null_sd": 0.0032011969428516114,
+   "z": 255.59268716312312,
+   "ratio": 5.500626566416041,
+   "n_seeds": 50,
+   "n_boundaries": 8779
+  },
+  ",": {
+   "real": 0.558974358974359,
+   "null_mean": 0.18110256410256412,
+   "null_sd": 0.015106970524904678,
+   "z": 25.01307553680947,
+   "ratio": 3.0865071499362875,
+   "n_seeds": 50,
+   "n_boundaries": 780
+  },
+  "pass": true
+ },
+ "positive_bede_2pct": {
+  "real": 0.9805470582994268,
+  "null_mean": 0.1604924118677794,
+  "null_sd": 0.001903351902030838,
+  "z": 430.84762494873684,
+  "ratio": 6.109616316983534,
+  "n_seeds": 50
+ },
+ "negative_bede_random_respace": {
+  "real": 0.16346410858008376,
+  "null_mean": 0.16090463603694574,
+  "null_sd": 0.0014743818598309353,
+  "z": 1.7359631265617335,
+  "ratio": 1.0159067669283957,
+  "n_seeds": 50
+ },
+ "positive_pass": true,
+ "negative_pass": true,
+ "cited": {
+  "round74_C2_F1": "0.853-0.864 in five transliterations (scripts74/REPORT74_BOUNDARY_CORES_CARVING.md)",
+  "round81_ink_gaps": "spaces are in the ink: anchored junctions AUC 0.981 (scripts81)"
+ }
+}

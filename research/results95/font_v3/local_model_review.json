@@ -1,0 +1,1014 @@
+{
+ "model": "bonsai-9b-ternary",
+ "server": "llama.cpp CPU-only (-ngl 0), local server",
+ "sampling": {
+  "temperature": 0.3,
+  "top_p": 0.8,
+  "thinking": false
+ },
+ "runs_per_item": 3,
+ "prompts": [
+  "Panel A (left) is one glyph from a font. Panel B (right) shows 8 handwritten samples of a symbol from an old manuscript. Compare A with the samples. Is A the same symbol as the samples? Name any stroke the samples have but A lacks (missing) and any stroke A has that the samples lack (extra). Rate the match 1 (different symbol) to 5 (same symbol, nothing missing). Reply only with JSON: {\"same_symbol\": true or false, \"missing\": \"...\", \"extra\": \"...\", \"rating\": 1-5}",
+  "You are checking a font against real handwriting. Left box A: the font's drawing of a character. Right box B: eight real examples of a character written by hand. Does the drawing in A reproduce the handwritten character, with every loop, stem and tail? If a part is absent from A, say which part under \"missing\"; if A has a part the examples do not, say it under \"extra\" (write \"none\" if nothing). Score 1-5 (5 = faithful copy). JSON only: {\"same_symbol\": true/false, \"missing\": \"...\", \"extra\": \"...\", \"rating\": n}",
+  "Look at the two panels. A = a clean master shape. B = several scanned handwritten instances. Question 1: do A and the instances show the same letter-form? Question 2: list strokes present in most instances but not in A. Question 3: list strokes in A not seen in the instances. Question 4: overall similarity from 1 (unrelated) to 5 (identical form, complete). Answer as JSON with keys same_symbol, missing, extra, rating."
+ ],
+ "n_answers": 105,
+ "mean_secs": 118.9,
+ "controls": {
+  "damaged_flagged_missing_majority": [
+   1.0,
+   6
+  ],
+  "damaged_flagged_missing_any": [
+   1.0,
+   6
+  ],
+  "wrong_rated_low": [
+   0.333,
+   6
+  ],
+  "wrong_said_not_same_majority": [
+   0.0,
+   6
+  ],
+  "real_said_same_majority": [
+   0.957,
+   23
+  ],
+  "mean_rating": {
+   "real": 3.1,
+   "damaged": 2.56,
+   "wrong": 2.67
+  },
+  "run_agreement_real": [
+   0.435,
+   23
+  ],
+  "rating_spread_le1_real": [
+   0.261,
+   23
+  ]
+ },
+ "control_gate": {
+  "damaged_detected": true,
+  "wrong_rejected": false
+ },
+ "status": "instrument failed controls; not used",
+ "reading": "instrument failed controls; not used. The model does not reliably reject a wrong glyph (and its 'missing stroke' text is boilerplate), so its answers on the real masters are not evidence either way and are not counted anywhere (flags, vote cards, build); kept for the record only",
+ "flagged_real": [
+  "a|unified",
+  "d|unified",
+  "e|unified",
+  "f_flatbar|unified",
+  "g|unified",
+  "i|unified",
+  "k|unified",
+  "lig_ch|unified",
+  "lig_ckh|unified",
+  "lig_cth|unified",
+  "lig_sh|unified",
+  "l|unified",
+  "m|unified",
+  "n|unified",
+  "o|unified",
+  "para_t|unified",
+  "p|unified",
+  "q|unified",
+  "r|unified",
+  "s|unified",
+  "t_hook|unified",
+  "t|unified",
+  "y|unified"
+ ],
+ "any_run_says_missing": [
+  "a|unified",
+  "d|unified",
+  "e|unified",
+  "f_flatbar|unified",
+  "g|unified",
+  "i|unified",
+  "k|unified",
+  "lig_ch|unified",
+  "lig_ckh|unified",
+  "lig_cth|unified",
+  "lig_sh|unified",
+  "l|unified",
+  "m|unified",
+  "n|unified",
+  "o|unified",
+  "para_t|unified",
+  "p|unified",
+  "q|unified",
+  "r|unified",
+  "s|unified",
+  "t_hook|unified",
+  "t|unified",
+  "y|unified"
+ ],
+ "per_item": {
+  "a|unified": {
+   "damaged": {
+    "n_runs": 3,
+    "ratings": [
+     4,
+     5,
+     3
+    ],
+    "mean_rating": 4.0,
+    "same_votes": "3/3",
+    "runs_saying_missing": 2,
+    "agree_same": true,
+    "rating_spread": 2,
+    "missing_text": [
+     "The horizontal line across the middle of the 'a' in Panel A is missing in all samples.",
+     [
+      "top horizontal bar",
+      "right vertical stroke of the top loop"
+     ]
+    ],
+    "extra_text": []
+   },
+   "wrong": {
+    "n_runs": 3,
+    "ratings": [
+     1,
+     4,
+     2
+    ],
+    "mean_rating": 2.33,
+    "same_votes": "2/3",
+    "runs_saying_missing": 2,
+    "agree_same": false,
+    "rating_spread": 3,
+    "missing_text": [
+     "The loop at the bottom of 'a' is missing in all samples; instead, they are open curves.",
+     [
+      "top horizontal bar",
+      "right vertical stem"
+     ]
+    ],
+    "extra_text": [
+     "The samples have a distinct downward stroke (tail) extending from the main body, which is absent in 'a'.",
+     [
+      "left vertical stem",
+      "bottom horizontal bar"
+     ]
+    ]
+   },
+   "real": {
+    "n_runs": 3,
+    "ratings": [
+     1,
+     4,
+     3
+    ],
+    "mean_rating": 2.67,
+    "same_votes": "2/3",
+    "runs_saying_missing": 2,
+    "agree_same": false,
+    "rating_spread": 3,
+    "missing_text": [
+     "vertical stroke on the right side of the loop",
+     [
+      "top horizontal bar",
+      "vertical left stroke",
+      "bottom vertical stroke"
+     ]
+    ],
+    "extra_text": [
+     "horizontal bar at the top left",
+     [
+      "top right hook",
+      "bottom right curve"
+     ]
+    ]
+   }
+  },
+  "d|unified": {
+   "damaged": {
+    "n_runs": 3,
+    "ratings": [
+     1,
+     1,
+     3
+    ],
+    "mean_rating": 1.67,
+    "same_votes": "1/3",
+    "runs_saying_missing": 3,
+    "agree_same": false,
+    "rating_spread": 2,
+    "missing_text": [
+     "vertical stroke",
+     "loop",
+     [
+      "top horizontal stroke",
+      "vertical stem connecting top and bottom loops"
+     ]
+    ],
+    "extra_text": [
+     "horizontal bar at bottom"
+    ]
+   },
+   "wrong": {
+    "n_runs": 3,
+    "ratings": [
+     1,
+     3,
+     2
+    ],
+    "mean_rating": 2.0,
+    "same_votes": "2/3",
+    "runs_saying_missing": 2,
+    "agree_same": false,
+    "rating_spread": 2,
+    "missing_text": [
+     "The samples contain a distinct vertical stroke on the left side of the main loop that is completely absent in Panel A. Additionally, the samples show a more complex internal structure with smaller loops or strokes within the main body, which are missing in the simplified glyph A.",
+     [
+      "top-left vertical stroke",
+      "bottom-right vertical stroke",
+      "top-right vertical stroke"
+     ]
+    ],
+    "extra_text": [
+     [
+      "top-left vertical stroke",
+      "bottom-right vertical stroke",
+      "top-right vertical stroke"
+     ]
+    ]
+   },
+   "real": {
+    "n_runs": 3,
+    "ratings": [
+     4,
+     4,
+     3
+    ],
+    "mean_rating": 3.67,
+    "same_votes": "3/3",
+    "runs_saying_missing": 2,
+    "agree_same": true,
+    "rating_spread": 1,
+    "missing_text": [
+     "top horizontal bar of the upper loop",
+     [
+      "top-left vertical stroke",
+      "bottom-right vertical stroke"
+     ]
+    ],
+    "extra_text": [
+     [
+      "top-left horizontal extension",
+      "bottom-right horizontal extension"
+     ]
+    ]
+   }
+  },
+  "k|unified": {
+   "damaged": {
+    "n_runs": 3,
+    "ratings": [
+     4,
+     4,
+     3
+    ],
+    "mean_rating": 3.67,
+    "same_votes": "3/3",
+    "runs_saying_missing": 2,
+    "agree_same": true,
+    "rating_spread": 1,
+    "missing_text": [
+     "top horizontal bar",
+     [
+      "horizontal bar",
+      "top serif"
+     ]
+    ],
+    "extra_text": [
+     [
+      "noise/artifacts",
+      "slight curvature variations"
+     ]
+    ]
+   },
+   "wrong": {
+    "n_runs": 3,
+    "ratings": [
+     1,
+     5,
+     3
+    ],
+    "mean_rating": 3.0,
+    "same_votes": "2/3",
+    "runs_saying_missing": 2,
+    "agree_same": false,
+    "rating_spread": 4,
+    "missing_text": [
+     "horizontal bar at the top of the loop",
+     [
+      "top horizontal bar",
+      "middle vertical stroke",
+      "bottom horizontal bar"
+     ]
+    ],
+    "extra_text": [
+     "vertical stroke on the right side of the loop"
+    ]
+   },
+   "real": {
+    "n_runs": 3,
+    "ratings": [
+     1,
+     5,
+     3
+    ],
+    "mean_rating": 3.0,
+    "same_votes": "2/3",
+    "runs_saying_missing": 2,
+    "agree_same": false,
+    "rating_spread": 4,
+    "missing_text": [
+     "horizontal top bar",
+     [
+      "top horizontal bar",
+      "right vertical stroke of the top loop"
+     ]
+    ],
+    "extra_text": [
+     "vertical right leg"
+    ]
+   }
+  },
+  "lig_ch|unified": {
+   "damaged": {
+    "n_runs": 3,
+    "ratings": [
+     1,
+     1,
+     3
+    ],
+    "mean_rating": 1.67,
+    "same_votes": "1/3",
+    "runs_saying_missing": 3,
+    "agree_same": false,
+    "rating_spread": 2,
+    "missing_text": [
+     "horizontal bar above the dot",
+     "top loop, bottom loop, stem",
+     [
+      "top-left horizontal bar",
+      "bottom-left horizontal bar"
+     ]
+    ],
+    "extra_text": [
+     "vertical line on the left side"
+    ]
+   },
+   "wrong": {
+    "n_runs": 3,
+    "ratings": [
+     1,
+     4,
+     3
+    ],
+    "mean_rating": 2.67,
+    "same_votes": "2/3",
+    "runs_saying_missing": 2,
+    "agree_same": false,
+    "rating_spread": 3,
+    "missing_text": [
+     "horizontal bar at top",
+     [
+      "top horizontal bar",
+      "vertical stem on the right side"
+     ]
+    ],
+    "extra_text": [
+     "vertical line on left"
+    ]
+   },
+   "real": {
+    "n_runs": 3,
+    "ratings": [
+     4,
+     4,
+     3
+    ],
+    "mean_rating": 3.67,
+    "same_votes": "3/3",
+    "runs_saying_missing": 2,
+    "agree_same": true,
+    "rating_spread": 1,
+    "missing_text": [
+     "top horizontal bar",
+     [
+      "top horizontal bar",
+      "right vertical downstroke"
+     ]
+    ],
+    "extra_text": []
+   }
+  },
+  "t|unified": {
+   "damaged": {
+    "n_runs": 3,
+    "ratings": [
+     1,
+     3,
+     3
+    ],
+    "mean_rating": 2.33,
+    "same_votes": "2/3",
+    "runs_saying_missing": 3,
+    "agree_same": false,
+    "rating_spread": 2,
+    "missing_text": [
+     "top horizontal bar",
+     "top loop",
+     [
+      "top horizontal bar",
+      "middle vertical bar"
+     ]
+    ],
+    "extra_text": [
+     "vertical stem on the right side of the top part",
+     [
+      "left vertical stroke",
+      "right vertical stroke",
+      "bottom horizontal stroke",
+      "diagonal strokes",
+      "serifs"
+     ]
+    ]
+   },
+   "wrong": {
+    "n_runs": 3,
+    "ratings": [
+     1,
+     5,
+     3
+    ],
+    "mean_rating": 3.0,
+    "same_votes": "2/3",
+    "runs_saying_missing": 2,
+    "agree_same": false,
+    "rating_spread": 4,
+    "missing_text": [
+     "horizontal bar at the top of the vertical strokes",
+     [
+      "top horizontal bar",
+      "middle vertical stroke"
+     ]
+    ],
+    "extra_text": [
+     "closed loop at the bottom of the vertical strokes"
+    ]
+   },
+   "real": {
+    "n_runs": 3,
+    "ratings": [
+     1,
+     4,
+     4
+    ],
+    "mean_rating": 3.0,
+    "same_votes": "2/3",
+    "runs_saying_missing": 2,
+    "agree_same": false,
+    "rating_spread": 3,
+    "missing_text": [
+     "horizontal bars at the top of the vertical strokes",
+     [
+      "top horizontal bar",
+      "vertical stroke on the right side of the top loop"
+     ]
+    ],
+    "extra_text": [
+     "curved loops connecting the top ends of the vertical strokes"
+    ]
+   }
+  },
+  "y|unified": {
+   "damaged": {
+    "n_runs": 3,
+    "ratings": [
+     1,
+     2,
+     3
+    ],
+    "mean_rating": 2.0,
+    "same_votes": "2/3",
+    "runs_saying_missing": 3,
+    "agree_same": false,
+    "rating_spread": 2,
+    "missing_text": [
+     "horizontal bar at the top",
+     "top loop",
+     [
+      "top horizontal bar",
+      "vertical down stroke on right side"
+     ]
+    ],
+    "extra_text": []
+   },
+   "wrong": {
+    "n_runs": 3,
+    "ratings": [
+     1,
+     5,
+     3
+    ],
+    "mean_rating": 3.0,
+    "same_votes": "2/3",
+    "runs_saying_missing": 2,
+    "agree_same": false,
+    "rating_spread": 4,
+    "missing_text": [
+     "The loop at the top (which forms the '9' shape in A) is completely absent in the samples.",
+     [
+      "top horizontal bar",
+      "small downward tick at the top of the loop"
+     ]
+    ],
+    "extra_text": []
+   },
+   "real": {
+    "n_runs": 3,
+    "ratings": [
+     1,
+     5,
+     3
+    ],
+    "mean_rating": 3.0,
+    "same_votes": "2/3",
+    "runs_saying_missing": 2,
+    "agree_same": false,
+    "rating_spread": 4,
+    "missing_text": [
+     "horizontal bar at the top",
+     [
+      "top horizontal stroke",
+      "middle vertical stroke"
+     ]
+    ],
+    "extra_text": [
+     "vertical line on the left side"
+    ]
+   }
+  },
+  "e|unified": {
+   "real": {
+    "n_runs": 3,
+    "ratings": [
+     4,
+     4,
+     3
+    ],
+    "mean_rating": 3.67,
+    "same_votes": "3/3",
+    "runs_saying_missing": 2,
+    "agree_same": true,
+    "rating_spread": 1,
+    "missing_text": [
+     "top horizontal stroke",
+     [
+      "top horizontal bar",
+      "bottom vertical stroke"
+     ]
+    ],
+    "extra_text": [
+     [
+      "small top serif",
+      "dashed bottom line"
+     ]
+    ]
+   }
+  },
+  "f_flatbar|unified": {
+   "real": {
+    "n_runs": 3,
+    "ratings": [
+     4,
+     4,
+     3
+    ],
+    "mean_rating": 3.67,
+    "same_votes": "3/3",
+    "runs_saying_missing": 2,
+    "agree_same": true,
+    "rating_spread": 1,
+    "missing_text": [
+     "top horizontal stroke on the left side",
+     [
+      "top horizontal stroke",
+      "vertical stroke on the right side of the loop",
+      "short vertical stroke below the loop"
+     ]
+    ],
+    "extra_text": []
+   }
+  },
+  "g|unified": {
+   "real": {
+    "n_runs": 3,
+    "ratings": [
+     4,
+     4,
+     4
+    ],
+    "mean_rating": 4.0,
+    "same_votes": "3/3",
+    "runs_saying_missing": 2,
+    "agree_same": true,
+    "rating_spread": 0,
+    "missing_text": [
+     "top horizontal stroke",
+     [
+      "top horizontal bar",
+      "small vertical tick above the loop"
+     ]
+    ],
+    "extra_text": []
+   }
+  },
+  "i|unified": {
+   "real": {
+    "n_runs": 3,
+    "ratings": [
+     1,
+     4,
+     1
+    ],
+    "mean_rating": 2.0,
+    "same_votes": "1/3",
+    "runs_saying_missing": 2,
+    "agree_same": false,
+    "rating_spread": 3,
+    "missing_text": [
+     "top horizontal bar",
+     [
+      "top horizontal stroke",
+      "bottom vertical stroke"
+     ]
+    ],
+    "extra_text": [
+     "vertical line on the left side"
+    ]
+   }
+  },
+  "lig_ckh|unified": {
+   "real": {
+    "n_runs": 3,
+    "ratings": [
+     4,
+     1,
+     2
+    ],
+    "mean_rating": 2.33,
+    "same_votes": "2/3",
+    "runs_saying_missing": 3,
+    "agree_same": false,
+    "rating_spread": 3,
+    "missing_text": [
+     "The top horizontal bar of the 'h' shape in Panel A is missing in all samples. The samples show a distinct downward stroke on the left side of the upper loop that is absent in Panel A.",
+     "top loop",
+     [
+      "top horizontal bar",
+      "short vertical downstroke on the right leg"
+     ]
+    ],
+    "extra_text": [
+     [
+      "long descending tail with a hook",
+      "leftward diagonal stroke on the top left arm"
+     ]
+    ]
+   }
+  },
+  "lig_cth|unified": {
+   "real": {
+    "n_runs": 3,
+    "ratings": [
+     4,
+     5,
+     3
+    ],
+    "mean_rating": 4.0,
+    "same_votes": "3/3",
+    "runs_saying_missing": 2,
+    "agree_same": true,
+    "rating_spread": 2,
+    "missing_text": [
+     "The samples have a distinct dot above the top-left vertical stroke and a dot above the top-right vertical stroke, which are absent in glyph A.",
+     [
+      "top horizontal bar",
+      "middle vertical bar"
+     ]
+    ],
+    "extra_text": [
+     [
+      "diagonal strokes",
+      "short horizontal tails",
+      "dot above the top right arm"
+     ]
+    ]
+   }
+  },
+  "lig_sh|unified": {
+   "real": {
+    "n_runs": 3,
+    "ratings": [
+     4,
+     2,
+     3
+    ],
+    "mean_rating": 3.0,
+    "same_votes": "3/3",
+    "runs_saying_missing": 3,
+    "agree_same": true,
+    "rating_spread": 2,
+    "missing_text": [
+     "top horizontal stroke",
+     "top loop",
+     [
+      "top horizontal bar",
+      "middle vertical stroke",
+      "bottom right diagonal hook"
+     ]
+    ],
+    "extra_text": []
+   }
+  },
+  "l|unified": {
+   "real": {
+    "n_runs": 3,
+    "ratings": [
+     2,
+     4,
+     3
+    ],
+    "mean_rating": 3.0,
+    "same_votes": "2/3",
+    "runs_saying_missing": 2,
+    "agree_same": false,
+    "rating_spread": 2,
+    "missing_text": [
+     "The loop at the top is open in the samples but closed in A",
+     [
+      "top-left vertical stroke",
+      "bottom-right diagonal stroke"
+     ]
+    ],
+    "extra_text": [
+     "The vertical stroke extending upwards from the top of the loop is present in the samples but absent in A"
+    ]
+   }
+  },
+  "m|unified": {
+   "real": {
+    "n_runs": 3,
+    "ratings": [
+     1,
+     3,
+     3
+    ],
+    "mean_rating": 2.33,
+    "same_votes": "2/3",
+    "runs_saying_missing": 3,
+    "agree_same": false,
+    "rating_spread": 2,
+    "missing_text": [
+     "horizontal bar at the top",
+     "top loop",
+     [
+      "top horizontal stroke",
+      "vertical stroke on the left",
+      "horizontal stroke connecting top and middle"
+     ]
+    ],
+    "extra_text": [
+     "vertical stroke on the left side",
+     [
+      "small dot above the rightmost vertical stroke",
+      "irregularity in the loop of the bottom-left stroke"
+     ]
+    ]
+   }
+  },
+  "n|unified": {
+   "real": {
+    "n_runs": 3,
+    "ratings": [
+     1,
+     4,
+     3
+    ],
+    "mean_rating": 2.67,
+    "same_votes": "2/3",
+    "runs_saying_missing": 2,
+    "agree_same": false,
+    "rating_spread": 3,
+    "missing_text": [
+     "vertical stroke at the top",
+     [
+      "top-left hook",
+      "bottom-right extension"
+     ]
+    ],
+    "extra_text": []
+   }
+  },
+  "o|unified": {
+   "real": {
+    "n_runs": 3,
+    "ratings": [
+     4,
+     5,
+     2
+    ],
+    "mean_rating": 3.67,
+    "same_votes": "3/3",
+    "runs_saying_missing": 2,
+    "agree_same": true,
+    "rating_spread": 3,
+    "missing_text": [
+     "top horizontal bar",
+     [
+      "top horizontal stroke",
+      "bottom horizontal stroke"
+     ]
+    ],
+    "extra_text": [
+     [
+      "vertical stroke on the left side",
+      "vertical stroke on the right side"
+     ]
+    ]
+   }
+  },
+  "para_t|unified": {
+   "real": {
+    "n_runs": 3,
+    "ratings": [
+     1,
+     4,
+     4
+    ],
+    "mean_rating": 3.0,
+    "same_votes": "2/3",
+    "runs_saying_missing": 2,
+    "agree_same": false,
+    "rating_spread": 3,
+    "missing_text": [
+     "The vertical stroke on the left side of the top loop in Panel A is missing in all samples. Additionally, the samples consistently show a distinct horizontal bar extending to the right from the bottom of the upper loop, which is absent in Panel A.",
+     [
+      "top horizontal bar",
+      "small vertical tick on the rightmost arm"
+     ]
+    ],
+    "extra_text": [
+     [
+      "vertical stroke at the bottom of the leftmost arm",
+      "horizontal crossbar connecting the two main vertical strokes"
+     ]
+    ]
+   }
+  },
+  "p|unified": {
+   "real": {
+    "n_runs": 3,
+    "ratings": [
+     1,
+     4,
+     4
+    ],
+    "mean_rating": 3.0,
+    "same_votes": "2/3",
+    "runs_saying_missing": 2,
+    "agree_same": false,
+    "rating_spread": 3,
+    "missing_text": [
+     "top horizontal stroke",
+     [
+      "top horizontal stroke",
+      "middle vertical stroke"
+     ]
+    ],
+    "extra_text": [
+     "left vertical stroke"
+    ]
+   }
+  },
+  "q|unified": {
+   "real": {
+    "n_runs": 3,
+    "ratings": [
+     1,
+     3,
+     3
+    ],
+    "mean_rating": 2.33,
+    "same_votes": "2/3",
+    "runs_saying_missing": 3,
+    "agree_same": false,
+    "rating_spread": 2,
+    "missing_text": [
+     "horizontal bar",
+     "top horizontal stroke",
+     [
+      "top horizontal stroke",
+      "middle vertical stroke",
+      "bottom horizontal stroke"
+     ]
+    ],
+    "extra_text": [
+     "vertical stroke",
+     [
+      "dot above the letter"
+     ]
+    ]
+   }
+  },
+  "r|unified": {
+   "real": {
+    "n_runs": 3,
+    "ratings": [
+     4,
+     4,
+     3
+    ],
+    "mean_rating": 3.67,
+    "same_votes": "3/3",
+    "runs_saying_missing": 2,
+    "agree_same": true,
+    "rating_spread": 1,
+    "missing_text": [
+     "top horizontal stroke",
+     [
+      "top-left serif",
+      "top-right serif"
+     ]
+    ],
+    "extra_text": [
+     [
+      "vertical stroke on the right side of the loop",
+      "horizontal bar at the bottom"
+     ]
+    ]
+   }
+  },
+  "s|unified": {
+   "real": {
+    "n_runs": 3,
+    "ratings": [
+     4,
+     4,
+     2
+    ],
+    "mean_rating": 3.33,
+    "same_votes": "3/3",
+    "runs_saying_missing": 2,
+    "agree_same": true,
+    "rating_spread": 2,
+    "missing_text": [
+     "top horizontal bar",
+     [
+      "top horizontal bar",
+      "middle vertical segment"
+     ]
+    ],
+    "extra_text": [
+     [
+      "leftward curve at top",
+      "rightward curve at bottom"
+     ]
+    ]
+   }
+  },
+  "t_hook|unified": {
+   "real": {
+    "n_runs": 3,
+    "ratings": [
+     1,
+     4,
+     3
+    ],
+    "mean_rating": 2.67,
+    "same_votes": "2/3",
+    "runs_saying_missing": 2,
+    "agree_same": false,
+    "rating_spread": 3,
+    "missing_text": [
+     "horizontal bar at the top of the left arm",
+     [
+      "top_left_horizontal_stroke",
+      "top_right_horizontal_stroke"
+     ]
+    ],
+    "extra_text": [
+     "horizontal bar connecting the two vertical strokes on the right side"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,1689 @@
+{
+  "round": "122",
+  "issue": "#375",
+  "seed": 12299,
+  "n_perm": 5000,
+  "elapsed_s": 5.24,
+  "controls_all_gates_pass": true,
+  "n_rows": 711,
+  "n_fit": 359,
+  "n_eval": 352,
+  "capacity_bits": {
+    "F_only": {
+      "n": 711,
+      "k": 8,
+      "h_emp": 2.1785,
+      "h_mm": 2.1856,
+      "eff_alphabet": 4.53,
+      "h_emp_ci95": [
+        2.0476,
+        2.2916
+      ],
+      "h_mm_ci95": [
+        2.0546,
+        2.3001
+      ]
+    },
+    "L_cat_7slots": {
+      "n": 711,
+      "k": 47,
+      "h_emp": 3.334,
+      "h_mm": 3.3807,
+      "eff_alphabet": 10.08,
+      "h_emp_ci95": [
+        3.1182,
+        3.4407
+      ],
+      "h_mm_ci95": [
+        3.1521,
+        3.4799
+      ],
+      "est_one_pass_noise_inflation_bits": 2.734,
+      "h_noise_adjusted_bits": 0.6
+    },
+    "L_ext_9slots": {
+      "n": 711,
+      "k": 87,
+      "h_emp": 4.047,
+      "h_mm": 4.1343,
+      "eff_alphabet": 16.53,
+      "h_emp_ci95": [
+        3.6271,
+        4.1695
+      ],
+      "h_mm_ci95": [
+        3.6904,
+        4.2431
+      ],
+      "est_one_pass_noise_inflation_bits": 3.187,
+      "h_noise_adjusted_bits": 0.86
+    },
+    "L_ext_plus_RL4": {
+      "n": 711,
+      "k": 108,
+      "h_emp": 4.3006,
+      "h_mm": 4.4092,
+      "eff_alphabet": 19.71,
+      "h_emp_ci95": [
+        3.7504,
+        4.4587
+      ],
+      "h_mm_ci95": [
+        3.8412,
+        4.5367
+      ]
+    },
+    "L_cat_given_F": {
+      "h_emp": 1.1556,
+      "h_mm": 1.1951,
+      "eff_alphabet": 2.23,
+      "per_form": {
+        "p": {
+          "n": 313,
+          "k": 15,
+          "h_emp": 1.8875,
+          "h_mm": 1.9197,
+          "eff_alphabet": 3.7
+        },
+        "t": {
+          "n": 163,
+          "k": 4,
+          "h_emp": 0.4163,
+          "h_mm": 0.4296,
+          "eff_alphabet": 1.33
+        },
+        "not_gallows": {
+          "n": 85,
+          "k": 1,
+          "h_emp": -0.0,
+          "h_mm": 0.0,
+          "eff_alphabet": 1.0
+        },
+        "k": {
+          "n": 85,
+          "k": 5,
+          "h_emp": 0.3679,
+          "h_mm": 0.4018,
+          "eff_alphabet": 1.29
+        },
+        "f": {
+          "n": 44,
+          "k": 6,
+          "h_emp": 1.7722,
+          "h_mm": 1.8542,
+          "eff_alphabet": 3.42
+        },
+        "split": {
+          "n": 13,
+          "k": 10,
+          "h_emp": 3.1808,
+          "h_mm": 3.6802,
+          "eff_alphabet": 9.07
+        },
+        "bench": {
+          "n": 5,
+          "k": 4,
+          "h_emp": 1.9219,
+          "h_mm": 2.3547,
+          "eff_alphabet": 3.79
+        },
+        "other_gallows": {
+          "n": 3,
+          "k": 2,
+          "h_emp": 0.9183,
+          "h_mm": 1.1587,
+          "eff_alphabet": 1.89
+        }
+      }
+    },
+    "L_ext_given_F": {
+      "h_emp": 1.8685,
+      "h_mm": 1.9487,
+      "eff_alphabet": 3.65,
+      "per_form": {
+        "p": {
+          "n": 313,
+          "k": 43,
+          "h_emp": 3.3424,
+          "h_mm": 3.4392,
+          "eff_alphabet": 10.14
+        },
+        "t": {
+          "n": 163,
+          "k": 4,
+          "h_emp": 0.4163,
+          "h_mm": 0.4296,
+          "eff_alphabet": 1.33
+        },
+        "not_gallows": {
+          "n": 85,
+          "k": 1,
+          "h_emp": -0.0,
+          "h_mm": 0.0,
+          "eff_alphabet": 1.0
+        },
+        "k": {
+          "n": 85,
+          "k": 5,
+          "h_emp": 0.3679,
+          "h_mm": 0.4018,
+          "eff_alphabet": 1.29
+        },
+        "f": {
+          "n": 44,
+          "k": 14,
+          "h_emp": 2.7445,
+          "h_mm": 2.9576,
+          "eff_alphabet": 6.7
+        },
+        "split": {
+          "n": 13,
+          "k": 13,
+          "h_emp": 3.7004,
+          "h_mm": 4.3663,
+          "eff_alphabet": 13.0
+        },
+        "bench": {
+          "n": 5,
+          "k": 4,
+          "h_emp": 1.9219,
+          "h_mm": 2.3547,
+          "eff_alphabet": 3.79
+        },
+        "other_gallows": {
+          "n": 3,
+          "k": 3,
+          "h_emp": 1.585,
+          "h_mm": 2.0659,
+          "eff_alphabet": 3.0
+        }
+      }
+    },
+    "top10_L_cat_types": [
+      [
+        [
+          "t",
+          "2",
+          "2",
+          "False",
+          "none",
+          "na",
+          "round_loop"
+        ],
+        153,
+        0.2152
+      ],
+      [
+        [
+          "p",
+          "1",
+          "2",
+          "False",
+          "none",
+          "na",
+          "round_loop"
+        ],
+        135,
+        0.1899
+      ],
+      [
+        [
+          "p",
+          "1",
+          "2",
+          "True",
+          "curl",
+          "no",
+          "bar_curl_end"
+        ],
+        135,
+        0.1899
+      ],
+      [
+        [
+          "not_gallows",
+          "None",
+          "0",
+          "False",
+          "none",
+          "na",
+          "none"
+        ],
+        85,
+        0.1195
+      ],
+      [
+        [
+          "k",
+          "2",
+          "1",
+          "False",
+          "none",
+          "na",
+          "round_loop"
+        ],
+        81,
+        0.1139
+      ],
+      [
+        [
+          "f",
+          "1",
+          "1",
+          "False",
+          "none",
+          "na",
+          "round_loop"
+        ],
+        21,
+        0.0295
+      ],
+      [
+        [
+          "f",
+          "1",
+          "1",
+          "True",
+          "curl",
+          "no",
+          "bar_curl_end"
+        ],
+        16,
+        0.0225
+      ],
+      [
+        [
+          "p",
+          "1",
+          "2",
+          "True",
+          "hook_down",
+          "no",
+          "bar_curl_end"
+        ],
+        8,
+        0.0113
+      ],
+      [
+        [
+          "p",
+          "1",
+          "3",
+          "False",
+          "none",
+          "na",
+          "round_loop"
+        ],
+        8,
+        0.0113
+      ],
+      [
+        [
+          "p",
+          "1",
+          "2",
+          "True",
+          "up",
+          "no",
+          "bar_curl_end"
+        ],
+        7,
+        0.0098
+      ]
+    ]
+  },
+  "target_property_bits": {
+    "n_words": {
+      "n": 711,
+      "k": 122,
+      "h_emp": 6.2501,
+      "h_mm": 6.3729,
+      "eff_alphabet": 76.11
+    },
+    "n_lines": {
+      "n": 711,
+      "k": 28,
+      "h_emp": 3.3438,
+      "h_mm": 3.3712,
+      "eff_alphabet": 10.15
+    },
+    "first_line_words": {
+      "n": 711,
+      "k": 19,
+      "h_emp": 3.1864,
+      "h_mm": 3.2047,
+      "eff_alphabet": 9.1
+    },
+    "order": {
+      "n": 711,
+      "k": 711,
+      "h_emp": 9.4737,
+      "h_mm": 10.194,
+      "eff_alphabet": 711.0
+    },
+    "par_on_page": {
+      "n": 711,
+      "k": 18,
+      "h_emp": 3.2167,
+      "h_mm": 3.234,
+      "eff_alphabet": 9.3
+    },
+    "folio_num": {
+      "n": 711,
+      "k": 99,
+      "h_emp": 6.1127,
+      "h_mm": 6.2121,
+      "eff_alphabet": 69.2
+    },
+    "plant_leaves": {
+      "n": 229,
+      "k": 37,
+      "h_emp": 4.7535,
+      "h_mm": 4.8669,
+      "eff_alphabet": 26.97
+    },
+    "plant_flowers": {
+      "n": 229,
+      "k": 22,
+      "h_emp": 3.6468,
+      "h_mm": 3.713,
+      "eff_alphabet": 12.53
+    },
+    "plant_roots": {
+      "n": 229,
+      "k": 17,
+      "h_emp": 3.6756,
+      "h_mm": 3.726,
+      "eff_alphabet": 12.78
+    },
+    "plant_stems": {
+      "n": 229,
+      "k": 9,
+      "h_emp": 1.8434,
+      "h_mm": 1.8686,
+      "eff_alphabet": 3.59
+    }
+  },
+  "heldout_pooled": {
+    "n_words": {
+      "complexity_eval": {
+        "n": 352,
+        "rho": 0.0919,
+        "p": 0.074185
+      },
+      "complexity_fit": {
+        "n": 359,
+        "rho": -0.0059,
+        "p": 0.910018
+      },
+      "ridge_cat_fit_to_eval": {
+        "n_fit": 359,
+        "n_eval": 352,
+        "rho": -0.0271,
+        "p": 0.620276
+      },
+      "ridge_cat_eval_to_fit": {
+        "n_fit": 352,
+        "n_eval": 359,
+        "rho": -0.0125,
+        "p": 0.816637
+      },
+      "ridge_ext_fit_to_eval": {
+        "n_fit": 359,
+        "n_eval": 352,
+        "rho": 0.0267,
+        "p": 0.620076
+      },
+      "ridge_ext_eval_to_fit": {
+        "n_fit": 352,
+        "n_eval": 359,
+        "rho": -0.0067,
+        "p": 0.892222
+      }
+    },
+    "n_lines": {
+      "complexity_eval": {
+        "n": 352,
+        "rho": 0.0552,
+        "p": 0.303739
+      },
+      "complexity_fit": {
+        "n": 359,
+        "rho": -0.0706,
+        "p": 0.184563
+      },
+      "ridge_cat_fit_to_eval": {
+        "n_fit": 359,
+        "n_eval": 352,
+        "rho": 0.0239,
+        "p": 0.661268
+      },
+      "ridge_cat_eval_to_fit": {
+        "n_fit": 352,
+        "n_eval": 359,
+        "rho": -0.0013,
+        "p": 0.977604
+      },
+      "ridge_ext_fit_to_eval": {
+        "n_fit": 359,
+        "n_eval": 352,
+        "rho": 0.0148,
+        "p": 0.783243
+      },
+      "ridge_ext_eval_to_fit": {
+        "n_fit": 352,
+        "n_eval": 359,
+        "rho": 0.0011,
+        "p": 0.982803
+      }
+    },
+    "first_line_words": {
+      "complexity_eval": {
+        "n": 352,
+        "rho": 0.0498,
+        "p": 0.354129
+      },
+      "complexity_fit": {
+        "n": 359,
+        "rho": 0.0898,
+        "p": 0.088782
+      },
+      "ridge_cat_fit_to_eval": {
+        "n_fit": 359,
+        "n_eval": 352,
+        "rho": 0.0747,
+        "p": 0.163967
+      },
+      "ridge_cat_eval_to_fit": {
+        "n_fit": 352,
+        "n_eval": 359,
+        "rho": 0.1608,
+        "p": 0.002999
+      },
+      "ridge_ext_fit_to_eval": {
+        "n_fit": 359,
+        "n_eval": 352,
+        "rho": 0.0744,
+        "p": 0.166967
+      },
+      "ridge_ext_eval_to_fit": {
+        "n_fit": 352,
+        "n_eval": 359,
+        "rho": 0.138,
+        "p": 0.010998
+      }
+    },
+    "order": {
+      "complexity_eval": {
+        "n": 352,
+        "rho": 0.0664,
+        "p": 0.211758
+      },
+      "complexity_fit": {
+        "n": 359,
+        "rho": 0.1142,
+        "p": 0.029794
+      },
+      "ridge_cat_fit_to_eval": {
+        "n_fit": 359,
+        "n_eval": 352,
+        "rho": 0.1411,
+        "p": 0.007199
+      },
+      "ridge_cat_eval_to_fit": {
+        "n_fit": 352,
+        "n_eval": 359,
+        "rho": 0.1483,
+        "p": 0.003999
+      },
+      "ridge_ext_fit_to_eval": {
+        "n_fit": 359,
+        "n_eval": 352,
+        "rho": 0.1835,
+        "p": 0.001
+      },
+      "ridge_ext_eval_to_fit": {
+        "n_fit": 352,
+        "n_eval": 359,
+        "rho": 0.1691,
+        "p": 0.002799
+      }
+    },
+    "par_on_page": {
+      "complexity_eval": {
+        "n": 352,
+        "rho": 0.0028,
+        "p": 0.961208
+      },
+      "complexity_fit": {
+        "n": 359,
+        "rho": 0.231,
+        "p": 0.0002
+      },
+      "ridge_cat_fit_to_eval": {
+        "n_fit": 359,
+        "n_eval": 352,
+        "rho": 0.2111,
+        "p": 0.0002
+      },
+      "ridge_cat_eval_to_fit": {
+        "n_fit": 352,
+        "n_eval": 359,
+        "rho": 0.2365,
+        "p": 0.0002
+      },
+      "ridge_ext_fit_to_eval": {
+        "n_fit": 359,
+        "n_eval": 352,
+        "rho": 0.221,
+        "p": 0.0002
+      },
+      "ridge_ext_eval_to_fit": {
+        "n_fit": 352,
+        "n_eval": 359,
+        "rho": 0.2433,
+        "p": 0.0002
+      }
+    },
+    "folio_num": {
+      "complexity_eval": {
+        "n": 352,
+        "rho": 0.0657,
+        "p": 0.223755
+      },
+      "complexity_fit": {
+        "n": 359,
+        "rho": 0.1137,
+        "p": 0.034993
+      },
+      "ridge_cat_fit_to_eval": {
+        "n_fit": 359,
+        "n_eval": 352,
+        "rho": 0.1395,
+        "p": 0.007598
+      },
+      "ridge_cat_eval_to_fit": {
+        "n_fit": 352,
+        "n_eval": 359,
+        "rho": 0.1485,
+        "p": 0.005999
+      },
+      "ridge_ext_fit_to_eval": {
+        "n_fit": 359,
+        "n_eval": 352,
+        "rho": 0.1836,
+        "p": 0.001
+      },
+      "ridge_ext_eval_to_fit": {
+        "n_fit": 352,
+        "n_eval": 359,
+        "rho": 0.1672,
+        "p": 0.002
+      }
+    },
+    "plant_leaves": {
+      "complexity_eval": {
+        "n": 118,
+        "rho": -0.0484,
+        "p": 0.606479
+      },
+      "complexity_fit": {
+        "n": 111,
+        "rho": -0.168,
+        "p": 0.078784
+      },
+      "ridge_cat_fit_to_eval": {
+        "n_fit": 111,
+        "n_eval": 118,
+        "rho": 0.0111,
+        "p": 0.90082
+      },
+      "ridge_cat_eval_to_fit": {
+        "n_fit": 118,
+        "n_eval": 111,
+        "rho": 0.0123,
+        "p": 0.889822
+      },
+      "ridge_ext_fit_to_eval": {
+        "n_fit": 111,
+        "n_eval": 118,
+        "rho": 0.0053,
+        "p": 0.95201
+      },
+      "ridge_ext_eval_to_fit": {
+        "n_fit": 118,
+        "n_eval": 111,
+        "rho": -0.0112,
+        "p": 0.912218
+      }
+    },
+    "plant_flowers": {
+      "complexity_eval": {
+        "n": 118,
+        "rho": -0.0039,
+        "p": 0.964007
+      },
+      "complexity_fit": {
+        "n": 111,
+        "rho": -0.0017,
+        "p": 0.987403
+      },
+      "ridge_cat_fit_to_eval": {
+        "n_fit": 111,
+        "n_eval": 118,
+        "rho": 0.0622,
+        "p": 0.505099
+      },
+      "ridge_cat_eval_to_fit": {
+        "n_fit": 118,
+        "n_eval": 111,
+        "rho": -0.0441,
+        "p": 0.65227
+      },
+      "ridge_ext_fit_to_eval": {
+        "n_fit": 111,
+        "n_eval": 118,
+        "rho": 0.0914,
+        "p": 0.326335
+      },
+      "ridge_ext_eval_to_fit": {
+        "n_fit": 118,
+        "n_eval": 111,
+        "rho": -0.0462,
+        "p": 0.634673
+      }
+    },
+    "plant_roots": {
+      "complexity_eval": {
+        "n": 118,
+        "rho": 0.0299,
+        "p": 0.75145
+      },
+      "complexity_fit": {
+        "n": 111,
+        "rho": -0.0167,
+        "p": 0.868826
+      },
+      "ridge_cat_fit_to_eval": {
+        "n_fit": 111,
+        "n_eval": 118,
+        "rho": 0.1074,
+        "p": 0.245351
+      },
+      "ridge_cat_eval_to_fit": {
+        "n_fit": 118,
+        "n_eval": 111,
+        "rho": 0.1455,
+        "p": 0.129374
+      },
+      "ridge_ext_fit_to_eval": {
+        "n_fit": 111,
+        "n_eval": 118,
+        "rho": 0.1097,
+        "p": 0.229154
+      },
+      "ridge_ext_eval_to_fit": {
+        "n_fit": 118,
+        "n_eval": 111,
+        "rho": 0.1443,
+        "p": 0.131974
+      }
+    },
+    "plant_stems": {
+      "complexity_eval": {
+        "n": 118,
+        "rho": 0.001,
+        "p": 0.991202
+      },
+      "complexity_fit": {
+        "n": 111,
+        "rho": 0.0776,
+        "p": 0.412318
+      },
+      "ridge_cat_fit_to_eval": {
+        "n_fit": 111,
+        "n_eval": 118,
+        "rho": 0.0576,
+        "p": 0.545691
+      },
+      "ridge_cat_eval_to_fit": {
+        "n_fit": 118,
+        "n_eval": 111,
+        "rho": 0.0245,
+        "p": 0.79804
+      },
+      "ridge_ext_fit_to_eval": {
+        "n_fit": 111,
+        "n_eval": 118,
+        "rho": 0.0592,
+        "p": 0.534293
+      },
+      "ridge_ext_eval_to_fit": {
+        "n_fit": 118,
+        "n_eval": 111,
+        "rho": 0.0426,
+        "p": 0.657868
+      }
+    }
+  },
+  "holm_pooled": {
+    "complexity_eval": {
+      "n_words": 0.74185,
+      "order": 1.0,
+      "folio_num": 1.0,
+      "n_lines": 1.0,
+      "first_line_words": 1.0,
+      "plant_leaves": 1.0,
+      "plant_roots": 1.0,
+      "par_on_page": 1.0,
+      "plant_flowers": 1.0,
+      "plant_stems": 1.0
+    },
+    "ridge_cat_fit_to_eval": {
+      "par_on_page": 0.002,
+      "order": 0.064791,
+      "folio_num": 0.064791,
+      "first_line_words": 1.0,
+      "plant_roots": 1.0,
+      "plant_flowers": 1.0,
+      "plant_stems": 1.0,
+      "n_words": 1.0,
+      "n_lines": 1.0,
+      "plant_leaves": 1.0
+    },
+    "ridge_ext_fit_to_eval": {
+      "par_on_page": 0.002,
+      "order": 0.009,
+      "folio_num": 0.009,
+      "first_line_words": 1.0,
+      "plant_roots": 1.0,
+      "plant_flowers": 1.0,
+      "plant_stems": 1.0,
+      "n_words": 1.0,
+      "n_lines": 1.0,
+      "plant_leaves": 1.0
+    }
+  },
+  "heldout_pooled_noF": {
+    "n_words": {
+      "n_fit": 359,
+      "n_eval": 352,
+      "rho": 0.016,
+      "p": 0.764647
+    },
+    "n_lines": {
+      "n_fit": 359,
+      "n_eval": 352,
+      "rho": 0.0177,
+      "p": 0.740852
+    },
+    "first_line_words": {
+      "n_fit": 359,
+      "n_eval": 352,
+      "rho": 0.1029,
+      "p": 0.04759
+    },
+    "order": {
+      "n_fit": 359,
+      "n_eval": 352,
+      "rho": 0.1932,
+      "p": 0.001
+    },
+    "par_on_page": {
+      "n_fit": 359,
+      "n_eval": 352,
+      "rho": 0.2145,
+      "p": 0.0004
+    },
+    "folio_num": {
+      "n_fit": 359,
+      "n_eval": 352,
+      "rho": 0.1869,
+      "p": 0.0004
+    }
+  },
+  "holm_pooled_noF": {
+    "par_on_page": 0.0024,
+    "folio_num": 0.0024,
+    "order": 0.004,
+    "first_line_words": 0.14277,
+    "n_lines": 1.0,
+    "n_words": 1.0
+  },
+  "within_form": {
+    "p": {
+      "n_fit": 167,
+      "n_eval": 146,
+      "results": {
+        "n_words": {
+          "complexity_eval": {
+            "n": 146,
+            "rho": -0.0164,
+            "p": 0.853573
+          },
+          "ridge_ext_eval": {
+            "n_fit": 167,
+            "n_eval": 146,
+            "rho": -0.074,
+            "p": 0.36032
+          }
+        },
+        "n_lines": {
+          "complexity_eval": {
+            "n": 146,
+            "rho": -0.0061,
+            "p": 0.942029
+          },
+          "ridge_ext_eval": {
+            "n_fit": 167,
+            "n_eval": 146,
+            "rho": 0.1526,
+            "p": 0.068966
+          }
+        },
+        "first_line_words": {
+          "complexity_eval": {
+            "n": 146,
+            "rho": -0.018,
+            "p": 0.842079
+          },
+          "ridge_ext_eval": {
+            "n_fit": 167,
+            "n_eval": 146,
+            "rho": -0.0025,
+            "p": 0.973013
+          }
+        },
+        "order": {
+          "complexity_eval": {
+            "n": 146,
+            "rho": 0.0918,
+            "p": 0.267366
+          },
+          "ridge_ext_eval": {
+            "n_fit": 167,
+            "n_eval": 146,
+            "rho": 0.3052,
+            "p": 0.0005
+          }
+        },
+        "par_on_page": {
+          "complexity_eval": {
+            "n": 146,
+            "rho": 0.1198,
+            "p": 0.170915
+          },
+          "ridge_ext_eval": {
+            "n_fit": 167,
+            "n_eval": 146,
+            "rho": 0.1609,
+            "p": 0.050475
+          }
+        },
+        "folio_num": {
+          "complexity_eval": {
+            "n": 146,
+            "rho": 0.0846,
+            "p": 0.322339
+          },
+          "ridge_ext_eval": {
+            "n_fit": 167,
+            "n_eval": 146,
+            "rho": 0.3159,
+            "p": 0.0005
+          }
+        }
+      },
+      "holm_ridge_ext": {
+        "order": 0.003,
+        "folio_num": 0.003,
+        "par_on_page": 0.2019,
+        "n_lines": 0.206898,
+        "n_words": 0.72064,
+        "first_line_words": 0.973013
+      }
+    },
+    "t": {
+      "n_fit": 84,
+      "n_eval": 79,
+      "results": {
+        "n_words": {
+          "complexity_eval": {
+            "n": 79,
+            "rho": 0.0583,
+            "p": 0.627186
+          },
+          "ridge_ext_eval": {
+            "n_fit": 84,
+            "n_eval": 79,
+            "rho": -0.0583,
+            "p": 0.634183
+          }
+        },
+        "n_lines": {
+          "complexity_eval": {
+            "n": 79,
+            "rho": 0.0975,
+            "p": 0.484258
+          },
+          "ridge_ext_eval": {
+            "n_fit": 84,
+            "n_eval": 79,
+            "rho": -0.0975,
+            "p": 0.501749
+          }
+        },
+        "first_line_words": {
+          "complexity_eval": {
+            "n": 79,
+            "rho": -0.1233,
+            "p": 0.350325
+          },
+          "ridge_ext_eval": {
+            "n_fit": 84,
+            "n_eval": 79,
+            "rho": -0.1233,
+            "p": 0.35982
+          }
+        },
+        "order": {
+          "complexity_eval": {
+            "n": 79,
+            "rho": 0.0106,
+            "p": 0.947026
+          },
+          "ridge_ext_eval": {
+            "n_fit": 84,
+            "n_eval": 79,
+            "rho": -0.0106,
+            "p": 0.944528
+          }
+        },
+        "par_on_page": {
+          "complexity_eval": {
+            "n": 79,
+            "rho": 0.0881,
+            "p": 0.485757
+          },
+          "ridge_ext_eval": {
+            "n_fit": 84,
+            "n_eval": 79,
+            "rho": -0.0759,
+            "p": 0.495252
+          }
+        },
+        "folio_num": {
+          "complexity_eval": {
+            "n": 79,
+            "rho": 0.0195,
+            "p": 0.864068
+          },
+          "ridge_ext_eval": {
+            "n_fit": 84,
+            "n_eval": 79,
+            "rho": -0.0195,
+            "p": 0.876062
+          }
+        }
+      },
+      "holm_ridge_ext": {
+        "first_line_words": 1.0,
+        "par_on_page": 1.0,
+        "n_lines": 1.0,
+        "n_words": 1.0,
+        "folio_num": 1.0,
+        "order": 1.0
+      }
+    },
+    "k": {
+      "n_fit": 47,
+      "n_eval": 38,
+      "results": {
+        "n_words": {
+          "complexity_eval": {
+            "n": 38,
+            "rho": 0.09,
+            "p": 0.742129
+          },
+          "ridge_ext_eval": {
+            "n_fit": 47,
+            "n_eval": 38,
+            "rho": -0.09,
+            "p": 0.736132
+          }
+        },
+        "n_lines": {
+          "complexity_eval": {
+            "n": 38,
+            "rho": -0.0459,
+            "p": 1.0
+          },
+          "ridge_ext_eval": {
+            "n_fit": 47,
+            "n_eval": 38,
+            "rho": 0.0459,
+            "p": 1.0
+          }
+        },
+        "first_line_words": {
+          "complexity_eval": {
+            "n": 38,
+            "rho": 0.2345,
+            "p": 0.236382
+          },
+          "ridge_ext_eval": {
+            "n_fit": 47,
+            "n_eval": 38,
+            "rho": -0.2345,
+            "p": 0.215392
+          }
+        },
+        "order": {
+          "complexity_eval": {
+            "n": 38,
+            "rho": 0.2024,
+            "p": 0.30035
+          },
+          "ridge_ext_eval": {
+            "n_fit": 47,
+            "n_eval": 38,
+            "rho": 0.2024,
+            "p": 0.298351
+          }
+        },
+        "par_on_page": {
+          "complexity_eval": {
+            "n": 38,
+            "rho": -0.064,
+            "p": 1.0
+          },
+          "ridge_ext_eval": {
+            "n_fit": 47,
+            "n_eval": 38,
+            "rho": 0.064,
+            "p": 1.0
+          }
+        },
+        "folio_num": {
+          "complexity_eval": {
+            "n": 38,
+            "rho": 0.1952,
+            "p": 0.375812
+          },
+          "ridge_ext_eval": {
+            "n_fit": 47,
+            "n_eval": 38,
+            "rho": 0.1952,
+            "p": 0.371314
+          }
+        }
+      },
+      "holm_ridge_ext": {
+        "first_line_words": 1.0,
+        "order": 1.0,
+        "folio_num": 1.0,
+        "n_words": 1.0,
+        "n_lines": 1.0,
+        "par_on_page": 1.0
+      }
+    },
+    "f": {
+      "n_fit": 21,
+      "n_eval": 23,
+      "results": {
+        "n_words": {
+          "complexity_eval": {
+            "n": 23,
+            "rho": 0.175,
+            "p": 0.421289
+          },
+          "ridge_ext_eval": {
+            "n_fit": 21,
+            "n_eval": 23,
+            "rho": 0.0563,
+            "p": 0.809595
+          }
+        },
+        "n_lines": {
+          "complexity_eval": {
+            "n": 23,
+            "rho": -0.0052,
+            "p": 0.984508
+          },
+          "ridge_ext_eval": {
+            "n_fit": 21,
+            "n_eval": 23,
+            "rho": 0.0219,
+            "p": 0.91954
+          }
+        },
+        "first_line_words": {
+          "complexity_eval": {
+            "n": 23,
+            "rho": 0.4291,
+            "p": 0.042479
+          },
+          "ridge_ext_eval": {
+            "n_fit": 21,
+            "n_eval": 23,
+            "rho": 0.4283,
+            "p": 0.045977
+          }
+        },
+        "order": {
+          "complexity_eval": {
+            "n": 23,
+            "rho": 0.0914,
+            "p": 0.676162
+          },
+          "ridge_ext_eval": {
+            "n_fit": 21,
+            "n_eval": 23,
+            "rho": 0.132,
+            "p": 0.557721
+          }
+        },
+        "par_on_page": {
+          "complexity_eval": {
+            "n": 23,
+            "rho": 0.1381,
+            "p": 0.54023
+          },
+          "ridge_ext_eval": {
+            "n_fit": 21,
+            "n_eval": 23,
+            "rho": 0.1306,
+            "p": 0.542229
+          }
+        },
+        "folio_num": {
+          "complexity_eval": {
+            "n": 23,
+            "rho": 0.0858,
+            "p": 0.690655
+          },
+          "ridge_ext_eval": {
+            "n_fit": 21,
+            "n_eval": 23,
+            "rho": -0.0579,
+            "p": 0.797101
+          }
+        }
+      },
+      "holm_ridge_ext": {
+        "first_line_words": 0.275862,
+        "par_on_page": 1.0,
+        "order": 1.0,
+        "folio_num": 1.0,
+        "n_words": 1.0,
+        "n_lines": 1.0
+      }
+    }
+  },
+  "within_section": {
+    "herbal": {
+      "n_fit": 123,
+      "n_eval": 124,
+      "results": {
+        "n_words": {
+          "complexity_eval": {
+            "n": 124,
+            "rho": 0.0872,
+            "p": 0.316842
+          },
+          "ridge_ext_eval": {
+            "n_fit": 123,
+            "n_eval": 124,
+            "rho": 0.1502,
+            "p": 0.096952
+          },
+          "ridge_noF_eval": {
+            "n_fit": 123,
+            "n_eval": 124,
+            "rho": 0.1485,
+            "p": 0.088456
+          }
+        },
+        "n_lines": {
+          "complexity_eval": {
+            "n": 124,
+            "rho": 0.0522,
+            "p": 0.570215
+          },
+          "ridge_ext_eval": {
+            "n_fit": 123,
+            "n_eval": 124,
+            "rho": 0.1733,
+            "p": 0.054473
+          },
+          "ridge_noF_eval": {
+            "n_fit": 123,
+            "n_eval": 124,
+            "rho": 0.1779,
+            "p": 0.047976
+          }
+        },
+        "first_line_words": {
+          "complexity_eval": {
+            "n": 124,
+            "rho": 0.0479,
+            "p": 0.605697
+          },
+          "ridge_ext_eval": {
+            "n_fit": 123,
+            "n_eval": 124,
+            "rho": -0.0343,
+            "p": 0.714643
+          },
+          "ridge_noF_eval": {
+            "n_fit": 123,
+            "n_eval": 124,
+            "rho": -0.0258,
+            "p": 0.772614
+          }
+        },
+        "order": {
+          "complexity_eval": {
+            "n": 124,
+            "rho": -0.0891,
+            "p": 0.318841
+          },
+          "ridge_ext_eval": {
+            "n_fit": 123,
+            "n_eval": 124,
+            "rho": -0.0483,
+            "p": 0.584708
+          },
+          "ridge_noF_eval": {
+            "n_fit": 123,
+            "n_eval": 124,
+            "rho": -0.1838,
+            "p": 0.045477
+          }
+        },
+        "par_on_page": {
+          "complexity_eval": {
+            "n": 124,
+            "rho": -0.1461,
+            "p": 0.101449
+          },
+          "ridge_ext_eval": {
+            "n_fit": 123,
+            "n_eval": 124,
+            "rho": 0.2769,
+            "p": 0.004498
+          },
+          "ridge_noF_eval": {
+            "n_fit": 123,
+            "n_eval": 124,
+            "rho": 0.2658,
+            "p": 0.002999
+          }
+        },
+        "folio_num": {
+          "complexity_eval": {
+            "n": 124,
+            "rho": -0.0877,
+            "p": 0.323838
+          },
+          "ridge_ext_eval": {
+            "n_fit": 123,
+            "n_eval": 124,
+            "rho": -0.0599,
+            "p": 0.498251
+          },
+          "ridge_noF_eval": {
+            "n_fit": 123,
+            "n_eval": 124,
+            "rho": -0.1889,
+            "p": 0.036482
+          }
+        },
+        "plant_leaves": {
+          "complexity_eval": {
+            "n": 118,
+            "rho": -0.0484,
+            "p": 0.586207
+          },
+          "ridge_ext_eval": {
+            "n_fit": 111,
+            "n_eval": 118,
+            "rho": 0.0053,
+            "p": 0.950525
+          },
+          "ridge_noF_eval": {
+            "n_fit": 111,
+            "n_eval": 118,
+            "rho": -0.0122,
+            "p": 0.897551
+          }
+        },
+        "plant_flowers": {
+          "complexity_eval": {
+            "n": 118,
+            "rho": -0.0039,
+            "p": 0.973013
+          },
+          "ridge_ext_eval": {
+            "n_fit": 111,
+            "n_eval": 118,
+            "rho": 0.0914,
+            "p": 0.323338
+          },
+          "ridge_noF_eval": {
+            "n_fit": 111,
+            "n_eval": 118,
+            "rho": 0.0677,
+            "p": 0.471264
+          }
+        },
+        "plant_roots": {
+          "complexity_eval": {
+            "n": 118,
+            "rho": 0.0299,
+            "p": 0.749125
+          },
+          "ridge_ext_eval": {
+            "n_fit": 111,
+            "n_eval": 118,
+            "rho": 0.1097,
+            "p": 0.247876
+          },
+          "ridge_noF_eval": {
+            "n_fit": 111,
+            "n_eval": 118,
+            "rho": 0.2182,
+            "p": 0.017991
+          }
+        },
+        "plant_stems": {
+          "complexity_eval": {
+            "n": 118,
+            "rho": 0.001,
+            "p": 0.993003
+          },
+          "ridge_ext_eval": {
+            "n_fit": 111,
+            "n_eval": 118,
+            "rho": 0.0592,
+            "p": 0.516242
+          },
+          "ridge_noF_eval": {
+            "n_fit": 111,
+            "n_eval": 118,
+            "rho": 0.0751,
+            "p": 0.425787
+          }
+        }
+      },
+      "holm_ridge_ext": {
+        "par_on_page": 0.04498,
+        "n_lines": 0.490257,
+        "n_words": 0.775616,
+        "plant_roots": 1.0,
+        "plant_flowers": 1.0,
+        "folio_num": 1.0,
+        "plant_stems": 1.0,
+        "order": 1.0,
+        "first_line_words": 1.0,
+        "plant_leaves": 1.0
+      }
+    },
+    "biological": {
+      "n_fit": 43,
+      "n_eval": 43,
+      "results": {
+        "n_words": {
+          "complexity_eval": {
+            "n": 43,
+            "rho": 0.5678,
+            "p": 0.0005
+          },
+          "ridge_ext_eval": {
+            "n_fit": 43,
+            "n_eval": 43,
+            "rho": -0.5778,
+            "p": 0.0005
+          },
+          "ridge_noF_eval": {
+            "n_fit": 43,
+            "n_eval": 43,
+            "rho": -0.599,
+            "p": 0.0005
+          }
+        },
+        "n_lines": {
+          "complexity_eval": {
+            "n": 43,
+            "rho": 0.4551,
+            "p": 0.001499
+          },
+          "ridge_ext_eval": {
+            "n_fit": 43,
+            "n_eval": 43,
+            "rho": -0.4668,
+            "p": 0.002499
+          },
+          "ridge_noF_eval": {
+            "n_fit": 43,
+            "n_eval": 43,
+            "rho": -0.466,
+            "p": 0.001999
+          }
+        },
+        "first_line_words": {
+          "complexity_eval": {
+            "n": 43,
+            "rho": 0.3045,
+            "p": 0.044978
+          },
+          "ridge_ext_eval": {
+            "n_fit": 43,
+            "n_eval": 43,
+            "rho": -0.2245,
+            "p": 0.16092
+          },
+          "ridge_noF_eval": {
+            "n_fit": 43,
+            "n_eval": 43,
+            "rho": -0.1556,
+            "p": 0.315842
+          }
+        },
+        "order": {
+          "complexity_eval": {
+            "n": 43,
+            "rho": -0.088,
+            "p": 0.561719
+          },
+          "ridge_ext_eval": {
+            "n_fit": 43,
+            "n_eval": 43,
+            "rho": -0.0692,
+            "p": 0.663168
+          },
+          "ridge_noF_eval": {
+            "n_fit": 43,
+            "n_eval": 43,
+            "rho": -0.0454,
+            "p": 0.778611
+          }
+        },
+        "par_on_page": {
+          "complexity_eval": {
+            "n": 43,
+            "rho": -0.3604,
+            "p": 0.016492
+          },
+          "ridge_ext_eval": {
+            "n_fit": 43,
+            "n_eval": 43,
+            "rho": -0.3074,
+            "p": 0.050975
+          },
+          "ridge_noF_eval": {
+            "n_fit": 43,
+            "n_eval": 43,
+            "rho": -0.3205,
+            "p": 0.032984
+          }
+        },
+        "folio_num": {
+          "complexity_eval": {
+            "n": 43,
+            "rho": -0.0567,
+            "p": 0.701149
+          },
+          "ridge_ext_eval": {
+            "n_fit": 43,
+            "n_eval": 43,
+            "rho": -0.0533,
+            "p": 0.725637
+          },
+          "ridge_noF_eval": {
+            "n_fit": 43,
+            "n_eval": 43,
+            "rho": -0.0301,
+            "p": 0.853073
+          }
+        }
+      },
+      "holm_ridge_ext": {
+        "n_words": 0.003,
+        "n_lines": 0.012495,
+        "par_on_page": 0.2039,
+        "first_line_words": 0.48276,
+        "order": 1.0,
+        "folio_num": 1.0
+      }
+    },
+    "stars": {
+      "n_fit": 147,
+      "n_eval": 144,
+      "results": {
+        "n_words": {
+          "complexity_eval": {
+            "n": 144,
+            "rho": -0.0785,
+            "p": 0.348826
+          },
+          "ridge_ext_eval": {
+            "n_fit": 147,
+            "n_eval": 144,
+            "rho": 0.0127,
+            "p": 0.881059
+          },
+          "ridge_noF_eval": {
+            "n_fit": 147,
+            "n_eval": 144,
+            "rho": 0.0149,
+            "p": 0.869565
+          }
+        },
+        "n_lines": {
+          "complexity_eval": {
+            "n": 144,
+            "rho": -0.0402,
+            "p": 0.634183
+          },
+          "ridge_ext_eval": {
+            "n_fit": 147,
+            "n_eval": 144,
+            "rho": -0.0836,
+            "p": 0.325837
+          },
+          "ridge_noF_eval": {
+            "n_fit": 147,
+            "n_eval": 144,
+            "rho": -0.0615,
+            "p": 0.462269
+          }
+        },
+        "first_line_words": {
+          "complexity_eval": {
+            "n": 144,
+            "rho": -0.0946,
+            "p": 0.271864
+          },
+          "ridge_ext_eval": {
+            "n_fit": 147,
+            "n_eval": 144,
+            "rho": -0.1021,
+            "p": 0.237381
+          },
+          "ridge_noF_eval": {
+            "n_fit": 147,
+            "n_eval": 144,
+            "rho": -0.0868,
+            "p": 0.310345
+          }
+        },
+        "order": {
+          "complexity_eval": {
+            "n": 144,
+            "rho": 0.1629,
+            "p": 0.051474
+          },
+          "ridge_ext_eval": {
+            "n_fit": 147,
+            "n_eval": 144,
+            "rho": 0.064,
+            "p": 0.445277
+          },
+          "ridge_noF_eval": {
+            "n_fit": 147,
+            "n_eval": 144,
+            "rho": 0.0009,
+            "p": 0.989505
+          }
+        },
+        "par_on_page": {
+          "complexity_eval": {
+            "n": 144,
+            "rho": -0.0355,
+            "p": 0.669165
+          },
+          "ridge_ext_eval": {
+            "n_fit": 147,
+            "n_eval": 144,
+            "rho": -0.0186,
+            "p": 0.823588
+          },
+          "ridge_noF_eval": {
+            "n_fit": 147,
+            "n_eval": 144,
+            "rho": 0.0625,
+            "p": 0.43928
+          }
+        },
+        "folio_num": {
+          "complexity_eval": {
+            "n": 144,
+            "rho": 0.155,
+            "p": 0.061969
+          },
+          "ridge_ext_eval": {
+            "n_fit": 147,
+            "n_eval": 144,
+            "rho": 0.0305,
+            "p": 0.716642
+          },
+          "ridge_noF_eval": {
+            "n_fit": 147,
+            "n_eval": 144,
+            "rho": -0.0541,
+            "p": 0.529235
+          }
+        }
+      },
+      "holm_ridge_ext": {
+        "first_line_words": 1.0,
+        "n_lines": 1.0,
+        "order": 1.0,
+        "folio_num": 1.0,
+        "par_on_page": 1.0,
+        "n_words": 1.0
+      }
+    }
+  }
+}

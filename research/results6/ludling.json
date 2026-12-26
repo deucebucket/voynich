@@ -1,0 +1,595 @@
+{
+ "cipher_seed": 20261117,
+ "cipher": {
+  "a": "c",
+  "b": "q",
+  "c": "b",
+  "d": "d",
+  "e": "i",
+  "f": "m",
+  "g": "s",
+  "h": "o",
+  "i": "r",
+  "k": "z",
+  "l": "p",
+  "m": "n",
+  "n": "y",
+  "o": "x",
+  "p": "f",
+  "q": "t",
+  "r": "k",
+  "s": "l",
+  "t": "u",
+  "u": "g",
+  "x": "h",
+  "y": "a",
+  "z": "e"
+ },
+ "corpora": {
+  "latin": {
+   "block_kind": "fixed10",
+   "n_blocks": 127,
+   "transforms": {
+    "identity": {
+     "tokens": 38769,
+     "glyphs": 235236,
+     "H1": 3.9484,
+     "H2": 3.4854,
+     "neighbor_div_median": 0.9,
+     "one_edit_rate_pct": 0.197,
+     "mean_word_len": 6.068,
+     "median_word_len": 6,
+     "pct_len_le5": 46.1,
+     "word_length_dist": {
+      "1": 278,
+      "2": 4380,
+      "3": 4120,
+      "4": 4201,
+      "5": 4899,
+      "6": 4391,
+      "7": 4365,
+      "8": 3774,
+      "9": 3312,
+      "10": 2315,
+      "11": 1406,
+      "12": 693,
+      "13": 344,
+      "14": 168,
+      "15": 93,
+      "16": 24,
+      "17": 5,
+      "18": 1
+     },
+     "final_glyph_top1_share": 0.1824,
+     "final_glyph_top1": "l",
+     "final_glyph_top5_share": 0.7088,
+     "final_glyph_top5": [
+      [
+       "l",
+       7073
+      ],
+      [
+       "n",
+       6341
+      ],
+      [
+       "u",
+       5459
+      ],
+      [
+       "i",
+       5424
+      ],
+      [
+       "r",
+       3181
+      ]
+     ],
+     "final_bigram_top1_share": 0.0895,
+     "n_pairs": 38642
+    },
+    "pig_latin": {
+     "tokens": 38769,
+     "glyphs": 312774,
+     "H1": 3.8471,
+     "H2": 2.9823,
+     "neighbor_div_median": 0.9,
+     "one_edit_rate_pct": 0.292,
+     "mean_word_len": 8.068,
+     "median_word_len": 8,
+     "pct_len_le5": 22.6,
+     "word_length_dist": {
+      "3": 278,
+      "4": 4380,
+      "5": 4120,
+      "6": 4201,
+      "7": 4899,
+      "8": 4391,
+      "9": 4365,
+      "10": 3774,
+      "11": 3312,
+      "12": 2315,
+      "13": 1406,
+      "14": 693,
+      "15": 344,
+      "16": 168,
+      "17": 93,
+      "18": 24,
+      "19": 5,
+      "20": 1
+     },
+     "final_glyph_top1_share": 1.0,
+     "final_glyph_top1": "a",
+     "final_glyph_top5_share": 1.0,
+     "final_glyph_top5": [
+      [
+       "a",
+       38769
+      ]
+     ],
+     "final_bigram_top1_share": 1.0,
+     "n_pairs": 38642
+    },
+    "suffix_only": {
+     "tokens": 38769,
+     "glyphs": 312774,
+     "H1": 3.8471,
+     "H2": 3.0115,
+     "neighbor_div_median": 0.9,
+     "one_edit_rate_pct": 0.197,
+     "mean_word_len": 8.068,
+     "median_word_len": 8,
+     "pct_len_le5": 22.6,
+     "word_length_dist": {
+      "3": 278,
+      "4": 4380,
+      "5": 4120,
+      "6": 4201,
+      "7": 4899,
+      "8": 4391,
+      "9": 4365,
+      "10": 3774,
+      "11": 3312,
+      "12": 2315,
+      "13": 1406,
+      "14": 693,
+      "15": 344,
+      "16": 168,
+      "17": 93,
+      "18": 24,
+      "19": 5,
+      "20": 1
+     },
+     "final_glyph_top1_share": 1.0,
+     "final_glyph_top1": "a",
+     "final_glyph_top5_share": 1.0,
+     "final_glyph_top5": [
+      [
+       "a",
+       38769
+      ]
+     ],
+     "final_bigram_top1_share": 1.0,
+     "n_pairs": 38642
+    },
+    "onset_only": {
+     "tokens": 38769,
+     "glyphs": 235236,
+     "H1": 3.9484,
+     "H2": 3.5055,
+     "neighbor_div_median": 0.9,
+     "one_edit_rate_pct": 0.292,
+     "mean_word_len": 6.068,
+     "median_word_len": 6,
+     "pct_len_le5": 46.1,
+     "word_length_dist": {
+      "1": 278,
+      "2": 4380,
+      "3": 4120,
+      "4": 4201,
+      "5": 4899,
+      "6": 4391,
+      "7": 4365,
+      "8": 3774,
+      "9": 3312,
+      "10": 2315,
+      "11": 1406,
+      "12": 693,
+      "13": 344,
+      "14": 168,
+      "15": 93,
+      "16": 24,
+      "17": 5,
+      "18": 1
+     },
+     "final_glyph_top1_share": 0.1338,
+     "final_glyph_top1": "l",
+     "final_glyph_top5_share": 0.5229,
+     "final_glyph_top5": [
+      [
+       "l",
+       5189
+      ],
+      [
+       "u",
+       4250
+      ],
+      [
+       "n",
+       3935
+      ],
+      [
+       "k",
+       3860
+      ],
+      [
+       "b",
+       3039
+      ]
+     ],
+     "final_bigram_top1_share": 0.0438,
+     "n_pairs": 38642
+    },
+    "rev_glyphs": {
+     "tokens": 38769,
+     "glyphs": 235236,
+     "H1": 3.9484,
+     "H2": 3.5035,
+     "neighbor_div_median": 0.9,
+     "one_edit_rate_pct": 0.197,
+     "mean_word_len": 6.068,
+     "median_word_len": 6,
+     "pct_len_le5": 46.1,
+     "word_length_dist": {
+      "1": 278,
+      "2": 4380,
+      "3": 4120,
+      "4": 4201,
+      "5": 4899,
+      "6": 4391,
+      "7": 4365,
+      "8": 3774,
+      "9": 3312,
+      "10": 2315,
+      "11": 1406,
+      "12": 693,
+      "13": 344,
+      "14": 168,
+      "15": 93,
+      "16": 24,
+      "17": 5,
+      "18": 1
+     },
+     "final_glyph_top1_share": 0.1085,
+     "final_glyph_top1": "i",
+     "final_glyph_top5_share": 0.466,
+     "final_glyph_top5": [
+      [
+       "i",
+       4206
+      ],
+      [
+       "c",
+       3842
+      ],
+      [
+       "r",
+       3562
+      ],
+      [
+       "l",
+       3287
+      ],
+      [
+       "f",
+       3169
+      ]
+     ],
+     "final_bigram_top1_share": 0.0564,
+     "n_pairs": 38642
+    }
+   }
+  },
+  "italian": {
+   "block_kind": "para",
+   "n_blocks": 1855,
+   "transforms": {
+    "identity": {
+     "tokens": 38769,
+     "glyphs": 149702,
+     "H1": 3.9442,
+     "H2": 3.3919,
+     "neighbor_div_median": 0.8071,
+     "one_edit_rate_pct": 2.408,
+     "mean_word_len": 3.861,
+     "median_word_len": 3,
+     "pct_len_le5": 77.3,
+     "word_length_dist": {
+      "1": 5309,
+      "2": 8159,
+      "3": 6606,
+      "4": 3790,
+      "5": 6090,
+      "6": 3674,
+      "7": 2510,
+      "8": 1446,
+      "9": 662,
+      "10": 328,
+      "11": 131,
+      "12": 50,
+      "13": 11,
+      "14": 2,
+      "15": 1
+     },
+     "final_glyph_top1_share": 0.2121,
+     "final_glyph_top1": "i",
+     "final_glyph_top5_share": 0.8018,
+     "final_glyph_top5": [
+      [
+       "i",
+       8221
+      ],
+      [
+       "c",
+       7228
+      ],
+      [
+       "r",
+       6572
+      ],
+      [
+       "x",
+       6363
+      ],
+      [
+       "p",
+       2701
+      ]
+     ],
+     "final_bigram_top1_share": 0.0418,
+     "n_pairs": 36914
+    },
+    "pig_latin": {
+     "tokens": 38769,
+     "glyphs": 227240,
+     "H1": 3.654,
+     "H2": 2.6802,
+     "neighbor_div_median": 0.8043,
+     "one_edit_rate_pct": 2.544,
+     "mean_word_len": 5.861,
+     "median_word_len": 5,
+     "pct_len_le5": 51.8,
+     "word_length_dist": {
+      "3": 5309,
+      "4": 8159,
+      "5": 6606,
+      "6": 3790,
+      "7": 6090,
+      "8": 3674,
+      "9": 2510,
+      "10": 1446,
+      "11": 662,
+      "12": 328,
+      "13": 131,
+      "14": 50,
+      "15": 11,
+      "16": 2,
+      "17": 1
+     },
+     "final_glyph_top1_share": 1.0,
+     "final_glyph_top1": "a",
+     "final_glyph_top5_share": 1.0,
+     "final_glyph_top5": [
+      [
+       "a",
+       38769
+      ]
+     ],
+     "final_bigram_top1_share": 1.0,
+     "n_pairs": 36914
+    },
+    "suffix_only": {
+     "tokens": 38769,
+     "glyphs": 227240,
+     "H1": 3.654,
+     "H2": 2.6838,
+     "neighbor_div_median": 0.8071,
+     "one_edit_rate_pct": 2.408,
+     "mean_word_len": 5.861,
+     "median_word_len": 5,
+     "pct_len_le5": 51.8,
+     "word_length_dist": {
+      "3": 5309,
+      "4": 8159,
+      "5": 6606,
+      "6": 3790,
+      "7": 6090,
+      "8": 3674,
+      "9": 2510,
+      "10": 1446,
+      "11": 662,
+      "12": 328,
+      "13": 131,
+      "14": 50,
+      "15": 11,
+      "16": 2,
+      "17": 1
+     },
+     "final_glyph_top1_share": 1.0,
+     "final_glyph_top1": "a",
+     "final_glyph_top5_share": 1.0,
+     "final_glyph_top5": [
+      [
+       "a",
+       38769
+      ]
+     ],
+     "final_bigram_top1_share": 1.0,
+     "n_pairs": 36914
+    },
+    "onset_only": {
+     "tokens": 38769,
+     "glyphs": 149702,
+     "H1": 3.9442,
+     "H2": 3.4782,
+     "neighbor_div_median": 0.8043,
+     "one_edit_rate_pct": 2.544,
+     "mean_word_len": 3.861,
+     "median_word_len": 3,
+     "pct_len_le5": 77.3,
+     "word_length_dist": {
+      "1": 5309,
+      "2": 8159,
+      "3": 6606,
+      "4": 3790,
+      "5": 6090,
+      "6": 3674,
+      "7": 2510,
+      "8": 1446,
+      "9": 662,
+      "10": 328,
+      "11": 131,
+      "12": 50,
+      "13": 11,
+      "14": 2,
+      "15": 1
+     },
+     "final_glyph_top1_share": 0.1134,
+     "final_glyph_top1": "p",
+     "final_glyph_top5_share": 0.4127,
+     "final_glyph_top5": [
+      [
+       "p",
+       4397
+      ],
+      [
+       "d",
+       3277
+      ],
+      [
+       "l",
+       2924
+      ],
+      [
+       "f",
+       2794
+      ],
+      [
+       "b",
+       2609
+      ]
+     ],
+     "final_bigram_top1_share": 0.0627,
+     "n_pairs": 36914
+    },
+    "rev_glyphs": {
+     "tokens": 38769,
+     "glyphs": 149702,
+     "H1": 3.9442,
+     "H2": 3.4247,
+     "neighbor_div_median": 0.8071,
+     "one_edit_rate_pct": 2.408,
+     "mean_word_len": 3.861,
+     "median_word_len": 3,
+     "pct_len_le5": 77.3,
+     "word_length_dist": {
+      "1": 5309,
+      "2": 8159,
+      "3": 6606,
+      "4": 3790,
+      "5": 6090,
+      "6": 3674,
+      "7": 2510,
+      "8": 1446,
+      "9": 662,
+      "10": 328,
+      "11": 131,
+      "12": 50,
+      "13": 11,
+      "14": 2,
+      "15": 1
+     },
+     "final_glyph_top1_share": 0.1188,
+     "final_glyph_top1": "b",
+     "final_glyph_top5_share": 0.4699,
+     "final_glyph_top5": [
+      [
+       "b",
+       4607
+      ],
+      [
+       "p",
+       3851
+      ],
+      [
+       "l",
+       3586
+      ],
+      [
+       "d",
+       3109
+      ],
+      [
+       "c",
+       3066
+      ]
+     ],
+     "final_bigram_top1_share": 0.0614,
+     "n_pairs": 36914
+    }
+   }
+  }
+ },
+ "voynich_actual": {
+  "tokens": 38765,
+  "glyphs": 166388,
+  "H1": 3.9747,
+  "H2": 2.6224,
+  "neighbor_div_median": 0.9722,
+  "one_edit_rate_pct": 4.57,
+  "mean_word_len": 4.292,
+  "median_word_len": 4,
+  "pct_len_le5": 78.9,
+  "word_length_dist": {
+   "1": 1490,
+   "2": 3471,
+   "3": 6856,
+   "4": 9798,
+   "5": 8979,
+   "6": 5319,
+   "7": 1860,
+   "8": 685,
+   "9": 215,
+   "10": 65,
+   "11": 22,
+   "12": 5
+  },
+  "final_glyph_top1_share": 0.4034,
+  "final_glyph_top1": "y",
+  "final_glyph_top5_share": 0.9024,
+  "final_glyph_top5": [
+   [
+    "y",
+    15638
+   ],
+   [
+    "n",
+    6074
+   ],
+   [
+    "l",
+    5980
+   ],
+   [
+    "r",
+    5848
+   ],
+   [
+    "s",
+    1440
+   ]
+  ],
+  "final_bigram_top1_share": 0.1825,
+  "n_pairs": 38538
+ }
+}

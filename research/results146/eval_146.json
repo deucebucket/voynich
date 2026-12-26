@@ -1,0 +1,2109 @@
+{
+  "voynich_crops_22": {
+    "n_queries": 22,
+    "world_mean": 0.3738,
+    "world_sd": 0.0179,
+    "n_world": 28,
+    "all_ranked": [
+      {
+        "target": "f116v_all_clean",
+        "n_target": 107,
+        "m20": 0.3051,
+        "m20_sd": 0.0109,
+        "rank": 1,
+        "z_world": -3.84,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "f116v_letters_only",
+        "n_target": 98,
+        "m20": 0.3095,
+        "m20_sd": 0.0096,
+        "rank": 2,
+        "z_world": -3.59,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "gothic_fraktur_fonts",
+        "n_target": 157,
+        "m20": 0.3238,
+        "m20_sd": 0.0077,
+        "rank": 3,
+        "z_world": -2.79,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "abbrev_all",
+        "n_target": 116,
+        "m20": 0.3297,
+        "m20_sd": 0.0092,
+        "rank": 4,
+        "z_world": -2.46,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "merchants_pre1450",
+        "n_target": 160,
+        "m20": 0.3328,
+        "m20_sd": 0.0067,
+        "rank": 5,
+        "z_world": -2.29,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "cappelli_abbrev_signs",
+        "n_target": 104,
+        "m20": 0.3345,
+        "m20_sd": 0.0073,
+        "rank": 6,
+        "z_world": -2.2,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "tibetan",
+        "n_target": 36,
+        "m20": 0.3444,
+        "m20_sd": 0.0059,
+        "rank": 7,
+        "z_world": -1.64,
+        "p_emp": 0.069
+      },
+      {
+        "target": "gothic_textura_fonts",
+        "n_target": 158,
+        "m20": 0.345,
+        "m20_sd": 0.01,
+        "rank": 8,
+        "z_world": -1.61,
+        "p_emp": 0.069,
+        "p_holm": 0.345
+      },
+      {
+        "target": "latin_lower",
+        "n_target": 26,
+        "m20": 0.345,
+        "m20_sd": 0.0055,
+        "rank": 9,
+        "z_world": -1.61,
+        "p_emp": 0.069
+      },
+      {
+        "target": "katakana",
+        "n_target": 32,
+        "m20": 0.3465,
+        "m20_sd": 0.0068,
+        "rank": 10,
+        "z_world": -1.52,
+        "p_emp": 0.1034
+      },
+      {
+        "target": "syriac",
+        "n_target": 28,
+        "m20": 0.348,
+        "m20_sd": 0.0075,
+        "rank": 11,
+        "z_world": -1.44,
+        "p_emp": 0.1379
+      },
+      {
+        "target": "latin_upper",
+        "n_target": 26,
+        "m20": 0.3489,
+        "m20_sd": 0.0066,
+        "rank": 12,
+        "z_world": -1.39,
+        "p_emp": 0.1379
+      },
+      {
+        "target": "masons_pre1450",
+        "n_target": 160,
+        "m20": 0.3536,
+        "m20_sd": 0.0148,
+        "rank": 13,
+        "z_world": -1.13,
+        "p_emp": 0.1379,
+        "p_holm": 0.4137
+      },
+      {
+        "target": "greek_lower",
+        "n_target": 24,
+        "m20": 0.3556,
+        "m20_sd": 0.0035,
+        "rank": 14,
+        "z_world": -1.02,
+        "p_emp": 0.1724
+      },
+      {
+        "target": "cyrillic",
+        "n_target": 36,
+        "m20": 0.3573,
+        "m20_sd": 0.01,
+        "rank": 15,
+        "z_world": -0.92,
+        "p_emp": 0.2069
+      },
+      {
+        "target": "greek_upper",
+        "n_target": 24,
+        "m20": 0.3576,
+        "m20_sd": 0.0082,
+        "rank": 16,
+        "z_world": -0.9,
+        "p_emp": 0.2414
+      },
+      {
+        "target": "armenian",
+        "n_target": 36,
+        "m20": 0.3604,
+        "m20_sd": 0.0094,
+        "rank": 17,
+        "z_world": -0.75,
+        "p_emp": 0.2759
+      },
+      {
+        "target": "arabic_abjad",
+        "n_target": 28,
+        "m20": 0.3605,
+        "m20_sd": 0.0101,
+        "rank": 18,
+        "z_world": -0.74,
+        "p_emp": 0.3103
+      },
+      {
+        "target": "gothic",
+        "n_target": 27,
+        "m20": 0.3608,
+        "m20_sd": 0.0071,
+        "rank": 19,
+        "z_world": -0.72,
+        "p_emp": 0.3448
+      },
+      {
+        "target": "arabic",
+        "n_target": 36,
+        "m20": 0.3615,
+        "m20_sd": 0.0115,
+        "rank": 20,
+        "z_world": -0.69,
+        "p_emp": 0.3793
+      },
+      {
+        "target": "neumes_square_greciliae",
+        "n_target": 153,
+        "m20": 0.3622,
+        "m20_sd": 0.0129,
+        "rank": 21,
+        "z_world": -0.65,
+        "p_emp": 0.3793,
+        "p_holm": 0.7586
+      },
+      {
+        "target": "gujarati",
+        "n_target": 34,
+        "m20": 0.3668,
+        "m20_sd": 0.0084,
+        "rank": 22,
+        "z_world": -0.39,
+        "p_emp": 0.4138
+      },
+      {
+        "target": "cherokee",
+        "n_target": 33,
+        "m20": 0.3676,
+        "m20_sd": 0.0094,
+        "rank": 23,
+        "z_world": -0.34,
+        "p_emp": 0.4483
+      },
+      {
+        "target": "tamil",
+        "n_target": 23,
+        "m20": 0.3678,
+        "m20_sd": 0.0058,
+        "rank": 24,
+        "z_world": -0.33,
+        "p_emp": 0.4828
+      },
+      {
+        "target": "hiragana",
+        "n_target": 32,
+        "m20": 0.3685,
+        "m20_sd": 0.0048,
+        "rank": 25,
+        "z_world": -0.29,
+        "p_emp": 0.5172
+      },
+      {
+        "target": "myanmar",
+        "n_target": 34,
+        "m20": 0.3719,
+        "m20_sd": 0.0076,
+        "rank": 26,
+        "z_world": -0.1,
+        "p_emp": 0.5517
+      },
+      {
+        "target": "neumes_adiastematic",
+        "n_target": 160,
+        "m20": 0.3719,
+        "m20_sd": 0.0167,
+        "rank": 27,
+        "z_world": -0.1,
+        "p_emp": 0.5517,
+        "p_holm": 0.7586
+      },
+      {
+        "target": "telugu",
+        "n_target": 36,
+        "m20": 0.3762,
+        "m20_sd": 0.0078,
+        "rank": 28,
+        "z_world": 0.14,
+        "p_emp": 0.5862
+      },
+      {
+        "target": "georgian",
+        "n_target": 33,
+        "m20": 0.3789,
+        "m20_sd": 0.005,
+        "rank": 29,
+        "z_world": 0.29,
+        "p_emp": 0.6207
+      },
+      {
+        "target": "bengali",
+        "n_target": 32,
+        "m20": 0.3802,
+        "m20_sd": 0.0033,
+        "rank": 30,
+        "z_world": 0.36,
+        "p_emp": 0.6552
+      },
+      {
+        "target": "ethiopic",
+        "n_target": 36,
+        "m20": 0.3806,
+        "m20_sd": 0.0071,
+        "rank": 31,
+        "z_world": 0.38,
+        "p_emp": 0.6897
+      },
+      {
+        "target": "devanagari",
+        "n_target": 36,
+        "m20": 0.381,
+        "m20_sd": 0.0073,
+        "rank": 32,
+        "z_world": 0.41,
+        "p_emp": 0.7241
+      },
+      {
+        "target": "canadian",
+        "n_target": 32,
+        "m20": 0.3813,
+        "m20_sd": 0.0074,
+        "rank": 33,
+        "z_world": 0.42,
+        "p_emp": 0.7586
+      },
+      {
+        "target": "kannada",
+        "n_target": 35,
+        "m20": 0.3815,
+        "m20_sd": 0.0044,
+        "rank": 34,
+        "z_world": 0.43,
+        "p_emp": 0.7931
+      },
+      {
+        "target": "khmer",
+        "n_target": 35,
+        "m20": 0.3982,
+        "m20_sd": 0.0106,
+        "rank": 35,
+        "z_world": 1.37,
+        "p_emp": 0.8276
+      },
+      {
+        "target": "sinhala",
+        "n_target": 36,
+        "m20": 0.4011,
+        "m20_sd": 0.0089,
+        "rank": 36,
+        "z_world": 1.53,
+        "p_emp": 0.8621
+      },
+      {
+        "target": "hebrew",
+        "n_target": 27,
+        "m20": 0.4013,
+        "m20_sd": 0.0071,
+        "rank": 37,
+        "z_world": 1.54,
+        "p_emp": 0.8966
+      },
+      {
+        "target": "lao",
+        "n_target": 36,
+        "m20": 0.4028,
+        "m20_sd": 0.0077,
+        "rank": 38,
+        "z_world": 1.62,
+        "p_emp": 0.931
+      },
+      {
+        "target": "thai",
+        "n_target": 36,
+        "m20": 0.4029,
+        "m20_sd": 0.0078,
+        "rank": 39,
+        "z_world": 1.63,
+        "p_emp": 0.9655
+      },
+      {
+        "target": "gurmukhi",
+        "n_target": 33,
+        "m20": 0.4039,
+        "m20_sd": 0.0047,
+        "rank": 40,
+        "z_world": 1.69,
+        "p_emp": 1.0
+      }
+    ],
+    "targets_123": [
+      {
+        "target": "f116v_all_clean",
+        "n_target": 107,
+        "m20": 0.3051,
+        "m20_sd": 0.0109,
+        "rank": 1,
+        "z_world": -3.84,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "f116v_letters_only",
+        "n_target": 98,
+        "m20": 0.3095,
+        "m20_sd": 0.0096,
+        "rank": 2,
+        "z_world": -3.59,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "gothic_fraktur_fonts",
+        "n_target": 157,
+        "m20": 0.3238,
+        "m20_sd": 0.0077,
+        "rank": 3,
+        "z_world": -2.79,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "abbrev_all",
+        "n_target": 116,
+        "m20": 0.3297,
+        "m20_sd": 0.0092,
+        "rank": 4,
+        "z_world": -2.46,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "merchants_pre1450",
+        "n_target": 160,
+        "m20": 0.3328,
+        "m20_sd": 0.0067,
+        "rank": 5,
+        "z_world": -2.29,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "cappelli_abbrev_signs",
+        "n_target": 104,
+        "m20": 0.3345,
+        "m20_sd": 0.0073,
+        "rank": 6,
+        "z_world": -2.2,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "gothic_textura_fonts",
+        "n_target": 158,
+        "m20": 0.345,
+        "m20_sd": 0.01,
+        "rank": 8,
+        "z_world": -1.61,
+        "p_emp": 0.069,
+        "p_holm": 0.345
+      },
+      {
+        "target": "latin_lower",
+        "n_target": 26,
+        "m20": 0.345,
+        "m20_sd": 0.0055,
+        "rank": 9,
+        "z_world": -1.61,
+        "p_emp": 0.069
+      },
+      {
+        "target": "masons_pre1450",
+        "n_target": 160,
+        "m20": 0.3536,
+        "m20_sd": 0.0148,
+        "rank": 13,
+        "z_world": -1.13,
+        "p_emp": 0.1379,
+        "p_holm": 0.4137
+      },
+      {
+        "target": "neumes_square_greciliae",
+        "n_target": 153,
+        "m20": 0.3622,
+        "m20_sd": 0.0129,
+        "rank": 21,
+        "z_world": -0.65,
+        "p_emp": 0.3793,
+        "p_holm": 0.7586
+      },
+      {
+        "target": "neumes_adiastematic",
+        "n_target": 160,
+        "m20": 0.3719,
+        "m20_sd": 0.0167,
+        "rank": 27,
+        "z_world": -0.1,
+        "p_emp": 0.5517,
+        "p_holm": 0.7586
+      }
+    ]
+  },
+  "voynich_fontv3_22": {
+    "n_queries": 22,
+    "world_mean": 0.3634,
+    "world_sd": 0.0243,
+    "n_world": 28,
+    "all_ranked": [
+      {
+        "target": "f116v_all_clean",
+        "n_target": 107,
+        "m20": 0.298,
+        "m20_sd": 0.0107,
+        "rank": 1,
+        "z_world": -2.69,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "f116v_letters_only",
+        "n_target": 98,
+        "m20": 0.2998,
+        "m20_sd": 0.0103,
+        "rank": 2,
+        "z_world": -2.62,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "gothic_fraktur_fonts",
+        "n_target": 157,
+        "m20": 0.3057,
+        "m20_sd": 0.0091,
+        "rank": 3,
+        "z_world": -2.38,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "latin_lower",
+        "n_target": 26,
+        "m20": 0.3096,
+        "m20_sd": 0.0057,
+        "rank": 4,
+        "z_world": -2.22,
+        "p_emp": 0.0345
+      },
+      {
+        "target": "abbrev_all",
+        "n_target": 116,
+        "m20": 0.3204,
+        "m20_sd": 0.0114,
+        "rank": 5,
+        "z_world": -1.77,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "gothic",
+        "n_target": 27,
+        "m20": 0.3238,
+        "m20_sd": 0.0073,
+        "rank": 6,
+        "z_world": -1.63,
+        "p_emp": 0.069
+      },
+      {
+        "target": "katakana",
+        "n_target": 32,
+        "m20": 0.3258,
+        "m20_sd": 0.0068,
+        "rank": 7,
+        "z_world": -1.55,
+        "p_emp": 0.1034
+      },
+      {
+        "target": "cappelli_abbrev_signs",
+        "n_target": 104,
+        "m20": 0.3263,
+        "m20_sd": 0.0098,
+        "rank": 8,
+        "z_world": -1.53,
+        "p_emp": 0.1034,
+        "p_holm": 0.6204
+      },
+      {
+        "target": "gothic_textura_fonts",
+        "n_target": 158,
+        "m20": 0.327,
+        "m20_sd": 0.0105,
+        "rank": 9,
+        "z_world": -1.5,
+        "p_emp": 0.1034,
+        "p_holm": 0.6204
+      },
+      {
+        "target": "latin_upper",
+        "n_target": 26,
+        "m20": 0.3282,
+        "m20_sd": 0.0059,
+        "rank": 10,
+        "z_world": -1.45,
+        "p_emp": 0.1034
+      },
+      {
+        "target": "greek_lower",
+        "n_target": 24,
+        "m20": 0.3303,
+        "m20_sd": 0.0055,
+        "rank": 11,
+        "z_world": -1.36,
+        "p_emp": 0.1379
+      },
+      {
+        "target": "greek_upper",
+        "n_target": 24,
+        "m20": 0.335,
+        "m20_sd": 0.0065,
+        "rank": 12,
+        "z_world": -1.17,
+        "p_emp": 0.1724
+      },
+      {
+        "target": "tibetan",
+        "n_target": 36,
+        "m20": 0.3366,
+        "m20_sd": 0.0062,
+        "rank": 13,
+        "z_world": -1.1,
+        "p_emp": 0.2069
+      },
+      {
+        "target": "merchants_pre1450",
+        "n_target": 160,
+        "m20": 0.3367,
+        "m20_sd": 0.0072,
+        "rank": 14,
+        "z_world": -1.1,
+        "p_emp": 0.2069,
+        "p_holm": 0.8276
+      },
+      {
+        "target": "arabic_abjad",
+        "n_target": 28,
+        "m20": 0.3386,
+        "m20_sd": 0.0133,
+        "rank": 15,
+        "z_world": -1.02,
+        "p_emp": 0.2414
+      },
+      {
+        "target": "arabic",
+        "n_target": 36,
+        "m20": 0.3403,
+        "m20_sd": 0.0151,
+        "rank": 16,
+        "z_world": -0.95,
+        "p_emp": 0.2759
+      },
+      {
+        "target": "syriac",
+        "n_target": 28,
+        "m20": 0.343,
+        "m20_sd": 0.0067,
+        "rank": 17,
+        "z_world": -0.84,
+        "p_emp": 0.3103
+      },
+      {
+        "target": "armenian",
+        "n_target": 36,
+        "m20": 0.3483,
+        "m20_sd": 0.0089,
+        "rank": 18,
+        "z_world": -0.62,
+        "p_emp": 0.3448
+      },
+      {
+        "target": "cyrillic",
+        "n_target": 36,
+        "m20": 0.3492,
+        "m20_sd": 0.0083,
+        "rank": 19,
+        "z_world": -0.59,
+        "p_emp": 0.3793
+      },
+      {
+        "target": "masons_pre1450",
+        "n_target": 160,
+        "m20": 0.3493,
+        "m20_sd": 0.0141,
+        "rank": 20,
+        "z_world": -0.58,
+        "p_emp": 0.3793,
+        "p_holm": 1.0
+      },
+      {
+        "target": "neumes_square_greciliae",
+        "n_target": 153,
+        "m20": 0.3515,
+        "m20_sd": 0.0166,
+        "rank": 21,
+        "z_world": -0.49,
+        "p_emp": 0.3793,
+        "p_holm": 1.0
+      },
+      {
+        "target": "hebrew",
+        "n_target": 27,
+        "m20": 0.3561,
+        "m20_sd": 0.0077,
+        "rank": 22,
+        "z_world": -0.3,
+        "p_emp": 0.4138
+      },
+      {
+        "target": "cherokee",
+        "n_target": 33,
+        "m20": 0.3567,
+        "m20_sd": 0.0103,
+        "rank": 23,
+        "z_world": -0.28,
+        "p_emp": 0.4483
+      },
+      {
+        "target": "georgian",
+        "n_target": 33,
+        "m20": 0.3588,
+        "m20_sd": 0.0056,
+        "rank": 24,
+        "z_world": -0.19,
+        "p_emp": 0.4828
+      },
+      {
+        "target": "hiragana",
+        "n_target": 32,
+        "m20": 0.3591,
+        "m20_sd": 0.0055,
+        "rank": 25,
+        "z_world": -0.18,
+        "p_emp": 0.5172
+      },
+      {
+        "target": "myanmar",
+        "n_target": 34,
+        "m20": 0.3672,
+        "m20_sd": 0.0143,
+        "rank": 26,
+        "z_world": 0.16,
+        "p_emp": 0.5517
+      },
+      {
+        "target": "gujarati",
+        "n_target": 34,
+        "m20": 0.3684,
+        "m20_sd": 0.012,
+        "rank": 27,
+        "z_world": 0.2,
+        "p_emp": 0.5862
+      },
+      {
+        "target": "devanagari",
+        "n_target": 36,
+        "m20": 0.3716,
+        "m20_sd": 0.007,
+        "rank": 28,
+        "z_world": 0.34,
+        "p_emp": 0.6207
+      },
+      {
+        "target": "neumes_adiastematic",
+        "n_target": 160,
+        "m20": 0.3724,
+        "m20_sd": 0.0156,
+        "rank": 29,
+        "z_world": 0.37,
+        "p_emp": 0.6207,
+        "p_holm": 1.0
+      },
+      {
+        "target": "bengali",
+        "n_target": 32,
+        "m20": 0.3728,
+        "m20_sd": 0.0053,
+        "rank": 30,
+        "z_world": 0.39,
+        "p_emp": 0.6552
+      },
+      {
+        "target": "ethiopic",
+        "n_target": 36,
+        "m20": 0.3733,
+        "m20_sd": 0.0053,
+        "rank": 31,
+        "z_world": 0.41,
+        "p_emp": 0.6897
+      },
+      {
+        "target": "telugu",
+        "n_target": 36,
+        "m20": 0.3757,
+        "m20_sd": 0.0094,
+        "rank": 32,
+        "z_world": 0.51,
+        "p_emp": 0.7241
+      },
+      {
+        "target": "tamil",
+        "n_target": 23,
+        "m20": 0.3776,
+        "m20_sd": 0.0066,
+        "rank": 33,
+        "z_world": 0.58,
+        "p_emp": 0.7586
+      },
+      {
+        "target": "canadian",
+        "n_target": 32,
+        "m20": 0.3787,
+        "m20_sd": 0.0083,
+        "rank": 34,
+        "z_world": 0.63,
+        "p_emp": 0.7931
+      },
+      {
+        "target": "kannada",
+        "n_target": 35,
+        "m20": 0.3829,
+        "m20_sd": 0.0077,
+        "rank": 35,
+        "z_world": 0.8,
+        "p_emp": 0.8276
+      },
+      {
+        "target": "lao",
+        "n_target": 36,
+        "m20": 0.3935,
+        "m20_sd": 0.0109,
+        "rank": 36,
+        "z_world": 1.24,
+        "p_emp": 0.8621
+      },
+      {
+        "target": "khmer",
+        "n_target": 35,
+        "m20": 0.3936,
+        "m20_sd": 0.0155,
+        "rank": 37,
+        "z_world": 1.24,
+        "p_emp": 0.8966
+      },
+      {
+        "target": "gurmukhi",
+        "n_target": 33,
+        "m20": 0.3975,
+        "m20_sd": 0.0056,
+        "rank": 38,
+        "z_world": 1.4,
+        "p_emp": 0.931
+      },
+      {
+        "target": "thai",
+        "n_target": 36,
+        "m20": 0.4061,
+        "m20_sd": 0.0081,
+        "rank": 39,
+        "z_world": 1.76,
+        "p_emp": 0.9655
+      },
+      {
+        "target": "sinhala",
+        "n_target": 36,
+        "m20": 0.4154,
+        "m20_sd": 0.008,
+        "rank": 40,
+        "z_world": 2.14,
+        "p_emp": 1.0
+      }
+    ],
+    "targets_123": [
+      {
+        "target": "f116v_all_clean",
+        "n_target": 107,
+        "m20": 0.298,
+        "m20_sd": 0.0107,
+        "rank": 1,
+        "z_world": -2.69,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "f116v_letters_only",
+        "n_target": 98,
+        "m20": 0.2998,
+        "m20_sd": 0.0103,
+        "rank": 2,
+        "z_world": -2.62,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "gothic_fraktur_fonts",
+        "n_target": 157,
+        "m20": 0.3057,
+        "m20_sd": 0.0091,
+        "rank": 3,
+        "z_world": -2.38,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "latin_lower",
+        "n_target": 26,
+        "m20": 0.3096,
+        "m20_sd": 0.0057,
+        "rank": 4,
+        "z_world": -2.22,
+        "p_emp": 0.0345
+      },
+      {
+        "target": "abbrev_all",
+        "n_target": 116,
+        "m20": 0.3204,
+        "m20_sd": 0.0114,
+        "rank": 5,
+        "z_world": -1.77,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "cappelli_abbrev_signs",
+        "n_target": 104,
+        "m20": 0.3263,
+        "m20_sd": 0.0098,
+        "rank": 8,
+        "z_world": -1.53,
+        "p_emp": 0.1034,
+        "p_holm": 0.6204
+      },
+      {
+        "target": "gothic_textura_fonts",
+        "n_target": 158,
+        "m20": 0.327,
+        "m20_sd": 0.0105,
+        "rank": 9,
+        "z_world": -1.5,
+        "p_emp": 0.1034,
+        "p_holm": 0.6204
+      },
+      {
+        "target": "merchants_pre1450",
+        "n_target": 160,
+        "m20": 0.3367,
+        "m20_sd": 0.0072,
+        "rank": 14,
+        "z_world": -1.1,
+        "p_emp": 0.2069,
+        "p_holm": 0.8276
+      },
+      {
+        "target": "masons_pre1450",
+        "n_target": 160,
+        "m20": 0.3493,
+        "m20_sd": 0.0141,
+        "rank": 20,
+        "z_world": -0.58,
+        "p_emp": 0.3793,
+        "p_holm": 1.0
+      },
+      {
+        "target": "neumes_square_greciliae",
+        "n_target": 153,
+        "m20": 0.3515,
+        "m20_sd": 0.0166,
+        "rank": 21,
+        "z_world": -0.49,
+        "p_emp": 0.3793,
+        "p_holm": 1.0
+      },
+      {
+        "target": "neumes_adiastematic",
+        "n_target": 160,
+        "m20": 0.3724,
+        "m20_sd": 0.0156,
+        "rank": 29,
+        "z_world": 0.37,
+        "p_emp": 0.6207,
+        "p_holm": 1.0
+      }
+    ]
+  },
+  "voynich_r30_60": {
+    "n_queries": 60,
+    "world_mean": 0.373,
+    "world_sd": 0.0194,
+    "n_world": 28,
+    "all_ranked": [
+      {
+        "target": "f116v_all_clean",
+        "n_target": 107,
+        "m20": 0.3124,
+        "m20_sd": 0.0063,
+        "rank": 1,
+        "z_world": -3.13,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "f116v_letters_only",
+        "n_target": 98,
+        "m20": 0.3162,
+        "m20_sd": 0.0065,
+        "rank": 2,
+        "z_world": -2.94,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "gothic_fraktur_fonts",
+        "n_target": 157,
+        "m20": 0.3265,
+        "m20_sd": 0.0062,
+        "rank": 3,
+        "z_world": -2.4,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "abbrev_all",
+        "n_target": 116,
+        "m20": 0.334,
+        "m20_sd": 0.0095,
+        "rank": 4,
+        "z_world": -2.02,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "latin_lower",
+        "n_target": 26,
+        "m20": 0.3372,
+        "m20_sd": 0.0035,
+        "rank": 5,
+        "z_world": -1.85,
+        "p_emp": 0.0345
+      },
+      {
+        "target": "cappelli_abbrev_signs",
+        "n_target": 104,
+        "m20": 0.3392,
+        "m20_sd": 0.0079,
+        "rank": 6,
+        "z_world": -1.75,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "merchants_pre1450",
+        "n_target": 160,
+        "m20": 0.3398,
+        "m20_sd": 0.0062,
+        "rank": 7,
+        "z_world": -1.72,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "katakana",
+        "n_target": 32,
+        "m20": 0.3413,
+        "m20_sd": 0.0058,
+        "rank": 8,
+        "z_world": -1.64,
+        "p_emp": 0.069
+      },
+      {
+        "target": "greek_lower",
+        "n_target": 24,
+        "m20": 0.3421,
+        "m20_sd": 0.004,
+        "rank": 9,
+        "z_world": -1.6,
+        "p_emp": 0.1034
+      },
+      {
+        "target": "gothic_textura_fonts",
+        "n_target": 158,
+        "m20": 0.3452,
+        "m20_sd": 0.0079,
+        "rank": 10,
+        "z_world": -1.44,
+        "p_emp": 0.1034,
+        "p_holm": 0.4136
+      },
+      {
+        "target": "gothic",
+        "n_target": 27,
+        "m20": 0.3474,
+        "m20_sd": 0.0057,
+        "rank": 11,
+        "z_world": -1.32,
+        "p_emp": 0.1379
+      },
+      {
+        "target": "greek_upper",
+        "n_target": 24,
+        "m20": 0.3512,
+        "m20_sd": 0.0045,
+        "rank": 12,
+        "z_world": -1.13,
+        "p_emp": 0.1724
+      },
+      {
+        "target": "latin_upper",
+        "n_target": 26,
+        "m20": 0.3515,
+        "m20_sd": 0.0054,
+        "rank": 13,
+        "z_world": -1.11,
+        "p_emp": 0.1724
+      },
+      {
+        "target": "masons_pre1450",
+        "n_target": 160,
+        "m20": 0.3538,
+        "m20_sd": 0.0128,
+        "rank": 14,
+        "z_world": -0.99,
+        "p_emp": 0.1724,
+        "p_holm": 0.5172
+      },
+      {
+        "target": "syriac",
+        "n_target": 28,
+        "m20": 0.354,
+        "m20_sd": 0.0046,
+        "rank": 15,
+        "z_world": -0.98,
+        "p_emp": 0.2414
+      },
+      {
+        "target": "tibetan",
+        "n_target": 36,
+        "m20": 0.354,
+        "m20_sd": 0.0037,
+        "rank": 16,
+        "z_world": -0.98,
+        "p_emp": 0.2414
+      },
+      {
+        "target": "arabic_abjad",
+        "n_target": 28,
+        "m20": 0.3549,
+        "m20_sd": 0.0094,
+        "rank": 17,
+        "z_world": -0.94,
+        "p_emp": 0.2759
+      },
+      {
+        "target": "arabic",
+        "n_target": 36,
+        "m20": 0.3592,
+        "m20_sd": 0.0114,
+        "rank": 18,
+        "z_world": -0.71,
+        "p_emp": 0.3448
+      },
+      {
+        "target": "armenian",
+        "n_target": 36,
+        "m20": 0.3592,
+        "m20_sd": 0.0074,
+        "rank": 19,
+        "z_world": -0.71,
+        "p_emp": 0.3448
+      },
+      {
+        "target": "cyrillic",
+        "n_target": 36,
+        "m20": 0.3639,
+        "m20_sd": 0.0082,
+        "rank": 20,
+        "z_world": -0.47,
+        "p_emp": 0.3793
+      },
+      {
+        "target": "cherokee",
+        "n_target": 33,
+        "m20": 0.364,
+        "m20_sd": 0.0078,
+        "rank": 21,
+        "z_world": -0.47,
+        "p_emp": 0.4138
+      },
+      {
+        "target": "bengali",
+        "n_target": 32,
+        "m20": 0.3648,
+        "m20_sd": 0.0059,
+        "rank": 22,
+        "z_world": -0.43,
+        "p_emp": 0.4483
+      },
+      {
+        "target": "neumes_square_greciliae",
+        "n_target": 153,
+        "m20": 0.365,
+        "m20_sd": 0.0127,
+        "rank": 23,
+        "z_world": -0.41,
+        "p_emp": 0.4483,
+        "p_holm": 0.8966
+      },
+      {
+        "target": "hiragana",
+        "n_target": 32,
+        "m20": 0.3653,
+        "m20_sd": 0.0041,
+        "rank": 24,
+        "z_world": -0.4,
+        "p_emp": 0.4828
+      },
+      {
+        "target": "hebrew",
+        "n_target": 27,
+        "m20": 0.369,
+        "m20_sd": 0.0045,
+        "rank": 25,
+        "z_world": -0.21,
+        "p_emp": 0.5172
+      },
+      {
+        "target": "ethiopic",
+        "n_target": 36,
+        "m20": 0.3717,
+        "m20_sd": 0.0061,
+        "rank": 26,
+        "z_world": -0.07,
+        "p_emp": 0.5517
+      },
+      {
+        "target": "neumes_adiastematic",
+        "n_target": 160,
+        "m20": 0.3719,
+        "m20_sd": 0.0145,
+        "rank": 27,
+        "z_world": -0.06,
+        "p_emp": 0.5517,
+        "p_holm": 0.8966
+      },
+      {
+        "target": "devanagari",
+        "n_target": 36,
+        "m20": 0.3775,
+        "m20_sd": 0.0059,
+        "rank": 28,
+        "z_world": 0.23,
+        "p_emp": 0.5862
+      },
+      {
+        "target": "gujarati",
+        "n_target": 34,
+        "m20": 0.379,
+        "m20_sd": 0.0086,
+        "rank": 29,
+        "z_world": 0.31,
+        "p_emp": 0.6207
+      },
+      {
+        "target": "telugu",
+        "n_target": 36,
+        "m20": 0.3818,
+        "m20_sd": 0.0093,
+        "rank": 30,
+        "z_world": 0.45,
+        "p_emp": 0.6552
+      },
+      {
+        "target": "georgian",
+        "n_target": 33,
+        "m20": 0.3831,
+        "m20_sd": 0.0039,
+        "rank": 31,
+        "z_world": 0.52,
+        "p_emp": 0.6897
+      },
+      {
+        "target": "tamil",
+        "n_target": 23,
+        "m20": 0.3835,
+        "m20_sd": 0.0044,
+        "rank": 32,
+        "z_world": 0.54,
+        "p_emp": 0.7241
+      },
+      {
+        "target": "kannada",
+        "n_target": 35,
+        "m20": 0.3865,
+        "m20_sd": 0.0061,
+        "rank": 33,
+        "z_world": 0.7,
+        "p_emp": 0.7586
+      },
+      {
+        "target": "myanmar",
+        "n_target": 34,
+        "m20": 0.3873,
+        "m20_sd": 0.0105,
+        "rank": 34,
+        "z_world": 0.74,
+        "p_emp": 0.7931
+      },
+      {
+        "target": "canadian",
+        "n_target": 32,
+        "m20": 0.3901,
+        "m20_sd": 0.0072,
+        "rank": 35,
+        "z_world": 0.88,
+        "p_emp": 0.8276
+      },
+      {
+        "target": "khmer",
+        "n_target": 35,
+        "m20": 0.3944,
+        "m20_sd": 0.0125,
+        "rank": 36,
+        "z_world": 1.1,
+        "p_emp": 0.8621
+      },
+      {
+        "target": "lao",
+        "n_target": 36,
+        "m20": 0.3988,
+        "m20_sd": 0.009,
+        "rank": 37,
+        "z_world": 1.33,
+        "p_emp": 0.8966
+      },
+      {
+        "target": "gurmukhi",
+        "n_target": 33,
+        "m20": 0.4021,
+        "m20_sd": 0.0064,
+        "rank": 38,
+        "z_world": 1.5,
+        "p_emp": 0.931
+      },
+      {
+        "target": "thai",
+        "n_target": 36,
+        "m20": 0.4059,
+        "m20_sd": 0.0107,
+        "rank": 39,
+        "z_world": 1.7,
+        "p_emp": 0.9655
+      },
+      {
+        "target": "sinhala",
+        "n_target": 36,
+        "m20": 0.4128,
+        "m20_sd": 0.0088,
+        "rank": 40,
+        "z_world": 2.05,
+        "p_emp": 1.0
+      }
+    ],
+    "targets_123": [
+      {
+        "target": "f116v_all_clean",
+        "n_target": 107,
+        "m20": 0.3124,
+        "m20_sd": 0.0063,
+        "rank": 1,
+        "z_world": -3.13,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "f116v_letters_only",
+        "n_target": 98,
+        "m20": 0.3162,
+        "m20_sd": 0.0065,
+        "rank": 2,
+        "z_world": -2.94,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "gothic_fraktur_fonts",
+        "n_target": 157,
+        "m20": 0.3265,
+        "m20_sd": 0.0062,
+        "rank": 3,
+        "z_world": -2.4,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "abbrev_all",
+        "n_target": 116,
+        "m20": 0.334,
+        "m20_sd": 0.0095,
+        "rank": 4,
+        "z_world": -2.02,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "latin_lower",
+        "n_target": 26,
+        "m20": 0.3372,
+        "m20_sd": 0.0035,
+        "rank": 5,
+        "z_world": -1.85,
+        "p_emp": 0.0345
+      },
+      {
+        "target": "cappelli_abbrev_signs",
+        "n_target": 104,
+        "m20": 0.3392,
+        "m20_sd": 0.0079,
+        "rank": 6,
+        "z_world": -1.75,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "merchants_pre1450",
+        "n_target": 160,
+        "m20": 0.3398,
+        "m20_sd": 0.0062,
+        "rank": 7,
+        "z_world": -1.72,
+        "p_emp": 0.0345,
+        "p_holm": 0.345
+      },
+      {
+        "target": "gothic_textura_fonts",
+        "n_target": 158,
+        "m20": 0.3452,
+        "m20_sd": 0.0079,
+        "rank": 10,
+        "z_world": -1.44,
+        "p_emp": 0.1034,
+        "p_holm": 0.4136
+      },
+      {
+        "target": "masons_pre1450",
+        "n_target": 160,
+        "m20": 0.3538,
+        "m20_sd": 0.0128,
+        "rank": 14,
+        "z_world": -0.99,
+        "p_emp": 0.1724,
+        "p_holm": 0.5172
+      },
+      {
+        "target": "neumes_square_greciliae",
+        "n_target": 153,
+        "m20": 0.365,
+        "m20_sd": 0.0127,
+        "rank": 23,
+        "z_world": -0.41,
+        "p_emp": 0.4483,
+        "p_holm": 0.8966
+      },
+      {
+        "target": "neumes_adiastematic",
+        "n_target": 160,
+        "m20": 0.3719,
+        "m20_sd": 0.0145,
+        "rank": 27,
+        "z_world": -0.06,
+        "p_emp": 0.5517,
+        "p_holm": 0.8966
+      }
+    ]
+  },
+  "per_glyph_crops_nn": [
+    {
+      "glyph": "a",
+      "matches": {
+        "f116v_letters_only": {
+          "id": "f116v_L2_027",
+          "d_reg": 0.2251
+        },
+        "cappelli_abbrev_signs": {
+          "id": "pXXVI_12",
+          "d_reg": 0.2736
+        },
+        "gothic_textura_fonts": {
+          "id": "unifrakturmaguntia.u0057",
+          "d_reg": 0.3962
+        },
+        "neumes_adiastematic": {
+          "id": "gregall.trS1",
+          "d_reg": 0.2921
+        },
+        "neumes_square_greciliae": {
+          "id": "TorculusResupinusOneOneOneNothing",
+          "d_reg": 0.3093
+        },
+        "latin_lower": {
+          "id": "latin_lower_12_m",
+          "d_reg": 0.4098
+        }
+      }
+    },
+    {
+      "glyph": "d",
+      "matches": {
+        "f116v_letters_only": {
+          "id": "f116v_L1_003",
+          "d_reg": 0.2595
+        },
+        "cappelli_abbrev_signs": {
+          "id": "pXXXI_00",
+          "d_reg": 0.2569
+        },
+        "gothic_textura_fonts": {
+          "id": "unifrakturmaguntia.u0078",
+          "d_reg": 0.2803
+        },
+        "neumes_adiastematic": {
+          "id": "gregall.peB1",
+          "d_reg": 0.3335
+        },
+        "neumes_square_greciliae": {
+          "id": "ScandicusOneOneNothing",
+          "d_reg": 0.3096
+        },
+        "latin_lower": {
+          "id": "latin_lower_24_y",
+          "d_reg": 0.3697
+        }
+      }
+    },
+    {
+      "glyph": "e",
+      "matches": {
+        "f116v_letters_only": {
+          "id": "f116v_L2_047",
+          "d_reg": 0.2103
+        },
+        "cappelli_abbrev_signs": {
+          "id": "pXXXVI_01",
+          "d_reg": 0.2939
+        },
+        "gothic_textura_fonts": {
+          "id": "texturina.u0071",
+          "d_reg": 0.3136
+        },
+        "neumes_adiastematic": {
+          "id": "gregall.taB",
+          "d_reg": 0.2832
+        },
+        "neumes_square_greciliae": {
+          "id": "CClef",
+          "d_reg": 0.2704
+        },
+        "latin_lower": {
+          "id": "latin_lower_15_p",
+          "d_reg": 0.2713
+        }
+      }
+    },
+    {
+      "glyph": "f",
+      "matches": {
+        "f116v_letters_only": {
+          "id": "f116v_L4_108",
+          "d_reg": 0.286
+        },
+        "cappelli_abbrev_signs": {
+          "id": "pXXXIV_03",
+          "d_reg": 0.2492
+        },
+        "gothic_textura_fonts": {
+          "id": "grenzegotisch.u0066",
+          "d_reg": 0.253
+        },
+        "neumes_adiastematic": {
+          "id": "grelaon.poB",
+          "d_reg": 0.2303
+        },
+        "neumes_square_greciliae": {
+          "id": "VirgaReversaAscendens",
+          "d_reg": 0.2621
+        },
+        "latin_lower": {
+          "id": "latin_lower_5_f",
+          "d_reg": 0.2127
+        }
+      }
+    },
+    {
+      "glyph": "g",
+      "matches": {
+        "f116v_letters_only": {
+          "id": "f116v_L4_120",
+          "d_reg": 0.2483
+        },
+        "cappelli_abbrev_signs": {
+          "id": "pXXVII_00",
+          "d_reg": 0.2555
+        },
+        "gothic_textura_fonts": {
+          "id": "grenzegotisch.u0064",
+          "d_reg": 0.2604
+        },
+        "neumes_adiastematic": {
+          "id": "grelaon.sf",
+          "d_reg": 0.2709
+        },
+        "neumes_square_greciliae": {
+          "id": "FlexusOriscusInusitatusOneDeminutus",
+          "d_reg": 0.2842
+        },
+        "latin_lower": {
+          "id": "latin_lower_3_d",
+          "d_reg": 0.3223
+        }
+      }
+    },
+    {
+      "glyph": "i",
+      "matches": {
+        "f116v_letters_only": {
+          "id": "f116v_L2_050",
+          "d_reg": 0.2313
+        },
+        "cappelli_abbrev_signs": {
+          "id": "pXXXI_03",
+          "d_reg": 0.3641
+        },
+        "gothic_textura_fonts": {
+          "id": "unifrakturmaguntia.u0063",
+          "d_reg": 0.319
+        },
+        "neumes_adiastematic": {
+          "id": "grelaon.ltst",
+          "d_reg": 0.3884
+        },
+        "neumes_square_greciliae": {
+          "id": "AccentusReversus",
+          "d_reg": 0.2794
+        },
+        "latin_lower": {
+          "id": "latin_lower_2_c",
+          "d_reg": 0.3998
+        }
+      }
+    },
+    {
+      "glyph": "k",
+      "matches": {
+        "f116v_letters_only": {
+          "id": "f116v_L1_023",
+          "d_reg": 0.2511
+        },
+        "cappelli_abbrev_signs": {
+          "id": "pXXXIII_05",
+          "d_reg": 0.2318
+        },
+        "gothic_textura_fonts": {
+          "id": "grenzegotisch.u0046",
+          "d_reg": 0.2247
+        },
+        "neumes_adiastematic": {
+          "id": "grelaon.poB",
+          "d_reg": 0.2269
+        },
+        "neumes_square_greciliae": {
+          "id": "VirgaReversa",
+          "d_reg": 0.3289
+        },
+        "latin_lower": {
+          "id": "latin_lower_5_f",
+          "d_reg": 0.2762
+        }
+      }
+    },
+    {
+      "glyph": "l",
+      "matches": {
+        "f116v_letters_only": {
+          "id": "f116v_L1_003",
+          "d_reg": 0.2326
+        },
+        "cappelli_abbrev_signs": {
+          "id": "pXXXIII_04",
+          "d_reg": 0.2539
+        },
+        "gothic_textura_fonts": {
+          "id": "grenzegotisch.u0078",
+          "d_reg": 0.2292
+        },
+        "neumes_adiastematic": {
+          "id": "gregall.toM1",
+          "d_reg": 0.2382
+        },
+        "neumes_square_greciliae": {
+          "id": "PunctumAscendens",
+          "d_reg": 0.2728
+        },
+        "latin_lower": {
+          "id": "latin_lower_23_x",
+          "d_reg": 0.3459
+        }
+      }
+    },
+    {
+      "glyph": "lig_ch",
+      "matches": {
+        "f116v_letters_only": {
+          "id": "f116v_L2_057",
+          "d_reg": 0.2978
+        },
+        "cappelli_abbrev_signs": {
+          "id": "pXXXI_04",
+          "d_reg": 0.2775
+        },
+        "gothic_textura_fonts": {
+          "id": "unifrakturmaguntia.u0057",
+          "d_reg": 0.3933
+        },
+        "neumes_adiastematic": {
+          "id": "gregall.pi",
+          "d_reg": 0.2548
+        },
+        "neumes_square_greciliae": {
+          "id": "TorculusResupinusQuilismaOneOneOneDescendens",
+          "d_reg": 0.3403
+        },
+        "latin_lower": {
+          "id": "latin_lower_12_m",
+          "d_reg": 0.4005
+        }
+      }
+    },
+    {
+      "glyph": "lig_ckh",
+      "matches": {
+        "f116v_letters_only": {
+          "id": "f116v_L2_051",
+          "d_reg": 0.266
+        },
+        "cappelli_abbrev_signs": {
+          "id": "pXXXI_02",
+          "d_reg": 0.3405
+        },
+        "gothic_textura_fonts": {
+          "id": "grenzegotisch.u004B",
+          "d_reg": 0.3734
+        },
+        "neumes_adiastematic": {
+          "id": "gregall.toS2",
+          "d_reg": 0.2939
+        },
+        "neumes_square_greciliae": {
+          "id": "QuilismaPesOneDeminutus",
+          "d_reg": 0.3116
+        },
+        "latin_lower": {
+          "id": "latin_lower_10_k",
+          "d_reg": 0.3912
+        }
+      }
+    },
+    {
+      "glyph": "lig_cph",
+      "matches": {
+        "f116v_letters_only": {
+          "id": "f116v_L2_041",
+          "d_reg": 0.3236
+        },
+        "cappelli_abbrev_signs": {
+          "id": "pXXXVI_14",
+          "d_reg": 0.315
+        },
+        "gothic_textura_fonts": {
+          "id": "unifrakturmaguntia.u004D",
+          "d_reg": 0.3318
+        },
+        "neumes_adiastematic": {
+          "id": "gregall.toS2",
+          "d_reg": 0.3329
+        },
+        "neumes_square_greciliae": {
+          "id": "Quilisma",
+          "d_reg": 0.3338
+        },
+        "latin_lower": {
+          "id": "latin_lower_10_k",
+          "d_reg": 0.3644
+        }
+      }
+    },
+    {
+      "glyph": "lig_cth",
+      "matches": {
+        "f116v_letters_only": {
+          "id": "f116v_L2_051",
+          "d_reg": 0.3043
+        },
+        "cappelli_abbrev_signs": {
+          "id": "pXXXI_02",
+          "d_reg": 0.3188
+        },
+        "gothic_textura_fonts": {
+          "id": "unifrakturmaguntia.u004D",
+          "d_reg": 0.3541
+        },
+        "neumes_adiastematic": {
+          "id": "gregall.toS2",
+          "d_reg": 0.3585
+        },
+        "neumes_square_greciliae": {
+          "id": "Sharp",
+          "d_reg": 0.3345
+        },
+        "latin_lower": {
+          "id": "latin_lower_10_k",
+          "d_reg": 0.4108
+        }
+      }
+    },
+    {
+      "glyph": "lig_sh",
+      "matches": {
+        "f116v_letters_only": {
+          "id": "f116v_L2_051",
+          "d_reg": 0.3896
+        },
+        "cappelli_abbrev_signs": {
+          "id": "pXXXVI_04",
+          "d_reg": 0.3471
+        },
+        "gothic_textura_fonts": {
+          "id": "texturina.u0041",
+          "d_reg": 0.4012
+        },
+        "neumes_adiastematic": {
+          "id": "gregall.tgS",
+          "d_reg": 0.4026
+        },
+        "neumes_square_greciliae": {
+          "id": "TorculusResupinusQuilismaOneOneOneNothing",
+          "d_reg": 0.4492
+        },
+        "latin_lower": {
+          "id": "latin_lower_0_a",
+          "d_reg": 0.4736
+        }
+      }
+    },
+    {
+      "glyph": "m",
+      "matches": {
+        "f116v_letters_only": {
+          "id": "f116v_L2_044",
+          "d_reg": 0.2616
+        },
+        "cappelli_abbrev_signs": {
+          "id": "pXXVII_01",
+          "d_reg": 0.2962
+        },
+        "gothic_textura_fonts": {
+          "id": "unifrakturmaguntia.u007A",
+          "d_reg": 0.2297
+        },
+        "neumes_adiastematic": {
+          "id": "grelaon.sf",
+          "d_reg": 0.27
+        },
+        "neumes_square_greciliae": {
+          "id": "PesOneInitioDebilisDeminutus",
+          "d_reg": 0.3192
+        },
+        "latin_lower": {
+          "id": "latin_lower_16_q",
+          "d_reg": 0.3494
+        }
+      }
+    },
+    {
+      "glyph": "n",
+      "matches": {
+        "f116v_letters_only": {
+          "id": "f116v_L4_128",
+          "d_reg": 0.2372
+        },
+        "cappelli_abbrev_signs": {
+          "id": "pXXVII_03",
+          "d_reg": 0.3775
+        },
+        "gothic_textura_fonts": {
+          "id": "grenzegotisch.u006F",
+          "d_reg": 0.2057
+        },
+        "neumes_adiastematic": {
+          "id": "grelaon.toB",
+          "d_reg": 0.303
+        },
+        "neumes_square_greciliae": {
+          "id": "Circulus",
+          "d_reg": 0.1761
+        },
+        "latin_lower": {
+          "id": "latin_lower_14_o",
+          "d_reg": 0.281
+        }
+      }
+    },
+    {
+      "glyph": "o",
+      "matches": {
+        "f116v_letters_only": {
+          "id": "f116v_L2_033",
+          "d_reg": 0.1727
+        },
+        "cappelli_abbrev_signs": {
+          "id": "pXXVII_03",
+          "d_reg": 0.3497
+        },
+        "gothic_textura_fonts": {
+          "id": "texturina.u0050",
+          "d_reg": 0.291
+        },
+        "neumes_adiastematic": {
+          "id": "gregall.clB",
+          "d_reg": 0.2021
+        },
+        "neumes_square_greciliae": {
+          "id": "TorculusResupinusOneOneOneAscendens",
+          "d_reg": 0.361
+        },
+        "latin_lower": {
+          "id": "latin_lower_15_p",
+          "d_reg": 0.2937
+        }
+      }
+    },
+    {
+      "glyph": "p",
+      "matches": {
+        "f116v_letters_only": {
+          "id": "f116v_L1_023",
+          "d_reg": 0.2661
+        },
+        "cappelli_abbrev_signs": {
+          "id": "pXXVI_12",
+          "d_reg": 0.2798
+        },
+        "gothic_textura_fonts": {
+          "id": "unifrakturmaguntia.u0070",
+          "d_reg": 0.323
+        },
+        "neumes_adiastematic": {
+          "id": "grelaon.poB",
+          "d_reg": 0.2451
+        },
+        "neumes_square_greciliae": {
+          "id": "QuilismaPesOneDeminutus",
+          "d_reg": 0.3692
+        },
+        "latin_lower": {
+          "id": "latin_lower_17_r",
+          "d_reg": 0.3626
+        }
+      }
+    },
+    {
+      "glyph": "q",
+      "matches": {
+        "f116v_letters_only": {
+          "id": "f116v_L2_063",
+          "d_reg": 0.2559
+        },
+        "cappelli_abbrev_signs": {
+          "id": "pXXXIII_06",
+          "d_reg": 0.3145
+        },
+        "gothic_textura_fonts": {
+          "id": "texturina.u0072",
+          "d_reg": 0.2486
+        },
+        "neumes_adiastematic": {
+          "id": "grelaon.peEor",
+          "d_reg": 0.3058
+        },
+        "neumes_square_greciliae": {
+          "id": "VirgaReversa",
+          "d_reg": 0.3532
+        },
+        "latin_lower": {
+          "id": "latin_lower_17_r",
+          "d_reg": 0.2855
+        }
+      }
+    },
+    {
+      "glyph": "r",
+      "matches": {
+        "f116v_letters_only": {
+          "id": "f116v_L4_098",
+          "d_reg": 0.2234
+        },
+        "cappelli_abbrev_signs": {
+          "id": "pXXXVI_20",
+          "d_reg": 0.2251
+        },
+        "gothic_textura_fonts": {
+          "id": "texturina.u007A",
+          "d_reg": 0.2277
+        },
+        "neumes_adiastematic": {
+          "id": "gregall.st",
+          "d_reg": 0.2369
+        },
+        "neumes_square_greciliae": {
+          "id": "ScandicusOneOneNothing",
+          "d_reg": 0.2184
+        },
+        "latin_lower": {
+          "id": "latin_lower_25_z",
+          "d_reg": 0.2659
+        }
+      }
+    },
+    {
+      "glyph": "s",
+      "matches": {
+        "f116v_letters_only": {
+          "id": "f116v_L4_106",
+          "d_reg": 0.2687
+        },
+        "cappelli_abbrev_signs": {
+          "id": "pXXXIV_00",
+          "d_reg": 0.2938
+        },
+        "gothic_textura_fonts": {
+          "id": "unifrakturmaguntia.u004C",
+          "d_reg": 0.2755
+        },
+        "neumes_adiastematic": {
+          "id": "gregall.st",
+          "d_reg": 0.3051
+        },
+        "neumes_square_greciliae": {
+          "id": "PesQuassusOneDeminutus",
+          "d_reg": 0.2675
+        },
+        "latin_lower": {
+          "id": "latin_lower_6_g",
+          "d_reg": 0.3225
+        }
+      }
+    },
+    {
+      "glyph": "t",
+      "matches": {
+        "f116v_letters_only": {
+          "id": "f116v_L1_023",
+          "d_reg": 0.2695
+        },
+        "cappelli_abbrev_signs": {
+          "id": "pXXXI_06",
+          "d_reg": 0.3063
+        },
+        "gothic_textura_fonts": {
+          "id": "grenzegotisch.u0043",
+          "d_reg": 0.2022
+        },
+        "neumes_adiastematic": {
+          "id": "grelaon.poB",
+          "d_reg": 0.1871
+        },
+        "neumes_square_greciliae": {
+          "id": "Sharp.modern",
+          "d_reg": 0.293
+        },
+        "latin_lower": {
+          "id": "latin_lower_5_f",
+          "d_reg": 0.2845
+        }
+      }
+    },
+    {
+      "glyph": "y",
+      "matches": {
+        "f116v_letters_only": {
+          "id": "f116v_L4_112",
+          "d_reg": 0.1509
+        },
+        "cappelli_abbrev_signs": {
+          "id": "pXXXV_10",
+          "d_reg": 0.1937
+        },
+        "gothic_textura_fonts": {
+          "id": "texturina.u006A",
+          "d_reg": 0.2415
+        },
+        "neumes_adiastematic": {
+          "id": "grelaon.pfB",
+          "d_reg": 0.2526
+        },
+        "neumes_square_greciliae": {
+          "id": "Virga",
+          "d_reg": 0.1603
+        },
+        "latin_lower": {
+          "id": "latin_lower_9_j",
+          "d_reg": 0.2635
+        }
+      }
+    }
+  ]
+}
